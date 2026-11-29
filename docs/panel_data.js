@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-11-29",
-  "generated_at": "2026-11-29 10:59:21",
-  "made_iso": "2026-11-29T10:59:21+09:00",
+  "generated_at": "2026-11-29 12:08:53",
+  "made_iso": "2026-11-29T12:08:53+09:00",
   "freshness": {
     "lines": [
       "AI 사용량 초과(429) 1번",
@@ -12,7 +12,175 @@ window.PANEL_DATA = {
     "pc_locked": "",
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
-  "refresh": {},
+  "refresh": {
+    "tag": "1206",
+    "made_iso": "2026-11-29T12:06:47+09:00",
+    "new": 189,
+    "news_new": 187,
+    "calls": 2,
+    "error": "",
+    "times": [
+      "1206"
+    ],
+    "picks": [
+      {
+        "seat": "뉴스",
+        "title": "삼성전자 휴머노이드 로봇 공개",
+        "easy": "삼성전자가 내년 CES에서 자체 개발한 첫 번째 휴머노이드 로봇을 선보일 예정입니다. 정교한 손을 활용해 일하는 로봇에 초점을 맞췄다는 건데요, 내년 하반기부터는 실제 공장에까지 투입될 수도 있다는 겁니다. 뭔 소리냐면, 로봇의 두뇌로는 엔비디아 칩이 쓰인다는 말이에요. 현대차와의 제조 경쟁력 맞대결이 더 치열해질 셈이에요.",
+        "score": 0.6,
+        "macro": [],
+        "n": 5,
+        "arts": [
+          {
+            "t": "삼성의 첫 휴머노이드 베일 벗는다…내년 CES 출격",
+            "s": "뉴스핌",
+            "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1qUlJEVFF0SGdvaUprMi1YdHR4ZW5jNEZBaDBLR2dyM0phcHA3VDRkNlJMS3VLTmlXX0NkNGR1M00tSlFpOEc4eEFiaHYyeTdPNnVTV0VSTUc3RFdj?oc=5"
+          },
+          {
+            "t": "삼성전자 ‘CES’서 첫 휴머노이드 공개… ‘정교한 손’ 일하는 로봇 초점",
+            "s": "천지일보",
+            "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tSG1nQTh1dnFNYldiT2ppdmxUVHZOOUxnRVJRbUJwUWswX2l3ZmJ0MUVXcXlaSUJUV1ViRlk5aC02Tlhxd1VGeUhNWlU5WDY0Znc1MjhBZHpZYWhITS02MTRzTXF4Z3NhVHc?oc=5"
+          },
+          {
+            "t": "삼성전자, CES 2027서 자체 개발 휴머노이드 첫 공개",
+            "s": "연합인포맥스",
+            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5zTVF6REVjYzFWX1ZHUk84ZU1PNTNPOTVfcklPVWxkVzQyR1NVRHA2NWRMQW5veGRDQkQ0S3YyMzE5Z2hIS0ZwTW9lT1gwZW1tallwbkNfVWVqc2VWc2FabldPOTNORVRVUzdJeHRMZW4?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "반도체 조직 개편과 AI 경쟁력 강화",
+        "easy": "삼성전자가 반도체 조직을 전면 재정비하며 전열을 가다듬고 있습니다. SK하이닉스 역시 AI 메모리 경쟁력을 더 강화할 것으로 주목받고 있다는 건데요, 차기 HBM과 D램 선제 개발에 나섰습니다. 뭔 소리냐면, 메모리 반도체 시장의 판도를 바꾸기 위한 전략이라는 말이에요. 장비와 소재주에도 새로운 기회가 열릴 수 있다는 겁니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 5,
+        "arts": [
+          {
+            "t": "삼성·SK 반도체 조직 전면 정비… HBM 장비·소재주에 기회 오나",
+            "s": "핀포인트뉴스",
+            "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBGRWt5d09hS0xmRFo1Y0JGVVRwNG5uZFZ6elIwRTRwZWR6aDN4WVdpWmw2VlNubFNqcmpSc1dWeDBsS0owREJMbE5XQVYxSWpsYU1mRjVzcWhvdjQzbHVTNG12MHFkbEFIVmZyNExGYWc1YV9NcFBn0gF3QVVfeXFMUEZFa3l3T2FLTGZEWjVjQkZVVHA0bm5kVnp6UjBFNHBlZHpoM3hZV2labDZWU25sU2pyalJzV1Z4MGxLSjBEQkxsTldBVjFJamxhTWZGNXNxaG92NDNsdVM0bXYwcWRsQUhWZnI0TEZhZzVhX01wUGc?oc=5"
+          },
+          {
+            "t": "삼성전자 반도체 조직 재정비...SK하이닉스도 AI 메모리 경쟁력 강화 주목",
+            "s": "M이코노미뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEVi1iRnkxX2VfSWF0R3F1VUgtVUxzbC14MVVQVlNlQkV2NWRSOURMSjVhSVpvN2N4eHhjQlJvWkFYTkNJVGdnXzdPbk03NVUzT3hVMm8tY0x6Rm9NU0p6X2F2V2MxbkU?oc=5"
+          },
+          {
+            "t": "삼성 반도체 전열 정비에 SK하이닉스도 AI 메모리 조직 강화하나",
+            "s": "연합뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TS0NPWHRWR1JMd3BNeDNybE1yeGE3eWZqM2pyOXE4eGZlRERFbzZtTHBTbUo4M1NLUmpLMEQxS1ZJTDBjUmJVWFFWS2x6d1F6MlVJd1NHTC1nblXSAWBBVV95cUxNeXozd1FENjZZQUVkd3NDOVJLTHhtcXEwYjZnTEFQeVZYTGh2MXNVS0tLejNON09Gd2lhUGk0TDlKYlVGdmt4RWNtV0NmU0NiTFZ6NWpWbWF5WmdycEVmZmw?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "미국의 반도체 관세 압박과 셈법",
+        "easy": "미국이 한국의 반도체 증설과 투자까지 문제 삼으며 관세 압박을 높이고 있습니다. 삼성과 SK 등 국내 기업들의 내년 투자 셈법이 한층 더 복잡해졌다는 건데요, 관세 리스크가 다시 부상했기 때문입니다. 뭔 소리냐면, 대외 불확실성이 커지면서 기업들의 고민이 깊어졌다는 말이에요. 향후 투자 전략에 어떤 변화가 생길지 주목되는 겁니다.",
+        "score": 0.6,
+        "macro": [
+          "관세"
+        ],
+        "n": 5,
+        "arts": [
+          {
+            "t": "반도체 관세 리스크 재부상…삼성·SK 내년 셈법 '안갯속'",
+            "s": "연합뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rN0RxZmowZkRfTzhIVG5MR2VDTmVtdXNRVlljRGs5VmRPY1c4MERJV01qWWdPaUZvV3pTdFpFSWh5bW90UnN5aGFsWWZZWGVvTk1RNGZqWmx3X0HSAWBBVV95cUxQRmFOanJvWFo2UnljZHVib3BrV1VQWHplVVNKLXEyODFHOE0wWXd1OFdFU1JQQm5Yd2tvbUZNcHVCUkNqWWIxRTV6NlE5R2VwcllvZ3NxVDRVY0tobU9JOUg?oc=5"
+          },
+          {
+            "t": "[세계의 지도자들] 트럼프 새 관세안…왜 한국 반도체 공장까지 거론됐나?",
+            "s": "강릉뉴스",
+            "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LRWlFUERqUC1WQ2JIbzVmVnU3dXg0bzBudk02cVYtalVha2Y0dV9SbThobmNZMmdEcWx1ejg2TXV5dWtqSXF5M0ZQaXFMZVRPU0k5c2tXdUxweEhBUHdaeldGamxIQ1puTXBtOGZMUQ?oc=5"
+          },
+          {
+            "t": "美, 한국 반도체 증설까지 문제 삼아…삼성·SK 내년 투자 부담 커진다",
+            "s": "스트레이트뉴스",
+            "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5GM2Jod1VhaU1KUUhTZkpCVGh0cVl2TUFTNkVmendlVlBpaG9seFgwOThtaVJQd1dDUTFUN3ZiNTcxUUNYQVNPMnRYMFFoM05FOHFxWmloU1Y0dmhvNTIybGhGeUx0R0wwbzB5OFhDOEpLaHfSAXdBVV95cUxQQWJhWVNPS1N3MjV3eW5IRzdnZHlvUWRTSEJfYWE2YW0wSmJ1dXR3UVJMdHVVQ3cxQndJNEp6WktiMHBJcldDamlKQk9jN1pJaG44djRPYXRTaDM3V3NCUm9kaE5YZDlBaWJta1FUd2otdVladU1WMA?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "GS 동해 AI 데이터센터 착공",
+        "easy": "GS그룹이 동해에 아시아 최대 규모의 AI 데이터센터 착공에 나섰습니다. 최대 120조원이 투입되는 대규모 사업이라는 건데요, 허태수 회장이 AI 모범이 되겠다고 밝혔습니다. 뭔 소리냐면, 전원 꺼져도 데이터가 유지되는 최신 기술과 다양한 인프라가 함께 활용된다는 말이에요. 지역 경제와 첨단 산업에 큰 변화를 가져올 셈이에요.",
+        "score": 0.5,
+        "macro": [],
+        "n": 3,
+        "arts": [
+          {
+            "t": "아시아 최대 규모 'AI데이터센터' 동해서 떠올랐다…최대 120조원",
+            "s": "조세금융신문",
+            "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qYUMwSWxsTm1ucFFCVDVDd1kxWVNHbFloWXNiYmNFNF9BMnlvRkQtUV9iNnFIdFJkRGFlRThBNGxTeFN6V1g3b3Utb3ViNTJGTVdjbGhoVDVmOWpLWjhDTUFPQ2FIZw?oc=5"
+          },
+          {
+            "t": "GS AI데이터센터 동해에서 첫 삽최대 120조원…아시아 최대 규모",
+            "s": "중소기업신문",
+            "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9qU3hJdnJpeEVvT3dyaTBoX3AyUWhRVWgxQ0FNV0NNd2tubUNjNEktSldzOENHOUV6SGpGWHVfMm9Xa1Q1UmxfVWw5SkZHWGFrb1dYWWkwU3ljc2lWNFgzRTBjQkJlY1hIVEhITnJB?oc=5"
+          },
+          {
+            "t": "GS, 동해 AI 데이터센터 착공…허태수 회장 “AI 모범 되겠다”",
+            "s": "뉴스락",
+            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4aTR0QUtLVWc0VWx6b211T3EzZ0VEeVhyZEtUOG5KMlF2NFQwbi1SXzA2UWVLQk5fYm9PbDU1MldZMmtVV3RNY0pDQ2RMbWtSa0JObVlGRUR0OFlsU3dQSW1fcGlYNlgwZVNGNA?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "통합 앞둔 발전공기업…1조원대 해외 LNG 투자 재검토론",
+        "easy": "",
+        "score": 0.5,
+        "macro": [],
+        "n": 1,
+        "arts": [
+          {
+            "t": "통합 앞둔 발전공기업…1조원대 해외 LNG 투자 재검토론",
+            "s": "매일경제 마켓",
+            "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9TWmM2b0dhYU1qZS1xbzUzdmVFRU1FcnNST1IxVlp2UUhSdHdLU0lLY0xKRzB2ZVRNWjZsM2czaHozbC1uZWUxM0g4d0pmdVNHUlE?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "거시",
+        "title": "젠슨황 리스크, 증안펀드가 받아낼까…코스피 4300~5100 [주간 증시 전망]",
+        "easy": "",
+        "score": 0.5,
+        "macro": [
+          "증시",
+          "코스피"
+        ],
+        "n": 1,
+        "arts": [
+          {
+            "t": "젠슨황 리스크, 증안펀드가 받아낼까…코스피 4300~5100 [주간 증시 전망]",
+            "s": "데일리안",
+            "u": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOMG5ybkRXdnpva0xZU216ekwwd09TbXVvVFFpUkxyUVRvdklNbEczSDdFMHN6LWRQc3dzYjE4WEZ4ZUtfLTJvcnJBY2g0UnFkR0lldjFuZTNXX3Y0NUI2VmtSQXlyYWFKYXZLVmVmRFY0cWNYTzFrR1MyX2g3ZlphY0FjQzlYcGNYRWlyTWFnTmhqREsybFYyeDJ4ZjNTeWQ5RWpWSVVEd3ZfRXdxMEV2elRETzhUV1o3bmJHZ3lDVFFqdUNUVC1tNS1RVzN3T0N2a0ZNU0lGeUI3YmJYOE9HeUM1NHBoOGdRVEpBOGw5RldicVl0OHRBZ1p6LWRGekxQUHhnSjg0WnBGc2V"
+          }
+        ]
+      },
+      {
+        "seat": "거시",
+        "title": "[이번주 환율] 한은 금리 인상에 1330원대로…美 고용·증시 변동성 주목",
+        "easy": "",
+        "score": 0.2,
+        "macro": [
+          "금리",
+          "증시",
+          "한은",
+          "환율"
+        ],
+        "n": 1,
+        "arts": [
+          {
+            "t": "[이번주 환율] 한은 금리 인상에 1330원대로…美 고용·증시 변동성 주목",
+            "s": "오피니언뉴스",
+            "u": "https://news.google.com/rss/articles/CBMickFVX3lxTFA3LWJLNGtaTzU0Ni1aWW5LLWpydWgxcnIwLUpPMGh1RGNBYTM1OVg1N2RsQ2c0MDJ6Qk9iQTN4Xy0yUGVZNnJiMVpSYnFGZXBpQjNKTmZ4MVBoLTUwV3dFUDBTZkwySi1wVnlLLUJfaVUwQQ?oc=5"
+          }
+        ]
+      }
+    ],
+    "source": "v2_secretary/결과/갱신/2026-11-29_1206.json"
+  },
   "flows": {
     "day": "2026-11-29",
     "same_day": true,
@@ -998,14 +1166,16 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-11-29",
-      "start": "2026-11-29 10:59:06",
+      "start": "2026-11-29 12:06:46",
       "by": "github",
       "where": "GitHub",
-      "mode": "indicators",
-      "end": "2026-11-29 10:59:20",
-      "secs": 14,
+      "mode": "refresh",
+      "flows_retry_exit": 0,
       "indicators_refresh_exit": 0,
-      "calls": 0,
+      "end": "2026-11-29 12:08:52",
+      "secs": 126,
+      "exit": 0,
+      "calls": 2,
       "result": "ok"
     },
     "last_auto_run_source": "v2_secretary/data/auto/runs.jsonl",
@@ -17925,12 +18095,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 3번 · 장부 새 줄 5개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 15.5초",
+        "line_out": "내보냄: 오늘 받기 4번 · 장부 새 줄 5개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 15.5초",
         "metrics": {
-          "in": 3,
+          "in": 4,
           "out": 5,
           "calls": 0,
-          "secs": 42.3,
+          "secs": 53.6,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -18405,9 +18575,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1329초 · AI 24콜 · ok · 그 뒤 낮 갱신·지표만 2번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1329초 · AI 24콜 · ok · 그 뒤 낮 갱신·지표만 3번",
         "metrics": {
-          "in": 3,
+          "in": 4,
           "out": 1,
           "calls": 24,
           "secs": 1329.0,
