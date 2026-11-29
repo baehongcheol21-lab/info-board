@@ -1,0 +1,1780 @@
+/* ADD-21-b 일본어 학습카드 독립 모듈 CSS
+ * 규격 준수:
+ *  - 모든 클래스 .jp-* 접두사로 격리
+ *  - 색상은 panel/index.html 5벌 옷 CSS 변수(--bg, --card, --ink, --ink2, --muted, --accent, --rule)만 사용
+ */
+
+.jp-root {
+  color: var(--ink, #1f1c18);
+  font-family: inherit;
+  line-height: 1.5;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 100%;
+}
+
+.jp-root *,
+.jp-root *::before,
+.jp-root *::after {
+  box-sizing: border-box;
+}
+
+/* ── 1. 본체 슬롯용: 오늘의 1줄 접이식 띠 (strip 모드) ── */
+.jp-strip {
+  background: var(--card, #fff);
+  border: 1px solid var(--rule, #d4cfc7);
+  border-left: 4px solid var(--accent, #2563eb);
+  border-radius: 12px;
+  overflow: hidden;
+  transition: border-color .2s ease;
+}
+
+.jp-strip-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-height: 48px;
+  padding: 10px 14px;
+  width: 100%;
+  background: transparent;
+  border: 0;
+  color: var(--ink, #1f1c18);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.jp-strip-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.jp-badge {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  padding: 2px 7px;
+  border-radius: 999px;
+  border: 1px solid var(--accent, #2563eb);
+  color: var(--accent, #2563eb);
+  background: color-mix(in oklab, var(--accent, #2563eb) 10%, var(--card, #fff));
+}
+
+.jp-strip-head {
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--ink, #1f1c18);
+  flex-shrink: 0;
+}
+
+.jp-strip-hint {
+  font-size: 13px;
+  color: var(--muted, #666);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.jp-strip-right {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+  font-size: 12px;
+  color: var(--muted, #666);
+}
+
+.jp-strip-chev {
+  display: inline-block;
+  font-size: 11px;
+  transition: transform .18s ease;
+}
+
+.jp-strip[data-open="true"] .jp-strip-chev {
+  transform: rotate(180deg);
+}
+
+.jp-strip-body {
+  padding: 0 14px 14px;
+  border-top: 1px dashed var(--rule, #d4cfc7);
+}
+
+.jp-strip-body[hidden] {
+  display: none;
+}
+
+.jp-strip-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--rule, #d4cfc7);
+  font-size: 12px;
+  color: var(--muted, #666);
+}
+
+.jp-mini-btn {
+  min-height: 36px;
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--rule, #d4cfc7);
+  background: color-mix(in oklab, var(--ink, #1f1c18) 5%, var(--card, #fff));
+  color: var(--ink, #1f1c18);
+  font: inherit;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.jp-mini-btn:hover {
+  border-color: var(--accent, #2563eb);
+  color: var(--accent, #2563eb);
+}
+
+/* ── 2. 모음집 헤더·필터·회상 토글 (deck 모드) ── */
+.jp-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.jp-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.jp-filter-btn {
+  min-height: 36px;
+  padding: 6px 11px;
+  border-radius: 999px;
+  border: 1px solid var(--rule, #d4cfc7);
+  background: var(--card, #fff);
+  color: var(--ink2, #333);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.jp-filter-btn[aria-pressed="true"] {
+  background: var(--accent, #2563eb);
+  border-color: var(--accent, #2563eb);
+  color: #fff;
+}
+
+.jp-recall-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--rule, #d4cfc7);
+  background: var(--card, #fff);
+  color: var(--ink, #1f1c18);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.jp-recall-toggle[aria-pressed="true"] {
+  border-color: var(--accent, #2563eb);
+  background: color-mix(in oklab, var(--accent, #2563eb) 14%, var(--card, #fff));
+  color: var(--accent, #2563eb);
+}
+
+.jp-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 360px), 1fr));
+  gap: 14px;
+}
+
+/* ── 3. 핵심 학습카드 (사용자 노트 '분홍 박스' 디지털 계승) ── */
+.jp-card {
+  position: relative;
+  background: var(--card, #fff);
+  border: 1.5px solid var(--rule, #d4cfc7);
+  border-radius: 14px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  overflow-wrap: anywhere;
+  transition: border-color .18s ease, transform .18s ease;
+}
+
+.jp-card[data-status="confirm"] {
+  border-color: var(--accent, #2563eb);
+}
+
+.jp-card[data-status="review"] {
+  border-style: dashed;
+  border-color: var(--accent, #2563eb);
+}
+
+.jp-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.jp-type-pill {
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: color-mix(in oklab, var(--ink, #1f1c18) 6%, var(--card, #fff));
+  border: 1px solid var(--rule, #d4cfc7);
+  color: var(--ink2, #333);
+}
+
+.jp-rule-tag {
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 6px;
+  border: 1px solid var(--accent, #2563eb);
+  color: var(--accent, #2563eb);
+  background: color-mix(in oklab, var(--accent, #2563eb) 9%, var(--card, #fff));
+}
+
+/* ── 2단 분할 본문: 왼쪽(한자 괄호 공식) + 오른쪽(완성 단어·파생 용언) ── */
+.jp-body {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 12px;
+  align-items: stretch;
+}
+
+@media (max-width: 480px) {
+  .jp-body {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+}
+
+/* 왼쪽 영역: 한자 분해 스택 (노트 2페이지 왼쪽 열 공식 그대로) */
+.jp-kanji-col {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.jp-kanji-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  background: color-mix(in oklab, var(--ink, #1f1c18) 4.5%, var(--card, #fff));
+  border: 1px solid var(--rule, #d4cfc7);
+}
+
+.jp-kanji-glyph {
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  background: var(--card, #fff);
+  border: 1px solid var(--rule, #d4cfc7);
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--ink, #1f1c18);
+}
+
+.jp-kanji-lines {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.jp-line-kr {
+  font-size: 13px;
+  color: var(--ink2, #333);
+}
+
+.jp-hun {
+  color: var(--muted, #666);
+  margin-right: 3px;
+}
+
+.jp-eum {
+  font-weight: 700;
+  color: var(--ink, #1f1c18);
+}
+
+.jp-line-jp {
+  font-size: 13px;
+  color: var(--ink, #1f1c18);
+}
+
+.jp-kun {
+  color: var(--muted, #666);
+  margin-right: 4px;
+}
+
+.jp-on {
+  font-weight: 700;
+  color: var(--accent, #2563eb);
+}
+
+/* 오른쪽 영역: 완성 단어 / 파생 형용사·동사 / 관용구 */
+.jp-answer-col {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--rule, #d4cfc7);
+  background: color-mix(in oklab, var(--accent, #2563eb) 5%, var(--card, #fff));
+  min-width: 0;
+}
+
+.jp-word-head {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--ink, #1f1c18);
+  line-height: 1.25;
+}
+
+.jp-word-meaning {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink, #1f1c18);
+}
+
+.jp-word-read {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.jp-read-ko {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--accent, #2563eb);
+}
+
+.jp-read-kana {
+  font-size: 12.5px;
+  color: var(--muted, #666);
+}
+
+/* 파생 용언(오쿠리가나 괄호 공식) & 관용구 */
+.jp-derived-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.jp-derived-item {
+  padding: 6px 8px;
+  border-radius: 8px;
+  background: var(--card, #fff);
+  border: 1px solid var(--rule, #d4cfc7);
+  font-size: 13px;
+}
+
+.jp-okuri-line {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink, #1f1c18);
+}
+
+.jp-stem-paren {
+  color: var(--accent, #2563eb);
+}
+
+.jp-derived-sub {
+  font-size: 12px;
+  color: var(--muted, #666);
+  margin-top: 2px;
+}
+
+/* ── 1초 회상 가리기 모드 (클릭하면 해당 카드만 즉시 공개) ── */
+.jp-card.jp-masked .jp-maskable {
+  filter: blur(6px);
+  opacity: 0.22;
+  user-select: none;
+  pointer-events: none;
+}
+
+.jp-reveal-bar {
+  display: none;
+}
+
+.jp-card.jp-masked .jp-reveal-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1.5px dashed var(--accent, #2563eb);
+  background: color-mix(in oklab, var(--accent, #2563eb) 8%, var(--card, #fff));
+  color: var(--accent, #2563eb);
+  font: inherit;
+  font-size: 13.5px;
+  font-weight: 700;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+/* ── 박스 밖 여백 메모 (사고 확장·동훈이자·내 질문) ── */
+.jp-margin-note {
+  padding: 8px 10px;
+  border-radius: 8px;
+  border-top: 1px dashed var(--rule, #d4cfc7);
+  background: color-mix(in oklab, var(--ink, #1f1c18) 4.5%, var(--card, #fff));
+  font-size: 12.5px;
+  color: var(--ink2, #333);
+  line-height: 1.48;
+}
+
+/* ── 하단 확인·복습 액션 바 (클로드 44px 엄지 규격 준수) ── */
+.jp-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: auto;
+}
+
+.jp-act-btn {
+  flex: 1 1 0;
+  min-width: 0;
+  min-height: 44px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid var(--rule, #d4cfc7);
+  background: transparent;
+  color: var(--ink, #1f1c18);
+  font: inherit;
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: background-color .15s ease, border-color .15s ease, color .15s ease;
+}
+
+.jp-act-btn:hover {
+  border-color: var(--accent, #2563eb);
+}
+
+.jp-act-btn[aria-pressed="true"][data-act="confirm"] {
+  background: var(--accent, #2563eb);
+  border-color: var(--accent, #2563eb);
+  color: #fff;
+  font-weight: 700;
+}
+
+.jp-act-btn[aria-pressed="true"][data-act="review"] {
+  background: color-mix(in oklab, var(--accent, #2563eb) 16%, var(--card, #fff));
+  border-color: var(--accent, #2563eb);
+  color: var(--accent, #2563eb);
+  font-weight: 700;
+}
+
+.jp-empty {
+  padding: 20px;
+  text-align: center;
+  border: 1px dashed var(--rule, #d4cfc7);
+  border-radius: 12px;
+  color: var(--muted, #666);
+  font-size: 14px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .jp-strip,
+  .jp-strip-chev,
+  .jp-card,
+  .jp-act-btn,
+  .jp-quiz-opt,
+  .jp-ring-fg,
+  .jp-bar-fill {
+    transition: none;
+    animation: none;
+  }
+}
+
+/* ── 4. 인포그래픽 매일 퀴즈 생성기 (.jp-quiz-*) ── */
+.jp-toolbar-right {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.jp-quiz-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 38px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1.5px solid var(--accent, #2563eb);
+  background: var(--accent, #2563eb);
+  color: #fff;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.jp-quiz-cta:hover {
+  filter: brightness(1.06);
+}
+
+.jp-mode-seg {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px;
+  border-radius: 999px;
+  border: 1px solid var(--rule, #d4cfc7);
+  background: color-mix(in oklab, var(--ink, #1f1c18) 5%, var(--card, #fff));
+}
+
+.jp-mode-btn {
+  min-height: 32px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 0;
+  background: transparent;
+  color: var(--ink2, #333);
+  font: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  touch-action: manipulation;
+  white-space: nowrap;
+}
+
+.jp-mode-btn[aria-pressed="true"] {
+  background: var(--card, #fff);
+  color: var(--accent, #2563eb);
+  box-shadow: 0 1px 3px color-mix(in oklab, var(--ink, #1f1c18) 14%, transparent);
+  font-weight: 700;
+}
+
+.jp-quiz-box {
+  background: var(--card, #fff);
+  border: 1.5px solid var(--accent, #2563eb);
+  border-radius: 16px;
+  padding: 16px;
+  margin-bottom: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  overflow-wrap: anywhere;
+}
+
+.jp-quiz-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.jp-quiz-title-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.jp-ring-wrap {
+  position: relative;
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+}
+
+.jp-ring-svg {
+  width: 46px;
+  height: 46px;
+  transform: rotate(-90deg);
+}
+
+.jp-ring-bg {
+  fill: none;
+  stroke: var(--rule, #d4cfc7);
+  stroke-width: 5;
+}
+
+.jp-ring-fg {
+  fill: none;
+  stroke: var(--accent, #2563eb);
+  stroke-width: 5;
+  stroke-linecap: round;
+  transition: stroke-dashoffset .35s ease;
+}
+
+.jp-ring-txt {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--ink, #1f1c18);
+  font-variant-numeric: tabular-nums;
+}
+
+.jp-quiz-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.jp-quiz-heading {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink, #1f1c18);
+}
+
+.jp-quiz-sub {
+  font-size: 12px;
+  color: var(--muted, #666);
+}
+
+.jp-quiz-dots {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.jp-qdot {
+  width: 24px;
+  height: 7px;
+  border-radius: 999px;
+  background: var(--rule, #d4cfc7);
+  transition: background-color .2s ease;
+}
+
+.jp-qdot[data-st="cur"] {
+  background: var(--accent, #2563eb);
+  opacity: 0.55;
+}
+
+.jp-qdot[data-st="ok"] {
+  background: var(--accent, #2563eb);
+}
+
+.jp-qdot[data-st="no"] {
+  background: color-mix(in oklab, var(--ink, #1f1c18) 38%, var(--card, #fff));
+}
+
+.jp-combo-pill {
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid var(--accent, #2563eb);
+  color: var(--accent, #2563eb);
+  background: color-mix(in oklab, var(--accent, #2563eb) 10%, var(--card, #fff));
+}
+
+/* ── 인포그래픽 결합 도식 스테이지 ── */
+.jp-diagram {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 16px 12px;
+  border-radius: 14px;
+  border: 1px solid var(--rule, #d4cfc7);
+  background: color-mix(in oklab, var(--ink, #1f1c18) 4%, var(--card, #fff));
+}
+
+.jp-node {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-width: 92px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: var(--card, #fff);
+  border: 1.5px solid var(--rule, #d4cfc7);
+  text-align: center;
+}
+
+.jp-node-kanji {
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--ink, #1f1c18);
+}
+
+.jp-node-sub {
+  font-size: 12px;
+  color: var(--muted, #666);
+}
+
+.jp-node-on {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--accent, #2563eb);
+}
+
+.jp-op {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--muted, #666);
+  padding: 0 2px;
+}
+
+.jp-op-tag {
+  font-size: 10.5px;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: 999px;
+  border: 1px solid var(--accent, #2563eb);
+  color: var(--accent, #2563eb);
+  background: var(--card, #fff);
+  white-space: nowrap;
+}
+
+.jp-target-node {
+  min-width: 128px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 2px dashed var(--accent, #2563eb);
+  background: color-mix(in oklab, var(--accent, #2563eb) 9%, var(--card, #fff));
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+}
+
+.jp-target-node[data-solved="ok"] {
+  border-style: solid;
+  background: var(--accent, #2563eb);
+  color: #fff;
+}
+
+.jp-target-node[data-solved="ok"] .jp-target-main,
+.jp-target-node[data-solved="ok"] .jp-target-sub {
+  color: #fff;
+}
+
+.jp-target-main {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--accent, #2563eb);
+}
+
+.jp-target-sub {
+  font-size: 12px;
+  color: var(--muted, #666);
+}
+
+.jp-qprompt {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink, #1f1c18);
+  text-align: center;
+}
+
+/* ── 4지선다 버튼 ── */
+.jp-choices {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+@media (max-width: 480px) {
+  .jp-choices {
+    grid-template-columns: 1fr;
+  }
+}
+
+.jp-quiz-opt {
+  min-height: 48px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: 1.5px solid var(--rule, #d4cfc7);
+  background: var(--card, #fff);
+  color: var(--ink, #1f1c18);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: left;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: border-color .15s ease, background-color .15s ease, transform .12s ease;
+}
+
+.jp-quiz-opt:hover:not(:disabled) {
+  border-color: var(--accent, #2563eb);
+  transform: translateY(-1px);
+}
+
+.jp-quiz-opt:disabled {
+  cursor: default;
+}
+
+.jp-quiz-opt[data-res="correct"] {
+  border-color: var(--accent, #2563eb);
+  background: var(--accent, #2563eb);
+  color: #fff;
+  font-weight: 700;
+}
+
+.jp-quiz-opt[data-res="wrong"] {
+  border-style: dashed;
+  border-color: var(--ink2, #333);
+  background: color-mix(in oklab, var(--ink, #1f1c18) 8%, var(--card, #fff));
+  color: var(--muted, #666);
+  text-decoration: line-through;
+}
+
+.jp-opt-sub {
+  font-size: 12px;
+  opacity: 0.8;
+  font-weight: 500;
+}
+
+/* ── 해설 & 다음 버튼 ── */
+.jp-explain {
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid var(--rule, #d4cfc7);
+  background: color-mix(in oklab, var(--ink, #1f1c18) 4%, var(--card, #fff));
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.jp-explain-head {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink, #1f1c18);
+}
+
+.jp-explain-body {
+  font-size: 13px;
+  color: var(--ink2, #333);
+  line-height: 1.5;
+}
+
+.jp-quiz-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+/* ── 결과 인포그래픽 성적표 ── */
+.jp-res-grid {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 16px;
+  align-items: center;
+}
+
+@media (max-width: 480px) {
+  .jp-res-grid {
+    grid-template-columns: 1fr;
+    justify-items: center;
+  }
+}
+
+.jp-score-ring {
+  position: relative;
+  width: 96px;
+  height: 96px;
+}
+
+.jp-score-ring svg {
+  width: 96px;
+  height: 96px;
+  transform: rotate(-90deg);
+}
+
+.jp-score-center {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.15;
+}
+
+.jp-score-num {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--accent, #2563eb);
+  font-variant-numeric: tabular-nums;
+}
+
+.jp-score-den {
+  font-size: 11.5px;
+  color: var(--muted, #666);
+}
+
+.jp-bars {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.jp-bar-row {
+  display: grid;
+  grid-template-columns: 82px minmax(0, 1fr) 44px;
+  align-items: center;
+  gap: 8px;
+  font-size: 12.5px;
+}
+
+.jp-bar-track {
+  height: 10px;
+  border-radius: 999px;
+  background: var(--rule, #d4cfc7);
+  overflow: hidden;
+}
+
+.jp-bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: var(--accent, #2563eb);
+  transition: width .4s ease;
+}
+
+.jp-miss-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.jp-miss-chip {
+  font-size: 12.5px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 8px;
+  border: 1px dashed var(--accent, #2563eb);
+  background: color-mix(in oklab, var(--accent, #2563eb) 8%, var(--card, #fff));
+  color: var(--ink, #1f1c18);
+}
+
+/* ── 5. 숙달도 현황 인포그래픽 바 & 카드별 숙달 칩 ── */
+.jp-mastery-panel {
+  background: var(--card, #fff);
+  border: 1px solid var(--rule, #d4cfc7);
+  border-radius: 12px;
+  padding: 12px 14px;
+  margin-bottom: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.jp-mastery-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 13px;
+}
+
+.jp-mastery-title {
+  font-weight: 700;
+  color: var(--ink, #1f1c18);
+}
+
+.jp-mastery-counts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--muted, #666);
+  font-variant-numeric: tabular-nums;
+}
+
+.jp-m-bar {
+  display: flex;
+  width: 100%;
+  height: 10px;
+  border-radius: 999px;
+  overflow: hidden;
+  background: color-mix(in oklab, var(--ink, #1f1c18) 8%, var(--card, #fff));
+}
+
+.jp-m-seg {
+  height: 100%;
+  transition: width .35s ease;
+}
+
+.jp-m-seg[data-lv="mastered"] { background: var(--accent, #2563eb); }
+.jp-m-seg[data-lv="familiar"] { background: color-mix(in oklab, var(--accent, #2563eb) 68%, var(--card, #fff)); }
+.jp-m-seg[data-lv="learning"] { background: color-mix(in oklab, var(--accent, #2563eb) 38%, var(--card, #fff)); }
+.jp-m-seg[data-lv="weak"]     { background: color-mix(in oklab, var(--ink, #1f1c18) 55%, var(--card, #fff)); }
+.jp-m-seg[data-lv="new"]      { background: transparent; }
+
+.jp-card-stats {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 6px 9px;
+  border-radius: 8px;
+  border: 1px solid var(--rule, #d4cfc7);
+  background: color-mix(in oklab, var(--ink, #1f1c18) 3.5%, var(--card, #fff));
+  font-size: 12px;
+  color: var(--ink2, #333);
+  font-variant-numeric: tabular-nums;
+}
+
+.jp-stat-nums {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+}
+
+.jp-stat-ok {
+  color: var(--accent, #2563eb);
+  font-weight: 700;
+}
+
+.jp-stat-no {
+  color: var(--ink, #1f1c18);
+  font-weight: 700;
+}
+
+.jp-stat-mini-bar {
+  width: 100%;
+  height: 5px;
+  border-radius: 999px;
+  background: var(--rule, #d4cfc7);
+  overflow: hidden;
+}
+
+.jp-stat-mini-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: var(--accent, #2563eb);
+}
+
+.jp-ledger-box {
+  background: var(--card, #fff);
+  border: 1.5px solid var(--rule, #d4cfc7);
+  border-radius: 14px;
+  padding: 14px;
+  margin-bottom: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.jp-ledger-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.jp-ledger-tbl {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
+.jp-ledger-tbl th,
+.jp-ledger-tbl td {
+  padding: 7px 8px;
+  border-bottom: 1px solid var(--rule, #d4cfc7);
+  text-align: left;
+  white-space: nowrap;
+}
+
+.jp-ledger-tbl th {
+  font-size: 12px;
+  color: var(--muted, #666);
+  font-weight: 700;
+}
+
+/* ── 6. 상단 메인 탭 & 부수·어원 팩 바둑판 (.jp-main-*, .jp-pack-*, .jp-ety-*) ── */
+.jp-main-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.jp-main-tab {
+  min-height: 44px;
+  padding: 9px 16px;
+  border-radius: 12px;
+  border: 1.5px solid var(--rule, #d4cfc7);
+  background: var(--card, #fff);
+  color: var(--ink2, #333);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: border-color .15s ease, background-color .15s ease, color .15s ease;
+}
+
+.jp-main-tab[aria-selected="true"] {
+  background: var(--accent, #2563eb);
+  border-color: var(--accent, #2563eb);
+  color: #fff;
+}
+
+.jp-pack-intro {
+  background: var(--card, #fff);
+  border: 1px solid var(--rule, #d4cfc7);
+  border-radius: 12px;
+  padding: 12px 14px;
+  margin-bottom: 14px;
+  font-size: 13px;
+  color: var(--ink2, #333);
+}
+
+.jp-pack-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(156px, 1fr));
+  gap: 12px;
+}
+
+@media (max-width: 480px) {
+  .jp-pack-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+}
+
+.jp-pack-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 14px 12px;
+  border-radius: 14px;
+  border: 1.5px solid var(--rule, #d4cfc7);
+  background: var(--card, #fff);
+  color: var(--ink, #1f1c18);
+  font: inherit;
+  text-align: center;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: border-color .15s ease, transform .15s ease;
+}
+
+.jp-pack-tile:hover {
+  border-color: var(--accent, #2563eb);
+  transform: translateY(-2px);
+}
+
+.jp-pack-top {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 11.5px;
+  color: var(--muted, #666);
+}
+
+.jp-pack-cnt {
+  font-weight: 700;
+  color: var(--accent, #2563eb);
+  padding: 1px 7px;
+  border-radius: 999px;
+  background: color-mix(in oklab, var(--accent, #2563eb) 10%, var(--card, #fff));
+  border: 1px solid var(--accent, #2563eb);
+}
+
+.jp-pack-sym {
+  font-size: 38px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--ink, #1f1c18);
+}
+
+.jp-pack-name {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink, #1f1c18);
+}
+
+.jp-pack-preview {
+  font-size: 13px;
+  letter-spacing: 0.14em;
+  color: var(--muted, #666);
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* 팩 내부 상세 헤더 & 어원 카드 */
+.jp-pack-detail-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  background: var(--card, #fff);
+  border: 1.5px solid var(--accent, #2563eb);
+  border-radius: 14px;
+  padding: 12px 14px;
+  margin-bottom: 14px;
+}
+
+.jp-pack-detail-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.jp-pack-detail-sym {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: color-mix(in oklab, var(--accent, #2563eb) 10%, var(--card, #fff));
+  border: 1px solid var(--accent, #2563eb);
+  color: var(--accent, #2563eb);
+  font-size: 26px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.jp-ety-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 440px), 1fr));
+  gap: 16px;
+}
+
+.jp-ety-card {
+  background: var(--card, #fff);
+  border: 1.5px solid var(--rule, #d4cfc7);
+  border-radius: 16px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  overflow-wrap: anywhere;
+}
+
+.jp-ety-head {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.jp-ety-glyph {
+  flex-shrink: 0;
+  width: 72px;
+  height: 72px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: color-mix(in oklab, var(--ink, #1f1c18) 4.5%, var(--card, #fff));
+  border: 1.5px solid var(--rule, #d4cfc7);
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--ink, #1f1c18);
+}
+
+.jp-ety-reads {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.jp-ety-kr {
+  font-size: 16.5px;
+  color: var(--ink2, #333);
+}
+
+.jp-ety-jp {
+  font-size: 16.5px;
+  color: var(--ink, #1f1c18);
+}
+
+/* 부품 조립 인포그래픽 블록 (작은 알약 대체) */
+.jp-ety-parts {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid var(--rule, #d4cfc7);
+  background: color-mix(in oklab, var(--accent, #2563eb) 6%, var(--card, #fff));
+}
+
+.jp-ety-part-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  min-width: 68px;
+  padding: 7px 10px;
+  border-radius: 10px;
+  background: var(--card, #fff);
+  border: 1.5px solid var(--rule, #d4cfc7);
+  text-align: center;
+}
+
+.jp-ety-part-char {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--ink, #1f1c18);
+}
+
+.jp-ety-part-desc {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--muted, #666);
+  line-height: 1.25;
+}
+
+.jp-ety-plus {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--accent, #2563eb);
+  padding: 0 2px;
+}
+
+.jp-ety-story {
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: color-mix(in oklab, var(--ink, #1f1c18) 4%, var(--card, #fff));
+  border: 1px solid var(--rule, #d4cfc7);
+  font-size: 15.5px;
+  color: var(--ink, #1f1c18);
+  line-height: 1.78;
+}
+
+/* 스토리 본문 속 한자·부수 문자만 크게 강조 */
+.jp-inline-hanja {
+  display: inline-block;
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.1;
+  padding: 1px 5px;
+  margin: 0 2px;
+  border-radius: 6px;
+  background: var(--card, #fff);
+  border: 1px solid var(--rule, #d4cfc7);
+  color: var(--accent, #2563eb);
+  vertical-align: -2px;
+}
+
+.jp-ety-used {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: auto;
+}
+
+.jp-ety-word-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font: inherit;
+  font-size: 12.5px;
+  font-weight: 700;
+  padding: 4px 9px;
+  border-radius: 7px;
+  background: var(--card, #fff);
+  border: 1px solid var(--accent, #2563eb);
+  color: var(--accent, #2563eb);
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: background-color .15s ease, color .15s ease;
+}
+
+.jp-ety-word-chip:hover {
+  background: var(--accent, #2563eb);
+  color: #fff;
+}
+
+.jp-ety-mate-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 8px;
+  border-radius: 7px;
+  background: color-mix(in oklab, var(--ink, #1f1c18) 5%, var(--card, #fff));
+  border: 1px solid var(--rule, #d4cfc7);
+  color: var(--ink, #1f1c18);
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.jp-ety-mate-chip:hover {
+  border-color: var(--accent, #2563eb);
+  color: var(--accent, #2563eb);
+}
+
+.jp-kanji-glyph[data-jump-kanji] {
+  cursor: pointer;
+  transition: border-color .15s ease, color .15s ease, transform .12s ease;
+}
+
+.jp-kanji-glyph[data-jump-kanji]:hover {
+  border-color: var(--accent, #2563eb);
+  color: var(--accent, #2563eb);
+  transform: scale(1.05);
+}
+
+@keyframes jpFlash {
+  0%   { box-shadow: 0 0 0 0 color-mix(in oklab, var(--accent, #2563eb) 55%, transparent); border-color: var(--accent, #2563eb); }
+  50%  { box-shadow: 0 0 0 6px color-mix(in oklab, var(--accent, #2563eb) 28%, transparent); border-color: var(--accent, #2563eb); }
+  100% { box-shadow: 0 0 0 0 transparent; }
+}
+
+.jp-flash {
+  animation: jpFlash 1.2s ease 2;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .jp-flash {
+    animation: none;
+    outline: 2px solid var(--accent, #2563eb);
+  }
+}
+
+/* ── 7. 부수·어원 한방 빈칸 문제카드 (.jp-eq-*) ── */
+.jp-pack-intro-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.jp-eq-stage {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  justify-content: center;
+  gap: 12px;
+  padding: 20px 14px;
+  border-radius: 14px;
+  border: 1px solid var(--rule, #d4cfc7);
+  background: color-mix(in oklab, var(--ink, #1f1c18) 4%, var(--card, #fff));
+}
+
+.jp-eq-node {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-width: 148px;
+  padding: 14px 14px;
+  border-radius: 14px;
+  background: var(--card, #fff);
+  border: 1.5px solid var(--rule, #d4cfc7);
+  text-align: center;
+}
+
+.jp-eq-node-result {
+  min-width: 196px;
+  border-color: var(--accent, #2563eb);
+}
+
+.jp-eq-kanji {
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--ink, #1f1c18);
+}
+
+.jp-eq-op {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--accent, #2563eb);
+  padding: 0 2px;
+}
+
+.jp-eq-slots {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.jp-eq-slot {
+  width: 100%;
+  min-height: 36px;
+  padding: 6px 10px;
+  border-radius: 9px;
+  border: 1.5px dashed var(--rule, #d4cfc7);
+  background: color-mix(in oklab, var(--ink, #1f1c18) 3.5%, var(--card, #fff));
+  color: var(--muted, #666);
+  font: inherit;
+  font-size: 13.5px;
+  font-weight: 700;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: border-color .15s ease, background-color .15s ease, color .15s ease;
+}
+
+.jp-eq-slot[data-active="true"] {
+  border-style: solid;
+  border-color: var(--accent, #2563eb);
+  background: color-mix(in oklab, var(--accent, #2563eb) 14%, var(--card, #fff));
+  color: var(--accent, #2563eb);
+}
+
+.jp-eq-slot[data-res="ok"] {
+  border-style: solid;
+  border-color: var(--accent, #2563eb);
+  background: var(--accent, #2563eb);
+  color: #fff;
+}
+
+.jp-eq-slot[data-res="no"] {
+  border-style: dashed;
+  border-color: var(--ink, #1f1c18);
+  background: color-mix(in oklab, var(--ink, #1f1c18) 10%, var(--card, #fff));
+  color: var(--ink, #1f1c18);
+}
+
+@keyframes jpPop {
+  0%   { transform: scale(0.94); opacity: 0.6; }
+  60%  { transform: scale(1.03); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.jp-eq-slot[data-fresh="true"] {
+  animation: jpPop .26s ease;
+}
+
+.jp-eq-feedback {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 9px 14px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 700;
+  animation: jpPop .24s ease;
+}
+
+.jp-eq-feedback[data-ok="true"] {
+  background: color-mix(in oklab, var(--accent, #2563eb) 14%, var(--card, #fff));
+  border: 1.5px solid var(--accent, #2563eb);
+  color: var(--accent, #2563eb);
+}
+
+.jp-eq-feedback[data-ok="false"] {
+  background: color-mix(in oklab, var(--ink, #1f1c18) 9%, var(--card, #fff));
+  border: 1.5px dashed var(--ink, #1f1c18);
+  color: var(--ink, #1f1c18);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .jp-eq-slot[data-fresh="true"],
+  .jp-eq-feedback {
+    animation: none;
+  }
+}
+
+/* ── 8. 단어 ↔ 부수·어원 교차 연관성 추천 시스템 (.jp-xref-*) ── */
+.jp-xref-box {
+  background: color-mix(in oklab, var(--accent, #2563eb) 7%, var(--card, #fff));
+  border: 1.5px dashed var(--accent, #2563eb);
+  border-radius: 14px;
+  padding: 12px 14px;
+  margin-bottom: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.jp-xref-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.jp-xref-title {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--ink, #1f1c18);
+}
+
+.jp-xref-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.jp-xref-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 32px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--accent, #2563eb);
+  background: var(--card, #fff);
+  color: var(--ink, #1f1c18);
+  font: inherit;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.jp-xref-chip:hover {
+  background: var(--accent, #2563eb);
+  color: #fff;
+}
+
+.jp-pack-tile[data-xref="true"] {
+  border-color: var(--accent, #2563eb);
+  border-style: dashed;
+}
+
+.jp-xref-badge {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: var(--accent, #2563eb);
+  color: #fff;
+}
+
+.jp-card-xref {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 9px;
+  border-radius: 8px;
+  border: 1px dashed var(--accent, #2563eb);
+  background: color-mix(in oklab, var(--accent, #2563eb) 7%, var(--card, #fff));
+  font-size: 12px;
+  color: var(--ink2, #333);
+}
+
+.jp-card-xref-link {
+  padding: 2px 7px;
+  border-radius: 6px;
+  border: 1px solid var(--accent, #2563eb);
+  background: var(--card, #fff);
+  color: var(--accent, #2563eb);
+  font: inherit;
+  font-size: 11.5px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.jp-lvl-chip {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 999px;
+  border: 1px solid var(--rule, #d4cfc7);
+  background: color-mix(in oklab, var(--ink, #1f1c18) 5%, var(--card, #fff));
+  color: var(--ink2, #333);
+}
+
+.jp-lvl-chip[data-lv="mastered"] {
+  background: var(--accent, #2563eb);
+  border-color: var(--accent, #2563eb);
+  color: #fff;
+}
+
+.jp-lvl-chip[data-lv="familiar"] {
+  border-color: var(--accent, #2563eb);
+  color: var(--accent, #2563eb);
+  background: color-mix(in oklab, var(--accent, #2563eb) 10%, var(--card, #fff));
+}
+
+.jp-lvl-chip[data-lv="weak"] {
+  border-style: dashed;
+  border-color: var(--ink, #1f1c18);
+  color: var(--ink, #1f1c18);
+}
+
+.jp-explain-kanji {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.jp-ek-pill {
+  font-size: 12px;
+  padding: 3px 8px;
+  border-radius: 6px;
+  background: var(--card, #fff);
+  border: 1px solid var(--rule, #d4cfc7);
+  color: var(--ink2, #333);
+}
+
+

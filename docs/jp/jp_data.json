@@ -1,0 +1,774 @@
+{
+  "schema_version": "1.0",
+  "source_note": "사용자 손필기 일본어 상용한자 노트 2장 (4대 분류 체계)",
+  "types": [
+    { "id": "jukugo", "label": "2글자 숙어", "short": "숙어" },
+    { "id": "noun", "label": "명사·관용구", "short": "명사" },
+    { "id": "adj", "label": "형용사 파생", "short": "형용사" },
+    { "id": "verb", "label": "동사 연결", "short": "동사" }
+  ],
+  "cards": [
+    {
+      "id": "jp-01",
+      "type": "jukugo",
+      "head": "実践",
+      "meaning": "실천",
+      "reading_ko": "짓센",
+      "reading_kana": "じっせん",
+      "rule_tag": "촉음화 (지츠+센 → 짓센)",
+      "kanji": [
+        { "char": "実", "kr_hun": "열매", "kr_eum": "실", "jp_kun": "미·미노루", "jp_on": "지츠" },
+        { "char": "践", "kr_hun": "밟을", "kr_eum": "천", "jp_kun": "", "jp_on": "센" }
+      ],
+      "margin_note": "실(지츠) + 천(센)이 만나 앞 받침 つ가 촉음(っ)으로 바뀜"
+    },
+    {
+      "id": "jp-02",
+      "type": "jukugo",
+      "head": "拡充",
+      "meaning": "확충",
+      "reading_ko": "카쿠쥬우",
+      "reading_kana": "かくじゅう",
+      "rule_tag": "",
+      "kanji": [
+        { "char": "拡", "kr_hun": "넓힐", "kr_eum": "확", "jp_kun": "히로가루·히로게루", "jp_on": "카쿠" },
+        { "char": "充", "kr_hun": "채울", "kr_eum": "충", "jp_kun": "아테루·미타스", "jp_on": "쥬우" }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-03",
+      "type": "jukugo",
+      "head": "貴重",
+      "meaning": "귀중",
+      "reading_ko": "키쵸-",
+      "reading_kana": "きちょう",
+      "rule_tag": "장음 (쵸-)",
+      "kanji": [
+        { "char": "貴", "kr_hun": "귀할", "kr_eum": "귀", "jp_kun": "토우토이·타토이", "jp_on": "키" },
+        { "char": "重", "kr_hun": "무거울", "kr_eum": "중", "jp_kun": "오모이·카사네루", "jp_on": "쵸-" }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-04",
+      "type": "jukugo",
+      "head": "削除",
+      "meaning": "삭제",
+      "reading_ko": "사쿠죠",
+      "reading_kana": "さくじょ",
+      "rule_tag": "",
+      "kanji": [
+        { "char": "削", "kr_hun": "깎을", "kr_eum": "삭", "jp_kun": "케즈루", "jp_on": "사쿠" },
+        { "char": "除", "kr_hun": "덜", "kr_eum": "제", "jp_kun": "노조쿠", "jp_on": "지·죠" }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-05",
+      "type": "jukugo",
+      "head": "運賃",
+      "meaning": "운임",
+      "reading_ko": "운친",
+      "reading_kana": "うんちん",
+      "rule_tag": "",
+      "kanji": [
+        { "char": "運", "kr_hun": "옮길", "kr_eum": "운", "jp_kun": "하코부", "jp_on": "운" },
+        { "char": "賃", "kr_hun": "품삯", "kr_eum": "임", "jp_kun": "", "jp_on": "친" }
+      ],
+      "margin_note": "표준 음독 검수 반영: 賃 = ちん(친)"
+    },
+    {
+      "id": "jp-06",
+      "type": "jukugo",
+      "head": "偶然",
+      "meaning": "우연",
+      "reading_ko": "구우젠",
+      "reading_kana": "ぐうぜん",
+      "rule_tag": "",
+      "kanji": [
+        { "char": "偶", "kr_hun": "짝·우연할", "kr_eum": "우", "jp_kun": "타마", "jp_on": "구우" },
+        { "char": "然", "kr_hun": "그럴", "kr_eum": "연", "jp_kun": "", "jp_on": "젠" }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-07",
+      "type": "jukugo",
+      "head": "介護",
+      "meaning": "개호 · 간병",
+      "reading_ko": "카이고",
+      "reading_kana": "かいご",
+      "rule_tag": "",
+      "kanji": [
+        { "char": "介", "kr_hun": "낄", "kr_eum": "개", "jp_kun": "", "jp_on": "카이" },
+        { "char": "護", "kr_hun": "도울", "kr_eum": "호", "jp_kun": "", "jp_on": "고" }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-08",
+      "type": "jukugo",
+      "head": "握手",
+      "meaning": "악수",
+      "reading_ko": "아쿠슈",
+      "reading_kana": "あくしゅ",
+      "rule_tag": "단음 주의",
+      "kanji": [
+        { "char": "握", "kr_hun": "쥘", "kr_eum": "악", "jp_kun": "니기루", "jp_on": "아쿠" },
+        { "char": "手", "kr_hun": "손", "kr_eum": "수", "jp_kun": "테", "jp_on": "슈" }
+      ],
+      "margin_note": "표준 발음 검수 반영: 아쿠슈우(X) → 아쿠슈(あくしゅ, 단음)"
+    },
+    {
+      "id": "jp-09",
+      "type": "jukugo",
+      "head": "衣装",
+      "meaning": "의상",
+      "reading_ko": "이쇼우",
+      "reading_kana": "いしょう",
+      "rule_tag": "",
+      "kanji": [
+        { "char": "衣", "kr_hun": "옷", "kr_eum": "의", "jp_kun": "코로모", "jp_on": "이" },
+        { "char": "装", "kr_hun": "꾸밀", "kr_eum": "장", "jp_kun": "요소우", "jp_on": "소우·쇼우" }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-10",
+      "type": "jukugo",
+      "head": "賛否",
+      "meaning": "찬반",
+      "reading_ko": "산피",
+      "reading_kana": "さんぴ",
+      "rule_tag": "ん + 하행 → 반탁음화",
+      "kanji": [
+        { "char": "賛", "kr_hun": "도울", "kr_eum": "찬", "jp_kun": "", "jp_on": "산" },
+        { "char": "否", "kr_hun": "아닐·막힐", "kr_eum": "부", "jp_kun": "이나", "jp_on": "히" }
+      ],
+      "margin_note": "한국어 '찬반'을 일본어에서는 賛否(찬부)로 표기. 산 + 히 → 산피"
+    },
+    {
+      "id": "jp-11",
+      "type": "jukugo",
+      "head": "情景",
+      "meaning": "정경",
+      "reading_ko": "죠우케이",
+      "reading_kana": "じょうけい",
+      "rule_tag": "",
+      "kanji": [
+        { "char": "情", "kr_hun": "뜻", "kr_eum": "정", "jp_kun": "나사케", "jp_on": "죠우·세이" },
+        { "char": "景", "kr_hun": "볕", "kr_eum": "경", "jp_kun": "", "jp_on": "케이" }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-12",
+      "type": "jukugo",
+      "head": "背骨",
+      "meaning": "척추 · 등뼈",
+      "reading_ko": "세보네",
+      "reading_kana": "せぼね",
+      "rule_tag": "[명+명] 훈독 연탁",
+      "kanji": [
+        { "char": "背", "kr_hun": "등", "kr_eum": "배", "jp_kun": "세·세이", "jp_on": "하이" },
+        { "char": "骨", "kr_hun": "뼈", "kr_eum": "골", "jp_kun": "호네", "jp_on": "코츠" }
+      ],
+      "margin_note": "명사 훈독 결합: 세(背) + 호네(骨) → 연탁으로 세보네"
+    },
+    {
+      "id": "jp-13",
+      "type": "jukugo",
+      "head": "善良",
+      "meaning": "선량",
+      "reading_ko": "젠료우",
+      "reading_kana": "ぜんりょう",
+      "rule_tag": "",
+      "kanji": [
+        { "char": "善", "kr_hun": "착할", "kr_eum": "선", "jp_kun": "요이", "jp_on": "젠" },
+        { "char": "良", "kr_hun": "어질", "kr_eum": "량", "jp_kun": "요이", "jp_on": "료우" }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-14",
+      "type": "jukugo",
+      "head": "途端",
+      "meaning": "찰나 · ~하자마자",
+      "reading_ko": "토탄",
+      "reading_kana": "とたん",
+      "rule_tag": "",
+      "kanji": [
+        { "char": "途", "kr_hun": "길", "kr_eum": "도", "jp_kun": "", "jp_on": "토" },
+        { "char": "端", "kr_hun": "끝", "kr_eum": "단", "jp_kun": "하시·하타", "jp_on": "탄" }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-15",
+      "type": "noun",
+      "head": "腕",
+      "meaning": "팔뚝 · 솜씨",
+      "reading_ko": "우데",
+      "reading_kana": "うで",
+      "rule_tag": "신체 명사 + 관용구",
+      "kanji": [
+        { "char": "腕", "kr_hun": "팔뚝", "kr_eum": "완", "jp_kun": "우데", "jp_on": "완" }
+      ],
+      "derived": [
+        { "expr": "うでがあがる", "ko": "우데가 아가루", "meaning": "솜씨가 늘다" }
+      ],
+      "margin_note": "신체 부위 '팔'에서 '실력·솜씨'로 뜻 확장"
+    },
+    {
+      "id": "jp-16",
+      "type": "noun",
+      "head": "肩",
+      "meaning": "어깨",
+      "reading_ko": "카타",
+      "reading_kana": "かた",
+      "rule_tag": "신체 명사",
+      "kanji": [
+        { "char": "肩", "kr_hun": "어깨", "kr_eum": "견", "jp_kun": "카타", "jp_on": "켄" }
+      ],
+      "derived": [],
+      "margin_note": "견관절 메모 연결"
+    },
+    {
+      "id": "jp-17a",
+      "type": "noun",
+      "head": "膝",
+      "meaning": "무릎",
+      "reading_ko": "히자",
+      "reading_kana": "ひざ",
+      "rule_tag": "신체 명사",
+      "kanji": [
+        { "char": "膝", "kr_hun": "무릎", "kr_eum": "슬", "jp_kun": "히자", "jp_on": "시츠" }
+      ],
+      "derived": [],
+      "margin_note": "헷갈리기 쉬운 짝꿍: 肘(팔꿈치 · 히지)"
+    },
+    {
+      "id": "jp-17b",
+      "type": "noun",
+      "head": "肘",
+      "meaning": "팔꿈치",
+      "reading_ko": "히지",
+      "reading_kana": "ひじ",
+      "rule_tag": "신체 명사",
+      "kanji": [
+        { "char": "肘", "kr_hun": "팔꿈치", "kr_eum": "주", "jp_kun": "히지", "jp_on": "츄우" }
+      ],
+      "derived": [],
+      "margin_note": "헷갈리기 쉬운 짝꿍: 膝(무릎 · 히자)"
+    },
+    {
+      "id": "jp-18",
+      "type": "adj",
+      "head": "荒",
+      "meaning": "거칠다 · 거칠어지다",
+      "reading_ko": "아라이 · 아레루",
+      "reading_kana": "あらい · あれる",
+      "rule_tag": "형용사·동사 파생",
+      "kanji": [
+        { "char": "荒", "kr_hun": "거칠", "kr_eum": "황", "jp_kun": "아라이", "jp_on": "코우" }
+      ],
+      "derived": [
+        { "stem": "あ", "okuri": "らい", "ko": "아라이", "meaning": "거칠다" },
+        { "stem": "あ", "okuri": "れる", "ko": "아레루", "meaning": "거칠어지다" }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-19",
+      "type": "adj",
+      "head": "賢",
+      "meaning": "현명하다",
+      "reading_ko": "카시코이",
+      "reading_kana": "かしこい",
+      "rule_tag": "い형용사",
+      "kanji": [
+        { "char": "賢", "kr_hun": "어질", "kr_eum": "현", "jp_kun": "카시코이", "jp_on": "켄" }
+      ],
+      "derived": [
+        { "stem": "か", "okuri": "しこい", "ko": "카시코이", "meaning": "현명하다" }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-20",
+      "type": "adj",
+      "head": "厚",
+      "meaning": "두껍다 · 뻔뻔스럽다",
+      "reading_ko": "아츠이 · 아츠카마시이",
+      "reading_kana": "あつい · あつかましい",
+      "rule_tag": "い형용사 2종",
+      "kanji": [
+        { "char": "厚", "kr_hun": "두터울", "kr_eum": "후", "jp_kun": "아츠이", "jp_on": "코우" }
+      ],
+      "derived": [
+        { "stem": "あつ", "okuri": "い", "ko": "아츠이", "meaning": "두껍다" },
+        { "stem": "あつ", "okuri": "かましい", "ko": "아츠카마시이", "meaning": "뻔뻔스럽다 (얼굴이 두껍다)" }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-21",
+      "type": "adj",
+      "head": "乏",
+      "meaning": "부족하다",
+      "reading_ko": "토보시이",
+      "reading_kana": "とぼしい",
+      "rule_tag": "~しい 형용사",
+      "kanji": [
+        { "char": "乏", "kr_hun": "모자랄", "kr_eum": "핍", "jp_kun": "토보시이", "jp_on": "보우" }
+      ],
+      "derived": [
+        { "stem": "とぼ", "okuri": "しい", "ko": "토보시이", "meaning": "부족하다" }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-22",
+      "type": "adj",
+      "head": "勇",
+      "meaning": "씩씩하다",
+      "reading_ko": "이사마시이",
+      "reading_kana": "いさましい",
+      "rule_tag": "~しい 형용사",
+      "kanji": [
+        { "char": "勇", "kr_hun": "날랠", "kr_eum": "용", "jp_kun": "이사마시이", "jp_on": "유우" }
+      ],
+      "derived": [
+        { "stem": "いさ", "okuri": "ましい", "ko": "이사마시이", "meaning": "씩씩하다" }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-23",
+      "type": "adj",
+      "head": "鮮",
+      "meaning": "선명하다 · 산뜻하다",
+      "reading_ko": "아자야카",
+      "reading_kana": "あざやか",
+      "rule_tag": "~やか な형용사",
+      "kanji": [
+        { "char": "鮮", "kr_hun": "고울", "kr_eum": "선", "jp_kun": "아자야카", "jp_on": "센" }
+      ],
+      "derived": [
+        { "stem": "あざ", "okuri": "やか", "ko": "아자야카", "meaning": "선명하다, 산뜻하다" }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-24",
+      "type": "adj",
+      "head": "穏",
+      "meaning": "온화하다",
+      "reading_ko": "오다야카",
+      "reading_kana": "おだやか",
+      "rule_tag": "~やか な형용사",
+      "kanji": [
+        { "char": "穏", "kr_hun": "편안할", "kr_eum": "온", "jp_kun": "오다야카", "jp_on": "온" }
+      ],
+      "derived": [
+        { "stem": "おだ", "okuri": "やか", "ko": "오다야카", "meaning": "온화하다" }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-25",
+      "type": "verb",
+      "head": "定める",
+      "meaning": "정하다",
+      "reading_ko": "사다메루",
+      "reading_kana": "さだめる",
+      "rule_tag": "훈독 동사 → 음독 확장",
+      "kanji": [
+        { "char": "定", "kr_hun": "정할", "kr_eum": "정", "jp_kun": "사다메루", "jp_on": "죠우·테이" }
+      ],
+      "derived": [
+        { "stem": "さだ", "okuri": "める", "ko": "사다메루", "meaning": "정하다" }
+      ],
+      "margin_note": "숙어 확장: 決定(결정) = 決(케츠) + 定(테이) → 켓테이 (촉음화)"
+    },
+    {
+      "id": "jp-26",
+      "type": "verb",
+      "head": "焦",
+      "meaning": "초조해하다 · 타다",
+      "reading_ko": "아세루",
+      "reading_kana": "あせる",
+      "rule_tag": "훈독 동사",
+      "kanji": [
+        { "char": "焦", "kr_hun": "탈", "kr_eum": "초", "jp_kun": "아세루", "jp_on": "쇼우" }
+      ],
+      "derived": [
+        { "stem": "あせ", "okuri": "る", "ko": "아세루", "meaning": "초조해하다 (속이 타다)" }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-27",
+      "type": "verb",
+      "head": "収",
+      "meaning": "진정되다 · 거두다",
+      "reading_ko": "오사마루",
+      "reading_kana": "おさまる",
+      "rule_tag": "~まる 자동사",
+      "kanji": [
+        { "char": "収", "kr_hun": "거둘", "kr_eum": "수", "jp_kun": "오사마루", "jp_on": "슈우" }
+      ],
+      "derived": [
+        { "stem": "おさ", "okuri": "まる", "ko": "오사마루", "meaning": "진정되다, 가라앉다" }
+      ],
+      "margin_note": "💭 내 질문: 뜻을 거두다? 왜 진정되는 게 '거둔다'일까? (흩어진 기운·소동이 제자리로 거둬들여지는 감각)"
+    },
+    {
+      "id": "jp-28",
+      "type": "verb",
+      "head": "絡",
+      "meaning": "얽히다",
+      "reading_ko": "카라마루",
+      "reading_kana": "からまる",
+      "rule_tag": "~まる 자동사",
+      "kanji": [
+        { "char": "絡", "kr_hun": "얽을", "kr_eum": "락", "jp_kun": "카라마루", "jp_on": "라쿠" }
+      ],
+      "derived": [
+        { "stem": "から", "okuri": "まる", "ko": "카라마루", "meaning": "얽히다" }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-29",
+      "type": "verb",
+      "head": "静",
+      "meaning": "조용해지다 · 가라앉다",
+      "reading_ko": "시즈마루",
+      "reading_kana": "しずまる",
+      "rule_tag": "~まる 자동사",
+      "kanji": [
+        { "char": "静", "kr_hun": "고요할", "kr_eum": "정", "jp_kun": "시즈마루", "jp_on": "세이·죠우" }
+      ],
+      "derived": [
+        { "stem": "しず", "okuri": "まる", "ko": "시즈마루", "meaning": "조용해지다, 가라앉다" }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-30",
+      "type": "verb",
+      "head": "挟",
+      "meaning": "끼이다",
+      "reading_ko": "하사마루",
+      "reading_kana": "はさまる",
+      "rule_tag": "~まる 자동사",
+      "kanji": [
+        { "char": "挟", "kr_hun": "끼이다", "kr_eum": "협", "jp_kun": "하사마루", "jp_on": "쿄우" }
+      ],
+      "derived": [
+        { "stem": "はさ", "okuri": "まる", "ko": "하사마루", "meaning": "끼이다" }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-31",
+      "type": "verb",
+      "head": "務",
+      "meaning": "역할을 맡다 · 힘쓰다",
+      "reading_ko": "츠토메루",
+      "reading_kana": "つとめる",
+      "rule_tag": "동훈이자 3종",
+      "kanji": [
+        { "char": "務", "kr_hun": "역할·힘쓸", "kr_eum": "무", "jp_kun": "츠토메루", "jp_on": "무" }
+      ],
+      "derived": [
+        { "stem": "つと", "okuri": "める", "ko": "츠토메루", "meaning": "역할을 맡다" }
+      ],
+      "margin_note": "+ 勤める(근무하다) · 努める(노력하다) — 발음은 모두 '츠토메루'로 동일"
+    },
+    {
+      "id": "jp-32",
+      "type": "verb",
+      "head": "崩",
+      "meaning": "무너지다",
+      "reading_ko": "쿠즈레루",
+      "reading_kana": "くずれる",
+      "rule_tag": "~れる 자동사",
+      "kanji": [
+        { "char": "崩", "kr_hun": "무너질", "kr_eum": "붕", "jp_kun": "쿠즈레루", "jp_on": "호우" }
+      ],
+      "derived": [
+        { "stem": "くず", "okuri": "れる", "ko": "쿠즈레루", "meaning": "무너지다" }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-33",
+      "type": "jukugo",
+      "head": "運搬",
+      "meaning": "운반",
+      "reading_ko": "운판",
+      "reading_kana": "うんぱん",
+      "rule_tag": "ん + 하행 → 반탁음화",
+      "kanji": [
+        { "char": "運", "kr_hun": "옮길", "kr_eum": "운", "jp_kun": "하코부", "jp_on": "운" },
+        { "char": "搬", "kr_hun": "옮길", "kr_eum": "반", "jp_kun": "", "jp_on": "한" }
+      ],
+      "margin_note": "ん + 하행(한) → 반탁음화로 운판(うんぱん)"
+    },
+    {
+      "id": "jp-34",
+      "type": "jukugo",
+      "head": "解散",
+      "meaning": "해산",
+      "reading_ko": "카이산",
+      "reading_kana": "かいさん",
+      "rule_tag": "",
+      "kanji": [
+        { "char": "解", "kr_hun": "풀", "kr_eum": "해", "jp_kun": "토쿠", "jp_on": "카이·게" },
+        { "char": "散", "kr_hun": "흩을", "kr_eum": "산", "jp_kun": "치루", "jp_on": "산" }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-35",
+      "type": "jukugo",
+      "head": "快癒",
+      "meaning": "쾌유",
+      "reading_ko": "카이유",
+      "reading_kana": "かいゆ",
+      "rule_tag": "",
+      "kanji": [
+        { "char": "快", "kr_hun": "쾌할", "kr_eum": "쾌", "jp_kun": "코코로요이", "jp_on": "카이" },
+        { "char": "癒", "kr_hun": "나을", "kr_eum": "유", "jp_kun": "이에루", "jp_on": "유" }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-36",
+      "type": "jukugo",
+      "head": "活躍",
+      "meaning": "활약",
+      "reading_ko": "카츠야쿠",
+      "reading_kana": "かつやく",
+      "rule_tag": "",
+      "kanji": [
+        { "char": "活", "kr_hun": "살", "kr_eum": "활", "jp_kun": "", "jp_on": "카츠" },
+        { "char": "躍", "kr_hun": "뛸", "kr_eum": "약", "jp_kun": "오도루", "jp_on": "야쿠" }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-37",
+      "type": "jukugo",
+      "head": "休養",
+      "meaning": "휴양",
+      "reading_ko": "큐우요우",
+      "reading_kana": "きゅうよう",
+      "rule_tag": "",
+      "kanji": [
+        { "char": "休", "kr_hun": "쉴", "kr_eum": "휴", "jp_kun": "야스무", "jp_on": "큐우" },
+        { "char": "養", "kr_hun": "기를", "kr_eum": "양", "jp_kun": "야시나우", "jp_on": "요우" }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-38",
+      "type": "jukugo",
+      "head": "恐縮",
+      "meaning": "송구함",
+      "reading_ko": "쿄우슈쿠",
+      "reading_kana": "きょうしゅく",
+      "rule_tag": "",
+      "kanji": [
+        { "char": "恐", "kr_hun": "두려울", "kr_eum": "공", "jp_kun": "오소레루", "jp_on": "쿄우" },
+        { "char": "縮", "kr_hun": "줄일", "kr_eum": "축", "jp_kun": "치지무", "jp_on": "슈쿠" }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-39",
+      "type": "jukugo",
+      "head": "抗議",
+      "meaning": "항의",
+      "reading_ko": "코우기",
+      "reading_kana": "こうぎ",
+      "rule_tag": "",
+      "kanji": [
+        { "char": "抗", "kr_hun": "겨룰·막을", "kr_eum": "항", "jp_kun": "", "jp_on": "코우" },
+        { "char": "議", "kr_hun": "의논할", "kr_eum": "의", "jp_kun": "", "jp_on": "기" }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-40",
+      "type": "jukugo",
+      "head": "交渉",
+      "meaning": "교섭",
+      "reading_ko": "코우쇼우",
+      "reading_kana": "こうしょう",
+      "rule_tag": "",
+      "kanji": [
+        { "char": "交", "kr_hun": "사귈", "kr_eum": "교", "jp_kun": "마지와루", "jp_on": "코우" },
+        { "char": "渉", "kr_hun": "건널", "kr_eum": "섭", "jp_kun": "와타루", "jp_on": "쇼우" }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-41",
+      "type": "jukugo",
+      "head": "洪水",
+      "meaning": "홍수",
+      "reading_ko": "코우즈이",
+      "reading_kana": "こうずい",
+      "rule_tag": "연탁 (스이 → 즈이)",
+      "kanji": [
+        { "char": "洪", "kr_hun": "큰물", "kr_eum": "홍", "jp_kun": "", "jp_on": "코우" },
+        { "char": "水", "kr_hun": "물", "kr_eum": "수", "jp_kun": "미즈", "jp_on": "스이" }
+      ],
+      "margin_note": "연탁 현상: 스이(すい) → 즈이(ずい)"
+    },
+    {
+      "id": "jp-42",
+      "type": "jukugo",
+      "head": "構想",
+      "meaning": "구상",
+      "reading_ko": "코우소우",
+      "reading_kana": "こうそう",
+      "rule_tag": "",
+      "kanji": [
+        { "char": "構", "kr_hun": "얽을", "kr_eum": "구", "jp_kun": "카마에루", "jp_on": "코우" },
+        { "char": "想", "kr_hun": "생각", "kr_eum": "상", "jp_kun": "", "jp_on": "소우" }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-43",
+      "type": "jukugo",
+      "head": "項目",
+      "meaning": "항목",
+      "reading_ko": "코우모쿠",
+      "reading_kana": "こうもく",
+      "rule_tag": "",
+      "kanji": [
+        { "char": "項", "kr_hun": "목", "kr_eum": "항", "jp_kun": "", "jp_on": "코우" },
+        { "char": "目", "kr_hun": "눈", "kr_eum": "목", "jp_kun": "메", "jp_on": "모쿠" }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-44",
+      "type": "jukugo",
+      "head": "示唆",
+      "meaning": "시사",
+      "reading_ko": "시사",
+      "reading_kana": "しさ",
+      "rule_tag": "",
+      "kanji": [
+        { "char": "示", "kr_hun": "보일", "kr_eum": "시", "jp_kun": "시메스", "jp_on": "시·지" },
+        { "char": "唆", "kr_hun": "부추길", "kr_eum": "사", "jp_kun": "소소노카스", "jp_on": "사" }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-45",
+      "type": "jukugo",
+      "head": "執筆",
+      "meaning": "집필",
+      "reading_ko": "싯피츠",
+      "reading_kana": "しっぴつ",
+      "rule_tag": "촉음화 + 반탁음화",
+      "kanji": [
+        { "char": "執", "kr_hun": "잡을", "kr_eum": "집", "jp_kun": "토루", "jp_on": "시츠" },
+        { "char": "筆", "kr_hun": "붓", "kr_eum": "필", "jp_kun": "후데", "jp_on": "히츠" }
+      ],
+      "margin_note": "시츠 + 히츠 → 촉음화 + 반탁음화로 싯피츠(しっぴつ)"
+    },
+    {
+      "id": "jp-46",
+      "type": "jukugo",
+      "head": "執着",
+      "meaning": "집착",
+      "reading_ko": "슈우챠쿠",
+      "reading_kana": "しゅうちゃく",
+      "rule_tag": "장음 슈우 주의",
+      "kanji": [
+        { "char": "執", "kr_hun": "잡을", "kr_eum": "집", "jp_kun": "토루", "jp_on": "슈우·시츠" },
+        { "char": "着", "kr_hun": "붙을", "kr_eum": "착", "jp_kun": "츠쿠", "jp_on": "챠쿠" }
+      ],
+      "margin_note": "※ '츄우'가 아니라 장음 슈우(しゅうちゃく)"
+    },
+    {
+      "id": "jp-47",
+      "type": "jukugo",
+      "head": "相違",
+      "meaning": "상이 (다름)",
+      "reading_ko": "소우이",
+      "reading_kana": "そうい",
+      "rule_tag": "",
+      "kanji": [
+        { "char": "相", "kr_hun": "서로", "kr_eum": "상", "jp_kun": "아이", "jp_on": "소우" },
+        { "char": "違", "kr_hun": "어긋날", "kr_eum": "위", "jp_kun": "치가우", "jp_on": "이" }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-48",
+      "type": "jukugo",
+      "head": "臓器",
+      "meaning": "장기",
+      "reading_ko": "조우키",
+      "reading_kana": "ぞうき",
+      "rule_tag": "",
+      "kanji": [
+        { "char": "臓", "kr_hun": "오장", "kr_eum": "장", "jp_kun": "", "jp_on": "조우" },
+        { "char": "器", "kr_hun": "그릇", "kr_eum": "기", "jp_kun": "우츠와", "jp_on": "키" }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-49",
+      "type": "jukugo",
+      "head": "中継",
+      "meaning": "중계",
+      "reading_ko": "츄우케이",
+      "reading_kana": "ちゅうけい",
+      "rule_tag": "",
+      "kanji": [
+        { "char": "中", "kr_hun": "가운데", "kr_eum": "중", "jp_kun": "나카", "jp_on": "츄우" },
+        { "char": "継", "kr_hun": "이을", "kr_eum": "계", "jp_kun": "츠구", "jp_on": "케이" }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-50",
+      "type": "jukugo",
+      "head": "著者",
+      "meaning": "저자",
+      "reading_ko": "쵸샤",
+      "reading_kana": "ちょしゃ",
+      "rule_tag": "",
+      "kanji": [
+        { "char": "著", "kr_hun": "나타날", "kr_eum": "저", "jp_kun": "이치지루시이", "jp_on": "쵸" },
+        { "char": "者", "kr_hun": "사람", "kr_eum": "자", "jp_kun": "모노", "jp_on": "샤" }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-51",
+      "type": "jukugo",
+      "head": "通訳",
+      "meaning": "통역",
+      "reading_ko": "츠우야쿠",
+      "reading_kana": "つうやく",
+      "rule_tag": "",
+      "kanji": [
+        { "char": "通", "kr_hun": "통할", "kr_eum": "통", "jp_kun": "토오루", "jp_on": "츠우" },
+        { "char": "訳", "kr_hun": "번역할", "kr_eum": "역", "jp_kun": "와케", "jp_on": "야쿠" }
+      ],
+      "margin_note": ""
+    }
+  ]
+}
