@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-11-29",
-  "generated_at": "2026-11-29 16:08:32",
-  "made_iso": "2026-11-29T16:08:32+09:00",
+  "generated_at": "2026-11-29 21:10:42",
+  "made_iso": "2026-11-29T21:10:42+09:00",
   "freshness": {
     "lines": [
       "AI 사용량 초과(429) 1번",
@@ -13,96 +13,22 @@ window.PANEL_DATA = {
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
   "refresh": {
-    "tag": "1606",
-    "made_iso": "2026-11-29T16:06:14+09:00",
-    "new": 199,
-    "news_new": 197,
+    "tag": "2108",
+    "made_iso": "2026-11-29T21:08:53+09:00",
+    "new": 415,
+    "news_new": 369,
     "calls": 2,
     "error": "",
     "times": [
       "1206",
-      "1606"
+      "1606",
+      "2108"
     ],
     "picks": [
       {
         "seat": "뉴스",
-        "title": "삼성전자 휴머노이드 로봇 공개",
-        "easy": "삼성전자가 내년 1월 열리는 CES에서 첫 휴머노이드 로봇을 공개할 계획입니다. 단순한 보여주기를 넘어 내년 하반기부터는 공장에 직접 투입해 제조와 사업화에 승부를 걸겠다는 건데요, 정밀한 손 조작 능력을 갖춘 일하는 로봇으로 판도를 바꿀 수 있을지 주목됩니다.",
-        "score": 0.6,
-        "macro": [],
-        "n": 7,
-        "arts": [
-          {
-            "t": "[단독] 삼성전자 휴머노이드, 내년 하반기부터 공장 투입…두뇌는 엔비디아 칩",
-            "s": "한겨레",
-            "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XbFJjNFBJZUxrQzNJV0doVDByWFlrbmZhNE0yQU9XQXNjaV92dUFLTVkzclRnYjdGazBQcEhXV3JqazRiLV9Bc19kNUVpTDE0V3pMR3U5bkVxbTgzV2ctZGNuZ25DZTcwWnc?oc=5"
-          },
-          {
-            "t": "삼성전자, 1월 첫 휴머노이드 로봇 공개 계획 — 로이터",
-            "s": "Investing.com 한국어",
-            "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11Y2pIbjBSQm1jd1o4MWlyN016X1Jzc090bzF2d1BYd1lldFhnX0lBSzJfejQ2aHhNdXJsQWlxVFRrVTdKR3Z2aEs5RmxDTDloWVMxYkFwTm1ZSGl5SU5qOEF1T1VMQkpxWGc?oc=5"
-          },
-          {
-            "t": "삼성전자, 첫 휴머노이드 로봇 내년 1월 CES서 공개",
-            "s": "디지털투데이",
-            "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1NeldzYjBGWWVHZ1ZWay1jQ1lHaDBjcFRjWnUtV20tai0wNlJzWUd2T0J5ZGNqZU9WQklaU0tBMGVUM0ljMl94dWZuMVN3R2I2TUVydHJCOUlpdFVXbENJbVhMbk9sMUd0LXJjUWkzOEFoM1E?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "삼성·SK 반도체 조직 재정비",
-        "easy": "삼성전자가 반도체 조직을 전면 재정비한 데 이어 SK하이닉스도 임원인사와 조직개편을 앞두고 AI 메모리 경쟁력 강화에 나섰습니다. HBM 장비와 소재주 등 관련 시장에 미칠 기회와 파장에 관심이 쏠리고 있는데요, 미국 반도체 관세 리스크와 맞물려 내년 투자 셈법이 복잡해지는 모습입니다.",
-        "score": 0.6,
-        "macro": [],
-        "n": 7,
-        "arts": [
-          {
-            "t": "삼성·SK 반도체 조직 전면 정비… HBM 장비·소재주에 기회 오나",
-            "s": "핀포인트뉴스",
-            "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBGRWt5d09hS0xmRFo1Y0JGVVRwNG5uZFZ6elIwRTRwZWR6aDN4WVdpWmw2VlNubFNqcmpSc1dWeDBsS0owREJMbE5XQVYxSWpsYU1mRjVzcWhvdjQzbHVTNG12MHFkbEFIVmZyNExGYWc1YV9NcFBn0gF3QVVfeXFMUEZFa3l3T2FLTGZEWjVjQkZVVHA0bm5kVnp6UjBFNHBlZHpoM3hZV2labDZWU25sU2pyalJzV1Z4MGxLSjBEQkxsTldBVjFJamxhTWZGNXNxaG92NDNsdVM0bXYwcWRsQUhWZnI0TEZhZzVhX01wUGc?oc=5"
-          },
-          {
-            "t": "삼성 반도체 전열 정비에 SK하이닉스도 AI 메모리 조직 강화하나",
-            "s": "연합뉴스",
-            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TS0NPWHRWR1JMd3BNeDNybE1yeGE3eWZqM2pyOXE4eGZlRERFbzZtTHBTbUo4M1NLUmpLMEQxS1ZJTDBjUmJVWFFWS2x6d1F6MlVJd1NHTC1nblXSAWBBVV95cUxNeXozd1FENjZZQUVkd3NDOVJLTHhtcXEwYjZnTEFQeVZYTGh2MXNVS0tLejNON09Gd2lhUGk0TDlKYlVGdmt4RWNtV0NmU0NiTFZ6NWpWbWF5WmdycEVmZmw?oc=5"
-          },
-          {
-            "t": "삼성 반도체 전열 재정비…SK하이닉스 조직개편 ‘주목’",
-            "s": "뉴스토마토",
-            "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwZHNYbHprR2VmcUpSalJqTFBvTUttakxtWTEwSFNtMlNaYWU3TWlJd3V3RGM5R2liN3NhSDVMV2p2R1NpWFhnT3pSMzV4M2NaT0I4eUlGRVF5UGhjRlBaZQ?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "젠슨 황 엔비디아 CEO 관련 이슈",
-        "easy": "엔비디아가 불륜 스캔들 및 GTC 기조발표 제외 등 여러 이슈의 중심에 섰습니다. 젠슨 황 CEO가 개발자회의 GTC의 핵심인 기조발표 일정에서 빠진 데다, 중국 데이터센터에서 수출 금지된 칩과 서버가 발견되면서 통제망 논란까지 겹쳐 시장의 시험대에 올랐습니다.",
-        "score": 0.6,
-        "macro": [],
-        "n": 7,
-        "arts": [
-          {
-            "t": "’엔비디아 복귀’ 젠슨 황, GTC 기조발표에선 제외",
-            "s": "연합뉴스TV",
-            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WaW41RXFCeUZUWTlBOU1kUWdXZVpzUEdWTS03N2VfSWhheDZmd1p4SWV1anFNVXoxdHhFR3BHakRZdkNJTkZDQXc1aE15eHVRLWZvVUw5THBtN2VMNVBvZzNsMGJvMXc?oc=5"
-          },
-          {
-            "t": "젠슨 황, 엔비디아 복귀에도 GTC 행사 기조발표서 제외",
-            "s": "뉴스1",
-            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CNEZsM1I0V2M4NHJBRVB5SzRWVl83ZHUzVVVLUkhnNnJqLXF2WF8tNzFYaERTTHNWbGptTGU5bEhSVGJiMEJPWGNCdHMwTGtXdzdTNHBpV3RqbmlPVm1GZHBrMFE?oc=5"
-          },
-          {
-            "t": "엔비디아 복귀한 젠슨 황, GTC 기조발표 빠지나…일정 삭제",
-            "s": "진일보 | 전남일보",
-            "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1EQlJkN1VuUGY1UHV4OVFodnYyU1NqdGNGRmZGUnE3NVNmNy1BaFg0Rm1UeGFqUnpjSjZCWlhaejRJR2F3cFJKeUZRcFlVNm5wcVJKRzg2UUdyU3Q5Nll4SW5RSTh4bVV5dGVKRzBsdw?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "한국전력 굿 인플루언서 어워즈 수상",
-        "easy": "한국전력이 제4회 2026 굿 인플루언서 어워즈 공공기관 부문을 수상했습니다. 에너지 공기업으로서는 최초로 수상의 영예를 안았는데요, 재미있고 유익한 한전 콘텐츠를 통해 대외 소통을 강화한 점을 인정받은 셈이에요.",
+        "title": "한전 굿 인플루언서 어워즈 수상",
+        "easy": "한국전력이 굿 인플루언서 어워즈를 수상한 내역을 살펴봤더니, 에너지 공기업 최초로 공공기관 부문에서 이름을 올린 것으로 나타났습니다. 뭔 소리냐면 국민 친화형 유튜브 콘텐츠가 좋은 평가를 받았다는 말이에요.",
         "score": 0.6,
         "macro": [],
         "n": 6,
@@ -113,92 +39,156 @@ window.PANEL_DATA = {
             "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOb2hWdHBtWUdwZ25Zamx5RzJ5NVJTOWg4N2hSMHBrT2FZMzlUQXZmbFhid3pSeFF0UG1yMVRmbHg0WG53SmZmUDNmMS1RdVp6a0FlV0pGXzFfeEZ5VFpWWWxtOUNqQUJfX3RzR3EzUFBSTGtDaFYxQ2FFRTJqRGxnM2ZjTVbSAZgBQVVfeXFMTXYtOTVlamJ3SnhWR1MyNUZDcFRhY1pNOGtTSXNCZjJLMHFERXQxVHRHWXhray1lSjhhTTNzWVFFQm5GUEtfV1Nnd1lzV194VE1ab3M0cjdvVmpPNVlmeVBqUzE0RGMyZzRiREZCUWxCS0JFR2YtRWgtNlIwT2MxZG1ROE5"
           },
           {
+            "t": "한전, 굿 인플루언서 어워즈 수상…국민 친화형 유튜브 콘텐츠 ‘눈길’",
+            "s": "에너지플랫폼뉴스",
+            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IRlU3RHhseU5Zc1lHdERGSFU2OGFVU1pRUjQybEMyWXFBaDVOLXZxOUEzUzItbWJ4OGgwM0RRdGRPaTdsc3d5VTBiQ1o2N1ZTcUg5bDN5NUdRcEZ2bXpHNUQwTEphQzJwQXFGQtIBcEFVX3lxTE1RNDZUU3gxWmg2dldRRVNkbDJDa3VRSHJtRkN0LWtWWnpKdDlSZlRVcUpTbzBmZ1VyWlFTbFRXSmhTeG1GWWhnaVZBT3Fla28zZFg1SEptak1YYmNTVGpjZmtjaUF3bDF0ZWh3UTk1Z3c?oc=5"
+          },
+          {
             "t": "한전, 굿 인플루언서 어워즈 수상…에너지 공기업 최초",
             "s": "에너지안전신문",
             "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5IOWNJOGhCWjNlN3hLTlZUMTJaOUtfbldlN0xpUEgtTVhaLVVEeG0wdVgxLUJ3OE00N0p5NjNIQ1gtZkdvMDgzZzNUZW1NQS03a3MwV2NVVURMVTB6dFR2NlVrN2I?oc=5"
-          },
-          {
-            "t": "한전, 굿 인플루언서 어워즈 공공기관 부문 수상",
-            "s": "BBS불교방송",
-            "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0weHNnLW81UWxjbTgwQy0wemp6UktwVm5Xam9nakRKb1JHMm9rMEh4NGs2dlc3ZnB3bUJ1SmpEaWp0ZGg3NUpPMGpieU1yb3I4bnU5UkIydy1qcTlDX21hU1V6UDViTHptWGc0?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "반도체 관세 리스크와 투자 부담",
-        "easy": "미국이 한국의 반도체 증설과 투자를 겨냥해 관세 압박을 재점화하면서 삼성전자와 SK하이닉스의 내년 투자 전략에 불확실성이 커졌습니다. 미국 내 생산 확대 압박과 중국 변수까지 겹치면서 국내 반도체 기업들의 셈법이 더욱 복잡해졌다는 분석이 나옵니다.",
+        "title": "삼성전자 휴머노이드 로봇 공개",
+        "easy": "삼성전자가 첫 휴머노이드 로봇을 공개하는 일정을 살펴봤더니, 내년 1월 CES에서 선보일 예정인 것으로 확인됐습니다. 뭔 소리냐면 정교한 로봇 손을 장착하고 내년 하반기부터 공장에도 투입된다는 말이에요. 그래서 로봇의 첫 일터가 공장이 될 것으로 보입니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 5,
+        "arts": [
+          {
+            "t": "삼성전자 첫 휴머노이드, CES서 본다",
+            "s": "경향신문",
+            "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbDNQbm1STHFiLTRpT2NwRW9LemhRTHlhRXYtNEgxRFFpVkRSTWZnUTA2TVJrQWZUTlY1ZC1HUGJpQlpYYVpDSzUyWV9nS1R1VF9QLWNyZG5zMmxYRC1ISWFRSnB6M3VNQXBjWGxFTHM0SEk1dXJieDd2Tkx4bEZJQTZKZHRkRHB6WmVSSWhlSUFyTUFEVXpadGM5WUcxQXQ5bS1JSTJmdXU2aGdv0gFfQVVfeXFMTmF4cGlPZjV0UDV3dlh1dmUyU01yWlNpTDUwY2FxUFZ3Sl92NTN0WkJ0RFI1V2NwallmZnBnYTZnRWtSQlRhUUZWREY1d2lLM0gtUlZlUDBKQUxseWV"
+          },
+          {
+            "t": "[단독] 삼성전자 휴머노이드, 내년 하반기부터 공장 투입…두뇌는 엔비디아 칩",
+            "s": "한겨레",
+            "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XbFJjNFBJZUxrQzNJV0doVDByWFlrbmZhNE0yQU9XQXNjaV92dUFLTVkzclRnYjdGazBQcEhXV3JqazRiLV9Bc19kNUVpTDE0V3pMR3U5bkVxbTgzV2ctZGNuZ25DZTcwWnc?oc=5"
+          },
+          {
+            "t": "삼성전자, 1월 첫 휴머노이드 로봇 공개 계획 - 로이터",
+            "s": "Investing.com 한국어",
+            "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11Y2pIbjBSQm1jd1o4MWlyN016X1Jzc090bzF2d1BYd1lldFhnX0lBSzJfejQ2aHhNdXJsQWlxVFRrVTdKR3Z2aEs5RmxDTDloWVMxYkFwTm1ZSGl5SU5qOEF1T1VMQkpxWGc?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "동서발전 ESS 입찰 물량 확보",
+        "easy": "동서발전이 에너지저장장치 입찰에서 확보한 결과를 살펴봤더니, 7개 사업에서 672MW를 따내며 국내 누적 용량 1위를 달성한 것으로 나타났습니다. 뭔 소리냐면 전력 시장에서 입지를 확실히 다졌다는 말이에요.",
         "score": 0.55,
-        "macro": [
-          "관세"
-        ],
+        "macro": [],
         "n": 4,
         "arts": [
           {
-            "t": "美, 한국 반도체 증설까지 문제 삼아…삼성·SK 내년 투자 부담 커진다",
-            "s": "스트레이트뉴스",
-            "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5GM2Jod1VhaU1KUUhTZkpCVGh0cVl2TUFTNkVmendlVlBpaG9seFgwOThtaVJQd1dDUTFUN3ZiNTcxUUNYQVNPMnRYMFFoM05FOHFxWmloU1Y0dmhvNTIybGhGeUx0R0wwbzB5OFhDOEpLaHfSAXdBVV95cUxQQWJhWVNPS1N3MjV3eW5IRzdnZHlvUWRTSEJfYWE2YW0wSmJ1dXR3UVJMdHVVQ3cxQndJNEp6WktiMHBJcldDamlKQk9jN1pJaG44djRPYXRTaDM3V3NCUm9kaE5YZDlBaWJta1FUd2otdVladU1WMA?oc=5"
+            "t": "동서발전, ESS 입찰 672MW 확보…국내 누적 용량 1위",
+            "s": "디스커버리뉴스(DISCOVERYNEWS)",
+            "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE9hRXg2T1l2ZGVWcENyUmNXbHpQVWtGOGVRLWRwdEVJc0pZNmlleWt2bDZKN0cweS1zQ3BLSk5QZ25DM1FJNG0xSTgwWUJTTGhoT2JQS0tKX0NyYzdRc2Zxcnh3b19vUjBYMHVidkJzMDI1QQ?oc=5"
           },
           {
-            "t": "美 반도체 관세 압박 재점화…삼성·SK 내년 투자 전략 불확실성 확대",
-            "s": "산경투데이",
-            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCcEwxamhPSGFfY2VZeGhYbHAtZzk4c2RyNUNoUzJMUzY5Z25RVGRfUl91LWRRN29aX1FoOWFhb2dSanlzcHNYRnhYYmluc0VRanhwcC1idEVRT1RBbElfRnFzeFZ3M2lqR1JhUVpKMEHSAXRBVV95cUxNZG12cEhRVGdld2VDUTRpVGwyQWRVVVk0V0RjN3loZ3RoSjJLbFNsM19lbnZOTE9CYkRyVmdlQ2wzNTZoZTFhTnhWSHJ0bDJ1QWw5d1J2SnJ1TzVtTl9NTVJFTzBBaFZYaUZNTEFabnd6TFVXdw?oc=5"
+            "t": "동서발전, ESS 입찰서 7개 사업 672MW 확보…누적 용량 국내 1위",
+            "s": "국제뉴스",
+            "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE12NVh4LUNpZHNCcFFtOTFYSVhrbVpod244NFJrcS1LdWt5TXBObGkzMl84bktKdnROZVphX1ZlZ05vVU1xb2hLNEo5YmxVd1dEMHgzX1VXenNueTVJV3VkOGJRYlNrU09BZDlUUXNn?oc=5"
           },
           {
-            "t": "美 생산 확대 압박에 中 변수까지 … 삼성·SK, 투자 전략 고심 커진다",
-            "s": "뉴데일리 경제",
-            "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbkZEdmhwX0s4NTY4eklCa3lRRHdyN1JmZ0c5SG1hNFUyeEVHTXRBTmtpdmlLN3pwY1lXbmdOdXFld1docjlRd1NYMmpWYk5rX3g4UDNpOW5rRHE0RU9wWVZBYXd0OXl6WklRZTJoMlFlZWVhWjFSanFYc3lobHkzSNIBgAFBVV95cUxQbkZEdmhwX0s4NTY4eklCa3lRRHdyN1JmZ0c5SG1hNFUyeEVHTXRBTmtpdmlLN3pwY1lXbmdOdXFld1docjlRd1NYMmpWYk5rX3g4UDNpOW5rRHE0RU9wWVZBYXd0OXl6WklRZTJoMlFlZWVhWjFSanFYc3lobHkzSA?oc=5"
+            "t": "동서발전, ESS 입찰 672MW 확보…누적 용량 국내 1위 달성",
+            "s": "부산일보",
+            "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1GODk0NkJLWEw4Wk5kbmFzSXFfSGpGcFhEMWNtRDRxUU52clJBTUpKLWllbmJzaTk2NmlKcFhKclppNVBYVWJVeUZ0Nm9LZkZGSEMzaXYwb2lUQjhONldYQ1ozaWdORGlMdDFJaWQwZFNRcWVEV0YyN1N2NA?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "두산에너빌리티 SMR 전용공장 지원",
+        "easy": "한국수출입은행이 두산에너빌리티의 소형모듈원자로 생산공장 신설에 지원하는 규모를 살펴봤더니, 공급망안정화기금을 결합해 7000억원을 지원하기로 한 것으로 나타났습니다. 뭔 소리냐면 차세대 원전 수출 경쟁력을 강화하겠다는 말이에요.",
+        "score": 0.55,
+        "macro": [],
+        "n": 4,
+        "arts": [
+          {
+            "t": "Korea Eximbank to lend 700 billion won for Doosan Enerbility's SMR factory",
+            "s": "MLQ.ai",
+            "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORGk1eGlsdy1lTXFXUzJ4NzEtVzlYTkRMUzBrdUNPNEZyZkp3ZGp3S0wxTjRsNHI0Z1Q0LW5DTXIyTFZ3M1lOcXFOVFdwSDNTQXRSTk9qc2FjN0FTNlktNTNWcEkwMTRUX0lnSlJidWVZbnZDb2I0RDBxeE1BWmVmbnZ2Y2UxMkVFdVFpU1lzbnV6aXJfN0dGX1RB?oc=5"
+          },
+          {
+            "t": "“차세대 원전 올인”…수은, 두산 SMR 전용공장에 7000억 지원",
+            "s": "매일경제",
+            "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5YTS04RVVmZldEX2U0SjNOcWxPUVhoSzU1emZTa2VDZUt4RHJJbVRiSlhYVjFPbnNkMzZhVW5SWV9jS3FKc1NoNzM1ZXBOaWpCbTBDMw?oc=5"
+          },
+          {
+            "t": "수은, 두산에너빌리티 SMR 전용공장 신설에 7000억 지원",
+            "s": "Dosya Haber",
+            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5LcWhVQkZTN1NLNTl6ajNXYU4yLUNSOE9wNVVReVhCaHc3b0ZySzV4UDNEUlg4U3ZnS3RkcndfSl9uUDJRQldJMFZ5WXZmWkVQNEFJVmZZMFQ1ODVid2FrWjVJcUVycWVoa2RYbA?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "호주 내수 의무 할당법 통과",
+        "easy": "호주가 액화천연가스 수출 물량의 최대 20%를 국내에 의무적으로 공급하도록 하는 법안을 통과시켜 봤더니, 에너지업계에서 반발이 나오고 있는 것으로 나타났습니다. 뭔 소리냐면 내수 공급을 늘리겠다는 건데 관련 업계의 셈법이 복잡해졌다는 말이에요.",
+        "score": 0.55,
+        "macro": [],
+        "n": 2,
+        "arts": [
+          {
+            "t": "호주, LNG 수출 물량 최대 20% ‘내수 의무 할당법’ 통과… 에너지업계 반발",
+            "s": "글로벌이코노믹",
+            "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZlF6akNhcVhTSXRXMWJLRTk5b01EWDItcm0wSG9nTHhzLXBzSFRRLWwzQ3BGQzQ4SGEzVExacEFvTEhOTXNwZENzZVlzbm4tRkM5WTE3aXVZZmtMNW1xQ18xSWR0VHVSUF9sbklvUjRxdUZuUFM3OVA4V2xpei1YWjV5ME5CVTJU?oc=5"
+          },
+          {
+            "t": "호주 LNG 수출물량 20% 국내 공급 의무화",
+            "s": "호주 톱뉴스",
+            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOQkFNM2NQSnM0bzRoVng3TFlaZ29VbWhfOEJBYTNYc2ppZ24teVFTQWNnTTBFUXdrRGRObUZwX1FmU3ZtUTN4Zi1acTQ4a3F6Wkl0NDNLRFBwYnlsUjRaaUJxSnU3bXNEaWN2QTBFSXQ?oc=5"
           }
         ]
       },
       {
         "seat": "거시",
-        "title": "한국은행 기준금리 인상",
-        "easy": "한국은행이 기준금리를 3.25%로 인상해 올해 들어 세 번째로 금리를 올렸습니다. 금리가 오르면서 시중의 부담이 커졌지만, 일부 전문가들은 내년 하반기에는 금리를 내릴 수도 있다는 전망을 내놓기도 했습니다. 쉽게 말하면 고금리 기조가 이어지면서 대출 이자 등 경제 전반의 자금 압박이 커졌다는 말이에요.",
-        "score": 0.4,
+        "title": "한국은행 기준금리 3.25% 인상",
+        "easy": "한국은행이 기준금리를 결정한 결과를 살펴봤더니, 3.25%로 인상하며 올해 들어 세 번째 인상을 단행한 것으로 나타났습니다. 뭔 소리냐면 추가 인상 가능성도 열어두면서 긴축 기조를 이어가고 있다는 말이에요.",
+        "score": 0.15,
         "macro": [
           "기준금리",
           "한국은행"
         ],
-        "n": 5,
+        "n": 2,
         "arts": [
           {
-            "t": "“금값 바닥은 금리 정점에”…유동성 회복이 반등 열쇠",
-            "s": "투데이신문",
-            "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1oQldBT3BnRjNtUW9JUmdCZThBY1pDdkdKU2hyLWtPUUN1M3UxN2sxcWREaE9MN3Z5QzlvNnN6OVByLXh3SzlXUkFfMHJIc1lJcS00LU45MEx1WHdaNnZBYTFMaFhLOFk0VXR3SzZFWdIBb0FVX3lxTE1oQldBT3BnRjNtUW9JUmdCZThBY1pDdkdKU2hyLWtPUUN1M3UxN2sxcWREaE9MN3Z5QzlvNnN6OVByLXh3SzlXUkFfMHJIc1lJcS00LU45MEx1WHdaNnZBYTFMaFhLOFk0VXR3SzZFWQ?oc=5"
+            "t": "한국은행, 기준금리 3.25%로 인상…추가 인상 가능성도 열어둬",
+            "s": "유스연합",
+            "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE92Y295eVEtVWoyc2NBbkdnSWoyeEpzSDhxQ1dRQlpfZ0tVdWJCUlVLNE9XamdaSEdUTmdqeHNTOGtZRkU2TFVaWHhPZUJiY2lfZkpJ?oc=5"
           },
           {
             "t": "한국은행, 기준금리 3.25% 인상…올해 세 번째 인상 - https://www.thedailyeconomy.kr/",
             "s": "구글뉴스",
             "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5RazZRZl9DaTJMalZ1OEZxblFRTWNJSmxxdW0wNmVjRUdKLWVSd0FJUEZfUlNneU1wZDFZSXZhTExyOFZ4N3hSLWhDUWNVWmNFRy0xRmhtbXVIaVd1UFBrVHZWN3Y3OW9oOUhSNV85MWU?oc=5"
-          },
-          {
-            "t": "한국은행, 기준금리 3.25%로 인상…추가 인상 가능성도 열어둬",
-            "s": "한국공공정책신문",
-            "u": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE16VHRVdERCdGFtaWJvRTkyWXI1NG5OT0hBOFZ2TzVlWG9SWTd1ZGFucXIyYkd3RUlTZ0FPSVl4UW5jVEU?oc=5"
           }
         ]
       },
       {
         "seat": "거시",
-        "title": "U.S. 301조 관세 재가동, 금리 부담과 AI 반도체 수혜 기대 확산",
+        "title": "연준, 내년 '금리 결정' FOMC는 7번만",
         "easy": "",
-        "score": 0.4,
+        "score": 0.1,
         "macro": [
-          "관세",
-          "금리"
+          "fomc",
+          "금리",
+          "연준"
         ],
         "n": 1,
         "arts": [
           {
-            "t": "U.S. 301조 관세 재가동, 금리 부담과 AI 반도체 수혜 기대 확산",
-            "s": "Traders Union",
-            "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRmgxQlFiTWxPQzk2dDEyMDdHVEw4UkhRZEhaUGYtd0ZuTmZ6dnhETm9uVXE3RlRzVFFfOWNsX3A4M25NRWRhRU5vVHJHQkR2VGxCZE9LS1FnTzJXYlcteDg2MEN5T0ozYVctTXNUdmU1dUJfcFJDSk5tN0cyNWd0UVZpZEJOOVhSM0g4NkpVbVZjTU5RbHVhNFl0V3M?oc=5"
+            "t": "연준, 내년 '금리 결정' FOMC는 7번만",
+            "s": "미주조선일보",
+            "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ObWdvT3JocXRQak1qOWJMb092WjNkbm5reE1ONENCT2RXTHhBYVJtRXlqMWFyR29uSncxYVRxQi1jOVpEd0JaQXprTDQwemtjd2RFeGt0UVFtWnhuRFRiNFpzQVlWbGg4UW9pb2g5UlhYeENhdXc?oc=5"
           }
         ]
       }
     ],
-    "source": "v2_secretary/결과/갱신/2026-11-29_1606.json"
+    "source": "v2_secretary/결과/갱신/2026-11-29_2108.json"
   },
   "flows": {
     "day": "2026-11-29",
@@ -1093,6 +1083,71 @@ window.PANEL_DATA = {
       "source": "v2_secretary/data/claims.jsonl · v2_secretary/data/claims_graded.jsonl"
     }
   },
+  "distress": {
+    "day": "2026-11-29",
+    "days": 7,
+    "total_7d": 0,
+    "today": 0,
+    "prior_week_avg": 0.0,
+    "days_logged": 0,
+    "warn": false,
+    "ready": false,
+    "warn_why": "기준 쌓는 중 (0/22일) — 그 전엔 경보 안 띄움",
+    "by_market": {},
+    "by_kind": {},
+    "items": [],
+    "note": "부실 징후 공시·기사는 하나씩 화면에 올리지 않고 몰릴 때만 경보(ADD-27 2번). 업종 칸은 아직 없음",
+    "source": "v2_secretary/data/distress_events.jsonl"
+  },
+  "power_geo": {
+    "day": "2026-11-29",
+    "total_tagged": 0,
+    "active_regions": 0,
+    "regions": [
+      {
+        "region": "강원",
+        "count": 0,
+        "items": []
+      },
+      {
+        "region": "제주",
+        "count": 0,
+        "items": []
+      },
+      {
+        "region": "경남·창원",
+        "count": 0,
+        "items": []
+      },
+      {
+        "region": "경북·포항",
+        "count": 0,
+        "items": []
+      },
+      {
+        "region": "호남",
+        "count": 0,
+        "items": []
+      },
+      {
+        "region": "충청",
+        "count": 0,
+        "items": []
+      },
+      {
+        "region": "수도권·송도",
+        "count": 0,
+        "items": []
+      }
+    ],
+    "note": "지역 꼬리표 = 제목에 전력·원전·ESS·데이터센터 등 낱말이 있고 지역 이름이 있을 때(gate_v5.GEO_PATTERNS, 0콜)",
+    "source": "v2_secretary/결과/문앞/2026-11-29_문앞교통정리_길별.json"
+  },
+  "cherry": {
+    "day": "2026-11-29",
+    "rows": [],
+    "source": "v2_secretary/결과/체리피킹/2026-11-29.json"
+  },
   "wardrobes": [
     {
       "id": "sticker",
@@ -1126,7 +1181,77 @@ window.PANEL_DATA = {
     "got": [],
     "n_got": 0,
     "last_issue": null,
-    "source": "v2_secretary/data/marks.jsonl"
+    "src_waiting": [
+      {
+        "id": "b0fbc698",
+        "job": "층 내리기",
+        "name": "DART 전날 공시(OpenDART 전수)",
+        "tier": "깊게 읽기→제목만",
+        "how": "DART",
+        "day": "2026-11-19",
+        "why": "쓸모 적음: 지난 7일 새 글 5064개 중 4374개(86%)가 제외 보관함 → 빼지 않고 층만 내림(사용자 목록 줄이라 늘 사용자 결정)"
+      },
+      {
+        "id": "396059e2",
+        "job": "넣기",
+        "name": "구글뉴스 'mRNA 세포치료제 기술'",
+        "tier": "제목만",
+        "how": "구글뉴스",
+        "day": "2026-11-19",
+        "why": "AI(관심 분야 점수): 바이오 공학 기술 동향을 전력전자 전공자의 관점에서 모니터링 · 구멍: 관심 분야 점수 5: 바이오의약 (항체·mRNA·세포치료) — 지난 7일 제목 848개 중 0개 · 대기 이유: AI 확신 보통"
+      },
+      {
+        "id": "1a57684b",
+        "job": "넣기",
+        "name": "구글뉴스 '사이버보안 취약점 보안뉴스'",
+        "tier": "제목만",
+        "how": "구글뉴스",
+        "day": "2026-11-26",
+        "why": "AI(관심 분야 점수): 전력망 및 산업 제어 시스템 보안 관련 최신 동향 파악을 위해 필요함 · 구멍: 사이버보안 · 대기 이유: AI 확신 보통, 받은 제목 8개 중 검색어 든 것 25%"
+      },
+      {
+        "id": "e9d49791",
+        "job": "넣기",
+        "name": "구글뉴스 '바이오의약품 항체 mRNA'",
+        "tier": "제목만",
+        "how": "구글뉴스",
+        "day": "2026-11-26",
+        "why": "AI(관심 분야 점수): 바이오 산업의 기술적 진보와 공학적 응용 사례를 모니터링하기 위함 · 구멍: 바이오의약 (항체·mRNA·세포치료) · 대기 이유: AI 확신 보통, 받은 제목 5개 중 검색어 든 것 0%"
+      },
+      {
+        "id": "9c77f700",
+        "job": "넣기",
+        "name": "구글뉴스 '양자컴퓨팅 알고리즘 최적화'",
+        "tier": "제목만",
+        "how": "구글뉴스",
+        "day": "2026-11-26",
+        "why": "AI(관심 분야 점수): 전력망 최적화 및 암호 기술에 활용될 양자 컴퓨팅 연구 동향 확인 · 구멍: 양자컴퓨팅 · 대기 이유: AI 확신 보통"
+      },
+      {
+        "id": "92243436",
+        "job": "넣기",
+        "name": "구글뉴스 '정밀가공 공작기계 기술'",
+        "tier": "제목만",
+        "how": "구글뉴스",
+        "day": "2026-11-26",
+        "why": "AI(관심 분야 점수): 전기기계 제조 및 하드웨어 공학적 기반 기술 소식 확보 · 구멍: 기계 (공작기계·정밀가공·산업기계) · 대기 이유: AI 확신 보통, 받은 제목 2개 중 검색어 든 것 0%"
+      },
+      {
+        "id": "b4f90e42",
+        "job": "넣기",
+        "name": "구글뉴스 '뇌과학 BCI 신경기술'",
+        "tier": "제목만",
+        "how": "구글뉴스",
+        "day": "2026-11-26",
+        "why": "AI(관심 분야 점수): 전력전자 전공자로서 뇌-컴퓨터 인터페이스의 하드웨어적 측면 관심 · 구멍: 신경과학·뇌 · 대기 이유: AI 확신 보통, 받은 제목 7개 중 검색어 든 것 0%"
+      }
+    ],
+    "line_forms": [
+      "<글 번호>,g|b",
+      "src:<src_waiting.id>,y|n",
+      "miss:<http 주소>"
+    ],
+    "source": "v2_secretary/data/marks.jsonl · gate_rules/출처_추천_AI.txt"
   },
   "overview": {
     "in_total": {
@@ -1185,14 +1310,14 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-11-29",
-      "start": "2026-11-29 16:06:13",
+      "start": "2026-11-29 21:08:53",
       "by": "github",
       "where": "GitHub",
       "mode": "refresh",
       "flows_retry_exit": 0,
       "indicators_refresh_exit": 0,
-      "end": "2026-11-29 16:08:32",
-      "secs": 139,
+      "end": "2026-11-29 21:10:42",
+      "secs": 110,
       "exit": 0,
       "calls": 2,
       "result": "ok"
@@ -17978,8 +18103,8 @@ window.PANEL_DATA = {
     "total_sections": 36,
     "counts_by_kind": {
       "run": 23,
-      "separate": 11,
-      "none": 2
+      "separate": 12,
+      "none": 1
     },
     "source": "구간_주소표.md",
     "sections": [
@@ -18114,12 +18239,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 6번 · 장부 새 줄 5개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 15.5초",
+        "line_out": "내보냄: 오늘 받기 7번 · 장부 새 줄 5개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 15.5초",
         "metrics": {
-          "in": 6,
+          "in": 7,
           "out": 5,
           "calls": 0,
-          "secs": 91.5,
+          "secs": 109.9,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -18127,7 +18252,7 @@ window.PANEL_DATA = {
         "addr": "인풋-8",
         "group": "인풋",
         "name": "핵심 기사 본문 (고른 기사만)",
-        "files": "`article_body.py` → 본문 `data/body/<글번호>.txt` · `결과/본문/<날짜>_핵심기사.json`·`.md`",
+        "files": "`article_body.py` → 본문 `data/body/<글번호>.txt` · `결과/본문/<날짜>_핵심기사.json`·`.md` · 하루 글 전부 본문 보존 장부 = `keep_text.py` → `data/text/<날짜>.jsonl.gz`(깃허브에만, 하루 한 번 쓰고 안 고침 — 남는 콜 요약 `spare_calls.py`·출처 인용 세기 `source_ai.py`가 읽음, 11-29 v5 28번 등록)",
         "status": "돎 (11-23 결함 확인 세션, 하루 바퀴 5-B2 단계, 0콜. 그날 고른 뉴스·거시 사건마다 기사 3개까지 — 구글뉴스 주소 풀기 + 본문·기사 날짜, 기사 날짜가 7일 넘게 앞이면 '옛 내용 의심' 표시(감점은 12-07에 다시 판단). 11-24 깃허브 올림 a7a5dce. 원장 138·139)",
         "status_kind": "run",
         "editable": "—",
@@ -18527,7 +18652,7 @@ window.PANEL_DATA = {
         "addr": "되먹임-2",
         "group": "되먹임",
         "name": "키워드·반키워드 (사용자 txt + AI 자동 따로)",
-        "files": "`gate.py` 후보 + `anti_ai.py`(제미나이 1콜 판정) → 사용자 `gate_rules/반키워드.txt`('!' 줄 = 강함) · `관심_키워드.txt` / AI `gate_rules/반키워드_AI.txt` · 고르는 창 루트 `반키워드_결정.bat`(`anti_decide.py`)",
+        "files": "`gate.py` 후보 + `anti_ai.py`(제미나이 1콜 판정) · AI 문앞(규칙 뒤 남는 잡음, 하루 약 10콜) = `gate_ai.py`(스위치 `새_문앞.txt` AI_켜기, 기록 `data/gate_ai/`, 11-29 v5 20번) · 새 문앞(0콜 정밀 분류, gate.classify보다 먼저) = `gate_v5.py`(스위치 `gate_rules/새_문앞.txt`, 사용자 블라인드 검토 확정 기준, 11-29 v5 12번) · AI에게 주는 독자 설명 = `reader_profile.py`(스위치 `gate_rules/독자_프로필.txt`, 가중치 파일에서 만듦 — `source_ai.py`도 씀, 11-29 v5 3번) → 사용자 `gate_rules/반키워드.txt`('!' 줄 = 강함) · `관심_키워드.txt` / AI `gate_rules/반키워드_AI.txt` · 고르는 창 루트 `반키워드_결정.bat`(`anti_decide.py`)",
         "status": "돎 (11-11부터 AI 자동 — 부딪히면 대기. **11-17 세션 가-8: 대기는 고를 때까지 그대로(자동 '강함' 승격 없앰), 14일 지나면 '만료' · 기계가 바로 '적용'하는 줄은 일주일 최대 3개** — 배선 시험 통과, 깃허브 미반영. 원장 10장 17번)",
         "status_kind": "run",
         "editable": "—",
@@ -18594,9 +18719,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1329초 · AI 24콜 · ok · 그 뒤 낮 갱신·지표만 5번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1329초 · AI 24콜 · ok · 그 뒤 낮 갱신·지표만 6번",
         "metrics": {
-          "in": 6,
+          "in": 7,
           "out": 1,
           "calls": 24,
           "secs": 1329.0,
@@ -18667,14 +18792,14 @@ window.PANEL_DATA = {
         "addr": "운영-4",
         "group": "운영",
         "name": "남는 콜 쓰기 (하루 콜이 갱신되기 직전에 남은 콜을 대기 일감에 전부 씀)",
-        "files": "—",
-        "status": "없음. 사용자 구상 11-10(원장 10장 10번)",
-        "status_kind": "none",
+        "files": "`v2_secretary/spare_calls.py`(깃허브 `cloud/v2-papers.yml` 한국 15:30 mode=spare) — ① 밀린 논문 `papers.py --cap` ② 본문 열람 표식 글 육하원칙 요약 → `결과/체리피킹/<날짜>.json` → panel.json `cherry`",
+        "status": "만듦 (11-29 v5 27번, 원장 238 '429까지 쓰기': 한도 숫자 가정 없음·상한 60콜·요약 몫 먼저. PC 시험 요약 2콜 근거 문장 2/2. 깃허브 미반영·실전 미확인). 사용자 구상 11-10(원장 10장 10번)",
+        "status_kind": "separate",
         "editable": "—",
         "source": "구간_주소표.md",
-        "line_in": "받음: 일일 무료 한도 갱신 직전 남은 콜 수",
-        "line_rule": "규칙: 설계 완료(남는 콜 대기 일감에 소진), 코드 0줄",
-        "line_out": "내보냄: 없음",
+        "line_in": "받음: 한국 15:30(깃허브 v2-papers spare) · 밀린 논문 대기 + 본문 열람 표식 글",
+        "line_rule": "규칙: spare_calls.py — 한도 숫자 가정 없이 하루 한도 429에서 멈춤, 상한 60콜, 요약 몫 먼저 떼고 논문(11-29 v5 27번)",
+        "line_out": "내보냄: 결과/논문 · 결과/체리피킹/<날짜>.json → panel.json cherry",
         "metrics": {
           "in": 0,
           "out": 0,
