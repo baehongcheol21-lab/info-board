@@ -2,149 +2,140 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-11-30",
-  "generated_at": "2026-11-30 16:08:53",
-  "made_iso": "2026-11-30T16:08:53+09:00",
+  "generated_at": "2026-11-30 21:11:15",
+  "made_iso": "2026-11-30T21:11:15+09:00",
   "freshness": {
     "lines": [],
     "pc_locked": "",
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
   "refresh": {
-    "tag": "1606",
-    "made_iso": "2026-11-30T16:06:16+09:00",
-    "new": 435,
-    "news_new": 329,
+    "tag": "2108",
+    "made_iso": "2026-11-30T21:08:46+09:00",
+    "new": 538,
+    "news_new": 372,
     "calls": 2,
     "error": "",
     "times": [
       "1206",
-      "1606"
+      "1606",
+      "2108"
     ],
     "picks": [
       {
         "seat": "뉴스",
-        "title": "증권시장안정펀드 가동 및 증시 반등",
-        "easy": "정부와 증권가가 10조원 규모의 증권시장안정펀드 가동과 함께 규모를 추가로 확대하기로 했는데요. 이게 무슨 소리냐면, 급락했던 증시의 하방을 지지하고 반등을 이끌어내겠다는 겁니다. 덕분에 코스피가 6% 넘게 급등하면서 5200선을 회복하는 등 증권주가 일제히 강세를 보였습니다.",
-        "score": 0.65,
-        "macro": [
-          "증시"
-        ],
-        "n": 11,
-        "arts": [
-          {
-            "t": "\"10조 풀린다\" 증안펀드 가동에 증시 들썩…개미들 '환호'",
-            "s": "한국경제 증권",
-            "u": "https://www.hankyung.com/article/2026113088556"
-          },
-          {
-            "t": "증안펀드, 오늘부터 자금 납입…규모도 추가 확대키로 [종합]",
-            "s": "한국경제 증권",
-            "u": "https://www.hankyung.com/article/2026113085196"
-          },
-          {
-            "t": "[속보] 증안펀드 출자기관, 오늘부터 자금납입 신속 개시",
-            "s": "한국경제 경제",
-            "u": "https://www.hankyung.com/article/2026113085137"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "에너지저장장치(ESS) 사업 수주",
-        "easy": "한국서부발전이 전남과 전북, 충남 등에서 총 288MW 규모의 에너지저장장치 사업을 수주해 따냈는데요. 이게 무슨 말(소리)이냐면, 전력망을 안정화하기 위한 대규모 저장 용량을 확보했다는 뜻이에요. 쉽게 말하면 육지 물량의 26%에 가까운 비중을 차지한 셈입니다.",
+        "title": "서부발전 ESS 사업 수주",
+        "easy": "한국서부발전이 전남, 전북, 충남 등의 지역에서 대규모 에너지저장장치 중앙계약시장 사업을 수주했는데요, 확보한 사업 규모가 288MW에 달한다고 합니다. 육지 ESS 물량의 26%를 차지하며 신안, 무주, 논산 등을 찜했습니다. 쉽게 말하면 서부발전이 대규모 ESS 사업을 연이어 따냈다는 겁니다.",
         "score": 0.6,
         "macro": [],
         "n": 7,
         "arts": [
           {
-            "t": "서부발전, 전남·전북·충남 대규모 ESS 사업 수주했다",
-            "s": "에너지데일리",
-            "u": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4T0drNjkxRUZiMnJYRUNkWEI3RV9pSkJDVVZYUkNNWlFsY09CMFZ6T29JVVE2djROSE5IeDRoTjZwTU0xMC1rbmNFUFR4Y2MyN01ac3JweHNDVmhMdlhsNkFzZ0pMdE10WUcyeHpLdk51UQ?oc=5"
-          },
-          {
-            "t": "서부발전, 288MW 규모 ESS 중앙계약시장 수주⋯육지 물량 26% 확보",
-            "s": "이투데이",
-            "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAwVU1wYkdscEdxU184ODZwNzJDNEtESzNxazlmekhxcXhIbjBFR3BZYnU4WWZXeEtRNkg3YTlROFVFU09zWkg2eW1FakQ3MHRaUjQ0RA?oc=5"
+            "t": "서부발전, 육지 ESS 26% 따냈다…신안·무주·논산 ‘찜’",
+            "s": "전기신문",
+            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83dkJBSHNFbHVxbFBraUZhVEVBYlNZaHFUWDcxOWpGRlE1SXJVRHp5bXhpVTFLOTh4WWdLdHFTMUdxNFQyQ0VDZVJJUkRiVmtRSXRrTnI1aWFTcnYxTDN0cVlPWUtQSzdrWlpBelUzT27SAXBBVV95cUxPN3ZCQUhzRWx1cWxQa2lGYVRFQWJTWWhxVFg3MTlqRkZRNUlyVUR6eW14aVUxSzk4eFlnS3RxUzFHcTRUMkNFQ2VSSVJEYlZrUUl0a05yNWlhU3J2MUwzdHFZT1lLUEs3a1paQXpVM09u?oc=5"
           },
           {
             "t": "한국서부발전, ESS 중앙계약시장 3개 사업 확보…288MW 규모",
             "s": "더트래커",
             "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5jelFJYURlamFqSEtIeFhfbGN0aXdQanM1X2c3bHk2RlhkWE0xNjc5MWxVYTRFYXZLYk1STjZxNmtRZlJZMHFnLVVaUld5NVRWNk1QSm9RbnA?oc=5"
+          },
+          {
+            "t": "서부발전, 전남·전북·충남 대규모 에너지저장장치 사업 수주",
+            "s": "에너지타임뉴스",
+            "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE9PQThSdnNBVWlFS3Z6dzF4WDQySS1yMVB2YUpUZ0Zldi1nU1c4NDRSTVFtenE5bC1nS3ZEcGlucFg0b052cmoxUlNFT1o0ajM4cklzTFZBWEh5VXo4eEJXUHBZZ1A5M29vZkx3UEMxZHI1Z9IBdkFVX3lxTE1VTFREekh0cEtGa29uSmF4SHNXUWZzRHJlNDU3VUxjMTBuRnJ5QTB5RW1iNzhPVHlsVDA3LThBdjNfcE9YU0NmVGJKRldoMlVZX3YxdEZuNm1ncm1wcVpOTkYwNE9mLTFqbXU2ZzRkdWxZdmVtSFE?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "SK에코플랜트·효성중공업 전력 인프라 협력",
-        "easy": "SK에코플랜트와 효성중공업이 인공지능(AI) 데이터센터를 위한 차세대 전력 인프라와 전력 시스템을 공동으로 개발하기로 손을 잡았는데요. 이게 무슨 뜻이냐면, 급증하는 전력 수요에 맞춰 전력 설계를 고도화하겠다는 겁니다. 결국 전력 공급의 효율성을 높여주는 장점이 있는 반면, 관련 비용 부담이 커질 수도 있다는 우려도 나옵니다.",
+        "title": "SK에코플랜트 전력 기술 협력",
+        "easy": "SK에코플랜트가 효성중공업과 손을 잡고 인공지능 데이터센터의 전력 시스템과 설계 기술을 고도화하기로 했는데요, 급증하는 AI 데이터센터의 전력 수요에 대응하기 위한 공동 개발에 나섭니다. 전력 효율을 높이는 기술을 함께 만든다는 말이에요.",
         "score": 0.6,
         "macro": [],
-        "n": 7,
+        "n": 5,
         "arts": [
           {
-            "t": "SK에코플랜트-효성중공업, AI 데이터센터 전력 시스템 개발",
-            "s": "디일렉",
-            "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnQUhaZ0NMNnZFZ3JpODRvUkUyelRzRUNmLXVTYkxNUnFtLUJCSGFlVHhycTlTdVF0T0w2QW1iZU5vaG1ZVnlIM0tsTWNjeTRidm1WQTk3YlhHY19XMHFqVVZFXzVpUQ?oc=5"
+            "t": "SK에코플랜트, AI 데이터센터 전력 효율 고도화…효성중공업 공동 개발",
+            "s": "녹색경제신문",
+            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnVzlCR2RVQ2J5c2M3UzZnNmxybTZJU1dId1dYaWszTndpb2pZQkVNaC1HWk1UbXJnUWVwLXdqMTdGVXZOZWg2N2pwejV4MHBFWFljcjJnRjBlYWdHc05BSmtrNXBPa3I5?oc=5"
           },
           {
-            "t": "SK에코플랜트, 효성중공업과 AI 데이터센터 차세대 전력기술 개발 맞손",
-            "s": "글로벌이코노믹",
-            "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSmVKTEdOeXVKazNJYzFNOWtZZmVJTEtWYVZZR2dGRmhNck00VnNuc3FONzZBYWRnOXhSeC1NWndnZWU5QUE5TGxEQ2lVLVhieEdOelhsSm5hZEszbEJZQTlFQjhKM0dFZ0tEODVHQ256ZE5JTnJobEttV1h3M0xJZUhubks1WWVERFE?oc=5"
+            "t": "SK에코플랜트·효성중공업, AI 데이터센터 전력기술 협력",
+            "s": "매일경제TV",
+            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuZko5b3Q2VWhnYmpvVTZzSzVseFp5Ml8tTWVab1B4Zldia29kLVNQZ3c4U0dyTFhPdjM2cWhTenl0bl9CTjR3NzZRZzlVbURha2ZRb0RCNndfR1FlRXlBS2ZSUHN4ME5n?oc=5"
           },
           {
-            "t": "SK에코플랜트·효성중공업, AI 데이터센터 차세대 전력 인프라 공동 개발",
-            "s": "뉴스핌",
-            "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBCWklVRDVKQlJOWnpOQ1RaMlp1X2tPemRQMllWWDU2eUV5ZV9jNXBhUTcyZDJTTV90MWxMSkNhRzgyY2J6eHFOTGoyVVk0N2V4TUh1bFF6N1dBRUh5?oc=5"
+            "t": "SK에코플랜트·효성重, AI 데이터센터 전력기술 고도화 '맞손'",
+            "s": "아이뉴스24",
+            "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5JcnlpbldSYkxia09aNjdsMEVLaUlpOHBBUVVkS0M3U1VoQVpNNDhOWmhiMG51ZlNnNFI5bUk3a2pzU2tIS040T0Zqaw?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "인천 남동구 재정 효율화 성과",
-        "easy": "인천 남동구가 쓰지 않는 유휴부지를 매각하고 전기요금 계약을 고치는 등의 방식으로 재정 효율을 높였는데요. 이게 무슨 소리냐면, 잠자는 땅을 팔고 새는 전기요금을 막아 총 9억7500만원의 재정 효과를 확보했다는 말이에요. 불필요한 예산 누수를 줄이고 자체 수입을 늘렸다는 장점이 있습니다.",
+        "title": "인천 남동구 재정 효율화",
+        "easy": "인천시 남동구가 유휴재산 매각과 전기요금 체계 개선을 통해 재정 효율을 높였는데요, 이를 통해 9억 7500만원의 재정적 효과를 거뒀습니다. 잠자는 땅을 팔고 새는 전기요금을 막아 예산을 아꼈다는 겁니다.",
         "score": 0.6,
         "macro": [],
         "n": 5,
         "arts": [
           {
             "t": "잠자는 땅 팔고 새는 전기요금 막고…인천시 남동구, 재정 효율 높인다",
-            "s": "경기신문",
-            "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5tZlJNRmRtaE9wSmJINVAzMzhNekV2WXp4eGtQQ0RfeXVKVUh3aWFBRmttOU9TQ2N5RTZUZzVsYTFOSkUzUVgwU2E3Y1B0SUtWVkpiOVFTYXhrNFRpc0pQSXB3?oc=5"
+            "s": "기호일보",
+            "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ITXJSa0xVcFZtWkxaaUpaODhEeENjUHdjRHNkNWlFUXJZaXRaV2hiSnIxMnlQRHdCR3k0VmZLMUFIMmkyN1QzTEpHQnZnR2Y3eGQxR1RyTnRWbFFFZTlxWkg0TlNURUVZRmNpWTkwQQ?oc=5"
           },
           {
-            "t": "인천 남동구, 유휴부지 매각·전기요금 절감으로 9억7500만원 재정효과",
-            "s": "녹색경제신문",
-            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BTTZKcE0zd3NlRm5nRXNJUnE1MkE0SFYyYjdHSnd1NGo0TVJaR1JNZTVBT3lLNDFpSW9EZVUtU0VUbEJCeFZiWEpJYUpfeFo0U3YwbWZ6Q3cyZ1htcVM1VFRCSkhySjBp?oc=5"
+            "t": "인천 남동구, 공유재산 매각·전기요금 체계 개선으로 9억7500만 원 재정 효율화",
+            "s": "한국정경신문",
+            "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9KVEt6MGJ3LTgzRV9FN3dRQ0J3b3VuNl9JcUJCT2JiU2Q3Q2VybGJZRi1QbHFzUVBsa1ZKUFB1TDJvMnRrM25Vc1psVnMxTmRIX3c?oc=5"
           },
           {
-            "t": "인천 남동구, 유휴부지 매각·전기요금 절감으로 재정 효율 높인다",
-            "s": "중부일보",
-            "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBWbkJ5Q01kVHJ5bmp0NTBtdGFMTkRKa2V1UmJkdWFpbU9GZXI1aDdvMWk0Yld3UHhsQ2I3MUFsZno3QzNTeFFBQ3lQOC10cXVnMFIzcXBFVC0yaW01UUNJbmlCR3FTVFpXZ1FCMkNn?oc=5"
+            "t": "남동구, 유휴재산 매각·전기요금 개선.. 9억7500만원 재정 효과",
+            "s": "일간경기",
+            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fYlJSRTlKUTFCVExTc05jX0t1cENmcDhOWXpyVmk1TXVsd3U5LW81eUxDMlFpaE5DTmlJbVdvbzBJZDQzdHZxUmd5Y21XZ1hCX0RyeHNYU3dUakZRcGdfWEV5UDdINVlX?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "LPG 공급가격 12월 동결",
-        "easy": "SK가스와 E1 등 국내 주요 에너지 기업들이 12월 액화석유가스 국내 공급가격을 동결하기로 결정했는데요. 이게 무슨 소리냐면, 석유와 액화천연가스, 전기 등 다른 에너지원과의 가격 경쟁력을 고려했다는 말이에요. 소비자들의 난방비 부담을 덜어주는 장점이 있습니다.",
-        "score": 0.55,
+        "title": "한수원 원전 공정 단축 실증",
+        "easy": "한국수력원자력이 원전 구조물 공정을 최대 40% 단축할 수 있는 강판콘크리트 구조 실증을 마쳤는데요, 신한울 3·4호기 건설에 적용될 예정입니다. 공기를 크게 줄일 수 있다는 장점이 있는 반면, 새로운 공법에 대한 철저한 검증이 중요해졌습니다.",
+        "score": 0.5,
         "macro": [],
         "n": 3,
         "arts": [
           {
-            "t": "SK가스, 12월 국내LPG가격 ‘동결’",
-            "s": "에너지신문",
-            "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE50UUsyVEJOZmROMTBoLXNkQ3NOdGtJRzl0MzRMRTJra1dYXzdfeDA4RWxJdzBTeklKekN3dnZqNUlUOERXRDhRU29QdWNTZ1c3TGZ2N2pMTzZzTGhzZ0toUzRrMTJjUExWaF9QU3pScDJzZw?oc=5"
+            "t": "한수원, 원전 구조물 공정 최대 40% 단축 실증 마쳤다",
+            "s": "에너지데일리",
+            "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE42b3BJazFwNkd1OXF4ZmxzN29ycTl1Ml83SnV1WkR2aWFOR2JTRXJDYWpZSVdKQUQzME5nSldyeWJHbDEzeWV1UC1qYWl3UUZ3dHFQQm91WkpGTzlsZ2NGWDZhTTFmbjJCbWs0X3IxOVhLUQ?oc=5"
           },
           {
-            "t": "12월 LPG가격 '동결'···석유‧LNG‧전기 대비 경쟁력 고려",
-            "s": "에너지신문",
-            "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE43ZWh2ODZ3amJOc1pzVEc2dk96a3A3V0dxUjdhWVo0LUVGdW5JM2xpYW4zaXZHOUJjUVJxSDNabkk3RkFkMGxpRm5OT1dFN19FRDBSaVFiWUJMMm5aWWVkS0ZVOHJQX0t0b1V0dEZaRlhtUQ?oc=5"
+            "t": "한수원, 원전 구조물 공정 확 줄인다…비결은 강판콘크리트",
+            "s": "전기신문",
+            "u": "https://www.electimes.com/news/articleView.html?idxno=375467"
           },
           {
-            "t": "E1, 12월 LPG 국내 공급가격 동결…프로판 ㎏당 1천623원",
-            "s": "연합뉴스 경제",
-            "u": "https://www.yna.co.kr/view/AKR20261130131100003"
+            "t": "한국수력원자력, 원전 강판콘크리트 구조 실증 완료…공정 최대 40% 단축",
+            "s": "더트래커",
+            "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYdWV0cUVMUTFGSFlmcGxhNzBXNTVvVWtoeWhtX1F0TGl5Vzh1TVVHa3NQaWJYdS03VjBjWF91WjRLVnlEVzVlLVVnTk1lZUxVZDJueDFRY2Q?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "증시 수급 마중물 기대감 … 반도체·전력기기株 급등",
+        "easy": "",
+        "score": 0.5,
+        "macro": [
+          "증시"
+        ],
+        "n": 1,
+        "arts": [
+          {
+            "t": "증시 수급 마중물 기대감 … 반도체·전력기기株 급등",
+            "s": "매일경제 증권",
+            "u": "https://www.mk.co.kr/news/stock/12221960"
           }
         ]
       },
@@ -169,33 +160,25 @@ window.PANEL_DATA = {
       },
       {
         "seat": "거시",
-        "title": "기준금리 인상과 예금금리 상승",
-        "easy": "한국은행이 기준금리를 인상하면서 시중은행들의 예·적금 금리가 줄줄이 오르고 있는데요. 이게 무슨 소리냐면, 연 4%대 상품이 속속 등장하면서 저축하는 사람들의 이자 수익이 늘어난다는 말이에요. 장점은 예금 금리가 올라간다는 거지만, 반대로 주택담보대출을 받은 차주들의 이자 부담은 커진다는 단점도 있습니다.",
-        "score": 0.3,
+        "title": "SG \"연준 금리 인상 종료되는 내년 3월전까지 증시 상승 어려워\"",
+        "easy": "",
+        "score": 0.2,
         "macro": [
-          "기준금리"
+          "금리",
+          "연준",
+          "증시"
         ],
-        "n": 7,
+        "n": 1,
         "arts": [
           {
-            "t": "기준금리 인상에 은행 예금금리 줄줄이 오른다, 연 4%대 상품 속속 등장 💰",
-            "s": "뉴닉",
-            "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRdlNsZXh2dE42OFlCNko5azFOZHNDNFNHV1VFQzVmZS1pcGlvZGdkSGNoMWRXWkJLWDdEcmpWM0tCNjZsR3h3ZWpjSm82a2ZfRHBr?oc=5"
-          },
-          {
-            "t": "기준금리 올해만 세 번 올랐다…대출 이자 얼마나 늘까",
-            "s": "브레이크뉴스",
-            "u": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5BekRQT2tNZ3F2emtrSE1PcnhnTmtiNkl4YW9wWU5aVE81MGdTUEo2c3dNMWFTaVRHUWVXZnlrZC1odw?oc=5"
-          },
-          {
-            "t": "한국은행, 기준금리 3.25%로 인상…주담대 이자 부담 커진다",
-            "s": "뉴스후플러스",
-            "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0yZlEwTHlqcWJ4ZW51elJHQm9DOTJNU3RrU19mSkY5MzBfSGlJVXVTZUhRdmlIQ043djRHRl80eHVVTmFkTjhBU19yckM3RzdHR2FhNU5aQnJGdzJhcUIwbUhvYm9OVG9WRllENkpn?oc=5"
+            "t": "SG \"연준 금리 인상 종료되는 내년 3월전까지 증시 상승 어려워\"",
+            "s": "연합인포맥스",
+            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aMlFfUVhGUEd1VjV1RjE0NDZMdTdRVHQwMndGbVFKNmVRVFM3UXBpOEw0aHVPeGcxb0RQOUJQSUJUUTA4akhoY0JMQW8zWVlON2lsTzlNbXlWVkhrdmZ6TjhIWXdtX29wbk42bWo1dng?oc=5"
           }
         ]
       }
     ],
-    "source": "v2_secretary/결과/갱신/2026-11-30_1606.json"
+    "source": "v2_secretary/결과/갱신/2026-11-30_2108.json"
   },
   "flows": {
     "day": "2026-11-30",
@@ -1547,14 +1530,14 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-11-30",
-      "start": "2026-11-30 16:06:15",
+      "start": "2026-11-30 21:08:46",
       "by": "github",
       "where": "GitHub",
       "mode": "refresh",
       "flows_retry_exit": 0,
       "indicators_refresh_exit": 0,
-      "end": "2026-11-30 16:08:53",
-      "secs": 157,
+      "end": "2026-11-30 21:11:15",
+      "secs": 149,
       "exit": 0,
       "calls": 2,
       "result": "ok"
@@ -18758,12 +18741,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 6번 · 장부 새 줄 9개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 15.3초",
+        "line_out": "내보냄: 오늘 받기 7번 · 장부 새 줄 10개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 15.3초",
         "metrics": {
-          "in": 6,
-          "out": 9,
+          "in": 7,
+          "out": 10,
           "calls": 0,
-          "secs": 102.8,
+          "secs": 116.6,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -19238,9 +19221,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1062초 · AI 26콜 · ok · 그 뒤 낮 갱신·지표만 5번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1062초 · AI 26콜 · ok · 그 뒤 낮 갱신·지표만 6번",
         "metrics": {
-          "in": 6,
+          "in": 7,
           "out": 1,
           "calls": 26,
           "secs": 1062.0,
