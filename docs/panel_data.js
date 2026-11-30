@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-11-30",
-  "generated_at": "2026-11-30 13:08:50",
-  "made_iso": "2026-11-30T13:08:50+09:00",
+  "generated_at": "2026-11-30 15:34:41",
+  "made_iso": "2026-11-30T15:34:41+09:00",
   "freshness": {
     "lines": [],
     "pc_locked": "",
@@ -1377,6 +1377,9 @@ window.PANEL_DATA = {
   },
   "cherry": {
     "day": "2026-11-30",
+    "made": "2026-11-30T15:34:41",
+    "calls": 0,
+    "stop": "",
     "rows": [],
     "source": "v2_secretary/결과/체리피킹/2026-11-30.json"
   },
