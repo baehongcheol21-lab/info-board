@@ -2,14 +2,199 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-11-30",
-  "generated_at": "2026-11-30 11:40:18",
-  "made_iso": "2026-11-30T11:40:18+09:00",
+  "generated_at": "2026-11-30 12:08:41",
+  "made_iso": "2026-11-30T12:08:41+09:00",
   "freshness": {
     "lines": [],
     "pc_locked": "",
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
-  "refresh": {},
+  "refresh": {
+    "tag": "1206",
+    "made_iso": "2026-11-30T12:06:44+09:00",
+    "new": 376,
+    "news_new": 305,
+    "calls": 2,
+    "error": "",
+    "times": [
+      "1206"
+    ],
+    "picks": [
+      {
+        "seat": "뉴스",
+        "title": "삼성전자·SK하이닉스 주가 반등",
+        "easy": "미국 반도체주가 강세를 보이면서 삼성전자와 SK하이닉스 등 국내 반도체 주가가 나란히 올랐습니다. 코스피가 2% 넘게 오르며 5000선을 회복했는데요. 증안펀드 기대감까지 더해지면서 투자심리가 살아났다는 말이에요.",
+        "score": 0.7,
+        "macro": [],
+        "n": 7,
+        "arts": [
+          {
+            "t": "코스피, 2%대 올라 5000선 회복…SK하이닉스 5%대 급등",
+            "s": "매일경제 마켓",
+            "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1XRTNRVXVqa0FzU2xNLTQ1cmY3eFJWTFh0NEdkUHByZ0o5U0ZDRjVWRE4zVnVNODNZa2ZsOXQ5aVlqMXdNQWdKUnJydENJa21Wc1E?oc=5"
+          },
+          {
+            "t": "美 반도체주 훈풍…삼성전자·SK하이닉스 동반 강세 [특징주]",
+            "s": "에너지경제신문",
+            "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBFSkxWeDBmUS1BNnFpSmZEQlpTbkZXbGdETjhVSTJpYllibXJrU1d1U1NQUDR6dmtGaDhYTWg1R1FadmFGVXdweTQ2amFBVzd4R0k1ZFVSM3lyd1J1Qm1IbGdPTQ?oc=5"
+          },
+          {
+            "t": "美 반도체지수 4.7% 반등…삼성전자 3%·SK하이닉스 7%↑[핫종목]",
+            "s": "뉴스1",
+            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ENFg0bG95cnFrbEc1ZXFOQXRhbEY1MzNzRnpOejM5bmFRSHdLcGZZM1hSbmNfMTBHanJGZ2czb0s0YTVtSkg4am1uMjQ4bmUtLWlHd3RycEJZUzg?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "서부발전 대규모 ESS 사업 수주",
+        "easy": "서부발전이 전남과 전북, 충남 등에서 총 288MW 규모의 에너지저장장치 사업을 따냈습니다. 전력망의 핵심 인프라를 확충하는 일인데요. 신안과 무주, 논산 등의 지역에서 사업을 확보하면서 대규모 전력 설비를 다루게 됐다는 장점이 있거든요. 쉽게 말하면 서부발전이 육지 ESS의 26%를 차지했다고 보입니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 6,
+        "arts": [
+          {
+            "t": "서부발전, 전남·전북·충남 대규모 ESS 사업 수주",
+            "s": "데일리안",
+            "u": "https://news.google.com/rss/articles/CBMiggJBVV95cUxONTVnZ3M5bDJab2tjeTAyQ21nTmxhdjZudy05LVpFUWN1N3A0ci1nM1pEZktOdVpfY0MzUlotNU5ONVJvSVEwTHpWeHBIcHhzMjdtWV85XzVGVTJveGVuTmVQZVNhV3lyUW1kcjRIREF2THFydVpRYmdEbmctZS1EMHVFUVN6WW1CckY4VDAzSHBEelV1eHBnVnN4b19uRXRqQ2xwWmZqRUdRNnpnOG1EN2duUlpuN1pMYkVhVjVTSVFtMUNpYnBQX0lMZ0E4VklycURxN2lTNlQ0VEdXdUlTUnhybHJTNVlVbElwYWxnZF9tb3JpV3EwQjJ0SERFOXhkOGc?oc=5"
+          },
+          {
+            "t": "서부발전, 전남·전북·충남 대규모 ESS 사업 수주했다",
+            "s": "에너지데일리",
+            "u": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4T0drNjkxRUZiMnJYRUNkWEI3RV9pSkJDVVZYUkNNWlFsY09CMFZ6T29JVVE2djROSE5IeDRoTjZwTU0xMC1rbmNFUFR4Y2MyN01ac3JweHNDVmhMdlhsNkFzZ0pMdE10WUcyeHpLdk51UQ?oc=5"
+          },
+          {
+            "t": "한국서부발전, ESS 중앙계약시장 3개 사업 확보…288MW 규모",
+            "s": "더트래커",
+            "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5jelFJYURlamFqSEtIeFhfbGN0aXdQanM1X2c3bHk2RlhkWE0xNjc5MWxVYTRFYXZLYk1STjZxNmtRZlJZMHFnLVVaUld5NVRWNk1QSm9RbnA?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "SK에코플랜트·효성중공업 협력",
+        "easy": "SK에코플랜트와 효성중공업이 손을 잡고 인공지능 데이터센터의 전력설계를 고도화하기로 했습니다. AI 특수로 데이터센터 수요가 늘어나는 상황에서 차세대 전력 인프라를 함께 개발한다는 건데요. 시스템 통합 역량을 키울 수 있다는 장점이 있습니다. 뭔 소리냐면 전력 공급 설비의 완성도를 높여 시장에 대응한다는 말이에요.",
+        "score": 0.6,
+        "macro": [],
+        "n": 6,
+        "arts": [
+          {
+            "t": "SK에코플랜트, 효성重과 AI 데이터센터 전력설계 고도화 '맞손'",
+            "s": "전자신문",
+            "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5zNVJoRlUyUktNMmVoalhGc2lfMDJvN3pSUUxXTXVCOFNKVk5oQlVJTjZCWWFVcy1WRjBwQ2lDYWxhSngyQ1JKTkVueFhWUQ?oc=5"
+          },
+          {
+            "t": "SK에코플랜트, 효성중공업과 AI데이터센터 전력설계 고도화 맞손",
+            "s": "연합뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wdDBacklZemQ2aVl0UHZvdUFkSV9uTVZ3a0NyTjJvQU10QXVOdmg2MkQzS3RXRUdFU3RaeVBRZDE2Q0ljN0YxekZGb2tWc0FGZHpfelJueWZzQmfSAWBBVV95cUxPbklONEV6S2hWNENEamxMdUtiaE13NmdnaVpSank0RnIwY3RBNTBULW9jSzlMeERSWTN6TmVXMlV5eVl6akwtOWFDT0hEb3VjRDBfQ1VWcGxBdGVKRC1CVzY?oc=5"
+          },
+          {
+            "t": "SK에코플랜트·효성중공업, AI 데이터센터 전력 인프라 협력",
+            "s": "뉴데일리 경제",
+            "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5zV192MkRfRGp3bnU4a0lqem1sd1ZDQTF6RHhkR1Fpd2dEbjBoYWE5TWxxR1NILVZFMzQ4Mk4zVEt3bVk1bm1UZG9td1Rrd2JqaFFjdFdzWS1vdFItZmNZdWFyam1NeEoza3VZNExtSUQ2S09OQkxER0F5b9IBgAFBVV95cUxPelJTQmtqSTdvbHo5VGRIU1JncHBlZUhVVUhEZFFRWTMxV0U2amhwZGozXy15Y0tHQ2lhc1hDMmY2T2hDcWtSeTZPa3lWbjg2NU5nUm1SSkJPR0hINTN2YWxld1lsWUpzQVFBdmpuNDBwdFduTENqYzgwU3VBVXNkcA?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "인천 남동구 재정 효율화",
+        "easy": "인천 남동구가 쓰지 않는 땅을 팔고 전기요금 계약을 고치는 등의 방식으로 재정 효율을 높였습니다. 유휴부지를 매각하고 새는 전기요금을 바로잡아 9억7500만 원을 벌어들였다는 건데요. 예산을 아끼고 자산을 효율적으로 썼다는 장점이 있습니다. 쉽게 말하면 남동구가 9억7500만 원의 재정을 확보했다고 보입니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 5,
+        "arts": [
+          {
+            "t": "인천 남동구, 안 쓰는 땅 팔고 전기요금 계약 고쳐 9억7500만 원 벌었다",
+            "s": "한국NGO신문",
+            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5fYk5MY1h5Z1FBdEF6SEtBV0JfUGV3OHdsU0Q0Nld1VnVRNGdFaFcyVnZkSERILWdCZnRVanlEa2gtS25ndXNwWG5ua0lFXzZURUVfVF81SzR4NllCakN6enRhR1hfT3Vf?oc=5"
+          },
+          {
+            "t": "인천 남동구, 재정 효율 높인다...잠자는 땅 팔고 새는 전기요금 막고",
+            "s": "인천뉴스",
+            "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE43bC1wWFIwNU1JdkJ0MXZWdVB6YUxiYThTN2VJNHYyUWVvM1hNOXhtWlFCd0ttVWdWbXJoa3NFRG10aE1yQmtDZnk4QWtmSmFuU1pnTHdqUDItbjA4UG5iTnFIdkdqck9KaldtWjg4UQ?oc=5"
+          },
+          {
+            "t": "인천 남동구, 유휴부지 매각·전기요금 정비로 9억 7500만 원 재정 효율화",
+            "s": "중도일보",
+            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YQkxheUVSeGkzeTdLNDROZDBYX1lpdF9BRlF5b2ZkZ0hxRGo4Q1NtZm1KV0h1MndieTRXamV6SHc2UmFJdUdmTE50Rk5jR25hZjNWM3ctVWtrYlp0Rmo5NndzQTg?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "젠슨 황 미 의회 청문회",
+        "easy": "젠슨 황 엔비디아 최고경영자가 미국 의회 청문회 증인으로 출석하는 가운데 여야가 강경 조사를 예고했습니다. 칩의 중국 유입과 관련해 신뢰할 수 있는지 추궁하겠다는 건데요. 아시아 경제와 엔비디아의 의존 관계가 도마 위에 올랐다는 분석이 나옵니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 5,
+        "arts": [
+          {
+            "t": "이번 주 엔비디아 청문회‥\"초점은 앨리스 황\"",
+            "s": "MBC 뉴스",
+            "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1odURuNVRRLThHa2VlZGVWQzZ3TGF6VnVra3FwT25uZVM5QWdDRGdCNGtFcW5TaGJJSUJIeGNybjR1V0JXdG1YendfODA3T1dVRTB2dTNnem9la2NWaHNmci1JY0pXRjFKRFh6N3dPQno3dW1tV1ZJ0gF3QVVfeXFMT082aHNsdEVyLVBEcVphemlUdUdIdXY4TkFZdk9hNkpNRnF5TTJrQ3RfRFc1UVF3N2VHU0NEUXFHdlBJZ3EyRU1zMkJyN2pFazB3bUViZDRMekFrYUxZTGlldzVrRVRLVUg5Y2htTXpCcVNOdklyWk0?oc=5"
+          },
+          {
+            "t": "이번 주 '젠슨 황 청문회'...여야, 강경 조사 예고",
+            "s": "YTN",
+            "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5rZFk2VkNPWmMtendEclZDUVRjSUVaTjBTeHpvVTA4TEZxZFZEakJveVVIMUtyby1PN1c2bUM4WDhWQ1hIOGNXd1loSjEtTURWaWI4VWo4cms0eUUxcmc?oc=5"
+          },
+          {
+            "t": "젠슨 황, 이번 주 잇따라 의회에…발언 '촉각'",
+            "s": "SBS 뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBwd2QxU3g5bGl5YTFVSlZPeWRNMXlaWERGZWwzMjVOa2FsazREc2R1RmFLUnAtU0lPNjdSc0dMcG9FZWx0a1U5bmJtTE4wU0lLMzNjcGhEQlNRUVdLdWM3SDdoQ3NnZ9IBZkFVX3lxTFBwd2QxU3g5bGl5YTFVSlZPeWRNMXlaWERGZWwzMjVOa2FsazREc2R1RmFLUnAtU0lPNjdSc0dMcG9FZWx0a1U5bmJtTE4wU0lLMzNjcGhEQlNRUVdLdWM3SDdoQ3NnZw?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "거시",
+        "title": "“12월 코스피 탈탈 털릴 수도?”…젠슨 황 청문회·연준 금리 인상 주목 [잇슈 머니]",
+        "easy": "",
+        "score": 0.5,
+        "macro": [
+          "금리",
+          "연준",
+          "코스피"
+        ],
+        "n": 1,
+        "arts": [
+          {
+            "t": "“12월 코스피 탈탈 털릴 수도?”…젠슨 황 청문회·연준 금리 인상 주목 [잇슈 머니]",
+            "s": "KBS 뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1kbUJmU2VpNnh4WmM3dDJHaU9IOF8waXp2MnhFZWdKQ2tibFQ3bW0zdlFFSl9Wb01hZ3pZcXcycWhkS2tQTWVuR2M2MVRja2FmVnZWVnpNT1QzT2s?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "거시",
+        "title": "한국은행 기준금리 인상",
+        "easy": "한국은행이 기준금리를 3.25%로 인상하면서 시중은행의 예·적금 금리와 주택담보대출 이자 부담이 커졌습니다. 대출 금리가 연 5%에 육박하는 등 차주들의 고통이 커진다는 단점이 있는데요. 반면 예금금리도 함께 올라 4%대 상품이 속속 등장하고 있거든요. 금리가 오르면서 가계의 이자 부담과 은행권 금리가 동시에 움직이는 셈이에요.",
+        "score": 0.3,
+        "macro": [
+          "기준금리",
+          "한국은행"
+        ],
+        "n": 7,
+        "arts": [
+          {
+            "t": "한국은행, 기준금리 3.25%로 인상…주담대 이자 부담 커진다",
+            "s": "뉴스후플러스",
+            "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0yZlEwTHlqcWJ4ZW51elJHQm9DOTJNU3RrU19mSkY5MzBfSGlJVXVTZUhRdmlIQ043djRHRl80eHVVTmFkTjhBU19yckM3RzdHR2FhNU5aQnJGdzJhcUIwbUhvYm9OVG9WRllENkpn?oc=5"
+          },
+          {
+            "t": "기준금리 인상에 은행 예금금리 줄줄이 오른다, 연 4%대 상품 속속 등장 💰",
+            "s": "뉴닉",
+            "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRdlNsZXh2dE42OFlCNko5azFOZHNDNFNHV1VFQzVmZS1pcGlvZGdkSGNoMWRXWkJLWDdEcmpWM0tCNjZsR3h3ZWpjSm82a2ZfRHBr?oc=5"
+          },
+          {
+            "t": "한은 기준금리 인상에 시중은행 예·적금 금리 줄인상",
+            "s": "서울경제TV",
+            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tcWR5ekxPNnlFaUd4bFZ6NWF3SnlDNzljOWpFM0lVdUVyQUZqVGRpSWNWZ1ZiQmlJLUtUTXk2dWVHWE90YVdlNkZ2bVZyRW11YmoxcXlfUHJtdnkycXRyODNFcGY?oc=5"
+          }
+        ]
+      }
+    ],
+    "source": "v2_secretary/결과/갱신/2026-11-30_1206.json"
+  },
   "flows": {
     "day": "2026-11-30",
     "same_day": true,
@@ -1357,14 +1542,16 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-11-30",
-      "start": "2026-11-30 11:39:55",
+      "start": "2026-11-30 12:06:44",
       "by": "github",
       "where": "GitHub",
-      "mode": "indicators",
-      "end": "2026-11-30 11:40:18",
-      "secs": 23,
+      "mode": "refresh",
+      "flows_retry_exit": 0,
       "indicators_refresh_exit": 0,
-      "calls": 0,
+      "end": "2026-11-30 12:08:41",
+      "secs": 117,
+      "exit": 0,
+      "calls": 2,
       "result": "ok"
     },
     "last_auto_run_source": "v2_secretary/data/auto/runs.jsonl",
@@ -18566,12 +18753,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 3번 · 장부 새 줄 5개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 15.3초",
+        "line_out": "내보냄: 오늘 받기 4번 · 장부 새 줄 5개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 15.3초",
         "metrics": {
-          "in": 3,
+          "in": 4,
           "out": 5,
           "calls": 0,
-          "secs": 52.0,
+          "secs": 65.1,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -19046,9 +19233,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1062초 · AI 26콜 · ok · 그 뒤 낮 갱신·지표만 2번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1062초 · AI 26콜 · ok · 그 뒤 낮 갱신·지표만 3번",
         "metrics": {
-          "in": 3,
+          "in": 4,
           "out": 1,
           "calls": 26,
           "secs": 1062.0,
