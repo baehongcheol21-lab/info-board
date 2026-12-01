@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-01",
-  "generated_at": "2026-12-01 20:44:04",
-  "made_iso": "2026-12-01T20:44:04+09:00",
+  "generated_at": "2026-12-01 21:11:23",
+  "made_iso": "2026-12-01T21:11:23+09:00",
   "freshness": {
     "lines": [
       "실패 단계 1개",
@@ -13,106 +13,84 @@ window.PANEL_DATA = {
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
   "refresh": {
-    "tag": "1606",
-    "made_iso": "2026-12-01T16:06:23+09:00",
-    "new": 449,
-    "news_new": 329,
+    "tag": "2108",
+    "made_iso": "2026-12-01T21:08:54+09:00",
+    "new": 542,
+    "news_new": 370,
     "calls": 2,
     "error": "",
     "times": [
       "1206",
-      "1606"
+      "1606",
+      "2108"
     ],
     "picks": [
       {
         "seat": "뉴스",
-        "title": "중국 로봇 수출 통제",
-        "easy": "중국이 희토류에 이어 휴머노이드 로봇과 보행로봇 등의 첨단기술 수출 통제를 확대했습니다. 군사 전용 우려와 안보적 이유가 배경인데요, 글로벌 공급망 장악력을 높이려는 조치로 보입니다.",
+        "title": "중국 휴머노이드 로봇 수출 규제",
+        "easy": "중국 정부가 군사 전용과 안보 우려를 이유로 휴머노이드 및 보행 로봇 등의 수출 통제를 강화했습니다. 그게 뭔 소리냐면, AI칩과 희토류에 이어 첨단 로봇 기술까지 공급망 통제를 넓히겠다는 말이에요. 쉽게 말하면 글로벌 피지컬 AI 공급망에 큰 격변이 생길 수 있다는 겁니다.",
         "score": 0.6,
         "macro": [],
         "n": 7,
         "arts": [
           {
-            "t": "희토류 이어 로봇까지…中, 휴머노이드·보행 로봇 수출 제한",
-            "s": "www.ebn.co.kr",
-            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Rak1mXzRNRlZQaWhBb05Nem40Y1NGeXVZVmNsakhBZWpvZHZPWXQ5WjdYdnpjTUNwZklYLTFlU1EtakRBcjY2T3VlN0l4YTluVHp3Rk9WeE9VQklXNThmUFd1SXVWRFIx?oc=5"
+            "t": "中, 휴머노이드 로봇 수출 규제 강화…군사 전용·안보 우려에 美와 기술 경쟁 확대",
+            "s": "더구루",
+            "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ScTh2ckRSLXBhWHZrTi1CZ05VVkRRczNXVVFrZXk2RnJEWXRRSk1GdjU5Vk96U2c4T3NDV25Eb2VidVVaWmdQdXhBeDV3RXRRTGpUZUVTVDBZNGVPalVkSWNKYw?oc=5"
           },
           {
-            "t": "테슬라 옵티머스 어쩌나…중국, 휴머노이드 로봇·관절·AI 수출 통제",
-            "s": "지디넷코리아",
-            "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5MmMzanZiTVQ0cmZfdUFmSWlRUFBHMmF0cEp4a0tYZUtqRTVwRDJuWWpjX1FJTWRaNkpKVlBqaE9SUC1kQmJwQVJlN3pfS0pGWkxQdVJ3?oc=5"
+            "t": "[글로벌 이슈 & 분석] AI칩·희토류 다음은 로봇”…中 보행로봇 수출통제에 ‘피지컬 AI’ 공급망 격변",
+            "s": "코리아포스트 한글판",
+            "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5VVUNvU3V6ZGU4YVd4SkFOdkpvei1TY0NSVVd3R3FNZmotaTNrZnBZZE50X0o5elpDQUVaZE5Dd2dlNTFGdVVCQWs3SUMyMHRkNW52cW1iVjBhb0JfVTZvanc1eW85MjVwSzF1Mnp3?oc=5"
           },
           {
-            "t": "중국, 고성능 휴머노이드 로봇 수출 허가제 시행으로 기술 통제 강화",
-            "s": "글로벌이코노믹",
-            "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYTJqTFlzMnVMMWNrSUZBSWJ4d19mWnBqbWtGQldSd0lLZ1FGSHAyRHBUX2tNbEJuR1dXMnk5b004amRNbnN4amxhaXR3U2p5VHJocktSSHNIYW9CYzJjaHJQcm9JcE03Z2twSlNqelhESWQwbEhSMm1WSm5DWU1vdzFtMVR0TGpC?oc=5"
+            "t": "희토류 이어 로봇도 수출 제한, 중국의 공급망 장악 속도",
+            "s": "이데일리",
+            "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQjJnaUlBY2JUTFhKR2tTWlBqSVJQcmFHcFpEQm4zRTlLRFZuY3FiVHRfTzlIanVzSlRDU25WWFFyVFVHWlFweXBNbTJ6NUVvT2VvcHBYaG9oOWV2TWxUOFk0dGMyQ3FURFczbjl6bnRNbzVPdFg1SGZwZ3JxWEVhcw?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "당진시 전기요금 감면 건의",
-        "easy": "당진시가 발전시설 밀집지역의 산업용 전기요금을 추가로 감면해 달라고 건의했습니다. 충남시장군수협의회 등을 통해 지속적으로 요구하고 있는 사안인데요, 지역 주민의 부담을 덜고 형평성을 맞추기 위한 조치라는 설명입니다.",
+        "title": "11월 수출 역대 최대 기록",
+        "easy": "한국의 11월 수출액이 1216억달러를 기록하며 월간 기준 역대 최대 실적을 경신했습니다. 그중 반도체 비중이 50%를 처음으로 돌파했는데요, 메모리 가격 상승이 이끌어낸 신기록이지만 대미 무역흑자 해소와 같은 과제도 함께 안고 있습니다.",
         "score": 0.6,
         "macro": [],
-        "n": 6,
+        "n": 7,
         "arts": [
           {
-            "t": "당진시, 발전시설 밀집지역 산업용 전기요금 추가 감면 건의",
-            "s": "뉴데일리 충청세종",
-            "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00TnZSZWFoTVNWMm54OGJZaE9LTWRxZVdidGJ4YXBiVlJqRXJhOXhwMmRrZWhrTGJ5RVpZd0FIb3d6N3R6b3VDRTdjMlR5SGJfbzBuMC11X1RyT19jR1oxcmpEQ3hLTkhhR0RtS3IxSWVnek04VVQ5c1llWERpcmvSAX9BVV95cUxNNE52UmVhaE1TVjJueDhiWWhPS01kcWVXYnRieGFwYlZSakVyYTl4cDJka2Voa0xieUVaWXdBSG93ejd0em91Q0U3YzJUeUhiX28wbjAtdV9Uck9fY0daMXJqREN4S05IYUdEbUtyMUllZ3pNOFVUOXNZZVhEaXJr?oc=5"
+            "t": "11월 수출 또 '역대 최대'…반도체 비중 50% 첫 돌파",
+            "s": "한국경제",
+            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3eXJONlZMdmpyM0xLZERXeDdSdElRdUY0MXp0a1JOaEx0dm5ObDFfMVNwLTNocjFkelgxaldLSUVaSWNtcUhhTTdDV0hfOTFjbGJpeV9wMXdOQQ?oc=5"
           },
           {
-            "t": "당진시, 발전시설 밀집지역 전기요금 추가 감면 건의",
-            "s": "전국매일신문",
-            "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lcjNuZHRVY0dsUUpwaDZDRW1kRXNxVGhuTHIwUDkyMUQxMVpzMm9oQWp6Y0FacDAzZVBCclkyZE14cjhKTFJNTEJmamtqM3k0N25BOHBJR3pWdlB0MElwcG9aS2tFcFhqTVMzdUVB?oc=5"
+            "t": "11월 수출 1천216억달러 사상 최대…반도체 비중 50% 넘겨(종합2보)",
+            "s": "연합뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xU1BLVGlja3VucHFCSkJkQ2h5NGtCMThWMUhYdHVzVFhnZGlKamZuNVBISHp3RW9FaDNIc0hzU1JCSC10RGw5SF9HQzQ2TUhrbVZ2QmlMT1FoWlRjYXcza9IBYEFVX3lxTE0xU1BLVGlja3VucHFCSkJkQ2h5NGtCMThWMUhYdHVzVFhnZGlKamZuNVBISHp3RW9FaDNIc0hzU1JCSC10RGw5SF9HQzQ2TUhrbVZ2QmlMT1FoWlRjYXczaw?oc=5"
           },
-          {
-            "t": "당진시 “발전소 밀집지역 산업용 전기요금 더 깎아야”",
-            "s": "당진시대",
-            "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9yR09LeHN5N2RkVUhvdXg5SWMzX1ZYb3p0UlFoOVJ6OUxWMHNRbGtxY09NTGlwT2hBZklnUkdVM1NiTXJPVUdSOFdNYWk1c0ZTQ2dEaFB2bDIxUFJWVF9ubGdRRGdRRmstcTlSRjk2a9IBb0FVX3lxTE9yR09LeHN5N2RkVUhvdXg5SWMzX1ZYb3p0UlFoOVJ6OUxWMHNRbGtxY09NTGlwT2hBZklnUkdVM1NiTXJPVUdSOFdNYWk1c0ZTQ2dEaFB2bDIxUFJWVF9ubGdRRGdRRmstcTlSRjk2aw?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "11월 수출 사상 최대",
-        "easy": "우리나라의 11월 수출액이 1216억 달러를 기록하며 월별 기준 사상 최대를 경신했습니다. 올해 누적 수출도 1조 518억 달러를 넘어섰는데요, 반도체 수출이 630억 달러에 육박하며 성장을 이끌었다는 분석입니다.",
-        "score": 0.6,
-        "macro": [],
-        "n": 5,
-        "arts": [
           {
             "t": "11월 수출 1,216억달러로 또 역대 최대…올해 누적 1조 518억달러",
             "s": "KBS 뉴스",
             "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3UXZjUHV5QThUWS0xQmdaTDBRZFplMXZ4UXJvRkljbGxOX0djTlduLW1FZEVlQ21kTFVKd2lSY2dXd3BFNVFQMDlaNERnLUZQS3Rab2s2M1dKN2d5MFFrdl9EUGo1QQ?oc=5"
-          },
-          {
-            "t": "11월 한국 수출 1216억 달러로 역대 최대, 반도체 수출 630억 달러 육박",
-            "s": "비즈니스포스트",
-            "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1URFd2T1dQdUhKbHdLSEhGUXhWQm9LVVcyQVIyeDFROUtWNkVoUTR4YVBJdnVoSU4xUEdmWmIzdENtQXQ2bGtxN3dJS2xKY0lvYkE3WVotS1N2alU4dW5zX25ISHRoR1NqdFVsdU9sS29McG8?oc=5"
-          },
-          {
-            "t": "11월 수출 1216억달러 '사상 최대'…반도체도 630억달러로 최대",
-            "s": "금융소비자뉴스",
-            "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVOWIxX19yZDFXSlFkdTFwUVNTOUYwRGpiZE80ckhNc3hkNXFUWGN1bTliUVhOS3FaelpMLU45ZDVWMWdXR3YyZXg1ZC11NDFNWDFqT2hOZHZiSEktLXFvMEp1SGtVVWcyX3c?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "[마켓라이브] 코스피 5300선 돌파…美 반도체 훈풍에 SK하이닉스 3%대 상승",
+        "title": "[T나는 증시] 12월 '산타 랠리' 올까...연준 금리·젠슨황 청문회 변수",
         "easy": "",
         "score": 0.6,
         "macro": [
-          "코스피"
+          "금리",
+          "연준",
+          "증시"
         ],
         "n": 1,
         "arts": [
           {
-            "t": "[마켓라이브] 코스피 5300선 돌파…美 반도체 훈풍에 SK하이닉스 3%대 상승",
-            "s": "한국경제 증권",
-            "u": "https://www.hankyung.com/article/202612010500i"
+            "t": "[T나는 증시] 12월 '산타 랠리' 올까...연준 금리·젠슨황 청문회 변수",
+            "s": "티제이비",
+            "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9YSjliRWFCbVRFTTVyZ09CeHZVaWlRekUwMVlyUkxSS1YwRXJSbzlnd2U2YWsyd2w3SWMzM29UdXNmNUExSXI0bnFIaDFwOEFRSTU0OGRCakdqVFBS?oc=5"
           }
         ]
       },
@@ -132,53 +110,58 @@ window.PANEL_DATA = {
         ]
       },
       {
-        "seat": "거시",
-        "title": "“내년 코스피 8500까지 열려 있다”…하나증권이 꼽은 증시 주도주는",
+        "seat": "뉴스",
+        "title": "GPU를 넘어 메모리로 확장되는 AI 반도체 경쟁…HBM5가 바꾸는 삼성전자와 SK하이닉스의 미래",
         "easy": "",
-        "score": 0.3,
-        "macro": [
-          "증시",
-          "코스피"
-        ],
+        "score": 0.6,
+        "macro": [],
         "n": 1,
         "arts": [
           {
-            "t": "“내년 코스피 8500까지 열려 있다”…하나증권이 꼽은 증시 주도주는",
-            "s": "매일경제 증권",
-            "u": "https://www.mk.co.kr/news/stock/12222640"
+            "t": "GPU를 넘어 메모리로 확장되는 AI 반도체 경쟁…HBM5가 바꾸는 삼성전자와 SK하이닉스의 미래",
+            "s": "시사프리즘",
+            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzUi1EaWVNdnh4eW9EcGVMeXhEd2NKclFFd1BnSTMzMmZNZjNRT25tSXhHTU5fOHNSNXE5bHpqYW5PbXkzOEFHek5QRlpTYURRUndtV1ZnVnptRlRrN0l0UGx6cE01WUwt?oc=5"
           }
         ]
       },
       {
         "seat": "거시",
-        "title": "모건스탠리 한은 금리 전망",
-        "easy": "모건스탠리가 한국은행이 내년 기준금리를 두 차례 더 인상해 3.75%까지 올릴 것이라는 전망을 내놓았습니다. 강한 성장 전망과 물가 안정을 우선시한 대담한 베팅이라는 평가가 이어지고 있습니다.",
-        "score": 0.2,
+        "title": "FT \"한국 주가 부양책은 임시방편\", 미국 금리 인상 리스크에 글로벌 증시 불안",
+        "easy": "",
+        "score": 0.3,
         "macro": [
           "금리",
-          "한은"
+          "증시"
         ],
-        "n": 3,
+        "n": 1,
         "arts": [
           {
-            "t": "모건스탠리 \"한은 내년 금리 2번 더 인상‥3.75%까지 올릴 것\"",
-            "s": "MBC 뉴스",
-            "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5JcU01LVg1TDFvZ21KVG9SaVJqLWx0NEN1Wk5pcDFiWlVyZDFoVWhoc29FTDBJeHVjMENSUjhSWGJSTzZET29jb0Q1Qm1jdTlrZnlUd21uRWRRODlBZzZUZVd3bFB5YnYtM1BjcjJfVGlIRnhW0gF0QVVfeXFMT3dDLW5idmdhRk1neGtjOUp5UHpTeHZqb0ZVNmdtTEtRX0ZzWE5ubFljdE5CRmdpcDBPVm1oOFgxVHdvT0wwS2kxQmJfWmdBMG1nNVBJeE9qMzZRTC1KdDlZM1JEMnVPRGlVTzRJOE5SOEJ6RHo?oc=5"
-          },
+            "t": "FT \"한국 주가 부양책은 임시방편\", 미국 금리 인상 리스크에 글로벌 증시 불안",
+            "s": "비즈니스포스트",
+            "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9xVVhJczluZmxDcTdiOG14cTdPbWtJdEx3d0FPazhCUW5Gc3UwczB5bnRhSGhXdDdqZVh0dW4xa3lScUdmZUxpMi1YeWhZQTVkQzkySjYwVXRaWi1HUWZRVDZMYXdPU3ZUT3VIcF9QT2dMOU0?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "거시",
+        "title": "증시 상승 속 국고채 금리 일제히 올라…3년물 연 3.693%(종합)",
+        "easy": "",
+        "score": 0.3,
+        "macro": [
+          "금리",
+          "증시"
+        ],
+        "n": 1,
+        "arts": [
           {
-            "t": "모건스탠리 \"한은 내년 금리 2번 더 인상…3.75%까지 올릴 것\"",
-            "s": "연합뉴스",
-            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZQTFEMGJDZ1RqcnNUNTAycU5yRFVITGs2TWU3LXFxVzBOb1N3QnFSTi1IOWlpLUlvZHNjWElYQ2ZBN0FEOExwamhSM0JQbFJrRkpGcllOVTFlblXSAWBBVV95cUxOYVI1c3Z3RUM0R1E0eDl6cVMyQzJreldneV9Zcl9sNkJjNjFnaEVYZExfLU1KejkwbDBEVmFObDJJQnpPMGRkRUtVajlCVWJrakdIaXVyTEMzOXYzbWotejI?oc=5"
-          },
-          {
-            "t": "모건스탠리 \"한은 내년 기준금리 2번 더 인상‥3.75%까지 올릴 것\"",
-            "s": "금융소비자뉴스",
-            "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BdVR5VGVIR295S2pLRy1iN1NRQmFvTFVHT3QtcjAyM19iRFQxek5GakFqd1RHNXlseHBUNTFyUnh0TjhnZmwtRjE2YkNpeFlFbW1MN2lwWGhzZTdraHBCZUIyT3JBVDhqNnc?oc=5"
+            "t": "증시 상승 속 국고채 금리 일제히 올라…3년물 연 3.693%(종합)",
+            "s": "연합뉴스 경제",
+            "u": "https://www.yna.co.kr/view/AKR20261201159351008"
           }
         ]
       }
     ],
-    "source": "v2_secretary/결과/갱신/2026-12-01_1606.json"
+    "source": "v2_secretary/결과/갱신/2026-12-01_2108.json"
   },
   "flows": {
     "day": "2026-12-01",
@@ -1645,14 +1628,16 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-01",
-      "start": "2026-12-01 20:43:41",
+      "start": "2026-12-01 21:08:53",
       "by": "github",
       "where": "GitHub",
-      "mode": "indicators",
-      "end": "2026-12-01 20:44:04",
-      "secs": 23,
+      "mode": "refresh",
+      "flows_retry_exit": 0,
       "indicators_refresh_exit": 0,
-      "calls": 0,
+      "end": "2026-12-01 21:11:22",
+      "secs": 149,
+      "exit": 0,
+      "calls": 2,
       "result": "ok"
     },
     "last_auto_run_source": "v2_secretary/data/auto/runs.jsonl",
@@ -20250,12 +20235,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 6번 · 장부 새 줄 21개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 16.3초",
+        "line_out": "내보냄: 오늘 받기 7번 · 장부 새 줄 21개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 16.3초",
         "metrics": {
-          "in": 6,
+          "in": 7,
           "out": 21,
           "calls": 0,
-          "secs": 161.9,
+          "secs": 183.5,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -20730,9 +20715,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 954초 · AI 61콜 · partial · 그 뒤 낮 갱신·지표만 5번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 954초 · AI 61콜 · partial · 그 뒤 낮 갱신·지표만 6번",
         "metrics": {
-          "in": 6,
+          "in": 7,
           "out": 1,
           "calls": 61,
           "secs": 954.0,
