@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-01",
-  "generated_at": "2026-12-01 04:37:35",
-  "made_iso": "2026-12-01T04:37:35+09:00",
+  "generated_at": "2026-12-01 12:09:24",
+  "made_iso": "2026-12-01T12:09:24+09:00",
   "freshness": {
     "lines": [
       "실패 단계 1개",
@@ -12,7 +12,182 @@ window.PANEL_DATA = {
     "pc_locked": "",
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
-  "refresh": {},
+  "refresh": {
+    "tag": "1206",
+    "made_iso": "2026-12-01T12:06:56+09:00",
+    "new": 400,
+    "news_new": 307,
+    "calls": 2,
+    "error": "",
+    "times": [
+      "1206"
+    ],
+    "picks": [
+      {
+        "seat": "뉴스",
+        "title": "엔비디아 젠슨 황 청문회 논란",
+        "easy": "엔비디아의 젠슨 황 CEO가 미국 의회 청문회 출석을 앞두고 민주당 인사들을 영입하며 대응에 나섰습니다. 트럼프 일가와의 금융 관계 등 이해충돌 논란이 불거진 가운데, 칩 수출 감시 강화와 미판매 서버 문제 등이 겹치며 시험대에 올랐다는 평가입니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 15,
+        "arts": [
+          {
+            "t": "트럼프 일가, 엔비디아와 10여건 금융·사업 관계…이해충돌 논란",
+            "s": "한겨레",
+            "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1qekw1Ung1LUlPTGxHd0p1N3NLeUl4cWs2ZzJmYV90NmxiWHVZN051eElxZlA4RDBjQzVuUDNUTVNhcjVpUnM0ZHhfVTd1aHNnVzlEdHQ4NWtiVFhUYW1xTzFVOWduNXlRbHhLV1hqZw?oc=5"
+          },
+          {
+            "t": "엔비디아 칩 '취소' 잇따라…미판매 서버와 임대료 하락",
+            "s": "SBS Biz",
+            "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9KUndfQ0dqcHZNZ3VhTmFxTmhGTXRRb2RkamFRazlyNzU1Y2d3Qm9CTi1FaksxVXJaVWc3c0ZHbG1lWER3S0M0SFVFV0o5RnBkcGxn0gFYQVVfeXFMUHR6TGlmU3JIU1BkeE9lQ3hiYW1kM0lyWlBvbjVWT2tVZlM1WjltbUF2d1Y0M3ZocjBMYUI2aGwwb1RldzZ3V3RIZEFJRHhkYy16UE9qWS0wdQ?oc=5"
+          },
+          {
+            "t": "엔비디아, 해외 AI 클라우드에 GPU 추적 의무화...준법감시 책임자 신설",
+            "s": "AI타임스",
+            "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9HV25vX3Vhc0p5eXdobUZJM1poUkJfbU9CbUUxQy00THl0YVR2aTBuemc0NDlXd3NvMHlkSDJpdThNelBna0Q0bkhURWdWZW4wR0xoVDlET2p5QmhHWVhyTGJWN2xWdDR3NUE?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "11월 수출 역대 최대 실적",
+        "easy": "우리나라 11월 수출액이 1216억 달러를 기록하며 사상 최대치를 경신했습니다. 반도체 수출이 630억 달러에 육박하며 전체 수출의 절반 이상을 차지했는데요. 올해 누적 수출액도 1조 달러를 돌파하며 세계 네 번째 수출 1조 달러 국가가 됐다는 소식입니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 11,
+        "arts": [
+          {
+            "t": "韓 수출 새 역사 썼다…11월 1216억 달러 '역대 최대'",
+            "s": "전기신문",
+            "u": "https://www.electimes.com/news/articleView.html?idxno=375512"
+          },
+          {
+            "t": "韓 수출 새 역사 썼다…11월 1216억 달러 '역대 최대'",
+            "s": "전기신문",
+            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAySzcxalYxa2tfdE5lYkpBUmRoSGgwT2NhUTJ5TDIxTWU1U2hWT3lMZVVELVB3RHB3ek5UOWtSNGQ3WDZNelBjU25weUhoZHRhOE10N2RhX3FYZWJKMXJFS3lPZXd1a3VDNmxOTUVvb3XSAXBBVV95cUxQMks3MWpWMWtrX3ROZWJKQVJkaEhoME9jYVEyeUwyMU1lNVNoVk95TGVVRC1Qd0Rwd3pOVDlrUjRkN1g2TXpQY1NucHlIaGR0YThNdDdkYV9xWGViSjFyRUt5T2V3dWt1QzZsTk1Fb291?oc=5"
+          },
+          {
+            "t": "11월 수출 1천216억달러 사상 최대…중국 첫 300억달러 돌파(종합)",
+            "s": "연합뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1pdmVuWFd1MHp5enVQX2xjSDMxV3RwSHBJeV9SY1ZyTlBTLVpleURVSDFibkhRYkdhZy04dVZxcGhwMzhKQXJENlRFQzJBSFV5NTRWeTdpUW5fR19nZjdwcdIBYEFVX3lxTE1pdmVuWFd1MHp5enVQX2xjSDMxV3RwSHBJeV9SY1ZyTlBTLVpleURVSDFibkhRYkdhZy04dVZxcGhwMzhKQXJENlRFQzJBSFV5NTRWeTdpUW5fR19nZjdwcQ?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "미국 데이터센터 전력 수요 규제",
+        "easy": "미국 캘리포니아주가 데이터센터의 전력과 용수 수요가 급증하자 관련 법을 제정하고 보고를 의무화했습니다. 데이터센터가 전력망 비용을 전가하고 도매 전력 가격을 올린다는 지적이 나오면서, 전력 공급 여유 지역을 공개해야 한다는 목소리도 커지고 있습니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 7,
+        "arts": [
+          {
+            "t": "전력·용수 수요 늘자 캘리포니아 ‘데이터센터 7법’ 제정…2027년 시행",
+            "s": "전기신문",
+            "u": "https://www.electimes.com/news/articleView.html?idxno=375518"
+          },
+          {
+            "t": "[데이터센터 서밋 in 충청] AI 데이터센터 구축 병목은 전력…“공급 여유 지역 공개해야”",
+            "s": "전자신문",
+            "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9UcWthTHhXbTRSd3B6ay1uYmZVSTlVRV9wNHU3REpDRWxwdkplVGZ2ekFHLUFHOFNwWUFqQ3hLVlNXM0NLVzJGdlkxaXZZdw?oc=5"
+          },
+          {
+            "t": "미 정부, 데이터센터 에너지 보고 의무화 추진...1MW 이상 시설 대상",
+            "s": "임팩트온",
+            "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kNDYxcWtqdEZKbFVrQnc2b3R5SzNyd3FSc3N4YUUtWHNMY2QyQnY0VmVNNjhhVWkyT2J3WThkMFc5ZGpPTWZmaU02RzYxM09GcFZ1eVhWV0dwU3h1RFZUUnR6elhYRHhFeFE?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "삼성SDI 소듐 배터리 기술 개발",
+        "easy": "삼성SDI가 차세대 배터리로 주목받는 소듐 메탈 배터리의 수명을 기존보다 18배 늘리는 기술을 개발했습니다. 소듐은 리튬보다 저렴해 차세대 배터리 소재로 꼽히는데, 이번 기술로 배터리 성능 개선의 실마리를 찾았다는 평가입니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 6,
+        "arts": [
+          {
+            "t": "삼성SDI, 소듐 메탈 배터리 수명 18배 늘렸다…난제 해결 실마리",
+            "s": "부산일보",
+            "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5hVWlBc0xTcjlKajFhQW9XRmp3NlZ4UjZIYXlrVlctejRlelRSVjR2YkRzUktvcy11RmY5ZzM3SlpraEt1Q0JPRjhXVEtJdE1xaVAySnU3Y3pFYTFlbWg3OXFhaHVSYk9aWUhVdVlxaWxNRXVM?oc=5"
+          },
+          {
+            "t": "삼성SDI, 차세대 소듐 배터리 수명 18배 향상 기술 개발",
+            "s": "뉴스투데이",
+            "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Nc2FVQi1URFo5NUpKaW9FRzAwa2JTMnpXMThvVGtfdUpSZlV6R1Q2SkF2aWRxNVotOHdVWVNFSXNlZEN3a3pXT09WckxtVFlsdHZyaHZ1VGNCSnl4Qnc?oc=5"
+          },
+          {
+            "t": "삼성SDI, 무음극 소듐 메탈 배터리 수명 18배 늘렸다",
+            "s": "PRESS9",
+            "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mRzlPQUtVQzdfczZqYXlicjY2dmpiMmVqSmozTURTNXJZMjAzdWNrWllZQjYyRmdzVzNSSk91eFRYQ1BYeTF0dmxfd0JLZUJHQTNuQVk4dmQ5N0M0ZmtXd0R5bUhVQQ?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "중국 휴머노이드 로봇 수출 통제",
+        "easy": "중국 정부가 군사 전용 우려를 이유로 휴머노이드와 보행 로봇에 대한 수출 통제를 강화했습니다. 희토류와 드론에 이어 로봇까지 첨단 기술 수출을 제한하면서 글로벌 공급망을 장악하려는 의도가 있다는 분석이 나옵니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 6,
+        "arts": [
+          {
+            "t": "中, 휴머노이드 로봇 수출 규제 강화…군사 전용·안보 우려에 美와 기술 경쟁 확대",
+            "s": "더구루",
+            "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ScTh2ckRSLXBhWHZrTi1CZ05VVkRRczNXVVFrZXk2RnJEWXRRSk1GdjU5Vk96U2c4T3NDV25Eb2VidVVaWmdQdXhBeDV3RXRRTGpUZUVTVDBZNGVPalVkSWNKYw?oc=5"
+          },
+          {
+            "t": "희토류 이어 로봇도 수출 제한, 중국의 공급망 장악 속도",
+            "s": "이데일리",
+            "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQjJnaUlBY2JUTFhKR2tTWlBqSVJQcmFHcFpEQm4zRTlLRFZuY3FiVHRfTzlIanVzSlRDU25WWFFyVFVHWlFweXBNbTJ6NUVvT2VvcHBYaG9oOWV2TWxUOFk0dGMyQ3FURFczbjl6bnRNbzVPdFg1SGZwZ3JxWEVhcw?oc=5"
+          },
+          {
+            "t": "희토류·드론 이어 로봇도 중국, 첨단기술 수출통제 확대",
+            "s": "아주경제",
+            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5EcWFwNi1CcVpPb3ljbmFGNUxBTE83eFByN1NZNUdQd1BvLWhSY0N2TlB3TWRyV0VhRG84dUVkNE5LU3Q3SUNhenVyWkRoZnhKbEZ4czZUU21WZ9IBWEFVX3lxTE0zUV91c3JQRXRnckpwM1hKNGtVNno0QWpxLW94Zkt0UGg5N05MdUZibDEtMXFQN3lFcThiNjJpQUJuTWNQOTlWVGY4MWJ1b1pWUkZMSHBPTjg?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "거시",
+        "title": "\"S&P500·코스피, 내년에도 사상최대이익 경신…증가율은 둔화\"",
+        "easy": "",
+        "score": 0.3,
+        "macro": [
+          "s&p",
+          "코스피"
+        ],
+        "n": 1,
+        "arts": [
+          {
+            "t": "\"S&P500·코스피, 내년에도 사상최대이익 경신…증가율은 둔화\"",
+            "s": "연합뉴스 경제",
+            "u": "https://www.yna.co.kr/view/AKR20261201077900008"
+          }
+        ]
+      },
+      {
+        "seat": "거시",
+        "title": "[로드픽] 물가에 발 묶인 美 연준…AI 시장 흔들려도 금리 인상할까",
+        "easy": "",
+        "score": 0.1,
+        "macro": [
+          "금리",
+          "물가",
+          "연준"
+        ],
+        "n": 1,
+        "arts": [
+          {
+            "t": "[로드픽] 물가에 발 묶인 美 연준…AI 시장 흔들려도 금리 인상할까",
+            "s": "뉴스로드",
+            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yNWxpM3c0dFBna3RNaHBhVXFDWXBvLXVzRy1uM1RJRXRXZDFlbWViUkM4am43N2RRTXlKWFk1M2YwVklhNjlQdk9mMnNBZVZFWXlqZVFXSWpXSEZXTGpGS2lsNTdnUWRMRzh2TNIBb0FVX3lxTE1yczRpV0UtaDFXZS1LVlJJMGdGWDBFWkNNZEtLVHFXQ0MwRGp4aXVtTi0yY2wwTTZ4bjJqdy1TTC13cThnWHJFbDN3YTVNU0wtUHA3VllMOFoyZk1CSWFKZjdrd1g2QU9iaGtIdkhDWQ?oc=5"
+          }
+        ]
+      }
+    ],
+    "source": "v2_secretary/결과/갱신/2026-12-01_1206.json"
+  },
   "flows": {
     "day": "2026-12-01",
     "same_day": true,
@@ -1475,17 +1650,17 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-01",
-      "start": "2026-12-01 04:13:32",
+      "start": "2026-12-01 12:06:56",
       "by": "github",
       "where": "GitHub",
-      "mode": "run",
-      "end": "2026-12-01 04:29:27",
-      "secs": 954,
+      "mode": "refresh",
+      "flows_retry_exit": 0,
+      "indicators_refresh_exit": 0,
+      "end": "2026-12-01 12:09:23",
+      "secs": 147,
       "exit": 0,
-      "result_md": true,
-      "failed_stages": 1,
-      "calls": 61,
-      "result": "partial"
+      "calls": 3,
+      "result": "ok"
     },
     "last_auto_run_source": "v2_secretary/data/auto/runs.jsonl",
     "papers": {
@@ -20117,12 +20292,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 1번 · 장부 새 줄 5개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 16.3초",
+        "line_out": "내보냄: 오늘 받기 2번 · 장부 새 줄 16개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 16.3초",
         "metrics": {
-          "in": 1,
-          "out": 5,
+          "in": 2,
+          "out": 16,
           "calls": 0,
-          "secs": 16.3,
+          "secs": 30.700000000000003,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -20597,9 +20772,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 954초 · AI 61콜 · partial",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 954초 · AI 61콜 · partial · 그 뒤 낮 갱신·지표만 1번",
         "metrics": {
-          "in": 1,
+          "in": 2,
           "out": 1,
           "calls": 61,
           "secs": 954.0,
