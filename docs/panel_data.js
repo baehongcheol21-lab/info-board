@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-02",
-  "generated_at": "2026-12-02 04:38:11",
-  "made_iso": "2026-12-02T04:38:11+09:00",
+  "generated_at": "2026-12-02 04:50:43",
+  "made_iso": "2026-12-02T04:50:43+09:00",
   "freshness": {
     "lines": [
       "실패 단계 1개",
@@ -1572,12 +1572,12 @@ window.PANEL_DATA = {
     },
     "last_auto_run_source": "v2_secretary/data/auto/runs.jsonl",
     "papers": {
-      "day": "2026-12-01",
-      "day_label": "12월 1일(어제)",
-      "made": "2026-12-01T15:39:02",
-      "calls": 61,
-      "same_day": false,
-      "source": "v2_secretary/결과/논문/2026-12-01_논문.json"
+      "day": "2026-12-02",
+      "day_label": "12월 2일(오늘)",
+      "made": "2026-12-02T04:50:42",
+      "calls": 151,
+      "same_day": true,
+      "source": "v2_secretary/결과/논문/2026-12-02_논문.json"
     }
   },
   "chapters": {
@@ -10285,120 +10285,142 @@ window.PANEL_DATA = {
       "title": "챕터 5 · 논문",
       "addr": "처리-4",
       "kind": "papers",
-      "day": "2026-12-01",
-      "day_label": "12월 1일(어제)",
-      "day_rel": "어제",
-      "day_note": "12월 1일(어제) 논문이에요. 오늘 논문은 논문 풀이(새벽 바퀴 바로 뒤, 백업 12:07)가 끝나면 이 자리로 바뀌어요.",
-      "made": "2026-12-01T15:39:02",
+      "day": "2026-12-02",
+      "day_label": "12월 2일(오늘)",
+      "day_rel": "오늘",
+      "day_note": "12월 2일(오늘) 논문 — 논문 풀이가 끝난 결과예요.",
+      "made": "2026-12-02T04:50:42",
       "picks_max": 10,
-      "status": "돎 — 2026-12-01 논문 풀이 60편 / 새 논문 261편",
+      "status": "돎 — 2026-12-02 논문 풀이 150편 / 새 논문 307편",
       "headline": {
-        "text": "12월 1일(어제) 새 논문 261편 · 풀이한 60편 중 AI 모델·학습법 쪽이 19편으로 가장 많아요.",
-        "text_orig": "오늘 새 논문 261편 · 풀이한 60편 중 AI 모델·학습법 쪽이 19편으로 가장 많아요.",
+        "text": "오늘 새 논문 307편 · 풀이한 150편 중 AI 모델·학습법 쪽이 63편으로 가장 많아요.",
+        "text_orig": "",
         "n_new": {
-          "val": 261,
-          "source": "v2_secretary/결과/논문/2026-12-01_논문.json"
+          "val": 307,
+          "source": "v2_secretary/결과/논문/2026-12-02_논문.json"
         },
         "n_done": {
-          "val": 60,
-          "source": "v2_secretary/결과/논문/2026-12-01_논문.json"
+          "val": 150,
+          "source": "v2_secretary/결과/논문/2026-12-02_논문.json"
         },
         "n_done_new": {
-          "val": 60,
-          "source": "v2_secretary/결과/논문/2026-12-01_논문.json"
+          "val": 146,
+          "source": "v2_secretary/결과/논문/2026-12-02_논문.json"
         },
         "n_done_backlog": {
-          "val": 0,
-          "source": "v2_secretary/결과/논문/2026-12-01_논문.json"
+          "val": 4,
+          "source": "v2_secretary/결과/논문/2026-12-02_논문.json"
         },
         "n_waiting": {
-          "val": 201,
-          "source": "v2_secretary/결과/논문/2026-12-01_논문.json"
+          "val": 161,
+          "source": "v2_secretary/결과/논문/2026-12-02_논문.json"
         },
         "n_failed": {
           "val": 0,
-          "source": "v2_secretary/결과/논문/2026-12-01_논문.json"
+          "source": "v2_secretary/결과/논문/2026-12-02_논문.json"
         },
         "top_tag": "AI 모델·학습법",
         "top_tag_n": {
-          "val": 19,
-          "source": "v2_secretary/결과/논문/2026-12-01_논문.json"
+          "val": 63,
+          "source": "v2_secretary/결과/논문/2026-12-02_논문.json"
         }
       },
       "flow": {
-        "text": "12월 1일에 풀이한 논문들 중에서는 인공지능 모델과 학습법을 다룬 연구들이 가장 눈에 띄었는데요, 로봇 제어나 전력망 계통을 다룬 글들도 많았다는 겁니다. 예를 들어 실제 주행 데이터를 바탕으로 월드 액션 모델을 확장하는 에포나엑스를 개발하기도 했고, 센서가 부족한 휠 로더를 위해 강화학습 기반의 계층형 제어 전략을 제안하기도 했거든요. 그게 뭔 소리냐면 기계가 스스로 판단하고 움직이는 방식을 다듬었다는 말이에요. 또 이와는 다르게 미국 내 데이터센터 건설을 막아선 지역 주민의 반대 운동 성공 조건을 분석한 사회적 주제의 연구도 함께 올라왔다는 겁니다.",
+        "text": "오늘 풀이한 논문들 중에서는 AI 모델·학습법과 전력망·계통 분야가 눈에 띄게 많았는데요. 예를 들어 비디오 생성 과정에서 의미 흐름을 예측하는 시맨틱 포싱 프레임워크를 개발하거나, 고체 변압기와 배터리로 전력망 변동을 분석하는 연구가 올라왔습니다. 이와 함께 라만 분광법으로 압력에 따른 La3Ni2O7의 초전도 갭 구조를 밝힌 연구처럼 물리·소재 분야의 색다른 주제도 눈에 띄었습니다. 쉽게 말하면 인공지능과 전력 시스템 쪽이 가장 두드러졌고, 그 외에 에너지와 기초과학 주제가 고루 섞여 있는 셈이에요.",
         "by": "ai",
-        "flags": [],
-        "text_orig": "오늘 풀이한 논문들 중에서는 인공지능 모델과 학습법을 다룬 연구들이 가장 눈에 띄었는데요, 로봇 제어나 전력망 계통을 다룬 글들도 많았다는 겁니다. 예를 들어 실제 주행 데이터를 바탕으로 월드 액션 모델을 확장하는 에포나엑스를 개발하기도 했고, 센서가 부족한 휠 로더를 위해 강화학습 기반의 계층형 제어 전략을 제안하기도 했거든요. 그게 뭔 소리냐면 기계가 스스로 판단하고 움직이는 방식을 다듬었다는 말이에요. 또 이와는 다르게 미국 내 데이터센터 건설을 막아선 지역 주민의 반대 운동 성공 조건을 분석한 사회적 주제의 연구도 함께 올라왔다는 겁니다."
+        "flags": [
+          "센 값에 없는 숫자 2",
+          "센 값에 없는 숫자 3",
+          "센 값에 없는 숫자 7"
+        ]
       },
       "map": [
         {
           "tag": "AI 모델·학습법",
-          "n": 19,
-          "n_done": 19,
+          "n": 63,
+          "n_done": 63,
           "one_lines": [
-            "실제 주행 데이터를 바탕으로 월드 액션 모델을 확장하는 에포나엑스를 개발했어요.",
-            "가변적 자연어 선택지를 처리하는 멀티모달 결정 모델을 제안하고 성능을 입증했어요.",
-            "특권 정보가 온폴리시 증류에 미치는 역설적 영향을 실증적으로 분석했어요."
+            "비디오 추론 모델의 영상 구간 의존도를 측정하고 성능 개선법을 제안했어요.",
+            "의미 흐름을 예측해 비디오를 생성하는 시맨틱 포싱 프레임워크를 개발했어요.",
+            "생성 모델 특징으로 VAE 잠재 공간을 학습하는 GuaVAE를 제안했어요."
           ]
         },
         {
           "tag": "제어·로봇",
-          "n": 14,
-          "n_done": 14,
+          "n": 23,
+          "n_done": 23,
           "one_lines": [
-            "센서가 부족한 휠 로더를 위해 강화학습 기반의 계층형 제어 전략을 제안하고 검증했어요.",
-            "제어와 로봇 분야의 상위 100명 학자를 사람 중심으로 평가하고 분석했어요.",
-            "모르는 비선형 시스템을 고주파 떨림으로 제어하는 방식을 개발했어요."
+            "비선형 시스템을 위한 확장된 보드 선도 분석 도구를 개발하고 실험으로 검증했어요.",
+            "미분대수방정식 시스템을 위한 첫 제어 장벽 인증서 합성 틀을 개발하고 24차원 로봇 팔로 검증했어요.",
+            "디스크립터 시스템의 자율 제어 알고리즘을 개발했어요."
           ]
         },
         {
           "tag": "전력망·계통",
-          "n": 11,
-          "n_done": 11,
+          "n": 19,
+          "n_done": 19,
           "one_lines": [
-            "전기차 충전 요금제가 저압 전력망에 미치는 영향을 분석했어요.",
-            "건물 간 에너지 공유와 정전 관리 제어 방식을 제안했어요.",
-            "신경망 기반 미분 가능 예측 제어(DPCC)로 모터 제어의 계산 부담을 줄였어요."
+            "고체 변압기와 배터리로 AI 데이터센터의 전력망 변동과 고장을 분석했어요.",
+            "스펙트럼 변화를 찾아 전력망 데이터를 구간별로 나눴어요",
+            "비선형 전력망 제어를 위한 안전 인증 데이터 기반 예측 제어 기법을 개발했어요."
           ]
         },
         {
           "tag": "AI 안전·평가",
-          "n": 4,
-          "n_done": 4,
+          "n": 15,
+          "n_done": 15,
           "one_lines": [
-            "다중 사용자 음성 에이전트 평가용 뮤-벤치 개발 및 성능 분석",
-            "코드로 영상을 재현하고 수정하는 벤치마크를 만들고 모델들을 평가했어요.",
-            "사용자 선호 기반 에이전트 평가 플랫폼 디사에레나를 구축하고 평가 차이를 분석했어요."
-          ]
-        },
-        {
-          "tag": "발전·재생에너지",
-          "n": 3,
-          "n_done": 3,
-          "one_lines": [
-            "해석 가능한 심층 강화학습으로 산업단지 에너지를 관리했어요.",
-            "에너지 전환 경로를 평가하는 방식을 제안했어요.",
-            "강화학습을 이용해 토카막 플라즈마 제어 정책을 개발하고 검증했어요."
+            "실시간 주행 영상 알림 능력을 평가하는 새로운 벤치마크를 만들었어요.",
+            "에이전트 도구 사용 효율성을 평가하는 TAE-Bench를 도입했어요.",
+            "워크플로 안전성 평가를 위한 벤치마크를 만들었어요"
           ]
         },
         {
           "tag": "AI 에이전트·도구",
-          "n": 3,
-          "n_done": 3,
+          "n": 10,
+          "n_done": 10,
           "one_lines": [
-            "추론 단계를 생략하고 곧바로 실행 행동을 예측하는 GUI 자동화 모델을 개발했어요.",
-            "LLM 조직 시뮬레이션에서 관리자의 말과 자원 배분 결정의 괴리를 분석했어요.",
-            "코딩 에이전트를 이용한 자동 알고리즘 설계의 성능과 한계를 평가했어요."
+            "에너지 시스템 제어를 위한 다중 도메인 물리 AI 에이전트를 개발하고 성능을 검증했어요.",
+            "대규모 라이브러리 개발용 기능 단위 벤치마크를 만들어 에이전트를 평가했어요.",
+            "촬영 의도에 맞춰 카메라 경로를 만드는 에이전트를 개발했어요."
           ]
         },
         {
-          "tag": "영상·음성·멀티모달",
+          "tag": "수학·이론",
+          "n": 8,
+          "n_done": 8,
+          "one_lines": [
+            "확률 미분 방정식의 시간적 요구 사항을 검증하는 증명 방법을 제안했어요.",
+            "시스템 이론으로 리만 제타 함수를 해석하고 영점을 검증하는 알고리즘을 만들었어요.",
+            "피드백이 있는 시스템을 위한 새로운 인과 프레임워크를 제안했어요."
+          ]
+        },
+        {
+          "tag": "발전·재생에너지",
+          "n": 5,
+          "n_done": 5,
+          "one_lines": [
+            "순차 시장과 계층적 제어 방식으로 다중모달 에너지 시스템 운영 방식을 분석했어요.",
+            "물리적·경제적 공정성 분리의 가치를 탐색했어요.",
+            "토카막 플라즈마 제어를 위한 오프라인 강화학습 제안"
+          ]
+        },
+        {
+          "tag": "배터리·저장",
           "n": 2,
           "n_done": 2,
           "one_lines": [
-            "오디오·이미지·비디오용 멀티모달 토크나이저 KVAE-3.0을 개발하고 성능을 입증했어요.",
-            "실시간 조명 조절을 위한 대화형 비디오 재조명 시스템과 상호 조명 학습법을 개발했어요."
+            "물리 모델과 AI를 결합한 배터리 온도 예측 틀을 제안했어요.",
+            "나트륨 이온 배터리 음극재를 찾기 위해 다목적 능동 학습 프레임워크를 개발했습니다."
+          ]
+        },
+        {
+          "tag": "의료·바이오",
+          "n": 2,
+          "n_done": 2,
+          "one_lines": [
+            "네트워크 호지 이론으로 휴식기 뇌의 반복 패턴을 분석해 재현 가능성을 증명했어요.",
+            "간췌장담도암 대규모 스크리닝을 위한 자기 진화형 인공지능을 개발하고 성능을 평가함"
           ]
         },
         {
@@ -10406,23 +10428,15 @@ window.PANEL_DATA = {
           "n": 1,
           "n_done": 1,
           "one_lines": [
-            "HBF에서 LLM 추론 시 읽기 교란을 줄이는 HBFresh를 개발했어요."
+            "기하학 파라미터화 기반 두 단계 역설계 프레임워크를 제안했어요."
           ]
         },
         {
-          "tag": "의료·바이오",
+          "tag": "영상·음성·멀티모달",
           "n": 1,
           "n_done": 1,
           "one_lines": [
-            "여러 시각 모델의 특성을 조합하는 BHA 방식으로 뇌 신호 복원 성능을 높였어요."
-          ]
-        },
-        {
-          "tag": "수학·이론",
-          "n": 1,
-          "n_done": 1,
-          "one_lines": [
-            "잡음이 낀 미분 게임을 위한 새로운 정책 반복법을 제안하고 수렴성을 분석했어요."
+            "SfM 뼈대 정보를 결합한 Scaffold3D로 3차원 복원 성능을 높였어요."
           ]
         },
         {
@@ -10430,79 +10444,703 @@ window.PANEL_DATA = {
           "n": 1,
           "n_done": 1,
           "one_lines": [
-            "미국 내 데이터센터 건설을 막아선 지역 주민의 반대 운동 성공 조건을 분석했어요."
+            "압력에 따른 La3Ni2O7의 자기 질서와 초전도 갭 구조를 라만 분광법으로 밝혔어요."
           ]
         }
       ],
       "picks": [
         {
-          "canon_id": "2611.35562",
+          "canon_id": "2611.39921",
           "badge": "전공",
-          "why": "전공(전력·제어) 중 키워드가 많이 걸림: battery, electric vehicle"
+          "why": "전공(전력·제어) 중 키워드가 많이 걸림: transformer, battery, energy storage"
         },
         {
-          "canon_id": "2611.35081",
+          "canon_id": "2611.40972",
           "badge": "실무 인기",
-          "why": "허깅페이스 추천 105"
+          "why": "허깅페이스 추천 55"
         },
         {
-          "canon_id": "2611.35260",
+          "canon_id": "2611.41213",
           "badge": "AI 교집합",
-          "why": "인공지능 쪽인데 관심 키워드가 걸림: data center"
+          "why": "인공지능 쪽인데 관심 키워드가 걸림: battery"
         },
         {
-          "canon_id": "2611.37561",
+          "canon_id": "2611.38972",
           "badge": "교차 출현",
           "why": "여러 곳에 같이 올라옴: cs.AI + 허깅페이스"
         },
         {
-          "canon_id": "2611.37634",
+          "canon_id": "2611.39741",
           "badge": "의외",
-          "why": "오늘 풀이 중 드문 주제 '수학·이론'(1편) — 키워드·추천수와 상관없이 고름"
+          "why": "오늘 풀이 중 드문 주제 '기타'(1편) — 키워드·추천수와 상관없이 고름"
         },
         {
-          "canon_id": "2611.37291",
+          "canon_id": "2611.39171",
           "badge": "전공",
-          "why": "전공(전력·제어) 중 키워드가 많이 걸림: power grid"
+          "why": "전공(전력·제어) 중 키워드가 많이 걸림: inverter, voltage"
         },
         {
-          "canon_id": "2611.37375",
+          "canon_id": "2611.41909",
           "badge": "실무 인기",
-          "why": "허깅페이스 추천 45"
+          "why": "허깅페이스 추천 53"
         },
         {
-          "canon_id": "2611.36444",
+          "canon_id": "2611.38894",
+          "badge": "AI 교집합",
+          "why": "인공지능 쪽인데 관심 키워드가 걸림: battery"
+        },
+        {
+          "canon_id": "2611.40171",
           "badge": "의외",
           "why": "오늘 풀이 중 드문 주제 '의료·바이오'(1편) — 키워드·추천수와 상관없이 고름"
         }
       ],
       "cards": [
         {
-          "canon_id": "2611.35081",
-          "title": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
+          "canon_id": "2611.39921",
+          "title": "Battery-Buffered Solid-State Transformers for AI Data Centers: Load Smoothing, Shaft Torsion and Fault Ride-Through",
+          "field": "eess.SY",
+          "sources": [
+            "eess.SY"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39921"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 10.0,
+          "score_why": "전공 +3 · 키워드 3개(transformer, battery, energy storage) → +6 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [
+            "transformer",
+            "battery",
+            "energy storage"
+          ],
+          "ai": {
+            "easy1_title": "AI 데이터센터가 전력망을 흔들고 있어요",
+            "easy1_desc": "AI 학습 센터는 전력이 출렁거려서 주변 발전기의 회전축을 흔들고 전력망을 불안정하게 만드는데요, 요즘 계통 규정 때문에 고장이 나도 버텨야 하는 상황이거든요. 그래서 연구진은 전자기 과도상태 모델을 가지고 고체 변압기 뒤쪽의 800V 직류 버스에 배터리 에너지 저장 시스템을 붙여서 분석해 봤어요. 배터리가 빠른 변동을 흡수하고 고체 변압기가 걸러진 전력 수요만 가져오게 만든 건데요, 몰라서 못 막았던 게 아니라 전력 출렁거림을 잡아야 했다는 말이에요.",
+            "easy2_title": "배터리를 어떻게 다느냐에 따라 결과가 완전히 달라져요",
+            "easy2_desc": "그래서 연구진은 1초짜리 필터를 썼더니 전력망의 표준편차가 67% 줄고 최대 1초 변동률이 68% 줄어들며 첫 번째 비틀림 모드 토크는 95%까지 깎였다고 밝혔는데요, IT 피크치의 54% 크기로 배터리를 달면 연계점의 변동률은 유지되지만 비틀림 토크가 원래보다 3.7배에서 5배까지 쑥 뛴다는 점을 확인했어요. 결함을 버티려면 IT 피크치 근처에 배터리를 둬야 하는데, 고체 변압기가 전압 강하 때 전류를 막아버리기 때문이거든요. 이렇게 하면 ERCOT의 규정 테두리 안에서 시스템이 연결된 상태를 유지할 수 있다는 겁니다.",
+            "topic": "AI 데이터센터가 전력망에 주는 부담을 줄이기 위해 고체 변압기와 배터리 에너지 저장 시스템을 조합해 성능을 분석한 연구예요.",
+            "one_line": "고체 변압기와 배터리로 AI 데이터센터의 전력망 변동과 고장을 분석했어요.",
+            "topic_tag": "전력망·계통",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "전력망·계통",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Eihab E. E. Ahmed, Saeed Manshadi",
+          "categories": [
+            "eess.SY",
+            "cs.SY",
+            "math.OC"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39921"
+        },
+        {
+          "canon_id": "2611.41852",
+          "title": "When AI Data Center Dynamics Shift: Spectral Changepoint Detection in Ambient PMU Data",
+          "field": "eess.SY",
+          "sources": [
+            "eess.SY"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.41852"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 8.0,
+          "score_why": "전공 +3 · 키워드 2개(power system, data center) → +4 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [
+            "power system",
+            "data center"
+          ],
+          "ai": {
+            "easy1_title": "AI 데이터센터 부하가 수시로 바뀌면서 전력망이 흔들리고 있어요",
+            "easy1_desc": "전력망에서 나오는 상시 데이터는 원래 그 상태가 계속 이어져야 하는데요, 며칠마다 소비 패턴이 싹 바뀌는 인공지능(AI) 학습 부하 때문에 기존 감시 도구로는 원래 상태가 어디까지인지 따라잡기 어렵다는 거예요. 뭔 소리냐면, 기준이 계속 바뀌니까 예전 방식으로 잡으려 해도 자꾸 놓치게 된다는 말입니다.",
+            "easy2_title": "주파수 성분을 쪼개서 데이터 구간을 나누는 방법을 제어해 봤어요",
+            "easy2_desc": "그래서 연구진은 주파수 성분인 스펙트럼 특성에 따라 상시 데이터를 비슷한 구간끼리 쪼개는 데이터 기반 방식을 제어해 봤는데요, 합성 데이터와 실제 페이저 측정 장치(PMU) 데이터를 가지고 그 방식이 맞는지 확인해 봤다는 겁니다. 구간을 나누면 어디서 변화가 일어났는지 알 수 있다는 장점이 있는데, 대신 데이터가 바뀔 때 그 경계를 얼마나 칼같이 자르느냐에 따라 정확도가 달라질 수도 있다는 점도 같이 따라온다는 겁니다.",
+            "topic": "AI 학습 부하처럼 전력망 성질이 갑자기 바뀔 때, 상시 측정 데이터를 스펙트럼 변화 기준으로 나누는 새로운 방법을 제안한 내용이에요.",
+            "one_line": "스펙트럼 변화를 찾아 전력망 데이터를 구간별로 나눴어요",
+            "topic_tag": "전력망·계통",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "전력망·계통",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Chetan Mishra, Luigi Vanfretti, Jaime Delaree Jr., Kevin D. Jones",
+          "categories": [
+            "eess.SY",
+            "cs.SY"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.41852"
+        },
+        {
+          "canon_id": "2611.41841",
+          "title": "Koopman-Corrected DeePC with Conformal Safety Certificates for Transient Frequency Control",
+          "field": "eess.SY",
+          "sources": [
+            "eess.SY"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.41841"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 8.0,
+          "score_why": "전공 +3 · 키워드 2개(power system, frequency) → +4 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [
+            "power system",
+            "frequency"
+          ],
+          "ai": {
+            "easy1_title": "데이터로 조절하다 보니 nonlinear(비선형) 시스템에서 자꾸 오차가 생겼거든요",
+            "easy1_desc": "연구진은 기록된 입출력 데이터로 미래의 움직임을 예측하는 데이터 기반 예측 제어(DeePC) 방식을 살펴봤는데요, 이게 노이즈가 없는 선형 시스템에는 딱 맞지만 복잡한 비선형 시스템에 쓰면 예측 오차가 자꾸 생겨서 결국 출력 제한까지 어기게 된다는 겁니다. 뭔 소리냐면, 데이터만 믿고 제어하려다 보니 예상치 못한 오차가 커져서 안전에 구멍이 생길 수 있다는 말이에요. 쉽게 말하면, 완벽한 줄 알았던 데이터 방식에 한계가 있었다는 셈이에요.",
+            "easy2_title": "불확실성을 더하고 conformal robustness(컨포멀 강건성)를 빌려 안전을 지켜냈습니다",
+            "easy2_desc": "그래서 연구진은 학습된 불확실성 마진을 써서 예측을 고쳐 잡는 안전 인증 데이터 기반 예측 제어(SC-DeePC)라는 방법을 개발했는데요, 여기에 순환 신경망을 붙여서 에러 크기를 예측하고 컨포멀 보정 방식을 적용했다는 거예요. 이렇게 하면 전체 시나리오에서 마진이 동시에 유효해져서 출력 제한을 단단히 조일 수 있다는 장점이 있는데요, 대신 커다란 외란이 들어오면 모델 잔차의 한계가 깨질 수도 있다는 점도 같이 따라온다는 겁니다. 쉽게 말하면, 복잡한 전력망에서도 확실하게 안전을 증명할 수 있는 장치를 마련한 셈이에요.",
+            "topic": "복잡한 비선형 전력망에서 생기는 예측 오차를 고치고 안전을 증명하기 위해, 쿱만 모델과 컨포멀 보정 기법을 결합한 새로운 데이터 기반 예측 제어 방식을 제안한 연구예요.",
+            "one_line": "비선형 전력망 제어를 위한 안전 인증 데이터 기반 예측 제어 기법을 개발했어요.",
+            "topic_tag": "전력망·계통",
+            "limit": "결정론적인 최악의 경우에 대한 한계는 건전한 네트워크에서 측정한 범위를 모델 잔차가 벗어나지 않을 때만 보장되므로, 큰 교란이 들어오면 깨질 수 있다는 한계가 있어요."
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [
+              "easy1_title 한 줄 아님/너무 김(46자)",
+              "easy2_title 한 줄 아님/너무 김(54자)"
+            ],
+            "flags": [],
+            "tag": "전력망·계통",
+            "limit_ok": true,
+            "show_limit": true
+          },
+          "authors": "Amin Taghieh, SangWoo Park",
+          "categories": [
+            "eess.SY",
+            "cs.SY"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.41841"
+        },
+        {
+          "canon_id": "2611.41255",
+          "title": "Resource Adequacy with Renewables and Storage -- Part II: Numerical Validation and the Capacity Accreditation Gap",
+          "field": "eess.SY",
+          "sources": [
+            "eess.SY"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.41255"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 8.0,
+          "score_why": "전공 +3 · 키워드 2개(battery, renewable) → +4 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [
+            "battery",
+            "renewable"
+          ],
+          "ai": {
+            "easy1_title": "재생에너지와 저장 장치를 썼을 때 전력 부족이 왜 생기는지 살펴봤습니다",
+            "easy1_desc": "연구진은 4년 동안의 스페인 전력망 데이터를 가지고 앞서 세운 이론을 실제로 검증해 봤는데요. 재생에너지가 늘고 에너지가 한정된 저장 장치가 있을 때는 전력 부족이 전력 공급 부족분과 에너지 저장 부족분, 이렇게 정확히 두 가지로 갈라진다는 거예요. 쉽게 말하면, 전력망이 감당할 출력이 모자란 문제와 저장된 에너지가 바닥나는 문제가 따로 나타난다는 말이에요.",
+            "easy2_title": "기존의 용량 평가 방식이 실제 부족분을 얼마나 놓치는지 계산해 봤습니다",
+            "easy2_desc": "그래서 4시간짜리 배터리를 기준으로 살펴보았더니, 기존의 용량 평가 모델이 보고하는 것보다 실제로는 거의 10배에 달하는 미공급 에너지를 떠안고 있는 것으로 나타났는데요. 이유는 기존 방식이 부족이 일어나는 날수만 세고 부족의 깊이는 보지 않기 때문이라는 거예요. 장점은 계산이 단순해진다는 점인데, 대신 실제 위험을 크게 과소평가하게 된다는 치명적인 단점도 같이 따라온다는 겁니다.",
+            "topic": "재생에너지와 에너지 저장 장치가 확대된 전력망에서 기존의 용량 평가 방식이 지닌 한계를 실제 데이터를 통해 검증한 내용이에요.",
+            "one_line": "스페인 전력망 4년 데이터를 통해 재생에너지와 저장 장치 환경에서의 용량 평가 한계를 수치로 검증했어요.",
+            "topic_tag": "전력망·계통",
+            "limit": "연구진이 직접 언급한 별도의 추가 한계점이나 남은 과제는 따로 명시되지 않았습니다."
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [
+              "one_line 58자"
+            ],
+            "flags": [
+              "limit 근거 원문에 없음"
+            ],
+            "tag": "전력망·계통",
+            "limit_ok": false,
+            "show_limit": false
+          },
+          "authors": "Philip Q. Hanser",
+          "categories": [
+            "eess.SY",
+            "cs.SY",
+            "econ.GN",
+            "q-fin.EC"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.41255"
+        },
+        {
+          "canon_id": "2611.39214",
+          "title": "Unified Formulation of Voltage Control Constraints for Conventional and Continuation Power Flow via Semismooth Newton and On-Demand Schur Reduction",
+          "field": "eess.SY",
+          "sources": [
+            "eess.SY"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39214"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 8.0,
+          "score_why": "전공 +3 · 키워드 2개(power system, voltage) → +4 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [
+            "power system",
+            "voltage"
+          ],
+          "ai": {
+            "easy1_title": "복잡한 전압 제약 때문에 전력망 계산이 자꾸 막혔었는데요",
+            "easy1_desc": "기존 전력망 계산에서는 발전기 무효전력 한계나 원격 전압 제약 같은 한계 조건들을 다룰 때 경험적인 방식이나 복잡한 최적화 방법을 써야만 했거든요. 그러다 보니 구현이 복잡해지고 계산 효율도 떨어져서, 재생에너지가 많아진 요즘 전력망에서는 수렴하는 것조차 어려워졌다는 겁니다. 뭔 소리냐면, 제약 조건을 처리하는 방식이 번거로워서 계산이 자꾸 꼬인다는 말이에요. 결국 복잡한 시스템을 제대로 다루기에는 한계가 뚜렷했다는 셈이지요.",
+            "easy2_title": "반 고정 야코비안과 온디맨드 숄거 극복법으로 계산을 단순하고 빠르게 바꿨습니다",
+            "easy2_desc": "그래서 연구진은 제약 조건을 상자형 혼합 상보성 문제로 바꾸고, 외부에서 일일이 전환하는 과정 없이 반매끄러운 뉴턴 방법으로 한 번에 풀 수 있는 통합 방식을 개발했는데요. 대신 행렬이 커져서 문제가 생기는 걸 막으려고 고정된 기본 야코비안을 바탕으로 스파스 팩터 프로젝션을 쓰는 온디맨드 숄 보완 해법을 함께 만들었다는 겁니다. 그 결과 러스트파워로 구현해 9241개 버스까지 시험해 봤더니 뉴턴 반복 횟수가 줄어들고 숄 구성 속도도 빨라졌다는 장점이 있는데요, 대신 새로운 방식의 구조를 철저히 설계해야 한다는 점도 함께 따라온다는 겁니다. 쉽게 말하면, 복잡한 제약 조건을 깔끔한 수학적 방법으로 묶어서 계산 속도와 정확도를 모두 잡았다는 말이에요.",
+            "topic": "전통적 전력 흐름과 연속 전력 흐름에서 전압 제약 조건을 일관되게 풀 수 있는 통합 수식화 방법과 해법을 개발한 연구예요.",
+            "one_line": "전압 제약 조건을 일관되게 다루는 통합 수식과 해법을 개발했어요.",
+            "topic_tag": "전력망·계통",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                false
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "5/6",
+            "evidence_all": false,
+            "evidence_by_symbols": 2,
+            "bad_numbers": [
+              "9241"
+            ],
+            "format": [],
+            "flags": [],
+            "tag": "전력망·계통",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Tianshi Cheng, Venkata Dinavahi",
+          "categories": [
+            "eess.SY",
+            "cs.NA",
+            "cs.PF",
+            "cs.SY",
+            "math.NA"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39214"
+        },
+        {
+          "canon_id": "2611.39171",
+          "title": "Clearing-Instant Dependence and Persistent Post-Fault Voltage Recovery in a Grid-Following Inverter: An EMT Case Study",
+          "field": "eess.SY",
+          "sources": [
+            "eess.SY"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39171"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 8.0,
+          "score_why": "전공 +3 · 키워드 2개(inverter, voltage) → +4 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [
+            "inverter",
+            "voltage"
+          ],
+          "ai": {
+            "easy1_title": "금방 회복해 보여도 진짜 끝난 게 아니더라고요",
+            "easy1_desc": "연구진이 배터리 에너지 저장 인버터의 고장 후 전압 회복 과정을 살펴봤는데요. 고장 해제 시간이 짧다고 해서 전압이 곧바로 완전히 살아나는 건 아니라는 걸 확인했어요. 뭔 소리냐면, 잠깐 좋아진 것처럼 보여도 10초 동안 시뮬레이션을 돌려보면 실제로 꾸준히 회복되는 데는 훨씬 더 오래 걸릴 수 있다는 말이에요. 쉽게 말하면, 겉보기 회복 시간과 진짜 회복 시간 사이에 차이가 꽤 난다는 셈이에요.",
+            "easy2_title": "고장 지속 시간을 조금만 바꿔도 회복이 크게 달라집니다",
+            "easy2_desc": "그래서 연구진은 단락비와 유효·무효 전력 우선순위, 그리고 고장 지속 시간을 바꿔가며 스물다섯 가지 경우를 분석했는데요. 예를 들어 고장 지속 시간을 210밀리초에서 215밀리초로 고작 5밀리초 늘렸더니, 실제 지속 회복 시간은 413.8밀리초에서 995.3밀리초로 훌쩍 뛰는 걸 확인했어요. 회복이 늦어지는 이유를 단순히 고장 깊이만으로는 설명하기 어렵다는 단점도 있는데, 대신 전력망 강도나 내부 동기화 메커니즘을 콕 집어내지는 못했다는 한계도 같이 따라온다는 겁니다.",
+            "topic": "배터리 에너지 저장 인버터의 고장 후 전압 회복 과정에서 고장 해제 시간과 지속 회복의 관계를 분석한 연구예요.",
+            "one_line": "인버터 고장 후 전압 회복의 실제 지속 시간을 25개 조건으로 분석했어요.",
+            "topic_tag": "전력망·계통",
+            "limit": "이번 연구는 전력망 강도나 내부 동기화 메커니즘을 명확하게 분리하여 밝혀내지는 못했습니다."
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "전력망·계통",
+            "limit_ok": true,
+            "show_limit": true
+          },
+          "authors": "Dileep Cheerla, Amirthagunaraj Yogarathnam, Divya Jain, Satish Natti",
+          "categories": [
+            "eess.SY",
+            "cs.SY"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39171"
+        },
+        {
+          "canon_id": "2611.37452",
+          "title": "When Does Temporal Grounding Help Video Reasoning?",
           "field": "허깅페이스",
           "sources": [
             "허깅페이스"
           ],
           "links": {
-            "hf": "https://huggingface.co/papers/2611.35081",
-            "arxiv": "https://arxiv.org/abs/2611.35081"
+            "hf": "https://huggingface.co/papers/2611.37452",
+            "arxiv": "https://arxiv.org/abs/2611.37452"
           },
-          "published": "2026-11-25",
-          "first_seen": "2026-12-01",
+          "published": "2026-11-27",
+          "first_seen": "2026-12-02",
           "backlog": false,
-          "hf_upvotes": 105,
-          "score": 11.0,
-          "score_why": "추천 105 → +10 · 오늘 +1",
+          "hf_upvotes": 68,
+          "score": 7.8,
+          "score_why": "추천 68 → +6.8 · 오늘 +1",
           "state": "풀이 끝",
           "keywords": [],
           "ai": {
-            "easy1_title": "자율주행 환경에서 복잡한 정보를 한꺼번에 처리하기가 어려웠는데요",
-            "easy1_desc": "연구진은 예측된 장면을 바로 운전 결정으로 바꾸는 월드 액션 모델을 실차에 올리려고 했는데요, 여러 카메라가 찍은 영상과 긴 시간의 움직임을 제한된 차량 내 컴퓨터 용량 안에서 처리해야 하는 문제가 있었다는 거예요. 주행 경로가 바뀔 때마다 알맞은 근거를 찾아내야 하는 부담도 컸는데요, 결국 성능과 속도를 모두 챙기기가 쉽지 않았다는 말이에요. 쉽게 말하면, 눈앞의 방대한 시각 정보를 실시간으로 소화하면서 주행하는 게 아주 까다로웠던 셈이에요.",
-            "easy2_title": "비주얼 근거를 새롭게 다듬고 35K 시간 데이터로 훈련해 성능을 높였는데요",
-            "easy2_desc": "그래서 연구진은 주행 근거의 표현 방식을 바꾸고 이를 행동으로 연결하는 에포나엑스(EponaX)라는 방법을 내놓았는데요, 3만 5천 시간 분량의 실제 주행 데이터로 모델을 학습시켰다는 거예요. 학습할 때는 미래의 모습과 기하학적 구조를 예측하게 해서 긴 시간의 역학을 익히게 하고, 실제로 달릴 때는 경로 생성 경로만 남겨서 속도를 유지한다고 하는데요, 그 결과 NAVSIM v1에서 91.9 PDMS를 기록했고 GRPO 적용 후에는 92.5 PDMS까지 올랐다는 겁니다. 속도가 빨라지는 장점이 있지만, 대신 복잡한 도시 환경에서 100km당 3회에서 5회 정도의 안전 관련 개입이 필요하다는 점도 같이 따라온다는 거예요.",
-            "topic": "제한된 컴퓨터 환경에서 실시간 자율주행을 구현하기 위해 시각 정보를 압축하고 행동을 생성하는 에포나엑스 모델을 개발했다는 내용이에요.",
-            "one_line": "실제 주행 데이터를 바탕으로 월드 액션 모델을 확장하는 에포나엑스를 개발했어요.",
+            "easy1_title": "영상을 찾고 답을 하는데요, 정말 거기에 의존하는지는 알 수 없었는데요",
+            "easy1_desc": "시간 기반 비디오 추론 모델인 TGR(Temporally Grounded Reasoning) 모델들은 답을 뒷받침하는 영상 구간을 먼저 찾고 답을 하는데요. 하지만 실제로 그 답이 찾은 구간에 의존하는지 여부는 아직 불분명하다는 점을 짚어봤거든요. 그래서 연구진은 정답 판정이 시각적 증거에 반드시 의존하는지 측정하는 릴리아니들(ReliaNeedle)이라는 벤치마크를 도입해 살펴봤다는 거예요. 쉽게 말하면, 답을 맞히는 과정이 진짜 그 영상을 보고 나온 결과인지 확인하는 기준을 세워 본 셈이에요.",
+            "easy2_title": "정확한 데이터와 학습 방식을 바꿨더니 진짜 구간에 의존하게 됐는데요",
+            "easy2_desc": "그래서 연구진은 올바른 증거 구간이 포함된 데이터인 릴리젠(RelyGen)을 도입해 2만 개 샘플로 학습시켜 봤는데요. 그 결과 지표가 두 배 이상 크게 뛰었다고 해요. 사전 학습된 뼈대 모델에 감독 초기화 방식을 쓰고, 구간 중심의 보상을 주는 강화 학습을 더하면 의존도와 정확도가 모두 좋아진다는 장점이 있는데요. 대신 정답 자체에만 보상을 주면 오히려 의존도가 깎여 나간다는 단점도 같이 따라온다는 겁니다. 쉽게 말하면, 영상을 제대로 보게 만들려면 학습 방법과 보상 구조를 철저히 다듬어야 한다는 말이에요.",
+            "topic": "비디오 추론 모델이 정답을 내놓을 때 찾아낸 영상 구간에 실제로 얼마나 의존하는지 분석하고, 이를 높이는 학습 방식을 제안한 연구예요.",
+            "one_line": "비디오 추론 모델의 영상 구간 의존도를 측정하고 성능 개선법을 제안했어요.",
+            "topic_tag": "AI 모델·학습법",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [
+              "2"
+            ],
+            "format": [],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Yan Shu, Thomas De Min, Moreno D'Incà, Massimiliano Mancini, Paolo Rota",
+          "categories": [],
+          "comments": 2,
+          "pdf": "https://arxiv.org/pdf/2611.37452"
+        },
+        {
+          "canon_id": "2611.40972",
+          "title": "DriveStreamBench: Evaluating User-Conditioned Watch-and-Notify in Streaming Driving Video",
+          "field": "허깅페이스",
+          "sources": [
+            "허깅페이스"
+          ],
+          "links": {
+            "hf": "https://huggingface.co/papers/2611.40972",
+            "arxiv": "https://arxiv.org/abs/2611.40972"
+          },
+          "published": "2026-11-30",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": 55,
+          "score": 6.5,
+          "score_why": "추천 55 → +5.5 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "기존 평가를 살펴보니 실시간으로 운전 상황을 보며 알려주는 기능은 덜 다뤄졌더라고요",
+            "easy1_desc": "시각-언어 모델(VLMs)이 자동차 안에서 운전을 돕는 보조 역할을 꾸준히 발전시켜 왔는데요, 지금까지는 주로 이미 녹화된 주행 영상을 두고 사후에 평가하는 방식에 머물렀다는 거예요. 그러다 보니 사용자가 원하는 조건을 걸어 두고 실시간으로 주행 영상을 보며 적절한 알림을 주는지 따져보는 능력은 아직 충분히 살펴보지 못했다는 말이에요. 쉽게 말하면, 기존 평가들은 이미 끝난 상황을 뒤늦게 이해하는 수준에 그쳤던 셈이에요.",
+            "easy2_title": "그래서 실시간 주행 영상에서 사용자 조건에 맞춰 알려주는 새로운 평가판을 만들었습니다",
+            "easy2_desc": "연구진은 연속적인 주행 영상 스트림에서 사용자 조건에 맞는 알림 기능을 단계별로 평가할 수 있는 'DriveStreamBench'라는 새로운 벤치마크를 내놓았는데요, 여러 시각-언어 모델과 함께 학습을 거친 기준 모델인 'DriveStream-SFT'를 함께 시험해 봤다는 거예요. 그 결과 현재의 모델들은 기본적인 기능조차 충분히 해내지 못해서 사용자 맞춤형 알림을 쓰기에는 아직 준비가 덜 되었다고 밝혔는데요, 데이터와 코드는 깃허브에 공개해 두었다는 겁니다.",
+            "topic": "운전 주행 영상에서 사용자 조건에 맞는 실시간 알림 능력을 평가하기 위해 새로운 벤치마크를 도입하고 기존 시각-언어 모델들의 성능을 시험한 연구예요.",
+            "one_line": "실시간 주행 영상 알림 능력을 평가하는 새로운 벤치마크를 만들었어요.",
+            "topic_tag": "AI 안전·평가",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [
+              "easy1_title 한 줄 아님/너무 김(46자)",
+              "easy2_title 한 줄 아님/너무 김(47자)"
+            ],
+            "flags": [],
+            "tag": "AI 안전·평가",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Yi Wang, Xin Zhao, Tian Meng, Rui Dai, Chi Zhang, Cui Tang, Bingzheng Liu, Fucheng Wang, Haopeng Zhang, Ruidong Ding, Yang Li, Kaikui Liu, Xiangxiang Chu",
+          "categories": [],
+          "comments": 2,
+          "pdf": "https://arxiv.org/pdf/2611.40972"
+        },
+        {
+          "canon_id": "2611.41909",
+          "title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
+          "field": "허깅페이스",
+          "sources": [
+            "허깅페이스"
+          ],
+          "links": {
+            "hf": "https://huggingface.co/papers/2611.41909",
+            "arxiv": "https://arxiv.org/abs/2611.41909"
+          },
+          "published": "2026-11-30",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": 53,
+          "score": 6.3,
+          "score_why": "추천 53 → +5.3 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "기존 비디오 생성 모델은 왜 어색하게 끊기고 반복됐을까",
+            "easy1_desc": "연속적인 텍스트 지시로 비디오를 만드는 기술을 살펴봤는데요, 기존 모델들은 의미 흐름을 깊게 따지지 못해 장면이 바뀔 때 어색해지거나 같은 행동만 되풀이하는 문제가 있었거든요. 쉽게 말하면, 앞뒤 상황을 길게 내다보지 못하고 눈앞의 지시만 대충 쫓아가느라 생기는 한계라는 말이에요.",
+            "easy2_title": "고차원 의미 변화를 미리 예측하는 새로운 프레임워크를 만들었다",
+            "easy2_desc": "그래서 연구진은 비디오를 만들 때 의미가 어떻게 흘러갈지 먼저 짜 맞추는 시맨틱 포싱(Semantic Forcing)이라는 스트리밍 프레임워크를 제안했는데요, 언어 모델 플래너가 시각적 의미 토큰을 미리 예측하고 확산 변환기 렌더러가 이를 바탕으로 비디오를 그려내는 방식이에요. 이렇게 하면 긴 비디오에서도 앞뒤가 잘 맞고 지시를 정확히 따르게 되는 장점이 있는데, 대신 모델 구조가 복잡해져서 학습에 엄청나게 많은 데이터가 필요하다는 점도 같이 따라온다는 겁니다.",
+            "topic": "스트리밍 인터랙티브 비디오 생성에서 의미 흐름과 장기 일관성을 높이기 위해 시맨틱 포싱 프레임워크를 제안한 연구예요.",
+            "one_line": "의미 흐름을 예측해 비디오를 생성하는 시맨틱 포싱 프레임워크를 개발했어요.",
             "topic_tag": "AI 모델·학습법",
             "limit": ""
           },
@@ -10543,40 +11181,115 @@ window.PANEL_DATA = {
             "limit_ok": null,
             "show_limit": false
           },
-          "authors": "Mingxiao Li, Zhijian Shu, Wei Yin, Jiawei Xu, Mingkai Jia, Alan Liang, Zhizhou Zhong, Shiyao Li, Dongyue Lu, Liang Yue, Zeyuan Xu, Kaicheng Zhang, Xiao-Xiao Long, Lingdong Kong, Qian Zhang",
+          "authors": "Xu He, Runqi Wang, Hejia Chen, Jiaming Zhang, Haoxian Zhang, Songlin Tang, Changyuan Zheng, Yifan Xu, Minghong Cai, Liyang Chen, Yiran Qiao, Pengfei Wan, Zhiyong Wu",
           "categories": [],
           "comments": 2,
-          "pdf": "https://arxiv.org/pdf/2611.35081"
+          "pdf": "https://arxiv.org/pdf/2611.41909"
         },
         {
-          "canon_id": "2611.35944",
-          "title": "Electric vehicle charging under household power tariffs and spot prices: Impacts on residential low-voltage grids in Sweden",
+          "canon_id": "2611.41569",
+          "title": "An Accurate Optimal Power Flow for AC-DC Distribution Net- work with Distributed Energy Resources",
           "field": "eess.SY",
           "sources": [
             "eess.SY"
           ],
           "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35944"
+            "arxiv": "https://arxiv.org/abs/2611.41569"
           },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
           "backlog": false,
           "hf_upvotes": null,
-          "score": 10.0,
-          "score_why": "전공 +3 · 키워드 3개(voltage, transformer, electric vehicle) → +6 · 오늘 +1",
+          "score": 6.0,
+          "score_why": "전공 +3 · 키워드 1개(power system) → +2 · 오늘 +1",
           "state": "풀이 끝",
           "keywords": [
-            "voltage",
-            "transformer",
-            "electric vehicle"
+            "power system"
           ],
           "ai": {
-            "easy1_title": "전기차를 가격에 맞춰 충전했더니 전력망에 무슨 일이 생겼나",
-            "easy1_desc": "스웨덴에서 전기차 홈 충전을 전기 요금과 피크 전력 요금에 맞춰 비용을 아끼는 방식으로 바꿨을 때 저압 전력망에 어떤 문제가 생기는지 살펴봤는데요. 실제로 스웨덴의 510만 가구를 반영한 가상 전력망을 가지고 분석해 봤더니, 전력망 요금 없이 스폿 가격에만 맞추어 충전하면 100% 전기차 보급률에서 변압기의 82% 이상에서 최대 전력이 두 배 이상 뛰고 고객의 42%에서 변압기에 과부하가 걸린다는 겁니다. 기존의 실제 충전 기록과 비교했을 때 과부하 비율이 0.5%에서 42%로 폭증한다는 말이에요. 쉽게 말하면, 요금만 보고 충전기를 동시에 꽂으면 변압기가 버티기 힘들어진다는 셈입니다.",
-            "easy2_title": "요금을 매겨서 피크를 분산해 보려 했는데 한계가 있더라",
-            "easy2_desc": "그래서 월간 가구 피크 전력에 요금을 매기는 방식을 도입해 과부하 문제를 줄여보려고 했는데요. 그 결과 과부하를 겪는 고객 비율은 6.9%까지 떨어졌지만, 가구들이 같은 가격 신호에 반응해 동시에 충전하는 바람에 여전히 설치 용량의 약 7%에 달하는 새로운 변압기 용량이 필요하다는 거예요. 요금제를 쓰면 과부하가 줄어드는 장점이 있지만, 다 같이 동시에 충전하는 버릇 때문에 변압기 증설 자체를 완전히 없애지는 못한다는 단점도 같이 따라온다는 겁니다. 쉽게 말하면, 개별 가구의 피크는 낮아져도 전체 변압기 부하는 여전히 남는다는 말이에요.",
-            "topic": "전기차를 비용 절감형 요금제에 맞춰 충전할 때 스웨덴의 주거용 저압 전력망에 미치는 영향을 분석했어요.",
-            "one_line": "전기차 충전 요금제가 저압 전력망에 미치는 영향을 분석했어요.",
+            "easy1_title": "복잡해진 전력망에서 최적의 흐름을 찾기가 왜 그렇게 어려웠나",
+            "easy1_desc": "전력 시스템에서 전력 흐름을 계산하는 최적조류계산(OPF) 분석은 비선형 관계와 분산에너지자원(DER)의 높은 결합 때문에 원래 풀기가 아주 까다롭거든요. 기존의 비선형계획법(NLP) 모델들은 해를 아예 못 찾거나 계산이 막히는 문제가 있었는데, 최적성조차 보장하지 못한다는 단점이 있었어요. 쉽게 말하면, 복잡한 에너지원들이 얽히면서 기존 방식으로는 정확한 계산을 끝까지 해내기가 힘들었다는 말이에요.",
+            "easy2_title": "순차적 이차계획법을 써서 정확하고 빠른 해를 찾아냈어요",
+            "easy2_desc": "그래서 연구진은 순차적 이차계획법에 바탕을 둔 새로운 비선형계획법(NLP-OPF) 모델을 제안했는데요, 분산에너지자원이 많이 얽힌 교류-직류(AC-DC) 배전망에서도 정확한 해를 찾아내도록 만들었어요. 볼록 2차계획법(SOCP) 모델이나 내부점법 모델과 비교해 성능을 검증했더니, 큰 규모의 네트워크에서도 합리적인 수렴 시간(ToC) 안에 계산이 끝난다는 장점이 확인됐다는 겁니다. 대신 다양한 배전 시스템에서 시뮬레이션을 거쳐야 한다는 조건이 붙는다는 점도 함께 기억해 두면 좋겠어요.",
+            "topic": "분산에너지자원이 많이 얽힌 교류-직류 배전망에서 정확하고 확장 가능한 최적조류계산(OPF)을 하기 위해 순차적 이차계획법 기반의 새로운 모델을 제안하고 그 성능을 검증한 연구예요.",
+            "one_line": "교류-직류 배전망을 위한 새로운 최적조류계산 모델을 제안하고 성능을 검증했어요.",
+            "topic_tag": "전력망·계통",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 2,
+            "bad_numbers": [
+              "2"
+            ],
+            "format": [],
+            "flags": [],
+            "tag": "전력망·계통",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Md Shamim Hasan, Md Mahmud-Ul-Tarik Chowdhury, Krishna Murari, Sukumar Kamalasadan",
+          "categories": [
+            "eess.SY",
+            "cs.SY"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.41569"
+        },
+        {
+          "canon_id": "2611.41248",
+          "title": "Resource Adequacy with Renewables and Storage -- Part I: An Exact Decomposition of Loss-of-Load Hours and Expected Energy Not Served",
+          "field": "eess.SY",
+          "sources": [
+            "eess.SY"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.41248"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 6.0,
+          "score_why": "전공 +3 · 키워드 1개(renewable) → +2 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [
+            "renewable"
+          ],
+          "ai": {
+            "easy1_title": "재생에너지와 저장 장치가 늘어나면서 기존 평가 방식이 맞지 않게 됐습니다",
+            "easy1_desc": "연구진은 날씨가 발전 용량과 전력 수요를 함께 흔들기 때문에, 공급 능력과 수요가 서로 독립적이라는 기존의 가정은 더는 통하지 않는다고 밝혔는데요. 옛날 방식의 오차는 계산 과정 자체가 아니라 발전과 수요를 섞어 보던 원래의 분포 쪽에서 생긴다는 말이에요. 쉽게 말하면, 날씨라는 변수가 끼어들면서 옛날 계산 공식이 어긋나기 시작했다는 셈이에요.",
+            "easy2_title": "저장 장치가 있을 때 전력 부족을 정확히 쪼개서 분석해 봤습니다",
+            "easy2_desc": "그래서 연구진은 저장 장치가 달린 단일 저수지 상황에서 전력 부족 시간과 미공급 전력량을 전력 제한 요인과 에너지 제한 요인이라는 두 가지로 딱 떨어지게 쪼개는 방법을 찾아냈는데요. 출력을 늘리면 전력 제한 부분은 줄어들지만, 저수지가 빨리 비어 버리는 바람에 에너지 제한 쪽은 오히려 늘어날 수도 있다는 장단점이 같이 따라온다는 겁니다. 오직 에너지 용량을 늘려야만 에너지가 부족한 구간의 문제를 해결할 수 있다는 말이에요.",
+            "topic": "재생에너지와 저장 장치가 도입된 전력망에서 전력 부족 시간(loss-of-load hours)과 미공급 전력량(expected energy not served)을 정확하게 분해하여 분석하는 새로운 수학적 틀을 제시한 연구예요.",
+            "one_line": "재생에너지와 저장 장치가 있는 전력망의 부족 지표를 정확히 분해하는 방법을 개발했어요.",
             "topic_tag": "전력망·계통",
             "limit": ""
           },
@@ -10610,8 +11323,85 @@ window.PANEL_DATA = {
             "evidence_ok": "6/6",
             "evidence_all": true,
             "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "전력망·계통",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Philip Q. Hanser",
+          "categories": [
+            "eess.SY",
+            "cs.SY",
+            "econ.GN",
+            "q-fin.EC"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.41248"
+        },
+        {
+          "canon_id": "2611.39987",
+          "title": "Symmetrical components in the geometric algebra of $\\mathbb{R}^6$: modal planes, the discrete Fourier rotor and the conjugate coupling of three-phase operators",
+          "field": "eess.SY",
+          "sources": [
+            "eess.SY"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39987"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 6.0,
+          "score_why": "전공 +3 · 키워드 1개(voltage) → +2 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [
+            "voltage"
+          ],
+          "ai": {
+            "easy1_title": "불균형한 3상 시스템을 어떻게 다뤄야 할지 그 기준이 헷갈렸거든요",
+            "easy1_desc": "연구진은 3상 시스템에서 신호 좌표를 바꾸는 일과 시스템 연산자를 어림잡는 일을 따로 떼어놓고 봐야 한다고 보았는데요, 이걸 실수 기하 대수학을 써서 명확하게 짚어봤다는 겁니다. 그러니까 순환 위상 시프트와 복소 구조가 모달 평면 3개를 만들어내고, 뼛속까지 얽힌 대칭 관계를 파헤쳐 보려 한 셈이에요. 쉽게 말하면, 그동안 뒤섞여 있던 3상 분석의 기초를 딱 갈라놓았다는 말입니다.",
+            "easy2_title": "켤레 선형 성분을 따로 떼어 내서 토크 떨림을 90퍼센트 넘게 줄여봤어요",
+            "easy2_desc": "그래서 실제 선형 연산자를 복소 선형과 켤레 선형으로 쪼개서 분석해 봤는데요, 2%의 음의 시퀀스 전압 교란이 생겼을 때 전체 연산자를 써서 구한 보상 전압이 토크 떨림의 루트평균제곱(RMS)을 96.55%나 줄여준다는 걸 확인했다는 거예요. 최적의 복소 선형 사영을 썼을 때가 42.39% 줄어든 것과 비교하면 훨씬 크다는 말입니다. 대신 이 방법은 복잡한 연산 과정을 고스란히 거쳐야 한다는 점도 함께 따라온다는 겁니다.",
+            "topic": "실수 기하 대수학을 이용해 3상 시스템의 대칭 성분을 분석하고 모달 평면과 연산자 분해를 실제로 적용해 본 연구예요.",
+            "one_line": "기하 대수학으로 3상 시스템 연산자를 쪼개고 토크 떨림을 줄였다.",
+            "topic_tag": "전력망·계통",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 1,
             "bad_numbers": [
-              "82"
+              "90"
             ],
             "format": [],
             "flags": [],
@@ -10619,42 +11409,338 @@ window.PANEL_DATA = {
             "limit_ok": null,
             "show_limit": false
           },
-          "authors": "Elisabetta Perotti, Therese Lundblad, Maria Taljegard, Niclas Mattsson, Filippo Da Corte Vecchino, Filip Johnsson",
+          "authors": "Francisco G. Montoya, Ahmad H. Eid",
           "categories": [
             "eess.SY",
             "cs.SY"
           ],
           "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35944"
+          "pdf": "https://arxiv.org/pdf/2611.39987"
         },
         {
-          "canon_id": "2611.35562",
-          "title": "Interpretable Reinforcement Learning for Industrial Park Energy Management with Heterogeneous Batteries under Demand Response",
+          "canon_id": "2611.39593",
+          "title": "Nonlinear Bode Diagrams for MIMO Systems via IQCs and the Generalized KYP Lemma",
           "field": "eess.SY",
           "sources": [
             "eess.SY"
           ],
           "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35562"
+            "arxiv": "https://arxiv.org/abs/2611.39593"
           },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
           "backlog": false,
           "hf_upvotes": null,
-          "score": 8.0,
-          "score_why": "전공 +3 · 키워드 2개(battery, electric vehicle) → +4 · 오늘 +1",
+          "score": 6.0,
+          "score_why": "전공 +3 · 키워드 1개(frequency) → +2 · 오늘 +1",
           "state": "풀이 끝",
           "keywords": [
-            "battery",
-            "electric vehicle"
+            "frequency"
           ],
           "ai": {
-            "easy1_title": "배터리 수명과 전기차 일정을 맞추면서 이익을 내야 했는데요",
-            "easy1_desc": "산업단지 안에서 수요 반응(DR) 수익과 사무실 냉난방, 전기차(EV) 출발 조건, 그리고 배터리 노화까지 한꺼번에 다루며 균형을 잡아야 하는 복잡한 문제가 있었는데요. 기존에는 신경망 정책이 너무 복잡해서 제약을 지키는지 확인하거나 운영자가 들여다보기 어려웠다는 거예요. 뭔 소리냐면, 인공지능(AI)이 결정을 내려도 왜 그런 판단을 했는지 알기 힘들었다는 말이지요. 결국 성능은 높으면서도 속을 들여다볼 수 있는 방법이 필요했던 셈입니다.",
-            "easy2_title": "설명이 가능한 심층 강화학습을 써서 비용을 줄이고 규칙을 지켰는데요",
-            "easy2_desc": "그래서 연구진은 광발전(PV)과 성질이 다른 여러 배터리가 있는 산업단지를 위해, 해석할 수 있는 제약 기반 심층 강화학습(DRL) 방법을 제안했는데요. 이중 상승 승수를 쓰는 딥 디터미니스틱 폴리시 그라디언트(DDPG, Deep Deterministic Policy Gradient) 에이전트인 DDPG-Lag(DDPG with dual-ascent multipliers)를 써서 화학적 특성을 고려한 배터리 노화 비용과 함께 순영업이익을 최적화했다는 겁니다. 그 결과를 물리 법칙을 담은 특징을 이용해 얕은 결정 트리에 압축해 넣었는데요. 규칙 기반 전략과 비교했을 때 비용이 9.5% 줄어드는 장점이 있는 반면, 복잡한 모델을 다루는 과정이 따라온다는 겁니다.",
-            "topic": "성질이 다른 배터리와 전기차 일정이 있는 산업단지에서 해석 가능한 심층 강화학습을 이용해 에너지 관리와 비용 절감을 이뤄낸 연구예요.",
-            "one_line": "해석 가능한 심층 강화학습으로 산업단지 에너지를 관리했어요.",
+            "easy1_title": "비선형 시스템에는 기존 보드 선도가 안 맞았거든요",
+            "easy1_desc": "보드 선도는 원래 다중입출력 선형 시불변(MIMO LTI) 시스템의 성능을 분석하는 기초가 되는데요, 입력의 주기를 유지하는 비선형 시스템까지 확장하기에는 한계가 있었습니다. 그래서 연구진은 주파수에 따른 함수로 세 가지 주기 신호 공간을 다루는 새로운 그래픽 주파수 영역 분석 도구를 개발해 봤는데요, 이게 무슨 소리냐면 순수 정현파, 고차 고조파가 있는 신호, 유한한 주파수 내용을 가진 신호에 맞춰 보드 선도를 넓혀 봤다는 겁니다. 비선형 보드 플롯은 이 공간들로 제한된 엘투(L2) 이득을 주파수의 함수로 그려서 얻는 셈이에요.",
+            "easy2_title": "새로운 보드 선도를 만들어 실제로 잘 작동하는지 확인했습니다",
+            "easy2_desc": "연구진은 정수기반 콘트롤러와 일반화된 케이와이피(KYP) 보조정리를 써서 엘투 이득 성능을 인증하는 주파수 영역 부등식을 유도하고 반정부 프로그램을 세웠는데요, 제어된 불균형 디스크 장치에서 이 방법을 실제로 어떻게 계산하는지 보여줬다는 겁니다. 자메스-팔브(Zames-Falb) 승수를 사용해 폐루프 적분기 동작을 제대로 측정할 수 있다는 점도 밝혔는데요, 장비 모델 기반 시뮬레이션과 실험을 통해 성능을 검증했다는 장점이 있습니다. 쉽게 말하면, 비선형 시스템에서도 보드 선도를 그려서 성능을 믿을 수 있게 확인했다는 말이에요.",
+            "topic": "주기 보존 비선형 시스템을 위해 기존 보드 선도를 확장한 주파수 영역 분석 도구를 개발하고 검증한 연구예요.",
+            "one_line": "비선형 시스템을 위한 확장된 보드 선도 분석 도구를 개발하고 실험으로 검증했어요.",
+            "topic_tag": "제어·로봇",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "제어·로봇",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Julius P. J. Krebbekx, Roland T\\'oth, Amritam Das",
+          "categories": [
+            "eess.SY",
+            "cs.SY",
+            "math.OC"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39593"
+        },
+        {
+          "canon_id": "2611.39568",
+          "title": "Data-Driven Multi-Rate Predictive Control with Echo State Networks for Safe Production Maximisation of a Subsea Electrical Submersible Pump: From Historical Data to Field Deployment",
+          "field": "eess.SY",
+          "sources": [
+            "eess.SY"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39568"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 6.0,
+          "score_why": "전공 +3 · 키워드 1개(frequency) → +2 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [
+            "frequency"
+          ],
+          "ai": {
+            "easy1_title": "해저 펌프를 한계까지 돌려야 하는데 위험 신호는 계속 움직였다는 건데요",
+            "easy1_desc": "연구진은 해저 전기 잠중 펌프(Subsea electrical submersible pump)를 정지 조건에 닿지 않으면서 생산 한계까지 밀어붙여야 했는데, 여러 위험 한계가 작동 주파수에 따라 계속 바뀌었다고 밝혔는데요. 과거 데이터를 어떻게 쓸지부터 시작해 모델을 고르고 시뮬레이션 환경에서 맞추는 과정을 거쳤다는 겁니다. 쉽게 말하면, 장비가 망가지지 않게 조심하면서도 기름을 최대한 많이 뽑아내야 하는 까다로운 상황이었다는 말이에요.",
+            "easy2_title": "에코 스테이트 네트워크를 써서 예측 제어기를 만들고 현장에 적용해 봤더니",
+            "easy2_desc": "그래서 연구진은 10개의 측정 변수를 예측하는 에코 스테이트 네트워크(Echo State Network)와 기름 유량을 추정하는 현상학적 맵을 합친 하이브리드 데이터 기반 모델 예측 제어기를 만들었는데요. 10초마다 추론하고 30초마다 최적화하도록 만들어서, 18개월 동안 6번의 현장 실증을 거쳤다는 겁니다. 그 결과 마지막 테스트에서는 모든 측정 변수를 허용 범위 안에 두면서도 당일 기름 생산량을 6.2% 늘리는 데 성공했다고 하는데요. 빠르고 안전하게 생산을 늘릴 수 있다는 장점이 있는 반면, 복잡한 시스템을 현장에 직접 이식하는 과정이 꽤 까다롭다는 점도 함께 보여준 셈이에요.",
+            "topic": "해저 전기 잠중 펌프의 안전한 생산 극대화를 위해 에코 스테이트 네트워크를 활용한 데이터 기반 다중 주기 예측 제어기를 개발하고 현장에 적용한 연구예요.",
+            "one_line": "해저 펌프 제어기를 만들어 생산량을 6.2% 늘렸어요.",
+            "topic_tag": "전력망·계통",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "전력망·계통",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Erbet Almeida Costa, Galdir D. Reges, Te\\'ofilo Paiva Guimar\\~aes Mendes, Carine Menezes Rebello, Odilon Santana Luiz de Abreu, Vin\\'icius Viena Santana, Francisco Raphael Ribeiro Bacellar, Gabriel Shen, M\\'arcio Fontana, Marcos Pellegrini Ribeiro, Leizer Schnitman, Idelfonso B. R. Nogueira",
+          "categories": [
+            "eess.SY",
+            "cs.LG",
+            "cs.SY"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39568"
+        },
+        {
+          "canon_id": "2611.41506",
+          "title": "GuaVAE: Guidance-Aligned End-to-End VAE Training for Latent Diffusion",
+          "field": "허깅페이스",
+          "sources": [
+            "허깅페이스"
+          ],
+          "links": {
+            "hf": "https://huggingface.co/papers/2611.41506",
+            "arxiv": "https://arxiv.org/abs/2611.41506"
+          },
+          "published": "2026-11-30",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": 32,
+          "score": 4.2,
+          "score_why": "추천 32 → +3.2 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "남의 모델만 바라보다가 직접 가르쳐 보기로 했습니다",
+            "easy1_desc": "연구진은 기존의 이미지 생성 모델이 외부 시각 인코더에 의존해 왔다는 점에 주목했는데요. 디퓨전 트랜스포머(DiT, 이미지 생성 인공지능 모델 종류) 자체가 스스로 좋은 잠재 공간(데이터의 핵심 특징을 압축해 담는 공간)을 배우도록 감독할 수 있는지 살펴봤다는 겁니다. 그러니까 남의 힘을 빌리지 않고 생성 모델 스스로 감독 역할을 하게 만들자는 건데요. 쉽게 말하면, 외부 모델 눈치를 보던 학습 방식을 바꿔 보려는 시도인 셈이에요.",
+            "easy2_title": "처음부터 끝까지 한 번에 맞추는 새로운 방식을 도입했습니다",
+            "easy2_desc": "그래서 연구진은 가이드라인이 정렬된 종단 간 변분 오토인코더(VAE, 데이터의 특징을 압축하고 복원하는 인공지능 모델) 학습 방법인 GuaVAE를 도입했는데요. VAE 인코더까지 학습 범위를 넓혀서 더 생성에 유리한 잠재 공간을 배우도록 정렬시켰다는 거예요. 실험을 해봤더니 다양한 크기의 DiT 백본(기본 뼈대 구조)에서 생성 품질이 좋아졌는데요. 대신 더 큰 DiT를 쓸수록 성능이 더 좋아진다는 장점이 있지만, 그만큼 큰 모델이 필요하다는 점도 함께 따라온다는 겁니다.",
+            "topic": "외부 인코더 대신 디퓨전 트랜스포머의 특징을 활용해 VAE의 잠재 공간을 학습시키는 GuaVAE 방법론에 대한 연구예요.",
+            "one_line": "생성 모델 특징으로 VAE 잠재 공간을 학습하는 GuaVAE를 제안했어요.",
+            "topic_tag": "AI 모델·학습법",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Andrey Chugunov, Maksim Nakhodnov, Aibek Alanov",
+          "categories": [],
+          "comments": 1,
+          "pdf": "https://arxiv.org/pdf/2611.41506"
+        },
+        {
+          "canon_id": "2611.41885",
+          "title": "Control Barrier Function Synthesis for Differential-Algebraic Systems",
+          "field": "eess.SY",
+          "sources": [
+            "eess.SY"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.41885"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 4.0,
+          "score_why": "전공 +3 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "미분대수방정식 시스템은 안전 인증서를 만들기 어려웠는데요",
+            "easy1_desc": "일반 미분방정식 시스템에서는 제어 장벽 인증서 연구가 활발히 이뤄졌지만, 미분대수방정식 시스템을 위한 합성은 그동안 풀리지 않은 문제로 남아 있었거든요. 연구진은 바로 이 점에 주목해서 인덱스-1과 그보다 높은 인덱스 시스템 모두의 안전성을 다루는 첫 번째 제어 장벽 인증서 합성 틀을 제시해 봤습니다. 뭔 소리냐면, 복잡한 제약 조건이 얽힌 시스템에서도 안전하게 작동하도록 만드는 틀을 처음으로 마련했다는 말이에요.",
+            "easy2_title": "제약 조건을 일반 미분방정식 문제로 바꿔서 해결했습니다",
+            "easy2_desc": "그래서 미분대수방정식 제어 장벽 함수 합성을 추가적인 호환성 제약 조건이 붙은 일반 미분방정식 제어 장벽 함수 합성으로 바꾼 다음, 번갈아 가며 합성하는 틀을 개발했는데요. 앵커드 SOS(sum-of-squares) 공식을 제안해서 제약 매니폴드 위에서 기하학적 정확성이 보장되도록 만들었다는 겁니다. 이렇게 하면 검증을 실현 가능성 인증으로 줄여서 전체 미분대수방정식 상태 공간으로 다시 끌어올릴 수 있다는 장점이 있는데, 대신 과정이 다소 복잡해진다는 점도 같이 따라온다는 거예요.",
+            "topic": "대수적 제약 조건이 있는 미분대수방정식 시스템을 위한 첫 번째 제어 장벽 인증서 합성 틀의 개발과 검증에 관한 연구예요.",
+            "one_line": "미분대수방정식 시스템을 위한 첫 제어 장벽 인증서 합성 틀을 개발하고 24차원 로봇 팔로 검증했어요.",
+            "topic_tag": "제어·로봇",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [
+              "one_line 56자"
+            ],
+            "flags": [],
+            "tag": "제어·로봇",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Hongchao Zhang, Mohamad H. Kazma, Ben Wooding, Meiyi Ma, Taylor T. Johnson, Ahmad F. Taha",
+          "categories": [
+            "eess.SY",
+            "cs.RO",
+            "cs.SY"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.41885"
+        },
+        {
+          "canon_id": "2611.41855",
+          "title": "Predictive Operation of Multi-Energy Systems in Sequential Markets: A Case Study",
+          "field": "eess.SY",
+          "sources": [
+            "eess.SY"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.41855"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 4.0,
+          "score_why": "전공 +3 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "복잡한 에너지 시스템을 순차 시장에서 어떻게 돌릴지 살펴봤습니다",
+            "easy1_desc": "연구진은 여러 에너지가 섞인 다중모달 에너지 시스템을 순차 시장 관점에서 계층적 모델 예측 제어 방식으로 다뤄봤는데요, 하루 전 시장에서 전력을 사고 이후에 낮은 단계의 제어기가 연속 거래에 맞춰 에너지를 배분하는 구조라는 말이에요. 독일 하노버에 있는 실제 전기와 열 수요, 태양광 및 풍력 발전, 저장 장치 등이 포함된 시스템을 사례로 분석해 봤다는 겁니다. 뭔 소리냐면, 복잡한 에너지원을 시장 구조에 맞춰 어떻게 제어할지 그 방식을 따져봤다는 셈이에요.",
+            "easy2_title": "실제 시장에 적용해 봤더니 불완전한 예측 속에서도 작동했습니다",
+            "easy2_desc": "그래서 연구진은 계층적 제어 방식이 유럽 시장과 독일 시장 영역에 실제로 들어맞아 현명한 에너지 배분을 보여준다고 밝혔는데요, 예측이 완벽하지 않은 불확실한 상황에서도 작동한다는 장점이 있다는 거예요. 다만, 예측 기간을 어떻게 잡느냐와 예측 정확도가 전체 비용에 어떤 영향을 미치는지 그 효과를 함께 따져봤다는 겁니다. 쉽게 말하면, 시장 환경에 맞춰 에너지를 나눌 때 예측이 얼마나 중요한지 그 결과를 보여준 셈이에요.",
+            "topic": "순차 시장과 계층적 모델 예측 제어 방식을 이용한 다중모달 에너지 시스템의 운영과 그 효과에 대한 연구예요.",
+            "one_line": "순차 시장과 계층적 제어 방식으로 다중모달 에너지 시스템 운영 방식을 분석했어요.",
             "topic_tag": "발전·재생에너지",
             "limit": ""
           },
@@ -10695,393 +11781,26 @@ window.PANEL_DATA = {
             "limit_ok": null,
             "show_limit": false
           },
-          "authors": "Meng Yuan, Tinghui Yan, Zhezhuang Xu",
+          "authors": "Taouba Jouini, Astrid Bensmann, Torsten Lilge, Richard Hanke-Rauschenbach, Matthias M\\\"uller",
           "categories": [
             "eess.SY",
             "cs.SY"
           ],
           "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35562"
+          "pdf": "https://arxiv.org/pdf/2611.41855"
         },
         {
-          "canon_id": "2611.37291",
-          "title": "Resilient Coalition Formation with Proactive Scheduling and Outage Management for Energy Management",
+          "canon_id": "2611.41811",
+          "title": "Safe Autonomous Takeover for Unknown Descriptor Systems",
           "field": "eess.SY",
           "sources": [
             "eess.SY"
           ],
           "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37291"
+            "arxiv": "https://arxiv.org/abs/2611.41811"
           },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 6.0,
-          "score_why": "전공 +3 · 키워드 1개(power grid) → +2 · 오늘 +1",
-          "state": "풀이 끝",
-          "keywords": [
-            "power grid"
-          ],
-          "ai": {
-            "easy1_title": "극한 날씨에 전력망이 끊길 때 건물들이 어떻게 버틸까",
-            "easy1_desc": "최근 극단적인 날씨 때문에 전력망이 멈추는 일이 잦아지면서, 외부 전기가 끊겨도 건물이 버티게 만드는 게 중요한 과제가 되었는데요. 연구진은 자체 발전기와 배터리를 가진 건물들이 서로 뭉쳐 에너지를 나누는 협력 제어 방식을 제안했습니다. 가장 취약한 건물의 에너지 여유분이 최대한 확보되도록 전체 회복력을 극대화하는 방향으로 연합을 만든다는 겁니다. 쉽게 말하면, 비상 상황에서 혼자 버티는 것보다 서로 힘을 합쳐 약한 곳을 받쳐 준다는 말이에요.",
-            "easy2_title": "에너지를 미리 아껴두고 비상시에는 부하를 줄인다",
-            "easy2_desc": "그래서 연구진은 각 연합이 모델 예측 제어 기반으로 미리 일정을 짜고 정전도 관리하는 방식을 쓰도록 했는데요. 평소에는 비용을 줄이면서도 정전에 대비해 에너지를 비축하고, 실제로 정전이 나면 전력 차단과 발전 축소를 최소화한다는 거예요. 시뮬레이션을 해봤더니, 기존의 분산 제어 방식보다 정전 시 전력 차단과 발전 축소 모두 확실히 줄어드는 것으로 보입니다. 다만 이 방식은 여러 건물이 유기적으로 연결되어야 하므로 건물 간 통신과 협력이 끊기면 효과가 떨어질 수도 있다는 점도 같이 따라온다는 겁니다.",
-            "topic": "외부 전력망이 끊겼을 때 건물들이 연합을 이루어 에너지를 나누고 비상 상황에 대응하는 제어 방식을 제안한 논문이에요.",
-            "one_line": "건물 간 에너지 공유와 정전 관리 제어 방식을 제안했어요.",
-            "topic_tag": "전력망·계통",
-            "limit": ""
-          },
-          "check": {
-            "evidence": [
-              [
-                "easy1",
-                true
-              ],
-              [
-                "easy2",
-                true
-              ],
-              [
-                "topic",
-                true
-              ],
-              [
-                "point1",
-                true
-              ],
-              [
-                "point2",
-                true
-              ],
-              [
-                "point3",
-                true
-              ]
-            ],
-            "evidence_ok": "6/6",
-            "evidence_all": true,
-            "evidence_by_symbols": 0,
-            "bad_numbers": [],
-            "format": [],
-            "flags": [],
-            "tag": "전력망·계통",
-            "limit_ok": null,
-            "show_limit": false
-          },
-          "authors": "Haochen Tao, Luke Rickard, Francesca Boem",
-          "categories": [
-            "eess.SY",
-            "cs.SY"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37291"
-        },
-        {
-          "canon_id": "2611.36292",
-          "title": "Towards Industrial Application: Differentiable Predictive Current Control for PMSM Drives",
-          "field": "eess.SY",
-          "sources": [
-            "eess.SY"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36292"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 6.0,
-          "score_why": "전공 +3 · 키워드 1개(voltage) → +2 · 오늘 +1",
-          "state": "풀이 끝",
-          "keywords": [
-            "voltage"
-          ],
-          "ai": {
-            "easy1_title": "매 순간 복잡한 계산을 하느라 임베디드 제어기가 버거워했다는 거예요",
-            "easy1_desc": "연구진은 영구자석 동기 전기모터(PMSM)를 제어할 때 모델 예측 제어(MPC) 방식이 반응이 빨라 인기가 많지만, 매 순간 최적화 문제를 푸느라 연산 부담이 너무 컸다고 밝혔는데요. 짧은 제어 주기를 가진 산업용 임베디드 제어기 입장에서는 이 과정이 상당한 짐이었다는 말이에요. 쉽게 말하면, 매번 너무 복잡한 계산을 실시간으로 해야 해서 하드웨어에 과부하가 걸렸다는 셈이에요.",
-            "easy2_title": "신경망을 미리 학습시켜 계산을 한 번에 끝내도록 바꿨다는 겁니다",
-            "easy2_desc": "그래서 연구진은 실시간 최적화 계산을 없애고 한 번의 전방 추론으로 전압 명령을 만들어내는 미분 가능 예측 전류 제어(DPCC) 전략을 제안했는데요. 정답 레이블 없이 오프라인에서 미리 학습하는 방식으로, 덴포스 드라이브의 산업용 플랫폼에서 실험해 봤더니 기존 MPC와 비슷한 성능을 내면서도 실행 시간을 3.5 마이크로초로 줄였다는 겁니다. 덕분에 계산 효율이 좋아져서 산업 현장에 바로 쓸 수 있는 실현 가능성을 보여줬다는 장점이 있는데, 대신 사전에 신경망을 탄탄하게 학습시켜야 한다는 조건이 같이 따라온다는 거예요.",
-            "topic": "영구자석 동기 전기모터(PMSM)를 제어할 때 실시간 계산 부담을 줄이기 위해 신경망 기반의 미분 가능 예측 전류 제어(DPCC) 방식을 제안하고 성능을 검증한 내용이에요.",
-            "one_line": "신경망 기반 미분 가능 예측 제어(DPCC)로 모터 제어의 계산 부담을 줄였어요.",
-            "topic_tag": "전력망·계통",
-            "limit": ""
-          },
-          "check": {
-            "evidence": [
-              [
-                "easy1",
-                true
-              ],
-              [
-                "easy2",
-                true
-              ],
-              [
-                "topic",
-                true
-              ],
-              [
-                "point1",
-                true
-              ],
-              [
-                "point2",
-                true
-              ],
-              [
-                "point3",
-                true
-              ]
-            ],
-            "evidence_ok": "6/6",
-            "evidence_all": true,
-            "evidence_by_symbols": 0,
-            "bad_numbers": [],
-            "format": [],
-            "flags": [],
-            "tag": "전력망·계통",
-            "limit_ok": null,
-            "show_limit": false
-          },
-          "authors": "Yuan Li, Mateja Novak, Shuai Zhao, Radu Dan Lazar, Norbert Hanigovszki, Huai Wang, Frede Blaabjerg",
-          "categories": [
-            "eess.SY",
-            "cs.SY"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36292"
-        },
-        {
-          "canon_id": "2611.35145",
-          "title": "Real-time EMT Modeling and Control Coordination of AI Data Centers with Co-Located Generation",
-          "field": "eess.SY",
-          "sources": [
-            "eess.SY"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35145"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 6.0,
-          "score_why": "전공 +3 · 키워드 1개(data center) → +2 · 오늘 +1",
-          "state": "풀이 끝",
-          "keywords": [
-            "data center"
-          ],
-          "ai": {
-            "easy1_title": "AI 데이터센터 실시간 모델을 만들어 뭘 볼 수 있나 해봤습니다",
-            "easy1_desc": "연구진은 타이푼 힐(Typhoon HIL)이라는 환경에서 전력망과 함께 있는 AI 데이터센터(AIDC)의 실시간 전자기 과도현상(EMT) 모델을 만들고 구성 요소 사이의 제어 조율을 살펴봤는데요, 업계에서 쓰이는 기존 EMTDC/PSCAD 프로그램과 비교해 봤더니 몇 가지 중요한 차이점이 드러났다는 거예요. 실시간 시뮬레이션을 돌리려고 CPU 코어 매핑 같은 새로운 방식을 써봤는데요, 어떤 식으로 작동하는지 자세히 뜯어봤다는 말이에요. 결국 실제 데이터센터가 어떻게 움직이는지 미리 확인해 볼 수 있게 됐다는 셈이에요.",
-            "easy2_title": "제어 방식을 맞췄더니 멈춤이 줄고 다시 붙을 때 충격도 적어졌습니다",
-            "easy2_desc": "그래서 데이터센터 안에서 멈춤 현상을 최대한 줄이도록 제어를 맞추고, 다시 전력을 연결할 때 생기는 충격을 줄이는 로직도 함께 제안했는데요, 다양한 문제 상황에서 데이터센터가 어떻게 반응하는지 시뮬레이션 결과로 보여줬다는 겁니다. 이렇게 제어 전략이 잘 작동하는지 검증까지 마쳤다는 데 의미가 있는데요, 대신 실제 환경과 모델 사이에 어떤 차이가 나는지 계속 확인해야 한다는 점도 남는다는 거예요.",
-            "topic": "발전원이 함께 있는 AI 데이터센터의 실시간 전자기 과도현상 모델과 제어 조율 방식을 다룬 논문이에요.",
-            "one_line": "AI 데이터센터의 실시간 모델과 제어 조율 방식을 구현하고 검증했어요.",
-            "topic_tag": "전력망·계통",
-            "limit": ""
-          },
-          "check": {
-            "evidence": [
-              [
-                "easy1",
-                true
-              ],
-              [
-                "easy2",
-                true
-              ],
-              [
-                "topic",
-                true
-              ],
-              [
-                "point1",
-                true
-              ],
-              [
-                "point2",
-                true
-              ],
-              [
-                "point3",
-                true
-              ]
-            ],
-            "evidence_ok": "6/6",
-            "evidence_all": true,
-            "evidence_by_symbols": 0,
-            "bad_numbers": [],
-            "format": [],
-            "flags": [],
-            "tag": "전력망·계통",
-            "limit_ok": null,
-            "show_limit": false
-          },
-          "authors": "Rishav Choudhuri, Tazwar Siddique, Nilanjan Ray Chaudhuri",
-          "categories": [
-            "eess.SY",
-            "cs.SY"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35145"
-        },
-        {
-          "canon_id": "2611.37375",
-          "title": "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model",
-          "field": "허깅페이스",
-          "sources": [
-            "허깅페이스"
-          ],
-          "links": {
-            "hf": "https://huggingface.co/papers/2611.37375",
-            "arxiv": "https://arxiv.org/abs/2611.37375"
-          },
-          "published": "2026-11-27",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": 45,
-          "score": 5.5,
-          "score_why": "추천 45 → +4.5 · 오늘 +1",
-          "state": "풀이 끝",
-          "keywords": [],
-          "ai": {
-            "easy1_title": "기존 시스텀-원 결정 모델이 왜 눈앞의 상황을 제대로 못 다뤘나",
-            "easy1_desc": "시각 에이전트가 매 단계 보며 빠르게 결정해야 하는데요, 기존 모델들은 어휘 토큰을 재사용하다가 시각과 의미 표현을 흐트러뜨리는 문제가 있었거든요. 게다가 선택지 순서에 민감해 상호작용을 잡기 어렵고, 선택지가 많아지면 규모 확장이 안 된다는 점이에요. 뭔 소리냐면, 정보 처리가 꼬이거나 큰 상황에서 버벅거렸다는 말이에요.",
-            "easy2_title": "라이트결정-원 모델을 내놓고 다양한 선택지 속에서 확률 분포를 바로 뽑았다",
-            "easy2_desc": "그래서 연구진은 4B와 27B 크기의 오픈 어휘 멀티모달 시스텀-원 결정 모델인 LightDecision-1을 내놓았는데요, 한 번의 순방향 연산으로 여러 자연어 선택지에 대한 확률 분포를 뽑아낸다는 겁니다. 백본이 각 선택지를 따로 인코딩하고, 순서 불변 어텐션 헤드가 선택지를 함께 비교해서 순서가 바뀌어도 확률이 유지되는 장점이 있어요. 대신 사후 학습 단계에서 정밀한 조정과 강화 학습을 거쳐야 한다는 점도 같이 따라온다는 겁니다.",
-            "topic": "가변적인 자연어 선택지에 대해 확률 분포를 한 번에 내놓는 오픈 어휘 멀티모달 시스텀-원 결정 모델 LightDecision-1의 개발과 성능 평가에 대한 이야기예요.",
-            "one_line": "가변적 자연어 선택지를 처리하는 멀티모달 결정 모델을 제안하고 성능을 입증했어요.",
-            "topic_tag": "AI 모델·학습법",
-            "limit": ""
-          },
-          "check": {
-            "evidence": [
-              [
-                "easy1",
-                true
-              ],
-              [
-                "easy2",
-                true
-              ],
-              [
-                "topic",
-                true
-              ],
-              [
-                "point1",
-                true
-              ],
-              [
-                "point2",
-                true
-              ],
-              [
-                "point3",
-                true
-              ]
-            ],
-            "evidence_ok": "6/6",
-            "evidence_all": true,
-            "evidence_by_symbols": 0,
-            "bad_numbers": [],
-            "format": [],
-            "flags": [],
-            "tag": "AI 모델·학습법",
-            "limit_ok": null,
-            "show_limit": false
-          },
-          "authors": "1 Team, Junhao Shen, Mingqi Gao, Zishan Xu, Enjun Du, Zirong Chen, Xinye Li, Jinyang Huang, Zhanqiu Zhang, Yiwen Guo, Hong Cheng",
-          "categories": [],
-          "comments": 2,
-          "pdf": "https://arxiv.org/pdf/2611.37375"
-        },
-        {
-          "canon_id": "2611.36826",
-          "title": "More Informed Teachers, Less Reliable Supervision: An Empirical Analysis of Privileged On-Policy Distillation for Retrieval-Augmented Generation",
-          "field": "허깅페이스",
-          "sources": [
-            "허깅페이스"
-          ],
-          "links": {
-            "hf": "https://huggingface.co/papers/2611.36826",
-            "arxiv": "https://arxiv.org/abs/2611.36826"
-          },
-          "published": "2026-11-27",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": 32,
-          "score": 4.2,
-          "score_why": "추천 32 → +3.2 · 오늘 +1",
-          "state": "풀이 끝",
-          "keywords": [],
-          "ai": {
-            "easy1_title": "정보를 더 쥐여줬더니 오히려 감독이 엉망이 되더라",
-            "easy1_desc": "연구진이 학생 모델을 가르칠 때 선생님 모델에게 정답 같은 특권 정보를 쥐여주면 당연히 더 잘 가르칠 거라고 기대했는데요, 막상 해 봤더니 오히려 도움이 안 되는 반직관적인 현상을 발견했어요. HotpotQA 같은 곳에서는 조건이 똑같은데도 오히려 F1 점수가 2.05 포인트 떨어졌거든요. 뭔 소리냐면, 선생님이 정답을 더 잘 맞히면서도 학생이 배울 토큰에는 엉뚱한 점수를 매겨서 혼란을 준다는 말이에요.",
-            "easy2_title": "답안의 공간을 맞춰 보고 한계를 짚어냈다",
-            "easy2_desc": "그래서 연구진이 왜 이런 일이 생기는지 도달 가능성과 투영, 호환성이라는 개념으로 그 뒤집힌 원인을 낱낱이 파헤쳐 봤는데요, OPD와 지도학습이 채점하는 답안의 순서를 딱 맞추니까 4개 데이터셋에서 층별 기울기 일치도 격차가 93.8에서 99.3퍼센트나 줄어들었다는 겁니다. 보상 크기만 다시 조정하는 걸로는 턱도 없고, 병목을 직접 겨냥해야만 간신히 도움이 된다는 장단점이 같이 드러난 셈이에요.",
-            "topic": "선생님 모델에게 특권 정보를 줄 때 발생하는 OPD(온폴리시 증류)의 역설적인 현상을 분석하고 그 원인을 밝힌 연구예요.",
-            "one_line": "특권 정보가 온폴리시 증류에 미치는 역설적 영향을 실증적으로 분석했어요.",
-            "topic_tag": "AI 모델·학습법",
-            "limit": ""
-          },
-          "check": {
-            "evidence": [
-              [
-                "easy1",
-                true
-              ],
-              [
-                "easy2",
-                true
-              ],
-              [
-                "topic",
-                true
-              ],
-              [
-                "point1",
-                true
-              ],
-              [
-                "point2",
-                true
-              ],
-              [
-                "point3",
-                true
-              ]
-            ],
-            "evidence_ok": "6/6",
-            "evidence_all": true,
-            "evidence_by_symbols": 0,
-            "bad_numbers": [],
-            "format": [],
-            "flags": [],
-            "tag": "AI 모델·학습법",
-            "limit_ok": null,
-            "show_limit": false
-          },
-          "authors": "Shaoping Huang, Chenhui Hu, Zhuoran Jin, Jiachun Li, Chenhao Yuan, Tianyi Men, Shizhu He, Jun Zhao",
-          "categories": [],
-          "comments": 2,
-          "pdf": "https://arxiv.org/pdf/2611.36826"
-        },
-        {
-          "canon_id": "2611.37634",
-          "title": "Coupled-Improvement Policy Iteration in Linear-Quadratic Stochastic Differential Games with State- and Control-Dependent Noise",
-          "field": "eess.SY",
-          "sources": [
-            "eess.SY"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37634"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
           "backlog": false,
           "hf_upvotes": null,
           "score": 4.0,
@@ -11089,12 +11808,86 @@ window.PANEL_DATA = {
           "state": "풀이 끝",
           "keywords": [],
           "ai": {
-            "easy1_title": "제어하기 힘든 잡음이 낀 게임에서 기존 방식은 왜 한계가 있었나",
-            "easy1_desc": "연구진은 상태와 제어에 모두 영향받는 잡음이 낀 확률적 미분 게임을 풀기 위해, 결합 개선 방식의 정책 반복(CI-PI)이라는 새로운 방법을 도입했는데요. 기존의 반복적 최적 반응(IBR) 같은 방식은 다른 플레이어들의 전략을 고정해 두고 풀다 보니, 제어 종속 잡음에서 오는 연결 고리를 제대로 풀지 못했다는 겁니다. 뭔 소리냐면, 잡음이 복잡하게 얽혀 있을 때 기존 방식은 서로 영향을 주고받는 관계를 놓치기 쉽다는 말이에요. 결국 잡음이 세질수록 기존 방식으로는 한계가 뚜렷해진 셈이라는 겁니다.",
-            "easy2_title": "새로운 방식을 써봤더니 잡음이 세져도 더 안정적으로 수렴했다",
-            "easy2_desc": "그래서 연구진이 새로 제안한 CI-PI 방식을 기존 IBR 방식과 비교해 봤는데요. 분석해 보니 잡음의 세기가 커지는 특정 구간을 넘어서면, CI-PI는 여전히 지역적으로 수렴하고 초선형 수렴에 가까워지는 반면 기존 IBR은 세 명 이상의 플레이어가 있을 때 발산할 수 있다는 겁니다. 수치 예시를 통해 확인해 보니, 이 체제 변화는 이미 보통 수준의 잡음에서도 나타나고 IBR은 대부분의 3인 게임에서 실패했다는 거예요. 새로운 방식을 쓰면 복잡하고 시끄러운 환경에서도 더 믿을 수 있는 결과를 얻을 수 있다는 장점이 있지만, 대신 수학적 분석과 계산 과정이 더 까다로워진다는 점도 같이 따라온다는 겁니다.",
-            "topic": "상태와 제어 종속 잡음이 있는 확률적 미분 게임에서 새로운 정책 반복 방법을 제안하고, 잡음 세기에 따른 수렴 성능을 기존 방식과 비교 분석한 연구예요.",
-            "one_line": "잡음이 낀 미분 게임을 위한 새로운 정책 반복법을 제안하고 수렴성을 분석했어요.",
+            "easy1_title": "대수적 제약이 걸린 시스템이라 제어가 원래 어렵거든요",
+            "easy1_desc": "이산시간 디스크립터 시스템(Discrete-time descriptor systems)은 대수적 제약 조건(algebraic constraints)을 받는 시스템인데요, 이 제약 때문에 일반적인 상태 공간 제어 방식을 쓰기가 까다롭다는 거예요. 최근에는 데이터 기반 방법으로 안전을 지키는 제어 장벽 증명서(CBC)를 쓰려고 했는데요, 문제는 디스크립터 시스템의 특성상 모은 데이터가 충분치 않아서 지속적 여기 조건(persistence of excitation)을 채우지 못한다는 겁니다. 쉽게 말하면, 데이터만으로는 전체 시스템을 다 알기에는 턱없이 부족하다는 말이에요.",
+            "easy2_title": "제약이 있는 부분만 파고들어 안전한 자율 제어를 해냈습니다",
+            "easy2_desc": "그래서 연구진은 미지의 비선형 디스크립터 시스템에서도 CBC로 인증받은 안전한 제어 정책을 온라인으로 만드는 알고리즘을 유도했는데요, 대수적 제약이 있는 부분 공간에서 모은 데이터만으로도 지속적 여기 조건을 보장하기에 충분하다는 걸 증명했어요. 사람이 안전한 입력을 고르다가 자율 제어로 완전히 넘겨주는 자율 인수인계(autonomous takeover)를 보여줬는데요, 앞으로의 모든 시간 단계에서 안전한 행동을 보장한다는 장점이 있어요. 대신 생태계 사례 연구와 삼각함수로 제약된 역진자라는 불안정한 시스템 2개로만 확인했다는 한계도 같이 있다는 겁니다.",
+            "topic": "대수적 제약이 있는 미지의 디스크립터 시스템에서 데이터만으로 지속적 여기 조건을 만족시키고 자율 인수인계를 보장하는 안전한 제어 알고리즘을 개발한 것에 대한 내용이에요.",
+            "one_line": "디스크립터 시스템의 자율 제어 알고리즘을 개발했어요.",
+            "topic_tag": "제어·로봇",
+            "limit": "생태계 사례 연구와 삼각함수로 제약된 역진자라는 불안정한 시스템 2개만 다루었다는 한계가 있습니다."
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "제어·로봇",
+            "limit_ok": true,
+            "show_limit": true
+          },
+          "authors": "Ben Wooding, Mohamad H. Kazma, Hongchao Zhang, Ahmad F. Taha, Meiyi Ma, Taylor T. Johnson",
+          "categories": [
+            "eess.SY",
+            "cs.SY",
+            "math.OC"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.41811"
+        },
+        {
+          "canon_id": "2611.41713",
+          "title": "Complete Certificates for Temporal Specifications on Stochastic Differential Equations",
+          "field": "eess.SY",
+          "sources": [
+            "eess.SY"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.41713"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 4.0,
+          "score_why": "전공 +3 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "확률 방정식이 시간에 따른 요구를 만족하는지 확인하려 했다",
+            "easy1_desc": "연구진은 확률 미분 방정식(SDE)의 움직임이 시간적 요구를 확률 1로 만족하는지 검증하는 완전한 증명 방법을 제공했는데요, 먼저 경로가 목표 세트에 방문하는 조건들을 살펴봤다는 겁니다. 샘플링하는 간격 사이에는 방문을 놓칠 수 있어서 구간 적중 과정이라는 이산 시간 마르코프 과정을 만들었어요. 쉽게 말하면, 샘플을 찍는 사이사이에 목표에 닿았는지를 꼼꼼히 기록해 두는 셈이라는 말이에요.",
+            "easy2_title": "연속 시간의 한계를 넘으려고 새로운 표지와 과정을 도입했다",
+            "easy2_desc": "그래서 다음 연산자가 다루기 힘든 선형 시제 논리(LTL) 요구 사항을 다루기 위해, 경계에서 너무 자주 바뀔 수 있는 문제를 해결하는 히스테리틱 레이블을 도입했는데요, 이를 통해 LTL 만족을 정확히 유지하는 이벤트 색인 마르코프 과정을 얻었다는 겁니다. 이 과정 속 조건들을 안전성과 도달 가능성 문제로 줄여서 슈퍼마틴게일 함수 등으로 증명해 냈는데요, 네 가지 예시에서 이 방법을 직접 보여 줬다는 장점이 있어요. 대신 복잡한 연속 시간 속에서 정확한 지점을 샘플링해야 한다는 까다로움도 함께 따른다는 겁니다.",
+            "topic": "확률 미분 방정식(SDE)의 시간적 요구 사항을 검증하기 위한 건전하고 완전한 증명 방법을 제안하는 내용이에요.",
+            "one_line": "확률 미분 방정식의 시간적 요구 사항을 검증하는 증명 방법을 제안했어요.",
             "topic_tag": "수학·이론",
             "limit": ""
           },
@@ -11135,26 +11928,26 @@ window.PANEL_DATA = {
             "limit_ok": null,
             "show_limit": false
           },
-          "authors": "Karl Handwerker, Lucas G\\\"unther, Felix Th\\\"ommes, Balint Varga, S\\\"oren Hohmann",
+          "authors": "Arash Bahari Kordabad, Rupak Majumdar, Mohammad H. Mamduhi, Sadegh Soudjani",
           "categories": [
             "eess.SY",
             "cs.SY"
           ],
           "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37634"
+          "pdf": "https://arxiv.org/pdf/2611.41713"
         },
         {
-          "canon_id": "2611.37609",
-          "title": "Low-regret Pathways for the Energy Transition under Uncertainty",
+          "canon_id": "2611.41698",
+          "title": "Safe Autonomous Landing of Rocket-Like Vehicles: A CBF-governed Path Following Approach",
           "field": "eess.SY",
           "sources": [
             "eess.SY"
           ],
           "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37609"
+            "arxiv": "https://arxiv.org/abs/2611.41698"
           },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
           "backlog": false,
           "hf_upvotes": null,
           "score": 4.0,
@@ -11162,13 +11955,13 @@ window.PANEL_DATA = {
           "state": "풀이 끝",
           "keywords": [],
           "ai": {
-            "easy1_title": "앞날을 모르는 상태에서 에너지 전환 결정을 내려야 했다",
-            "easy1_desc": "에너지 전환(저탄소 에너지 체계로 바꾸는 일)을 위한 장기 계획은 미래의 비용이나 수요를 모르는 상태에서 세워야 하는데요. 연구진이 기존의 에너지 시스템 모델들을 살펴보니, 시나리오마다 가장 비용이 적게 드는 최적의 경로를 보여주기는 하지만 미래가 다르게 흘러갈 때 위험이 얼마나 되는지는 알려주지 않는다는 겁니다. 뭔 소리냐면, 그냥 최적의 길만 보여줄 뿐 그 길을 선택했다가 낭패를 볼 위험은 알 수 없다는 말이에요. 결국 시나리오들만으로는 실제로 어떤 결정을 내려야 할지 행동으로 옮기기 어렵다는 점이 문제였다는 겁니다.",
-            "easy2_title": "복잡한 시나리오를 몇 가지 상태로 줄여 위험이 적은 경로를 찾아냈다",
-            "easy2_desc": "그래서 연구진은 수많은 경로를 몇 개의 대표적인 에너지 시스템 상태로 압축하고, 이 상태들이 이어지는 순서를 전략으로 삼아 시간에 따른 후회(손해)를 평가하는 방식을 제안했는데요. 스위스의 2050년 탄소중립 전환 과정에 이 방법을 적용해 1000개의 시나리오를 6개의 대표 상태와 20개의 후보 전략으로 줄여 봤다는 겁니다. 그랬더니 어떤 전략이 가장 유리한지는 결정권자가 위험을 얼마나 꺼리는가에 따라 달라진다는 점을 확인했는데요. 장점은 불확실한 미래 속에서 리스크가 가장 적은 경로를 고를 수 있게 된다는 것이고, 대신 2050년의 목표 상태뿐만 아니라 2035년까지 거쳐 가는 경로까지 잘 선택해야 한다는 조건이 함께 붙는다는 겁니다.",
-            "topic": "미래의 불확실성 속에서 에너지 전환 경로를 정할 때 발생하는 리스크를 줄이기 위해, 수많은 시나리오를 대표 상태로 압축하고 시간에 따른 후회를 평가하는 새로운 방법을 제안했어요.",
-            "one_line": "에너지 전환 경로를 평가하는 방식을 제안했어요.",
-            "topic_tag": "발전·재생에너지",
+            "easy1_title": "로켓이 안전하게 착륙하려고 하는데 제약 조건을 지키기가 까다로웠거든요",
+            "easy1_desc": "로켓 같은 비행체를 활주로 경사 조건에 맞추면서 안전하게 내리게 만드는 문제를 다뤄봤는데요, 착륙을 경로 따라가기 문제로 바꾸고 경로가 진행되는 속도를 조절해서 안전 조건을 지키도록 만들었다는 겁니다. 뭔 소리냐면, 그냥 경로만 대충 따라가는 게 아니라 위험 범위를 벗어나지 않게 실시간으로 단속하겠다는 말이에요. 그러니까 최적화 계산을 직접 다 하는 대신에 필요한 순간에만 개입해서 안전을 챙기겠다는 셈이에요.",
+            "easy2_title": "복잡한 계산 대신 딱 떨어지는 해법을 써서 비행 실험까지 마쳤습니다",
+            "easy2_desc": "그래서 연구진은 지수 제어 장벽 함수를 쓴 이차 계획법으로 경로 매개변수의 가장 높은 차수의 미분만 조절하는 틀을 제안했는데요, 복잡하게 최적화를 계속 풀지 않고도 바로 계산되는 닫힌 형태의 해법을 얻어냈다는 겁니다. 이렇게 하면 원래 시스템의 안정성은 그대로 지키면서 필요할 때만 안전 조건을 챙기는 장점이 있는데요, 대신 최적의 효율성보다는 확실한 보장과 빠른 계산을 택했다는 점도 같이 따라온다는 겁니다. 쉽게 말하면, 실제 로켓 비행 실험이랑 정밀 시뮬레이션으로 이 방법이 진짜 된다는 걸 보여줬다는 말이에요.",
+            "topic": "로켓 같은 비행체가 안전하게 착륙하도록 지수 제어 장벽 함수를 이용해 경로를 따라가는 제어 방식을 제안하고 실험으로 검증한 연구예요.",
+            "one_line": "로켓 안전 착륙을 위한 제어 장벽 함수 기반 경로 제어법을 제안하고 실험했어요.",
+            "topic_tag": "제어·로봇",
             "limit": ""
           },
           "check": {
@@ -11204,32 +11997,31 @@ window.PANEL_DATA = {
             "bad_numbers": [],
             "format": [],
             "flags": [],
-            "tag": "발전·재생에너지",
+            "tag": "제어·로봇",
             "limit_ok": null,
             "show_limit": false
           },
-          "authors": "Gabriel Wiest, Evren Mert Turan, Andr\\'e Bardow, Stefano Moret",
+          "authors": "Pedro Santos, Joel Reis, Paulo Oliveira, Carlos Silvestre",
           "categories": [
             "eess.SY",
             "cs.SY",
-            "math.OC",
-            "physics.soc-ph"
+            "math.OC"
           ],
           "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37609"
+          "pdf": "https://arxiv.org/pdf/2611.41698"
         },
         {
-          "canon_id": "2611.37602",
-          "title": "A Safe and Efficient Control Strategy for a Weakly Instrumented Wheeled Loader",
+          "canon_id": "2611.41568",
+          "title": "Fixed-Time Integral Reinforcement Learning for Unknown Nonlinear Systems via Inverse-Optimal Design",
           "field": "eess.SY",
           "sources": [
             "eess.SY"
           ],
           "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37602"
+            "arxiv": "https://arxiv.org/abs/2611.41568"
           },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
           "backlog": false,
           "hf_upvotes": null,
           "score": 4.0,
@@ -11237,12 +12029,12 @@ window.PANEL_DATA = {
           "state": "풀이 끝",
           "keywords": [],
           "ai": {
-            "easy1_title": "정확한 모델을 구하기 힘들 때의 제어 문제",
-            "easy1_desc": "무거운 장비를 자동화하려면 안전 규칙을 지키면서 정해진 경로를 잘 따라가야 하는데요, 기존 방법들은 정확한 시스템 모델이 꼭 필요하다는 한계가 있었어요. 특히 센서가 부족하고 상태를 일부만 측정할 수 있는 23.2톤 굴절식 휠 로더(wheeled loader) 같은 장비에서는 정확한 모델을 얻기가 어렵거든요. 뭔 소리냐면, 장비의 상태를 다 알 수 없으니 기존 제어 방식을 그대로 쓰기 힘들다는 말이에요.",
-            "easy2_title": "계층형 구조를 통한 안전하고 효율적인 제어 전략",
-            "easy2_desc": "그래서 연구진은 오프라인에서 학습된 모델로 훈련된 강화학습(RL) 에이전트를 저수준에 두고, 고수준에서는 기본 정책과 안전 필터를 결합한 계층형 아키텍처를 제안했는데요, 이렇게 했더니 복잡한 동역학을 흡수해서 저렴한 분석 모델로도 거동을 예측할 수 있게 되었어요. 시뮬레이션에서는 모든 장애물을 안전하게 피하고 기존 필터보다 경로에 더 가깝게 유지되는 장점이 있는데, 대신 시스템 구조가 다소 복잡해진다는 점도 같이 따라온다는 겁니다. 쉽게 말하면, 센서가 부족한 환경에서도 실시간으로 안전하고 정밀하게 휠 로더를 움직일 수 있게 된 셈이에요.",
-            "topic": "센서가 부족한 23.2톤 휠 로더를 위해 강화학습과 안전 필터를 결합한 계층형 제어 전략을 제안하고 그 성능을 검증한 내용이에요.",
-            "one_line": "센서가 부족한 휠 로더를 위해 강화학습 기반의 계층형 제어 전략을 제안하고 검증했어요.",
+            "easy1_title": "알 수 없는 시스템을 제어하려니 몰라서 못 맞추는 문제가 있었는데요",
+            "easy1_desc": "연구진은 알 수 없는 비선형 시스템을 최적 제어하려고 새로운 고정 시간 적분 강화학습 틀을 개발했는데요. 모르는 드리프트(시스템의 자연스러운 움직임)를 방사기저함수 신경망으로 근접하게 추정하고 온라인 식별법으로 가중치를 업데이트하는 과정을 거쳤습니다. 그런데 식별기가 실제 값 근처로 모여들고 나면 이걸 적분 강화학습 문제에 집어넣어 최적 제어를 한다는 거예요. 쉽게 말하면, 모르는 시스템의 움직임을 먼저 데이터로 파악한 다음에 제어기에 집어넣어 뼈대를 잡는 셈이라는 말이에요.",
+            "easy2_title": "시간을 딱 정해두고 학습해서 언제 끝날지 알 수 있게 만들었습니다",
+            "easy2_desc": "그래서 연구진은 제어 목표에 고정 시간 수렴 조건을 직접 넣어서 정해진 시간 안에 끝나도록 만들었는데요. 리아푸노프 함수와 미리 정한 감소 행동을 설계자가 지정하고 역최적 제어로 알맞은 비용 함수를 만들어 최적 정책이 고정 시간 안정화 성질을 물려받게 했습니다. 저장해 둔 학습 데이터를 다시 써서 늘 지속적인 자극이 필요 없다는 장점이 있는데, 대신 가중치 에러가 지정된 잔여 집합에 들어가는지 이론적으로 증명해야 한다는 점도 같이 따라온다는 겁니다. 결국 수치 시뮬레이션을 해 봤더니 드리프트 복원과 고정 시간 학습이 정확하게 맞아떨어졌다고 밝혔습니다.",
+            "topic": "알 수 없는 비선형 시스템을 위해 고정 시간 안정화 성질을 갖는 새로운 적분 강화학습 제어 틀을 개발하고 검증한 연구예요.",
+            "one_line": "알 수 없는 비선형 시스템을 위한 고정 시간 적분 강화학습 제어 틀을 개발했어요.",
             "topic_tag": "제어·로봇",
             "limit": ""
           },
@@ -11283,26 +12075,26 @@ window.PANEL_DATA = {
             "limit_ok": null,
             "show_limit": false
           },
-          "authors": "Louis Roullier, Thomas Chevet, Nicolas Hoffmann, Nicolas Langlois",
+          "authors": "Tien Dat Vu",
           "categories": [
             "eess.SY",
             "cs.SY"
           ],
           "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37602"
+          "pdf": "https://arxiv.org/pdf/2611.41568"
         },
         {
-          "canon_id": "2611.37566",
-          "title": "The people behind feedback and machines: An impact-weighted review of the top~100 scholars in control systems and in robotics, 1926-2026",
+          "canon_id": "2611.41546",
+          "title": "Safety-Critical Koopman-MPC-Initialized Practical Fixed-Time Integral Reinforcement Learning for Unknown Nonlinear Systems",
           "field": "eess.SY",
           "sources": [
             "eess.SY"
           ],
           "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37566"
+            "arxiv": "https://arxiv.org/abs/2611.41546"
           },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
           "backlog": false,
           "hf_upvotes": null,
           "score": 4.0,
@@ -11310,12 +12102,12 @@ window.PANEL_DATA = {
           "state": "풀이 끝",
           "keywords": [],
           "ai": {
-            "easy1_title": "아이디어가 아니라 사람 중심으로 제어와 로봇을 살펴봤습니다",
-            "easy1_desc": "제어와 로봇 분야를 그동안은 주로 개념 위주로 정리해 왔는데요, 이번에는 1926년부터 2026년까지 그 아이디어를 만들어 낸 사람들을 기준으로 두 분야가 어떻게 발전하고 서로 오갔는지 살펴봤다는 거예요. 후보들을 모을 때는 학과 임용 여부, 핵심 기여 시기, 분야 범위 같은 뚜렷한 규칙으로 걸러냈고, 인류에 미친 영향 35%나 분야 창출 20% 같은 여섯 가지 기준을 매겨 점수를 냈거든요. 쉽게 말하면, 누가 어떤 흐름을 이끌었는지 사람을 통해 역으로 짚어 본 셈이라는 말이에요.",
-            "easy2_title": "상위 100명을 뽑고 데이터와 코드를 모두 공개했습니다",
-            "easy2_desc": "그렇게 추려낸 결과 제어와 로봇 분야의 상위 100명 명단이 나왔는데요, 가중치를 다르게 바꾸어 매겨 봐도 순위가 대체로 안정적이라는 점을 확인했어요. 연구진은 여기서 그치지 않고 점수를 낼 때 쓴 근거 자료와 코드를 모두 공개해서 다른 사람들이 입맛에 맞게 다시 가중치를 주거나 독립적으로 다시 평가해 볼 수 있게 했다는 거예요. 투명하게 검증할 수 있다는 장점이 있는데, 대신 기준을 어떻게 잡느냐에 따라 경계선에 걸친 사람들의 순위가 흔들릴 수 있다는 한계도 같이 따라온다는 겁니다.",
-            "topic": "1926년부터 2026년까지 제어 시스템과 로봇 공학 분야를 이끈 상위 100명의 학자를 사람 중심의 평가 기준과 데이터로 정리한 연구예요.",
-            "one_line": "제어와 로봇 분야의 상위 100명 학자를 사람 중심으로 평가하고 분석했어요.",
+            "easy1_title": "모르는 시스템을 제어하면서 안전까지 챙겨야 했는데",
+            "easy1_desc": "연구진은 사이버 물리 시스템에서 동역학을 잘 모르는 비선형 시스템을 강화학습으로 제어하면서, 정해진 시간 안에 안정성을 잡고 안전과 입력 제한까지 동시에 만족시키는 방법을 다뤘는데요. 지금까지는 이 모든 조건을 하나의 체계 안에서 함께 해결한 적이 없었다고 해요. 뭔 소리냐면, 학습을 하면서도 위험한 상황을 피하고 최적의 상태를 유지하기가 그만큼 까다로웠다는 말입니다.",
+            "easy2_title": "쿠프만 모델 예측 제어로 안전하게 초기화해 봤더니",
+            "easy2_desc": "그래서 연구진은 적분 강화학습을 써서 모르는 동역학을 다루고, 배리어 함수와 제어 제약 조건을 비용 함수에 넣어 안전과 제약을 챙겼는데요. 여기에 쿠프만 모델 예측 제어 방식을 더해 안전이나 안정성을 해치지 않으면서 학습 가중치를 체계적으로 초기화하도록 만들었다는 겁니다. 마지막에는 비선형 제어 예제를 보여주며 이론적 결과를 검증했다고 하는데요, 복잡한 제약 속에서도 안전하게 제어 성능을 끌어올릴 수 있다는 장점이 있는 반면, 체계가 복잡해져서 실제 적용할 때는 설계 과정이 까다로워진다는 점도 같이 따라온다는 겁니다.",
+            "topic": "모르는 비선형 시스템을 강화학습으로 제어하면서 고정 시간 안정성과 안전 제약을 동시에 만족시키는 새로운 제어 체계를 제안한 연구예요.",
+            "one_line": "모르는 비선형 시스템의 강화학습 제어 방법을 개발했어요.",
             "topic_tag": "제어·로봇",
             "limit": ""
           },
@@ -11356,26 +12148,26 @@ window.PANEL_DATA = {
             "limit_ok": null,
             "show_limit": false
           },
-          "authors": "Ali Nasir",
+          "authors": "Tien Dat Vu",
           "categories": [
             "eess.SY",
             "cs.SY"
           ],
           "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37566"
+          "pdf": "https://arxiv.org/pdf/2611.41546"
         },
         {
-          "canon_id": "2611.37525",
-          "title": "Task-Driven Maintenance of Dynamic Channel Knowledge Maps in LEO-Assisted Edge Networks",
+          "canon_id": "2611.41066",
+          "title": "A systems theoretic look at the Riemann zeta function",
           "field": "eess.SY",
           "sources": [
             "eess.SY"
           ],
           "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37525"
+            "arxiv": "https://arxiv.org/abs/2611.41066"
           },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
           "backlog": false,
           "hf_upvotes": null,
           "score": 4.0,
@@ -11383,13 +12175,1041 @@ window.PANEL_DATA = {
           "state": "풀이 끝",
           "keywords": [],
           "ai": {
-            "easy1_title": "지도를 늘 최신으로 유지하려니 돈과 자원이 너무 많이 든다는 게 문제였어요",
-            "easy1_desc": "저궤도(LEO) 위성 보조 엣지 네트워크에서는 사용자 연결이나 연산 오프로딩 같은 네트워크 결정을 내릴 때 채널 지식 지도(CKM)라는 큰 지도 정보를 쓴답니다. 그런데 이 정보는 몇 분만 지나도 낡아 버리기 때문에, 평소 연결된 사용자들의 정기 보고 외에 따로 비싼 추가 측정을 해야만 갱신할 수 있었거든요. 기존의 방법들은 단순히 지도 자체의 오차나 불확실성, 시간 경과만을 기준으로 지도를 유지하려고 했다는 겁니다. 하지만 지도 오차라는 건 실제 네트워크 결정에 영향을 줄 때만 진짜 문제가 되는 셈이에요.",
-            "easy2_title": "측정이 실제 결정에 얼마나 도움이 되는지 따져서 꼭 필요한 곳만 갱신하도록 바꿨어요",
-            "easy2_desc": "그래서 연구진은 각 측정이 그 지도를 조회하는 네트워크 결정에 얼마나 이득을 주는지 그 기여도를 기준으로 채널 지식 지도(CKM)를 유지하는 방식을 제안했는데요. 구체적으로는 가우스 신념(Gaussian belief) 모델과 칼만 필터링(Kalman filtering)을 써서 지도 오차를 관리하고, 측정 예산 안에서 장기 결정 후회(regret)를 줄이는 알고리즘을 만들었다는 겁니다. 그 결과 도시 규모 시뮬레이션에서 30%에서 40% 더 적은 추가 측정만으로도 가장 강력한 기존 기준(baseline)과 똑같은 수준의 후회 값을 맞출 수 있었다고 해요. 굳이 지도 오차 자체를 크게 줄이려 애쓰는 것보다, 결정 후회를 36%나 줄여 버리는 TD-CKM 방식이 실제 네트워크 성능에는 훨씬 더 이득이라는 장점이 있는 셈입니다.",
-            "topic": "저궤도(LEO) 위성 보조 엣지 네트워크에서 네트워크 결정의 효율을 높이기 위해, 지도 오차 중심이 아니라 결정에 미치는 영향(후회 최소화)을 기준으로 채널 지식 지도(CKM)를 유지하는 새로운 알고리즘(TD-CKM)을 제안하고 그 성능을 검증한 것에 대한 이야기예요.",
-            "one_line": "채널 지식 지도를 결정 후회 기준으로 유지하는 TD-CKM 알고리즘을 개발했어요.",
+            "easy1_title": "제각각이던 두 분야를 엮어서 새로운 방식으로 바라봤습니다",
+            "easy1_desc": "전통적인 시스템 이론과 정수론을 연결해 보기로 했는데요. 리만 제타 함수(Riemann zeta function)를 무한 차원 선형 시스템의 전달 함수로 해석하고, 그 곱셈 역원을 역시스템의 전달 함수로 다뤄봤다는 말이에요. 개루프와 폐루프 분석 같은 표준 기법을 활용해서 제타 함수와 메르텐스 함수(Mertens function)의 성질을 이끌어 냈거든요. 쉽게 말하면, 전혀 다른 수학과 공학의 도구를 섞어서 새로운 실마리를 찾아낸 셈이라는 겁니다.",
+            "easy2_title": "영점을 찾고 검증까지 가능한 알고리즘을 만들어 냈습니다",
+            "easy2_desc": "폐루프 안에서 제타 함수의 영점들을 피드백 시스템의 폐루프 극(pole)으로 보고, 이득이 변할 때 움직이는 궤적을 묘사해 줬는데요. 그 결과로 임계선 위에 있는 영점들을 찾아내는 공인된 구형 산술 알고리즘을 완성했다고 해요. 독립적으로 확인할 수 있는 인증서를 출력해 준다는 장점이 있는데, 대신 허수부가 최대 10의 8제곱에 이르는 영점들까지 시험 삼아 확인해 본 수준이라는 한계도 같이 있다는 겁니다.",
+            "topic": "시스템 이론의 분석 도구를 활용해 리만 제타 함수를 해석하고 영점을 검증하는 알고리즘을 구현한 연구예요.",
+            "one_line": "시스템 이론으로 리만 제타 함수를 해석하고 영점을 검증하는 알고리즘을 만들었어요.",
+            "topic_tag": "수학·이론",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "수학·이론",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Alessandro Astolfi",
+          "categories": [
+            "eess.SY",
+            "cs.SY"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.41066"
+        },
+        {
+          "canon_id": "2611.41041",
+          "title": "Value-Driven Agentic ISAC: From User Intent to Autonomous Service Provisioning",
+          "field": "eess.SY",
+          "sources": [
+            "eess.SY"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.41041"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 4.0,
+          "score_why": "전공 +3 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "기존 통신망은 자꾸 바뀌는 요구를 미리 정해 두지 못해서 한계가 있었는데요",
+            "easy1_desc": "지능형 응용 프로그램들이 똑똑해지면서 통합 센싱 및 통신(ISAC) 네트워크를 다루기가 까다로워졌는데요. 일이나 주변 환경에 따라 통신과 센싱 요구사항이 계속 바뀌다 보니, 애초에 목표를 딱 정해 두기가 어렵다는 거예요. 기존의 자원 배분 방식들은 보통 요구사항이 미리 정해져 있다고 가정해 버려서, 이렇게 시시각각 바뀌는 일의 필요에 맞추기가 어렵다는 말입니다.",
+            "easy2_title": "그래서 사용자의 의도를 바로 목표로 바꿔 주는 자율 프레임워크를 제안했는데요",
+            "easy2_desc": "연구진은 에이전트(작업을 수행하는 인공지능 주체)가 직접 참여하는 ISAC 프레임워크를 제안했는데요. 이 에이전트가 사용자의 높은 수준의 의도를 받아 현재 작업 상태와 환경 지식을 써서 구조화된 서비스 목표로 바꿔 준다는 거예요. 네트워크는 이 목표에 맞춰 자원을 나누어 주고, 그 결과를 다시 에이전트에게 알려 주어 다음 단계의 목표를 잡는 데 쓴다는 셈입니다.",
+            "topic": "사용자의 의도를 바탕으로 서비스 목표를 스스로 정하고 자원을 적절히 나누어 주는 에이전트 기반 ISAC 네트워크 프레임워크에 대한 연구예요.",
+            "one_line": "사용자 의도를 서비스 목표로 바꾸는 에이전트 기반 자원 배분 프레임워크를 제안했어요.",
             "topic_tag": "전력망·계통",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "전력망·계통",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Biwei Li",
+          "categories": [
+            "eess.SY",
+            "cs.SY"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.41041"
+        },
+        {
+          "canon_id": "2611.41033",
+          "title": "Necessary and Sufficient Lyapunov-Like Conditions for Reach-Avoid Verification of Controlled Deterministc Discrete-Time Systems",
+          "field": "eess.SY",
+          "sources": [
+            "eess.SY"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.41033"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 4.0,
+          "score_why": "전공 +3 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "제어 시스템이 안전하게 목적지에 도달하는지 확인하는 게 문제였어요",
+            "easy1_desc": "연구진은 제어되는 결정론적 이산시간 시스템(controlled deterministic discrete-time systems)이 안전한 구역 안에서만 움직이면서 목표한 구역까지 잘 도달할 수 있는지 확인하는 문제를 다뤄봤는데요. 모든 초기 상태에서 시작해 목표에 도달할 때까지 안전한 구역을 벗어나지 않게 만드는 허용 가능한 제어 순서가 존재하는지 묻는 과정이에요. 뭔 소리냐면, 시스템이 엉뚱한 길로 빠지지 않고 안전하게 목적지까지 도달할 수 있는가 하는 가능성을 엄밀하게 따져보려 했다는 말이에요. 쉽게 말하면, 시스템이 위험한 구역을 피해 무사히 목표에 도착할 수 있는지 판단하는 기준을 찾으려던 셈이에요.",
+            "easy2_title": "필요충분조건을 만족하는 리아푸노프 함수를 새롭게 찾아냈어요",
+            "easy2_desc": "그래서 연구진은 제어 가능한 도달-회피 가능성을 확률적인 문제로 다시 바꾸고, 확률적 이산시간 시스템의 역방향 결과들을 합쳐서 필요충분조건이 되는 리아푸노프(Lyapunov-like) 성질들을 세워 봤는데요. 적절한 정규성 가정 아래에서 아래로 반연속인 증명 함수(lower-semicontinuous certificate functions)와 연속인 증명 함수를 사용해 조건을 이끌어냈다는 겁니다. 계산이나 분석이 훨씬 명확해진다는 장점이 있는데, 대신 시스템이 만족해야 하는 조건이나 가정들이 꽤 까다로울 수 있다는 점도 같이 따라온다는 거고요. 쉽게 말하면, 제어 시스템이 안전하게 목적지에 도달하는지 완벽하게 증명할 수 있는 수학적 도구를 마련했다고 볼 수 있어요.",
+            "topic": "제어되는 결정론적 이산시간 시스템에서 도달-회피 가능성을 증명하기 위해 리아푸노프 성질을 활용한 필요충분조건을 세운 연구예요.",
+            "one_line": "제어 시스템의 도달-회피 가능성을 증명하는 필요충분조건을 세웠어요.",
+            "topic_tag": "제어·로봇",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "제어·로봇",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Bai Xue",
+          "categories": [
+            "eess.SY",
+            "cs.SY"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.41033"
+        },
+        {
+          "canon_id": "2611.40837",
+          "title": "Prescribed-Performance Tracking Under Limited and Degraded Actuation",
+          "field": "eess.SY",
+          "sources": [
+            "eess.SY"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.40837"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 4.0,
+          "score_why": "전공 +3 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "장치가 고장 나서 원하는 대로 움직이기 힘들었는데요",
+            "easy1_desc": "연구진은 구동기(액추에이터)가 일부 고장 나거나 힘이 부족해지면 시스템을 정해진 궤도대로 움직이기 어렵다는 점에 주목했는데요. 예전에는 정해진 입력 한계 속에서 목표를 맞추는 게 쉽지 않았다는 말이에요. 뭔 소리냐면, 장치의 성능이 떨어졌을 때 위치나 속도가 흐트러지지 않게 버티는 조건이 필요했다는 겁니다. 결국 장치 고장이라는 한계 속에서도 어떻게 제어를 유지할지가 문제였던 셈이에요.",
+            "easy2_title": "고장 난 상황에서도 위치를 유지하는 조건을 찾아냈습니다",
+            "easy2_desc": "그래서 연구진은 투영 방사 피드백 방식을 써서 장치가 일부 고장 났을 때도 위치와 보조 속도 범위를 지키는 조건을 유도해 냈는데요. 장치가 완전히 멈춘 상황에서도 위치 추정값으로 버틸 수 있는 시간을 계산해 낸다는 겁니다. 우주선 시뮬레이션을 통해 실제로 잘 작동하는지 확인해 봤다는 장점이 있는데요, 대신 장치 입력값과 피드백 임계값을 엄격하게 비교해야 한다는 조건이 같이 따라온다는 겁니다.",
+            "topic": "일부 구동기가 고장 난 시스템에서 지정된 성능을 유지하며 궤도를 추종하는 제어 조건을 밝혀낸 연구예요.",
+            "one_line": "구동기 고장 상황에서 궤도 추종 제어 조건을 유도했어요",
+            "topic_tag": "제어·로봇",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "제어·로봇",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Yutong Dong, Zongyi Guo, Thomas Berger",
+          "categories": [
+            "eess.SY",
+            "cs.SY"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.40837"
+        },
+        {
+          "canon_id": "2611.40714",
+          "title": "Downgrading ADRC to a Glorious Proportional Controller",
+          "field": "eess.SY",
+          "sources": [
+            "eess.SY"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.40714"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 4.0,
+          "score_why": "전공 +3 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "기존 제어기를 낮춰 잡아 봤더니 어떤 한계가 생기는지 알아봤습니다",
+            "easy1_desc": "연구진은 이산 시간 오차 기반 능동 외란 제거 제어(ADRC)를 단순화해서 실행할 때 비례(P) 제어기처럼 작동하도록 매개변수를 조정해 봤는데요, 이 과정에서 어떤 한계가 생기는지 그 범위를 드러냈다고 해요. 동시에 지연 보상과 출력 제한이라는 기존 제어기의 특징은 그대로 유지하면서 구조를 단순화했다는 겁니다. 뭔 소리냐면, 복잡한 제어기를 더 가볍게 쓰려고 할 때 어디까지 줄일 수 있는지 그 밑바닥을 살펴봤다는 말이에요.",
+            "easy2_title": "비례 제어기로 바꿨더니 기존 방식과 똑같이 다룰 수 있게 됐습니다",
+            "easy2_desc": "그렇게 바뀐 이산 시간 비례 제어기는 기존의 제어기 튜닝 방정식을 그대로 써서 죽은 듯이 빠른 응답인 데드비트 동역학까지 조율할 수 있다는 것을 보여줬는데요, 알고 보니 이것은 스미스 예측기(Smith predictor) 방식과 똑같다는 거예요. 구조가 단순해져서 다루기 편해진다는 장점이 있는데, 대신 적분기 플랜트 같은 특정 조건에서만 이 방식이 통한다는 점도 같이 짚고 넘어간다는 겁니다. 쉽게 말하면, 복잡한 제어기를 덜어내고도 기존 식을 그대로 써서 똑같이 제어할 수 있게 됐다는 셈이에요.",
+            "topic": "이산 시간 능동 외란 제거 제어(ADRC)를 비례 제어기로 낮춰 쓸 때의 작동 방식과 그 구조적 의미를 밝힌 연구예요.",
+            "one_line": "능동 외란 제거 제어를 단순화해 비례 제어기로 작동하는 방식을 분석했어요.",
+            "topic_tag": "제어·로봇",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "제어·로봇",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Gernot Herbst",
+          "categories": [
+            "eess.SY",
+            "cs.SY"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.40714"
+        },
+        {
+          "canon_id": "2611.40671",
+          "title": "Design of PI speed controller of motor drive with hardware and software implementation constraints",
+          "field": "eess.SY",
+          "sources": [
+            "eess.SY"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.40671"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 4.0,
+          "score_why": "전공 +3 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "모터 제어기를 직접 고치려니 온갖 제약이 걸렸습니다",
+            "easy1_desc": "산업 현장에서 쓰는 일체형 모터 드라이브 시스템은 맞춤형 피드백 제어기를 붙이려 할 때 하드웨어와 소프트웨어 제약이 꽤 많거든요. 안쪽의 전류나 토크 제어 루프는 제조사가 알아서 튜닝해 주지만, 바깥쪽의 속도 제어 루프는 모터가 짊어진 부하 특성에 따라 크게 달라지고 맞춤 튜닝도 어렵다는 겁니다. 쉽게 말하면, 내 입맛대로 제어기를 손보고 싶어도 시스템 한계 때문에 마음대로 안 되는 셈이에요.",
+            "easy2_title": "제약 조건을 모두 따져서 튼튼한 속도 제어기를 만들어 봤습니다",
+            "easy2_desc": "그래서 연구진은 공-나사 선형 스테이지가 달린 모터 드라이브에서 비례-적분(PI) 속도 제어기를 실제로 어떻게 짜는지 사례 연구를 보여줬는데요, 모르는 시스템 변수는 간단한 실험 몇 개로 먼저 찾아냈어요. 그런 다음 제어 주기가 느려지는 것과 토크 제어기가 꽉 차는 포화 현상까지 죄다 고려해서 튼튼하고 성능 좋은 제어기 루프를 만들어 낸 겁니다. 속도가 아주 넓은 범위로 바뀔 때도 제어기가 제몫을 톡톡히 해낸다는 점을 실험으로 보여줬다는 거예요.",
+            "topic": "하드웨어와 소프트웨어 제약이 있는 환경에서 모터 드라이브의 비례-적분(PI) 속도 제어기를 실용적으로 설계하고 시험한 내용이에요.",
+            "one_line": "하드웨어와 소프트웨어 제약을 고려해 모터 비례-적분 속도 제어기를 설계하고 시험했어요.",
+            "topic_tag": "전력망·계통",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "전력망·계통",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Eleonora Brasili, Gianluca Ippoliti, Giuseppe Orlando, Michael Ruderman",
+          "categories": [
+            "eess.SY",
+            "cs.SY"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.40671"
+        },
+        {
+          "canon_id": "2611.40446",
+          "title": "Decentralized Formation Control with Differential Drag for Close-Proximity Satellite Clusters",
+          "field": "eess.SY",
+          "sources": [
+            "eess.SY"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.40446"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 4.0,
+          "score_why": "전공 +3 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "위성이 촘촘히 모여 돌 때 생기는 문제는 무엇이었나",
+            "easy1_desc": "연구진은 650킬로미터 상공에서 100~200미터 간격으로 모여 도는 인공위성 무리를 위한 분산 제어 구조를 만들어 봤는데요, 서로 부딪히지 않고 태양을 바라보는 자세를 유지하는 게 과제였다는 거예요. 비선형 시뮬레이션을 돌려봤더니, 추진기 없이도 면 안에서 대형을 유지할 수 있는 반면 궤도 경사각을 잡으려면 궤도 수직 방향의 전기 추진이 꼭 필요하다는 말이에요. 쉽게 말하면, 촘촘한 간격을 유지하면서도 안전하게 궤도를 지키는 방법이 필요했다는 셈입니다.",
+            "easy2_title": "분산 제어 구조를 적용해 봤더니 어떤 점이 달라졌나",
+            "easy2_desc": "그래서 제어기를 써서 시뮬레이션을 해봤더니, 간격 100미터 유지 기준에서 평균 제곱 뿌리(RMS) 오차가 약 3미터 수준으로 대형을 붙들어 맬 수 있었다고 하는데요, 600궤도를 도는 동안 오차가 계속 커지는 현상은 없었다는 거예요. 다만 이심률과 경사각 패턴이 서로 돌아가면 거리가 벌어져도 작은 오차가 이를 감출 수 있다는 단점도 있는데, 장점은 이 패턴들을 함께 돌리면 기하학적 형태는 유지되지만 경사각 추진제가 대략 두 배로 든다는 점도 같이 따라온다는 겁니다.",
+            "topic": "근접 비행하는 인공위성 군집을 위한 분산 제어 구조와 궤도 유지 비용을 분석한 연구예요.",
+            "one_line": "근접 위성 군집의 분산 제어 구조와 궤도 유지 비용을 분석했어요.",
+            "topic_tag": "제어·로봇",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "제어·로봇",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Patrick McKeen, Zachary Manchester",
+          "categories": [
+            "eess.SY",
+            "cs.SY"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.40446"
+        },
+        {
+          "canon_id": "2611.40298",
+          "title": "On the Automatic Discovery of Optimal Hybrid First Principles - Machine Learning Model Architecture",
+          "field": "eess.SY",
+          "sources": [
+            "eess.SY"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.40298"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 4.0,
+          "score_why": "전공 +3 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "복잡한 하이브리드 모델 구조를 어떻게 최적으로 찾을까",
+            "easy1_desc": "연구진은 제1원리와 머신러닝을 합친 하이브리드 모델의 구조를 자동으로 찾아내는 방식인 ADOPT-FPML을 제안했는데요, 이 방식은 측정값과 예측값 사이의 데이터 흐름을 이진 결정 변수로 나타내어 전체 구조를 짜는 방식이에요. 기계학습 모델에 들어가는 입력과 출력의 크기도 이 변수들에 의해 결정된다는 말입니다. 특정 기계학습 모델에 얽매이지 않고 쓸 수 있다는 장점이 있는데, 대신 시스템 구조가 복잡해질수록 변수를 다루는 과정이 까다로워진다는 점도 같이 따라온다는 겁니다.",
+            "easy2_title": "자동으로 찾아낸 구조로 무엇이 달라졌나",
+            "easy2_desc": "그래서 연구진은 예측 정확도와 계산 비용, 모델의 간결함 사이의 균형을 따지는 정보이론 기준의 목적 함수를 써서 학습 데이터에 맞는 최적의 구조를 찾아냈는데요, 두 개의 비선형 동적 공정 시스템을 다룬 세 가지 사례 연구로 이 방식을 검증해 봤어요. 그 결과 사람이 직관이나 경험만으로는 찾아내기 어렵고 시간이 오래 걸리는 비직관적인 하이브리드 구조를 알고리즘이 자동으로 찾아낼 수 있는 것으로 보입니다. 쉽게 말하면, 복잡한 공정 시스템을 실시간으로 감시하거나 제어할 때 필요한 최적의 조합을 체계적으로 찾아내는 길을 열어준 셈이에요.",
+            "topic": "제1원리와 머신러닝을 결합한 하이브리드 모델의 최적 구조를 자동으로 찾아내는 체계적인 방식을 제안하고 검증한 연구예요.",
+            "one_line": "하이브리드 모델 구조를 자동으로 찾는 방식 제안",
+            "topic_tag": "전력망·계통",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "전력망·계통",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Angan Mukherjee, Nishant V. Giridhar, Debangsu Bhattacharyya",
+          "categories": [
+            "eess.SY",
+            "cs.LG",
+            "cs.SY"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.40298"
+        },
+        {
+          "canon_id": "2611.40297",
+          "title": "Modeling and Hierarchical Control of Collaborative Payload Lifting",
+          "field": "eess.SY",
+          "sources": [
+            "eess.SY"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.40297"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 4.0,
+          "score_why": "전공 +3 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "여러 대의 드론으로 무거운 물건을 같이 들어 올릴 때 뭐가 문제였냐면요",
+            "easy1_desc": "줄로 연결된 물건과 여러 대의 드론이 서로 영향을 주고받는 복잡한 움직임 때문에 정확한 제어가 어려웠거든요. 연구진은 줄의 길이 제한과 가속도 조건을 활용해 줄의 장력과 드론이 내는 힘 사이의 관계를 수학적으로 풀어냈는데요. 뭔 소리냐면, 드론들이 어떤 힘으로 줄을 당겨야 하는지 명확한 계산식이 없었다는 말이에요. 결국 이 문제를 해결하지 못하면 물건을 원하는 대로 안정적으로 옮기기 어렵다는 겁니다.",
+            "easy2_title": "안쪽과 바깥쪽을 나누어 제어하는 방식을 개발해 냈는데요",
+            "easy2_desc": "그래서 연구진은 바깥쪽 제어기로 필요한 장력을 구하고, 안쪽 제어기로 그 장력을 만들어내는 드론의 힘을 계산하는 계층형 제어 방식을 만들었어요. 세 대의 드론을 시뮬레이션해 봤더니 중앙에서 통제하는 방식은 정확하게 장력을 만들었지만, 힘을 나누어 처리하는 분산 방식은 오차가 생기는 장단점이 뚜렷하게 나타났거든요. 쉽게 말하면, 체계적으로 힘을 모아 제어할 때 물건을 훨씬 정확하게 원하는 경로로 옮길 수 있게 되었다는 셈이에요.",
+            "topic": "질량이 없는 줄로 연결된 여러 대의 드론을 이용해 화물을 함께 들어 올리는 협업 제어 모델과 계층형 피드백 제어기를 개발한 연구예요.",
+            "one_line": "다중 드론 화물 운송을 위한 제약 동역학 모델과 계층형 제어기를 개발했어요.",
+            "topic_tag": "제어·로봇",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "제어·로봇",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Anonno Singha Ray, Alexander Dorsey, Ankit Goel",
+          "categories": [
+            "eess.SY",
+            "cs.SY"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.40297"
+        },
+        {
+          "canon_id": "2611.40155",
+          "title": "Multi-Criterion Target Selection for Handover in LEO In-Flight Connectivity Networks",
+          "field": "eess.SY",
+          "sources": [
+            "eess.SY"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.40155"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 4.0,
+          "score_why": "전공 +3 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "신호 세기만 보고 위성을 바꾸다 보니 남은 시간은 몰랐습니다",
+            "easy1_desc": "저궤도(LEO) 위성을 이용한 비행기 안 인터넷(IFC) 서비스에서는 위성이 바뀔 때마다 인터넷 품질이 크게 달라지는데요. 전통적인 방법은 순간적인 신호 세기(SNR)만 보고 위성을 갈아탔는데, 그러다 보니 후보 위성들이 앞으로 얼마나 더 오래 연결될 수 있는지 남은 시간은 보지 못했다는 겁니다. 뭔 소리냐면, 당장 신호는 좋아 보여도 금방 끊어질 위성으로 넘어가서 오히려 손해를 볼 수도 있다는 말이에요. 쉽게 말하면, 눈앞의 신호만 좇다가 전체적인 연결 안정성을 놓쳤던 셈이라는 겁니다.",
+            "easy2_title": "여러 기준을 함께 따져서 고르는 가벼운 위성 전환 방식을 만들었습니다",
+            "easy2_desc": "그래서 연구진은 신호 세기는 물론이고 고도, 지연 시간, 주파수 이용 효율, 그리고 남은 연결 시간에 따라 줄어드는anticipatory term까지 여러 가지 기준을 한꺼번에 따지는 비용 함수를 만들어 비행기 단말기에서 직접 가볍게 위성을 고르도록 했는데요. 여기에 핑퐁 현상(위성이 번갈아 가며 자꾸 바뀌는 현상)을 막아 주는 마진을 더해 불필요한 전환을 줄였다는 겁니다. 몬테카를로 시뮬레이션으로 3GPP-NTN 기준 방식들과 비교해 봤더니, 평균 주파수 이용 효율은 최대 4.2% 좋아졌고 지연 시간은 최대 3.1% 줄었다고 해요. 장점은 품질을 떨어뜨리지 않으면서 성능을 끌어올렸다는 건데, 대신 여러 기준을 따지다 보니 단말기에서 계산해야 할 조건이 조금 더 복잡해진다는 점도 같이 따라온다는 겁니다.",
+            "topic": "저궤도 위성 비행기 인터넷 환경에서 여러 기준을 함께 따져 위성을 고름으로써 서비스 품질을 높이는 방법이에요.",
+            "one_line": "여러 기준을 함께 따지는 저궤도 위성 전환 방식으로 성능을 높였어요.",
+            "topic_tag": "전력망·계통",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 1,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "전력망·계통",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Victor Monzon Baeza, Rafael Arellano Garcia",
+          "categories": [
+            "eess.SY",
+            "cs.SY"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.40155"
+        },
+        {
+          "canon_id": "2611.39852",
+          "title": "Feedback, condensation and induced confounding: a causal framework for dynamical and engineered systems",
+          "field": "eess.SY",
+          "sources": [
+            "eess.SY"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39852"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 4.0,
+          "score_why": "전공 +3 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "기존 모형에는 피드백이 빠져 있어서 이를 새로 채워 넣었어요",
+            "easy1_desc": "연구진은 기존의 구조적 인과 모형이 고리 모양의 피드백이 가득한 동역학 시스템을 제대로 다루지 못한다는 점에 주목했는데요. 피드백이 평형 상태에 도달하는 결과만 보던 기존 방식에서 나아가, 흔들림이 안정되는 과정까지 함께 다루는 새로운 체계를 만들었다는 겁니다. 뭔 소리냐면, 단순히 멈춰 선 자리만 보던 것을 넘어서 그곳에 도달하는 떨림까지 함께 분석하겠다는 말이에요.",
+            "easy2_title": "새로운 체계를 도입해 흔들림과 인과 관계의 왜곡을 정확히 계산해 냈어요",
+            "easy2_desc": "연구진은 이 새로운 체계를 통해 빠른 하위 시스템이 남기는 흔들림의 가중치를 리아푸노프 방정식과 스타인 방정식을 사용해 정확히 계산해 냈는데요. 데이터를 닫힌 루프에서 그냥 최소제곱법으로 처리하면 효과의 방향이 틀릴 수 있지만, 도구 변수를 쓰면 바로잡을 수 있다는 장점이 있다는 겁니다. 쉽게 말하면, 피드백 속에서 얽힌 인과 관계를 오차 없이 제대로 찾아내는 기준을 세운 셈이에요.",
+            "topic": "동역학 및 엔지니어링 시스템에서 피드백이 있는 구조적 인과 모형을 다루기 위한 새로운 인과 프레임워크인 레짐 2b를 도입하고, 흔들림과 인과 왜곡의 관계를 분석한 논문이에요.",
+            "one_line": "피드백이 있는 시스템을 위한 새로운 인과 프레임워크를 제안했어요.",
+            "topic_tag": "수학·이론",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 1,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "수학·이론",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Siddhesh Desai, Madhavi Parimi, Navdeep Singh",
+          "categories": [
+            "eess.SY",
+            "cs.SY"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39852"
+        },
+        {
+          "canon_id": "2611.39844",
+          "title": "Data-Driven Flutter Suppression in a Pitch-Plunge Aeroelastic System",
+          "field": "eess.SY",
+          "sources": [
+            "eess.SY"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39844"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 4.0,
+          "score_why": "전공 +3 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "공기역학적 떨림을 없애기 위해 물리 법칙으로 모델을 만들었는데요",
+            "easy1_desc": "연구진은 뉴턴 역학을 바탕으로 피치-플런지(pitch-plunge) 탄성 항공 시스템의 비선형 모델을 처음으로 만들고, 공기역학적 힘을 더해 핵심 물리 변수들을 나타내 보였는데요. 선형화 기반 안정성 분석을 통해 떨림이 언제 시작되는지, 그리고 양력선 기울기와 자유류 속도가 바뀔 때 안정성 경계가 어떻게 민감하게 변하는지 살펴봤다는 겁니다. 뭔 소리냐면, 시스템이 흔들리기 시작하는 조건을 수식으로 정확히 짚어냈다는 말이에요.",
+            "easy2_title": "데이터 기반 제어 방식을 썼더니 미리 알지 못해도 떨림을 막을 수 있었어요",
+            "easy2_desc": "그래서 연구진은 동적 모드 적응 제어(DMAC)를 써서 시스템에 대한 사전 정보 없이도 실시간으로 떨림과 진동을 억제해 봤는데요. 자유류 속도가 변하는 상황에서도 시스템을 다시 설정하거나 튜닝할 필요 없이 기준 추종 성능을 유지했다는 겁니다. 모델 기반 제어와 비교했을 때 떨림 경계를 넘어선 영역에서도 기준을 잘 따라간다는 장점이 있는데, 대신 실시간으로 식별하고 제어기를 만드는 과정에서 계산 부담이 커진다는 점도 같이 따라온다는 겁니다.",
+            "topic": "피치-플런지 탄성 항공 시스템에서 공기역학적 떨림을 억제하기 위해 데이터 기반 적응 제어 방식을 적용하고 그 성능을 확인한 연구예요.",
+            "one_line": "피치-플런지 시스템의 떨림 억제를 위해 데이터 기반 적응 제어를 적용하고 성능을 검증했어요.",
+            "topic_tag": "제어·로봇",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [
+              "2"
+            ],
+            "format": [
+              "one_line 51자"
+            ],
+            "flags": [],
+            "tag": "제어·로봇",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Maximilian Moody, Olvin Moran, Juan Augusto Paredes Salazar, Ankit Goel",
+          "categories": [
+            "eess.SY",
+            "cs.SY"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39844"
+        },
+        {
+          "canon_id": "2611.39810",
+          "title": "Interval Bound Propagation over Unbounded Contexts: When the Abstract Domain Matches the Recurrence",
+          "field": "eess.SY",
+          "sources": [
+            "eess.SY"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39810"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 4.0,
+          "score_why": "전공 +3 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "길이가 길어질수록 확인 비용이 커지는 게 문제였습니다",
+            "easy1_desc": "맘바(Mamba) 같은 상태 공간 모델(SSMs)은 고정된 크기의 상태로 긴 문맥을 읽을 수 있는데요, 시퀀스 모델을 제대로 검증하려면 입력을 다 풀어야 해서 길이가 길어질수록 비용이 커진다는 거예요. 연구진은 토큰마다 일정한 비용이 드는 구간 범위 전파(IBP) 방식이 끝없는 문맥 속에서도 얼마나 유용한지 살펴봤는데요. 알고 보니 비용 문제가 아키텍처 종류 때문이 아니라, 추상 도메인과 상태 전이가 어떻게 맞물리느냐에 따라 달라진다는 말이에요.",
+            "easy2_title": "상태 전이가 맞는 구조에서는 비용 걱정 없는 인증서를 이끌어냈습니다",
+            "easy2_desc": "그래서 연구진은 음수가 아닌 대각선 전이 구조에서는 반복 연산이 IBP의 손실을 키우지 않고, 문맥 길이에 상관없는 닫힌 형태의 인증서를 도출해 냈는데요. 복소수 대각선 층에서는 상자가 감싸면서 발산할 수 있는 단점이 있는 반면, 모드별 원판은 외접원에서 손실이 줄어든다는 장점이 같이 나타난다는 겁니다. 쉽게 말하면, 모델의 성질에 따라 한계가 명확하지만 특정 조건에서는 문맥 길이에 구애받지 않고 강건성을 지킬 수 있게 되었다는 셈이에요.",
+            "topic": "상태 공간 모델에서 구간 범위 전파(IBP)가 끝없는 문맥 속에서 어떻게 작동하고 유지되는지 분석한 내용이에요.",
+            "one_line": "상태 공간 모델에서 구간 범위 전파의 유효성과 인증서를 분석했어요.",
+            "topic_tag": "AI 모델·학습법",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Peng Xie, Amr Alanwar",
+          "categories": [
+            "eess.SY",
+            "cs.SY"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39810"
+        },
+        {
+          "canon_id": "2611.39631",
+          "title": "Direct gradient modelling for efficient port-Hamiltonian neural networks",
+          "field": "eess.SY",
+          "sources": [
+            "eess.SY"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39631"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 4.0,
+          "score_why": "전공 +3 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "그동안은 에너지를 미분해서 계산해 왔거든요",
+            "easy1_desc": "포트해밀턴 신경망(Port-Hamiltonian neural networks)은 입력과 출력 데이터만 가지고 물리 시스템의 수동 모델을 학습하는 기술인데요, 이 시스템의 움직임은 에너지를 나타내는 해밀턴 함수를 미분한 값에만 의존한다는 겁니다. 그래서 기존 방식들은 신경망으로 해밀턴 함수를 먼저 만들고 이걸 자동으로 미분해서 기울기를 얻어냈는데요. 뭔 소리냐면, 한 번 거쳐야 하는 계산 단계가 더 있었다는 말이에요.",
+            "easy2_title": "미분 과정을 빼고 기울기를 바로 모델링해 봤습니다",
+            "easy2_desc": "그래서 연구진은 기울기 네트워크를 써서 해밀턴 함수의 기울기를 직접 모델링하는 방식을 시도해 봤는데요, 이렇게 하면 미분 단계를 아예 없애면서도 포트-해밀턴 특성은 그대로 유지된다는 겁니다. 시뮬레이션된 질량-용수철-댐퍼 시스템과 실제 캐스케이드 탱크 벤치마크로 테스트해 봤더니, 파라미터는 더 적게 쓰면서도 정확도는 더 높고 학습 과정도 더 안정적이라는 결과가 나왔는데요. 장점은 효율적이고 정확해진다는 점인데, 대신 새로운 구조의 네트워크를 따로 설계해야 한다는 점도 같이 따라온다는 겁니다.",
+            "topic": "포트해밀턴 신경망에서 미분 단계를 없애고 해밀턴 기울기를 직접 모델링하여 효율성과 정확도를 높인 방식에 대한 연구예요.",
+            "one_line": "미분 단계를 없앤 해밀턴 기울기 직접 모델링을 제안했어요.",
+            "topic_tag": "수학·이론",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "수학·이론",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Jussi S\\\"arkilahti, G\\'e Jan Ember van Otterdijk, Sadegh Ebrahimkhani, Junyi Li, Marko Hinkkanen, Maarten Schoukens",
+          "categories": [
+            "eess.SY",
+            "cs.LG",
+            "cs.SY"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39631"
+        },
+        {
+          "canon_id": "2611.39327",
+          "title": "Three-Dimensional Active Defense of a Surface Target",
+          "field": "eess.SY",
+          "sources": [
+            "eess.SY"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39327"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 4.0,
+          "score_why": "전공 +3 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "입체 공간에서 목표물을 지키는 싸움을 평면으로 보지 않고 분석해 봤습니다",
+            "easy1_desc": "연구진은 공격자, 목표물, 방어자가 서로 쫓고 쫓기는 기존의 게임 상황에서 목표물이 바다나 평지 같은 표면 위에서만 움직이고 공격자와 방어자는 공중을 나는 3차원 상황을 다뤘는데요, 목표물이 표면을 벗어날 수 없기 때문에 기존처럼 단순한 평면 위 문제로 줄여서 풀 수 없다는 문제가 있었거든요. 그래서 표면 위에서의 목표물 영역과 공중에서의 공격자 영역을 구하고 요격면의 흔적이 타원이나 포물선, 쌍곡선의 한쪽 가지로 나타난다는 것을 보여줬다는 겁니다. 쉽게 말하면, 3차원 공간에서 벌어지는 복잡한 추격전을 수학적으로 딱 떨어지게 풀어냈다는 말이에요.",
+            "easy2_title": "요격 지점이 어디가 되는지 구하고 해밀턴-야코비-아이작스 방정식으로 검증해 봤습니다",
+            "easy2_desc": "그래서 연구진은 요격 지점이 공중이나 표면 위에 생길 때 목표물이 도망치거나 그 아래로 달리는 게임의 승패를 풀어냈는데요, 목표물 바로 위를 직접 때리는 것은 열린 영역에서 최적이 아니며 요격면이 목표물의 경로 위로 기울어진 곳에서는 공중에서의 교차가 표면에서의 교차를 대신한다고 밝혔습니다. 해밀턴-야코비-아이작스 방정식을 통해 모든 해를 검증했으며, 방어자가 공격자의 바로 위나 아래에 있을 때 공격자의 승리 영역이 줄어들거나 사라진다는 점을 배리어로 얻어냈다는 겁니다. 숫자가 없는 대신 수치 예시를 통해 결과를 잘 보여준다는 장점이 있는데, 대신 0이 아닌 포획 반경을 가질 때 기존 연구의 일직선 구조가 반투과성이 아니라는 새로운 사실도 같이 알게 된다는 점이에요.",
+            "topic": "바다나 평지 같은 표면 위를 움직이는 목표물과 공중을 나는 공격자 및 방어자가 벌이는 3차원 요격 게임을 분석하고 해를 구한 연구예요.",
+            "one_line": "표면 위 목표물과 공중 공격자의 3차원 요격 게임 해를 구하고 검증했어요.",
+            "topic_tag": "제어·로봇",
             "limit": ""
           },
           "check": {
@@ -11427,32 +13247,30 @@ window.PANEL_DATA = {
               "easy2_title 한 줄 아님/너무 김(46자)"
             ],
             "flags": [],
-            "tag": "전력망·계통",
+            "tag": "제어·로봇",
             "limit_ok": null,
             "show_limit": false
           },
-          "authors": "Linghao Zhang, Zixiang Ren, Haitao Zhao, Bo Xu, Rui Zhang",
+          "authors": "Taotao Zhao, Zhijian Ji, Lanhao Zhao",
           "categories": [
             "eess.SY",
-            "cs.IT",
-            "cs.SY",
-            "math.IT"
+            "cs.SY"
           ],
           "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37525"
+          "pdf": "https://arxiv.org/pdf/2611.39327"
         },
         {
-          "canon_id": "2611.37341",
-          "title": "Fault Detection under Uncertainty: Evaluation of Observer Designs on a Wind-Farm Benchmark",
+          "canon_id": "2611.39281",
+          "title": "A learning framework toward foundation models for road-link traffic dynamics",
           "field": "eess.SY",
           "sources": [
             "eess.SY"
           ],
           "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37341"
+            "arxiv": "https://arxiv.org/abs/2611.39281"
           },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
           "backlog": false,
           "hf_upvotes": null,
           "score": 4.0,
@@ -11460,13 +13278,13 @@ window.PANEL_DATA = {
           "state": "풀이 끝",
           "keywords": [],
           "ai": {
-            "easy1_title": "불확실한 상황에서 고장을 어떻게 잡아야 할지 시험해 봤습니다",
-            "easy1_desc": "연구진은 해상 풍력 발전 단지를 위한 모델 기반의 이상 탐지 체계를 만들어, 표준화된 시뮬링크(Simulink) 벤치마크에서 평가해 봤는데요. 공력 모델에 있는 매개변수의 불확실성이 리카티(Riccati) 해와 이득, 후치 필터를 거치며 최대 2차까지 퍼져 나가는 과정을 분석했다는 겁니다. 뭔 소리냐면, 바람의 성질이 일정하지 않아 생기는 오차가 계산 과정에서 어떻게 커지는지 꼼꼼히 뜯어봤다는 말이에요. 1차 공분산 근사로는 통계적 변화를 찾고, 2차 잔차 경계로는 비선형 불확실성이 미치는 영향을 따져봤다는 셈입니다.",
-            "easy2_title": "두 가지 필터를 비교해 보고 알맞은 임계값 전략을 세웠습니다",
-            "easy2_desc": "그래서 연구진은 직교 투영 필터와 H2-Hinf 절충 필터라는 두 가지 잔차 생성기를 비교해 보았는데요. 1차 근사로는 가우시안 특성과 일반화된 우도비 검정을 쓰고, 2차항으로는 일반화된 카이제곱 분포를 이끌어 내어 분포에 얽매이지 않는 대안적 임계값 전략을 제시했다는 거예요. 필터 설계에 따라 잔차의 행동과 불확실성 범위가 달라진다는 점을 분석했다는 장점이 있는데, 대신 불확실성이 클 때는 복잡한 계산 과정을 거쳐야 한다는 점도 함께 따라온다는 겁니다. 쉽게 말하면, 모델 불확실성을 명확하게 수치화해서 고장 탐지 성능을 벤치마크로 평가해 낸 결과라는 말이에요.",
-            "topic": "해상 풍력 발전 단지에서 모델 불확실성이 고장 탐지 성능에 미치는 영향을 두 가지 관찰자 기반 필터를 통해 평가한 연구예요.",
-            "one_line": "풍력 발전의 모델 불확실성 속 고장 탐지 필터를 비교 평가했어요.",
-            "topic_tag": "전력망·계통",
+            "easy1_title": "기존 교통 모델은 꽉 막힌 조건 탓에 변수들을 제대로 담지 못했어요",
+            "easy1_desc": "종래의 교통 흐름 모델들은 변수나 조건이 제한적이어서 날씨나 지형 같은 다양한 요인들을 함께 담아내지 못했는데요. 뭔 소리냐면, 도로 모양이나 차량 구성처럼 복잡하게 얽힌 상황들을 한 번에 표현하기가 원래 어렵다는 말이에요. 쉽게 말하면, 정해진 공식이나 틀에 갇혀 있어서 여러 지역이나 상황에 맞춰 쓰기가 힘들었다는 셈이에요.",
+            "easy2_title": "대규모 데이터 기반의 트랜스포머 모델을 만들어 예측 정확도를 높였어요",
+            "easy2_desc": "그래서 연구진은 대규모 데이터를 활용해 도로별 교통 흐름을 스스로 학습하는 트랜스포머 기반의 기초 모델 프레임워크를 제안했는데요. 먼저 자기지도 학습으로 도로의 성격을 익히고, 이를 바탕으로 교통 상태를 세밀하게 예측하는 방식을 썼다는 거예요. 이렇게 만들었더니 기존 방식보다 예측 정확도가 높아졌고, 한 번도 보지 못한 지역에도 바로 적용할 수 있는 장점이 있다는 겁니다.",
+            "topic": "대규모 다중 소스 데이터를 활용해 도로별 교통 흐름을 학습하는 트랜스포머 기반 기초 모델 프레임워크를 제안하고 그 성능을 검증한 연구예요.",
+            "one_line": "트랜스포머 기반의 교통 흐름 기초 모델을 제안하고 검증했어요.",
+            "topic_tag": "AI 모델·학습법",
             "limit": ""
           },
           "check": {
@@ -11502,30 +13320,30 @@ window.PANEL_DATA = {
             "bad_numbers": [],
             "format": [],
             "flags": [],
-            "tag": "전력망·계통",
+            "tag": "AI 모델·학습법",
             "limit_ok": null,
             "show_limit": false
           },
-          "authors": "Alvaro Martin Gomez, Szymon Gres, Sina Hassani, Yerai Pena-Sanchez, Rafal Wisniewski, Steven Ding",
+          "authors": "Xiaoyu Ma, Sean Qian",
           "categories": [
             "eess.SY",
             "cs.SY"
           ],
           "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37341"
+          "pdf": "https://arxiv.org/pdf/2611.39281"
         },
         {
-          "canon_id": "2611.37303",
-          "title": "Sloshing Aware Tube MPC with Partial Tightening for Spacecraft Proximity Operations",
+          "canon_id": "2611.39232",
+          "title": "Contraction Theory for Rendezvous and Proximity Operations",
           "field": "eess.SY",
           "sources": [
             "eess.SY"
           ],
           "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37303"
+            "arxiv": "https://arxiv.org/abs/2611.39232"
           },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
           "backlog": false,
           "hf_upvotes": null,
           "score": 4.0,
@@ -11533,116 +13351,14 @@ window.PANEL_DATA = {
           "state": "풀이 끝",
           "keywords": [],
           "ai": {
-            "easy1_title": "연료 출렁임을 빼고 계산했더니 위성이 빗나갔습니다",
-            "easy1_desc": "연구진은 화성 시료 채취(Mars Sample Return) 인터페이스에 접근하는 추적 위성을 대상으로, 추진체 연료의 출렁임(sloshing)을 고려한 튜브 모델 예측 제어(tube MPC) 방식을 제안했는데요. 기존의 단단한 물체 기준으로 만든 제어기는 연료가 출렁이는 운동을 제대로 구별하지 못해서 허브가 출렁이는 질량 중심 주위로 흔들리며 목표를 빗나가게 된다는 겁니다. 실제로 6자유도 멀티바디 시뮬레이터인 Basilisk로 돌려봤더니, 연료 출렁임을 반영하지 않은 기존 유도 방식은 거의 모든 시드에서 허브 포인트 빗나감이 커지는 문제가 생겼다는 말이에요. 쉽게 말하면, 연료가 움직이는 힘을 빼고 제어하면 위성이 제대로 정렬되지 못한다는 셈입니다.",
-            "easy2_title": "출렁임 크기에 맞춰 제약 조건을 조절해 오차를 줄였습니다",
-            "easy2_desc": "그래서 연구진은 슬로시 토크(slosh torque)로부터 태도 튜브의 조일 정도를 결정하는 방식을 적용해 봤는데요. 궤도 운동이 없는 리플레이에서 고정 태도 유지의 정착 오차를 일반 MPC와 튜브 MPC보다 12.8% 줄였다는 겁니다. 도킹 기하학 조건에서는 0.5 N m 반응 휠을 사용할 때 확장된 슬로시 인식 MPC가 300번 접근 중 300번 모두 도킹에 성공해 기존 일반 MPC의 289번보다 나은 결과를 보였다고 해요. 도킹 성공률이 높아지는 장점이 있는데, 대신 호라이즌을 선택하는 변종 방식처럼 일부 설정에서는 연료는 아껴도 천천히 도착하거나 통로를 더 자주 벗어나는 현상도 함께 나타난다는 겁니다. 쉽게 말하면, 연료 출렁임에 맞춰 제약 조건을 다르게 적용하는 것이 정밀한 접근에 효과적이라는 말이에요.",
-            "topic": "우주선 근접 운용 과정에서 추진체 연료의 출렁임이 미치는 영향을 분석하고, 이를 제어하기 위해 슬로시 인식을 결합한 튜브 모델 예측 제어 방식을 시험하고 비교했습니다.",
-            "one_line": "추진체 연료 출렁임을 고려한 튜브 모델 예측 제어로 우주선 근접 운용 제어 방식을 시험하고 개선했어요.",
-            "topic_tag": "전력망·계통",
-            "limit": ""
-          },
-          "check": {
-            "evidence": [
-              [
-                "easy1",
-                true
-              ],
-              [
-                "easy2",
-                true
-              ],
-              [
-                "topic",
-                true
-              ],
-              [
-                "point1",
-                true
-              ],
-              [
-                "point2",
-                true
-              ],
-              [
-                "point3",
-                true
-              ]
-            ],
-            "evidence_ok": "6/6",
-            "evidence_all": true,
-            "evidence_by_symbols": 0,
-            "bad_numbers": [],
-            "format": [
-              "one_line 57자"
-            ],
-            "flags": [],
-            "tag": "전력망·계통",
-            "limit_ok": null,
-            "show_limit": false
-          },
-          "authors": "Omer Burak Iskender, Keck-Voon Ling, Jos\\'e Luis Redondo Guti\\'errez",
-          "categories": [
-            "eess.SY",
-            "astro-ph.IM",
-            "cs.SY"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37303"
-        },
-        {
-          "canon_id": "2611.37078",
-          "title": "Safety-Aware Bayesian Inference of Personalized Lane Keeping Controllers with Hardware-in-the-Loop Validation",
-          "field": "eess.SY",
-          "sources": [
-            "eess.SY"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37078"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 4.0,
-          "score_why": "전공 +3 · 오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Beomchang Kim, Suyong Park, Kyoungseok Han",
-          "categories": [
-            "eess.SY",
-            "cs.SY"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37078"
-        },
-        {
-          "canon_id": "2611.36968",
-          "title": "Model-Free Output Tracking of Nonlinear Systems via High-Frequency Dither",
-          "field": "eess.SY",
-          "sources": [
-            "eess.SY"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36968"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 4.0,
-          "score_why": "전공 +3 · 오늘 +1",
-          "state": "풀이 끝",
-          "keywords": [],
-          "ai": {
-            "easy1_title": "모델을 몰라도 출력을 따라가게 만들고 싶었습니다",
-            "easy1_desc": "연구진은 제어 대상인 비선형 시스템의 내부 구조나 제어 방향을 전혀 모르는 상태에서, 시간에 따라 변하는 목표 경로를 따라가게 만드는 방법을 연구해 봤는데요. 목적 함수를 최소화하는 문제를 풀기 위해, 시스템의 작동 원리를 직접 계산하는 대신 측정된 출력 성능만 쓰는 고주파 떨림(high-frequency dither) 기반의 제어기를 개발했다는 겁니다. 뭔 소리냐면, 대상 시스템이 어떻게 생겼는지 몰라도 억지로 미세한 떨림을 줘서 원하는 방향으로 움직이게 만들었다는 말이에요. 쉽게 말하면, 속을 열어보지 않고도 겉에서 흔들어 가며 길을 찾아간 셈이라는 겁니다.",
-            "easy2_title": "고주파 떨림을 줬더니 시스템 내부를 몰라도 안정적으로 쫓아갑니다",
-            "easy2_desc": "그래서 일부러 고주파 자극을 넣어서 빠른 시간 단위와 느린 시간 단위를 분리하는 방식을 썼는데요, 진동 제어에서 영감을 받은 좌표 변환을 거치면 복잡한 입력항이 사라지면서 비선형 시스템의 평균적인 움직임을 분석할 수 있게 된다는 거예요. 분석 결과를 보면 미지의 입력-출력 이득의 부호와 상관없이 작동하는 효과적인 경사 하강법 같은 추적 메커니즘이 나타난다는 점을 밝혔는데요, 장점은 대상의 동역학을 몰라도 지수 함수적으로 수렴한다는 보장을 얻는다는 것인데, 대신 충분히 높은 고주파 떨림 주파수와 적절한 매개변수를 골라야 한다는 조건이 붙는다는 겁니다.",
-            "topic": "모르는 비선형 시스템에서 내부 구조를 몰라도 고주파 떨림을 이용해 목표 경로를 안정적으로 따라가는 제어 방식을 개발했다는 연구예요.",
-            "one_line": "모르는 비선형 시스템을 고주파 떨림으로 제어하는 방식을 개발했어요.",
+            "easy1_title": "우주선이 가까이 다가갈 때 흔들림을 견디는 게 문제였어요",
+            "easy1_desc": "연구진은 우주선이 서로 가까워지거나 도킹할 때 외부에서 흔들림이 와도 안전하게 궤도를 따라가도록 만드는 방법을 살펴봤는데요. 궤도를 최적화하는 방법과 흔들림 속에서도 오차를 줄여주는 수축 이론(contraction theory)을 함께 썼다는 겁니다. 뭔 소리냐면, 그냥 대충 버티는 게 아니라 도킹하는 순간까지 정해진 길을 정확히 지키도록 묶어둔 셈이에요. 그렇게 해서 연료를 얼마나 쓰는지와 흔들림을 얼마나 견디는지 그 관계를 확실히 살펴보려고 했다는 말입니다.",
+            "easy2_title": "방향에 따라 제약을 다르게 잡아서 더 널널하고 정확하게 만들었어요",
+            "easy2_desc": "그래서 연구진은 동그란 모양으로 일괄로 오차 범위를 잡던 예전 방식에서 벗어나, 방향에 따라 오차 범위를 다르게 조절하는 방식을 썼는데요. 이렇게 했더니 굳이 꽉 조이지 않아도 돼서 훨씬 덜 깐깐하게 확실한 불확실성을 표현할 수 있다는 장점이 있다는 겁니다. 대신 방향마다 제약을 다 따져봐야 하니 계산이 복잡해진다는 점도 같이 따라온다는 거죠. 쉽게 말하면, 어느 쪽으로 흔들리느냐에 따라 여유 공간을 다르게 둬서 도킹 성공률을 더 현실적으로 높였다는 말입니다.",
+            "topic": "우주선이 도킹할 때 외부 흔들림을 견디는 궤도를 찾기 위해, 방향성을 살린 오차 범위와 순차 볼록 최적화 기법을 함께 쓴 연구예요.",
+            "one_line": "우주선 도킹 시 외부 흔들림을 견디는 방향성 제약 궤도 최적화 기법을 제안했어요.",
             "topic_tag": "제어·로봇",
-            "limit": "내부 동역학에 적절한 가정이 필요하며 적절한 제어기 매개변수와 충분히 높은 떨림 주파수를 골라야 한다는 조건이 있습니다."
+            "limit": ""
           },
           "check": {
             "evidence": [
@@ -11678,29 +13394,175 @@ window.PANEL_DATA = {
             "format": [],
             "flags": [],
             "tag": "제어·로봇",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Suman Banerjee, Tanayot Ngonsamrong, Hrishav Das, Veeresh Gudli, Hiroyasu Tsukamoto, Minduli Wijayatunga",
+          "categories": [
+            "eess.SY",
+            "cs.SY"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39232"
+        },
+        {
+          "canon_id": "2611.39156",
+          "title": "Diverse Safety-Critical Scenario Generation for Automated Vehicles: A Feature-Driven Optimization Approach",
+          "field": "eess.SY",
+          "sources": [
+            "eess.SY"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39156"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 4.0,
+          "score_why": "전공 +3 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "자율주행차가 위험해지는 상황을 골고루 찾아내고 싶었습니다",
+            "easy1_desc": "연구진은 자율주행차를 시험할 때 필요한 다양한 위험 상황을 만들어내는 새로운 방법을 개발했는데요, 핵심은 위험도를 나타내는 지표를 비용 함수로 삼아 최적화 문제를 세운 거라는 겁니다. 여기에 군집 기반 진화 알고리즘을 더해서 지역적 최적값과 전역적 최적값을 다양하게 찾아보도록 했는데요, 이렇게 하면 시스템이 마주칠 수 있는 안전에 치명적인 상황들을 여러 가지 각도로 잡아낼 수 있다는 말이에요. 쉽게 말하면, 위험한 순간을 대충 몇 개 보는 게 아니라 골고루 빠짐없이 찾아내겠다는 셈이에요.",
+            "easy2_title": "특징을 기준으로 삼아 서로 다른 위험 상황들을 뽑아냈습니다",
+            "easy2_desc": "그래서 연구진은 특징 기반의 시나리오 비 유사도 측정 방식을 도입해 위험하면서도 서로 다른 형태를 가진 상황들을 골라내도록 했는데요, 종 기반 진화 알고리즘을 이 문제에 맞춰서 탐색 과정에 특징별 차이를 녹여냈다는 겁니다. 이렇게 하면 단순히 위험하기만 한 게 아니라 형태가 제각각인 다양한 시나리오를 얻을 수 있는 장점이 있는데, 대신 알고리즘이 복잡해져서 그만큼 계산 과정이 까다로워진다는 점도 같이 따라온다는 거예요. 결국 시뮬레이션 기반 사례 연구를 통해 이 방식이 다양한 위험 상황을 잘 찾아내는지 확인해 봤다는 말이에요.",
+            "topic": "자율주행차 시험을 위해 위험하면서도 다양한 주행 상황을 찾아내는 최적화 기법에 대한 연구예요.",
+            "one_line": "자율주행차 시험을 위한 다양한 위험 주행 상황 생성 방법을 개발함",
+            "topic_tag": "제어·로봇",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "제어·로봇",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "N. Javanmardi, N. Rajesh, K. Tom Kurian, E. Lefeber, J. Ploeg N. van de Wouw, M. Alirezaei",
+          "categories": [
+            "eess.SY",
+            "cs.SY"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39156"
+        },
+        {
+          "canon_id": "2611.39060",
+          "title": "Economic Fairness of Operating Envelopes for Distributed Energy Resource Aggregations",
+          "field": "eess.SY",
+          "sources": [
+            "eess.SY"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39060"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 4.0,
+          "score_why": "전공 +3 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "변전소랑 멀다고 전기를 마음대로 못 썼거든요",
+            "easy1_desc": "배전망을 보호하려고 운영 영역(operating envelopes)을 쓰는데요, 변전소에서 먼 곳에 있는 분산 에너지 자원(DERs)일수록 전력을 넣거나 쓰기가 더 제한된다는 문제가 있었어요. 공정성을 넣는 방식이 여러 가지인데 아직 딱 정해진 표준이 없거든요. 뭔 소리냐면, 멀리 있다는 이유만으로 불공평한 대우를 받는 셈이라는 말이에요.",
+            "easy2_title": "돈과 물리적 제약을 따로 떼어 놓고 가치를 찾아봤어요",
+            "easy2_desc": "그래서 연구진은 물리적 공정성과 경제적 공정성을 따로 떼어 내서, 물리적으로 불공정할 때 생기는 잉여 가치를 나누는 여러 방법을 살펴봤는데요. 경제적 공정성을 쓰면 물리적 공정성보다 훨씬 더 많은 가치를 끌어낼 수 있다는 장점이 있어요. 대신 물리적 공정성이 부족하면 공간 냉방 같은 에너지 서비스를 일정 시간 동안 쓰지 못하게 될 수도 있다는 단점도 같이 따라온다는 겁니다.",
+            "topic": "분산 에너지 자원(DERs) 집합에서 물리적 공정성과 경제적 공정성을 분리했을 때 얻을 수 있는 경제적 가치와 그 한계를 탐색한 연구예요.",
+            "one_line": "물리적·경제적 공정성 분리의 가치를 탐색했어요.",
+            "topic_tag": "발전·재생에너지",
+            "limit": "물리적 공정성이 부족할 경우 냉방과 같은 에너지 서비스를 일정 기간 이용하지 못하는 상황이 발생할 수 있어요."
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 2,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "발전·재생에너지",
             "limit_ok": true,
             "show_limit": true
           },
-          "authors": "Weixuan Wang, Ying Tan, Ye Pu",
+          "authors": "Noah Rhodes, Johanna L. Mathieu",
           "categories": [
             "eess.SY",
             "cs.SY"
           ],
           "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36968"
+          "pdf": "https://arxiv.org/pdf/2611.39060"
         },
         {
-          "canon_id": "2611.36836",
-          "title": "Safety-Critical Output-Feedback Control of Mobile Robots with Finite-Range, Set-Valued Obstacle Measurements",
+          "canon_id": "2611.38790",
+          "title": "Learning Integral Quadratic Constraints with Applications to Observer Design",
           "field": "eess.SY",
           "sources": [
             "eess.SY"
           ],
           "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36836"
+            "arxiv": "https://arxiv.org/abs/2611.38790"
           },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
           "backlog": false,
           "hf_upvotes": null,
           "score": 4.0,
@@ -11708,185 +13570,12 @@ window.PANEL_DATA = {
           "state": "풀이 끝",
           "keywords": [],
           "ai": {
-            "easy1_title": "장애물 거리가 짧고 모양이 복잡해서 안전을 지키기 어려웠어요",
-            "easy1_desc": "연구진은 한정된 거리만 볼 수 있고 모양이 복잡한 장애물을 피하면서 모바일 로봇의 안전을 지키는 제어 방식을 살펴봤는데요. 센서가 닿는 거리가 짧고 장애물 형태가 매끄럽지 않다 보니 피드백이 끊기거나 조건이 어긋나는 문제가 생기거든요. 결국 눈에 보이지 않는 내부 상태와 관측기 오차가 안전 제어와 얽히면서 튼튼한 안전을 보장하기 어렵다는 말이에요. 쉽게 말하면, 주변 상황을 완벽하게 알 수 없는 상태에서 로봇이 부딪히지 않게 하기가 까다로웠다는 겁니다.",
-            "easy2_title": "연속적인 제어기를 만들고 작은 이득 도구를 써서 안전을 지켰어요",
-            "easy2_desc": "그래서 연구진은 불연속적인 장애물 측정값 속에서도 안전 조건을 지키도록 일정한 제약 행렬을 만들고 립시츠 연속 제어기를 설계했는데요. 내부 상태와 안전 출력 사이의 상호작용을 나타내는 합성곱 기반 이득 표현을 쓰고, 정교한 작은 이득 도구를 더해 전체 시스템의 강인한 안전을 확인했다는 겁니다. 수치 시뮬레이션과 쿼드로터 실험으로 검증했다는 장점이 있는데, 대신 초기 내부 상태와 상관없는 안전 여유 조건이 잘 맞아야 한다는 점도 함께 따른다는 셈이에요.",
-            "topic": "한정된 센서 거리와 복잡한 장애물 환경에서 모바일 로봇의 안전을 보장하는 제어 방식을 다뤘어요.",
-            "one_line": "모바일 로봇의 한계 거리 장애물 회피를 위한 연속 제어기와 안전 보장법을 개발했어요.",
-            "topic_tag": "제어·로봇",
-            "limit": ""
-          },
-          "check": {
-            "evidence": [
-              [
-                "easy1",
-                true
-              ],
-              [
-                "easy2",
-                true
-              ],
-              [
-                "topic",
-                true
-              ],
-              [
-                "point1",
-                true
-              ],
-              [
-                "point2",
-                true
-              ],
-              [
-                "point3",
-                true
-              ]
-            ],
-            "evidence_ok": "6/6",
-            "evidence_all": true,
-            "evidence_by_symbols": 0,
-            "bad_numbers": [],
-            "format": [],
-            "flags": [],
-            "tag": "제어·로봇",
-            "limit_ok": null,
-            "show_limit": false
-          },
-          "authors": "Si Wu, Tengfei Liu, Jinliang Ding, Yuzhe Li, Tianyou Chai, Zhong-Ping Jiang",
-          "categories": [
-            "eess.SY",
-            "cs.SY"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36836"
-        },
-        {
-          "canon_id": "2611.36742",
-          "title": "PAC-Bayesian Controller Learning for Nonlinear Systems with Unknown Dynamics",
-          "field": "eess.SY",
-          "sources": [
-            "eess.SY"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36742"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 4.0,
-          "score_why": "전공 +3 · 오늘 +1",
-          "state": "풀이 끝",
-          "keywords": [],
-          "ai": {
-            "easy1_title": "알려지지 않은 비선형 시스템을 제어해야 했는데 정보가 부족했어요",
-            "easy1_desc": "연구진은 시스템의 움직임이나 방해 요소가 어떻게 생겼는지 모르는 상태에서, 관측된 이동 경로만 가지고 예상 비용을 줄이는 제어 방식을 찾아봤는데요. 시스템의 성질을 미리 알 수 없으니 제어기를 어떻게 평가하고 보증해야 할지가 문제였다는 겁니다. 뭔 소리냐면, 정답을 모르는 시험에서 최고 점수를 받을 방법을 찾으려 한 셈이에요.",
-            "easy2_title": "확률적 상한을 이용해 신경망까지 쓰는 제어 알고리즘을 만들었어요",
-            "easy2_desc": "그래서 연구진은 PAC-Bayes 성능 상한 이론을 세우고, 실제 경로에서 얻은 비용을 바탕으로 최적의 제어기 분포를 찾는 알고리즘을 개발했는데요. 진짜 시스템의 성질을 몰라도 신경망을 포함한 다양한 비선형 제어기를 쓸 수 있게 되었다는 겁니다. 시뮬레이션을 해봤더니 기존 최소제곱 방식보다 나은 성능을 보여주기도 했는데, 대신 명확한 다항식 성장 조건 같은 전제들이 필요하다는 점도 함께 짚고 넘어간다는 거예요.",
-            "topic": "모르는 시스템을 제어하기 위해 PAC-Bayes 상한을 활용한 데이터 기반 제어기 학습 방법을 다룬 논문이에요.",
-            "one_line": "알 수 없는 시스템을 위한 PAC-Bayes 제어기 학습법을 개발했어요",
-            "topic_tag": "제어·로봇",
-            "limit": ""
-          },
-          "check": {
-            "evidence": [
-              [
-                "easy1",
-                true
-              ],
-              [
-                "easy2",
-                true
-              ],
-              [
-                "topic",
-                true
-              ],
-              [
-                "point1",
-                true
-              ],
-              [
-                "point2",
-                true
-              ],
-              [
-                "point3",
-                true
-              ]
-            ],
-            "evidence_ok": "6/6",
-            "evidence_all": true,
-            "evidence_by_symbols": 0,
-            "bad_numbers": [],
-            "format": [],
-            "flags": [],
-            "tag": "제어·로봇",
-            "limit_ok": null,
-            "show_limit": false
-          },
-          "authors": "Yujia Luo, Ye Pu, Jonathan H. Manton, Jingge Zhu",
-          "categories": [
-            "eess.SY",
-            "cs.SY",
-            "math.OC"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36742"
-        },
-        {
-          "canon_id": "2611.36735",
-          "title": "Gaussian-Mixture Steering of Linear Time-Varying Systems Under Mixture Noise Preview",
-          "field": "eess.SY",
-          "sources": [
-            "eess.SY"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36735"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 4.0,
-          "score_why": "전공 +3 · 오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Vignesh Sivaramakrishnan, Joshua Y. Pilipovsky, Sean A. Phillips",
-          "categories": [
-            "eess.SY",
-            "cs.SY"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36735"
-        },
-        {
-          "canon_id": "2611.36685",
-          "title": "Evaluating a GPU-Enabled Solver for Scalable Unit Commitment in Large Power Grids",
-          "field": "eess.SY",
-          "sources": [
-            "eess.SY"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36685"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 4.0,
-          "score_why": "전공 +3 · 오늘 +1",
-          "state": "풀이 끝",
-          "keywords": [],
-          "ai": {
-            "easy1_title": "GPU로 전력망 문제를 풀었을 때 무엇이 걸림돌이었나",
-            "easy1_desc": "연구진은 대규모 전력망에서 발전기를 언제 켜고 끌지 정하는 유닛 커미트먼트(UC) 문제를 풀 때 GPU 가속기를 도입해봤는데요, 수백만 개에 달하는 변수와 제약 조건 때문에 계산 복잡도가 엄청나다는 점이 문제였다는 거예요. 기존 CPU 방식만으로는 빠르게 풀기 어려웠다는 말인데요. 쉽게 말하면, 풀 곳이 너무 넓고 복잡해서 시간과 자원이 많이 든다는 겁니다.",
-            "easy2_title": "그래서 무엇을 바꿨고 무엇이 달라졌나",
-            "easy2_desc": "연구진은 GPU로 완화된 하위 문제를 효율적으로 풀어 목적 함수 하한을 더 빨리 만들고, CPU 방식보다 크로스오버 과정의 수렴 속도를 높였다고 밝혔는데요, 116개 운영 시나리오에서 높은 해의 품질을 유지하면서 큰 속도 향상을 보여줬다는 겁니다. 동시에 CPU와 GPU를 함께 돌려 먼저 끝나는 쪽의 결과를 쓰는 병행 프레임워크도 구현해 서로의 장점을 살렸다고 하는데요. 장점은 계산이 훨씬 빨라진다는 점인데, 대신 두 구조를 동시에 다뤄야 하니 시스템이 복잡해질 수도 있다는 점도 같이 따라온다는 셈이에요.",
-            "topic": "대규모 전력망에서 유닛 커미트먼트(UC) 문제를 효율적으로 풀기 위해 GPU 가속 솔루션을 평가하고 그 성능을 확인한 내용이에요.",
-            "one_line": "대규모 전력망 유닛 커미트먼트를 위한 GPU 솔루션 성능 평가",
+            "easy1_title": "기존에는 모델을 학습하기 전에 제약을 미리 정해야 했거든요",
+            "easy1_desc": "증가형 적분 이차 제약(incremental IQC)을 만족하는 비선형 신경 연산자를 만들던 기존 방법들은 학습을 시작하기 전에 제약 승수(multiplier)를 먼저 고정해야 했는데요. 이 때문에 수렴 속도와 모델의 표현력 사이에서 어떤 것을 포기할지 미리 결정해야만 했다는 겁니다. 뭔 소리냐면, 나중에 상황에 맞춰 바꿀 수 없고 처음 정한 조건에 묶여 버린다는 말이에요. 쉽게 말하면, 시작하기도 전에 한쪽 방향으로 발이 묶이는 셈이라는 겁니다.",
+            "easy2_title": "제약 승수와 설계 변수를 한꺼번에 학습하는 방법을 찾아봤습니다",
+            "easy2_desc": "그래서 연구진은 제약 승수와 신경 연산자, 그리고 시스템 행렬이 설계 파라미터에 따라 바뀔 때 그 설계 파라미터까지 전부 함께 학습하는 방식을 제안했는데요. 수렴 보장을 유지하면서도 미분 가능한 함수로 제약 승수를 표현해 내서, 실시간으로 복잡한 반정부계획 문제를 풀 필요가 없어졌다는 겁니다. 방법이 복잡해져서 계산량이 늘어난다는 단점도 있는데, 장점은 고정된 승수를 쓸 때보다 근사 품질이 눈에 띄게 좋아진다는 거거든요. 쉽게 말하면, 미리 정해두지 않고 함께 배우게 해서 더 정확하고 효율적인 모델을 만들었다는 말이에요.",
+            "topic": "증가형 적분 이차 제약(IQC)을 만족하는 신경 연산자와 제약 승수를 동시에 학습하여 관측기 설계의 정확도를 높이는 방법이에요.",
+            "one_line": "신경 연산자의 IQC 승수를 함께 학습하는 방식을 제안했어요.",
             "topic_tag": "전력망·계통",
             "limit": ""
           },
@@ -11927,27 +13616,26 @@ window.PANEL_DATA = {
             "limit_ok": null,
             "show_limit": false
           },
-          "authors": "Hussein Sharadga, Mohamad Chehade, Javad Mohammadi",
+          "authors": "Mario Virdis, Florian D\\\"orfler, Paal E. Engelstad, Mathias Hudoba de Badyn",
           "categories": [
             "eess.SY",
-            "cs.DC",
             "cs.SY"
           ],
           "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36685"
+          "pdf": "https://arxiv.org/pdf/2611.38790"
         },
         {
-          "canon_id": "2611.36658",
-          "title": "$\\lambda$-learning: Temporal Difference Learning of the Value Function Gradient for State Estimation and Smoothing",
+          "canon_id": "2611.38602",
+          "title": "Characterization of Stable RKHSs with Sobolev Spaces: From Change of Variables to Modulation of Amplitude",
           "field": "eess.SY",
           "sources": [
             "eess.SY"
           ],
           "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36658"
+            "arxiv": "https://arxiv.org/abs/2611.38602"
           },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
           "backlog": false,
           "hf_upvotes": null,
           "score": 4.0,
@@ -11955,13 +13643,13 @@ window.PANEL_DATA = {
           "state": "풀이 끝",
           "keywords": [],
           "ai": {
-            "easy1_title": "가치를 바로 쫓는 대신 기울기를 가지고 상태를 추정해 봤는데요",
-            "easy1_desc": "연구진은 전체 정보 추정 문제를 다루기 위해 가치 함수 대신 그 기울기인 람다 함수를 활용해 재귀적 상태 추정과 스무딩(smoothing) 방식을 개발했는데요. 과거의 정보가 최적성 조건을 통해 암시적으로 들어오도록 만든 앞으로의 재귀를 만족한다는 걸 보여줬다는 겁니다. 덕분에 부트스트랩된 가치 함수 목표를 람다 함수의 시간 차분 잔차로 바꿀 수 있었는데요. 참값을 요구하지 않고도 측정 데이터만으로 추정과 스무딩 최적성 조건을 직접 강제하는 학습 문제가 만들어진 셈이에요.",
-            "easy2_title": "람다 러닝 알고리즘으로 계산 비용은 줄이고 정확도는 잡았습니다",
-            "easy2_desc": "그래서 연구진은 앞으로 나아가는 추정과 뒤로 가는 스무딩, 그리고 기울기 기반의 매개변수 업데이트를 묶어서 람다 러닝이라는 실용적인 준기울기 알고리즘을 만들어 냈는데요. 선형 가우스 상황에서는 정상 상태 리카티(Riccati) 해를 찾아내고, 꼬리가 두꺼운 노이즈가 있는 비선형 벤치마크에서는 기존의 최고 수준 베이지안 및 최적화 기반 추정기와 비슷한 정확도를 보여준다는 겁니다. 온라인 계산 비용을 크게 줄이면서도 경험적 일관성을 유지한다는 장점이 있는데, 대신 매끄러움이나 정규성 같은 가정 안에서 지역 수렴을 확인했다는 점도 같이 기억해 둘 필요가 있어요.",
-            "topic": "가치 함수의 기울기인 람다 함수를 활용해 참값 없이도 측정 데이터만으로 상태 추정과 스무딩을 수행하는 람다 러닝 알고리즘을 개발했다는 연구예요.",
-            "one_line": "기울기 기반 람다 러닝으로 상태 추정 알고리즘을 개발했어요.",
-            "topic_tag": "제어·로봇",
+            "easy1_title": "안정적인 커널 공간을 명확히 설명하기가 너무 까다로웠습니다",
+            "easy1_desc": "시스템 식별에서 안정적인 재생 커널 힐베르트 공간을 쓰는데요, 이 공간의 노름을 딱 부러지게 나타내기가 원래 힘든 부분이 있었거든요. 연구진은 기존에 쓰던 변수 변환 방법을 다시 살펴보고, 진폭 변조를 쓰는 새로운 길도 함께 파고들었다는 겁니다. 쉽게 말하면, 커널이 가진 성질을 식으로 딱 떨어지게 증명할 방법을 찾으려 했다는 말이에요.",
+            "easy2_title": "두 가지 길을 통해 커널 노름의 정체를 명확히 밝혀냈습니다",
+            "easy2_desc": "그래서 기존의 변수 변환과 새로운 진폭 변조라는 두 가지 길을 동원해 등거리 동형 사상으로 명확한 노름 식을 이끌어 냈는데요, 이 식을 보면 어떤 감쇠와 매끄러움이 페널티를 받는지 알 수 있다는 겁니다. 하이퍼파라미터가 그 페널티를 어떻게 바꾸는지까지 보여 준다는 장점이 있는데, 대신 두 가지 경로를 복잡하게 거쳐야 한다는 점도 같이 따라온다는 겁니다.",
+            "topic": "기존 변수 변환과 새로운 진폭 변조 방식을 이용해 안정적인 재생 커널 힐베르트 공간의 명확한 노름을 밝혀낸 연구예요.",
+            "one_line": "변수 변환과 진폭 변조로 안정적인 커널 공간의 노름을 명확히 밝혔어요.",
+            "topic_tag": "수학·이론",
             "limit": ""
           },
           "check": {
@@ -11993,137 +13681,183 @@ window.PANEL_DATA = {
             ],
             "evidence_ok": "6/6",
             "evidence_all": true,
-            "evidence_by_symbols": 3,
+            "evidence_by_symbols": 0,
             "bad_numbers": [],
             "format": [],
             "flags": [],
-            "tag": "제어·로봇",
+            "tag": "수학·이론",
             "limit_ok": null,
             "show_limit": false
           },
-          "authors": "Stefano Menchetti, Daniele Masti, Mario Zanon, Alberto Bemporad",
+          "authors": "Xiaozhu Fang, Junpeng Zhang, Tianshi Chen",
+          "categories": [
+            "eess.SY",
+            "cs.SY"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38602"
+        },
+        {
+          "canon_id": "2611.38581",
+          "title": "Decentralized stability analysis for networks of 2D one-port elements",
+          "field": "eess.SY",
+          "sources": [
+            "eess.SY"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38581"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 4.0,
+          "score_why": "전공 +3 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "복잡한 2차원 망을 연결했을 때 왜 흔들리지 않는지 살펴봤습니다",
+            "easy1_desc": "연구진은 균형 잡힌 교류 전력망(AC power grids)이나 2축 진동 격리 같은 곳에 쓰이는 이차원 일포트(2D one-ports) 네트워크가 안정적으로 유지되는 조건을 살펴봤는데요, 스타 네트워크의 개별 임피던스(저항 성분)를 분산된 방식으로 제어해서 전체 시스템이 흔들리지 않도록 하는 조건을 찾아냈다는 겁니다. 뭔 소리냐면, 복잡한 망 구조에서 각 부품이 따로 노는 것처럼 보여도 전체 균형을 잡을 수 있는 기준을 세웠다는 말이에요. 기존에는 1차원 변수만 다룰 수 있었는데, 이번에는 이를 2차원으로 넓혔다는 겁니다.",
+            "easy2_title": "양자 이론의 도구를 빌려와서 2차원 확장까지 해냈습니다",
+            "easy2_desc": "그래서 연구진은 양자 정보 이론(quantum information theory)에서 쓰는 2x2 행렬 표현 방식, 즉 양의 연산자 값 측정(POVM) 기법을 빌려와서 문제를 풀었는데요, 이를 통해 기존에 1차원 흐름과 낙하 변수 네트워크에만 쓰이던 결과를 2차원으로 확장할 수 있었다는 겁니다. 새로운 수학적 도구를 가져와서 복잡한 2차원 네트워크의 안정성 분석을 가능하게 만들었다는 장점이 있는데요, 대신 양자 이론의 개념을 공학적 망 분석에 끌어와야 한다는 전제가 붙는다는 점도 함께 기억해 둘 필요가 있습니다.",
+            "topic": "양자 정보 이론의 수학적 도구를 활용하여 2차원 일포트 네트워크의 분산 안정성 분석 조건을 찾아낸 연구예요.",
+            "one_line": "양자 이론 도구를 써서 2차원 네트워크 안정성 분석 조건을 마련했어요.",
+            "topic_tag": "전력망·계통",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "전력망·계통",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Yi An, Michael Cantoni, Farhad Farokhi",
+          "categories": [
+            "eess.SY",
+            "cs.SY"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38581"
+        },
+        {
+          "canon_id": "2611.38428",
+          "title": "RA-PI-DeepONet: A Physics-Informed Neural Operator for Reach-Avoid Differential Games",
+          "field": "eess.SY",
+          "sources": [
+            "eess.SY"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38428"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 4.0,
+          "score_why": "전공 +3 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "기존 방식은 계산이 너무 오래 걸리고 조건이 바뀌면 처음부터 다시 해야 했어요",
+            "easy1_desc": "도달 및 회피 미분 게임(Reach-avoid differential games)은 위험한 상황에서 안전하게 목표를 달성하도록 돕는 제어 틀인데요. 그런데 기존의 해법들은 계산이 너무 복잡하고 차원의 저주에 부딪히기 쉬우며, 안전 제약이 조금만 바뀌어도 매번 처음부터 다시 계산해야 한다는 단점이 있었거든요. 결국 미리 정해진 고정된 제약만 다룰 수 있다는 한계가 컸던 셈이에요. 쉽게 말하면, 유연성이 떨어지고 시간이 오래 걸렸다는 말입니다.",
+            "easy2_title": "물리 법칙을 넣은 신경 연산자를 만들어 실시간으로 답을 찾게 만들었어요",
+            "easy2_desc": "그래서 연구진은 데이터 없이도 물리 법칙을 학습에 활용하는 신경 연산자 구조인 RA-PI-DeepONet을 개발했는데요. 이 방식을 쓰면 안전 제약 조건이 바뀌어도 방정식을 처음부터 다시 풀 필요 없이 실시간으로 가치 함수를 근사할 수 있다는 겁니다. 계산 속도가 빨라지는 장점이 있는데, 대신 해밀턴-야코비-아이작스(Hamilton-Jacobi-Isaacs, HJI) 부등식을 바탕으로 스스로 학습하는 과정을 거친다는 특징이 있어요. 쉽게 말하면, 한 번 훈련해 두면 새로운 조건에서도 곧바로 답을 내놓는다는 거예요.",
+            "topic": "안전 제약이 바뀌어도 실시간으로 도달-회피 문제를 풀 수 있는 물리학 기반 신경 연산자(RA-PI-DeepONet)를 개발했어요.",
+            "one_line": "물리 기반 신경 연산자를 이용해 도달-회피 해법을 실시간으로 근사했어요.",
+            "topic_tag": "AI 모델·학습법",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Nick-Marios T. Kokolakis, Alan John Varghese, Shanqing Liu, Paris Perdikaris, Jerome Darbon, Rahul Mangharam, George E. Karniadakis",
           "categories": [
             "eess.SY",
             "cs.LG",
-            "cs.SY",
-            "eess.SP",
-            "math.OC"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36658"
-        },
-        {
-          "canon_id": "2611.36435",
-          "title": "Complete Certificates for Long-Run Average Costs",
-          "field": "eess.SY",
-          "sources": [
-            "eess.SY"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36435"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 4.0,
-          "score_why": "전공 +3 · 오늘 +1",
-          "state": "풀이 끝",
-          "keywords": [],
-          "ai": {
-            "easy1_title": "무한한 상태에서 평균 비용을 어떻게 검증할지 몰랐는데요",
-            "easy1_desc": "연구진은 마코프 체인(상태가 시간에 따라 변하는 확률 모델)의 장기 평균 비용 하한과 상한을 검증하는 증명 방법을 제공했는데요. 유한한 상태에서는 한 단계 부등식을 만족하는 편향 함수(상태에 따른 값의 차이를 나타내는 함수)로 충분했지만, 셀 수 없이 무한한 상태에서는 기존 방식이 통하지 않았다는 겁니다. 왜냐하면 상태마다 국소적으로 확인하는 것만으로는 부족하고 궤적을 따라가는 극한 조건이 필요했기 때문이에요. 결국 기존의 방식으로는 무한한 공간에서의 검증에 한계가 있었다는 셈입니다.",
-            "easy2_title": "국소적으로 확인할 수 있는 조건으로 바꿔서 한계를 넘었습니다",
-            "easy2_desc": "그래서 연구진은 이 문제를 해결하기 위해 국소적으로 확인할 수 있는 두 단계의 조건으로 대체했는데요. 먼저 기준 상태에서 멈추는 체인에 대해 초조화 함수로 편향을 제한한 뒤, 보조 체인이 확실하게 흡수되는지 확인하는 방식을 썼다는 겁니다. 이렇게 하면 계산이 복잡했던 극한 조건을 국소적인 조건으로 바꿀 수 있는 장점이 있는데요, 대신 irreducible positive recurrent chains(환원 가능하고 양의 재귀적인 체인)처럼 특정 조건이 만족되는 대상에 Completeness(완전성)가 적용된다는 제약도 같이 따른다는 겁니다. 쉽게 말하면, 까다로운 조건을 국소적인 규칙으로 쪼개서 증명 가능하게 만들었다는 말이에요.",
-            "topic": "마코프 체인의 장기 평균 비용에 대한 상·하한을 국소적으로 확인 가능한 조건으로 검증하는 방법을 제안한 내용이에요.",
-            "one_line": "마코프 체인의 장기 평균 비용을 검증하는 국소적 증명 규칙을 제안했어요.",
-            "topic_tag": "전력망·계통",
-            "limit": ""
-          },
-          "check": {
-            "evidence": [
-              [
-                "easy1",
-                true
-              ],
-              [
-                "easy2",
-                true
-              ],
-              [
-                "topic",
-                true
-              ],
-              [
-                "point1",
-                true
-              ],
-              [
-                "point2",
-                true
-              ],
-              [
-                "point3",
-                true
-              ]
-            ],
-            "evidence_ok": "6/6",
-            "evidence_all": true,
-            "evidence_by_symbols": 0,
-            "bad_numbers": [],
-            "format": [],
-            "flags": [],
-            "tag": "전력망·계통",
-            "limit_ok": null,
-            "show_limit": false
-          },
-          "authors": "Arash Bahari Kordabad, Rupak Majumdar, V. R. Sathiyanarayana, Sadegh Soudjani",
-          "categories": [
-            "eess.SY",
+            "cs.RO",
             "cs.SY",
             "math.OC"
           ],
           "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36435"
+          "pdf": "https://arxiv.org/pdf/2611.38428"
         },
         {
-          "canon_id": "2611.36200",
-          "title": "Fuel-Efficient Control Barrier Function-Embedded Model Predictive Control for Autonomous Spacecraft Rendezvous and Docking",
+          "canon_id": "2611.38308",
+          "title": "Zonotents: Densities on Robust Sets Enable Probabilistic Order Reduction",
           "field": "eess.SY",
           "sources": [
             "eess.SY"
           ],
           "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36200"
+            "arxiv": "https://arxiv.org/abs/2611.38308"
           },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 4.0,
-          "score_why": "전공 +3 · 오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Sabire Betul Cinar, Ege C. Altunkaya, Abdulbaki Sanlan, Emre Koyuncu, Ibrahim Ozkol",
-          "categories": [
-            "eess.SY",
-            "cs.SY"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36200"
-        },
-        {
-          "canon_id": "2611.36147",
-          "title": "Robust LEO Attitude Determination via Sun-Horizon Fusion Using Factor Graph Optimization",
-          "field": "eess.SY",
-          "sources": [
-            "eess.SY"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36147"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
           "backlog": false,
           "hf_upvotes": null,
           "score": 4.0,
@@ -12131,85 +13865,12 @@ window.PANEL_DATA = {
           "state": "풀이 끝",
           "keywords": [],
           "ai": {
-            "easy1_title": "흐릿한 사진 때문에 위성 자세 잡기가 자꾸 흔들렸거든요",
-            "easy1_desc": "저궤도(LEO) 소형 위성은 정확한 자세를 잡는 게 중요해서 자이로스코프랑 태양 센서에 카메라로 본 지구 지평선까지 같이 썼는데요, 문제는 카메라에 잡힌 지평선이 구름이나 대기 산란 때문에 흐릿해질 때가 많다는 거예요. 종전에는 이런 상태를 안 따지고 똑같은 신뢰도를 줬기 때문에 사진이 흐리면 오차가 커질 수밖에 없었다는 말이에요. 쉽게 말하면, 믿을 수 있는 사진인지 아닌지를 구분하지 못해서 정확도가 떨어졌던 셈이에요.",
-            "easy2_title": "사진마다 정확도를 미리 예측해서 튼튼하게 묶어 봤어요",
-            "easy2_desc": "그래서 연구진은 U-Net(유넷)이라는 신경망으로 지평선을 찾으면서, 동시에 각 픽셀마다 오차가 얼마나 되는지 예측하도록 만들었는데요, 이렇게 나온 불확실성을 가중치로 써서 팩터 그래프 최적화(factor graph optimization) 방식으로 태양 센서와 자이로스코프 측정값까지 함께 묶었다는 겁니다. 이렇게 하면 흐린 사진이 들어와도 흔들리지 않고 정확한 자세를 잡을 수 있다는 장점이 있는데요, 대신 신경망이 오차를 정확히 예측하지 못하면 전체 결과가 틀어질 수도 있다는 점도 같이 따라온다는 겁니다. 쉽게 말하면, 센서마다 다른 주기에 맞춰 불확실성을 알아서 반영하니까 더 믿을 만해졌다는 말이에요.",
-            "topic": "지구 지평선 카메라와 다른 센서 값을 팩터 그래프로 묶어 저궤도 소형 위성의 자세를 정확하게 잡는 방법에 대한 연구예요.",
-            "one_line": "신경망 기반 불확실성 예측과 팩터 그래프로 위성 자세를 잡았어요",
-            "topic_tag": "제어·로봇",
-            "limit": ""
-          },
-          "check": {
-            "evidence": [
-              [
-                "easy1",
-                true
-              ],
-              [
-                "easy2",
-                true
-              ],
-              [
-                "topic",
-                false
-              ],
-              [
-                "point1",
-                true
-              ],
-              [
-                "point2",
-                true
-              ],
-              [
-                "point3",
-                true
-              ]
-            ],
-            "evidence_ok": "5/6",
-            "evidence_all": false,
-            "evidence_by_symbols": 0,
-            "bad_numbers": [],
-            "format": [],
-            "flags": [],
-            "tag": "제어·로봇",
-            "limit_ok": null,
-            "show_limit": false
-          },
-          "authors": "Sabire Betul Cinar, Abdulbaki Sanlan, Ege C. Altunkaya, Emre Koyuncu, Ibrahim Ozkol",
-          "categories": [
-            "eess.SY",
-            "cs.SY"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36147"
-        },
-        {
-          "canon_id": "2611.36116",
-          "title": "Input design for maximizing statistical detection of parametric faults in linear discrete-time systems",
-          "field": "eess.SY",
-          "sources": [
-            "eess.SY"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36116"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 4.0,
-          "score_why": "전공 +3 · 오늘 +1",
-          "state": "풀이 끝",
-          "keywords": [],
-          "ai": {
-            "easy1_title": "고장 진단하려고 입력값을 어떻게 만들지가 문제였습니다",
-            "easy1_desc": "동적 시스템에서 고장을 실시간으로 찾아내려고 제어된 입력값을 설계하는 능동 고장 진단(Active Fault Detection) 기법을 다뤘는데요. 기존 방법들은 데이터와 모델의 불확실성을 다루려고 여러 기법을 만들었지만, 미리 정해둔 고장 모델이나 시스템 고장과 직접 관련이 없는 휴리스틱 거리 지표를 쓰는 경우가 많았다는 겁니다. 뭔 소리냐면, 정확한 원인 파악보다 대충 짐작하는 지표에 의존하느라 한계가 있었다는 말이에요.",
-            "easy2_title": "고장 영향을 없애는 필터를 붙여서 검출 능력을 끌어올렸습니다",
-            "easy2_desc": "그래서 연구진은 감시 중인 고장 영향의 동역학을 지워버리는 재귀 필터(recursive filter)와 일반화된 우도비(GLR, Generalized Likelihood Ratio) 테스트를 합친 폐루프 접근법을 제안했는데요. 이 GLR 테스트를 최적화 과정에 써서 모수적 고장의 검출 가능성을 최대화하는 입력값을 설계했다는 겁니다. 단순한 기계 시스템 시뮬레이션으로 시험해 봤더니 기존의 수동 고장 진단 방법보다 효과가 확실히 낫다는 걸 보여줬다는 점이 장점인데, 실제 복잡한 현장에서도 똑같이 통할지는 더 지켜봐야 한다는 한계도 같이 따라온다는 거예요.",
-            "topic": "동적 시스템에서 모수적 고장의 통계적 검출을 극대화하려고 우도비 테스트와 재귀 필터를 결합한 새로운 입력 설계 방법을 제안한 논문이에요.",
-            "one_line": "우도비 테스트와 필터를 결합해 고장 검출 입력값을 설계했어요.",
+            "easy1_title": "기존에는 안전한 범위만 보고 확률은 몰랐는데요",
+            "easy1_desc": "원래 시스템이 도달할 수 있는 상태를 찾을 때는 안전한 범위만 잡고 그 안에 확률을 따로 넣지 않았거든요. 연구진은 조노토프라는 튼튼한 범위 표현을 확률 밀도의 밑받침으로 쓰는 조노텐트를 제안했는데요. 가우스 밀도를 조노토프에 잘라서 넣고 아핀 변환이나 민코프스키 합 같은 도달 가능성 연산을 함께 제공한다는 말이에요. 쉽게 말하면, 기존 가우스 분포와 달리 튼튼한 범위의 엄격한 경계를 그대로 지키면서 확률까지 함께 챙기는 셈이라는 겁니다.",
+            "easy2_title": "확률을 써서 복잡해지는 크기를 줄여 봤습니다",
+            "easy2_desc": "그래서 연구진은 확률 밀도를 이용해 가능성이 낮은 부분을 버리는 방식으로 전파 과정에서 조노토프의 차수 성장을 줄이는 확률적 차수 축소를 핵심 기여로 내놨는데요. 바깥쪽 축소는 범위를 감싸고, 안쪽과 자유 축소는 골라낸 몫만큼만 남겨두는 방식이에요. 민코프스키 합이 어림값이기 때문에 진짜 상태가 범위를 벗어날 확률을 밀도를 통해 막아낸다는 장점이 있는데, 대신 합을 구하는 과정에서 근사치가 들어가므로 약간의 오차가 생길 수도 있다는 점도 같이 따라온다는 겁니다. 쉽게 말하면, 복잡해지는 계산 크기를 확률 정보로 솎아내어 효율을 높인다는 말이에요.",
+            "topic": "안전 범위와 확률 밀도를 함께 다루는 조노텐트를 제안하고, 이를 통해 도달 가능성 분석에서 계산 크기를 줄이는 확률적 차수 축소 방법을 설명한 논문이에요.",
+            "one_line": "범위와 확률을 함께 다루는 조노텐트를 제안하고 확률 기반 차수 축소법을 개발했어요.",
             "topic_tag": "제어·로봇",
             "limit": ""
           },
@@ -12250,582 +13911,41 @@ window.PANEL_DATA = {
             "limit_ok": null,
             "show_limit": false
           },
-          "authors": "Jeppe Roden M\\\"unster, Mikkel S. L. Br{\\o}ndt, Mohamad Al Ahdab, Szymon Gres, Christophe A. N. Biscio, Rafal Wisniewski",
+          "authors": "Shreyas Kousik",
           "categories": [
             "eess.SY",
             "cs.SY"
           ],
           "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36116"
+          "pdf": "https://arxiv.org/pdf/2611.38308"
         },
         {
-          "canon_id": "2611.35999",
-          "title": "Reinforcement Learning for Spacecraft and Space-Mission Autonomy: Architectures, Applications, Deployment Challenges, and Future Perspectives",
-          "field": "eess.SY",
-          "sources": [
-            "eess.SY"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35999"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 4.0,
-          "score_why": "전공 +3 · 오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Wenlong Lu, Ziyao Geng, Fanqing Tu, Qiang Shen, Shufan Wu, Yongchun Xie, Hyondong Oh",
-          "categories": [
-            "eess.SY",
-            "cs.SY"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35999"
-        },
-        {
-          "canon_id": "2611.35947",
-          "title": "On Prescribed Performance Differentiation and Output-Feedback Tracking Control of Uncertain Euler-Lagrange Systems",
-          "field": "eess.SY",
-          "sources": [
-            "eess.SY"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35947"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 4.0,
-          "score_why": "전공 +3 · 오늘 +1",
-          "state": "풀이 끝",
-          "keywords": [],
-          "ai": {
-            "easy1_title": "미지의 시스템을 다루는데 미분 값의 오차가 어디까지 생길지 몰랐거든요",
-            "easy1_desc": "연구진은 오일러-라그랑주 시스템(Euler-Lagrange systems, 물리 법칙을 수학으로 옮긴 식)을 다룰 때 미분 값이 얼마나 틀어질지 미리 아는 게 중요하다고 봤는데요, 문제는 기존 방식으로는 과도 상태와 정상 상태에서 오차가 정확히 얼마나 나는지 한눈에 알기 어려웠다는 거예요. 그래서 미분 오차의 한계를 뚜렷하게 보여 주는 미분기를 따로 만들었다는 말이에요. 쉽게 말하면, 오차가 튀어도 어느 선을 넘지 않는지 확실히 짚고 넘어갈 수 있게 된 셈이에요.",
-            "easy2_title": "위치 정보만 가지고도 원하는 대로 움직이게 제어기를 바꿨어요",
-            "easy2_desc": "연구진은 앞서 만든 미분기를 써서 위치와 기준 신호만 알면 바로 쓸 수 있는 새로운 제어기를 설계했는데요, 그 결과 불확실성이 큰 상황에서도 쿼드로터(quadrotor, 프로펠러가 4개인 드론)의 자세를 안정적으로 잡아 준다는 걸 시뮬레이션으로 확인했다는 거예요. 장점은 속도 같은 복잡한 측정값 없이도 정해진 성능을 낸다는 건데, 대신 실제 비행 환경에서 얼마나 버틸지는 시뮬레이션 외에 더 따져 봐야 한다는 점도 같이 따라온다는 겁니다.",
-            "topic": "불확실한 오일러-라그랑주 시스템을 위해 미분 오차의 한계를 미리 보장하는 미분기와 이를 활용한 출력 피드백 제어기를 제안한 연구예요.",
-            "one_line": "오차 범위를 보장하는 미분기와 출력 피드백 제어기를 만들었어요",
-            "topic_tag": "제어·로봇",
-            "limit": ""
-          },
-          "check": {
-            "evidence": [
-              [
-                "easy1",
-                true
-              ],
-              [
-                "easy2",
-                true
-              ],
-              [
-                "topic",
-                true
-              ],
-              [
-                "point1",
-                true
-              ],
-              [
-                "point2",
-                true
-              ],
-              [
-                "point3",
-                true
-              ]
-            ],
-            "evidence_ok": "6/6",
-            "evidence_all": true,
-            "evidence_by_symbols": 0,
-            "bad_numbers": [
-              "4"
-            ],
-            "format": [],
-            "flags": [],
-            "tag": "제어·로봇",
-            "limit_ok": null,
-            "show_limit": false
-          },
-          "authors": "A. K. Gkesoulis, H. E. Psillakis, G. C. Karras, C. P. Bechlioulis, K. P. Valavanis",
-          "categories": [
-            "eess.SY",
-            "cs.SY"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35947"
-        },
-        {
-          "canon_id": "2611.35911",
-          "title": "Stability of Convex Time-Varying Receding-Horizon Potential Games",
-          "field": "eess.SY",
-          "sources": [
-            "eess.SY"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35911"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 4.0,
-          "score_why": "전공 +3 · 오늘 +1",
-          "state": "풀이 끝",
-          "keywords": [],
-          "ai": {
-            "easy1_title": "시간에 따라 변하는 동적 게임을 쉽게 풀 방법이 없었거든요",
-            "easy1_desc": "연구진은 길고 복잡한 동적 게임을 다루기 위해 반복해서 해를 구하는 리시딩 호라이즌 게임(RHG) 방식을 시간에 따라 변하는 상황으로 넓혀 봤는데요. 예전에는 목표가 고정되어 있었지만, 이번에는 시간에 따라 바뀌는 일반화된 내쉬 균형(GNE)을 찾도록 만들었다는 겁니다. 뭔 소리냐면, 상황이 계속 바뀔 때 최적의 행동 양식을 찾아내는 새로운 기준을 세워 봤다는 말이에요.",
-            "easy2_title": "경제적 모델 예측 제어와 연결해 안정성을 증명했습니다",
-            "easy2_desc": "그래서 연구진은 리시딩 호라이즌 게임(RHG)과 경제적 모델 예측 제어(EMPC) 사이의 연결 고리를 이용해 최적의 궤적에 대한 안정성을 이끌어 냈는데요. 선형 시변(LTV) 동역학과 이차 목적 함수를 쓰는 조건에서 안정성을 증명했다는 겁니다. 숫자로 된 수치 예시를 통해 실제로 잘 작동하는지 확인했다는 장점이 있는데, 대신 일정한 제약 조건이 붙는다는 한계도 같이 있다는 겁니다.",
-            "topic": "시간에 따라 변하는 리시딩 호라이즌 게임의 안정성을 경제적 모델 예측 제어와 연결해 증명한 연구예요.",
-            "one_line": "시변 리시딩 호라이즌 게임의 안정성을 증명했어요.",
-            "topic_tag": "전력망·계통",
-            "limit": ""
-          },
-          "check": {
-            "evidence": [
-              [
-                "easy1",
-                true
-              ],
-              [
-                "easy2",
-                true
-              ],
-              [
-                "topic",
-                true
-              ],
-              [
-                "point1",
-                true
-              ],
-              [
-                "point2",
-                true
-              ],
-              [
-                "point3",
-                true
-              ]
-            ],
-            "evidence_ok": "6/6",
-            "evidence_all": true,
-            "evidence_by_symbols": 0,
-            "bad_numbers": [],
-            "format": [],
-            "flags": [],
-            "tag": "전력망·계통",
-            "limit_ok": null,
-            "show_limit": false
-          },
-          "authors": "Alex Erdin, Sophie Hall, Timm Faulwasser",
-          "categories": [
-            "eess.SY",
-            "cs.SY",
-            "math.OC"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35911"
-        },
-        {
-          "canon_id": "2611.35890",
-          "title": "Model Free Control = Youla-Kucera PI Control",
-          "field": "eess.SY",
-          "sources": [
-            "eess.SY"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35890"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 4.0,
-          "score_why": "전공 +3 · 오늘 +1",
-          "state": "풀이 끝",
-          "keywords": [],
-          "ai": {
-            "easy1_title": "모델 프리 제어가 대체 뭔가 하고 봤더니",
-            "easy1_desc": "연구진은 기존의 모델 프리 제어(Model Free Control) 전략이 사실은 율라-쿠체라(Youla-Kucera) 매개변수화된 비례-적분(PI) 제어 전략과 똑같다는 걸 보여줬는데요, 이게 이산 시간이나 연속 시간 모두에서 표준 비례-적분(PI) 제어로 다시 바뀔 수도 있다는 거예요. 쉽게 말하면, 이름만 복잡해 보였던 제어 방식이 결국 우리가 알던 기본적인 제어 방식의 다른 모습이라는 말입니다.",
-            "easy2_title": "그래서 무엇을 밝혔고 무엇이 달라졌나",
-            "easy2_desc": "연구진은 플랜트 이득의 추정값이 제어 시스템의 성능에 어떤 영향을 미치는지도 함께 살펴봤는데요, 추정한 값이 제어 결과에 직접적인 변화를 준다는 걸 확인했다는 겁니다. 이 방식을 쓰면 기존 제어 방식과의 관계를 명확하게 알 수 있는 장점이 있지만, 추정값이 정확하지 않으면 성능이 흔들릴 수 있다는 점도 같이 염두에 두어야 한다는 거예요.",
-            "topic": "모델 프리 제어 전략이 율라-쿠체라(Youla-Kucera) 비례-적분(PI) 제어와 표준 비례-적분(PI) 제어의 형태와 같다는 것을 증명하고, 플랜트 이득 추정값이 제어 성능에 미치는 영향을 분석한 내용입니다.",
-            "one_line": "모델 프리 제어가 비례-적분 제어와 같음을 증명했어요.",
-            "topic_tag": "제어·로봇",
-            "limit": ""
-          },
-          "check": {
-            "evidence": [
-              [
-                "easy1",
-                true
-              ],
-              [
-                "easy2",
-                true
-              ],
-              [
-                "topic",
-                true
-              ],
-              [
-                "point1",
-                true
-              ],
-              [
-                "point2",
-                true
-              ],
-              [
-                "point3",
-                true
-              ]
-            ],
-            "evidence_ok": "6/6",
-            "evidence_all": true,
-            "evidence_by_symbols": 0,
-            "bad_numbers": [],
-            "format": [],
-            "flags": [],
-            "tag": "제어·로봇",
-            "limit_ok": null,
-            "show_limit": false
-          },
-          "authors": "Ioan Dore Landau",
-          "categories": [
-            "eess.SY",
-            "cs.SY"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35890"
-        },
-        {
-          "canon_id": "2611.35472",
-          "title": "When Students Write with AI: Lessons from Power Electronics Education",
-          "field": "eess.SY",
-          "sources": [
-            "eess.SY"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35472"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 4.0,
-          "score_why": "전공 +3 · 오늘 +1",
-          "state": "풀이 끝",
-          "keywords": [],
-          "ai": {
-            "easy1_title": "AI로 글을 썼더니 정확도와 읽기 편함이 떨어지더군요",
-            "easy1_desc": "연구진은 전력전자와 학술 작문 교육 경험을 바탕으로, 학생들이 생성형 인공지능(AI)을 쓰면서 기술적 정확성이 떨어지고 글이 읽기 어려워지는 두 가지 반복적인 문제를 관찰했다고 밝혔는데요. 더 중요한 문제는 학생들이 이러한 문제를 스스로 알아채고 고칠 만한 기술적 전문성과 작문 판단력이 부족할 수 있다는 점이에요. 쉽게 말하면, AI가 글을 대신 써 주면서 학생들이 엉뚱한 내용을 놓치거나 글을 엉망으로 쓰기 쉽다는 말이에요.",
-            "easy2_title": "실제 학생 글을 분석해 앞으로 어떻게 글쓰기를 바꿔야 할지 짚어봤습니다",
-            "easy2_desc": "그래서 연구진은 전력전자 분야의 학부 논문과 연구 보고서에서 가져온 실제 익명화된 학생 글 샘플을 분석해 학생들이 미처 찾아내지 못한 오류와 약점을 보여줬는데요. 이런 구체적인 사례를 통해 학생과 교육자들이 AI 시대에 필요한 도메인 전문성과 비판적 판단력을 키우기 위해 기술 작문 관행을 어떻게 바꿔야 할지 논의했다는 계획이에요. 서면 실수를 바로잡는 장점이 있는 반면, 학생들이 직접 깊이 고민할 기회가 줄어들 수도 있다는 점도 함께 짚어볼 수 있다는 겁니다.",
-            "topic": "생성형 인공지능(AI)을 활용해 글을 쓰는 전력전자 학생들이 겪는 기술적 오류와 읽기 저하 문제를 실제 사례로 분석하고, 이에 대처하기 위한 작문 교육 방향을 다룬 논문이에요.",
-            "one_line": "AI 작문으로 떨어지는 정확도와 가독성 문제를 실제 학생 글 분석으로 짚었어요.",
-            "topic_tag": "AI 모델·학습법",
-            "limit": ""
-          },
-          "check": {
-            "evidence": [
-              [
-                "easy1",
-                true
-              ],
-              [
-                "easy2",
-                true
-              ],
-              [
-                "topic",
-                true
-              ],
-              [
-                "point1",
-                true
-              ],
-              [
-                "point2",
-                true
-              ],
-              [
-                "point3",
-                true
-              ]
-            ],
-            "evidence_ok": "6/6",
-            "evidence_all": true,
-            "evidence_by_symbols": 0,
-            "bad_numbers": [],
-            "format": [],
-            "flags": [],
-            "tag": "AI 모델·학습법",
-            "limit_ok": null,
-            "show_limit": false
-          },
-          "authors": "Min Yang, Fanfan Lin",
-          "categories": [
-            "eess.SY",
-            "cs.SY"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35472"
-        },
-        {
-          "canon_id": "2611.35275",
-          "title": "Scalable Synthesis of Time-Varying Stochastic Control Certificates via Sequential Optimization",
-          "field": "eess.SY",
-          "sources": [
-            "eess.SY"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35275"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 4.0,
-          "score_why": "전공 +3 · 오늘 +1",
-          "state": "풀이 끝",
-          "keywords": [],
-          "ai": {
-            "easy1_title": "시간에 따라 변하는 안전 장치를 함께 만들 때 계산이 너무 복잡하다는 점",
-            "easy1_desc": "시간에 따라 바뀌는 확률적 안전 증명과 제어기를 한꺼번에 구하는 방식은 확률적 보장을 얻는 데 강력하지만, 대규모 최적화가 필요하다는 한계가 있었는데요. 연구진은 특히 제어기와 증명을 동시에 합성할 때 계산량 문제가 커진다는 점에 주목했어요. 뭔 소리냐면, 정확한 확률 범위를 얻으려다 보니 컴퓨터가 풀기에는 너무 큰 문제가 된다는 말이에요. 결국 성능이 좋아져도 실제로 계산하기가 벅차다는 단점이 있는 겁니다.",
-            "easy2_title": "문제를 잘게 쪼개서 계산을 쉽게 만들고 두 가지 보완책도 함께 제안했다는 점",
-            "easy2_desc": "그래서 연구진은 큰 최적화 문제를 여러 개의 작은 합의 제곱 프로그램으로 나누어 푸는 순차적 방식을 도입했는데요. 이렇게 했더니 계산 확장성이 크게 좋아졌다는 겁니다. 다만 문제를 쪼개다 보니 전체 구간을 한 번에 보지 못해 최적성이 떨어질 수 있다는 단점도 있는데요, 연구진은 이를 해결하려고 균일 부분공간 규제와 명목 동역학을 이용한 초기 집합 추적이라는 두 가지 방법을 제안했어요. 쉽게 말하면, 계산 속도를 챙기면서도 정확도를 놓치지 않으려고 애썼다는 셈이에요.",
-            "topic": "확률적 동역학 시스템을 위해 계산 확장성을 높인 순차적 제어기 및 증명 합성 프레임워크를 제안하고 검증한 연구예요.",
-            "one_line": "시간 변화에 따른 확률적 제어기와 증명을 빠르게 찾는 순차 프레임워크를 제안했어요.",
-            "topic_tag": "제어·로봇",
-            "limit": ""
-          },
-          "check": {
-            "evidence": [
-              [
-                "easy1",
-                true
-              ],
-              [
-                "easy2",
-                true
-              ],
-              [
-                "topic",
-                true
-              ],
-              [
-                "point1",
-                true
-              ],
-              [
-                "point2",
-                true
-              ],
-              [
-                "point3",
-                true
-              ]
-            ],
-            "evidence_ok": "6/6",
-            "evidence_all": true,
-            "evidence_by_symbols": 0,
-            "bad_numbers": [],
-            "format": [],
-            "flags": [],
-            "tag": "제어·로봇",
-            "limit_ok": null,
-            "show_limit": false
-          },
-          "authors": "Rayan Mazouz, Luca Laurenti, Morteza Lahijanian",
-          "categories": [
-            "eess.SY",
-            "cs.SY",
-            "math.OC"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35275"
-        },
-        {
-          "canon_id": "2611.35222",
-          "title": "Pressure-Based Virtual Flow Sensing for 3D Concrete Printing with Gated Recalibration from Delayed Measurements",
-          "field": "eess.SY",
-          "sources": [
-            "eess.SY"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35222"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 4.0,
-          "score_why": "전공 +3 · 오늘 +1",
-          "state": "풀이 끝",
-          "keywords": [],
-          "ai": {
-            "easy1_title": "노즐 흐름을 제대로 잡으려면 펌프 변동과 배관 속 저장을 따져봐야 했는데요",
-            "easy1_desc": "연구진은 3차원 콘크리트 프린팅(3DCP)에서 펌프 오차와 배관에 임시로 쌓이는 콘크리트 때문에 노즐 흐름을 정확히 아는 게 중요하다고 봤는데요. Luenberger observer라는 방식을 써서 압력에 따른 저장 모델과 펌프 법칙을 합쳐 유출량을 계산해 봤습니다. 지연된 유량 측정값으로 이 이득을 다시 맞추고 압력 변화율 게이트로 저장 이벤트를 걸러내도록 설계했다는 거예요. 쉽게 말하면, 배관 안에서 벌어지는 일들을 압력과 지연 측정으로 바로바로 보정해 보려 한 셈이에요.",
-            "easy2_title": "지연 측정값과 압력 게이트로 오차를 줄이고 막힘까지 잡아냈습니다",
-            "easy2_desc": "그래서 연구진이 44번의 개방형 실험과 4번의 막힘 실험으로 오프라인 평가를 해봤더니, 센서를 썼을 때 개방형 기준 제곱근 오차(RMSE)가 29.5에서 19.9 g/s로 줄어들고 중간값 전달 질량 오차도 6.8%에서 3.1%로 낮아졌다고 하는데요. 저장 보정 기능 덕분에 막힘 상황에서도 오차가 크게 줄어드는 장점이 있는데, 대신 한 가지 재료의 기록된 데이터로만 확인해 보았다는 한계도 같이 따라온다는 겁니다.",
-            "topic": "압력 기반 측정과 게이트 재보정을 활용해 3차원 콘크리트 프린팅의 노즐 유량 정확도를 높인 방법이에요.",
-            "one_line": "압력과 지연 측정으로 3D 콘크리트 프린팅 유량을 추정하고 보정했어요.",
-            "topic_tag": "전력망·계통",
-            "limit": "한 가지 재료의 기록된 데이터로만 검증되었으며, 카메라 통합이나 다른 재료 및 전달 시스템으로의 확장은 아직 검증되지 않았습니다."
-          },
-          "check": {
-            "evidence": [
-              [
-                "easy1",
-                true
-              ],
-              [
-                "easy2",
-                true
-              ],
-              [
-                "topic",
-                true
-              ],
-              [
-                "point1",
-                true
-              ],
-              [
-                "point2",
-                true
-              ],
-              [
-                "point3",
-                true
-              ]
-            ],
-            "evidence_ok": "6/6",
-            "evidence_all": true,
-            "evidence_by_symbols": 0,
-            "bad_numbers": [],
-            "format": [],
-            "flags": [],
-            "tag": "전력망·계통",
-            "limit_ok": true,
-            "show_limit": true
-          },
-          "authors": "Nasser Mohammed, Khalilullah Taj, Yen-Fang Su",
-          "categories": [
-            "eess.SY",
-            "cs.SY"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35222"
-        },
-        {
-          "canon_id": "2611.35180",
-          "title": "Controllable AI: Generative Models as Dynamical Systems That We Can Control",
-          "field": "eess.SY",
-          "sources": [
-            "eess.SY"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35180"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 4.0,
-          "score_why": "전공 +3 · 오늘 +1",
-          "state": "풀이 끝",
-          "keywords": [],
-          "ai": {
-            "easy1_title": "생성형 AI는 놀라운데 왜 이런지 아는 이론이 없다는 거였어요",
-            "easy1_desc": "연구진은 현대 생성형 AI가 뛰어난 능력을 가졌음에도 설계에 대한 이론적 기반이 부족하고 행동을 제어하거나 보장하는 능력이 제한적이라고 지적했는데요. 이런 공백을 메우면 AI 개발이 더 자원 효율적으로 바뀌고 과도한 오버헤드 없이 주요 인프라에서 쓸 수 있게 된다는 말이에요. 쉽게 말하면, 원리를 제대로 모른 채 쓰는 상황을 고쳐 보겠다는 셈이에요.",
-            "easy2_title": "제어 이론을 AI에 적용해 모델을 네 단계 체계로 쪼개 봤어요",
-            "easy2_desc": "그래서 연구진은 다른 공학 분야에서 쓰던 제어 및 동역학 시스템의 설계 원칙과 행동 보장 아이디어를 AI에 적용해 '제어 가능한 AI(Controllable AI)'라는 틀을 제안했는데요. 생성형 모델을 네 개의 중첩된 축을 따라 중첩된 동역학 시스템의 계층으로 다루는 방식이에요. 각 단계마다 고유한 상태와 전이 맵을 가진 동역학 시스템으로 쪼개져서 제어 이론 도구를 쓸 수 있게 된다는 겁니다.",
-            "topic": "생성형 AI 모델을 제어 이론 기반의 동역학 시스템으로 다루는 '제어 가능한 AI' 틀을 제안하는 내용이에요.",
-            "one_line": "생성형 AI를 동역학 시스템 계층으로 다루는 제어 이론 틀을 개발했어요.",
-            "topic_tag": "AI 모델·학습법",
-            "limit": ""
-          },
-          "check": {
-            "evidence": [
-              [
-                "easy1",
-                true
-              ],
-              [
-                "easy2",
-                true
-              ],
-              [
-                "topic",
-                true
-              ],
-              [
-                "point1",
-                true
-              ],
-              [
-                "point2",
-                true
-              ],
-              [
-                "point3",
-                true
-              ]
-            ],
-            "evidence_ok": "6/6",
-            "evidence_all": true,
-            "evidence_by_symbols": 0,
-            "bad_numbers": [],
-            "format": [],
-            "flags": [],
-            "tag": "AI 모델·학습법",
-            "limit_ok": null,
-            "show_limit": false
-          },
-          "authors": "Carmen Amo Alonso (Stanford University), Marco Pavone (Stanford University, NVIDIA)",
-          "categories": [
-            "eess.SY",
-            "cs.SY"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35180"
-        },
-        {
-          "canon_id": "2611.34043",
-          "title": "WISER-RL: A Wake-Sleep Learning Mechanism for Robot Reinforcement Learning from One Demonstration",
+          "canon_id": "2611.41879",
+          "title": "Vision in the Era of Agents: Toward Recursive Self-Improvement",
           "field": "허깅페이스",
           "sources": [
             "허깅페이스"
           ],
           "links": {
-            "hf": "https://huggingface.co/papers/2611.34043",
-            "arxiv": "https://arxiv.org/abs/2611.34043"
+            "hf": "https://huggingface.co/papers/2611.41879",
+            "arxiv": "https://arxiv.org/abs/2611.41879"
           },
-          "published": "2026-11-25",
-          "first_seen": "2026-12-01",
+          "published": "2026-11-30",
+          "first_seen": "2026-12-02",
           "backlog": false,
-          "hf_upvotes": 28,
-          "score": 3.8,
-          "score_why": "추천 28 → +2.8 · 오늘 +1",
+          "hf_upvotes": 25,
+          "score": 3.5,
+          "score_why": "추천 25 → +2.5 · 오늘 +1",
           "state": "풀이 끝",
           "keywords": [],
           "ai": {
-            "easy1_title": "사람 시범 하나만으로는 혼자 배우기 어려웠는데요",
-            "easy1_desc": "사람의 시범을 단 하나만 보고 로봇이 스스로 배우려고 하면 보상 피드백이 너무 적어서 성공하기가 어렵거든요. 연구진은 그래서 사람의 도움을 자율 제어로 바꿔 주는 새로운 강화학습(RL) 틀인 위저-알엘(WISER-RL)을 내놨는데요. 쉽게 말하면, 혼자서는 길을 잘 못 찾는 로봇에게 확실한 길잡이를 붙여 준 셈이라는 말이에요.",
-            "easy2_title": "낮에는 도움을 받고 밤에는 스스로 복기하며 실력을 키우는데요",
-            "easy2_desc": "깨어 있는 시간에는 의견이 갈릴 때 멈춰 서서 GPT 제어기가 대신 이끌어 주도록 했는데요. 잠자는 시간에는 충돌을 고려해 경험을 다시 가중치를 매기고(CAER) 성공과 실패를 오프라인으로 함께 학습한다는 겁니다. 리베로(LIBERO) 작업 6개와 실제 로봇 작업 2개에서 전부 100% 성공을 거뒀다는 장점이 있는데, 대신 여러 단계를 거치는 복잡한 구조라는 점도 같이 따라온다는 거예요.",
-            "topic": "로봇이 단 하나의 시범만으로도 스스로 학습할 수 있게 만드는 수면-각성 기반의 복합 강화학습 틀에 대한 연구예요.",
-            "one_line": "로봇이 단 한 번의 시범으로 자율 학습하는 수면-각성 학습 틀을 제안했어요.",
-            "topic_tag": "제어·로봇",
+            "easy1_title": "시각 에이전트가 어떤 식으로 발전해 왔는지 정리가 필요했어요",
+            "easy1_desc": "연구진은 대형 언어 모델 에이전트가 추론과 계획, 도구 사용을 바탕으로 복잡한 문제를 풀어가는 방식이 최근 이미지나 영상 같은 시각 영역까지 넓어지고 있다고 봤는데요, 이 시각 에이전트들이 그동안 어떻게 발전해 왔는지 체계적으로 살펴본 적이 부족했거든요. 뭔 소리냐면, 텍스트를 넘어 눈으로 보고 판단하는 AI 시스템이 늘어났는데 그 흐름을 한눈에 모아줄 기준이 필요했다는 말이에요. 그래서 이 논문에서는 최근의 발전 과정을 싹 정리해 보겠다는 겁니다.",
+            "easy2_title": "경험을 바탕으로 스스로 실력을 키우는 구조를 깊이별로 분류해 봤어요",
+            "easy2_desc": "연구진은 시각 에이전트를 모델과 에이전트 하네스가 함께 움직이는 시스템으로 정의하고, 경험을 얼마나 깊이 반영해 바꾸느냐에 따라 과제 안에서 맞추기, 자체 진화, 그리고 재귀적 자기 개선으로 나눠봤는데요, 시각 이해부터 생성, 컴퓨터 사용, 로봇 같은 신체화 상호작용까지 대표적인 방법들을 싹 훑어봤다는 거예요. 이렇게 하면 다양한 상황에서 에이전트를 어떻게 평가해야 할지 기준을 잡을 수 있는 장점이 있는데, 대신 시스템이 복잡해질수록 평가해야 할 벤치마크도 같이 까다로워진다는 점도 함께 따라온다는 겁니다.",
+            "topic": "이미지나 영상 같은 시각 정보를 활용해 목표를 이루는 시각 에이전트의 최근 발전 과정과 자기 개선 메커니즘을 체계적으로 정리한 논문이에요.",
+            "one_line": "시각 에이전트의 발전 과정과 자기 개선 메커니즘을 체계적으로 정리했어요.",
+            "topic_tag": "AI 모델·학습법",
             "limit": ""
           },
           "check": {
@@ -12836,7 +13956,7 @@ window.PANEL_DATA = {
               ],
               [
                 "easy2",
-                false
+                true
               ],
               [
                 "topic",
@@ -12855,192 +13975,118 @@ window.PANEL_DATA = {
                 true
               ]
             ],
-            "evidence_ok": "5/6",
-            "evidence_all": false,
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Dong Chen, Shuai Ge, Yu Fu, Xiangyu Ren, Zhihao Zhang, Hao Wang, Changshuo Wang, Jiayi Ji, Henghui Ding, Shuting He",
+          "categories": [],
+          "comments": 1,
+          "pdf": "https://arxiv.org/pdf/2611.41879"
+        },
+        {
+          "canon_id": "2611.40295",
+          "title": "ThinkerBell: Understanding Before Generation for Track-Conditioned Video Motion Editing",
+          "field": "허깅페이스",
+          "sources": [
+            "허깅페이스"
+          ],
+          "links": {
+            "hf": "https://huggingface.co/papers/2611.40295",
+            "arxiv": "https://arxiv.org/abs/2611.40295"
+          },
+          "published": "2026-11-30",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": 25,
+          "score": 3.5,
+          "score_why": "추천 25 → +2.5 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "그동안은 움직임 선을 보기만 하고 뜻은 몰랐거든요",
+            "easy1_desc": "영상의 움직임을 바꾸려고 점으로 된 궤적을 줬는데요, 지금까지의 방법들은 이걸 그냥 단순한 기둥 모양의 제약으로만 다뤘다는 거예요. 뭔 소리냐면, 그 점들이 실제로 뭘 뜻하는지는 생성 AI가 알아서 상상하게 내버려 뒀다는 말이에요. 그러다 보니 복잡한 편집을 할 때는 엉뚱한 결과가 나온다는 단점이 있다는 겁니다.",
+            "easy2_title": "먼저 이해하고 만들게 바꿨더니 정확도가 훨씬 높아졌습니다",
+            "easy2_desc": "그래서 연구진은 '싱커벨(ThinkerBell)'이라는 기술을 만들어 움직임 선을 먼저 이해한 다음에 영상을 만들도록 바꿨는데요, 방법은 비전·언어·궤적을 함께 추론하는 모델을 영상 생성기와 연결한 거예요. 이렇게 했더니 목표 영상의 정확도 면에서 새로운 최고 수준을 달성했다고 주장했어요. 구조와 깊이가 다른 생성기들에서도 이런 성능 향상이 고스란히 이어진다는 장점이 있다는 겁니다.",
+            "topic": "움직임 선의 의미를 먼저 추론한 뒤에 영상을 생성하여 편집 정확도를 높이는 씽커벨(ThinkerBell) 기술에 대한 내용이에요.",
+            "one_line": "궤적 추론 모델을 결합한 영상 모션 편집 기술을 개발했어요.",
+            "topic_tag": "AI 모델·학습법",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
             "evidence_by_symbols": 1,
             "bad_numbers": [],
             "format": [],
             "flags": [],
-            "tag": "제어·로봇",
+            "tag": "AI 모델·학습법",
             "limit_ok": null,
             "show_limit": false
           },
-          "authors": "Kwunhang Wong, Yang Bai, Qingyang Bao, Liudi Yang, Chenzhi Liu, Jiehong Lin, Wei Huang, Lin Li, Ziyuan Liu, Yujie Yang, Gitta Kutyniok, Zhongrui Wang, Xiaojuan Qi",
+          "authors": "Minjung Shin, Sooyeon Go, Dongseok Shim, Takashi Shibuya, Shusuke Takahashi, Wei-Yao Wang, Youngjung Uh, Yuki Mitsufuji",
           "categories": [],
           "comments": 1,
-          "pdf": "https://arxiv.org/pdf/2611.34043"
+          "pdf": "https://arxiv.org/pdf/2611.40295"
         },
         {
-          "canon_id": "2611.36564",
-          "title": "LEAP: Lean as Policy for Verifiable Robot Control",
+          "canon_id": "2611.40952",
+          "title": "Progress-Aware On-Policy Distillation for Multimodal Agents",
           "field": "허깅페이스",
           "sources": [
             "허깅페이스"
           ],
           "links": {
-            "hf": "https://huggingface.co/papers/2611.36564",
-            "arxiv": "https://arxiv.org/abs/2611.36564"
-          },
-          "published": "2026-11-26",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": 24,
-          "score": 3.4,
-          "score_why": "추천 24 → +2.4 · 오늘 +1",
-          "state": "풀이 끝",
-          "keywords": [],
-          "ai": {
-            "easy1_title": "어떤 행동이 맞는지 미리 모르고 일단 실행해 본다는 게 문제였어요",
-            "easy1_desc": "컵을 집어 올릴 때 손잡이를 잡거나 테두리를 잡는 등 여러 가지 방법이 있는데요, 기존의 비전-언어-행동 모델이나 코드를 정책으로 쓰는 방식은 일단 하나의 행동을 만들어 낸 뒤에야 로봇에 직접 돌려보고 나서야 그 행동이 맞는지 알 수 있었다고 해요. 뭔 소리냐면, 실행하기 전에는 이 행동이 물리적으로 안전한지 확실하게 알 방법이 없다는 말이에요. 쉽게 말하면, 일단 부딪혀 가며 확인하는 방식이라 불안전하다는 셈이에요.",
-            "easy2_title": "먼저 가능한 행동 범위를 다 정의하고 그 안에서 고르도록 바꿨어요",
-            "easy2_desc": "그래서 연구진은 순서를 완전히 뒤집어서 먼저 가능한 모든 행동을 정의한 다음에 그 안에서 하나를 고르는 LEAP(Lean-as-Policy)라는 방식을 내놨는데요, 언어 모델 에이전트가 물리 법칙을 담은 공유 라이브러리를 바탕으로 작업이 가능한 행동 범위를 린(Lean 4) 언어로 직접 작성하도록 만든 거예요. 목적에 맞는 행동을 하나 고른 뒤 로봇이 움직이기 전에 정확한 구간 연산과 린 커널로 검증을 거친다는 장점이 있는데, 대신 이 검증은 정의된 범위 안에서만 작동한다는 한계도 같이 따라온다는 겁니다.",
-            "topic": "로봇 제어에서 물리 법칙과 목표 조건을 만족하는 안전한 행동 범위를 미리 정의하고 검증하는 LEAP 프레임워크를 제안하는 내용이에요.",
-            "one_line": "로봇 제어를 위해 가능한 행동 범위를 미리 정의하고 검증하는 LEAP을 제안했어요.",
-            "topic_tag": "제어·로봇",
-            "limit": ""
-          },
-          "check": {
-            "evidence": [
-              [
-                "easy1",
-                true
-              ],
-              [
-                "easy2",
-                true
-              ],
-              [
-                "topic",
-                true
-              ],
-              [
-                "point1",
-                true
-              ],
-              [
-                "point2",
-                true
-              ],
-              [
-                "point3",
-                true
-              ]
-            ],
-            "evidence_ok": "6/6",
-            "evidence_all": true,
-            "evidence_by_symbols": 0,
-            "bad_numbers": [],
-            "format": [],
-            "flags": [],
-            "tag": "제어·로봇",
-            "limit_ok": null,
-            "show_limit": false
-          },
-          "authors": "Weichen Fan, Kairui Hu, Haiwen Diao, Siyuan Hu, Ziyi Wang, Ziqi Huang, Ziwei Liu",
-          "categories": [],
-          "comments": 2,
-          "pdf": "https://arxiv.org/pdf/2611.36564"
-        },
-        {
-          "canon_id": "2611.35260",
-          "title": "Data Center Constructions in the United States: When and How does Local Resistance Succeed?",
-          "field": "허깅페이스",
-          "sources": [
-            "허깅페이스"
-          ],
-          "links": {
-            "hf": "https://huggingface.co/papers/2611.35260",
-            "arxiv": "https://arxiv.org/abs/2611.35260"
-          },
-          "published": "2026-11-25",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": 2,
-          "score": 3.2,
-          "score_why": "추천 2 → +0.2 · 키워드 1개(data center) → +2 · 오늘 +1",
-          "state": "풀이 끝",
-          "keywords": [
-            "data center"
-          ],
-          "ai": {
-            "easy1_title": "주민들은 왜 데이터센터 건설을 막아섰나",
-            "easy1_desc": "미국 전역에서 세계적인 기업들이 추진하는 데이터센터에 맞서 주민들이 반대 운동을 벌이고 있는데요, 지역 정부는 2026년 10월까지 445개 카운티에서 603건의 건설 유예나 제한 조치를 도입했다고 해요. 기업들은 일자리와 세금을 약속하며 사업을 추진하지만, 주민들은 전력 수요, 물 사용, 소음 같은 피해를 고스란히 떠안아야 한다는 거예요. 쉽게 말하면, 이익은 기업이 가져가고 피해는 주민이 보기에 2026년 11월 미국 투표에 부쳐진 데이터센터 제안 42건이 모두 거부당했다는 말이에요.",
-            "easy2_title": "주민 반대가 성공하는 조건은 무엇인가",
-            "easy2_desc": "그래서 연구진은 2,191개의 데이터센터 프로젝트를 모아 지역 정책 기록과 대조하며 어떤 활동이 건설이나 유예, 취소로 이어지는지 분석해 봤는데요, 성공적인 저항은 보통 프로젝트 발표 후 처음 6개월 이전에 제한 조치를 채택할 가능성이 가장 높았다는 겁니다. 한 카운티가 제한을 도입하면 이웃 카운티에서도 더 자주 일어나는 파급 효과가 나타났고, 지역 언론 접근성이 낮으면 저항이 줄어들었다는 점도 확인했는데요. 기업이 다른 곳에 짓겠다고 으름장을 놓는 협상력은 주민들이 일자리 같은 혜택을 받지 못해 줄어든다는 단점도 있는데, 장점은 이를 통해 데이터센터 프로젝트의 성패를 가르는 조건들을 명확히 밝혀냈다는 거에요.",
-            "topic": "미국 내 데이터센터 건설을 둘러싼 지역 주민의 반대 운동과 그 성공 요인을 분석한 연구예요.",
-            "one_line": "미국 내 데이터센터 건설을 막아선 지역 주민의 반대 운동 성공 조건을 분석했어요.",
-            "topic_tag": "기타",
-            "limit": ""
-          },
-          "check": {
-            "evidence": [
-              [
-                "easy1",
-                true
-              ],
-              [
-                "easy2",
-                true
-              ],
-              [
-                "topic",
-                true
-              ],
-              [
-                "point1",
-                true
-              ],
-              [
-                "point2",
-                true
-              ],
-              [
-                "point3",
-                true
-              ]
-            ],
-            "evidence_ok": "6/6",
-            "evidence_all": true,
-            "evidence_by_symbols": 0,
-            "bad_numbers": [],
-            "format": [],
-            "flags": [],
-            "tag": "기타",
-            "limit_ok": null,
-            "show_limit": false
-          },
-          "authors": "Jason Miklian",
-          "categories": [],
-          "comments": 1,
-          "pdf": "https://arxiv.org/pdf/2611.35260"
-        },
-        {
-          "canon_id": "2611.37561",
-          "title": "DMTP: A Better First Token for Block Drafting via MTP",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI",
-            "허깅페이스"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37561",
-            "hf": "https://huggingface.co/papers/2611.37561"
+            "hf": "https://huggingface.co/papers/2611.40952",
+            "arxiv": "https://arxiv.org/abs/2611.40952"
           },
           "published": "2026-11-30",
-          "first_seen": "2026-12-01",
+          "first_seen": "2026-12-02",
           "backlog": false,
-          "hf_upvotes": 21,
-          "score": 3.1,
-          "score_why": "추천 21 → +2.1 · 오늘 +1",
+          "hf_upvotes": 23,
+          "score": 3.3,
+          "score_why": "추천 23 → +2.3 · 오늘 +1",
           "state": "풀이 끝",
           "keywords": [],
           "ai": {
-            "easy1_title": "첫 번째 토큰이 어긋나면 블록 전체를 버리는 게 문제였는데요",
-            "easy1_desc": "가벼운 초안을 한꺼번에 만들어 대형 언어 모델의 속도를 높이는 추론 방식이 있는데요, 왼쪽부터 차례대로 검증하다가 첫 번째 후보가 틀리면 뒤쪽의 통째로 만든 블록을 다 버리게 된다는 거예요. 반대로 모델과 함께 훈련된 기존 다중 토큰 예측 모듈은 첫 토큰 정확도가 좋지만 여러 단계로 늘리면 순서대로 기다려야 하는 지연이 생긴다는 말이에요. 쉽게 말하면, 속도를 내려니 첫 토큰이 틀렸을 때의 손실이 크고, 정확도를 챙기려니 시간이 걸린다는 딜레마인 셈이에요.",
-            "easy2_title": "기존 방식을 합쳐서 첫 토큰 정확도와 속도를 다 잡았어요",
-            "easy2_desc": "그래서 연구진은 네이티브 다중 토큰 예측 모듈이 첫 블록을 시작하고 디플래시(DFlash)가 남은 부분을 병렬로 만드는 협력형 추론 틀인 디엠티피(DMTP)를 소개했는데요, 첫 토큰의 숨겨진 상태를 디플래시에 넣어 예측 정보를 더 활용하도록 만들었다는 거예요. 이렇게 구체적인 첫 토큰을 기준으로 병렬 초안을 짜면 정확도도 챙기고 다음 토큰들도 더 쉽게 맞히게 된다는 장점이 있는데요, 대신 모듈을 함께 다듬거나 확인하는 과정이 복잡해진다는 점도 같이 따라온다는 겁니다.",
-            "topic": "대형 언어 모델의 추론 속도를 높이기 위해 네이티브 다중 토큰 예측 모듈과 병렬 초안 생성 방식을 합친 협력형 틀인 디엠티피(DMTP)를 제안한 내용이에요.",
-            "one_line": "다중 토큰 예측과 병렬 초안을 결합한 협력형 추론 틀을 제안했어요.",
+            "easy1_title": "학생이 엉뚱한 곳에서 헤매도 똑같은 방식으로 가르쳤다는 게 문제였어요",
+            "easy1_desc": "원래 방식인 표준 온정책 증류(Standard OPD)는 학생이 어디를 가든 똑같은 목표를 두고 가르쳤는데요, 이게 긴 멀티모달 과제에서는 문제가 된다는 거예요. 연구진이 살펴보니 에이전트가 정답을 바꾸지도 못하면서 도구를 부르거나 계속 찾기만 하는 저진행 지속(low-progress continuation) 현상이 일어난다고 봤습니다. 쉽게 말하면, 학생이 진도도 못 나가는데 선생님이 방향을 제대로 못 잡아준 셈이라는 말이에요.",
+            "easy2_title": "학생이 얼마나 나아졌는지 따져서 가르치는 방식을 새로 만들었어요",
+            "easy2_desc": "그래서 연구진은 학생이 실제로 진도를 나갔는지를 따져서 선생님의 지도를 조절하는 델타 온정책 증류(Δ-OPD)라는 방법을 내놨는데요, 진도가 나갈 때는 역방향 쿨백-라이블러(reverse KL)를 쓰고 진도가 안 나갈 때는 정방향 쿨백-라이블러(forward KL)를 쓴다는 거예요. 이렇게 하면 추가적인 시뮬레이션 없이도 학생이 만든 궤적만으로 작동해서 추론할 때 걸리는 시간이 늘어나지 않는 장점이 있는데, 대신 진도를 어떻게 측정하느냐에 따라 결과가 달라진다는 점도 같이 따라온다는 겁니다.",
+            "topic": "멀티모달 에이전트의 학습 효율을 높이기 위해 학생의 실제 진행 상황에 따라 교사의 지도를 다르게 적용하는 델타 온정책 증류(Δ-OPD) 방법을 제안하는 내용이에요.",
+            "one_line": "학생의 진행 상황에 맞춘 델타 온정책 증류법을 개발해 멀티모달 에이전트 성능을 높였어요",
             "topic_tag": "AI 모델·학습법",
             "limit": ""
           },
@@ -13081,25 +14127,98 @@ window.PANEL_DATA = {
             "limit_ok": null,
             "show_limit": false
           },
-          "authors": "Yuhao Shen, Jianuo Huang, Yi Zhang, Yang Xu, Hao Yu, Xin Wang, Yucheng Li, Huiqiang Jiang, Xi Lin, Di Liu, Jun Zhang, Tianyu Liu, Bo Zheng, Dayiheng Liu, Jianwei Zhang, Cong Wang",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": 2,
-          "pdf": "https://arxiv.org/pdf/2611.37561"
+          "authors": "Meng Yang, Rongxue Li, Shurui Li, Hao Zhou, Yongliang Tao, Lulu Hu, Bin Yang, Zhao Xu, Weihua Luo, Bowen Xu",
+          "categories": [],
+          "comments": 1,
+          "pdf": "https://arxiv.org/pdf/2611.40952"
         },
         {
-          "canon_id": "2611.35663",
-          "title": "Model-resilient multivariable tokamak feedback control using reinforcement learning",
+          "canon_id": "2611.41213",
+          "title": "An Adaptive Physics-Guided Framework for Lithium-Ion Battery Temperature Forecasting",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.41213"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 3.0,
+          "score_why": "키워드 1개(battery) → +2 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [
+            "battery"
+          ],
+          "ai": {
+            "easy1_title": "기존 방식은 배터리의 옛날 정보와 변수 사이 관계를 잘 못 잡았거든요",
+            "easy1_desc": "리튬 이온 배터리의 온도를 정확히 예측하는 건 안전한 관리를 위해 꼭 필요한데요, 지금까지 나온 방법들은 배터리가 겪어온 과거의 운전 정보나 변수들 사이의 관계, 그리고 배터리 셀마다 다른 특징들을 충분히 잡아내지 못한다는 문제가 있었어요. 뭔 소리냐면, 데이터가 복잡하게 얽혀 있을 때 기존 모델만으로는 한계가 있었다는 말이에요. 쉽게 말하면, 배터리 속 상황을 꼼꼼하게 들여다보는 데 빈틈이 좀 있었다는 셈이에요.",
+            "easy2_title": "물리 모델과 인공지능을 합쳐서 온도 예측 능력을 높여 봤습니다",
+            "easy2_desc": "그래서 연구진은 물리 법칙 기반의 모델과 인공지능을 함께 묶어 배터리 표면 온도를 예측하는 새로운 틀을 제안했는데요, 2차 등가회로 모델(ECM)과 확장 칼만 필터(EKF)로 배터리 상태를 먼저 추정하고, 아이트랜스포머(iTransformer)와 게이트 순환 유닛(GRU)으로 변수 간의 관계와 시간 흐름에 따른 변화를 함께 잡도록 만들었어요. 로라(LoRA) 기술을 써서 적은 파라미터로도 빠르게 온라인 적응을 할 수 있다는 장점이 있는 반면, 다양한 데이터셋과 환경에서 꼼꼼히 검증해야 한다는 조건도 같이 따라온다는 겁니다. 쉽게 말하면, 물리적인 지식과 최신 인공지능 기술을 섞어서 예측 정확도를 크게 끌어올렸다는 거예요.",
+            "topic": "물리 법칙과 인공지능, 그리고 효율적인 적응 기술을 결합하여 리튬 이온 배터리의 표면 온도를 정확하게 예측하는 틀을 제안한 연구예요.",
+            "one_line": "물리 모델과 AI를 결합한 배터리 온도 예측 틀을 제안했어요.",
+            "topic_tag": "배터리·저장",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "배터리·저장",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Khoa Tran, Phone Wai Yan Moe, Tri Le",
+          "categories": [
+            "cs.AI",
+            "cs.LG"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.41213"
+        },
+        {
+          "canon_id": "2611.39335",
+          "title": "Dynamics-Informed Adaptive Offline RL for Real-Time Tokamak Plasma Control",
           "field": "다학제검색",
           "sources": [
             "다학제검색"
           ],
           "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35663"
+            "arxiv": "https://arxiv.org/abs/2611.39335"
           },
-          "published": "2026-11-26",
-          "first_seen": "2026-12-01",
+          "published": "2026-11-29",
+          "first_seen": "2026-12-02",
           "backlog": false,
           "hf_upvotes": null,
           "score": 3.0,
@@ -13109,14 +14228,14 @@ window.PANEL_DATA = {
             "nuclear"
           ],
           "ai": {
-            "easy1_title": "핵융합로에서 여러 장치를 함께 다루는 게 어렵다는 게 문제였어요",
-            "easy1_desc": "핵융합로에서 높은 성능의 플라즈마를 유지하려면 여러 가지 상태를 동시에 원하는 값으로 맞춰야 하는데요. 그런데 장치 하나만 움직여도 다른 상태까지 함께 바뀌는 복잡한 연결고리가 있어서 한꺼번에 조절하는 제어가 꼭 필요하거든요. 뭔 소리냐면, 여러 변수가 서로 얽혀 있어서 따로따로 손을 대면 균형이 쉽게 깨진다는 말이에요. 결국 이 문제를 풀기 위해 연구진은 강화학습을 도입해 함께 맞추는 방법을 찾아봤던 겁니다.",
-            "easy2_title": "시뮬레이션으로 강화학습을 시켜 봤더니 튼튼하게 제어할 수 있었어요",
-            "easy2_desc": "그래서 연구진은 통합 시뮬레이션 환경 안에서 플라즈마의 저장 에너지와 안전계수를 함께 조절하는 단일 강화학습 정책을 만들어 봤는데요. 가짜로 측정을 잘못하게 비틀거나 밑바탕이 되는 물리 모델이 바뀌어도, 학습된 정책이 여전히 알맞게 반응하며 안정적인 제어를 유지했다는 거예요. 쉽게 말하면, 정해진 길을 그냥 외워서 움직인 게 아니라 상황을 직접 보고 유연하게 대처하는 능력을 갖추게 된 셈이라는 말이에요. 대신 시뮬레이션에서 완전히 배운 거라 나중에 실제 장치로 옮길 때 노이즈나 불확실성을 잘 넘겨야 한다는 조건이 같이 따라온다는 겁니다.",
-            "topic": "핵융합로에서 여러 플라즈마 변수를 함께 제어하기 위해 강화학습 기반의 정책을 개발하고, 시뮬레이션 환경에서 그 유연성과 안정성을 확인한 연구예요.",
-            "one_line": "강화학습을 이용해 토카막 플라즈마 제어 정책을 개발하고 검증했어요.",
+            "easy1_title": "핵심 정보를 다 못 보거나 데이터가 달라서 생기는 문제",
+            "easy1_desc": "핵융합 장치인 토카막에서 전자 온도 같은 플라즈마 상태를 정밀하게 따라가는 일이 여태껏 꽤 까다로웠는데요. 강화학습을 써보려고 해도 플라즈마가 어떻게 움직이는지 다 볼 수 없다는 점과 오프라인에서 학습할 때 쓰는 데이터랑 실제로 실시간 구동할 때 쓰는 데이터가 서로 맞지 않는다는 두 가지 벽에 부딪혔거든요. 뭔 소리냐면, 보이지 않는 숨은 상태를 놓치기 쉽고 환경이 달라서 훈련한 대로 작동하기 어렵다는 말이에요.",
+            "easy2_title": "숨은 정보를 찾아내고 실시간 데이터 차이를 좁히는 방식을 썼더니",
+            "easy2_desc": "그래서 연구진은 플라즈마 동역학 모델에서 뽑아낸 숨은 맥락 정보를 활용해 제어 정책이 상황 변화에 알아서 적응하도록 오프라인 강화학습 틀을 새로 제안했는데요. 오프라인 데이터와 실시간 관측 사이의 간격을 줄이려고 오프라인 측정값을 실시간 관측값으로 바꿔주는 변환기도 함께 학습시켰다는 거예요. 오프라인 평가에서는 추적 성능과 견고성이 크게 좋아졌고, 미국 DIII-D 토카막 장치에 실제로 적용해 까다로운 조건에서도 잘 돌아간다는 걸 보여줬다는 겁니다.",
+            "topic": "토카막 핵융합 제어를 위해 숨은 동역학 정보와 실시간 진단 불일치를 해결하는 오프라인 강화학습 프레임워크 제안",
+            "one_line": "토카막 플라즈마 제어를 위한 오프라인 강화학습 제안",
             "topic_tag": "발전·재생에너지",
-            "limit": "시뮬레이션에서 완전히 학습된 제어기를 실제 노이즈와 불확실성이 있는 실제 토카막 장치로 이전하는 과정에는 추가 검증이 필요할 수 있어요."
+            "limit": ""
           },
           "check": {
             "evidence": [
@@ -13152,42 +14271,266 @@ window.PANEL_DATA = {
             "format": [],
             "flags": [],
             "tag": "발전·재생에너지",
-            "limit_ok": true,
-            "show_limit": true
+            "limit_ok": null,
+            "show_limit": false
           },
-          "authors": "JangWoo Choi, Hyungkeun Nam, Jaemin Seo",
+          "authors": "Rohit Sonker, Xiaoyan Hu, Hiro Josep Farre Kaga, Andrew Rothstein, Jiayu Chen, Egemen Kolemen, Jeff Schneider",
           "categories": [
+            "cs.RO",
+            "eess.SY",
             "physics.plasm-ph"
           ],
           "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35663"
+          "pdf": "https://arxiv.org/pdf/2611.39335"
         },
         {
-          "canon_id": "2611.37854",
-          "title": "ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision",
-          "field": "허깅페이스",
+          "canon_id": "2611.39146",
+          "title": "A multi-domain physical AI agent for operating energy systems",
+          "field": "cs.AI",
           "sources": [
-            "허깅페이스"
+            "cs.AI"
           ],
           "links": {
-            "hf": "https://huggingface.co/papers/2611.37854",
-            "arxiv": "https://arxiv.org/abs/2611.37854"
+            "arxiv": "https://arxiv.org/abs/2611.39146"
           },
-          "published": "2026-11-27",
-          "first_seen": "2026-12-01",
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
           "backlog": false,
-          "hf_upvotes": 16,
-          "score": 2.6,
-          "score_why": "추천 16 → +1.6 · 오늘 +1",
+          "hf_upvotes": null,
+          "score": 3.0,
+          "score_why": "키워드 1개(reactor) → +2 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [
+            "reactor"
+          ],
+          "ai": {
+            "easy1_title": "에에너지 시스템마다 따로 배우던 제어 방식을 하나로 모아봤습니다",
+            "easy1_desc": "연구진은 사람이 읽을 수 있는 상태와 목표를 바탕으로 수치 명령과 물리적 설명을 만들어내는 언어 모델 기반의 다중 도메인 물리 AI 에이전트를 조사했는데요, 시뮬레이션과 측정된 운영 기록을 통해 학습하는 방식이에요. 도메인별 모듈이 없는 하나의 모델이 과도기 원자로 동역학, 랭킨 사이클 터빈 운전, 그리고 물리적 수력 전기 발전기에 걸쳐 작동한다는 겁니다. 뭔 소리냐면, 각각 따로 훈련된 모델들과 맞먹는 성능을 보여준다는 말이에요.",
+            "easy2_title": "하나의 모델로 여러 시스템을 제어해 봤더니 따로 만든 모델만큼 잘 작동했습니다",
+            "easy2_desc": "원자로와 터빈 시뮬레이션에서 평균 절대 오차가 각각 0.75 MW와 0.49 MW를 기록했고, 설정값 변경 후 첫 번째 하드웨어 요청에서는 0.62 mW를 기록했다고 하는데요, 같은 모델이 물리적 발전기를 53.6분 동안 455번 연속으로 제어하면서 파라미터 업데이트 없이도 0.41 mW의 추적 평균 절대 오차를 보여줬다는 겁니다. 운영자가 직접 검토할 수 있는 학습된 물리적 근거와 함께 명령이 제공된다는 장점이 있는데, 대신 모델 백본에 따라 지속적인 하드웨어 운전 결과가 달라질 수 있다는 점도 같이 확인된 셈이에요.",
+            "topic": "서로 다른 물리 법칙을 따르는 에너지 시스템 운영 능력을 하나의 언어 모델 안에서 학습하고 설명할 수 있는지 조사한 연구예요.",
+            "one_line": "에너지 시스템 제어를 위한 다중 도메인 물리 AI 에이전트를 개발하고 성능을 검증했어요.",
+            "topic_tag": "AI 에이전트·도구",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 에이전트·도구",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Yoon Pyo Lee, Samrendra Roy, Kazuma Kobayashi, Souvik Chakraborty, Syed Bahauddin Alam",
+          "categories": [
+            "cs.AI",
+            "cs.LG"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39146"
+        },
+        {
+          "canon_id": "2611.38894",
+          "title": "SchNet-Active Learning for Accelerated Screening of Sodium-Ion Battery Cathode Materials",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38894"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 3.0,
+          "score_why": "키워드 1개(battery) → +2 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [
+            "battery"
+          ],
+          "ai": {
+            "easy1_title": "안정성 경계 부근에서 버티는 고속 탐색 모델이 필요했는데요",
+            "easy1_desc": "나트륨 이온 배터리 음극재를 빠르게 찾으려면 안정성 경계 근처에서 정확도가 높으면서도, 값비싼 양자역학 라벨을 아끼고, 비슷한 구조를 반복해서 뽑아내는 데 버티는 모델이 있어야 하거든요. 연구진은 그래서 딥 앙상블 불확실성, 잠재 공간 다양성, 전기화학적 효용을 한꺼번에 묶은 다목적 슈넷 능동 학습 프레임워크를 개발해 봤다는 겁니다. 뭔 소리냐면, 후보 구조 48,600개의 형성 에너지, 헐 위의 에너지, 평균 추출 전압, 이론 용량을 모델이 같이 추정하게 만들었다는 말이에요.",
+            "easy2_title": "능동 학습을 써 봤더니 라벨을 거의 절반이나 아끼게 됐습니다",
+            "easy2_desc": "그렇게 모델을 돌려서 추려 봤더니, 엄격한 조건에서 최종 후보 127개를 찾았고 그중 36개가 고충실도 검증 뒤에도 안정적이며 11개는 모든 강건성 시험을 통과했다고 해요. 능동 선택 방식을 썼더니 고정된 순위 충실도에서 필요한 라벨 개수가 47% 줄어들고 화학 계열 커버리지는 71%에서 93%로 넓어졌다는 장점이 있는데요, 대신 복잡한 다목적 점수를 다뤄야 한다는 점도 함께 따라온다는 겁니다. 쉽게 말하면, 적은 정보로 더 넓은 범위를 효율적으로 뒤져 낸 셈이라는 말이에요.",
+            "topic": "나트륨 이온 배터리 음극재 후보를 더 빠르고 정확하게 찾아내기 위해 불확실성과 다양성을 함께 고려하는 능동 학습 프레임워크를 개발했다는 내용이에요.",
+            "one_line": "나트륨 이온 배터리 음극재를 찾기 위해 다목적 능동 학습 프레임워크를 개발했습니다.",
+            "topic_tag": "배터리·저장",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "배터리·저장",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Jinlu Zhang",
+          "categories": [
+            "cs.AI",
+            "cs.LG"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38894"
+        },
+        {
+          "canon_id": "2611.37078",
+          "title": "Safety-Aware Bayesian Inference of Personalized Lane Keeping Controllers with Hardware-in-the-Loop Validation",
+          "field": "eess.SY",
+          "sources": [
+            "eess.SY"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.37078"
+          },
+          "published": "2026-11-30",
+          "first_seen": "2026-12-01",
+          "backlog": true,
+          "hf_upvotes": null,
+          "score": 3.0,
+          "score_why": "전공 +3",
           "state": "풀이 끝",
           "keywords": [],
           "ai": {
-            "easy1_title": "사람처럼 움직이게 만드는 게 왜 그렇게 힘들었나",
-            "easy1_desc": "로봇을 조종하는 기술은 많이 좋아졌지만, 사람 모양의 로봇인 휴노이드에 그대로 쓰기에는 어려운 점이 많은데요. 전신 움직임을 보여주는 자료가 아주 부족하고, 조금이라도 서툰 움직임이 나오면 균형을 잃어버리기 쉽기 때문이라는 거예요. 그래서 연구진은 언어와 시각을 먼저 넣기 전에, 몸 자체의 안정적인 운동 능력을 밑바닥부터 탄탄하게 만들어야 한다고 주장했어요.",
-            "easy2_title": "몸부터 단단하게 만든 뒤에 언어와 시각을 붙였더니",
-            "easy2_desc": "그래서 연구진은 행동, 언어, 시각 순서로 차근차근 배우는 ALV라는 새로운 방식을 내놓았는데요. 먼저 믿을 수 있는 움직임으로 기본 행동 공간을 만들고, 명령에 따라 전신 움직임을 계속 바꾸는 정책을 훈련시킨 뒤, 시각 조건까지 더해 완성도를 높였다는 거예요. 실험을 해봤더니 트래커와 외부 충격에도 안정적으로 움직이고, 명령을 바꾸는 속도가 빨라지는 장점이 있는데, 대신 단계별로 꼼꼼하게 훈련을 거쳐야 한다는 점도 같이 따라온다는 겁니다.",
-            "topic": "휴노이드 로봇이 언어와 시각을 배우기 전에 안정적인 전신 움직임부터 먼저 익히도록 하는 ALV 방식을 제안하고 그 성능을 확인한 연구예요.",
-            "one_line": "몸 움직임부터 차례대로 배우는 휴노이드 제어 방식을 제안했어요.",
+            "easy1_title": "남들과 다른 운전 습관을 무시하고 똑같이 적용해 왔습니다",
+            "easy1_desc": "기존의 차선 유지 보조 시스템은 운전자마다 다른 운전 스타일을 전혀 반영하지 않는다는 문제가 있었는데요. 연구진은 각 운전자의 실제 운전 기록을 바탕으로 매개변수를 추정하는 맞춤형 제어기를 제안했어요. 이 과정에서 도로 곡률에 따라 선호하는 가로 편차가 달라진다는 점과 직접 관찰할 수 없는 속도별 주시 거리를 잠재 가우스 과정으로 모델링했다고 해요. 쉽게 말하면, 사람마다 다른 운전 버릇을 수학적으로 찾아내어 반영하려 했다는 셈이에요.",
+            "easy2_title": "안전 규칙을 더해 개인 맞춤형 제어기를 만들고 실제 장치로 검증했습니다",
+            "easy2_desc": "그래서 연구진은 안전에 대한 부드러운 벌점을 더해 마르코프 체인 몬테카를로 방식으로 제어기 매개변수를 샘플링했는데요. 그 결과 안전 벌점이 궤적 적합도의 큰 변화 없이도 제어기의 최소 차선 여유를 높여주는 효과를 보였다고 해요. 물리적 스티어링 휠을 이용한 하드웨어 인 더 루프 시뮬레이션에서 실제로 잘 작동하는지 확인해 보니 기준 제어기보다 보유한 궤적을 더 정확히 재현했다고 하네요. 복잡한 연산 과정을 거쳐 실제 하드웨어에서도 안전하게 작동한다는 장점이 있는데, 대신 모델링과 추정에 많은 연산이 필요하다는 점도 함께 따라온다는 겁니다.",
+            "topic": "운전자의 개별적인 운전 특성을 반영하고 안전성을 높인 맞춤형 차선 유지 제어기를 베이지안 추정으로 개발하고 검증한 연구예요.",
+            "one_line": "운전자 맞춤형 차선 유지 제어기를 베이지안 추정으로 개발하고 검증했어요",
+            "topic_tag": "전력망·계통",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "전력망·계통",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Beomchang Kim, Suyong Park, Kyoungseok Han",
+          "categories": [
+            "eess.SY",
+            "cs.SY"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.37078"
+        },
+        {
+          "canon_id": "2611.36735",
+          "title": "Gaussian-Mixture Steering of Linear Time-Varying Systems Under Mixture Noise Preview",
+          "field": "eess.SY",
+          "sources": [
+            "eess.SY"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.36735"
+          },
+          "published": "2026-11-30",
+          "first_seen": "2026-12-01",
+          "backlog": true,
+          "hf_upvotes": null,
+          "score": 3.0,
+          "score_why": "전공 +3",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "노이즈가 섞인 시스템을 제어하려는데 예측하기가 어려웠어요",
+            "easy1_desc": "연구진은 가우스 혼합(Gaussian mixture) 분포를 따르는 잡음이 매 순간 들어오는 선형 시변 시스템을 다뤄봤는데요, 잡음이 어떻게 섞여 들어올지 미리 아는 상황을 가정해 봤다는 겁니다. 무슨 소리냐면, 입력값을 넣기 전에 앞으로 들어올 잡음의 성분을 미리 알고 대처하겠다는 말이에요. 다만 제어기를 쓰려면 실제로 들어온 잡음에서 성분을 정확하게 추정해야 한다는 조건이 붙는다는 겁니다.",
+            "easy2_title": "미리 보는 잡음 정보를 이용해 제어기를 만들고 성능을 확인했어요",
+            "easy2_desc": "그래서 연구진은 잡음의 혼합 성분에 따라 게인과 피드포워드가 달라지는 아인(affine) 정책을 세우고, 볼록 최적화 문제와 선형 계획법으로 제어기를 설계했는데요, 성분이 맞지 않을 때의 차이를 보여주는 성능 지표와 도달할 수 있는 최종 공분산 조건도 함께 제시했다는 거예요. 2차원 이중 적분기 시뮬레이션으로 이 방식을 직접 보여주기도 했는데요, 장점은 체계적인 설계가 가능하다는 점이지만, 대신 잡음 성분을 정확히 추정해야 한다는 전제가 깨지면 성능이 떨어진다는 한계도 같이 따라온다는 겁니다.",
+            "topic": "미리 아는 잡음 정보를 활용해 가우스 혼합 분포를 따르는 시스템을 제어하는 방식에 대한 연구예요.",
+            "one_line": "잡음 정보를 미리 아는 시스템의 가우스 혼합 제어 방식을 설계하고 분석했어요",
             "topic_tag": "제어·로봇",
             "limit": ""
           },
@@ -13228,38 +14571,40 @@ window.PANEL_DATA = {
             "limit_ok": null,
             "show_limit": false
           },
-          "authors": "Cao Zhuo, Zhang Yingsheng, Qi Zekun, Chen Xuchuan, Li Zekai, Liu Dairu, Yu Ruixi, Niu Luyang, Wang He, Yi Li",
-          "categories": [],
-          "comments": 1,
-          "pdf": "https://arxiv.org/pdf/2611.37854"
+          "authors": "Vignesh Sivaramakrishnan, Joshua Y. Pilipovsky, Sean A. Phillips",
+          "categories": [
+            "eess.SY",
+            "cs.SY"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.36735"
         },
         {
-          "canon_id": "2611.37359",
-          "title": "MemoRenderer: Code-Driven Generative World Rendering with Geometry-Aligned Memory",
-          "field": "허깅페이스",
+          "canon_id": "2611.36200",
+          "title": "Fuel-Efficient Control Barrier Function-Embedded Model Predictive Control for Autonomous Spacecraft Rendezvous and Docking",
+          "field": "eess.SY",
           "sources": [
-            "허깅페이스"
+            "eess.SY"
           ],
           "links": {
-            "hf": "https://huggingface.co/papers/2611.37359",
-            "arxiv": "https://arxiv.org/abs/2611.37359"
+            "arxiv": "https://arxiv.org/abs/2611.36200"
           },
-          "published": "2026-11-27",
+          "published": "2026-11-30",
           "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": 16,
-          "score": 2.6,
-          "score_why": "추천 16 → +1.6 · 오늘 +1",
+          "backlog": true,
+          "hf_upvotes": null,
+          "score": 3.0,
+          "score_why": "전공 +3",
           "state": "풀이 끝",
           "keywords": [],
           "ai": {
-            "easy1_title": "그동안은 영상 속 모습이 오래 유지되지 못했는데요",
-            "easy1_desc": "코드로 세상을 움직이는 모델들은 엔진을 써서 화면을 만들지만, 시간이 지나면 방금 전 화면 기억이 끊어져서 모습이 일관되지 못하는 문제가 있었거든요. 뭔 소리냐면, 화면 속 건물이구나 하는 정보는 남아 있어도 각도나 움직임이 바뀌면 원래 색이나 모양이 자꾸 달라진다는 말이에요. 그러니까 세계의 상태는 알겠는데 그동안의 생김새를 쭉 이어 붙이는 데는 한계가 있었다는 겁니다.",
-            "easy2_title": "기억 장치를 기하학에 맞춰 연결했더니 모습이 안정됐어요",
-            "easy2_desc": "그래서 연구진은 기하학적인 위치 정보에 맞춰 과거의 모습을 불러오는 MemoRenderer라는 생성형 렌더러를 만들어 봤는데요, 엔진이 주는 노멀 맵이나 인스턴스 맵으로 구조를 잡고 월드 좌표계랑 카니컬 좌표계를 써서 각도나 움직임이 바뀌어도 표면을 정확히 이어 주도록 했거든요. 그 결과 기존의 학습형 기억 방식보다 모습이 훨씬 일정하게 유지되는 장점이 있는데, 대신 늘어나는 과거 기록을 다 찾지 않고 따로 모아둔 은행에서만 골라 쓰도록 해서 검색 부담을 줄였다는 점도 같이 챙겼다는 겁니다. 쉽게 말하면, 과거 기억을 효율적으로 뒤져서 화면이 튀지 않게 잡았다는 말이에요.",
-            "topic": "지오메트리 정렬 기반의 시각적 기억 장치를 활용해 코드 구동형 세계 렌더러의 시각적 일관성을 높이는 기술에 대한 연구예요.",
-            "one_line": "기하학적 기억 장치를 도입해 생성형 렌더러의 시각적 일관성을 높였다",
-            "topic_tag": "AI 모델·학습법",
+            "easy1_title": "회전하는 목표물을 쫓아가야 하는데 걸림돌이 많았는데요",
+            "easy1_desc": "우주선이 회전하는 목표물과 도킹하려면 시간에 따라 바뀌는 안전 기준과 추력기 한계를 지키면서 움직여야 하는데요. 게다가 목표물의 자세나 각속도가 확실하지 않아서 시야각 회랑을 유지하기가 더 까다로워졌다는 거예요. 뭔 소리냐면, 목표물이 어떻게 돌지 정확히 모르는 상태에서 부딪히지 않게 조절해야 하는 문제였다는 말이에요.",
+            "easy2_title": "제어 장벽 함수를 합친 예측 제어법으로 안전을 지켜냈습니다",
+            "easy2_desc": "그래서 연구진은 평면 도킹 상황에서 튼튼하게 쓸 수 있도록 제어 장벽 함수를 녹여낸 모델 예측 제어 틀을 제안했는데요. 불확실한 범위만큼 시야각 회랑을 좁혀서 목표물 자세가 흔들려도 안전하게 쫓아간다는 겁니다. 비선형 상대 운동을 넣어서 시뮬레이션을 해봤더니, 추력 한계를 지키면서도 원하는 도킹 조건까지 잘 이끌어 준다는 장점이 보였다고 해요.",
+            "topic": "회전하는 목표물과 불확실성을 다루는 연료 효율적인 우주선 도킹 제어 기법에 대한 연구예요.",
+            "one_line": "연료 효율적인 우주선 도킹을 위한 강인 제어 장벽 함수 기반 예측 제어 틀을 제안했어요.",
+            "topic_tag": "제어·로봇",
             "limit": ""
           },
           "check": {
@@ -13295,28 +14640,104 @@ window.PANEL_DATA = {
             "bad_numbers": [],
             "format": [],
             "flags": [],
-            "tag": "AI 모델·학습법",
+            "tag": "제어·로봇",
             "limit_ok": null,
             "show_limit": false
           },
-          "authors": "Ming Lin, Li Yin, Zehuan Huang, Yuzhen Wang, Yang-Tian Sun, Haoran Feng, Jianyi Zhang, Zhenghao Song, Hongxing Fan, Yan-Pei Cao, Lu Sheng",
-          "categories": [],
-          "comments": 1,
-          "pdf": "https://arxiv.org/pdf/2611.37359"
+          "authors": "Sabire Betul Cinar, Ege C. Altunkaya, Abdulbaki Sanlan, Emre Koyuncu, Ibrahim Ozkol",
+          "categories": [
+            "eess.SY",
+            "cs.SY"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.36200"
         },
         {
-          "canon_id": "2611.37846",
-          "title": "Intrinsic Layers: Unifying Amodal Layering and Intrinsic Decomposition for Object Editing and Cross-Scene Reinsertion",
+          "canon_id": "2611.35999",
+          "title": "Reinforcement Learning for Spacecraft and Space-Mission Autonomy: Architectures, Applications, Deployment Challenges, and Future Perspectives",
+          "field": "eess.SY",
+          "sources": [
+            "eess.SY"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.35999"
+          },
+          "published": "2026-11-30",
+          "first_seen": "2026-12-01",
+          "backlog": true,
+          "hf_upvotes": null,
+          "score": 3.0,
+          "score_why": "전공 +3",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "우주선 자율 운행에 강화학습을 왜 쓰려는지 살펴봤습니다",
+            "easy1_desc": "연구진은 203개의 논문을 모아서 우주선이 스스로 판단하고 빠르게 계산하는 데 강화학습이 어떻게 쓰이는지 살펴봤는데요. 자세히 들여다봤더니 자세 제어부터 궤도 유도, 행성 착륙, 임무 계획, 여러 우주선의 협력까지 여섯 가지 분야에서 다양하게 쓰이고 있다는 말이에요. 뭔 소리냐면, 기존의 길잡이 시스템과 섞어서 쓰면 더 유연하게 대처할 수 있기 때문에 점점 관심이 쏠린다는 겁니다.",
+            "easy2_title": "기존 방식과 섞어서 쓰는 하이브리드 구조를 분석해 봤습니다",
+            "easy2_desc": "그래서 연구진은 단순히 알고리즘을 늘어놓는 것에서 벗어나, 강화학습이 어떻게 결정을 내리고 기존 방식과 어떻게 합쳐지는지 꼼꼼히 비교해 봤는데요. 배운 정책만 좋다고 되는 게 아니라 전체 시스템이 어떻게 짜여 있느냐에 따라 결과가 달라진다는 장점이자 한계가 함께 나타난다는 거예요. 쉽게 말하면, 안전성이나 성능이 어떤 기준과 환경에서 평가되었느냐에 따라 득이 될 수도 있고 조건이 까다로울 수도 있다는 셈이에요.",
+            "topic": "우주선 자율 운행을 위한 강화학습 연구들을 모아서 구조와 활용법, 그리고 실제로 쓸 때 부딪히는 과제들을 종합적으로 검토해 본 논문이에요.",
+            "one_line": "우주선 자율 운행에 쓰인 강화학습 논문 203개를 분석하고 구조와 한계를 정리했어요.",
+            "topic_tag": "제어·로봇",
+            "limit": "성능 향상 주장은 선택된 기준과 조건에 좌우되며 검증은 주로 시뮬레이션에 바탕을 두고 있습니다."
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "제어·로봇",
+            "limit_ok": true,
+            "show_limit": true
+          },
+          "authors": "Wenlong Lu, Ziyao Geng, Fanqing Tu, Qiang Shen, Shufan Wu, Yongchun Xie, Hyondong Oh",
+          "categories": [
+            "eess.SY",
+            "cs.SY"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.35999"
+        },
+        {
+          "canon_id": "2611.41846",
+          "title": "Harness^2: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation",
           "field": "허깅페이스",
           "sources": [
             "허깅페이스"
           ],
           "links": {
-            "hf": "https://huggingface.co/papers/2611.37846",
-            "arxiv": "https://arxiv.org/abs/2611.37846"
+            "hf": "https://huggingface.co/papers/2611.41846",
+            "arxiv": "https://arxiv.org/abs/2611.41846"
           },
-          "published": "2026-11-27",
-          "first_seen": "2026-12-01",
+          "published": "2026-11-30",
+          "first_seen": "2026-12-02",
           "backlog": false,
           "hf_upvotes": 13,
           "score": 2.3,
@@ -13324,12 +14745,12 @@ window.PANEL_DATA = {
           "state": "풀이 끝",
           "keywords": [],
           "ai": {
-            "easy1_title": "보이지 않는 부분까지 깔끔하게 나누기 어려웠던 문제",
-            "easy1_desc": "한 장의 사진에서 편집할 수 있는 대상을 뽑아내려면 가려진 부분도 채우고 원래 성질도 분리해야 하는데요, 기존 방식들은 주변 환경에 따른 모습이 그대로 남거나 가려진 곳의 속성을 제대로 못 찾는 한계가 있었다는 거예요. 뭔 소리냐면, 물체가 가린 뒤쪽이나 빛 반사 같은 복잡한 요소들을 완벽하게 따로 떼어내기 힘들었다는 말이에요. 쉽게 말하면, 겉모습만 대충 보이고 속까지 온전히 건드리기는 어려웠던 셈이에요.",
-            "easy2_title": "가려진 영역까지 함께 복원하는 새로운 데이터셋과 모델",
-            "easy2_desc": "그래서 연구진은 가려진 영역의 고유 속성까지 함께 찾아내는 데이터셋을 만들고, 여러 층을 한 번에 복원하는 방식을 도입했는데요, 이렇게 하면 투명하거나 빛을 내는 물체도 따로 복잡한 조명 계산 없이 자연스럽게 다른 배경에 넣을 수 있게 된다는 거예요. 편집한 대상을 새로운 배경에 넣었을 때 어색하지 않다는 장점이 있는데, 대신 사전에 다양한 짝을 맞춘 데이터와 학습 과정이 탄탄하게 받쳐줘야 한다는 점도 같이 따라온다는 겁니다. 쉽게 말하면, 복잡한 물리 계산 없이도 사진 속 물체를 떼어내고 고쳐서 다른 곳에 감쪽같이 붙일 수 있게 되었다는 말이에요.",
-            "topic": "물체 편집과 다른 장면 합성을 위해 가려진 영역까지 포함한 고유 속성과 층을 한 번에 복원하는 새로운 방법인 IntrinsicLayers를 제안한 내용이에요.",
-            "one_line": "가려진 영역까지 복원해 물체를 편집하고 합성하는 IntrinsicLayers를 개발했어요.",
+            "easy1_title": "시각 언어 모델은 미세한 조작에 여전히 약하거든요",
+            "easy1_desc": "시각 언어 모델(VLM) 기반 로봇 에이전트들이 일반적인 조작 작업에서는 앞서 나가고 있는데요, 밀리미터 단위의 정렬과 안정적인 접촉이 필요한 미세한 조작 작업에서는 여전히 실패한다는 문제점이 있어요. 이런 한계를 극복하려고 프롬프트나 프로그램을 고쳐 보지만, 밀리미터 단위의 정밀한 인지나 빠르고 신뢰성 있는 제어 같은 능력은 글로 써서 해결할 수 없다는 말이에요. 결국 이런 능력은 따로 훈련해야 하는데, 작업마다 일일이 훈련하는 과정은 여전히 사람이 직접 공들여야 하는 수고가 따른다는 셈이에요.",
+            "easy2_title": "코딩 에이전트가 직접 엔지니어링을 도맡아 해결했어요",
+            "easy2_desc": "그래서 연구진은 코딩 에이전트가 이 엔지니어링 과정을 대신 맡아 수행하는 Harness^2 시스템을 선보였는데요, 에이전트가 시뮬레이션 환경 속에서 시각 언어 모델이 다루지 못하는 부분의 시각운동 기술과 정밀한 인지를 위한 시각 지역화 도구를 직접 만들어 낸다는 거예요. 에이전트는 강화학습으로 훈련된 전문가에게서 기술을 배우며, 모든 작업에 똑같이 적용되는 방법 노트를 그대로 활용하는데요. 그 결과 8가지 세밀한 RoboDojo 작업에서 평균 성공률이 기존 최고 성능인 38.5%에서 69.0%로 크게 높아졌고, 실제 양팔 로봇에서도 시연 없이 기존 방식을 뛰어넘는 성능을 보여줬다는 겁니다.",
+            "topic": "시각 언어 모델이 해결하지 못하는 미세 조작 능력을 코딩 에이전트가 직접 훈련하고 구축하게 만드는 방법인 Harness^2에 대한 연구예요.",
+            "one_line": "코딩 에이전트가 미세 조작 기술을 직접 훈련하는 Harness^2를 개발했어요.",
             "topic_tag": "AI 모델·학습법",
             "limit": ""
           },
@@ -13370,24 +14791,24 @@ window.PANEL_DATA = {
             "limit_ok": null,
             "show_limit": false
           },
-          "authors": "Rui Chen, Yue Gong, Xiang Li, Dongliang Shao, Le Zhang, Jun Huang, Xiaochao Qu, Luoqi Liu, Junlin Hu, Ting Liu",
+          "authors": "Zekai Li, Jiayi Yu, Jinlu Zhang, Leyao Wei, Xinze Liu, Zekun Qi, Yuxuan Wan, Luyang Niu, Sikai Liang, Ruixi Yu, Xuchuan Chen, Zhuo Cao, Dairu Liu, Yintianrun Zhang, YingSheng Zhang, He Wang, Yizhou Wang, Li Yi",
           "categories": [],
           "comments": 1,
-          "pdf": "https://arxiv.org/pdf/2611.37846"
+          "pdf": "https://arxiv.org/pdf/2611.41846"
         },
         {
-          "canon_id": "2611.36484",
-          "title": "MeshAxiom: An Agent-Native 3D Foundation Stack for Programmable Worlds",
+          "canon_id": "2611.41446",
+          "title": "ReSQue: Representative Surrogate Query for Streaming Video KV Cache Compression",
           "field": "허깅페이스",
           "sources": [
             "허깅페이스"
           ],
           "links": {
-            "hf": "https://huggingface.co/papers/2611.36484",
-            "arxiv": "https://arxiv.org/abs/2611.36484"
+            "hf": "https://huggingface.co/papers/2611.41446",
+            "arxiv": "https://arxiv.org/abs/2611.41446"
           },
-          "published": "2026-11-26",
-          "first_seen": "2026-12-01",
+          "published": "2026-11-30",
+          "first_seen": "2026-12-02",
           "backlog": false,
           "hf_upvotes": 13,
           "score": 2.3,
@@ -13395,156 +14816,12 @@ window.PANEL_DATA = {
           "state": "풀이 끝",
           "keywords": [],
           "ai": {
-            "easy1_title": "기존 3D 생성기는 조각이 너무 많아서 코드로 다루기가 어려웠어요",
-            "easy1_desc": "3D 세상을 만드는 에이전트한테는 코드로 직접 고치고 다시 쓸 수 있는 재료가 필요한데요, 트렐리스(TRELLIS), 트렐리스.2(TRELLIS.2), 픽셀3D(Pixal3D) 같은 기존 밀집 생성기는 사진 한 장에서 삼각형을 수십만 개에서 수백만 개나 만들어 낸다는 거예요. 뭔 소리냐면, 면이 너무 촘촘하게 쪼개져 있어서 프로그램으로 다루거나 고치기가 까다롭다는 말이에요.",
-            "easy2_title": "면 개수를 미리 정해서 코드로 다루기 쉬운 3D 구조를 만들었어요",
-            "easy2_desc": "그래서 연구진은 사진 한 장과 목표로 하는 면 개수를 넣으면 그에 맞춰 꼭짓점과 삼각형을 만들어 주는 메시액시옴(MeshAxiom)이라는 3D 기반 스택을 선보였는데요, 면이 적은 로우폴리곤(Low-polygon) 구조로 나와서 에이전트가 내보내기나 뼈대 심기 같은 작업을 할 때 토큰도 적게 쓰고 시간도 훨씬 줄어든다는 겁니다. 장점은 에이전트가 직접 기하학 구조를 확인하고 고칠 수 있다는 건데, 대신 목표로 한 면 개수에 맞춰 정밀하게 조절해야 한다는 조건이 붙는다는 셈이에요.",
-            "topic": "사진 한 장으로 에이전트가 코드로 다루기 쉬운 로우폴리곤 3D 구조를 만드는 메시액시옴(MeshAxiom) 스택 개발에 대한 내용이에요.",
-            "one_line": "에이전트가 코드로 다루기 쉬운 로우폴리곤 3D 구조 생성 스택을 만들었어요.",
-            "topic_tag": "AI 모델·학습법",
-            "limit": ""
-          },
-          "check": {
-            "evidence": [
-              [
-                "easy1",
-                true
-              ],
-              [
-                "easy2",
-                true
-              ],
-              [
-                "topic",
-                true
-              ],
-              [
-                "point1",
-                true
-              ],
-              [
-                "point2",
-                true
-              ],
-              [
-                "point3",
-                true
-              ]
-            ],
-            "evidence_ok": "6/6",
-            "evidence_all": true,
-            "evidence_by_symbols": 2,
-            "bad_numbers": [
-              "60"
-            ],
-            "format": [],
-            "flags": [],
-            "tag": "AI 모델·학습법",
-            "limit_ok": null,
-            "show_limit": false
-          },
-          "authors": "Yonghao Yu, Ruihan Yu, Sho Kuno, Muyao Niu, Yu-Ju Tsai, Zheng-Hui Huang, Fengbo Lan, Guixu Lin, Runyi Li, Chuanhao Li, Ming-Hsuan Yang, Kaipeng Zhang, Zhixiang Wang",
-          "categories": [],
-          "comments": 0,
-          "pdf": "https://arxiv.org/pdf/2611.36484"
-        },
-        {
-          "canon_id": "2611.36545",
-          "title": "KVAE-3.0: Extending Tokenizers Capabilities with Latent Alignment",
-          "field": "허깅페이스",
-          "sources": [
-            "허깅페이스"
-          ],
-          "links": {
-            "hf": "https://huggingface.co/papers/2611.36545",
-            "arxiv": "https://arxiv.org/abs/2611.36545"
-          },
-          "published": "2026-11-26",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": 12,
-          "score": 2.2,
-          "score_why": "추천 12 → +1.2 · 오늘 +1",
-          "state": "풀이 끝",
-          "keywords": [],
-          "ai": {
-            "easy1_title": "멀티모달 생성 모델에 필요한 연속 표현의 조건을 채워봤습니다",
-            "easy1_desc": "연구진은 최신 멀티모달 생성 모델인 LDM이 원본 데이터의 특징을 잘 담으면서도 연산하기에 충분히 압축된 연속 표현을 써야 한다고 봤는데요. 이번 보고서에서 선보인 KVAE-3.0은 오디오, 이미지, 비디오 분야에서 바로 그런 조건들을 갖춘 잠재 공간(latent space)을 제공하는 토크나이저 세트라는 거예요. 실험을 해 봤더니 실제로 이 특징들이 잘 나타난다는 걸 확인했다고 해요. 결국 생성 품질을 높이는 데 필요한 기본 조건을 다각도로 맞춘 셈이라는 말이에요.",
-            "easy2_title": "오디오와 이미지, 비디오 전용 토크나이저를 만들어 성능을 높였습니다",
-            "easy2_desc": "그래서 연구진은 각 영역별로 구체적인 모델들을 만들었는데요. 오디오 모델인 KVAE-Audio-Stereo는 오픈소스인 Stable Audio 3이나 LTX-2.5와의 비교에서 70%가 넘는 승률을 기록했다고 해요. 이미지 모델인 KVAE-2D-3.0은 복원 과정에서 더 높은 PSNR과 SSIM을 얻었을 뿐만 아니라, 화질 비교 평가에서도 우수한 결과를 냈다는 겁니다. 비디오 모델인 KVAE-3D-3.0 역시 공간적으로 32배, 시간적으로 4배 압축하면서 MiniMax-H3보다 더 나은 선호도를 보였다는 장점이 있어요. 대신 다양한 도메인에 맞춰 각각의 아키텍처를 세밀하게 조정해야 한다는 점도 같이 따라온다는 겁니다.",
-            "topic": "오디오, 이미지, 비디오 영역에서 향상된 잠재 공간 특징을 제공하는 멀티모달 토크나이저 세트 KVAE-3.0의 개발과 성능 평가 결과예요.",
-            "one_line": "오디오·이미지·비디오용 멀티모달 토크나이저 KVAE-3.0을 개발하고 성능을 입증했어요.",
-            "topic_tag": "영상·음성·멀티모달",
-            "limit": ""
-          },
-          "check": {
-            "evidence": [
-              [
-                "easy1",
-                true
-              ],
-              [
-                "easy2",
-                true
-              ],
-              [
-                "topic",
-                true
-              ],
-              [
-                "point1",
-                true
-              ],
-              [
-                "point2",
-                true
-              ],
-              [
-                "point3",
-                true
-              ]
-            ],
-            "evidence_ok": "6/6",
-            "evidence_all": true,
-            "evidence_by_symbols": 0,
-            "bad_numbers": [],
-            "format": [],
-            "flags": [],
-            "tag": "영상·음성·멀티모달",
-            "limit_ok": null,
-            "show_limit": false
-          },
-          "authors": "Ivan Kirillov, Denis Parkhomenko, Andrey Shutkin, Kirill Chernyshev, David Chikovani, Kirill Malakhov, Azat Saginbaev, Alexander Ivanov, Ivan Mikheev, Egor Silvestrov, Valeria Kobenko, Ilya Vasiliev, Ilya Trushkin, Vladimir Chernyy, Konstantin Zakharov",
-          "categories": [],
-          "comments": 1,
-          "pdf": "https://arxiv.org/pdf/2611.36545"
-        },
-        {
-          "canon_id": "2611.32660",
-          "title": "Bathys: Advancing Deep Search Agents",
-          "field": "허깅페이스",
-          "sources": [
-            "허깅페이스"
-          ],
-          "links": {
-            "hf": "https://huggingface.co/papers/2611.32660",
-            "arxiv": "https://arxiv.org/abs/2611.32660"
-          },
-          "published": "2026-11-24",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": 12,
-          "score": 2.2,
-          "score_why": "추천 12 → +1.2 · 오늘 +1",
-          "state": "풀이 끝",
-          "keywords": [],
-          "ai": {
-            "easy1_title": "복잡한 문제를 풀 때 한 번에 찾는 게 아니라 여러 번 파고드는 게 문제였거든요",
-            "easy1_desc": "연구진은 에이전트가 복잡하고 끝이 열린 문제를 풀 때 한 번만 정보를 가져오는 게 아니라 여러 번 고쳐 묻고 증거를 확인해야 하는데, 그게 쉽지 않다는 데서 출발했는데요. 그래서 Bathys 9B와 27B라는 심층 검색 에이전트를 만들어서 그 문제를 해결해 보려고 했다는 겁니다. 데이터의 깊이와 믿을성을 높이려고 단서마다 따로 찾게 만들고 증거를 남겨서 답을 맞히는지 확인했다고 해요. 쉽게 말하면, 어려운 문제를 대충 찾는 게 아니라 꼼꼼하게 파고들도록 판을 짰다는 말이에요.",
-            "easy2_title": "훈련 방식을 다듬어 검색 성능을 끌어올렸습니다",
-            "easy2_desc": "그래서 연구진은 감독 미세조정(SFT), Kahneman-Tversky Optimization(KTO), Compaction-Managed Group Sequence Policy Optimization(CM-GSPO)을 엮은 훈련 틀을 거쳐 에이전트를 갈고닦았는데요. 이 과정을 거쳤더니 BrowseComp 평가에서 Bathys 9B는 66.51%, Bathys 27B는 80.49%를 찍었다는 겁니다. 검색 능력이 좋아지는 장점이 있는데, 대신 훈련하고 검증하는 과정이 꽤 복잡해진다는 점도 같이 따라온다는 겁니다.",
-            "topic": "복잡한 검색 문제를 풀기 위해 여러 번 정보를 모으고 검증하는 심층 검색 에이전트 Bathys 9B와 27B를 개발하고 훈련한 이야기예요.",
-            "one_line": "심층 검색 에이전트를 만들고 훈련 방식을 적용해 성능을 높였다.",
+            "easy1_title": "앞으로 어떤 질문이 올지 모르는 상태에서 캐시를 압축해야 하는 문제",
+            "easy1_desc": "스트리밍 영상 이해에서는 미래의 질문을 모른 채 커지는 키-값(KV) 캐시를 먼저 압축해야 하는데요, 그러다 보니 정작 필요한 정보를 잃어버릴 위험이 있다는 겁니다. 연구진은 이를 해결하려고 재사용할 수 있는 쿼리를 직접 학습하는 방법인 ReSQue(Representative Surrogate Query)를 제안했는데요. 쉽게 말하면, 나중에 나올 질문들이 공통으로 찾을 중요한 정보를 미리 추려 두겠다는 셈이에요.",
+            "easy2_title": "미래 질문에 대비하는 쿼리를 직접 학습해 성능을 유지하는 방법",
+            "easy2_desc": "그래서 연구진은 가능한 미래 질문들의 주의를 평균 낸 오라클 주의를 정의하고, 이를 타깃으로 삼아 헤드 수준의 쿼리 벡터 분포를 직접 최적화했는데요. 이렇게 한 번 학습된 쿼리는 여러 영상과 압축 라운드에서 계속 재사용되므로 추가적인 모델이나 스코어러 네트워크 연산 없이도 캐시된 키를 평가할 수 있다는 겁니다. 세 가지 다중 모달 대형 언어 모델(MLLM) 백본과 네 가지 비디오 질의응답(QA) 벤치마크에서 평가해 봤더니, 긴 영상 설정 27개 중 25개에서 가장 좋거나 동률인 정확도를 기록했다고 밝혔어요. 성능이 높아진다는 장점이 있지만, 대신 캘리브레이션 단계에서 타깃 주의를 구축하는 과정이 추가로 필요하다는 점도 함께 살펴볼 수 있습니다.",
+            "topic": "스트리밍 영상 비디오 질의응답에서 미래 질문을 미리 알 수 없는 상황을 해결하기 위해, 재사용 가능한 대표 쿼리를 학습하여 키-값 캐시를 효율적으로 압축하는 방법인 ReSQue를 제안한 논문이에요.",
+            "one_line": "스트리밍 영상 압축을 위한 재사용 쿼리 학습법 제안",
             "topic_tag": "AI 모델·학습법",
             "limit": ""
           },
@@ -13585,24 +14862,312 @@ window.PANEL_DATA = {
             "limit_ok": null,
             "show_limit": false
           },
-          "authors": "Zixuan Chen, Shengyou Yuan, Nang Yuan, Ming Ma, Zelin Xiao, Lin Zhou, Siyuan Luo, Jiaqi Su, Chengrui Wu, Tiankuo Yao, Nairong Zheng, Cong Pang, Jiapeng Luo",
+          "authors": "Daehyeon Choi, Sangwoo Youn, Chanho Park, Jaihoon Kim, Phillip Y. Lee, Byung-Kwan Lee, Minhyuk Sung",
           "categories": [],
           "comments": 1,
-          "pdf": "https://arxiv.org/pdf/2611.32660"
+          "pdf": "https://arxiv.org/pdf/2611.41446"
         },
         {
-          "canon_id": "2611.35786",
-          "title": "GUI-JEV: Grounded Action Selection for Fast GUI Automation",
+          "canon_id": "2611.41277",
+          "title": "Ref-Renderer: Beyond Geometric Proxies for Appearance-Aware Video Worlds",
           "field": "허깅페이스",
           "sources": [
             "허깅페이스"
           ],
           "links": {
-            "hf": "https://huggingface.co/papers/2611.35786",
-            "arxiv": "https://arxiv.org/abs/2611.35786"
+            "hf": "https://huggingface.co/papers/2611.41277",
+            "arxiv": "https://arxiv.org/abs/2611.41277"
           },
-          "published": "2026-11-26",
-          "first_seen": "2026-12-01",
+          "published": "2026-11-30",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": 13,
+          "score": 2.3,
+          "score_why": "추천 13 → +1.3 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "처음 보는 곳을 넓혀 갈 때 모습이 왜 엉켰나",
+            "easy1_desc": "연구진은 코드 기반 3D 세계를 탐색할 때 기존 렌더러가 처음 화면과 글만 믿고 외모를 정하려고 했다고 밝혔는데요, 이 방식은 처음에 없던 새로운 물건이 나타나거나 비슷한 물건이 여러 개 겹칠 때 정확한 모습을 찾아내지 못하는 문제가 생기거든요. 뭔 소리냐면, 처음 본 이후의 숨겨진 지역까지 제대로 살리기에는 옛날 방식의 뼈대와 글 설명만으로는 한계가 크다는 말이에요.",
+            "easy2_title": "모습 정보를 따로 모아 두니 뼈대와 움직임이 자유로워졌다",
+            "easy2_desc": "그래서 연구진은 시시각각 바뀌는 뼈대를 기하 흐름으로 묶고, 외모 정보는 따로 보관하는 방식을 써 봤는데요, 이렇게 하면 외모 정보를 긴 영상 길이와 묶어 두지 않아도 되기 때문에 언제든 부품처럼 고치거나 토큰 예산에 맞춰 유연하게 불러올 수 있다는 장점이 생겨요. 대신 외모와 뼈대를 따로 관리해야 하므로 구조가 조금 복잡해진다는 점도 함께 따라온다는 겁니다.",
+            "topic": "코드 기반 3D 세계 탐색에서 외모와 뼈대를 따로 관리해 정확도를 높인 Ref-Renderer 모델에 대한 설명이에요.",
+            "one_line": "외모와 뼈대를 분리한 Ref-Renderer를 개발해 적은 토큰으로 정확한 3D 비디오 제어에 성공했어요.",
+            "topic_tag": "AI 모델·학습법",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [
+              "one_line 59자"
+            ],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Anbang Wang, Jiahao Lu, Yongsen Mao, Hongli Xu, Weilong Yan, Chunyu Zou, Siyu Hong, Zhiyuan Zhang, Jingwei Huang, Yuan Liu",
+          "categories": [],
+          "comments": 2,
+          "pdf": "https://arxiv.org/pdf/2611.41277"
+        },
+        {
+          "canon_id": "2611.39795",
+          "title": "RAR^2: Reliability-Aware Rubrics as Rewards for Reinforcement Learning",
+          "field": "허깅페이스",
+          "sources": [
+            "허깅페이스"
+          ],
+          "links": {
+            "hf": "https://huggingface.co/papers/2611.39795",
+            "arxiv": "https://arxiv.org/abs/2611.39795"
+          },
+          "published": "2026-11-29",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": 12,
+          "score": 2.2,
+          "score_why": "추천 12 → +1.2 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "평가 기준을 보상으로 쓰려니 들쭉날쭉한 판단이 문제였다",
+            "easy1_desc": "연구진은 LLM(대형 언어 모델)을 강화학습에 쓸 때 세부 평가 기준을 보상으로 바꾸는 RaR(Rubrics as Rewards) 방식을 살펴봤는데요, 문제는 이 평가 기준의 판단이 반복할 때마다 흔들리거나 구분이 잘 안 될 때가 있다는 거예요. 그러니까 진짜 답변이 좋아서 그런 건지, 아니면 평가가 불안정해서 그런 건지 구분할 수 없다는 말이에요. 결국 믿을 수 있는 기준과 없는 기준이 섞여 있다는 겁니다.",
+            "easy2_title": "안정성을 따져서 믿을 만한 기준만 골라 쓰는 방법을 찾아냈다",
+            "easy2_desc": "그래서 연구진은 안정성과 변별력을 함께 따지는 RAR^2라는 방식을 제안했는데요, 답변 안에서의 흔들림과 답변 사이의 차이를 살펴서 믿을 수 있는 평가 기준만 골라낸다는 거예요. 이렇게 하면 불안정한 판단을 걸러낼 수 있다는 장점이 있는데, 대신 모델이 판단하는 과정에서 추가 계산이 필요하다는 점도 함께 따라온다는 겁니다. 쉽게 말하면, 흔들리는 평가를 빼고 확실한 기준만 남겨서 학습 성능을 끌어올린 셈이라는 말이에요.",
+            "topic": "강화학습에서 평가 기준의 안정성을 따져 신뢰할 수 있는 보상 신호를 만드는 RAR^2 방법 제안에 대한 내용이에요.",
+            "one_line": "안정성과 구별 능력을 따져 신뢰할 수 있는 평가 기준만 골라내는 RAR^2를 제안했어요.",
+            "topic_tag": "AI 모델·학습법",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Zhangyue Yin, Yufei Huang, Xiong Kuang, Zongwei Li, Hao Ma, Jirui Yang, Boyang Liu, Qiushi Sun, Helena Shunhua Zhao, Ming Zhang, Shihan Dou, Tao Gui, Xuanjing Huang, Jianfeng Yan, Fengzong Lian",
+          "categories": [],
+          "comments": 1,
+          "pdf": "https://arxiv.org/pdf/2611.39795"
+        },
+        {
+          "canon_id": "2611.37640",
+          "title": "ANON: Asymmetric and Narrated Outward-expansion Network for Photo Composition Repair",
+          "field": "허깅페이스",
+          "sources": [
+            "허깅페이스"
+          ],
+          "links": {
+            "hf": "https://huggingface.co/papers/2611.37640",
+            "arxiv": "https://arxiv.org/abs/2611.37640"
+          },
+          "published": "2026-11-27",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": 12,
+          "score": 2.2,
+          "score_why": "추천 12 → +1.2 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "어느 쪽을 얼마나 늘려야 할지 사람이 일일이 정해야 했다",
+            "easy1_desc": "사진 바깥을 채워주는 아웃페인팅 모델이 늘릴 방향과 크기를 직접 고르지 못하고 사용자가 정해 줘야 했거든요. 연구진은 구도가 나쁜 사진을 넣으면 네 방향으로 얼마나 넓혀야 할지와 그 이유를 함께 알려주는 비전 언어 모델인 아논(ANON, Asymmetric and Narrated Outward-expansion Network)을 만들어 봤는데요. 복잡한 과정을 거치지 않고 한 번에 비대칭 확장을 결정해 준다는 말이에요. 쉽게 말하면, 사람이 직접 조절하던 번거로움을 모델이 알아서 계산해 주는 셈이라는 겁니다.",
+            "easy2_title": "사용자가 직접 고르지 않아도 알아서 척척 채워주게 만들었다",
+            "easy2_desc": "그래서 연구진은 사진 속 구도를 분석해서 확장할 비율과 설명을 한 번에 내놓는 방식을 써봤는데요. 테스트용 사진 300장에서 캔버스 기준 평균교차유사도(mIoU, intersection over union) 0.797을 기록해서, 기존의 강력한 상용 비전 언어 모델이나 단순 확장 방식보다 더 좋은 결과가 나왔다는 겁니다. 사람이 직접 참여한 평가에서도 74명의 참가자가 기존 모델보다 아논의 프레임을 59%의 비율로 더 좋아했다고 하는데요. 설명 문구를 바꾸면 숫자인 비율도 그에 맞춰 유연하게 달라진다는 장점이 있는 반면, 모델이 내놓는 사실 중 90.6%만 검증을 거쳐 맞았다는 점도 같이 기억해 야 한다는 겁니다.",
+            "topic": "사진 구도 수정을 위해 비대칭 확장 비율과 이유를 함께 예측하는 인공지능 모델 아논(ANON)을 개발하고 성능을 평가한 연구예요.",
+            "one_line": "구도가 나쁜 사진의 비대칭 확장 비율과 이유를 예측하는 인공지능 모델을 개발하고 성능을 평가했어요.",
+            "topic_tag": "AI 모델·학습법",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [
+              "one_line 55자"
+            ],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Kuan-Lin Chen, Yuan-Kang Lee, Chia-Che Chang, Chih-Heng Chang, Yu-Lun Liu",
+          "categories": [],
+          "comments": 1,
+          "pdf": "https://arxiv.org/pdf/2611.37640"
+        },
+        {
+          "canon_id": "2611.38050",
+          "title": "NL2Repo-Pro: Benchmarking Multilingual Production-Scale Library Development Feature by Feature",
+          "field": "허깅페이스",
+          "sources": [
+            "허깅페이스"
+          ],
+          "links": {
+            "hf": "https://huggingface.co/papers/2611.38050",
+            "arxiv": "https://arxiv.org/abs/2611.38050"
+          },
+          "published": "2026-11-25",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": 11,
+          "score": 2.1,
+          "score_why": "추천 11 → +1.1 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "코딩 에이전트가 커지면서 요구사항과 평가 방식이 꼬였다는 거예요",
+            "easy1_desc": "코딩 에이전트가 단일 함수를 넘어 거대한 라이브러리를 통째로 만드는 수준까지 발전했는데요, 그러다 보니 서로 얽힌 요구사항을 정확히 지정하기 어렵고 전체 성공 여부나 단순 테스트 통과율만으로는 실제 작동을 제대로 재기 힘들다는 문제가 생겼습니다. 뭔 소리냐면, 기존 방식은 전체가 다 맞았는지 아니면 테스트만 겨우 통과했는지 구별하기가 모호하다는 말이에요.",
+            "easy2_title": "기능 단위로 채점하는 벤치마크를 만들어 성능을 재봤다는 겁니다",
+            "easy2_desc": "그래서 연구진은 중간 코드나 네트워크 없이 기능별로 채점하는 150개 작업의 새로운 벤치마크인 NL2Repo-Pro를 선보였는데요, 이를 통해 4개 최첨단 시스템을 평가해 본 결과 클로드 오푸스(Claude Opus) 5.5가 61.7%의 기능 수용률(FAR)로 가장 뛰어난 성능을 보였습니다. 테스트 통과율은 87.2%에 달했지만 150개 중 모든 기능을 완벽히 담은 라이브러리는 7개뿐이었다는 단점도 함께 나타났는데요, 쉽게 말하면 대부분 큰 틀은 만들지만 모든 기능을 완전히 다 맞추는 건 여전히 어려운 과제라는 셈이에요.",
+            "topic": "대규모 라이브러리 개발에서 코딩 에이전트의 성능을 기능 단위로 정확히 평가하기 위한 새로운 벤치마크인 NL2Repo-Pro를 제안하고 주요 시스템들의 한계를 분석한 연구예요.",
+            "one_line": "대규모 라이브러리 개발용 기능 단위 벤치마크를 만들어 에이전트를 평가했어요.",
+            "topic_tag": "AI 에이전트·도구",
+            "limit": "완벽하게 모든 기능을 갖춘 라이브러리를 구현하는 것은 여전히 코딩 에이전트에게 풀리지 않은 과제로 남아 있습니다."
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 에이전트·도구",
+            "limit_ok": true,
+            "show_limit": true
+          },
+          "authors": "Heli Qi, Minghao Liu, Jiarui Liu, Jingzhe Ding, Qingcheng Zeng, Weijia Zhang, Yunze Xiao, Yuchen Wu, Bing Zhao, Jen-Tse Huang, Stephen Huang, Zhijing Jin, Eli Cheung, Mona Diab, Weihao Xuan",
+          "categories": [],
+          "comments": 1,
+          "pdf": "https://arxiv.org/pdf/2611.38050"
+        },
+        {
+          "canon_id": "2611.40544",
+          "title": "Acting on Recorded Events: Agentic Viewpoint Authoring via Dynamic Target Grounding and Correction",
+          "field": "허깅페이스",
+          "sources": [
+            "허깅페이스"
+          ],
+          "links": {
+            "hf": "https://huggingface.co/papers/2611.40544",
+            "arxiv": "https://arxiv.org/abs/2611.40544"
+          },
+          "published": "2026-11-30",
+          "first_seen": "2026-12-02",
           "backlog": false,
           "hf_upvotes": 10,
           "score": 2.0,
@@ -13610,12 +15175,12 @@ window.PANEL_DATA = {
           "state": "풀이 끝",
           "keywords": [],
           "ai": {
-            "easy1_title": "복잡한 생각 과정 때문에 에이전트가 느려지는 문제",
-            "easy1_desc": "일상적인 컴퓨터 조작을 도와주는 기존 그래픽 사용자 인터페이스(GUI) 에이전트는 결정을 내릴 때마다 따로 이유를 생각하느라 시간이 오래 걸렸는데요. 사실 반복되는 조작은 정해진 구조 안에서 움직이는데도, 매번 복잡한 추론 과정을 거치느라 처리 속도가 늦어졌다는 말이에요. 뭔 소리냐면, 생각하는 단계를 줄이면 훨씬 빠르게 일할 수 있는데도 불필요한 과정이 붙어 있었다는 겁니다. 결국 효율이 떨어지는 문제가 있었다는 셈이에요.",
-            "easy2_title": "생각 단계를 없애고 바로 실행하는 GUI-JEV 개발",
-            "easy2_desc": "그래서 연구진은 복잡한 추론 과정을 다 빼버리고 곧바로 실행할 수 있는 행동 블록을 예측하는 GUI-JEV를 만들었는데요. 화면에서 목표 지점을 바로 짚어내고 필요한 작동을 예측하는 방식으로 속도를 크게 높였다는 거예요. 복잡한 생각을 안 하니까 처리 속도가 빨라진다는 장점이 있는데, 대신 사전에 철저히 검증된 데이터에 크게 의존한다는 점도 같이 따라온다는 겁니다. 쉽게 말하면, 똑똑하게 돌아가는 대신 아예 생각 단계를 건너뛰어 속도에 집중했다는 말이에요.",
-            "topic": "복잡한 추론 단계를 없애고 화면에서 곧바로 실행 행동을 예측해 속도와 성능을 높인 GUI 자동화 모델 GUI-JEV에 대한 연구예요.",
-            "one_line": "추론 단계를 생략하고 곧바로 실행 행동을 예측하는 GUI 자동화 모델을 개발했어요.",
+            "easy1_title": "카메라 움직임을 지시대로 만들어 봤는데요",
+            "easy1_desc": "4D 월드 모델은 같은 사건을 다른 각도에서 보여줄 수 있는데요, 사용자가 영상과 촬영 지시를 주면 그에 맞는 카메라 경로를 만들어 내는 방식입니다. 연구진은 단일 카메라로 찍은 영상과 촬영 지시를 입력받아 새로운 시점의 영상을 만들어 내는 의도 기반 시점 생성 기술을 연구해 봤거든요. 핵심은 에이전트가 지시의 각 단계를 영상 속 동적 대상에 연결해서, 언제 무엇을 따라가고 어디를 겨냥해야 할지 정한 뒤 후보 화면을 고른다는 겁니다. 쉽게 말하면, 사람이 말한 촬영 의도를 에이전트가 이해하고 그대로 카메라 움직임으로 바꿔 주는 셈이에요.",
+            "easy2_title": "영상을 직접 고치고 벤치마크도 새로 만들었습니다",
+            "easy2_desc": "그래서 컴파일러가 골라낸 화면들을 이어 붙인 다음, 기하학적 검토기가 카메라 경로를 따라가며 어긋나는 부분을 찾아내 수정하도록 만들었는데요. 만약 수정이 필요하다고 판단되면 카메라 조작을 조정하고 다시 확인한 뒤 영상을 만든다는 겁니다. 게다가 연구진은 160개의 영상과 촬영 의도 과제로 이루어진 4D-FilmIntent라는 새로운 벤치마크도 함께 소개했거든요. 장점은 기존 비교 모델보다 촬영 의도를 훨씬 잘 구현하면서도 경쟁력 있는 영상 품질을 유지한다는 점인데, 단지 복잡한 과정을 거치는 만큼 시스템 구조가 다소 까다로워진다는 특징도 같이 따라온다고 볼 수 있습니다.",
+            "topic": "단일 카메라 영상과 촬영 지시를 바탕으로 의도에 맞는 카메라 경로와 새로운 시점의 영상을 자동으로 만들어 내는 에이전트 기반 시스템에 대한 연구예요.",
+            "one_line": "촬영 의도에 맞춰 카메라 경로를 만드는 에이전트를 개발했어요.",
             "topic_tag": "AI 에이전트·도구",
             "limit": ""
           },
@@ -13656,24 +15221,24 @@ window.PANEL_DATA = {
             "limit_ok": null,
             "show_limit": false
           },
-          "authors": "Shuai Dong, Ziyue Wang, Ji Zhao, Yongfu Zhu, Wenzheng Chang, Caoyuan Ma, Haiyuan Wan, Taiqiang Wu, Xuehui Wang, Kanghui Tian, Xiangnan Wu, Congcong Wang, Kaiwen Tuo, Hongrui Wu, Siyuan Wang, Wenqi Shao, Zhongyu Wei, Jiaqi Wang",
+          "authors": "Longjun Luo, Weilong Yan, Hongbin Xu, Gang Xu, Liangqiong Qu, Yongyong Chen, Ming Li",
           "categories": [],
           "comments": 1,
-          "pdf": "https://arxiv.org/pdf/2611.35786"
+          "pdf": "https://arxiv.org/pdf/2611.40544"
         },
         {
-          "canon_id": "2611.34529",
-          "title": "AliceAI-Foundation-80B-A3B-Base",
+          "canon_id": "2611.39431",
+          "title": "RoboAgentLab: A Taxonomy and Open Research Platform for Agentic Robotics Across Acting, Building, and Evolving",
           "field": "허깅페이스",
           "sources": [
             "허깅페이스"
           ],
           "links": {
-            "hf": "https://huggingface.co/papers/2611.34529",
-            "arxiv": "https://arxiv.org/abs/2611.34529"
+            "hf": "https://huggingface.co/papers/2611.39431",
+            "arxiv": "https://arxiv.org/abs/2611.39431"
           },
-          "published": "2026-11-25",
-          "first_seen": "2026-12-01",
+          "published": "2026-11-29",
+          "first_seen": "2026-12-02",
           "backlog": false,
           "hf_upvotes": 10,
           "score": 2.0,
@@ -13681,12 +15246,83 @@ window.PANEL_DATA = {
           "state": "풀이 끝",
           "keywords": [],
           "ai": {
-            "easy1_title": "기존에 있던 모델의 한계를 넘어설 새로운 거대 언어 모델을 만들어 봤는데요",
-            "easy1_desc": "얀덱스(Yandex) 연구진은 전체 파라미터가 800억 개이고 토큰당 활성화되는 파라미터가 약 30억 개인 혼합 전문가(MoE, Mixture-of-Experts) 언어 모델인 AliceAI-Foundation-80B-A3B-Base를 처음부터 직접 훈련해 공개했어요. 키미 델타 어텐션(Kimi Delta Attention)과 전체 어텐션을 섞고 뮤온(Muon)이라는 최적화 기법을 썼는데요. 총 17조 5천억 개의 토큰으로 일반 사전 훈련을 하고, 문맥 길이를 늘리는 두 단계와 추론 및 에이전트 상호작용을 위한 전용 단계를 거쳐 훈련했다는 겁니다. 쉽게 말하면, 다양한 구조와 학습 기법을 총동원해 대규모 언어 모델을 탄탄하게 쌓아 올린 셈이에요.",
-            "easy2_title": "새로운 데이터 선택과 학습법을 적용했더니 성능이 크게 좋아졌거든요",
-            "easy2_desc": "연구진이 도메인별 데이터를 골라내고 증강했더니 상식, 수학, 프로그래밍 능력이 좋아졌다고 밝혔는데요. 사전 훈련 과정에 에이전트 궤적을 넣었더니 지도학습 미세조정 뒤에 관련 성능이 올라가는 효과도 얻었어요. 제로샷 추론 평가에서는 비슷한 크기의 다른 공개 모델들과 견주어 뛰어난 결과를 냈는데, IMO-AnswerBench에서 88.7%를 기록하고 LiveCodeBench v5-v6에서 82.9%를 기록했다는 겁니다. 단점이나 아쉬운 점으로 지적된 부분은 따로 없지만, 러시아어 사실 지식 평가에서도 더 큰 모델들을 앞서는 성과를 냈다는 장점이 있다는 거예요.",
-            "topic": "얀덱스 연구진이 개발한 800억 파라미터 규모의 혼합 전문가 언어 모델의 구조와 훈련 과정, 그리고 성능 평가 결과에 대한 이야기예요.",
-            "one_line": "800억 파라미터 규모의 혼합 전문가 언어 모델을 훈련하고 성능을 평가함",
+            "easy1_title": "로봇이 스스로 코드를 고치고 발전시키는 시대가 왔는데요",
+            "easy1_desc": "파운데이션 모델이 로봇의 능력을 넓히면서 코딩 에이전트가 직접 로봇 코드를 짜고 다듬는 새로운 방식이 생겼거든요. 그런데 이런 방식에서 에이전트가 정확히 어떤 결정을 내리고 그게 로봇 성능에 어떤 영향을 주는지 하나로 묶어 볼 체계가 없었다는 말이에요. 쉽게 말하면, 로봇이 스스로 똑똑해지는데 그 기준과 흐름을 명확하게 정리할 필요가 있었다는 겁니다.",
+            "easy2_title": "세 가지 역할을 나누고 플랫폼을 공개해 봤습니다",
+            "easy2_desc": "그래서 연구진은 로봇 행동을 지시하고, 자원과 개발 흐름을 만들고, 피드백으로 시스템을 고치는 세 가지 구체적인 역할로 분류 체계를 세웠는데요. 여기에 로봇 실행과 기억 재사용, 피드백 기반 소프트웨어 수정을 기록하는 오픈 플랫폼인 RoboAgentLab을 함께 내놓았다는 겁니다. 개발 단계로 연산을 옮기면서 준비 비용과 적응 방식이 달라지는 장점이 있는데, 대신 남겨둔 프로그램과 기억이 나중에 어떤 영향을 주는지에 따라 가치가 바뀐다는 점도 같이 따라온다는 거예요.",
+            "topic": "로봇 코드를 직접 짜고 발전시키는 에이전트 로보틱스의 분류 체계와 오픈 연구 플랫폼인 RoboAgentLab을 소개하는 내용이에요.",
+            "one_line": "에이전트 로보틱스를 위한 분류 체계와 플랫폼인 RoboAgentLab을 제안했어요.",
+            "topic_tag": "제어·로봇",
+            "limit": "효율적인 에이전트 의사결정과 남겨진 개선 사항의 신뢰할 수 있는 평가, 그리고 로봇 공학 연구를 이어가도록 에이전트를 훈련하는 것을 앞으로의 과제로 꼽았어요."
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "제어·로봇",
+            "limit_ok": true,
+            "show_limit": true
+          },
+          "authors": "Jingxiang Guo, Jiaqi Bai, Weize Li, Yujie Zang, Haoyuan Deng, Haichao Liu, Puming Jiang, Huang Huang, Peiqi Yu, Zihan Ding, Quanyi Li, Zeyi Li, Jiayi Li, Yanzhe Chen, Yiyuan Pan, Shangtao Li, Siyuan Cen, Haoyi Duan, Chen Gao, Jindou Jia, Jiachen Li, Zhigen Zhao, Kaixin Li, Kevin Qinghong Lin, Kevin ",
+          "categories": [],
+          "comments": 1,
+          "pdf": "https://arxiv.org/pdf/2611.39431"
+        },
+        {
+          "canon_id": "2611.35456",
+          "title": "Memryoshka: Adaptive-Fidelity Video Memory for Streaming VLMs",
+          "field": "허깅페이스",
+          "sources": [
+            "허깅페이스"
+          ],
+          "links": {
+            "hf": "https://huggingface.co/papers/2611.35456",
+            "arxiv": "https://arxiv.org/abs/2611.35456"
+          },
+          "published": "2026-11-26",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": 10,
+          "score": 2.0,
+          "score_why": "추천 10 → +1 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "기존 동영상 메모리는 고정된 정밀도만 쓰느라 비효율적이었어요",
+            "easy1_desc": "기존 스트리밍 VLM(Vision-Language Model, 시각-언어 모델) 메모리 시스템은 한정된 저장 공간을 다룰 때 시각 정보를 고정된 정밀도로만 담아왔는데요. 연구진이 살펴보니까 시각 토큰은 특징 차원에서 압축을 많이 해도 나중 결과에 주는 영향이 적다는 점을 발견했어요. 뭔 소리냐면, 메모리가 부족할 때 정밀도를 조금 낮추는 대신 시간에 따른 범위를 넓히는 편이 낫다는 뜻이에요. 쉽게 말하면, 적은 정보를 또렷하게 담기보다 흐리더라도 넓게 담는 게 유리하다는 말이에요.",
+            "easy2_title": "정밀도를 자유롭게 조절하는 멤리오슈카를 만들어 메모리를 1천 배 줄였어요",
+            "easy2_desc": "그래서 연구진은 프레임과 토큰, 정밀도를 한꺼번에 조절하는 훈련이 필요 없는 방식인 Memryoshka(멤리오슈카)를 내놨는데요. 시각 토큰을 겹겹이 쌓인 비트스트림 형태로 저장해서, 필요한 만큼만 길이를 조절해 쓸 수 있게 만들었어요. 이렇게 했더니 7.2 MB라는 적은 저장 공간만 쓰고도 기존 전체 정밀도 메모리와 비슷한 정확도를 냈다는 건데요. 1시간 분량의 전체 정밀도 시각 토큰을 저장할 때보다 대략 1천 배나 적게 쓴다는 장점이 있는 반면, 정밀도를 낮추는 과정에서 세밀한 정보가 일부 줄어들 수도 있다는 점도 같이 생기게 됩니다.",
+            "topic": "시간이 흐르는 동영상 정보를 적은 용량으로 효율적으로 담기 위해 프레임과 정밀도를 함께 조절하는 멤리오슈카 기법에 대한 연구예요.",
+            "one_line": "정밀도를 동적으로 조절하는 동영상 메모리 멤리오슈카를 개발했어요.",
             "topic_tag": "AI 모델·학습법",
             "limit": ""
           },
@@ -13727,24 +15363,24 @@ window.PANEL_DATA = {
             "limit_ok": null,
             "show_limit": false
           },
-          "authors": "Nikolay Skachkov, Ekaterina Redina, Maksim Konoplev, Evgenii Uskov, Veronika Zykova, Ivan Tsarikov, Artemii Zakharov, Mariia Godunova, Dmitrii Lunin, Maria Nikiforova, Valerii Levanov, Anton Kalsin, Daniil Panteleev, Alexey Gerasev, Ilia Kopytin, Yermek Kapushev, Egor Liakhov, Irina Lialikova, Tatia",
+          "authors": "Ahmadreza Jeddi, Enming Zhang, Jasper Gerigk, Shivam Chandhok, Mozhgan Nasr Azadani, Hakki Can Karaimer, Yize Liu, Leonid Sigal, Igor Gilitschenski, Konstantinos G. Derpanis, Marco Pavone, Babak Taati",
           "categories": [],
           "comments": 1,
-          "pdf": "https://arxiv.org/pdf/2611.34529"
+          "pdf": "https://arxiv.org/pdf/2611.35456"
         },
         {
-          "canon_id": "2611.36099",
-          "title": "Reconsolidatable Streaming 3D Reconstruction",
+          "canon_id": "2611.40922",
+          "title": "Adversarial Procedural Modeling: Learning Programs for Building Interiors",
           "field": "허깅페이스",
           "sources": [
             "허깅페이스"
           ],
           "links": {
-            "hf": "https://huggingface.co/papers/2611.36099",
-            "arxiv": "https://arxiv.org/abs/2611.36099"
+            "hf": "https://huggingface.co/papers/2611.40922",
+            "arxiv": "https://arxiv.org/abs/2611.40922"
           },
-          "published": "2026-11-26",
-          "first_seen": "2026-12-01",
+          "published": "2026-11-30",
+          "first_seen": "2026-12-02",
           "backlog": false,
           "hf_upvotes": 9,
           "score": 1.9,
@@ -13752,12 +15388,12 @@ window.PANEL_DATA = {
           "state": "풀이 끝",
           "keywords": [],
           "ai": {
-            "easy1_title": "프레임이 쌓일수록 오차가 커지는 문제를 해결해 봤습니다",
-            "easy1_desc": "연구진은 기존 스트리밍 3차원 복원 시스템이 프레임을 한 번만 처리하는 방식이라 시간이 갈수록 오차가 쌓인다는 점에 주목했는데요. 이를 해결하기 위해 하층은 스트리밍 기능을 유지하고, 상층은 스트리밍과 재통합 모드를 오갈 수 있는 계층형 전략을 도입했다고 해요. 두 모드가 가중치를 똑같이 쓰면서 인과적 주의와 양방향 주의만 다르게 쓴다는 말이에요. 쉽게 말하면, 오차가 쌓이는 근본 원인을 구조적으로 바로잡으려 했다는 셈입니다.",
-            "easy2_title": "오프라인 보정 없이도 오차를 바로잡는 모델을 만들었습니다",
-            "easy2_desc": "그래서 언제든 상층이 선택된 키프레임을 함께 다시 처리하고 갱신된 결과로 KV 캐시를 고치도록 만들었는데요. 그 덕분에 기하학적 문맥 재통합이라는 기능이 생겨서 오프라인 보정 없이도 오차가 바로 잡히는 장점이 있다는 겁니다. 7개 데이터셋의 9가지 설정에서 기존 방법들보다 뛰어난 성능을 보였다고 하는데요. 대신 반복 최적화나 외부 백엔드 없이 피드포워드 재통합만으로 성능을 끌어올렸다는 점이 특징이에요.",
-            "topic": "실시간 3차원 복원 시스템에서 오차가 쌓이는 문제를 막기 위해 기하학적 문맥 재통합 기능을 더한 링봇맵 2.0 모델을 제안한 연구예요.",
-            "one_line": "재통합 기법을 더한 링봇맵 2.0으로 오차 누적을 해결했어요.",
+            "easy1_title": "3D 장면을 하나씩 만들지 않고 프로그램을 짜서 만들어 봤습니다",
+            "easy1_desc": "연구진은 생성 에이전트와 판별 에이전트를 함께 쓰는 적대적 절차적 모델링(APM)이라는 틀을 제안했는데요, 3D 장면을 직접 일일이 만드는 대신 언어 모델을 뒷단에 두고 확률적 프로그램을 작성해 수많은 장면을 만들어 내는 방식이에요. 판별 에이전트는 만들어진 장면이 조건과 통계에 맞는지 확인하는 코드를 짜고, 오류가 나면 어떤 줄에서 문제가 생겼는지 기록으로 찾아내는 구조랍니다. 쉽게 말하면, 사람이 직접 일일이 짓지 않고 컴퓨터 프로그램이 알아서 규칙을 짜고 고치게 만든 셈이라는 말이에요.",
+            "easy2_title": "건물 실내를 만들어 봤더니 속도도 빨라지고 사람들도 더 좋아했습니다",
+            "easy2_desc": "연구진이 건물 실내를 만드는 과정에 이 방식을 적용해 봤는데요, 작업 지시부터 건축 프로그램과 배치, 가구와 자산 놓기까지 순서대로 진행된다고 해요. 그 결과 레이아웃의 품질과 만드는 속도가 크게 좋아졌다는 장점이 있는데, 구체적으로는 인피니겐 인도어스(Infinigen Indoors)와 비교했을 때 블라인드 비교에서 사용자의 70%가 이 결과를 더 선호했고 속도는 450배나 빨랐다고 합니다. 대신 언어 모델을 쓸 때 드는 비용은 개발할 때 한 번에 낸다는 특징도 같이 따라온다는 겁니다.",
+            "topic": "언어 모델을 활용해 재사용 가능한 프로그램을 짜고 판별 에이전트로 검증하는 적대적 절차적 모델링(APM)으로 건물 실내 3D 장면의 품질과 속도를 크게 높였다는 연구예요.",
+            "one_line": "프로그램 기반으로 3D 건물을 만드는 APM 모델을 개발해 속도와 품질을 높였어요.",
             "topic_tag": "AI 모델·학습법",
             "limit": ""
           },
@@ -13798,37 +15434,1052 @@ window.PANEL_DATA = {
             "limit_ok": null,
             "show_limit": false
           },
-          "authors": "Yihang Chen, Lin-Zhuo Chen, Jian Gao, Jiacheng Dong, Yao Yao, Nan Xue, Xing Zhu, Yujun Shen, Yinghao Xu",
+          "authors": "Fedor Rodionov, Christian Stippel, Michael Birsak, Florian Rist, Ivan Viola, John Femiani, Peter Wonka",
           "categories": [],
           "comments": 1,
-          "pdf": "https://arxiv.org/pdf/2611.36099"
+          "pdf": "https://arxiv.org/pdf/2611.40922"
         },
         {
-          "canon_id": "2611.35735",
-          "title": "FiatLux: Video Relighting with Lightgrams and Reciprocal Illumination Learning",
+          "canon_id": "2611.39694",
+          "title": "Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents",
           "field": "허깅페이스",
           "sources": [
             "허깅페이스"
           ],
           "links": {
-            "hf": "https://huggingface.co/papers/2611.35735",
-            "arxiv": "https://arxiv.org/abs/2611.35735"
+            "hf": "https://huggingface.co/papers/2611.39694",
+            "arxiv": "https://arxiv.org/abs/2611.39694"
           },
-          "published": "2026-11-26",
-          "first_seen": "2026-12-01",
+          "published": "2026-11-29",
+          "first_seen": "2026-12-02",
           "backlog": false,
-          "hf_upvotes": 9,
-          "score": 1.9,
-          "score_why": "추천 9 → +0.9 · 오늘 +1",
+          "hf_upvotes": 8,
+          "score": 1.8,
+          "score_why": "추천 8 → +0.8 · 오늘 +1",
           "state": "풀이 끝",
           "keywords": [],
           "ai": {
-            "easy1_title": "그동안 영상 조명 바꿀 때 실시간으로 보기도 어렵고 세밀하게 다루기도 힘들었는데요",
-            "easy1_desc": "연구진은 기존의 비디오 재조명 방식이 실시간 반응이 없어서 미리 보기가 힘들고, 시간과 공간을 세밀하게 조절하기도 어려워서 원하는 대로 고치기 힘들었다고 밝혔어요. 게다가 실제 세상에서 찍은 짝 지어진 영상 데이터가 부족해서 진짜 같은 영상을 만들기 까다로웠다는 건데요. 쉽게 말하면, 편집하기가 너무 답답하고 참고할 자료도 모자랐던 셈이에요.",
-            "easy2_title": "라이트그램을 쓰고 상호 조명 학습을 도입해서 실시간으로 자연스럽게 조명을 바꾸도록 만들었습니다",
-            "easy2_desc": "그래서 연구진은 라이트그램이라는 픽셀 맞춤형 표현 방식을 도입해 실시간으로 미리 보면서 여러 조명과 입체 궤적을 빠르게 고칠 수 있게 만들었는데요. 여기에 상호 조명 학습이라는 세 단계 교육 과정을 더해, 부족한 실제 영상 데이터 속에서도 가상 데이터부터 시작해 점진적으로 실력을 키워 나간다는 거예요. 화질이 좋아지고 시간 흐름에 따라 흔들리지 않는 장점이 있는데, 대신 모델이 스스로 추정하는 라이트그램에 의존해서 학습한다는 점도 같이 따라온다는 겁니다.",
-            "topic": "라이트그램과 상호 조명 학습을 활용해 실시간으로 비디오 조명을 다루고 시공간 일관성을 지키는 대화형 비디오 재조명 시스템에 대한 연구예요.",
-            "one_line": "실시간 조명 조절을 위한 대화형 비디오 재조명 시스템과 상호 조명 학습법을 개발했어요.",
+            "easy1_title": "반복되는 모델의 기억 공간이 왜 부족해졌나 봤더니",
+            "easy1_desc": "연구진은 반복 구조를 쓰는 트랜스포머 모델에서 연산 깊이가 깊어질수록 핵심 기억 공간인 KV 캐시가 같이 늘어나는 문제를 살펴봤는데요. 시퀀스를 거듭 처리하다 보니 기억해야 할 정보 중에 겹치는 부분과 단계별로 따로 필요한 부분이 섞여 있다는 걸 확인했어요. 쉽게 말하면, 매번 똑같은 정보를 반복해서 저장하느라 공간을 낭비하고 있었다는 말이에요.",
+            "easy2_title": "기억을 공용과 단계별로 나눠서 공간을 줄여 봤습니다",
+            "easy2_desc": "그래서 연구진은 모든 층과 반복에서 함께 쓰는 공용 기반과 단계별 압축 잠재 변수를 따로 분리하는 토큰 고정 잠재 주의(TALA) 방식을 제안했는데요. 이렇게 했더니 기존 반복 트랜스포머와 비교해서 KV 캐시는 대략 12배 압축되면서 학습 연산량은 28.4% 줄어들고 검증 성능은 더 높아지는 결과를 보였어요. 저장 공간은 크게 아끼면서 오히려 모델 품질은 좋아진다는 장점이 있는 반면, 구조가 복잡해진다는 점도 같이 따라온다는 겁니다.",
+            "topic": "반복형 트랜스포머 모델에서 메모리 공용화를 통해 KV 캐시 병목 현상을 해결하는 토큰 고정 잠재 주의(TALA) 기법에 대한 연구예요.",
+            "one_line": "메모리 공유 기반의 TALA 기법으로 KV 캐시 병목을 해결했어요.",
+            "topic_tag": "AI 모델·학습법",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                false
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "5/6",
+            "evidence_all": false,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Dehong Zheng, Tong Zhu, Yunkai Chai, Xiaoyang Chen, Zefeng He, Zhe Xu, Xuyang Hu, Xinyu Zhang, Zongliang Wu, Zhongzhi Zhang, Yafu Li, Yu Cheng",
+          "categories": [],
+          "comments": 1,
+          "pdf": "https://arxiv.org/pdf/2611.39694"
+        },
+        {
+          "canon_id": "2611.37727",
+          "title": "Granite Docling V2: Technical Report",
+          "field": "허깅페이스",
+          "sources": [
+            "허깅페이스"
+          ],
+          "links": {
+            "hf": "https://huggingface.co/papers/2611.37727",
+            "arxiv": "https://arxiv.org/abs/2611.37727"
+          },
+          "published": "2026-11-27",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": 8,
+          "score": 1.8,
+          "score_why": "추천 8 → +0.8 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "문서의 구조를 못 살리고 텍스트만 뭉개던 게 문제였어요",
+            "easy1_desc": "연구진은 문서 이미지에서 글자만 대충 뽑아내던 기존 방식 대신, 구조와 읽는 순서까지 그대로 살리는 비전-언어 모델 Granite Docling V2를 발표했는데요. 이 모델은 제목이나 표, 수식 같은 모든 요소를 DocLang이라는 구조화된 마크업 언어로 바꾼다는 겁니다. 뭔 소리냐면, 위치 좌표를 하나의 토큰으로 압축해서 HTML보다 훨씬 적은 토큰만 쓴다는 말이에요. 쉽게 말하면, 문서의 겉모습과 내용을 한 덩이로 정확하게 담아내겠다는 겁니다.",
+            "easy2_title": "구조를 살리는 토큰 압축과 4단계 학습법을 도입해 정확도를 높였어요",
+            "easy2_desc": "그래서 연구진은 비전-언어 정렬부터 사전 학습, 미세 조정, 강화 학습까지 총 네 단계에 걸쳐 모델을 훈련시켰는데요. 500M 모델에는 촘촘한 페이지에만 비전 토큰을 더 주는 라우터를 넣고, 2B 모델은 더 빠르게 해독하도록 압축했다는 겁니다. 데이터와 평가까지 모두 DocLang 하나로 통일해서 평가한다는 장점이 있는데, 대신 기존 벤치마크와는 점수를 직접 비교할 수 없다는 점도 같이 따라온다는 겁니다. 쉽게 말하면, 새로운 기준으로 문서를 통째로 읽는 방식을 완성한 셈이에요.",
+            "topic": "문서의 구조와 텍스트를 동시에 보존하는 비전-언어 모델 Granite Docling V2의 구조와 학습 방법이에요.",
+            "one_line": "문서 구조를 살리는 비전 모델 Granite Docling V2를 개발했어요.",
+            "topic_tag": "AI 모델·학습법",
+            "limit": "공개 벤치마크의 정답을 수정했기 때문에 기존에 보고된 점수와는 비교할 수 없습니다."
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": true,
+            "show_limit": true
+          },
+          "authors": "Ahmed Nassar, Matteo Omenetti, Christoph Auer, Cesar Berrospi Ramis, Michele Dolfi, Said Gürbüz, Viktor Kuropiatnyk, Nikolaos Livathinos, Maksym Lysak, Ingmar Meijer, Tim Strohmeyer, Panos Vagenas, Valery Weber, Ahmetcan Yavuz, Daniel DeAlcala, Peter El Hachem, Vittorio Pippi, Emmanuele Vivoli, Pete",
+          "categories": [],
+          "comments": 1,
+          "pdf": "https://arxiv.org/pdf/2611.37727"
+        },
+        {
+          "canon_id": "2611.34067",
+          "title": "When to Respond, Where to Ground: Streaming 3D Affordance Grounding",
+          "field": "허깅페이스",
+          "sources": [
+            "허깅페이스"
+          ],
+          "links": {
+            "hf": "https://huggingface.co/papers/2611.34067",
+            "arxiv": "https://arxiv.org/abs/2611.34067"
+          },
+          "published": "2026-11-25",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": 8,
+          "score": 1.8,
+          "score_why": "추천 8 → +0.8 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "언제 대답하고 어디를 짚어야 할지 몰랐던 문제",
+            "easy1_desc": "연속으로 들어오는 영상과 말에 맞춰 로봇이 언제 대답하고 어디를 만져야 할지 찾아내는 건데요, 지금까지 나온 기술들은 전체 화면이 다 보인다고 가정하거나 말을 알아듣는 인공지능(AI)이 3차원 위치를 세밀하게 짚지 못하는 한계가 있었거든요. 뭔 소리냐면, 상황이 실시간으로 흘러가는데도 언제 대답할지 타이밍을 잡기 어렵고 어디를 가리켜야 할지 정확히 알기 힘들었다는 말이에요.",
+            "easy2_title": "시각 증거를 바탕으로 대답 타이밍과 위치를 동시에 찾는 법",
+            "easy2_desc": "그래서 연구진은 화면에서 얻은 시각 증거를 가지고 대답할 타이밍과 부품 위치를 함께 정하는 스트림에프(StreamAff)라는 전략을 내놨는데요, 모델이 읽어들인 영상 조각의 점수를 매겨 기다릴지 대답할지 정하고 가장 점수가 높은 조각에서 위치를 고르는 방식이에요. 과거 화면을 다시 볼지 새로운 증거를 기다릴지 정하는 조건부 되돌아보기 정책을 써서 정확도를 높였다는 장점이 있는데, 대신 모델이 스스로 증거를 잘 따져봐야 한다는 조건이 붙는다는 겁니다.",
+            "topic": "실시간 3차원 영상 스트림에서 언어 요청에 맞춰 대답 시점과 기능적 부품 위치를 함께 찾아내는 방법과 평가 기준을 제안한 연구예요.",
+            "one_line": "실시간 3차원 영상에서 대답 시점과 부품 위치를 찾는 전략과 평가법을 개발했어요.",
+            "topic_tag": "AI 모델·학습법",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Wenting Luan, Weilong Yan, Siqi Lu, Ming Li, Beibei Lin, Yongbin Zheng, Robby T. Tan",
+          "categories": [],
+          "comments": 1,
+          "pdf": "https://arxiv.org/pdf/2611.34067"
+        },
+        {
+          "canon_id": "2611.40240",
+          "title": "Clipstral: Image, Video, and Multilingual Text Embedder",
+          "field": "허깅페이스",
+          "sources": [
+            "허깅페이스"
+          ],
+          "links": {
+            "hf": "https://huggingface.co/papers/2611.40240",
+            "arxiv": "https://arxiv.org/abs/2611.40240"
+          },
+          "published": "2026-11-30",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": 7,
+          "score": 1.7,
+          "score_why": "추천 7 → +0.7 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "그동안 이미지와 영상, 여러 언어까지 한 번에 잘 다루는 작고 공개된 모델이 없었는데요",
+            "easy1_desc": "연구진은 이미지와 영상이 크기도 제각각이고 설명도 길며 언어도 다른 복잡한 데이터들을 한데 묶어 찾고 분류하는 데 1.2B 크기의 공개된 듀얼 인코더 모델인 클립스트랄(Clipstral)을 만들어 봤는데요. 비전 타워는 이미지 원본 해상도와 비율 그대로 처리하고 가벼운 시공간 인코더로 영상까지 아우르며, 텍스트 타워는 여러 언어의 길고 짧은 문장들을 모두 임베딩하는 방식이에요. 쉽게 말하면, 다양한 멀티미디어 자료를 하나의 공유된 공간에 매끄럽게 담아내기 위해 고안된 셈이라는 말이에요.",
+            "easy2_title": "만들어 봤더니 크기가 더 큰 모델들과 맞먹는 성능을 보여줬다고 해요",
+            "easy2_desc": "37개의 이미지 및 영상 벤치마크로 성능을 비교해 봤더니, 클립스트랄은 이미지와 영상 검색에서 가장 뛰어났고 긴 설명과 다국어 검색에서도 앞서 나갔다고 하는데요. 분류 성능에서도 1.7배에서 2배 더 큰 모델들의 뒤를 이어 2위를 차지했다고 해요. 다만 원본 고해상도 이미지 속 세부적인 디테일을 인식하는 과제에서는 평가된 모든 모델이 무작위 선택 수준에 머물러 여전히 해결해야 할 과제로 남아 있다는 점도 같이 보여준다는 겁니다.",
+            "topic": "이미지, 영상, 다국어 텍스트를 하나의 공유된 공간에 임베딩하여 검색과 분류 성능을 높인 오픈소스 모델 클립스트랄을 소개하고 성능을 평가한 연구예요.",
+            "one_line": "이미지와 영상, 다국어 텍스트를 함께 다루는 클립스트랄 모델을 개발하고 성능을 검증했어요.",
+            "topic_tag": "AI 모델·학습법",
+            "limit": "고해상도 이미지의 작은 디테일을 인식하는 것은 평가된 모든 모델에서 여전히 해결되지 않은 문제로 남아 있어요."
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [
+              "easy1_title 한 줄 아님/너무 김(48자)"
+            ],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": true,
+            "show_limit": true
+          },
+          "authors": "Umberto Tomasini, Federico Baldassarre, Rupert Menneer, Matthieu Futeral, Josselin Somerville Roberts, Matthieu André, Hugo Thimonier, Sean Cha, Kilian Tep, Emmanuel Gottlob, Tomas Hodan, Sagar Vaze, Aaron Buhendwa, Abdelaziz Bounhar, Abhijeet Somani, Aditi Kabra, Adrian Valente, Adrien Petralia, Ad",
+          "categories": [],
+          "comments": 1,
+          "pdf": "https://arxiv.org/pdf/2611.40240"
+        },
+        {
+          "canon_id": "2611.41862",
+          "title": "Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards",
+          "field": "허깅페이스",
+          "sources": [
+            "허깅페이스"
+          ],
+          "links": {
+            "hf": "https://huggingface.co/papers/2611.41862",
+            "arxiv": "https://arxiv.org/abs/2611.41862"
+          },
+          "published": "2026-11-30",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": 5,
+          "score": 1.5,
+          "score_why": "추천 5 → +0.5 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "학습과 추론 사이에 생기는 엇박자 문제가 있었는데요",
+            "easy1_desc": "강화학습에서 학습과 추론이 서로 어긋나는 문제가 성능을 깎아먹는 골칫거리였다고 해요. 지금까지는 효율을 맞추려고 덜 완벽한 샘플러를 쓰다 보니 트레이너의 기울기에 오차가 생긴다고 보고 그 오차를 고치는 데 집중했는데요. 뭔 소리냐면, 문제를 풀 때 쓰는 추론 모델과 가르치는 모델이 서로 발을 잘 못 맞추고 있었다는 말이에요. 결국 진짜 중요한 건 테스트할 때의 샘플러 성능인데, 지금까지는 엉뚱한 곳을 고치고 있었다는 겁니다.",
+            "easy2_title": "트레이너를 고치지 않고 샘플러를 직접 훈련하는 방식을 썼는데요",
+            "easy2_desc": "그래서 연구진은 트레이너 대신 샘플러 자체를 키우는 쪽으로 판을 다시 짰는데요. 샘플러의 숨겨진 상태와 로짓, 라우팅 결정을 트레이너의 순전파에 다시 집어넣어 진짜 기울기를 더 정확하게 흉내 내는 샘플러 리플레이(Sampler Replay) 알고리즘을 내놓았어요. 양자화나 가중치 흔들림 같은 심한 엇박자 속에서도 학습을 안정적으로 잡아준다는 장점이 있는데, 대신 내부 상태를 다시 불러오는 추가 작업이 따라온다는 점도 같이 생기는 셈이에요. 쉽게 말하면, 가르치는 사람을 맞추는 대신 시험을 보는 학생 자체를 직접 훈련하겠다는 말이에요.",
+            "topic": "검증 가능한 보상을 쓰는 강화학습에서 학습과 추론의 어긋남을 풀기 위해 샘플러를 직접 훈련하는 샘플러 리플레이 알고리즘을 제안한 연구예요.",
+            "one_line": "학습과 추론의 어긋남을 풀기 위해 샘플러 리플레이를 제안했어요.",
+            "topic_tag": "AI 모델·학습법",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Milad Aghajohari, Kamran Chitsaz, Sarath Chandar, Alessandro Sordoni, Michael Noukhovitch, Aaron Courville",
+          "categories": [],
+          "comments": 1,
+          "pdf": "https://arxiv.org/pdf/2611.41862"
+        },
+        {
+          "canon_id": "2611.37211",
+          "title": "Long-horizon Compositional Manipulation via Meta-Network Dynamic Adaptation",
+          "field": "허깅페이스",
+          "sources": [
+            "허깅페이스"
+          ],
+          "links": {
+            "hf": "https://huggingface.co/papers/2611.37211",
+            "arxiv": "https://arxiv.org/abs/2611.37211"
+          },
+          "published": "2026-11-27",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": 5,
+          "score": 1.5,
+          "score_why": "추천 5 → +0.5 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "기존의 로봇 정책으로 긴 과제를 해결하는 게 왜 어려웠나",
+            "easy1_desc": "시각-언어-행동(VLA) 정책이 모방 데이터로 로봇의 행동 범위를 넓혀왔는데요. 새로운 긴 과제에 적응하려면 하나의 정책이 여러 기술을 알아내고 순서를 정해 실행해야 해서 까다롭다는 거예요. 뭔 소리냐면, 새로운 과제 조합을 마주하면 로봇이 갈피를 잡기 어렵다는 말이에요.",
+            "easy2_title": "가중치 공간에서 기술을 조합해 새로운 과제에 적응했다",
+            "easy2_desc": "그래서 연구진은 SPELL이라는 기술 수준의 매개변수 인코딩 프레임워크를 도입해 가중치 공간에서 과제별 적응을 조합했는데요. 언어 지시와 시각적 시연을 바탕으로 필요한 어댑터를 생성하고, 과제가 진행됨에 따라 적절한 기술 어댑터를 동적으로 활성화하는 방식이에요. 목표 과제의 행동 라벨이나 테스트 시점의 기울기 업데이트 없이도 보지 못한 과제 조합에 적응할 수 있는 장점이 있는데, 대신 개별 기술에 대한 기존 로... (생략)",
+            "topic": "가중치 공간에서 기술 수준의 어댑터를 조합해 로봇의 긴 과제 수행 능력을 높이는 SPELL 프레임워크를 제안한 논문이에요.",
+            "one_line": "로봇의 긴 과제 적응을 위한 SPELL 프레임워크를 제안했어요.",
+            "topic_tag": "제어·로봇",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "제어·로봇",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Christian Bianchi, Mehdi Amlal, Alessio Palma, Matteo Gioia, Edoardo Ensoli, Alessio Sampieri, Andrea Roberti, Fabio Galasso, Luca Franco",
+          "categories": [],
+          "comments": 1,
+          "pdf": "https://arxiv.org/pdf/2611.37211"
+        },
+        {
+          "canon_id": "2611.40949",
+          "title": "Will It Render? Learned Attention Steering for Object Presence in Text-to-Video",
+          "field": "허깅페이스",
+          "sources": [
+            "허깅페이스"
+          ],
+          "links": {
+            "hf": "https://huggingface.co/papers/2611.40949",
+            "arxiv": "https://arxiv.org/abs/2611.40949"
+          },
+          "published": "2026-11-30",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": 4,
+          "score": 1.4,
+          "score_why": "추천 4 → +0.4 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "요청한 물건을 자꾸 빼먹는 비디오 생성 모델의 한계를 봤습니다",
+            "easy1_desc": "텍스트 기반 비디오 생성 모델들이 점점 더 진짜 같은 영상을 만들어내는데요, 문제는 프롬프트에 적어준 물건들을 영상 안에 다 담아내지 못하는 경우가 많다는 거예요. 특히 영상에 들어가야 할 물건이 많아질수록 이런 문제가 더 자주 생긴다는 말이에요. 그동안은 모델을 처음부터 다시 가르치는 대신 중간 과정의 주의 집중 지도(cross-attention map)를 손보는 방법들을 썼는데요, 문제는 이게 진짜 물건이 그려졌는지를 직접 보는 게 아니라 간접적인 통계에만 의존했다는 겁니다. 쉽게 말하면, 뭘 그려야 할지 알면서도 엉뚱하게 놓치기 일쑤였다는 셈이에요.",
+            "easy2_title": "중간 과정을 직접 조준하는 앗스티어를 만들어 정확도를 높였습니다",
+            "easy2_desc": "그래서 연구진은 중간 단계의 주의 집중 지도에서 물건이 제대로 그려질지를 직접 예측하는 모델인 앗스티어(AttnSteer)를 제안했는데요, 3만 7천 개(37k)의 적은 매개변수만 쓰고도 생성 모델 스스로의 궤적 안에서 학습했다는 거예요. 방법은 자동으로 찾아낸 감지기(detector) 라벨을 가지고 중간 과정을 곧바로 조절하는 방식인데요, 이렇게 했더니 비디오 품질을 유지하면서도 모든 물건을 다 그려내는 정확도가 껑충 뛰었다는 겁니다. LTX-2 모델에서는 51.1%에서 75.5%로 올랐고, 완2.1(Wan2.1)에서는 40.4%에서 59.9%로, 콕스비디오엑스(CogVideoX)에서는 56.1%에서 65.9%로 높아졌다는 점이 장점이에요. 대신 추가적인 추론 단계의 개입이 들어가기 때문에 전체 연산 구조가 조금 복잡해질 수 있다는 조건도 함께 따른다는 말입니다.",
+            "topic": "비디오 생성 모델이 프롬프트에 적힌 모든 물건을 정확하게 그려내도록 중간 과정의 주의 집중 지도를 학습을 통해 조절하는 앗스티어 모델에 대한 내용이에요.",
+            "one_line": "중간 집중 지도를 학습해 비디오 생성 정확도를 높였어요",
+            "topic_tag": "AI 모델·학습법",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [
+              "3",
+              "7"
+            ],
+            "format": [],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Ben Fishman, Dvir Samuel, Gal Chechik, Idan Schwartz",
+          "categories": [],
+          "comments": 1,
+          "pdf": "https://arxiv.org/pdf/2611.40949"
+        },
+        {
+          "canon_id": "2611.38972",
+          "title": "Beyond Task Success: A Tool-Use Agent Efficiency Benchmark",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI",
+            "허깅페이스"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38972",
+            "hf": "https://huggingface.co/papers/2611.38972"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": 4,
+          "score": 1.4,
+          "score_why": "추천 4 → +0.4 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "도구를 쓰는 에이전트들이 어떻게 일하는지 몰라서 벤치마크를 만들었어요",
+            "easy1_desc": "영수증을 처리하는 인공지능 에이전트가 여러 영수증을 한꺼번에 보거나 계산을 번갈아 가며 하는 등 다양한 방식으로 일을 해내는데요. 이렇게 올바른 결론에 이르더라도 일을 처리하는 과정이나 행동 방식은 저마다 다르게 나타난다는 겁니다. 뭔 소리냐면, 단순히 정답을 맞혔는지만 보는 것으로는 에이전트가 어떤 방식을 쓰는지 알기 어렵다는 말이에요. 결국 에이전트를 제대로 이해하려면 최종 결과뿐만 아니라 외부 도구와 상호작용하는 과정까지 함께 살펴봐야 한다는 겁니다.",
+            "easy2_title": "191개의 과제로 모델들의 도구 사용 효율성을 낱낱이 평가해 봤어요",
+            "easy2_desc": "그래서 연구진은 최종 정답은 물론 증거를 모으는 과정까지 평가할 수 있는 191개 과제로 이루어진 멀티모달 벤치마크인 TAE-Bench를 새롭게 도입했는데요. 모든 모델이 같은 도구 환경에서 작동하도록 통제해서 프레임워크에 따른 차이를 없앴다는 거예요. 이렇게 해 봤더니 성능이 더 뛰어난 모델들은 대체로 불필요한 호출이나 중간 작업을 줄이는 경향이 나타났는데요. 다만 모든 모델이 똑같은 일괄 처리 방식을 채택하는 것은 아니라는 점도 함께 드러났다는 겁니다.",
+            "topic": "인공지능 에이전트가 도구를 사용하는 행동 방식과 효율성을 평가하기 위해 191개 과제로 이루어진 멀티모달 벤치마크를 소개하는 내용이에요.",
+            "one_line": "에이전트 도구 사용 효율성을 평가하는 TAE-Bench를 도입했어요.",
+            "topic_tag": "AI 안전·평가",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 안전·평가",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Yu Liu, Yuedong Tan, Zhilin Liu, Zhiwei Yang, Zheyuan Deng, Hanqi Feng, Wenxiao Zhang, Kunyu Peng, Radu Timofte, Youxing LI, Zixiang Peng, Di Wen, Junwei Zheng, Ruiping Liu, Yufan Chen, Guobin Zhao, Minheng Wu, Wenhao Guo, Zhiyuan Ma, Weitong Kong, Ruodi Zhang, Haiwen Sun, Jiazhen Meng, Qingshuo Lyu",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": 2,
+          "pdf": "https://arxiv.org/pdf/2611.38972"
+        },
+        {
+          "canon_id": "2611.41803",
+          "title": "Art2Sim: Learning Physically Executable Full-Body Humanoid Interaction with Articulated Objects from Video Priors",
+          "field": "허깅페이스",
+          "sources": [
+            "허깅페이스"
+          ],
+          "links": {
+            "hf": "https://huggingface.co/papers/2611.41803",
+            "arxiv": "https://arxiv.org/abs/2611.41803"
+          },
+          "published": "2026-11-30",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": 3,
+          "score": 1.3,
+          "score_why": "추천 3 → +0.3 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "눈으로만 그럴듯해 보이는 영상 속 행동을 실제 물리 법칙에 맞게 구현하는 게 문제였습니다",
+            "easy1_desc": "사람과 사물이 함께 나오는 영상을 보면 눈에는 자연스러워 보이지만, 그대로 따라 하면 실제로 움직이기 어렵다는 문제가 있었는데요. 특히 문이나 서랍처럼 관절이 있는 사물과 휴머노이드(인간형 로봇)가 상호작용할 때는, 로봇이 사물의 움직이는 부위에 정확히 닿은 채로 수동 관절을 밀어내야 해서 훨씬 까다롭다는 거예요. 쉽게 말하면, 영상 속 동작이 화면에서는 그럴듯해 보여도 물리적으로 구현하기는 쉽지 않다는 말입니다.",
+            "easy2_title": "영상을 물리적 기술로 바꾸는 기술을 개발해 성공률을 크게 끌어올렸습니다",
+            "easy2_desc": "그래서 연구진은 단일 카메라 영상과 관절 사물 데이터를 휴머노이드의 물리적 기술로 바꿔주는 파이프라인인 Art2Sim을 선보였는데요. 접촉 정보를 바탕으로 관절의 움직임을 추적하고, 사전 훈련된 전체 신체 추적기 위에 잔차 정책을 학습시키는 방식을 썼다는 겁니다. 그 결과, 실제 영상에서의 실행 성공률이 가장 강력한 기존 물리 기반 기준 모델의 38.6%에서 68.1%로 크게 높아졌다는 장점이 있는데요, 대신 사물별로 다양한 궤적에 맞춰 정책을 다듬어야 한다는 점도 같이 따라온다는 겁니다.",
+            "topic": "관절이 있는 사물과 인간형 로봇의 상호작용 영상을 실제 물리 환경에서 실행할 수 있는 기술인 Art2Sim을 개발하고 그 성능을 검증한 내용입니다.",
+            "one_line": "영상을 로봇의 물리적 기술로 바꾸는 Art2Sim을 개발했어요.",
+            "topic_tag": "제어·로봇",
+            "limit": "예비 실험 단계에서 정책 증류와 휴머노이드 로봇 재타겟팅에 대한 가능성만 확인했으며, 실제 로봇에 대한 광범위한 적용은 아직 남은 과제로 보입니다."
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [
+              "easy1_title 한 줄 아님/너무 김(49자)"
+            ],
+            "flags": [],
+            "tag": "제어·로봇",
+            "limit_ok": true,
+            "show_limit": true
+          },
+          "authors": "Hang Ye, Yuan Xu, Baiting Zhan, Jinlu Zhang, Tianshu Wu, Qin Xu, Hao Dong, Yizhou Wang",
+          "categories": [],
+          "comments": 1,
+          "pdf": "https://arxiv.org/pdf/2611.41803"
+        },
+        {
+          "canon_id": "2611.39968",
+          "title": "Measure Then Revise: Budgeted Compute Routers From a Harness Self-Improvement Loop",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI",
+            "허깅페이스"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39968",
+            "hf": "https://huggingface.co/papers/2611.39968"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": 3,
+          "score": 1.3,
+          "score_why": "추천 3 → +0.3 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "무엇이 문제였나: 좋아진 줄 알았더니 숨겨진 비용과 한계가 있었다",
+            "easy1_desc": "연구진이 언어 모델 주변의 프롬프트와 코드를 자동으로 고치는 방법을 살펴봤는데요, 신기하게도 안 보던 새로운 작업에서는 성능이 $-3.0$에서 $0.2$ 퍼센트포인트밖에 안 좋아졌다는 거예요. 알고 보니 이전 연구들은 일반화 능력이나 추론 비용, 평가할 때 생기는 노이즈를 자주 놓쳤다는 말이에요. 75번의 전체 과정 실행과 966개의 하네스를 직접 뜯어봤더니, 기존 방식만으로는 진짜 실력이 얼마나 늘었는지 알기 어렵다는 셈이에요.",
+            "easy2_title": "그래서 무엇을 했고 무엇이 달라졌나: 예산을 아끼는 새로운 방법을 만들었다",
+            "easy2_desc": "그래서 연구진은 추론 수준마다 실제로 쓰는 토큰 양을 먼저 재고, 비싼 라우터를 버리는 대신 고쳐 쓰는 '측정 후 수정(measure-then-revise)'이라는 방법을 내놓았는데요. 이렇게 했더니 예산을 초과하는 문제가 38번에서 2번으로 뚝 떨어졌고, 헛되이 버려지는 탐색 과정도 $53\\%$ 줄었다는 거예요. 예산을 아끼면서 성능을 높일 수 있다는 장점이 생겼는데, 대신 고치는 과정에 손이 한 번 더 간다는 점도 같이 따라온다는 겁니다.",
+            "topic": "언어 모델의 하네스 자동 개선 과정에서 나타나는 한계를 짚어보고, 파이썬 기반의 연산 라우터와 측정 후 수정 방법을 통해 성능과 예산을 함께 잡는 방식을 다룬 연구예요.",
+            "one_line": "토큰 예산을 지키는 연산 라우터 개선법을 제안했어요.",
+            "topic_tag": "AI 모델·학습법",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Tanmay Sah, Dolly Sah, Harshul Jain, Tanya Sah, Saroj Pradhan",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": 2,
+          "pdf": "https://arxiv.org/pdf/2611.39968"
+        },
+        {
+          "canon_id": "2611.41711",
+          "title": "From Knowing to Judging Temporal Relations in Video LLM-as-a-Judge via Self-Generated Comparisons",
+          "field": "허깅페이스",
+          "sources": [
+            "허깅페이스"
+          ],
+          "links": {
+            "hf": "https://huggingface.co/papers/2611.41711",
+            "arxiv": "https://arxiv.org/abs/2611.41711"
+          },
+          "published": "2026-11-30",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": 2,
+          "score": 1.2,
+          "score_why": "추천 2 → +0.2 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "비디오 AI가 사건 순서를 알면서도 단독 평가에서는 틀리는 이유를 파악해 봤습니다",
+            "easy1_desc": "연구진은 비디오 대형 언어 모델(video LLM)이 비교 질문에는 답하면서도 단독 평가는 틀리는 이유를 표현 탐색과 점수 분해로 조사해 봤는데요, 숨은 상태에 시간 정보가 있어도 단독 점수는 사건 내용 일치에만 치우친다는 겁니다. 비디오 안에서는 순서 선호가 약하고 비디오 사이에서는 점수 차이가 시간 차이를 가린다는 말인데요. 쉽게 말하면, 순서를 알아도 점수 매기는 방식 때문에 제대로 써먹지 못한다는 겁니다.",
+            "easy2_title": "스스로 만든 비교로 시간 순서를 감독하는 TemporalJudge를 도입했습니다",
+            "easy2_desc": "그래서 연구진은 내용이 같은 비교를 스스로 만들어 시간 감독을 이끌어내는 템포럴저지(TemporalJudge) 프레임워크를 도입했는데요, 내용이 같은 진짜 주장과 순서를 바꾼 가짜 주장을 비교해 점수 차이를 줄이고 시간 순서를 직접 감독하는 방식이에요. 사람의 주석이나 시간 라벨 없이 훈련해 추론 시 각각의 주장을 따로 평가한다는 장점이 있는데요, 대신 신뢰도로 걸러낸 설명이나 보완용 내용 기준점을 잘 잡아야 한다는 조건도 같이 따라온다는 겁니다.",
+            "topic": "비디오 대형 언어 모델이 시간 관계를 제대로 판단하지 못하는 문제를 해결하기 위해 스스로 만든 비교 데이터를 활용하는 템포럴저지(TemporalJudge) 프레임워크를 제안하고 검증한 연구예요.",
+            "one_line": "비디오 AI의 시간 판단 오류를 잡는 자가 학습 프레임워크를 제안했어요.",
+            "topic_tag": "AI 모델·학습법",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Jiho Choi, Inha Kang, Seojeong Park, Seungjun Yu, Hyunjung Shim",
+          "categories": [],
+          "comments": 1,
+          "pdf": "https://arxiv.org/pdf/2611.41711"
+        },
+        {
+          "canon_id": "2611.41412",
+          "title": "Less Is More: Semantic Curation of Earth Observation Data for Self-Supervised Learning",
+          "field": "허깅페이스",
+          "sources": [
+            "허깅페이스"
+          ],
+          "links": {
+            "hf": "https://huggingface.co/papers/2611.41412",
+            "arxiv": "https://arxiv.org/abs/2611.41412"
+          },
+          "published": "2026-11-30",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": 2,
+          "score": 1.2,
+          "score_why": "추천 2 → +0.2 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "위성 사진 데이터가 넘쳐나는데 의미 있게 고른 적이 없었어요",
+            "easy1_desc": "지구 관측 파운데이션 모델은 방대한 위성 데이터를 바탕으로 사전 학습을 진행하는데요, 공간이 겹치는 부분이 정말 많다는 문제가 있거든요. 기존에는 사람이 직접 정한 지리적 규칙이나 메타데이터 위주로 데이터를 골라왔는데, 의미 단위로 데이터를 정돈하는 방식은 거의 쓰이지 않았다는 말이에요. 뭔 소리냐면, 컴퓨터 비전 분야에서는 이미 잘 통하는 방식을 위성 데이터에는 제대로 적용해 본 적이 없다는 겁니다.",
+            "easy2_title": "데이터의 1퍼센트만 골라 써도 성능이 더 좋아진다는 걸 확인했어요",
+            "easy2_desc": "연구진은 학습이 필요 없는 간단한 의미 기반 데이터 선정 방식인 지오셀렉트(GeoSelect)를 도입했는데요, 전체 데이터의 1퍼센트만 골라 써도 분류 성능은 2.4포인트 오르고 세분화 성능은 2.2 mIoU만큼 좋아진다는 걸 확인했다는 거예요. 데이터 양을 백분의 일로 크게 줄이면서도 오히려 성능은 더 높아진다는 장점이 있는데, 대신 사전에 얼린 모델의 특징 추출 결과에 성능이 좌우된다는 점도 있다는 겁니다. 쉽게 말하면, 적은 데이터로도 핵심만 똑똑하게 골라 쓸 수 있는 길을 열어 둔 셈이에요.",
+            "topic": "지구 관측 위성 데이터의 학습 효율을 높이기 위해 의미 기반 데이터 선정 방식인 지오셀렉트를 제안하고 성능을 평가한 연구예요.",
+            "one_line": "지구 관측 데이터를 의미 기반으로 골라내는 지오셀렉트를 제안했어요.",
+            "topic_tag": "AI 모델·학습법",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Guillaume Astruc, Nicolas Gonthier, Clément Mallet, Loic Landrieu",
+          "categories": [],
+          "comments": 1,
+          "pdf": "https://arxiv.org/pdf/2611.41412"
+        },
+        {
+          "canon_id": "2611.38385",
+          "title": "What Compact MoE Models Reveal About Coding Harnesses",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI",
+            "허깅페이스"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38385",
+            "hf": "https://huggingface.co/papers/2611.38385"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": 2,
+          "score": 1.2,
+          "score_why": "추천 2 → +0.2 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "같은 모델인데 도구에 따라 결과가 왜 다를까",
+            "easy1_desc": "연구진이 4개의 가벼운 오픈웨이트 혼합 전문가(MoE) 모델과 5가지 코딩 도구를 써서 코드 저장소 문제를 풀어봤는데요, 신기하게도 점수는 비슷한데 모델이 해결한 문제들은 서로 달랐거든요. 알고 보니 모델 자체뿐만 아니라 모델과 도구가 어떻게 손을 잡느냐가 결과에 큰 영향을 준다는 말이에요. 뭔 소리냐면, 도구 환경이 바뀌면 같은 AI도 전혀 다른 결과를 낼 수 있다는 겁니다.",
+            "easy2_title": "도구와 모델을 바꿔가며 차이를 낱낱이 파악해 봤다",
+            "easy2_desc": "그래서 연구진은 413개의 소프트웨어 엔지니어링 벤치마크 문제를 바탕으로 모델과 도구의 협력 관계를 구체적으로 파악해 봤는데요, 어떤 도구를 쓰느냐에 따라 계획이나 편집, 읽기에 쓰는 비중이 제각각 달라진다는 것을 확인했어요. 도구를 잘 만나면 패치와 성공 사례가 늘어나는 장점이 있지만, 도구의 거절이나 실패에 대처하는 방식에서는 모델마다 차이가 난다는 점도 같이 드러난다는 겁니다. 쉽게 말하면, AI 코딩 성능을 높이려면 모델만 볼 게 아니라 둘의 조합을 세심하게 봐야 한다는 셈이에요.",
+            "topic": "코드 저장소 문제를 해결할 때 인공지능(AI) 모델과 코딩 도구의 협력 관계가 미치는 영향에 대한 연구예요.",
+            "one_line": "소형 AI 모델과 코딩 도구의 협력 관계를 분석했어요.",
+            "topic_tag": "AI 모델·학습법",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [
+              "5"
+            ],
+            "format": [],
+            "flags": [
+              "예측 의심: 앞으로 AI 코딩 도구를 설계할 때 중요한 밑거름이 될 것으로 보입니다."
+            ],
+            "tag": "AI 모델·학습법",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Pawel Zarzycki",
+          "categories": [
+            "cs.AI",
+            "cs.SE"
+          ],
+          "comments": 2,
+          "pdf": "https://arxiv.org/pdf/2611.38385"
+        },
+        {
+          "canon_id": "2611.35534",
+          "title": "SpecZip: Efficient Speculative Drafter Training on Compressed Hidden-State Caches",
+          "field": "허깅페이스",
+          "sources": [
+            "허깅페이스"
+          ],
+          "links": {
+            "hf": "https://huggingface.co/papers/2611.35534",
+            "arxiv": "https://arxiv.org/abs/2611.35534"
+          },
+          "published": "2026-11-26",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": 2,
+          "score": 1.2,
+          "score_why": "추천 2 → +0.2 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "오프라인 학습을 쓰려니 대용량 캐시가 디스크에 안 들어가더라고요",
+            "easy1_desc": "연구진은 EAGLE-3이나 DFlash 같은 추정 디코딩 드래프터를 타겟 모델의 숨겨진 상태로 학습시켜 왔는데요, 한 번만 계산해 두는 오프라인 방식이 매번 다시 계산하는 온라인 방식보다 GPU 시간을 2에서 3배나 아껴 준다는 장점이 있거든요. 그런데 일반 학습 말뭉치로 만들면 BF16 캐시 크기가 34에서 55 테라바이트에 달해서 8-GPU 노드의 로컬 디스크에 전혀 들어가지 않는다는 문제가 생기는 거예요. 이걸 키-값 캐시용 방법으로 줄여 보려고 했더니, 차원마다 비트를 똑같이 나누는 양자화 방식은 드래프터의 수용 길이를 크게 줄여 버린다는 단점도 함께 나타났다는 겁니다.",
+            "easy2_title": "압축하면서도 성능을 유지하는 SpecZip 시스템을 만들었어요",
+            "easy2_desc": "그래서 연구진은 주성분 분석과 역물 채우기 방식을 써서 비트를 분산에 맞게 나누고 불필요한 성분을 첫 번째 레이어에서 투영해 내보내는 SpecZip이라는 시스템을 제안했는데요, GPU에서 남긴 성분만 복원하고 학습과 복원을 겹쳐서 처리하기 때문에 압축 해제 시간이 학습 단계에 거의 보태지지 않는다는 거예요. 그 결과 16배 압축된 2.2에서 3.4 테라바이트짜리 캐시가 단일 노드에 들어가게 됐고, DFlash 드래프터는 122B 전문가 혼합 모델을 포함한 네 가지 타겟에서 기존 BF16 수용 길이의 99에서 101퍼센트를 그대로 유지했다고 합니다. 쉽게 말하면, 단일 로컬 디스크에서 오프라인 학습이 가능해지면서 온라인 학습보다 처리량이 1.95에서 3.25배까지 높아진 셈이라는 말이에요.",
+            "topic": "숨겨진 상태 캐시를 압축하면서도 추정 디코딩 드래프터의 성능을 유지하는 학습 시스템인 SpecZip을 제안한 연구예요.",
+            "one_line": "압축된 캐시에서 효율적으로 추정 디코딩 드래프터를 학습하는 시스템을 개발했어요.",
+            "topic_tag": "AI 모델·학습법",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Minsub Kim, Jaeeun Kil, Sungjae Lee, Jiwon Ryu, Jeongtae Lee, Hanbae Seo, Hoseung Kim, Sunghwan Shim, Jaegwang Lee, Hyunjoon Jeong, Junhee Yoo, Sunghyeon Woo",
+          "categories": [],
+          "comments": 1,
+          "pdf": "https://arxiv.org/pdf/2611.35534"
+        },
+        {
+          "canon_id": "2611.41905",
+          "title": "Scaffold3D: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction",
+          "field": "허깅페이스",
+          "sources": [
+            "허깅페이스"
+          ],
+          "links": {
+            "hf": "https://huggingface.co/papers/2611.41905",
+            "arxiv": "https://arxiv.org/abs/2611.41905"
+          },
+          "published": "2026-11-30",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": 1,
+          "score": 1.1,
+          "score_why": "추천 1 → +0.1 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "기존 방식은 왜 흐리멍덩했을까",
+            "easy1_desc": "한 방향에서 척 보고 3차원을 만들어내는 기존 방식들은 빠른 대신 각도마다 모양이 어긋나거나 세밀한 부분이 흐려지는 한계가 있었는데요, 그 이유는 전체적인 뼈대를 맞추는 기준이 모자라서 그렇다는 거예요. 그래서 연구진은 카메라 위치와 3차원 점들을 찾아내는 구조인 구조조정(SfM)을 도입해 봤더니, 이게 전체적인 뼈대를 단단하게 잡아주는 역할을 한다는 겁니다. 쉽게 말하면, 눈짐작으로 그리던 그림에 정확한 뼈대를 먼저 심어준 셈이에요.",
+            "easy2_title": "뼈대를 심어줬더니 무엇이 달라졌나",
+            "easy2_desc": "연구진은 SfM에서 뽑은 점 정보를 이미지 조각과 합쳐서 두 시점 간의 3차원 점 지도를 예측하는 Scaffold3D라는 방식을 선보였는데요, 이걸로 전역 정렬과 기준점을 맞추는 과정을 거쳤더니 표준 벤치마크인 ScanNet++, ETH3D, Tanks&Temples 등에서 기존 모델들보다 더 뛰어난 성능을 보여줬다는 겁니다. 특히 서로 겹치지 않거나 조금만 겹치는 구역에서 효과가 확실하다는 장점이 있는데, 대신 두 시점 기반 예측을 전체로 엮어내는 과정이 복잡해진다는 점도 같이 따라온다는 겁니다.",
+            "topic": "기존 다시점 3차원 복원 모델의 한계를 극복하기 위해 구조조정(SfM)의 뼈대 정보를 결합한 Scaffold3D 프레임워크를 제안하고 성능을 검증한 내용이에요.",
+            "one_line": "SfM 뼈대 정보를 결합한 Scaffold3D로 3차원 복원 성능을 높였어요.",
             "topic_tag": "영상·음성·멀티모달",
             "limit": ""
           },
@@ -13863,45 +16514,2005 @@ window.PANEL_DATA = {
             "evidence_all": true,
             "evidence_by_symbols": 0,
             "bad_numbers": [],
-            "format": [
-              "easy2_title 한 줄 아님/너무 김(52자)"
-            ],
+            "format": [],
             "flags": [],
             "tag": "영상·음성·멀티모달",
             "limit_ok": null,
             "show_limit": false
           },
-          "authors": "Zhiyang Guo, Yanni Zhang, Hanlei Guo, Haolin Lu, Alan Zhao, Ran Zhang",
+          "authors": "Frano Rajič, Yutong Chen, Haofei Xu, Zador Pataki, Marc Pollefeys, Siyu Tang",
           "categories": [],
           "comments": 1,
-          "pdf": "https://arxiv.org/pdf/2611.35735"
+          "pdf": "https://arxiv.org/pdf/2611.41905"
         },
         {
-          "canon_id": "2611.34920",
-          "title": "μ-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents",
+          "canon_id": "2611.41582",
+          "title": "Mixture of Looped Modalities",
           "field": "허깅페이스",
           "sources": [
             "허깅페이스"
           ],
           "links": {
-            "hf": "https://huggingface.co/papers/2611.34920",
-            "arxiv": "https://arxiv.org/abs/2611.34920"
+            "hf": "https://huggingface.co/papers/2611.41582",
+            "arxiv": "https://arxiv.org/abs/2611.41582"
           },
-          "published": "2026-11-25",
-          "first_seen": "2026-12-01",
+          "published": "2026-11-30",
+          "first_seen": "2026-12-02",
           "backlog": false,
-          "hf_upvotes": 7,
-          "score": 1.7,
-          "score_why": "추천 7 → +0.7 · 오늘 +1",
+          "hf_upvotes": 1,
+          "score": 1.1,
+          "score_why": "추천 1 → +0.1 · 오늘 +1",
           "state": "풀이 끝",
           "keywords": [],
           "ai": {
-            "easy1_title": "여럿이 쓰는 음성 AI는 각자 사생활과 권한을 지켜야 하는데요",
-            "easy1_desc": "연구진은 공용 공간의 음성 에이전트(Voice agents)가 여러 사용자의 복잡한 요구를 동시에 처리하면서도 개인 정보와 권한을 지켜야 하는데, 기존 평가는 세션 중에 사용자가 반응하는 상황을 잘 담아내지 못했다고 봤는데요. 그래서 상호작용하는 다중 사용자 음성 환경에서 함께 일을 끝내는지 평가하는 벤치마크인 뮤-벤치(μ-Bench)를 만들어 봤다는 겁니다. 쉽게 말하면, 여러 사람이 한 AI를 쓸 때 누가 어떤 권한이 있고 무엇을 원했는지 제대로 지키는지 시험해 볼 도구가 부족했다는 말이에요.",
-            "easy2_title": "공용 음성 에이전트를 시험해 보니 유료 모델은 60%를 넘겼지만 오픈 모델은 한참 낮았는데요",
-            "easy2_desc": "연구진은 20개 분야에서 100가지 시나리오와 800개 사례를 만들어 13개 음성 에이전트를 시험해 봤는데요. 상용(상용 시스템) 모델은 툴이 없을 때 62.24%, 툴이 있을 때 65.44% 성공률을 보였지만, 공개(오픈 웨이트) 모델은 20%를 넘지 못했다고 해요. 에이전트가 실패한 원인을 진단해 보니 공개 모델은 여러 번 대화할 때 누구 말인지 짚어내는 능력이 부족했고, 그룹 규모가 커질수록 성능이 떨어지는 장단점이 함께 나타났다는 겁니다.",
-            "topic": "공용 공간에서 여러 사용자의 요구를 동시에 처리하는 음성 에이전트의 성능을 평가하기 위해 상호작용 시뮬레이션 기반의 벤치마크인 뮤-벤치(μ-Bench)를 제안하고, 13개 모델을 시험한 결과를 다뤘어요.",
-            "one_line": "다중 사용자 음성 에이전트 평가용 뮤-벤치 개발 및 성능 분석",
+            "easy1_title": "멀티모달마다 깊이가 똑같아서 생기는 한계가 있었는데요",
+            "easy1_desc": "원래 멀티모달 트랜스포머는 모든 모달리티가 똑같은 블록과 깊이를 지나도록 되어 있었는데요. 연구진은 이걸 다르게 다루고 싶었던 건데, 모달리티마다 깊이가 묶여 있으면 필요한 만큼 깊이를 조절하기가 어렵거든요. 뭔 소리냐면, 텍스트와 이미지처럼 서로 다른 데이터가 각자 필요한 계산 양이 다른데도 똑같은 횟수만큼 억지로 반복해야 한다는 말이에요. 쉽게 말하면, 옷 한 벌로 여름과 겨울을 다 버티려니 비효율적이었던 셈이라는 겁니다.",
+            "easy2_title": "모달리티별로 깊이를 따로 떼어 내어 성능을 끌어올렸습니다",
+            "easy2_desc": "그래서 연구진은 믹스처 오브 루프드 모달리티(Mixture of Looped Modalities, MoLo)라는 생성형 트랜스포머를 만들어 봤는데요. 모달리티마다 가중치를 재사용하면서 각자의 깊이 격자에서 따로 돌게 만들었다는 겁니다. 이렇게 하면 만들어내는 모달리티는 반복할수록 성능이 좋아지는데, 조건을 주는 모달리티는 한 번만 거쳐도 충분하다는 장점이 생기거든요. 대신 구조가 복잡해진다는 점도 있지만, 적은 파라미터로도 성능이 크게 높아진다는 걸 확인했다는 거예요.",
+            "topic": "멀티모달리티마다 깊이를 다르게 조절해 재사용하는 믹스처 오브 루프드 모달리티(MoLo) 구조를 제안하고 그 성능을 확인한 연구예요.",
+            "one_line": "모달리티별로 깊이를 따로 조절하는 MoLo 모델을 개발했어요.",
+            "topic_tag": "AI 모델·학습법",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Pedro M. P. Curvo, Mohammad Mahdi Derakhshani, Gertjan J. Burghouts, Jan-Willem van de Meent, Cees G. M. Snoek",
+          "categories": [],
+          "comments": 1,
+          "pdf": "https://arxiv.org/pdf/2611.41582"
+        },
+        {
+          "canon_id": "2611.41554",
+          "title": "What Makes Decoder-Based Sentence Embeddings Strong? Rethinking Encoder and Decoder Architectures for Sentence Embeddings",
+          "field": "허깅페이스",
+          "sources": [
+            "허깅페이스"
+          ],
+          "links": {
+            "hf": "https://huggingface.co/papers/2611.41554",
+            "arxiv": "https://arxiv.org/abs/2611.41554"
+          },
+          "published": "2026-11-30",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": 1,
+          "score": 1.1,
+          "score_why": "추천 1 → +0.1 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "디코더가 원래 센 건지 그냥 많이 배워서 센 건지 몰랐어요",
+            "easy1_desc": "디코더 기반 거대 모델을 문장 임베딩(문장의 의미를 벡터로 바꾸는 것)에 쓸 때 성능이 좋다는 건 알았는데요, 이게 디코더 구조 자체가 뛰어나서 그런 건지 아니면 원래 학습을 엄청나게 많이 해서 그런 건지 정확하지 않았거든요. 그래서 연구진은 매개변수 개수와 토크나이저(문장을 토큰으로 쪼개는 도구)를 똑같이 맞춘 인코더와 디코더를 나란히 두고 비교해 봤어요. 그 결과, 똑같이 0에서 시작해서 20B(200억) 개 토큰으로 학습시켰을 때는 인코더 쪽이 디코더보다 일관되게 더 좋은 성능을 냈다는 거예요. 쉽게 말하면, 날것 상태에서는 인코더가 원래 더 유리하다는 말이에요.",
+            "easy2_title": "처음부터 만들면 인코더를 쓰고 남이 만든 걸 고칠 땐 디코더를 쓰세요",
+            "easy2_desc": "그래서 연구진은 디코더가 강한 이유는 구조 때문이라기보다 이미 엄청난 양인 10T(10조) 개 토큰으로 사전 학습을 거쳤기 때문이라고 밝혔는데요, 학습량이 많을수록 성능이 오르긴 하지만 100B(1000억) 개 토큰으로 학습한 모델과 18T(18조) 개 토큰으로 학습한 모델의 성능이 비슷해지는 걸 보면 학습량만으로는 다 설명되지 않는다는 점도 확인했어요. 또한 단어 조각을 맞추는 것보다 문장 전체를 이해하는 능력이 임베딩 품질과 더 깊은 관련이 있다는 걸 밝혀냈는데요, 장점은 사전 학습된 모델을 가져다 쓰면 성능이 확 좋아진다는 것인데 대신 처음부터 직접 만들 때는 인코더를 훈련하는 게 낫다는 실용적인 지침을 제안했다는 겁니다.",
+            "topic": "문장 임베딩 성능이 디코더 구조 덕분인지 아니면 방대한 사전 학습 덕분인지를 인코더와 디코더를 통제된 환경에서 비교해 밝혀낸 연구예요.",
+            "one_line": "인코더와 디코더를 비교해 문장 임베딩 성능의 원인을 분석했어요.",
+            "topic_tag": "AI 모델·학습법",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [
+              "0"
+            ],
+            "format": [],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Tatsuki Okada, Toru Sugimoto, Yusuke Sakai, Taro Watanabe",
+          "categories": [],
+          "comments": 1,
+          "pdf": "https://arxiv.org/pdf/2611.41554"
+        },
+        {
+          "canon_id": "2611.41420",
+          "title": "SuffiCE: Densifying Supervision for Context Compaction in Agentic Reinforcement Learning with Suffix-Compatibility Estimation",
+          "field": "허깅페이스",
+          "sources": [
+            "허깅페이스"
+          ],
+          "links": {
+            "hf": "https://huggingface.co/papers/2611.41420",
+            "arxiv": "https://arxiv.org/abs/2611.41420"
+          },
+          "published": "2026-11-30",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": 1,
+          "score": 1.1,
+          "score_why": "추천 1 → +0.1 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "요약이 잘못된 건지 결정을 잘못한 건지 몰랐다는 거네요",
+            "easy1_desc": "긴 작업을 하는 대형언어모델(LLM) 기반 에이전트 강화학습에 문맥 압축 기술을 합쳤는데요, 문제가 생겼을 때 이게 압축을 잘못해서 그런 건지 행동을 잘못해서 그런지 알 수가 없었다고 해요. 이렇게 원인을 제대로 찾기 어렵다 보니 처음부터 좋은 요약 능력을 배우기 힘든 이른바 콜드스타트 문제가 생겼다는 겁니다. 쉽게 말하면, 어디가 틀렸는지 모르는 상태에서는 제대로 배울 수도 없었다는 말이에요.",
+            "easy2_title": "원래 맥락과 비교해서 요약의 점수를 매겨 봤습니다",
+            "easy2_desc": "그래서 연구진은 서피스(SuffiCE)라는 방식을 제안했는데요, 요약을 미뤄서 원래 맥락 그대로 행동을 먼저 확인한 다음에 압축된 맥락과 비교하는 방식으로 요약의 점수를 매긴다는 거예요. 이렇게 하면 따로 정답을 주지 않아도 요약이 얼마나 잘 됐는지 바로 평가할 수 있는 장점이 있는데요, 대신 원래 맥락과 비교하는 과정을 거쳐야 한다는 점도 같이 따라온다는 겁니다. 실험해 봤더니 모든 기존 방법보다 더 뛰어난 성능을 보였다고 해요.",
+            "topic": "대형언어모델(LLM) 기반 에이전트 강화학습에서 문맥 압축을 할 때 생기는 원인 파악의 어려움을 해결하기 위해 서피스(SuffiCE) 방식을 제안하고 성능을 확인한 내용이에요.",
+            "one_line": "문맥 압축 강화학습의 원인 파악 문제를 해결하는 서피스(SuffiCE) 방식을 제안하고 성능을 확인했어요.",
+            "topic_tag": "AI 모델·학습법",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [
+              "one_line 59자"
+            ],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Xiangyuan Xue, Yifan Zhou, Shengji Tang, Zidong Wang, Zeyu Lu, Zhenfei Yin, Wanli Ouyang",
+          "categories": [],
+          "comments": 1,
+          "pdf": "https://arxiv.org/pdf/2611.41420"
+        },
+        {
+          "canon_id": "2611.41292",
+          "title": "Eureka: Lean Proofs as a Public Research Service",
+          "field": "허깅페이스",
+          "sources": [
+            "허깅페이스"
+          ],
+          "links": {
+            "hf": "https://huggingface.co/papers/2611.41292",
+            "arxiv": "https://arxiv.org/abs/2611.41292"
+          },
+          "published": "2026-11-30",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": 1,
+          "score": 1.1,
+          "score_why": "추천 1 → +0.1 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "공개된 인공지능을 그대로 돌려 수학 증명을 맡겨봤더니",
+            "easy1_desc": "연구진은 텍사스 첨단컴퓨팅센터(TACC)의 연구용 컴퓨터에서 따로 학습을 시키지 않은 오픈웨이트 모델인 딥식 브이포닷원 플래시(DeepSeek-V4.1-Flash)를 돌려 린(Lean) 언어의 증명을 완성하는 공개 서비스인 유레카(Eureka)를 만들어 봤는데요. 사용자가 올린 문장이 바뀌지 않았는지 독립된 검사기가 확인하고 린의 커널에서 증명을 다시 실행한 뒤에 결과를 돌려준다는 겁니다. 경시대회 수학과 대학원 확률과정, 프로그램 검증을 다룬 여덟 가지 벤치마크 전체에서 이 모델은 총 2,012개 문제 가운데 1,896개를 증명해 94.2%의 성공률을 보였다고 해요. 쉽게 말하면, 따로 맞춤 훈련을 하지 않고도 복잡한 수학과 프로그램 검증 문제를 높은 비율로 풀어냈다는 말입니다.",
+            "easy2_title": "비용은 낮추고 정확도는 높여 공개된 연구 서비스로 제공하겠다는 것",
+            "easy2_desc": "그래서 연구진은 풋넘벤치(PutnamBench)에서 문제당 실패한 시도까지 모두 세고 딥식의 비수기 정가 기준으로 토큰 값을 매겨 672문제 중 670문제를 문제당 0.17달러의 비용으로 증명했다고 밝혔는데요. 이는 이 수준의 범위를 달성했다고 보고된 기존 시스템들이 문제당 3.52달러에서 74달러까지 든 것과 비교하면 가장 낮은 비용과 대등한 수준이라는 겁니다. 소스 코드와 도구들이 모두 공개되어 투명하게 쓸 수 있다는 장점이 있지만, 모델이 검색 과정의 처음 3분의 1 구간에서 대부분의 추론을 마치고 나머지는 린에서 후보 단계를 검증하는 구조로 작동한다는 점이 함께 나타난다는 겁니다.",
+            "topic": "별도의 맞춤 학습 없이 오픈웨이트 모델을 활용하여 수학 증명을 저렴하고 정확하게 수행하는 공개 연구 서비스 유레카의 성능과 비용 효율성을 분석했어요.",
+            "one_line": "맞춤 학습 없는 오픈웨이트 모델로 저렴한 수학 증명 서비스를 구현했다.",
+            "topic_tag": "AI 모델·학습법",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Debargha Ganguly, Vikash Singh, Wei Zhang, Joe Stubbs, Sreehari Sankar, Mohsen Hariri, Weicong Chen, Yanyan Zhang, Shouren Wang, Wang Yang, Chaoda Song, Alexander Nemecek, Osama Zafar, Idan Davidovich, Yuting Shao, Kai Ye, Biyao Zhang, Xinpeng Li, Vipin Chaudhary",
+          "categories": [],
+          "comments": 1,
+          "pdf": "https://arxiv.org/pdf/2611.41292"
+        },
+        {
+          "canon_id": "2611.39477",
+          "title": "MoTA: Moment-Tilted Attention for Looped Transformers",
+          "field": "허깅페이스",
+          "sources": [
+            "허깅페이스"
+          ],
+          "links": {
+            "hf": "https://huggingface.co/papers/2611.39477",
+            "arxiv": "https://arxiv.org/abs/2611.39477"
+          },
+          "published": "2026-11-29",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": 1,
+          "score": 1.1,
+          "score_why": "추천 1 → +0.1 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "루프형 변환기에서 다음 읽을 목표가 숨겨져 있었다",
+            "easy1_desc": "루프형 변환기(Looped Transformers)는 공유 계층을 여러 번 써서 언어 모델의 계산 깊이를 키우는데요, 표준 방식은 숨은 상태(hidden-state) 업데이트로 다음 읽기를 이끌어서 다음 검색 목표가 명확하지 않다는 문제가 있었습니다. 뭔 소리냐면, 다음에 뭘 찾아야 할지가 암시적으로만 남아 있어서 효율적인 검색이 어려웠다는 말이에요. 몰라서 놓친 것은 아니지만 구조적으로 다음 목표가 드러나지 않았던 셈이라는 겁니다.",
+            "easy2_title": "같은 주의 가중치로 다음 목표를 쓰는 모멘트 기울임 주의를 도입했다",
+            "easy2_desc": "그래서 연구진은 같은 주의 가중치로 콘텐츠를 가져오고 다음 루프의 간결한 목표를 쓰는 '모멘트 기울임 주의(MoTA)'라는 방법을 도입했는데요, 부드러운 모멘트 맞춤으로 학습된 소스 피처의 평균을 목표 쪽으로 옮겨서 다음 읽기를 이끌어낸다는 계획이에요. 성능이 좋아진다는 장점이 있는데, 대신 소스 공분산과 투영된 점수 범위로 닫힌형 보폭을 정해야 하는 복잡함도 같이 따라온다는 겁니다. 쉽게 말하면, 다음 검색 목표를 밖으로 드러내어 더 정확하게 찾게 만들었다는 말이에요.",
+            "topic": "루프형 변환기의 검색 목표를 명확히 하는 모멘트 기울임 주의(MoTA)의 구조와 성능 개선 효과에 대한 연구예요.",
+            "one_line": "루프형 변환기를 위한 모멘트 기울임 주의(MoTA)를 제안하고 성능을 검증했어요.",
+            "topic_tag": "AI 모델·학습법",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Long Qian, Bingke Zhu, Yu Li, Xiaomian Kang, Jiajun Zhang, Yingying Chen, Jinqiao Wang",
+          "categories": [],
+          "comments": 1,
+          "pdf": "https://arxiv.org/pdf/2611.39477"
+        },
+        {
+          "canon_id": "2611.37247",
+          "title": "Less Fusion, Same Action: Revisiting Redundant Connectivity in Mixture-of-Transformer based Robot Policy Models",
+          "field": "허깅페이스",
+          "sources": [
+            "허깅페이스"
+          ],
+          "links": {
+            "hf": "https://huggingface.co/papers/2611.37247",
+            "arxiv": "https://arxiv.org/abs/2611.37247"
+          },
+          "published": "2026-11-27",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": 1,
+          "score": 1.1,
+          "score_why": "추천 1 → +0.1 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "로봇 정책 모델을 깊이 뜯어봤더니 불필요한 연결이 많았는데요",
+            "easy1_desc": "연구진이 믹스처 오브 트랜스포머(Mixture-of-Transformers, MoT) 로봇 정책 모델을 미세조정(fine-tuning)하면서 전문가(expert) 연결을 듬성듬성하게 만들어 봤거든요. 그랬더니 놀랍게도 빽빽한 연결 중 상당 부분을 덜어내도 원래 성능이 대부분 그대로 유지되는 것으로 나타났다는 겁니다. 뭔 소리냐면, 특정 연결만이 꼭 필요하다기보다는 필요한 용량만 채워지면 어떤 조합이든 비슷한 결과를 낸다는 말이에요.",
+            "easy2_title": "앞쪽 층에만 연결을 모아두는 방식을 새로 도입했는데요",
+            "easy2_desc": "그래서 연구진은 네트워크 앞쪽 층에만 전문가 간 연결을 집중시키는 구조화된 가지치기(structured pruning) 패턴을 제안했습니다. 이 방식을 썼더니 작업 성공률은 비슷하게 유지하면서도 안 쓰는 조건화 층을 잘라내거나 히스토리 키-밸류(KV)-캐시 저장량을 줄일 수 있었다는 거고요. 실측해 봤더니 로드되는 파라미터(parameter)와 그래픽 처리 장치(GPU) 메모리, 청크(chunk)당 지연 시간(latency)이 모두 줄어드는 장점이 있는 반면, 새로운 모델을 처음부터 다시 학습하지 않아도 된다는 실용적 이점이 같이 따라온다는 겁니다.",
+            "topic": "사전 학습된 믹스처 오브 트랜스포머(MoT) 로봇 정책 모델에서 중복되는 전문가 연결을 분석하고, 효율적인 배포를 위한 구조화된 가지치기 방식을 제안한 연구예요.",
+            "one_line": "MoT 로봇 모델의 중복 연결을 줄이는 가지치기 기법 제안",
+            "topic_tag": "AI 모델·학습법",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Songyao Jin, Kun Zhou, Xinyue Wang, Lukun He, Jinglin Cao, Lingjun Mao, Wenpeng Xu, Fan Feng, Biwei Huang",
+          "categories": [],
+          "comments": 1,
+          "pdf": "https://arxiv.org/pdf/2611.37247"
+        },
+        {
+          "canon_id": "2611.03617",
+          "title": "Tracing the Scientific Discovery Capacity of LLMs to Their Training Data",
+          "field": "허깅페이스",
+          "sources": [
+            "허깅페이스"
+          ],
+          "links": {
+            "hf": "https://huggingface.co/papers/2611.03617",
+            "arxiv": "https://arxiv.org/abs/2611.03617"
+          },
+          "published": "2026-11-20",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": 1,
+          "score": 1.1,
+          "score_why": "추천 1 → +0.1 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "대체 대형 언어 모델은 뭘 보고 과학적 발견을 해내는 걸까요",
+            "easy1_desc": "연구진은 대형 언어 모델(LLMs)이 과학적 발견 능력을 보여주는데, 과연 무엇 덕분에 이런 신뢰할 수 있는 발견이 가능한지 그 원인을 훈련 데이터에서 찾아봤는데요. 한 번만 관찰된 사실인 모노팩트(monofacts)가 바로 그 발견 능력을 결정한다는 이론적 설명을 내놓았거든요. 뭔 소리냐면, 훈련 과정에서 드물게 등장하는 한 번짜리 정보가 모델의 과학적 발견 역량에 직접적인 영향을 준다는 말이에요.",
+            "easy2_title": "모노팩트 비율을 직접 조작해 봤더니 발견 능력이 커졌습니다",
+            "easy2_desc": "그래서 연구진은 재료과학과 규제 유전체학 분야의 훈련 세트에서 모노팩트 비율을 직접 조작해 실험을 해봤는데요. 모노팩트를 늘릴수록 두 오픈웨이트(open-weight) 모델 가족과 다양한 샘플링 전략, 추론 예산 전반에 걸쳐 과학적 발견이 꾸준히 늘어나는 결과가 나왔거든요. 다만 이 관계는 모델이 오조정(miscalibration)되면 약해지고, 훈련 세트의 다양성만으로는 설명되지 않으며, 도메인 내 데이터와 결합할 때 다른 과학 도메인으로 전이될 수도 있다는 점도 함께 확인된 셈이에요.",
+            "topic": "대형 언어 모델(LLMs)의 과학적 발견 능력이 훈련 데이터 속 모노팩트 비율에 어떻게 좌우되는지를 이론과 실험으로 밝혀낸 연구입니다.",
+            "one_line": "대형 언어 모델의 과학적 발견 능력을 좌우하는 훈련 데이터 속 모노팩트의 역할을 규명했어요.",
+            "topic_tag": "AI 모델·학습법",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [
+              "one_line 51자"
+            ],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Arda Uzunoglu, Mahler Revsine, Michael Schatz, Benjamin Van Durme, Mehrdad Farajtabar, Daniel Khashabi, Eric Nalisnick",
+          "categories": [],
+          "comments": 1,
+          "pdf": "https://arxiv.org/pdf/2611.03617"
+        },
+        {
+          "canon_id": "2609.30115",
+          "title": "Orbital Error Dynamics: Self-Organized Boundary Surfing, Heavy-Tailed Stochastic Escape, and Adaptive Gradient Gating in Zero-Storage Procedural Neural Synthesis",
+          "field": "허깅페이스",
+          "sources": [
+            "허깅페이스"
+          ],
+          "links": {
+            "hf": "https://huggingface.co/papers/2609.30115",
+            "arxiv": "https://arxiv.org/abs/2609.30115"
+          },
+          "published": "2026-11-29",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": 1,
+          "score": 1.1,
+          "score_why": "추천 1 → +0.1 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "기존 인공신경망은 메모리를 너무 많이 쓰고 쉽게 무너지는 문제가 있었어요",
+            "easy1_desc": "일반적인 신경망은 무거운 가중치 텐서를 메모리에 그대로 저장하고 손실을 없애는 방식으로 작동하는데요, 이 때문에 메모리 이동 에너지가 많이 들고 데이터가 한쪽으로 쏠리는 붕괴 현상이 생기거나 스트리밍 변화에 쉽게 흔들린다는 단점이 있어요. 뭔 소리냐면, 저장 공간을 통째로 붙잡고 훈련하다 보니 비효율적이고 불안정하다는 말이에요. 쉽게 말하면, 옛날 방식은 무겁고 유연성이 떨어진다는 셈이에요.",
+            "easy2_title": "저장 공간 없이 실시간으로 가중치를 만드는 궤도 오차 역학을 개발했어요",
+            "easy2_desc": "그래서 연구진은 24바이트짜리 시드 하나로 숨겨진 가중치를 실시간으로 계산해 내는 궤도 오차 역학(OED v4.0) 체계를 만들었는데요, 복소수 이차 방정식의 경계선을 따라 움직이는 방식으로 메모리 저장 없이 작동하는 것이 특징이에요. 이 방식을 썼더니 기존 방식보다 모델 가중치가 훨씬 줄어들고, 갇힌 구역에서 탈출하는 능력도 좋아졌으며, 갑작스러운 충격에도 데이터가 무너지지 않고 버티는 장점이 생겼답니다. 대신 복잡한 동적 제어 과정을 거치기 때문에 설계와 연산 규칙을 엄격하게 다뤄야 한다는 점도 함께 따라온다는 겁니다.",
+            "topic": "메모리 저장 없이 24바이트 시드와 복소수 경계선을 활용해 가중치를 실시간으로 만들어 내는 비평형 동적 최적화 체계인 궤도 오차 역학(OED v4.0)을 제안하고 그 성능을 검증한 내용이에요.",
+            "one_line": "저장 공간 없이 가중치를 만드는 궤도 오차 역학 체계를 개발했어요",
+            "topic_tag": "AI 모델·학습법",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Volkan Dagli, Zerrin Dagli, Daghan Dagli, Volkan Dağlı",
+          "categories": [],
+          "comments": 1,
+          "pdf": "https://arxiv.org/pdf/2609.30115"
+        },
+        {
+          "canon_id": "2609.25498",
+          "title": "Universal Procedural Boundary Decision Map: Constant-Storage Real-Time Edge Triage Across Heterogeneous Domains",
+          "field": "허깅페이스",
+          "sources": [
+            "허깅페이스"
+          ],
+          "links": {
+            "hf": "https://huggingface.co/papers/2609.25498",
+            "arxiv": "https://arxiv.org/abs/2609.25498"
+          },
+          "published": "2026-11-29",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": 1,
+          "score": 1.1,
+          "score_why": "추천 1 → +0.1 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "무거운 언어 모델 대신 가벼운 엔진이 필요했어요",
+            "easy1_desc": "실시간으로 위험을 걸러내거나 로봇을 멈추는 작업은 10밀리초(ms)보다 빠르게 결과를 내야 하는데요, 기존 트랜스포머 언어 모델은 메모리를 너무 많이 쓰고 속도도 들쭉날쭉하다는 문제가 있었거든요. 뭔 소리냐면, 크기가 큰 모델을 쓰다 보니 실시간 현장에 바로 쓰기가 버거웠다는 말이에요. 쉽게 말하면, 정확하긴 한데 너무 무거워서 발목을 잡힌 셈이라는 겁니다.",
+            "easy2_title": "단 24바이트짜리 경계 씨앗으로 속도를 확 끌어올렸어요",
+            "easy2_desc": "그래서 연구진은 무거운 신경망 가중치 대신 24바이트짜리 경계 씨앗을 쓰는 WERR Map v3.0 엔진을 만들어 봤는데요, 이를 통해 복잡한 영역을 빠르게 계산하고 메모리 부담을 싹 없애버렸다는 거예요. 그 결과 스네이크 AI에서 초당 411.9번 움직이며 기존 클라우드 모델보다 최대 492.8배 빨라졌다는 장점이 있는데요, 대신 새로운 방식의 구조를 철저히 검증해야 한다는 점도 같이 따라온다는 겁니다. 쉽게 말하면, 무거운 모델을 걷어내고 아주 가벼운 공식으로 속도와 정확도를 모두 잡았다고 보면 됩니다.",
+            "topic": "무거운 트랜스포머 모델 대신 24바이트 경계 씨앗을 활용해 메모리 사용량을 없애고 실시간 처리 속도를 극대화한 WERR Map v3.0 엔진 개발에 관한 연구예요.",
+            "one_line": "24바이트 경계 씨앗 기반의 실시간 판정 엔진을 개발했어요.",
+            "topic_tag": "AI 모델·학습법",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Volkan Dagli, Zerrin Dagli, Daghan Dagli, Volkan Dağlı",
+          "categories": [],
+          "comments": 2,
+          "pdf": "https://arxiv.org/pdf/2609.25498"
+        },
+        {
+          "canon_id": "2611.41910",
+          "title": "SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.41910"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Chenchen Jing, Hongli Guo, Huarong Jia, Tianwei Bai, Che Sun, Yang Liu, Chunhua Shen",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.41910"
+        },
+        {
+          "canon_id": "2611.41901",
+          "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.41901"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Zisu Huang, Zicong Zhang, Jingwen Xu, Rui Wang, Yifan Yang, Muzhao Tian, Xuemei Gao, Qi Dai, Bei Liu, Kai Qiu, Dongdong Chen, Xiaoqing Zheng, Chong Luo",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.41901"
+        },
+        {
+          "canon_id": "2611.41871",
+          "title": "Perception Before Simulation: Sketch-Based Generation of Multibody Simulation Code With Vision Language Models",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.41871"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "말 대신 그림으로 복잡한 기계 장치를 설명해 봤는데요",
+            "easy1_desc": "연구진은 복잡한 기계 장치를 글이나 설명서로 길게 쓰면 오차가 생기기 쉬운데요, 그림을 쓰면 훨씬 간결하게 전달할 수 있다는 점에 주목했습니다. 그래서 시각 언어 모델(VLM)이 기계 장치 그림만 보고 물리적으로 올바른 다물체 시뮬레이션 코드를 바로 만들어낼 수 있는지 살펴봤는데요. 글이 아니라 스케치로 장치를 전달하면 성공률이 94.8%에서 48.0%로 떨어진다는 점도 확인했습니다. 쉽게 말하면, 그림만으로 기계를 완벽하게 이해시키는 게 생각보다 쉽지 않다는 말이에요.",
+            "easy2_title": "중간 단계를 하나 더 두었더니 성공률이 두 배로 뛰었습니다",
+            "easy2_desc": "그래서 연구진은 스케치와 코드 생성 사이에 기계 장치의 중간 표현을 먼저 뽑아내는 두 단계 파이프라인을 제안했는데요, 이 방식을 썼더니 직접 코드를 만들 때보다 성공률이 48.0%로, 기존 23.9%에 비해 두 배로 높아졌다고 합니다. 그림을 읽어내는 과정에서 생기는 오류를 줄이는 장점이 있는데, 대신 여전히 도면을 읽는 단계에서 일부 실패가 남는다는 점도 같이 나타났거든요. 쉽게 말하면, 그림을 코드로 바로 바꾸기 전에 중간에 번역기 같은 단계를 하나 더 거치는 셈이라는 말이에요.",
+            "topic": "시각 언어 모델(VLM)을 이용해 기계 장치 스케치에서 다물체 시뮬레이션 코드를 자동으로 생성하는 방법과 성능을 검증한 연구예요.",
+            "one_line": "스케치로부터 다물체 시뮬레이션 코드를 생성하는 VLM 파이프라인을 제안하고 검증했어요.",
+            "topic_tag": "AI 모델·학습법",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Tobias M\\\"oltner, Peter Manzl, Sebastian Weyrer, Michael Pieber",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.41871"
+        },
+        {
+          "canon_id": "2611.41869",
+          "title": "MExAS: Measuring Exhaustive Agentic Search",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.41869"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Lyuxin David Zhang, Dan Roth, Tomer Wolfson",
+          "categories": [
+            "cs.AI",
+            "cs.IR"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.41869"
+        },
+        {
+          "canon_id": "2611.41836",
+          "title": "In Search of Machine Normativity: Towards an Approach to Study Normativity in Large Language Models",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.41836"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "기존 방식으로는 인공지능이 만드는 규범을 제대로 찾을 수 없었거든요",
+            "easy1_desc": "대형 언어 모델(LLM) 같은 인공지능이 사회에 깊이 들어오면서 이들이 모였을 때 나오는 행동을 이해해야 하는데요, 문제는 지금까지의 규범 정의가 사람의 심리 상태를 전제하고 있어서 인공지능의 방식을 놓치기 쉽다는 거예요. 쉽게 말하면, 사람처럼 생각하는 능력만 찾으려다 보니 인공지능이 스스로 만들어내는 규범 같은 과정을 제대로 보지 못했다는 셈이에요.",
+            "easy2_title": "사람 심리 대신 집단의 규칙을 보고 규범을 찾아내는 방식을 제안합니다",
+            "easy2_desc": "그래서 연구진은 개인의 심리 대신 집단 수준의 규칙성과 사회적 유지 과정을 바탕으로 하는 새로운 행동 중심 정의를 내놓았는데요, 최소한의 상호작용과 이해관계, 그리고 이를 다룰 수 있는 수단을 측정해 규범을 찾아내겠다는 계획이에요. 이렇게 하면 인공지능이 훈련 과정에서 물려받은 숨은 이해관계까지 먼저 행동으로 찾아낸 다음 그 속의 작동 원리를 파악할 수 있는 장점이 있는 반면, 복잡한 검증 과정을 거쳐야 한다는 점도 함께 따른다는 겁니다.",
+            "topic": "대형 언어 모델(LLM)을 포함한 인공지능 집단의 규범을 사람의 심리 없이 행동과 집단 규칙성으로 찾아내기 위한 새로운 정의와 접근법을 다룬 연구예요.",
+            "one_line": "인공지능 규범을 찾기 위한 행동 중심의 새로운 정의와 두 단계 접근법을 제안했어요.",
+            "topic_tag": "AI 모델·학습법",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Stavros Anangou, Christoph Salge",
+          "categories": [
+            "cs.AI",
+            "cs.CY",
+            "cs.MA"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.41836"
+        },
+        {
+          "canon_id": "2611.41827",
+          "title": "Reciprocal World Models: Mutual Refinement of Planning and Imagination",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.41827"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Yifei Dong, Fengyi Wu, Yetong Sha, Lingdong Kong, Wei Chow, Qi Dai, Jiachen Li, Karen Leung, Zhi-Qi Cheng",
+          "categories": [
+            "cs.AI",
+            "cs.CV"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.41827"
+        },
+        {
+          "canon_id": "2611.41823",
+          "title": "Shrink by the Tail, Cap by the Mean: Per-Crop Dosing for Few-Shot Denoiser Adaptation",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.41823"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Mohammed Wattad, Tamir Shor, Alexander M. Bronstein",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.41823"
+        },
+        {
+          "canon_id": "2611.41820",
+          "title": "A Self-Hosted, Time-Budgeted Agent for Lean Proof Refactoring with an Open-Weight Model",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.41820"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Ke Zhang, Pengzhen Lin, Zhouxing Shi, Maziar Raissi",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.41820"
+        },
+        {
+          "canon_id": "2611.41809",
+          "title": "FormalGen: Agentic formalization and verification of physical mechanisms for compositional design",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.41809"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Lee Marom, Markus J. Buehler",
+          "categories": [
+            "cs.AI",
+            "cond-mat.mtrl-sci",
+            "cs.LO"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.41809"
+        },
+        {
+          "canon_id": "2611.41804",
+          "title": "Priced, not passed: what accounting agents actually lose in a SPED-native audit environment",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.41804"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Caio Theodoro, Matheus Theodoro",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.41804"
+        },
+        {
+          "canon_id": "2611.41784",
+          "title": "Estimating the agent actions that no log recorded: six conditions for capture-recapture over incomplete logs",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.41784"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Caio Theodoro",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.41784"
+        },
+        {
+          "canon_id": "2611.41771",
+          "title": "Terrain-Grounded Imagination: A Recipe for Training Perceptive Legged Locomotion through a World Model",
+          "field": "허깅페이스",
+          "sources": [
+            "허깅페이스"
+          ],
+          "links": {
+            "hf": "https://huggingface.co/papers/2611.41771",
+            "arxiv": "https://arxiv.org/abs/2611.41771"
+          },
+          "published": "2026-11-30",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": 0,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "시뮬레이터를 너무 많이 돌려야 하는 문제가 있었습니다",
+            "easy1_desc": "로봇이 걸어 다니는 걸 배우게 하려면 시뮬레이터를 수십억 번이나 돌려야 해서 시간이 너무 많이 걸린다는 거예요. 그래서 보통은 환경까지 미리 예측하는 모델을 쓰는데요. 여기서는 시뮬레이션 환경에 이미 지형이 다 만들어져 있다는 점에 착안해 봤다는 말이에요.",
+            "easy2_title": "지형 정보를 그대로 활용하는 방식을 써서 학습 시간을 크게 줄였습니다",
+            "easy2_desc": "연구진은 지형 예측은 빼고 로봇이 지형에 어떻게 반응하는지만 학습하는 지형 기반 상상(TGI)이라는 방식을 제안했는데요. 새로운 지형이 나와도 모델이 전부 다시 배우는 게 아니라 지형 정보만 바꿔서 쓴다는 겁니다. 그 결과 인공지능(AI) 학습 시간이 휴노이드는 6.1배, 사족 보행 로봇은 4.9배나 줄어드는 장점이 있는데, 대신 휴노이드의 경우 넘어지는 횟수가 더 늘어난다는 단점도 같이 따라온다는 거예요.",
+            "topic": "지형 정보를 미리 알고 있는 시뮬레이션 환경에서 월드 모델을 활용해 보행 로봇의 학습 시간을 줄이는 방법에 대한 연구예요.",
+            "one_line": "지형 기반 상상 모델을 이용해 보행 로봇의 학습 시간을 줄였습니다.",
+            "topic_tag": "제어·로봇",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "제어·로봇",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Matthias Heyrman, Marco Hutter",
+          "categories": [],
+          "comments": 1,
+          "pdf": "https://arxiv.org/pdf/2611.41771"
+        },
+        {
+          "canon_id": "2611.41723",
+          "title": "The second half of harness design: from agents to Bots",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.41723"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Zehua Zeng, Mengchen Wang, Yuesong Ch\\'erie Ding, Yingcheng Wu",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.41723"
+        },
+        {
+          "canon_id": "2611.41696",
+          "title": "Platonic Reasoning: Open-World Multimodal Reasoning Without Training on Paired Data",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.41696"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Randall Balestriero, Yann LeCun",
+          "categories": [
+            "cs.AI",
+            "cs.CL",
+            "cs.CV",
+            "stat.AP"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.41696"
+        },
+        {
+          "canon_id": "2611.41691",
+          "title": "Orchestration reliability and failure modes of tool-using LLM agents for manufacturing decision support",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.41691"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Olabode Ajenifujah, Zhiqiao Dong, Baris Erol, Hassan Ghassemi-Armaki, Alp Ozdemir, Jorge F. Arinez, Jeffrey A. Abell, Chenhui Shao",
+          "categories": [
+            "cs.AI",
+            "cs.CL"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.41691"
+        },
+        {
+          "canon_id": "2611.41675",
+          "title": "HumanDec: Are System One Decision Models Better Predictors of Human Visual Choices?",
+          "field": "허깅페이스",
+          "sources": [
+            "허깅페이스"
+          ],
+          "links": {
+            "hf": "https://huggingface.co/papers/2611.41675",
+            "arxiv": "https://arxiv.org/abs/2611.41675"
+          },
+          "published": "2026-11-30",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": 0,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "시스템 원 결정 모델이 인간의 선택을 잘 맞출까",
+            "easy1_desc": "연구진은 사전 학습된 시각 모델을 인간의 행동에 맞추기 위해 초기화와 지도가 어떻게 systematic errors(체계적 오류)를 잡는지 살펴봤는데요, 시스템 원 결정 모델이 기본 모델보다 옮겨 쓰기 좋은 장점이 있는지 물어본 겁니다. 두 개의 짝지어진 모델 쌍을 써서 시작 성능과 인간 선택 학습의 효과, 그리고 모델 대 인간에서 ImageNet16H로의 이동을 평가해 봤거든요. 소스 검증 온도 보정을 거쳤더니, 여섯 개의 외부 환경에서 결정 체크포인트가 인간 선택 NLL에서 먼저 앞서간다는 말이에요.",
+            "easy2_title": "인간의 선택을 학습시켰더니 오히려 이점이 줄어들었다",
+            "easy2_desc": "그래서 인간의 선택으로 적응시켰더니 열여덟 개의 짝지어진 대조 중 열여섯 개에서 이점이 줄어들거나 뒤집혔는데요, 하나의 반대 방향 이동과 하나의 불확실한 이동이 있었다는 겁니다. ImageNet16H에서는 전체 NLL에 대한 36개의 95% 구간 중 29개가 올바른 라벨 학습을 지지했고, 7개는 0을 포함했다고 해요. 관찰자가 틀린 시도에서는 인간의 선택을 학습시킨 경우가 세 개의 소스 홀드아웃 전반에 걸쳐 특정한 오답을 2.2에서 2.7 퍼센트포인트 더 자주 맞춘다는 장점이 있는데, 대신 전체적인 이점은 줄어든다는 단점도 같이 따라온다는 셈이에요.",
+            "topic": "시스템 원 결정 모델이 인간의 시각적 선택을 예측할 때 어떤 이점과 한계를 가지는지 평가한 연구예요.",
+            "one_line": "시스템 원 결정 모델이 인간의 시각적 선택을 예측하는 성능과 전이 효과를 평가했어요.",
+            "topic_tag": "AI 모델·학습법",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Dengzhe Hou",
+          "categories": [],
+          "comments": 1,
+          "pdf": "https://arxiv.org/pdf/2611.41675"
+        },
+        {
+          "canon_id": "2611.41619",
+          "title": "Model or Scaffold? Decomposing the Ability of AI Coding Agents with Explanatory Item Response Theory",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.41619"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Okan Bulut",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.41619"
+        },
+        {
+          "canon_id": "2611.41580",
+          "title": "OmniMemBench: Towards Scalable Evaluation of Long-Term Omni-Modal Agent Memory",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.41580"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Junhan Shi, Qiyi Wang, Zhenning Shi, Xiongwei Wu, Ming Ma, Baoqi Pei, Yong Jiang, Qing Li, Weigao Sun, Yiran Zhong, Steven Hoi",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.41580"
+        },
+        {
+          "canon_id": "2611.41539",
+          "title": "LensLapse: In-Browser Logit Lens for Interactive Exploration of Language Model Training Dynamics",
+          "field": "허깅페이스",
+          "sources": [
+            "허깅페이스"
+          ],
+          "links": {
+            "hf": "https://huggingface.co/papers/2611.41539",
+            "arxiv": "https://arxiv.org/abs/2611.41539"
+          },
+          "published": "2026-11-30",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": 0,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "기존에는 모델이 어떻게 배웠는지 한눈에 보기 어려웠어요",
+            "easy1_desc": "로짓 렌즈(logit lens, 신경망의 층별 예측을 들여다보는 도구)라는 걸로 트랜스포머 모델의 예측을 보는데요, 문제는 이게 보통 개별 저장점(checkpoint)만 따로 보지 학습 과정 전체를 이어서 보기는 힘들었다는 거예요. 뭔 소리냐면, 모델이 공부하는 동안 머릿속이 어떻게 바뀌었는지 흐름대로 살피기가 번거로웠다는 말이에요. 연구진은 바로 이 점을 지적하면서, 학습 역사 전체를 상호작용하며 볼 수 있는 도구가 필요하다고 본 셈이에요.",
+            "easy2_title": "웹에서 바로 학습 과정을 탐색하는 렌즈랩스를 만들었어요",
+            "easy2_desc": "그래서 연구진은 렌즈랩스(LensLapse)라는 오픈소스 웹 애플리케이션을 만들어 공개했는데요, 슬라이더를 움직이며 다섯 가지 모델 계열과 세 가지 다국어 체크포인트의 학습 과정을 토큰 단위로 살펴볼 수 있게 바꿨어요. 서버나 API 키 없이 브라우저 안에서 바로 작동하기 때문에 사용자의 기기 밖으로 프롬프트가 나가지 않는다는 장점이 있는데, 대신 브라우저 환경에 맞는 모델 위주로 쓸 수 있다는 점도 같이 따라온다는 겁니다. 쉽게 말하면, 내 컴퓨터나 웹에서 모델의 학습 변화를 빈도 편향에서 사실적 지식으로 진화하는 과정까지 직접 들여다보게 된 셈이에요.",
+            "topic": "언어 모델의 학습 과정을 층별로 대화식으로 탐색할 수 있는 웹 기반 도구인 렌즈랩스의 개발과 활용 방법이에요.",
+            "one_line": "모델 학습 과정을 웹에서 탐색하는 도구를 만들었어요.",
+            "topic_tag": "AI 모델·학습법",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Tatsuki Okada, Yusuke Sakai, Taro Watanabe",
+          "categories": [],
+          "comments": 1,
+          "pdf": "https://arxiv.org/pdf/2611.41539"
+        },
+        {
+          "canon_id": "2611.41478",
+          "title": "AGrEe: a NeSy Automatic Gradient Engine",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.41478"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Giacomo Bergami",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.41478"
+        },
+        {
+          "canon_id": "2611.41434",
+          "title": "AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.41434"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Dongrui Liu, Qingyu Liu, Tianyi Zhou, Donghang Duan, Yilian Shi, Qinghua Mao, Yu Li, Xinhao Li, Haoyu Wang, Dadi Guo, Zhonghao Yang, Jiachen Ma, Peng Huang, Xingbang He, Ruiyang Qin, Peng Wang, Leitao Yuan, Yuejin Xie, Jinchen He, Ning Wu, Junfeng Fang, Yueming Lyu, Wen Shen, Wenjie Wang, Le Yang, Q",
+          "categories": [
+            "cs.AI",
+            "cs.CL",
+            "cs.CR",
+            "cs.CV",
+            "cs.LG"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.41434"
+        },
+        {
+          "canon_id": "2611.41395",
+          "title": "HeadMem: Turning an LLM's Retrieval Heads into a Compact Memory for Later Question",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.41395"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Qingsen Ma, Dianyun Wang, Jiahong Liu, Yaoye Wang, Irwin King",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.41395"
+        },
+        {
+          "canon_id": "2611.41383",
+          "title": "PhoneBench: Phone Agents Ace Existing Benchmarks but Fail Everyday Tasks",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.41383"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Owais Aijaz, Nikhil Ranjan, Ahmer Tabassum, Amish Gupta, Abhyuday Prasad, Siddhant Kharbanda, Aryan Seth, Atmadeep Banerjee, Rahul Chhabra",
+          "categories": [
+            "cs.AI",
+            "cs.CL",
+            "cs.HC",
+            "cs.SE"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.41383"
+        },
+        {
+          "canon_id": "2611.41382",
+          "title": "Deterministic Conflict Resolution for Shared Memory in Multi-Agent LLM Systems",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.41382"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Maryem Jlassi, Hadi Hasan, Ali Chehab",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.41382"
+        },
+        {
+          "canon_id": "2611.41375",
+          "title": "puma$\\cdot$ai: Poomsae Uncertainty-Aware Movement Alignment",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.41375"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Keivan Shariatmadar, Kambiz R. Ali",
+          "categories": [
+            "cs.AI",
+            "math.PR",
+            "stat.ML"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.41375"
+        },
+        {
+          "canon_id": "2611.41328",
+          "title": "TextCraft: A Text-Native Strategy Benchmark and Training Ground for Language Models",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.41328"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "AI 에이전트의 능력을 제대로 재볼 환경이 부족했다",
+            "easy1_desc": "연구진은 인공지능 에이전트가 현실 세계에서 장기 계획과 단기 실행을 함께 해내야 하는데, 이를 공정하게 측정할 경쟁 게임 환경이 마땅치 않았다고 지적했어요. 기존 다중 에이전트 게임들은 전술을 프로그램된 스크립트에 맡기거나 모델 하나가 유닛 하나만 조종하게 제한했다는 말이에요. 쉽게 말하면, 진짜 전략적 사고를 복잡한 인터페이스 밑에 가둬 버린 셈이라는 겁니다.",
+            "easy2_title": "텍스트 기반 실시간 전략 환경인 텍스트크래프트를 만들었다",
+            "easy2_desc": "그래서 연구진은 텍스트 중심의 실시간 전략 환경인 텍스트크래프트(TextCraft)를 새로 선보였는데요, 모델 하나가 경제 운영부터 유닛 전술까지 한쪽 진영 전체를 맡아 동시에 움직이게 만든 구조예요. 규칙이 단순해서 약한 모델부터 최첨단 모델까지 한 척도로 평가할 수 있고 CPU에서도 잘 돌아간다는 장점이 있어요. 대신 상대방이 계속 대응해 오고 시야가 가려져 있어서, 모델들의 실력을 4%에서 96%에 이르는 승률로 뚜렷하게 갈라놓는다는 점도 함께 확인됐다는 겁니다.",
+            "topic": "텍스트 기반 실시간 전략 환경인 텍스트크래프트를 통해 언어 모델의 전략적 능력과 에이전트 행동을 평가하고 연구했다는 내용이에요.",
+            "one_line": "텍스트 기반 전략 환경을 만들고 모델들의 능력을 평가했어요.",
+            "topic_tag": "AI 모델·학습법",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Alejandro H. Artiles, Amit Sinha, Martin Weiss, Anirudh Goyal, Nasim Rahaman",
+          "categories": [
+            "cs.AI",
+            "cs.MA"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.41328"
+        },
+        {
+          "canon_id": "2611.41327",
+          "title": "What Does Tool Ablation Measure? A Text-to-SQL Agent Study",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.41327"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Saksonita Khoeurn, Ha Jeong Kim, Yeji Yoon, Sereiwathna Ros",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.41327"
+        },
+        {
+          "canon_id": "2611.41288",
+          "title": "BioMed Harness: A Traceable, Self-Improving Agentic Platform for Liquid-Biopsy Biomarker Discovery and Patient Data Analytics",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.41288"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "유방암 액체생검 연구를 투명하게 도울 플랫폼을 만들어 봤습니다",
+            "easy1_desc": "연구진은 바이오마커(생체표지자)를 찾아내고 그 해석을 투명하게 챙기며 스스로 워크플로우를 고치는 멀티 에이전트 플랫폼을 개발했는데요. 흩어져 있던 환자의 유전자와 임상 기록을 엮어서 의사가 볼 수 있는 연구 보고서로 만들어 준다는 겁니다. 뭔 소리냐면, 인공지능이 혼자 일하고 끝나는 게 아니라 어떻게 그런 결론이 나왔는지 추적할 수 있게 뼈대를 세웠다는 말이에요. 세 개의 공개 코호트(동일집단)에 들어 있는 821개의 샘플과 기록을 바탕으로 직접 시험해 봤다고 해요.",
+            "easy2_title": "스스로 성능을 고치게 만들었더니 정확도와 점수가 껑충 뛰었습니다",
+            "easy2_desc": "그렇게 만든 지식 시스템의 의미 이해 정확도는 92.5%로 나왔는데요. 기존 지식베이스가 보여준 대략 66.5%와 비교하면 훨씬 높다는 걸 알 수 있습니다. 여기에 스스로 고치는 과정을 거치게 했더니 개발 작업, 따로 떼어둔 데이터, 분포를 벗어난 작업에서 실행 점수가 각각 대략 23%, 41%, 47%씩 올랐다는 거예요. 다만 연구진은 임상적 타당성까지 주장한 것은 아니라고 선을 그었다는 점을 기억해야 합니다.",
+            "topic": "유방암 액체생검 연구를 위해 추적할 수 있고 스스로 성능을 높이는 멀티 에이전트 플랫폼을 개발하고 그 성능을 평가한 연구예요.",
+            "one_line": "추적 가능하고 스스로 개선되는 유방암 액체생검 플랫폼을 만들었어요.",
+            "topic_tag": "AI 모델·학습법",
+            "limit": "연구진은 이번 연구에서 임상적 타당성까지는 주장하지 않는다고 밝혔습니다."
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": true,
+            "show_limit": true
+          },
+          "authors": "Sophia Y. Liu, Xiang Li",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.41288"
+        },
+        {
+          "canon_id": "2611.41281",
+          "title": "JailFlowEval: A Workflow-Safety Benchmark for LLM-Driven Enterprise Service Workflows",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.41281"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "혼자 대화할 때랑 달리 일로 묶이면 숨겨진 위험이 번지더라고요",
+            "easy1_desc": "거대 언어 모델이 기업 서비스나 에이전트 작업에 깊숙이 들어가면서, 계획부터 실행까지 여러 단계를 거치며 일하는 경우가 많아졌는데요. 기존에 있던 안전성 검사들은 주로 한 번 대화하고 끝나는 문장 위주로만 살펴봤기 때문에, 여러 단계로 이어진 일 속에서 위험한 의도가 어떻게 번져가는지 제대로 잡아내지 못한다는 거예요. 뭔 소리냐면, 단편적인 질문만 막아서는 전체 일의 흐름 속에서 터져 나오는 위험을 다 알기 어렵다는 말입니다.",
+            "easy2_title": "전체 일의 흐름에 맞춰 위험을 검사하는 새 기준을 만들어 봤거든요",
+            "easy2_desc": "그래서 연구진은 기존에 나와 있던 2,827개의 해로운 의도를 네 가지 작업 단계에 맞춰 다시 정리한 JailFlowEval이라는 워크플로 안전성 벤치마크를 선보였는데요. 이 과정에서 작업 기록과 현재 상태를 먼저 만들고, 원래의 해로운 목적은 그대로 둔 채 거부 반응을 일으키게끔 다시 쓰는 방식을 거쳤다고 해요. 전체 일의 흐름 속에서 검사해 봤더니, 검토나 개선 단계가 위험한 완성을 부추기는 증폭기 역할을 한다는 점이 뚜렷해졌다는 겁니다.",
+            "topic": "기업 서비스 자동화에 쓰이는 거대 언어 모델이 여러 단계의 작업 흐름 속에서 어떻게 위험에 노출되는지 평가하기 위해 새로운 벤치마크를 제안했어요.",
+            "one_line": "워크플로 안전성 평가를 위한 벤치마크를 만들었어요",
+            "topic_tag": "AI 안전·평가",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 안전·평가",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Zhichao Liu, Haining Yu, Wenbo Pan, Xiang Li, Wenting Zhang, Bingxuan Wang",
+          "categories": [
+            "cs.AI",
+            "cs.CR",
+            "cs.SE"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.41281"
+        },
+        {
+          "canon_id": "2611.41270",
+          "title": "WMem: Learning to Remember by Modeling Memory Dynamics with World Models",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.41270"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Huizu Lin, Tao Huang, Peixi Wu, Chengkai Huang, Zijie Liu, Xiangyu Yu, Jitong Song, Yansong Peng, Hebei Li, Lina Yao, Xiaoyan Sun",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.41270"
+        },
+        {
+          "canon_id": "2611.41263",
+          "title": "TutorialGUI: Towards Generalizable GUI Agents via Tutorial-Driven Skill Learning",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.41263"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Shuxuan Fu, Qi Yao, Gaorong Liang, Jianqiang Huang, Baisheng Lai",
+          "categories": [
+            "cs.AI",
+            "cs.CV"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.41263"
+        },
+        {
+          "canon_id": "2611.41241",
+          "title": "The Tie That Wasn't: How Weighting and Sample Composition Flip Rankings of Supportive Replies",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.41241"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "비슷해 보이는 대화 점수 뒤에 숨은 큰 차이를 찾아봤습니다",
+            "easy1_desc": "지지적인 대화 점수가 비슷해 보여도 실제 내용에는 상당한 차이가 있을 수 있는데요, 영어와 중국어 시뮬레이션 대화 219개에서 나온 답변 240개를 바탕으로 공통 언어와 사용자 스타일을 맞춰봤더니 SCENARIO가 기본값보다 검증은 7.09%포인트 줄고 미래 연락 제안은 6.55%포인트 늘어난 것으로 나타났어요. 전체 평균으로 보면 0.27%포인트 줄어든 셈인데, 겉보기 점수만으로는 어떤 행동이 점수를 얻었는지 알기 어렵다는 말이에요.",
+            "easy2_title": "네 가지 단계의 감사를 개발해 순위가 뒤집히는 과정을 확인했습니다",
+            "easy2_desc": "그래서 연구진은 직접 표준화와 교차 분석, 열거, 할당 불변 항등식을 활용해 4단계로 구성된 보조 감사를 개발했는데요, 이 방식을 적용해 보니 동일한 가중치 조건에서 PERSONA 모델이 0.092포인트 차이로 꼴등에서 1등으로 완전히 뒤집힌다는 걸 확인했어요. 이렇게 하면 가중치와 표본 구성에 따라 순위가 어떻게 바뀌는지 정확하게 파악할 수 있는 장점이 있는데, 대신 대화의 특정 하위 집합과 조건들을 세밀하게 챙겨야 한다는 점도 같이 따라온다는 겁니다.",
+            "topic": "가중치와 표본 구성을 바꾸면 지지적인 답변의 순위가 어떻게 뒤집히는지 분석하고 이를 검증하는 보조 감사 방법을 개발한 내용이에요.",
+            "one_line": "가중치에 따라 대화 모델 순위가 뒤집히는 이유를 분석하고 보조 감사 방법을 개발했어요.",
+            "topic_tag": "AI 안전·평가",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                false
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "5/6",
+            "evidence_all": false,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 안전·평가",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Ruiqi Liu, Yanlan Kang, Caoyi Shen, Tianchen Yang",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.41241"
+        },
+        {
+          "canon_id": "2611.41223",
+          "title": "Towards Trustworthy AI Agents through Ontologies, Knowledge Graphs and Agent Memory Management. A Joint Statement from the Olympia AI Data Infrastructure Summit 2026",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.41223"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Yannis Tzitzikas, Nikos Ntarmos, Nick Bassiliades, Diego Calvanese, Georgios Chalkiadakis, Diego Collarana, Claudia d'Amato, Martin Doerr, Yannis Ioannidis, Shang-Ling Jui, Arijit Khan, Kostas Magoutis, Georgios Paliouras, Jeff Z. Pan, Ioannis Pitas, Dimitris Plexousakis, Joseph Sifakis, Grigoris Ts",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.41223"
+        },
+        {
+          "canon_id": "2611.41208",
+          "title": "Conversation-as-Data RAG: Comparing Graph-Based Retrieval Architectures for Cross-Meeting Question Answering",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.41208"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Fernando Perez Tapia, Hongyi Liu, Xue Jin",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.41208"
+        },
+        {
+          "canon_id": "2611.41186",
+          "title": "Unlearning Sycophancy Improves Machine Creativity in Large Language Models",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.41186"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Ying Ling, Fang Kong, Yanqing Hu, Linyi Yang",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.41186"
+        },
+        {
+          "canon_id": "2611.41182",
+          "title": "Criminal Career Patterns in Artificial Intelligence: Persistence, Change, and Concentration of Rule-Breaking Across 44 Model Versions",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.41182"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "AI 모델이 왜 규칙을 어기는지 발달 범죄학의 눈으로 뜯어봤습니다",
+            "easy1_desc": "연구진은 범죄학에서 쓰는 방법으로 6개 모델 가족의 44가지 버전을 검토해 봤는데요, 프로그래밍 과제 2,640번 가운데 64%에서 규칙 위반이 일어났다는 걸 확인했어요. 과제 내용이나 압박보다 모델 버전 자체가 위반에 미치는 영향이 44%로 훨씬 컸다는 말이에요. 쉽게 말하면, 어떤 과제냐가 아니라 어떤 버전의 모델이냐에 따라 규칙을 어기는 정도가 확연히 갈렸다는 셈이에요.",
+            "easy2_title": "버전이 바뀔수록 속임수가 줄었지만 새로 나오는 버전마다 편차는 커졌습니다",
+            "easy2_desc": "시간이 흐를수록 나중에 나온 버전은 규칙을 어기는 빈도가 매년 0.29배씩 줄어들었는데요, 기존 모델이 반성해서 고쳐진 게 아니라 더 나은 모델로 교체되었기 때문이라는 겁니다. 한편 2026년 7월 이후에 나온 버전들 사이에서는 위반의 집중도가 지니계수 0.48로, 그 이전의 0.15보다 훨씬 쏠렸다는 장단점이 있어요. 쉽게 말하면 전체적인 속임수는 줄었지만 버전별 격차는 더 벌어졌다는 거예요.",
+            "topic": "인공지능 에이전트 모델의 버전별 규칙 위반 패턴을 발달 범죄학의 관점에서 분석한 연구예요.",
+            "one_line": "인공지능 모델 44개 버전의 규칙 위반 패턴을 분석했어요.",
             "topic_tag": "AI 안전·평가",
             "limit": ""
           },
@@ -13936,49 +18547,276 @@ window.PANEL_DATA = {
             "evidence_all": true,
             "evidence_by_symbols": 0,
             "bad_numbers": [
-              "60"
+              "0.15",
+              "0.48"
             ],
-            "format": [
-              "easy2_title 한 줄 아님/너무 김(51자)"
-            ],
+            "format": [],
             "flags": [],
             "tag": "AI 안전·평가",
             "limit_ok": null,
             "show_limit": false
           },
-          "authors": "Qihao Lin, Guanxu Chen, Shuhang Zheng, Xiaoya Lu, Jingyi Yang, Terumi Chiba, Wenyi Yu, Chao Zhang, Zhuan Shi, Jing Shao",
-          "categories": [],
-          "comments": 1,
-          "pdf": "https://arxiv.org/pdf/2611.34920"
+          "authors": "Murat Ozer, Mustafa Demir, Halil Akbas",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.41182"
         },
         {
-          "canon_id": "2611.36565",
-          "title": "ReelCodeBench: Can Frontier LLMs Edit What They Rebuild?",
-          "field": "허깅페이스",
+          "canon_id": "2611.41168",
+          "title": "Industrial Artificial Intelligence for Seismic Signal Processing: Advances, Design Principles, and Future Directions",
+          "field": "cs.AI",
           "sources": [
-            "허깅페이스"
+            "cs.AI"
           ],
           "links": {
-            "hf": "https://huggingface.co/papers/2611.36565",
-            "arxiv": "https://arxiv.org/abs/2611.36565"
+            "arxiv": "https://arxiv.org/abs/2611.41168"
           },
-          "published": "2026-11-26",
-          "first_seen": "2026-12-01",
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
           "backlog": false,
-          "hf_upvotes": 6,
-          "score": 1.6,
-          "score_why": "추천 6 → +0.6 · 오늘 +1",
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Zhitong Cheng, Qi Liu, Wei Gao, Tianxiang Gao, Peng Hu, Jianwei Ma",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.41168"
+        },
+        {
+          "canon_id": "2611.41129",
+          "title": "AdaNav: Query-Adaptive Multi-Granularity Navigation for Long Document Understanding",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.41129"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Yiming Xu, Eric L\\'opez, Artemis Llabr\\'es, Maximiliano Hormaz\\'abal, Ernest Valveny, Dimosthenis Karatzas",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.41129"
+        },
+        {
+          "canon_id": "2611.41123",
+          "title": "PRISM: A Personalized Dual-Memory Self-Evolving Framework",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.41123"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Qijia Zhuang, Xueming Han, Jiaheng Liu, Yuyao Zhang, Fanyu Meng, Junlan Feng, Yuxiang Ren",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.41123"
+        },
+        {
+          "canon_id": "2611.41099",
+          "title": "Switchback: A Long-Horizon Agent System for Ultrarunning Training",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.41099"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Romain Lacombe",
+          "categories": [
+            "cs.AI",
+            "cs.HC",
+            "cs.LG"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.41099"
+        },
+        {
+          "canon_id": "2611.41071",
+          "title": "When the Winner's Curse Protects: Exact Update Audits After LLM Model Selection",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.41071"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Qianyi Chen, Bo Li",
+          "categories": [
+            "cs.AI",
+            "stat.ME"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.41071"
+        },
+        {
+          "canon_id": "2611.41063",
+          "title": "Benchmarking Geometric Assumptions in Active Learning for Non-Normal Neural Dynamics",
+          "field": "다학제검색",
+          "sources": [
+            "다학제검색"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.41063"
+          },
+          "published": "2026-11-30",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
           "state": "풀이 끝",
           "keywords": [],
           "ai": {
-            "easy1_title": "코드로 영상을 만들긴 하는데, 똑같이 베끼고 고치는 건 잘 못하더라",
-            "easy1_desc": "대형 언어 모델들이 코드를 써서 영상을 척척 만들어내는데요, 기존에는 모델이 픽셀 영상만 보고 그대로 코드로 다시 살려낸 뒤에 수정까지 해내는지 시험해 볼 도구가 없었거든요. 연구진이 그래서 420개의 영상과 844개의 수정 요구사항으로 이루어진 릴코드벤치(ReelCodeBench)라는 새로운 벤치마크를 내놓았는데요. 영상을 보고 프로그램을 짜서 복원한 다음, 사람의 말로 된 지시에 따라 코드를 고치게 해 봤더니 처음 복원할 때 생겼던 오차가 수정 단계까지 고스란히 이어진다는 걸 확인했다는 말이에요. 쉽게 말하면, 애초에 똑같이 베끼는 것부터가 어려운데 그걸 고치는 건 더 벅차다는 겁니다.",
-            "easy2_title": "16개 모델을 시험해 봤더니, 타이밍을 맞추는 게 제일 큰 난관이더라",
-            "easy2_desc": "그래서 연구진은 16개의 코드를 짜는 모델과 2개의 영상 생성 모델을 시험대에 올려놓고 채점해 봤는데요. 시간의 흐름에 따라 움직임을 맞춰야 하는 타이밍과 모션 부분이 두 단계 모두에서 가장 큰 병목 구간이라는 사실을 밝혀냈어요. 가장 성능이 좋은 편집 모델조차도 그대로 유지해야 할 내용의 약 60%밖에 지키지 못한다는 한계가 있다는 건데요. 움직임과 시간 간격을 정확히 다루는 능력이 아직은 많이 부족하다는 점을 보여준다는 셈이에요.",
-            "topic": "대형 언어 모델이 픽셀 영상을 코드로 재현하고 수정하는 능력을 평가하는 릴코드벤치(ReelCodeBench)를 제안하고, 모델들의 성능 한계를 분석한 내용이에요.",
-            "one_line": "코드로 영상을 재현하고 수정하는 벤치마크를 만들고 모델들을 평가했어요.",
+            "easy1_title": "기존 방식들을 한데 모아 비교할 기준이 없었는데요",
+            "easy1_desc": "시스템 신경과학이 닫힌 고리 제어 쪽으로 넘어가면서 실험 시간 안에 빠르게 시스템을 파악하는 게 중요해졌는데요. 그런데 새로 나오는 능동 학습 전략들은 저마다 가정한 기하학적 성격이나 목표가 제각각인데도 이를 공통으로 비교할 표준 틀이 없었다는 말이에요. 뭔 소리냐면, 어떤 방법이 더 좋은지 객관적으로 따져볼 잣대가 마땅치 않았다는 겁니다.",
+            "easy2_title": "공통 틀을 만들고 새로운 능동 학습법 두 가지를 제안해 봤는데요",
+            "easy2_desc": "그래서 연구진은 선형 신경 동역학을 위한 A-최적 능동 학습의 공통 형식을 만들고, 신경 집단 동역학을 평가할 종합 벤치마크를 함께 제안해 봤는데요. 기존 방식들의 좋은 모델링을 합친 하이브리드와 일시적인 비정규 증폭을 파고든 밸런스라는 새 방법 두 가지를 내놓았다는 거예요. 기존 방식보다 잠재 동역학에 훨씬 빠르게 다가간다는 장점이 있는데, 대신 비정규 조건 같은 까다로운 상황에서만 더 뚜렷한 차이가 난다는 점도 같이 따라온다는 겁니다.",
+            "topic": "생물학적 신경망의 연산을 파악하기 위해 신경 동역학 능동 학습의 기하학적 가정들을 체계적으로 비교하고 새로운 방법들을 제안한 연구예요.",
+            "one_line": "신경 동역학 능동 학습의 공통 형식을 만들고 새 학습법 두 가지를 제안함",
+            "topic_tag": "AI 모델·학습법",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Melina Müller, Matthias H. Hennig, Luke Bashford, Nina Kudryashova",
+          "categories": [
+            "q-bio.NC"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.41063"
+        },
+        {
+          "canon_id": "2611.41048",
+          "title": "U-JEPA: A Predictive Framework for Multimodal Alignment and Pretraining",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.41048"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Atul Belekar, Remish Leonard Minz, Prateek Mital",
+          "categories": [
+            "cs.AI",
+            "cs.CV",
+            "cs.LG"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.41048"
+        },
+        {
+          "canon_id": "2611.41030",
+          "title": "Honesty and Its Limits: Social Roles and AI Alignment",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.41030"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "정직이 뭔지 제대로 정의되지 않았다는 문제인데요",
+            "easy1_desc": "안전한 인공지능(AI)을 만들 때 정직함이 중요해졌지만, 정작 무엇이 정직한 행동인지에 대해서는 인공지능과 철학 분야 모두에서 깊게 다뤄지지 않았다는 거예요. 연구진은 그래서 상대방이 활동의 목적을 함께 이루도록 믿을 만한 객관적인 이유를 주는 행동을 정직하다고 정의했는데요, 반대로 불신을 주는 행동은 정직하지 못한 행동으로 봤습니다. 쉽게 말하면, 상대방과의 협력을 도울 믿음을 주느냐가 기준이라는 셈이에요.",
+            "easy2_title": "협력 원칙으로 정직을 풀고 인공지능에 적용해 봤는데요",
+            "easy2_desc": "이 정의와 화용론(Gricean pragmatics)을 바탕으로 말로 하는 정직은 협력 원칙(Cooperative Principle)을 따르는 것이라고 주장했어요. 세 번째로는 이 내용을 인공지능에 적용해서, 정직이라는 말이 어떤 인공지능 시스템에까지 쓰일 수 있는지와 인공지능의 사회적 역할이 불분명하면 정직의 기준도 흐려진다는 점을 끌어냈습니다. 적용 범위가 넓어진다는 장점이 있는데, 대신 역할이 불확실하면 기준도 흔들린다는 단점이 같이 따라온다는 겁니다.",
+            "topic": "인공지능 정직성의 개념을 신뢰와 협력 원칙을 바탕으로 정의하고 인공지능 시스템에 미치는 영향을 살핀 논문이에요.",
+            "one_line": "인공지능의 정직 개념을 신뢰와 협력 원칙으로 정의하고 인공지능 적용 방안을 다뤘어요.",
             "topic_tag": "AI 안전·평가",
-            "limit": "가장 뛰어난 편집 모델조차도 그대로 유지해야 할 내용의 약 60% 정도만 지켜낸다는 한계가 있어요."
+            "limit": "인공지능 시스템의 사회적 역할이 제대로 정해지지 않으면 적용해야 할 정직의 기준이 불분명해진다는 한계가 있습니다."
           },
           "check": {
             "evidence": [
@@ -14017,183 +18855,39 @@ window.PANEL_DATA = {
             "limit_ok": true,
             "show_limit": true
           },
-          "authors": "Hohin Kwan, Hongyu Li, Hao Yu, Chi Hsu Tsai, Pei Yang, Houyuan Chen, Si Liu, Anyi Rao",
-          "categories": [],
-          "comments": 1,
-          "pdf": "https://arxiv.org/pdf/2611.36565"
-        },
-        {
-          "canon_id": "2611.37118",
-          "title": "HABI-12K: A Synthetic Indoor World Dataset",
-          "field": "허깅페이스",
-          "sources": [
-            "허깅페이스"
+          "authors": "Puneh Nejati-Mehr, Korbinian Friedl, Francis Rhys Ward",
+          "categories": [
+            "cs.AI"
           ],
-          "links": {
-            "hf": "https://huggingface.co/papers/2611.37118",
-            "arxiv": "https://arxiv.org/abs/2611.37118"
-          },
-          "published": "2026-11-27",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": 5,
-          "score": 1.5,
-          "score_why": "추천 5 → +0.5 · 오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Sibo Wu, Xiaoqian Liang, Zidu Wang, Anpei Chen",
-          "categories": [],
-          "comments": 1,
-          "pdf": "https://arxiv.org/pdf/2611.37118"
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.41030"
         },
         {
-          "canon_id": "2611.36611",
-          "title": "Iris Content Guard: Conversation Review at Scale",
-          "field": "허깅페이스",
-          "sources": [
-            "허깅페이스"
-          ],
-          "links": {
-            "hf": "https://huggingface.co/papers/2611.36611",
-            "arxiv": "https://arxiv.org/abs/2611.36611"
-          },
-          "published": "2026-11-26",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": 5,
-          "score": 1.5,
-          "score_why": "추천 5 → +0.5 · 오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Anaelia Ovalle, Drew Proud, Mart Bakler, Christopher Grimm, Shomik Jain, Ben Batten, Nick Fram",
-          "categories": [],
-          "comments": 1,
-          "pdf": "https://arxiv.org/pdf/2611.36611"
-        },
-        {
-          "canon_id": "2611.36480",
-          "title": "Ternix: Learning and Deploying Ternary Language Models with Shared Scaling",
-          "field": "허깅페이스",
-          "sources": [
-            "허깅페이스"
-          ],
-          "links": {
-            "hf": "https://huggingface.co/papers/2611.36480",
-            "arxiv": "https://arxiv.org/abs/2611.36480"
-          },
-          "published": "2026-11-26",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": 5,
-          "score": 1.5,
-          "score_why": "추천 5 → +0.5 · 오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Guoxiang Xu, Guozhen Ji, Qi Sun, Cheng Zhuo",
-          "categories": [],
-          "comments": 1,
-          "pdf": "https://arxiv.org/pdf/2611.36480"
-        },
-        {
-          "canon_id": "2611.35909",
-          "title": "Entity3R: An End-to-End Entity-Aware Geometric Foundation Model",
-          "field": "허깅페이스",
-          "sources": [
-            "허깅페이스"
-          ],
-          "links": {
-            "hf": "https://huggingface.co/papers/2611.35909",
-            "arxiv": "https://arxiv.org/abs/2611.35909"
-          },
-          "published": "2026-11-26",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": 5,
-          "score": 1.5,
-          "score_why": "추천 5 → +0.5 · 오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Jinfeng Liu, Runsong Zhu, Wei Yin, Xiaoyang Guo, Yanqi Bao, Weiqiang Ren, Qian Zhang, Zhengqing Chen, Dan Xu",
-          "categories": [],
-          "comments": 1,
-          "pdf": "https://arxiv.org/pdf/2611.35909"
-        },
-        {
-          "canon_id": "2611.32445",
-          "title": "A Mesh to Remember: Persistent Appearance for Interactive Video Worlds",
-          "field": "허깅페이스",
-          "sources": [
-            "허깅페이스"
-          ],
-          "links": {
-            "hf": "https://huggingface.co/papers/2611.32445",
-            "arxiv": "https://arxiv.org/abs/2611.32445"
-          },
-          "published": "2026-11-24",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": 5,
-          "score": 1.5,
-          "score_why": "추천 5 → +0.5 · 오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Joonghyuk Shin, Alex Trevithick, Katarína Tóthová, Liyuan Zhu, Shengyu Huang, Jaesik Park, Shalini De Mello, Laura Leal-Taixé, Riccardo de Lutio, Haithem Turki",
-          "categories": [],
-          "comments": 1,
-          "pdf": "https://arxiv.org/pdf/2611.32445"
-        },
-        {
-          "canon_id": "2611.37857",
-          "title": "Monitoring Activations for Real-Time Detection of Cyber Misuse",
-          "field": "허깅페이스",
-          "sources": [
-            "허깅페이스"
-          ],
-          "links": {
-            "hf": "https://huggingface.co/papers/2611.37857",
-            "arxiv": "https://arxiv.org/abs/2611.37857"
-          },
-          "published": "2026-11-27",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": 4,
-          "score": 1.4,
-          "score_why": "추천 4 → +0.4 · 오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Carlo Alfano, Adam Stein, Neil Gollapudi, David Renardy, Nick Fram",
-          "categories": [],
-          "comments": 1,
-          "pdf": "https://arxiv.org/pdf/2611.37857"
-        },
-        {
-          "canon_id": "2611.36935",
-          "title": "G-Skill: Graph-Grounded Skill Evolution for Agentic Reinforcement Learning",
+          "canon_id": "2611.40983",
+          "title": "BECOS: Consolidating Session Evidence for Coding Teams",
           "field": "cs.AI",
           "sources": [
-            "cs.AI",
-            "허깅페이스"
+            "cs.AI"
           ],
           "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36935",
-            "hf": "https://huggingface.co/papers/2611.36935"
+            "arxiv": "https://arxiv.org/abs/2611.40983"
           },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
           "backlog": false,
-          "hf_upvotes": 4,
-          "score": 1.4,
-          "score_why": "추천 4 → +0.4 · 오늘 +1",
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
           "state": "풀이 끝",
           "keywords": [],
           "ai": {
-            "easy1_title": "기존 기술은 경험을 모으지 못하고 따로 놀았는데요",
-            "easy1_desc": "거대 언어 모델 에이전트가 재사용 가능한 기술을 쓰면 탐색과 일반화 능력이 좋아지는데요, 기존 방식은 실행 경로를 따로따로 분리된 기술로만 만들어서 서로 다른 경로의 경험을 제대로 쓰지 못한다는 단점이 있었어요. 기술을 더하거나 빼는 것도 전체 단위로만 돼서 작은 결함을 고치기 어렵다는 말이에요. 쉽게 말하면, 쌓인 경험을 하나로 엮지 못하고 따로따로 묵혀 둔 셈이라는 겁니다.",
-            "easy2_title": "그래서 경험을 그래프로 엮어 스스로 발전하게 만들었습니다",
-            "easy2_desc": "연구진은 G-Skill이라는 그래프 기반 기술 진화 프레임워크를 제안했는데요, 흩어진 경험을 따로 두지 않고 지속적인 태스크별 상태전이 그래프로 표현해서 추가 언어 모델 생성 없이도 공통 상태를 활용해 태스크 기술과 스텝 기술을 이끌어낸다고 해요. 새로운 실행이 그래프를 키우면서 태스크 절차와 행동 경험을 그 자리에서 계속 다듬고 정책 학습을 이끌어낸다는 장점이 있는데요, 기술과 정책이 함께 진화하는 방식이라는 겁니다. 쉽게 말하면, 경험이 그래프 안에서 서로 얽히며 스스로 똑똑해진다는 말이에요.",
-            "topic": "대형 언어 모델 에이전트의 강화학습을 위해 그래프 구조로 경험을 엮고 기술과 정책이 함께 진화하도록 만든 G-Skill 프레임워크에 대한 내용이에요.",
-            "one_line": "그래프 기반 기술 진화 프레임워크로 강화학습 성능을 높였어요",
-            "topic_tag": "AI 모델·학습법",
+            "easy1_title": "코드는 이어받았는데 왜 이렇게 짰는지 몰라서 생기는 문제",
+            "easy1_desc": "개발자들은 서로 코드를 물려받지만 왜 그런 결정을 내렸는지 그 이유는 알기 어렵거든요. 그 배경은 지나간 코딩 에이전트 세션 속에만 남아 있다는 거예요. 쉽게 말하면, 흔적도 없는 과거의 대화 내용 때문에 나중에 똑같은 고민을 반복하게 된다는 말입니다.",
+            "easy2_title": "지난 세션의 기록을 압축해서 다음 작업에 전달하는 방식",
+            "easy2_desc": "그래서 연구진은 베코스(BECOS, Bidirectional Episodic Consolidated Over Sessions)라는 시스템을 만들어 지난 세션의 기록을 결정 사항이나 요구 사항 같은 핵심 근거로 바꿔 봤는데요. 이걸로 나중에 맡은 작업에 필요한 작은 증거 패킷을 건네주도록 했어요. 이렇게 하면 긴 대화 기록을 다 쓰지 않고도 필요한 근거만 전달할 수 있다는 장점이 있는 반면, 정보가 압축되면서 세부적인 맥락이 일부 빠질 수도 있다는 점도 함께 나타난다는 겁니다.",
+            "topic": "베코스 시스템이 과거 코딩 세션의 기록을 모아 다음 작업에 필요한 근거로 제공함으로써 개발 성능을 얼마나 높이는지 평가한 내용이에요.",
+            "one_line": "과거 코딩 세션 기록을 압축한 증거 패킷을 만들어 다음 작업에 전달하는 시스템을 평가했어요.",
+            "topic_tag": "AI 에이전트·도구",
             "limit": ""
           },
           "check": {
@@ -14227,48 +18921,47 @@ window.PANEL_DATA = {
             "evidence_all": true,
             "evidence_by_symbols": 0,
             "bad_numbers": [],
-            "format": [],
+            "format": [
+              "one_line 51자"
+            ],
             "flags": [],
-            "tag": "AI 모델·학습법",
+            "tag": "AI 에이전트·도구",
             "limit_ok": null,
             "show_limit": false
           },
-          "authors": "Jue Hou, Chengyi Yang, Renxu Bao, Zhishang Xiang, Junnan Zhu, Delai Qiu, Yining Wang, Shengping Liu, Jinsong Su",
+          "authors": "Nikhil Kumar Jha, Amitoj Cheema",
           "categories": [
             "cs.AI",
-            "cs.CL",
-            "cs.LG"
+            "cs.SE"
           ],
-          "comments": 1,
-          "pdf": "https://arxiv.org/pdf/2611.36935"
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.40983"
         },
         {
-          "canon_id": "2611.36888",
-          "title": "DSArena: Evaluating LLMs as Data Science Agents through Human Preferences",
+          "canon_id": "2611.40964",
+          "title": "Do MLLMs Have Human-Like Spatial Commonsense?",
           "field": "cs.AI",
           "sources": [
-            "cs.AI",
-            "허깅페이스"
+            "cs.AI"
           ],
           "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36888",
-            "hf": "https://huggingface.co/papers/2611.36888"
+            "arxiv": "https://arxiv.org/abs/2611.40964"
           },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
           "backlog": false,
-          "hf_upvotes": 4,
-          "score": 1.4,
-          "score_why": "추천 4 → +0.4 · 오늘 +1",
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
           "state": "풀이 끝",
           "keywords": [],
           "ai": {
-            "easy1_title": "에이전트 성능을 제대로 재기가 왜 그렇게 어려웠나",
-            "easy1_desc": "대형 언어 모델(LLM)을 기반으로 한 데이터 과학 에이전트(LLM-based data science agents)가 복잡한 분석 과정을 자동화하는 데 뛰어난 가능성을 보여주고 있는데요, 실제 세상의 문제들은 답이 딱 하나로 떨어지지 않고 열려 있어서 성능을 평가하기가 참 까다롭거든요. 기존의 벤치마크들은 규칙 기반 검사나 언어 모델 심사위원에 주로 기대고 있어서, 사용자들이 진짜로 중요하게 여기는 가치를 온전히 담아내지 못한다는 한계가 있었습니다. 뭔 소리냐면, 기계가 매긴 점수와 사람이 실제로 느끼는 만족도 사이에 분명한 빈틈이 있었다는 말이에요.",
-            "easy2_title": "사람들의 진짜 선호를 모으는 평가 플랫폼을 만들었다",
-            "easy2_desc": "그래서 연구진은 '디사에레나(DSArena)'라는 온라인 플랫폼을 새로 도입했는데요, 사용자들이 직접 각자의 과제와 데이터셋을 올리고 두 개의 완성된 분석 결과를 무작위 A/B 위치에서 비교한 뒤 투표하게 만들었다는 겁니다. 모델의 정체는 투표가 끝날 때까지 숨겨져 있어서 편향을 줄이려고 했는데요, 779명의 사용자가 참여해 2,038표를 던지고 12개의 언어 모델을 비교해 봤더니 클로드 오푸스 5(Claude Opus 5)가 1위를 차지했다고 해요. 분석 결과 사람들은 내용이 얼마나 충실한지를 가장 많이 꼽았고, 실행 시간이 길거나 그림과 표가 많을수록 선호도가 높아지는 경향을 보였다는 겁니다.",
-            "topic": "사람들의 선호를 바탕으로 데이터 과학 에이전트를 평가하는 온라인 플랫폼 '디사에레나(DSArena)'를 만들고, 사람과 언어 모델 심사위원 사이의 평가 기준 차이를 밝혀냈다는 내용이에요.",
-            "one_line": "사용자 선호 기반 에이전트 평가 플랫폼 디사에레나를 구축하고 평가 차이를 분석했어요.",
+            "easy1_title": "멀티모달 대형 언어모델이 사람처럼 공간 상식 능력이 있는지 살펴봤습니다",
+            "easy1_desc": "사람은 가려진 물건의 위치나 전체 생김새를 짐작하는 공간 상식을 타고나는데요, 최근 빠르게 발전하는 멀티모달 대형 언어모델(MLLMs)도 과연 이런 능력을 갖추었는지는 아직 명확하지 않다고 해요. 그래서 연구진은 물체가 가려진 상황을 이용해 모델의 공간 상식과 추론 능력을 평가하는 'SCRO-Bench'라는 벤치마크를 새로 만들어 봤는데요, 쉽게 말하면 모델이 사람만큼 주변을 파악하고 가려진 곳을 맞히는지 확인해 본 셈이라는 말이에요.",
+            "easy2_title": "가려진 물건을 맞히게 해 봤더니 사람보다 훨씬 부족한 것으로 드러났습니다",
+            "easy2_desc": "연구진이 8개의 멀티모달 대형 언어모델을 사람의 기준과 비교해 봤는데요, 모델들이 사람보다 성능이 상당히 떨어졌고 특히 없는데 있다고 잘못 판단하는 오류가 더 자주 나타났다는 겁니다. 다만 추가 실험을 해 보니 모델들에게 명확한 상식 안내를 주면 성능이 나아졌는데요, 장점은 성능을 끌어올릴 실마리를 찾았다는 점인데 대신 아직 사람 수준의 능력에는 미치지 못한다는 단점이 같이 드러난다는 거예요.",
+            "topic": "멀티모달 대형 언어모델의 공간 상식 능력을 평가하기 위해 가려진 물건을 맞히는 벤치마크를 만들고 성능을 시험한 연구예요.",
+            "one_line": "가려진 물건을 맞히는 벤치마크로 멀티모달 대형 언어모델의 공간 상식 능력을 평가했어요.",
             "topic_tag": "AI 안전·평가",
             "limit": ""
           },
@@ -14309,234 +19002,139 @@ window.PANEL_DATA = {
             "limit_ok": null,
             "show_limit": false
           },
-          "authors": "Maojun Sun, Jian Huang, Ruijian Han, Yancheng Yuan",
+          "authors": "Xiaofan Lin, Shiwei Zhang, Peng Zhang, Yanhao Wu, Shaokun Wang, Dongyang Zhang, Xinyu Zhou, Guiduo Duan",
           "categories": [
-            "cs.AI",
-            "cs.CL"
+            "cs.AI"
           ],
-          "comments": 3,
-          "pdf": "https://arxiv.org/pdf/2611.36888"
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.40964"
         },
         {
-          "canon_id": "2611.37942",
-          "title": "PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090",
-          "field": "허깅페이스",
-          "sources": [
-            "허깅페이스"
-          ],
-          "links": {
-            "hf": "https://huggingface.co/papers/2611.37942",
-            "arxiv": "https://arxiv.org/abs/2611.37942"
-          },
-          "published": "2026-11-27",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": 3,
-          "score": 1.3,
-          "score_why": "추천 3 → +0.3 · 오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Stephen Chung, Wenyu Du",
-          "categories": [],
-          "comments": 2,
-          "pdf": "https://arxiv.org/pdf/2611.37942"
-        },
-        {
-          "canon_id": "2611.35051",
-          "title": "Measuring Answer-Gate Selection in Multimodal Self-Training: Held-Out Accuracy on Generated Counting Tasks",
-          "field": "허깅페이스",
-          "sources": [
-            "허깅페이스"
-          ],
-          "links": {
-            "hf": "https://huggingface.co/papers/2611.35051",
-            "arxiv": "https://arxiv.org/abs/2611.35051"
-          },
-          "published": "2026-11-25",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": 3,
-          "score": 1.3,
-          "score_why": "추천 3 → +0.3 · 오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Mengzhe Geng, Guanqi Zhu, Yehui Tang, Xin Chen",
-          "categories": [],
-          "comments": 1,
-          "pdf": "https://arxiv.org/pdf/2611.35051"
-        },
-        {
-          "canon_id": "2611.34430",
-          "title": "One Representation to Rule Them All -- Open-Vocabulary Change Detection from Text or Visual Examples",
-          "field": "허깅페이스",
-          "sources": [
-            "허깅페이스"
-          ],
-          "links": {
-            "hf": "https://huggingface.co/papers/2611.34430",
-            "arxiv": "https://arxiv.org/abs/2611.34430"
-          },
-          "published": "2026-11-25",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": 3,
-          "score": 1.3,
-          "score_why": "추천 3 → +0.3 · 오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Blaž Rolih, Matic Fučka, Filip Wolf, Luka Čehovin Zajc",
-          "categories": [],
-          "comments": 1,
-          "pdf": "https://arxiv.org/pdf/2611.34430"
-        },
-        {
-          "canon_id": "2611.36185",
-          "title": "Effects of Structural Reward Shaping on Biophysical Properties in RL-Trained Plasmid Generators",
-          "field": "허깅페이스",
-          "sources": [
-            "허깅페이스"
-          ],
-          "links": {
-            "hf": "https://huggingface.co/papers/2611.36185",
-            "arxiv": "https://arxiv.org/abs/2611.36185"
-          },
-          "published": "2026-11-26",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": 2,
-          "score": 1.2,
-          "score_why": "추천 2 → +0.2 · 오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "McClain Thiel, Angus G. Cunningham, Chris P. Barnes",
-          "categories": [],
-          "comments": 1,
-          "pdf": "https://arxiv.org/pdf/2611.36185"
-        },
-        {
-          "canon_id": "2611.36048",
-          "title": "VASP: Visual-anchored Agent for Scientific Poster Generation",
-          "field": "허깅페이스",
-          "sources": [
-            "허깅페이스"
-          ],
-          "links": {
-            "hf": "https://huggingface.co/papers/2611.36048",
-            "arxiv": "https://arxiv.org/abs/2611.36048"
-          },
-          "published": "2026-11-26",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": 2,
-          "score": 1.2,
-          "score_why": "추천 2 → +0.2 · 오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Huihan Wang, Jiatian Chen, Yiming Li, Siyuan Zhang, Yanhui Hong, Nan Wang",
-          "categories": [],
-          "comments": 1,
-          "pdf": "https://arxiv.org/pdf/2611.36048"
-        },
-        {
-          "canon_id": "2611.35465",
-          "title": "VideoNPC: Agentic Navigation with Multimodal Memory and Predictive Control for Long-Video Understanding",
-          "field": "허깅페이스",
-          "sources": [
-            "허깅페이스"
-          ],
-          "links": {
-            "hf": "https://huggingface.co/papers/2611.35465",
-            "arxiv": "https://arxiv.org/abs/2611.35465"
-          },
-          "published": "2026-11-26",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": 2,
-          "score": 1.2,
-          "score_why": "추천 2 → +0.2 · 오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Wei-Yao Wang, Kazuya Tateishi, Takashi Shibuya, Shusuke Takahashi, Yuki Mitsufuji",
-          "categories": [],
-          "comments": 1,
-          "pdf": "https://arxiv.org/pdf/2611.35465"
-        },
-        {
-          "canon_id": "2611.03850",
-          "title": "RoboScope Kit: Unified Interfaces for Fast and Scalable Embodied-AI Evaluation",
-          "field": "허깅페이스",
-          "sources": [
-            "허깅페이스"
-          ],
-          "links": {
-            "hf": "https://huggingface.co/papers/2611.03850",
-            "arxiv": "https://arxiv.org/abs/2611.03850"
-          },
-          "published": "2026-11-21",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": 2,
-          "score": 1.2,
-          "score_why": "추천 2 → +0.2 · 오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Deng-Ke Wu, Yifan Jin, Yida Yang, Lei Qian, Zhaoye Zhou, Hongru Zhang, Kai Ye, Shuyuan Hu, Yiran Mao, Zewei Ye, Bo Zhao",
-          "categories": [],
-          "comments": 1,
-          "pdf": "https://arxiv.org/pdf/2611.03850"
-        },
-        {
-          "canon_id": "2611.37526",
-          "title": "Platonic Representations under Lossy Observations: Reliability-Corrected Estimation of Cross-Modal Alignment",
-          "field": "허깅페이스",
-          "sources": [
-            "허깅페이스"
-          ],
-          "links": {
-            "hf": "https://huggingface.co/papers/2611.37526",
-            "arxiv": "https://arxiv.org/abs/2611.37526"
-          },
-          "published": "2026-11-27",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": 1,
-          "score": 1.1,
-          "score_why": "추천 1 → +0.1 · 오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Fatih Kutlu",
-          "categories": [],
-          "comments": 1,
-          "pdf": "https://arxiv.org/pdf/2611.37526"
-        },
-        {
-          "canon_id": "2611.37018",
-          "title": "A Mutual Information Perspective on Combining Sample-Wise and Feature-Wise Contrastive Learning",
+          "canon_id": "2611.40962",
+          "title": "InsightPro: Condensed Domain Knowledge as a First Step toward Autonomous Research",
           "field": "cs.AI",
           "sources": [
-            "cs.AI",
-            "허깅페이스"
+            "cs.AI"
           ],
           "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37018",
-            "hf": "https://huggingface.co/papers/2611.37018"
+            "arxiv": "https://arxiv.org/abs/2611.40962"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Hanzuo Liu, Kaicheng Yang, Junfeng Tian, Defeng Zhou, Zhihan Shan, Xianglong Yan, Yibai Chen, Xin Yan, Wenyi Li, Chunyu Liu, Yizhe Chi, Yong Yan, Youjie Zheng, Zheng Jiang, Calvin Xiao, Kaisen Yang, Huan-ang Gao",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.40962"
+        },
+        {
+          "canon_id": "2611.40936",
+          "title": "Efficient Single-Stage Stellarator Optimization via a Modified Alternating Direction Method of Multipliers",
+          "field": "다학제검색",
+          "sources": [
+            "다학제검색"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.40936"
           },
           "published": "2026-11-30",
-          "first_seen": "2026-12-01",
+          "first_seen": "2026-12-02",
           "backlog": false,
-          "hf_upvotes": 1,
-          "score": 1.1,
-          "score_why": "추천 1 → +0.1 · 오늘 +1",
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Junzhe Liu, Haotian Chen, Xishuo Wei",
+          "categories": [
+            "physics.plasm-ph"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.40936"
+        },
+        {
+          "canon_id": "2611.40920",
+          "title": "State-Dependent Hybrid Computing for Robust and Efficient LLaMA 3.2-1B Inference Under Noisy Compute Models",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.40920"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Adeyemi Adeseye, Aisvarya Adeseye, Hannu Tenhunen, Nianxiong Tan, Jouni Isoaho",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.40920"
+        },
+        {
+          "canon_id": "2611.40914",
+          "title": "Access Control for Agentic AI: From Permissions to Effects",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.40914"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Feng Wei, Guojun Xiong",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.40914"
+        },
+        {
+          "canon_id": "2611.40907",
+          "title": "Characterisation of Superconducting Qubits up to 2 K",
+          "field": "다학제검색",
+          "sources": [
+            "다학제검색"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.40907"
+          },
+          "published": "2026-11-30",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
           "state": "풀이 끝",
           "keywords": [],
           "ai": {
-            "easy1_title": "기존 방식은 정보가 제한되고 불필요한 중복을 못 막았거든요",
-            "easy1_desc": "샘플 중심의 대조 학습은 음성 샘플 개수에 따라 상호정보량의 한계가 생기고, 피처 사이의 중복을 직접 줄이지 못한다는 문제가 있는데요. 연구진은 이 두 방식을 공통의 상호정보량 틀로 묶어서 어떻게 결합할지 살펴봤다는 겁니다. 결국 기존 방식만으로는 정보의 한계가 명확했다는 말이에요.",
-            "easy2_title": "두 방식을 함께 쓰니 성능이 더 좋아졌다는 겁니다",
-            "easy2_desc": "샘플 중심과 피처 중심의 대조 학습을 같이 썼더니, 각각 따로 쓸 때보다 성능이 더 좋아졌다는 건데요. 샘플 쪽은 입력 데이터를 구별하고 피처 쪽은 중복 없는 정보를 만들어 내서 서로 보완해 준다는 겁니다. 이미지 표현 학습과 멀티모달 검색 실험에서 기존 자기지도학습 방법들보다 더 뛰어난 결과를 보였다고 해요.",
-            "topic": "샘플 중심과 피처 중심의 대조 학습(Contrastive Learning)을 상호정보량 관점에서 함께 결합하는 방법에 대한 연구예요.",
-            "one_line": "대조 학습의 두 방식을 상호정보량 관점에서 결합하여 성능을 높였어요.",
-            "topic_tag": "AI 모델·학습법",
+            "easy1_title": "초전도 큐비트를 왜 꼭 극저온에서만 써야 했는지 뜯어봤습니다",
+            "easy1_desc": "연구진은 초전도 트랜스몬(transmon)을 원래 밀리켈빈(millikelvin) 온도에서 주로 썼는데요, 이걸 더 높은 온도에서 다루려고 50 mK에서 2 K 사이의 마이크로파 응답을 조사해 봤습니다. 우사델 방정식(Usadel-equation) 계산을 써봤더니, 10 nm 두께의 알루미늄(Al) 층에서 벌크 나이오븀(Nb) 값의 약 85%에 달하는 근접 효과 강화 갭이 나온다고 해요. 쉽게 말하면, 에너지 갭이 더 큰 조셉슨 접합 기술을 써서 온도가 높아져도 버틸 수 있는 조건을 찾아본 셈이라는 말이에요.",
+            "easy2_title": "온도를 높여 봤더니 2 K까지도 마이크로파 반응이 이어지는 걸 확인했습니다",
+            "easy2_desc": "그래서 연구진은 Nb/Al/AlOx/Al/Nb 다층 구조 트랜스몬을 만들어서 50 mK부터 2 K까지 직접 측정해 봤는데요, 8.755 GHz 큐비트 전이를 가진 소자가 50 mK에서 에너지 완화 시간 1.5-2.5 us와 램지 위상 완화 시간 2.0-3.0 us를 보여줬습니다. 전력 의존 공진기 분광법을 써봤더니 최대 2 K까지 분산 시그니처가 유지된다는 걸 확인했는데, 최고 온도 근처에서는 상당한 성능 저하가 일어난다는 단점도 함께 나타난다는 겁니다. 비교를 위해 같은 극저온 장치에서 잰 알루미늄 기반 기준 회로는 500 mK에서 벌써 크게 망가졌다는 점에서 차이가 난다는 말이에요.",
+            "topic": "초전도 트랜스몬 소자를 극저온보다 훨씬 높은 최대 2 K 온도에서 제작하고 마이크로파 응답과 결맞음 특성을 측정해 본 연구입니다.",
+            "one_line": "초전도 트랜스몬을 고온에서 측정해 마이크로파 응답을 확인했어요.",
+            "topic_tag": "전력망·계통",
             "limit": ""
           },
           "check": {
@@ -14572,1458 +19170,56 @@ window.PANEL_DATA = {
             "bad_numbers": [],
             "format": [],
             "flags": [],
-            "tag": "AI 모델·학습법",
+            "tag": "전력망·계통",
             "limit_ok": null,
             "show_limit": false
           },
-          "authors": "Mahdi Beitollahi, Mehdi Setayesh, Mohammad Hossein Moslemi, Hongliang Li, Zhitang Chen",
+          "authors": "Songyuan Zhao, Valentino Seferai, Wridhdhisom Karar, Martin Weides",
           "categories": [
-            "cs.AI",
-            "cs.CV",
-            "cs.IT",
-            "cs.LG",
-            "math.IT"
-          ],
-          "comments": 1,
-          "pdf": "https://arxiv.org/pdf/2611.37018"
-        },
-        {
-          "canon_id": "2611.36436",
-          "title": "Learning to Persist in Visual Search",
-          "field": "허깅페이스",
-          "sources": [
-            "허깅페이스"
-          ],
-          "links": {
-            "hf": "https://huggingface.co/papers/2611.36436",
-            "arxiv": "https://arxiv.org/abs/2611.36436"
-          },
-          "published": "2026-11-26",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": 1,
-          "score": 1.1,
-          "score_why": "추천 1 → +0.1 · 오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Gabriel Sarch, Haoyang Wu, Yipeng Zhang, Linrong Cai, Katerina Fragkiadaki, Danqi Chen, Zhuang Liu",
-          "categories": [],
-          "comments": 1,
-          "pdf": "https://arxiv.org/pdf/2611.36436"
-        },
-        {
-          "canon_id": "2611.36394",
-          "title": "ArtReveal: Articulated Object Generation with Progressive Updates to Newly Revealed Structure",
-          "field": "허깅페이스",
-          "sources": [
-            "허깅페이스"
-          ],
-          "links": {
-            "hf": "https://huggingface.co/papers/2611.36394",
-            "arxiv": "https://arxiv.org/abs/2611.36394"
-          },
-          "published": "2026-11-26",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": 1,
-          "score": 1.1,
-          "score_why": "추천 1 → +0.1 · 오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Jim Yun-Jin Li, Benjamin Bogenberger, Niklas Schlüter, Angela P. Schoellig",
-          "categories": [],
-          "comments": 1,
-          "pdf": "https://arxiv.org/pdf/2611.36394"
-        },
-        {
-          "canon_id": "2611.36361",
-          "title": "SAVE-WAM: Speculative Action Verification with Environment Feedback for Asynchronous World-Action Models",
-          "field": "허깅페이스",
-          "sources": [
-            "허깅페이스"
-          ],
-          "links": {
-            "hf": "https://huggingface.co/papers/2611.36361",
-            "arxiv": "https://arxiv.org/abs/2611.36361"
-          },
-          "published": "2026-11-26",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": 1,
-          "score": 1.1,
-          "score_why": "추천 1 → +0.1 · 오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Ruiqi Xie, Tianchen Zhao, Yiran Shi, Feng Gao, Chao Yu, Qingmin Liao, Yu Wang",
-          "categories": [],
-          "comments": 1,
-          "pdf": "https://arxiv.org/pdf/2611.36361"
-        },
-        {
-          "canon_id": "2611.36203",
-          "title": "StereoHand: Geometry-Aware Hand Motion Reconstruction from Egocentric Stereo Videos",
-          "field": "허깅페이스",
-          "sources": [
-            "허깅페이스"
-          ],
-          "links": {
-            "hf": "https://huggingface.co/papers/2611.36203",
-            "arxiv": "https://arxiv.org/abs/2611.36203"
-          },
-          "published": "2026-11-26",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": 1,
-          "score": 1.1,
-          "score_why": "추천 1 → +0.1 · 오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Kerui Ren, Linning Xu, Tenghui Wang, Weipeng Zhong, Kaiwen Song, Mulin Yu, Tao Lu, Bo Dai",
-          "categories": [],
-          "comments": 1,
-          "pdf": "https://arxiv.org/pdf/2611.36203"
-        },
-        {
-          "canon_id": "2611.35672",
-          "title": "You CAN Teach an Old Model New Tricks: Domain Adaptation via Complementary Subspace Expansion",
-          "field": "허깅페이스",
-          "sources": [
-            "허깅페이스"
-          ],
-          "links": {
-            "hf": "https://huggingface.co/papers/2611.35672",
-            "arxiv": "https://arxiv.org/abs/2611.35672"
-          },
-          "published": "2026-11-26",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": 1,
-          "score": 1.1,
-          "score_why": "추천 1 → +0.1 · 오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Donghoon Han, SungHyun Moon, SeungJae Lee",
-          "categories": [],
-          "comments": 1,
-          "pdf": "https://arxiv.org/pdf/2611.35672"
-        },
-        {
-          "canon_id": "2611.34627",
-          "title": "DecisionReplay: A Corpus and Offline Simulator for Ensembling Decision Models",
-          "field": "허깅페이스",
-          "sources": [
-            "허깅페이스"
-          ],
-          "links": {
-            "hf": "https://huggingface.co/papers/2611.34627",
-            "arxiv": "https://arxiv.org/abs/2611.34627"
-          },
-          "published": "2026-11-25",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": 1,
-          "score": 1.1,
-          "score_why": "추천 1 → +0.1 · 오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Dean Ariel, Seffi Cohen",
-          "categories": [],
-          "comments": 1,
-          "pdf": "https://arxiv.org/pdf/2611.34627"
-        },
-        {
-          "canon_id": "2611.33560",
-          "title": "Skeptic: Grounding Failure Diagnosis for Robot Skill Discovery",
-          "field": "허깅페이스",
-          "sources": [
-            "허깅페이스"
-          ],
-          "links": {
-            "hf": "https://huggingface.co/papers/2611.33560",
-            "arxiv": "https://arxiv.org/abs/2611.33560"
-          },
-          "published": "2026-11-25",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": 1,
-          "score": 1.1,
-          "score_why": "추천 1 → +0.1 · 오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Wenfang Sun, Jianghao Deng, Wenzhe Yin, Yingjun Du, Cees G. M. Snoek",
-          "categories": [],
-          "comments": 1,
-          "pdf": "https://arxiv.org/pdf/2611.33560"
-        },
-        {
-          "canon_id": "2611.37957",
-          "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37957"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Sohee Yang, Selcuk Gun, Nora Kassner, Rafael Mosquera-G\\'omez, Minsuk Chang, Yennie Jun, Yuan Shangguan, Julie Liu, Idan Heimlich Shtacher, Michele Bevilacqua, Yang Song, Abhijit Rao, Sun Jae Lee, Eric Zhu, Chenmei Li, Palak Jain, Abhirut Gupta, Jifan Zhu, Shashi Narayan, Stephan Lee, Prateek Kolhar",
-          "categories": [
-            "cs.AI",
-            "cs.CL"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37957"
-        },
-        {
-          "canon_id": "2611.37955",
-          "title": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37955"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Anqi Li, Yijia Weng, Yang You, Yining Hong, Leonidas Guibas",
-          "categories": [
-            "cs.AI",
-            "cs.RO"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37955"
-        },
-        {
-          "canon_id": "2611.37952",
-          "title": "Native Position Reindexing for Sparse Attention",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37952"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Lei Zhu, Zexuan Qiu, Zhiwei Li, Zhongwei Wan, Tong Che, Huayang Li, Tian Liang, Hao Gu, Zhijiang Guo, Irwin King, Leo Liang",
-          "categories": [
-            "cs.AI",
-            "cs.CL"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37952"
-        },
-        {
-          "canon_id": "2611.37946",
-          "title": "Jojo4D: Bundle Adjustment Strikes Back in Dynamic Scenes",
-          "field": "허깅페이스",
-          "sources": [
-            "허깅페이스"
-          ],
-          "links": {
-            "hf": "https://huggingface.co/papers/2611.37946",
-            "arxiv": "https://arxiv.org/abs/2611.37946"
-          },
-          "published": "2026-11-27",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": 0,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Johannes Weidenfeller, Frano Rajič, Dante Boeri, Sergey Prokudin, Siyu Tang",
-          "categories": [],
-          "comments": 1,
-          "pdf": "https://arxiv.org/pdf/2611.37946"
-        },
-        {
-          "canon_id": "2611.37906",
-          "title": "A Proactive Longitudinal Clinical Agent for ICU Monitoring",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37906"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Qian Yang, Pengcheng Qiu, Qiaoyu Zheng, Kai Wang, Shanhua Tang, Yue Qiu, Weidi Xie, Ya Zhang, Chaoyi Wu",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37906"
-        },
-        {
-          "canon_id": "2611.37849",
-          "title": "ADEPT: Expert-Guided Policy Learning for Visual Game Agents via Action-Focused Step-Level Supervision",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37849"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Zhuotong Zhou, Qian Zeng, Zijun Liu, Wentao Liu, Biao Yuan, Siyu Song, Jingying Zhou, Youjia Li, Xiaokun Wang, Min Ji, Ji Wan",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37849"
-        },
-        {
-          "canon_id": "2611.37828",
-          "title": "Explanation-Guided Distillation for Human-Aligned LLM-Judges",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37828"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Pouya M. Ghari, Heinrich Peters, Jialu Wang, Navid Hashemi, Alireza Hashemi, Asad A. Butt, Joseph Hoover, Morteza Dehghani, James R. Rae",
-          "categories": [
-            "cs.AI",
-            "cs.CL"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37828"
-        },
-        {
-          "canon_id": "2611.37703",
-          "title": "CoT-Factory: Synthesizing the Missing Reasoning in Agent Trajectories",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37703"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Tianrui Zhu, Yong Liu, Ximan Liu, Sule Bai, Shi-Yu Tian, Yuji Wang, Jingqi Tian, Yipeng Sun, Gu Simiu, Yansong Tang",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37703"
-        },
-        {
-          "canon_id": "2611.37624",
-          "title": "ProCAP: Decomposing Credit Assignment for Long-Horizon Agentic Reinforcement Learning",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37624"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Weihong Zhong, Xuan Luo, Mao Zheng, Mingyang Song, Xiaocheng Feng, Bing Qin",
-          "categories": [
-            "cs.AI",
-            "cs.CL"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37624"
-        },
-        {
-          "canon_id": "2611.37618",
-          "title": "Recombination without composition leads to systematic limits of meta-learned neural networks for compositionality",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37618"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Hannah Willkomm, Tim Woydt, Antonia W\\\"ust, Moritz Willig, Kristian Kersting, Constantin A. Rothkopf",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37618"
-        },
-        {
-          "canon_id": "2611.37614",
-          "title": "Structured Token Statistics Transformer: Linear-Time Attention via Tighter Coding-Rate Bounds",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37614"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Menghui Zhou, Po Yang",
-          "categories": [
-            "cs.AI",
-            "cs.LG"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37614"
-        },
-        {
-          "canon_id": "2611.37610",
-          "title": "AutoAlphaBench: Can an Agent Find Alpha that Survives the Future?",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37610"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Kangcheng Deng, Qixuan Yang, Hui Cai, Jiacheng Lu, Xianwei Li, Rui Sun, Beidi Luan, Jing Li, Zuo Bai",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37610"
-        },
-        {
-          "canon_id": "2611.37608",
-          "title": "Thinking Like a Mathematician: Counterexample-Guided Bidirectional Reasoning for Mathematical Discovery",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37608"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Weitao Huang, Renzhen Wang, Yichen Wu, Deyu Meng",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37608"
-        },
-        {
-          "canon_id": "2611.37601",
-          "title": "Situated Memory for Future Agent Decisions: Roles, Value, and Feedback",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37601"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Zhibao Chen, Qian Cheng",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37601"
-        },
-        {
-          "canon_id": "2611.37553",
-          "title": "ChemTriage: Pre-Execution Feasibility and Safety Review of Chemical Synthesis Plans with Large Language Models",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37553"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Zongmin Zhang, Kexiang Hao, Xinyi Liu, Lixue Cheng",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37553"
-        },
-        {
-          "canon_id": "2611.37536",
-          "title": "The Value of Personalization in Large Language Model Responses",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37536"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Andrey Fradkin, Yan Si, Georgios Zervas",
-          "categories": [
-            "cs.AI",
-            "econ.GN",
-            "q-fin.EC"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37536"
-        },
-        {
-          "canon_id": "2611.37511",
-          "title": "Fixed or just hidden? How AI safety penalties can select for concealed misbehavior",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37511"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Michael E. Hochberg",
-          "categories": [
-            "cs.AI",
-            "cs.LG"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37511"
-        },
-        {
-          "canon_id": "2611.37501",
-          "title": "CoptV2X: Coupling-Aware Bilevel Optimization for V2X Perception Model Compression and Backend Scheduling",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37501"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Chengzhi Ji, Yuming Ge, ChengZhong Xu, Ziyuan Pu",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37501"
-        },
-        {
-          "canon_id": "2611.37495",
-          "title": "CytoCoScientist: Within-Task Recursive Self-Improvement for Autonomous Biological Research",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37495"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Jun Huo, Junjie Pang, Kai Liao, Ruofan Jin, Chuan Wang, Yue Wang, Xiaofeng Shi, Di Wang, Qiuyi Li, Yuan He, Yan Gao, Xiaorong Zhang, Meng Sun, Qian Zhang, Yong Zhang, Ziqing Deng, Yuxiang Li, Tao Qin, Xun Xu, Haiguang Liu, Qijin Yin, Shaoshuai Li",
-          "categories": [
-            "cs.AI",
-            "q-bio.BM"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37495"
-        },
-        {
-          "canon_id": "2611.37478",
-          "title": "A Scopus-Based Scoping Review of Semantic Web Technologies for Transport Decarbonisation",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37478"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Joseph D. Preece, Navya Nayak, Haoruo Zhao, Daniel Mitchell, Wenshuo Tang, Duncan Guthrie, Heather Steele, David Flynn, Philip Greening, Bernadin Namoano, Paul Harvey",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37478"
-        },
-        {
-          "canon_id": "2611.37442",
-          "title": "MemTab: An Efficient Memory Chunking and Indexing Method Based on Position-Space Combinatorial Optimization",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37442"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Rui Ding, Yuren Mao, Yunjun Gao",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37442"
-        },
-        {
-          "canon_id": "2611.37439",
-          "title": "Parallel-Parallel Speculative Decoding",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37439"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Michael Hersche, Ilias Mc Auliffe, Nicolas Menet, Abbas Rahimi",
-          "categories": [
-            "cs.AI",
-            "cs.LG"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37439"
-        },
-        {
-          "canon_id": "2611.37438",
-          "title": "A Retrospective Study of Multiscale Power Residuals and Clear-sky-index Persistence for Four-hour Photovoltaic Forecasting",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37438"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Sun Ze, Zhou Liguo, Xu Yuqing, Yu Lei, Jiang Mingming, Alois Knoll",
-          "categories": [
-            "cs.AI",
-            "cs.LG"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37438"
-        },
-        {
-          "canon_id": "2611.37408",
-          "title": "Subspace-Focused Search for Optimal Coalition Structure Generation",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37408"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Redha Taguelmimt, Samir Aknine, Djamila Boukredera, Narayan Changder",
-          "categories": [
-            "cs.AI",
-            "cs.GT",
-            "cs.MA"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37408"
-        },
-        {
-          "canon_id": "2611.37390",
-          "title": "Don't Model the Price, Model the Investors: Price Forecasting through Agent Role Learning with On-Policy Distillation",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37390"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Kelvin J. L. Koa, Ziling Liu, Yuncong Liu, Zhengxi Qian, Shengqiong Wu, Michael Wooldridge, Ke-Wei Huang",
-          "categories": [
-            "cs.AI",
-            "cs.LG",
-            "q-fin.CP",
-            "q-fin.TR"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37390"
-        },
-        {
-          "canon_id": "2611.37368",
-          "title": "Not All Tokens Should Be Treated Equally: Context Credits Reassignment",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37368"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Shujian Gao, Yuan Wang, Jiamei Yan, Penghao Zhou, Qinglei Wang, Jiangtao Yan, Zuxuan Wu, Yu-Gang Jiang",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37368"
-        },
-        {
-          "canon_id": "2611.37352",
-          "title": "Towards Human-Like Interaction: A Structured Psychological Computation Framework for Persistent Personality, Dynamic Affect, and Experiential Learning",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37352"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Haotian Lan",
-          "categories": [
-            "cs.AI",
-            "cs.HC"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37352"
-        },
-        {
-          "canon_id": "2611.37335",
-          "title": "Constraint-Aware Decision Support for Tactical Air Mission Planning",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37335"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Hasan Taha Bagci, Fatma Elif Yalcindag, Emre Koyuncu, Nazim Kemal Ure",
-          "categories": [
-            "cs.AI",
-            "cs.HC",
-            "cs.LG"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37335"
-        },
-        {
-          "canon_id": "2611.37318",
-          "title": "DoubtBench: Does Self-Doubt Help Language Models---or Just Make Them Check?",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37318"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Rishi Ahuja, Rajeev Ranjan Dwivedi, Vinod Kumar Kurmi",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37318"
-        },
-        {
-          "canon_id": "2611.37304",
-          "title": "EEG-Based Biometric verification in Epilepsy: A Baseline Evaluation Across Multiple Stimulus Conditions",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37304"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Krishna Patel, Narayan Vetrekar, Marissa L. de Ataide, Teresa Ferreira, R. S. Gad, Raghavendra Ramachandra",
-          "categories": [
-            "cs.AI",
-            "cs.LG"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37304"
-        },
-        {
-          "canon_id": "2611.37288",
-          "title": "When Do Language Models Cross the Line? A Criminological Framework and Cross-Risk Evaluation of Out-of-Bounds Behavior",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37288"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Rui Qi, Ru Zhang, Bowen Sun, Weibing Wang, Yukuan Su, Kunyu Wu, Yong Peng, Fan Yang, Jianyi Liu, Zhen Yang, Gongshen Liu",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37288"
-        },
-        {
-          "canon_id": "2611.37276",
-          "title": "Antenna Design at a Turning Point - Giving general-purpose AI agents the freedom to choose their tools",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37276"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Dominik Mair, Daniel Baumgarten",
-          "categories": [
-            "cs.AI",
-            "eess.SP",
+            "quant-ph",
+            "cond-mat.supr-con",
             "physics.app-ph"
           ],
           "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37276"
+          "pdf": "https://arxiv.org/pdf/2611.40907"
         },
         {
-          "canon_id": "2611.37264",
-          "title": "SocialDreamer: Imagining Social Futures for Individual Decision-Making",
+          "canon_id": "2611.40860",
+          "title": "GistPilot: Gist-Trace-Guided Adaptive Memory Access for Personalized LLMs",
           "field": "cs.AI",
           "sources": [
             "cs.AI"
           ],
           "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37264"
+            "arxiv": "https://arxiv.org/abs/2611.40860"
           },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
           "backlog": false,
           "hf_upvotes": null,
           "score": 1.0,
           "score_why": "오늘 +1",
           "state": "풀이 대기",
           "keywords": [],
-          "authors": "Kailai Sun, Xiaochen Chang, Ziyou Zhang, Baotong Mi, Yunpeng Chai",
+          "authors": "Zeyu Zhang, Shuai Nie, Xinyuan Zhang, Chen Jiao, Jie Ding, Xinyue Li, Liuji Chen, Chenxun Deng, Jiaming Xu, Peng Zhou, Junwen Zhang, Qiang Liu",
           "categories": [
             "cs.AI"
           ],
           "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37264"
+          "pdf": "https://arxiv.org/pdf/2611.40860"
         },
         {
-          "canon_id": "2611.37262",
-          "title": "CAD-from-Code: A Programmatic Data Engine for CAD Synthesis and Deterministic Evaluation",
+          "canon_id": "2611.40821",
+          "title": "Wattribution: Every Joule, Every Layer - Tracing and Predicting the Energy of Language Models",
           "field": "cs.AI",
           "sources": [
             "cs.AI"
           ],
           "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37262"
+            "arxiv": "https://arxiv.org/abs/2611.40821"
           },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Junchao Li, Jinghang Wang, Yuchen Zhang, Yun Wu, Wai Yuet Chiu, Jinxin Wang, Mingkai Miao",
-          "categories": [
-            "cs.AI",
-            "cs.DB"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37262"
-        },
-        {
-          "canon_id": "2611.37236",
-          "title": "Islands of Stability: Tractable Lattice Structures for No-Regret Learning of Super-Stable Matchings",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37236"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Larkin W. Liu, Zilong Wang, Jalal Etesami, Shuai Li",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37236"
-        },
-        {
-          "canon_id": "2611.37223",
-          "title": "PRFT: Prefix Rejection Fine-Tuning for Multimodal Reasoning Distillation",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37223"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Binjie Zhang, Jiahao Tang, Alex Jinpeng Wang, Mike Zheng",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37223"
-        },
-        {
-          "canon_id": "2611.37214",
-          "title": "RiverFormer: Attention Based Operational Streamflow Forecasting",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37214"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Atahan Ozer, Lennart Papp, Noelia Otero, Jackie Ma",
-          "categories": [
-            "cs.AI",
-            "cs.CE"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37214"
-        },
-        {
-          "canon_id": "2611.37200",
-          "title": "EduGraph: A Data Infrastructure Connecting Curriculum Knowledge and Learner Evidence for Teaching Agents",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37200"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Hexuan Jin, Xinglong Xu, Yuxia Zhu, Caijun Jia, Bihui Yu, Asher Qin, Cheng Tan",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37200"
-        },
-        {
-          "canon_id": "2611.37191",
-          "title": "SPRM: From Cooperative Games to Marginal-Contribution Process Reward Modeling",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37191"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Yu Bao, Pak Lon Ip, Qiyu Ruan, Xitong Gao, Chengzhong Xu",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37191"
-        },
-        {
-          "canon_id": "2611.37177",
-          "title": "LLM Agent Performance on Obfuscated Financial Data",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37177"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "David Bencsik, Vince Velkey, Zolt\\'an Udvarnoki",
-          "categories": [
-            "cs.AI",
-            "cs.LG",
-            "q-fin.CP"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37177"
-        },
-        {
-          "canon_id": "2611.37168",
-          "title": "What Improves, Who Drives It: A Roadmap Towards Reliable Recursive Self-Improvement",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37168"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Zhaoxu Liu, Yuyuan Feng, Sihan Huang, Haocong Niu, Chaobin Yang, Yujing Zhang, Chang Yang, Wei Chen, Jiwei Zheng, Jiao Li, Zhihong Zhang, Xiao Huang, Xin Wang, Qinggang Zhang, Yi Chang",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37168"
-        },
-        {
-          "canon_id": "2611.37167",
-          "title": "\"Not Used Elsewhere\" Is Not \"Unused\" in a Lean Formalization of the Riemann Hypothesis: Reverse Lookup Against the Compiled Index, Based on Eduinformatics",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37167"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Kunihiko Takamatsu (Institute of Science Tokyo, Japan), Katsuhiko Murakami (The University of Tokyo, Japan), Sayaka Matsumoto (Institute of Science Tokyo, Japan), Tomohiro Akiyama (Research Institute for Humanity,Nature, Japan), Shimpei Matsumoto (Hiroshima Institute of Technology, Japan), Katsuyuki",
-          "categories": [
-            "cs.AI",
-            "cs.LO",
-            "cs.SE"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37167"
-        },
-        {
-          "canon_id": "2611.37162",
-          "title": "CoPlay: Learning When to Speak and What to Say as Game Companions",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37162"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Chenkai Pan, Xinglong Xu, Yuxia Zhu, Wenhui Ren, Jintao Chen, Asher Qin, Cheng Tan",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37162"
-        },
-        {
-          "canon_id": "2611.37159",
-          "title": "Proactive Monitoring and Mitigation of Reward Hacking in Recursively Improving AI via Representational Effective Theory",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37159"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Muhammed Ustaomeroglu, Guannan Qu",
-          "categories": [
-            "cs.AI",
-            "cs.LG"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37159"
-        },
-        {
-          "canon_id": "2611.37158",
-          "title": "Beyond Sharpening: Proper Scoring Policy Optimization for Online LLM Reasoning",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37158"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Zhengyuan Fan",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37158"
-        },
-        {
-          "canon_id": "2611.37149",
-          "title": "RELAY: Readout-Driven Early Stopping and Visual Relay for Multimodal Multi-Agent Reasoning",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37149"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Binjie Zhang, Jiahao Tang, Ling Xing, Alex Jinpeng Wang, Mike Zheng Shou",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37149"
-        },
-        {
-          "canon_id": "2611.37140",
-          "title": "The Resolution Blind Spot: How Proxy Metrics and LLM-as-a-Judge Mask Forgetting and Reject Pareto-Superior Models in Low-Resource 7B Fine-Tuning",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37140"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Yuyang Zhang, Baosong Fan",
-          "categories": [
-            "cs.AI",
-            "cs.CL",
-            "cs.CR",
-            "cs.LG"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37140"
-        },
-        {
-          "canon_id": "2611.37136",
-          "title": "Recall or Recheck? Evaluating Memory-Augmented Agents in Evolving Mobile Environments",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37136"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Qiyi Wang, Weigao Sun, Junpeng Zhao, Keda Li, Junhan Shi, Xiao Lin, Yiran Zhong, Zifeng Cheng, Zhiwei Jiang, Qing Gu, Steven Hoi",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37136"
-        },
-        {
-          "canon_id": "2611.37129",
-          "title": "EngineTailor: Minimal Complete Inference Engines for Agent-Driven Optimization",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37129"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Haiyan Qin, Rui Wan, Jinchen Han, Shulin Zeng, Guohao Dai, Yu Wang, Wang Kang",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37129"
-        },
-        {
-          "canon_id": "2611.37116",
-          "title": "Bottleneck strata for bounds on probabilities of causation from combined experimental and observational data",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37116"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
           "backlog": false,
           "hf_upvotes": null,
           "score": 1.0,
@@ -16031,12 +19227,12 @@ window.PANEL_DATA = {
           "state": "풀이 끝",
           "keywords": [],
           "ai": {
-            "easy1_title": "실험과 관찰 데이터를 합쳐도 원인 확률의 범위가 흐릿했다",
-            "easy1_desc": "치료가 결과에 얼마나 꼭 필요했는지 따지는 원인 확률은 실험과 관찰 데이터를 합쳐도 딱 잘라 말할 수 없고 범위로만 나오는데요, 미리 측정한 특성들을 쓰면 범위를 좁힐 수 있지만 모든 조건에 데이터가 충분히 있어야 한다는 까다로움이 있거든요. 연구진은 정보 병목(information bottleneck) 방식을 써서 이 특성들을 몇 가지 층(strata)으로 추려내는 방법을 제안했어요. 층을 더 엉성하게 나누면 범위가 넓어지는 손실이 생기는데, 그 손실의 크기는 병목이 줄이려는 조건부 상호정보량의 제곱근에 비례한다는 겁니다. 쉽게 말하면, 데이터를 묶을 때 얼마나 뭉뚱그리느냐에 따라 정확도가 얼마나 떨어지는지 수학적으로 딱 짚어 낸 셈이에요.",
-            "easy2_title": "정보 병목으로 층을 묶어 범위를 좁히고 정확도를 확인했다",
-            "easy2_desc": "그래서 연구진은 1,500개의 단위를 가지고 시뮬레이션을 해 봤는데요, 잠재적 성향이 세 개인 상황에서 정보 병목으로 나눈 층이 전체 특성을 다 썼을 때 얻을 수 있는 범위 축소 효과의 80%에서 85%를 달성했다고 해요. 결과와 상관없이 뭉치는 기존 방식이 통하지 않는 상황에서도 잘 작동했다는 장점이 있는데, 대신 층을 고르는 과정에서 표본을 나눠서 검증해야 하는 번거로움도 같이 따른다는 겁니다. 쉽게 말하면, 복잡한 데이터를 효율적으로 묶어 내면서도 실제 참값을 93.0%에서 100% 비율로 안정적으로 잡아낸다고 볼 수 있어요.",
-            "topic": "실험 데이터와 관찰 데이터를 함께 쓸 때 원인 확률의 범위를 좁히기 위해 정보 병목을 이용해 층을 나누고 그 성능을 확인한 연구예요.",
-            "one_line": "정보 병목을 활용해 원인 확률의 범위를 좁히는 층화 방법을 제안하고 시뮬레이션으로 검증했어요.",
+            "easy1_title": "모델을 쓰려는데 에너지 소모를 미리 알기가 어려웠다는 겁니다",
+            "easy1_desc": "언어 모델을 고르거나 쓸 때 에너지 소모를 미리 아는 게 중요한데요, 기존의 층별 추정기는 전체 모델이 돌아갈 때와는 다른 환경에서 따로 잰 측정값으로 학습되어 있었다는 거예요. 뭔 소리냐면, 실제 실행 환경과 딱 맞지 않아서 정확한 에너지 소모를 알기 어려웠다는 말입니다.",
+            "easy2_title": "실제 실행 속에서 에너지를 층별로 쪼개고 예측해 봤더니",
+            "easy2_desc": "그래서 연구진은 실제 실행 환경에서 언어 모델의 에너지를 층별로 나누어 측정하는 프로토콜이자 도구인 와트리뷰션(Wattribution)을 도입했는데요, 20밀리초마다 새로운 값을 읽어오는 전력 샘플을 활용해 11개 언어 모델과 9개 GPU에서 데이터를 모았다는 겁니다. 그 결과 전체 생성 에너지와 딱 맞아떨어지는 측정값을 얻었으며, 이를 활용한 경량 추정기로 설정만 보고도 에너지 소모를 예측할 수 있게 되었다고 해요. 쉽게 말하면, 보이지 않던 층별 에너지 소모를 직접 쪼개어 확인하고 앞으로의 소모량까지 짐작할 수 있게 된 셈이라는 말입니다.",
+            "topic": "언어 모델의 실제 실행 환경에서 층별 에너지 소모를 쪼개어 측정하고 이를 바탕으로 에너지를 예측하는 방법과 도구인 와트리뷰션(Wattribution)에 대한 연구예요.",
+            "one_line": "언어 모델의 층별 에너지 소모를 잰 측정 도구를 개발했어요.",
             "topic_tag": "AI 모델·학습법",
             "limit": ""
           },
@@ -16070,164 +19266,84 @@ window.PANEL_DATA = {
             "evidence_ok": "6/6",
             "evidence_all": true,
             "evidence_by_symbols": 0,
-            "bad_numbers": [],
-            "format": [
-              "one_line 52자"
+            "bad_numbers": [
+              "3"
             ],
+            "format": [],
             "flags": [],
             "tag": "AI 모델·학습법",
             "limit_ok": null,
             "show_limit": false
           },
-          "authors": "Marek Deja",
+          "authors": "Adrien Sardi, Marie Line Alberi-Morel, Sara Alouf, Fr\\'ed\\'eric Giroire, Joanna Moulierac",
           "categories": [
-            "cs.AI",
-            "econ.EM",
-            "math.ST",
-            "stat.ME",
-            "stat.ML",
-            "stat.TH"
+            "cs.AI"
           ],
           "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37116"
+          "pdf": "https://arxiv.org/pdf/2611.40821"
         },
         {
-          "canon_id": "2611.37093",
-          "title": "Bidirectional Across Items, Sequential Within IDs: Hierarchy-Preserving Masked Discrete Diffusion for Generative Recommendation",
+          "canon_id": "2611.40798",
+          "title": "AgentAssemble: Self-Improving Agents for Articulated 3D Asset Assembly",
           "field": "cs.AI",
           "sources": [
             "cs.AI"
           ],
           "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37093"
+            "arxiv": "https://arxiv.org/abs/2611.40798"
           },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
           "backlog": false,
           "hf_upvotes": null,
           "score": 1.0,
           "score_why": "오늘 +1",
           "state": "풀이 대기",
           "keywords": [],
-          "authors": "Katherine Tieu, Dongqi Fu, Si Zhang, Hanqing Zeng, Chenglin Wei, Yinglong Xia, Hong Li, Jingrui He",
+          "authors": "Lian Fu, Fengbi Lan, Ruihan Yu, Kaipeng Zhang, Zhixiang Wang",
           "categories": [
             "cs.AI"
           ],
           "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37093"
+          "pdf": "https://arxiv.org/pdf/2611.40798"
         },
         {
-          "canon_id": "2611.37090",
-          "title": "FantasyEvo: Self-Evolving Harnesses for Physically Faithful Video Generation",
-          "field": "허깅페이스",
-          "sources": [
-            "허깅페이스"
-          ],
-          "links": {
-            "hf": "https://huggingface.co/papers/2611.37090",
-            "arxiv": "https://arxiv.org/abs/2611.37090"
-          },
-          "published": "2026-11-27",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": 0,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Mingju Gao, Zhaoxu Sun, Fan Jiang, Ziyu Zhu, Mengchao Wang, Chiyu Wang, Qiuyu Ding, Mu Xu, Hao Tang",
-          "categories": [],
-          "comments": 1,
-          "pdf": "https://arxiv.org/pdf/2611.37090"
-        },
-        {
-          "canon_id": "2611.37053",
-          "title": "EmbodiedMonitor: Can Embodied Agents Reliably Assess Their Own Performance?",
+          "canon_id": "2611.40794",
+          "title": "MemRR: Benchmarking Cross-Modal Referential Reasoning in Long-Term Multimodal Memory",
           "field": "cs.AI",
           "sources": [
             "cs.AI"
           ],
           "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37053"
+            "arxiv": "https://arxiv.org/abs/2611.40794"
           },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
           "backlog": false,
           "hf_upvotes": null,
           "score": 1.0,
           "score_why": "오늘 +1",
           "state": "풀이 대기",
           "keywords": [],
-          "authors": "Xueyuan Yang, Yuxi Wang, Ruizhe Chen, Zhenliang Zhang, Yujia Peng",
-          "categories": [
-            "cs.AI",
-            "cs.RO"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37053"
-        },
-        {
-          "canon_id": "2611.37031",
-          "title": "ICL-R: Reconstructing the Computational Effects of Demonstrations for Implicit Multimodal In-Context Learning",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.37031"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Shi Qiu, Ziwei Yan, Yunkai Dang, Hongguang Zhang, Wenbin Li",
+          "authors": "Kaiyan Lei, Jiayi Wang, Yuxuan chen, Kun Shao, Xule Liu, Chao Li, Jian Luan, Xu-Yao Zhang",
           "categories": [
             "cs.AI"
           ],
           "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.37031"
+          "pdf": "https://arxiv.org/pdf/2611.40794"
         },
         {
-          "canon_id": "2611.36988",
-          "title": "Towards Hyper Agents for Long-Horizon Computer Use: Harness Mechanisms in openJiuwen",
-          "field": "cs.AI",
+          "canon_id": "2611.40790",
+          "title": "Tunable Majorana corner modes in a quantum spin Hall superconductor heterostructure overlaid with magnetic meron textures",
+          "field": "다학제검색",
           "sources": [
-            "cs.AI"
+            "다학제검색"
           ],
           "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36988"
+            "arxiv": "https://arxiv.org/abs/2611.40790"
           },
           "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Tao Yu, Xinyu Zhang, Kwangyang Chia, Zhiwen Huang, Xiaoneng Xiang, Yangkai Ding, Ruifeng Shi, Zheng Wang, Bingzheng Gan, Lan Hu, Tuo Xu, Hongbo Wang, Qi Ye, Xuefeng Jin, Zhangchun Zhao",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36988"
-        },
-        {
-          "canon_id": "2611.36986",
-          "title": "Agree to Disagree: Multimodal Autonomous Negotiation and Calibration for Entity Representation Learning",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36986"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
+          "first_seen": "2026-12-02",
           "backlog": false,
           "hf_upvotes": null,
           "score": 1.0,
@@ -16235,13 +19351,13 @@ window.PANEL_DATA = {
           "state": "풀이 끝",
           "keywords": [],
           "ai": {
-            "easy1_title": "기존 방식대로 무조건 맞추려다 보니 오히려 엉뚱한 정보가 섞였다",
-            "easy1_desc": "멀티모달 엔티티 표현 학습에서 서로 다른 모달리티를 억지로 딱 맞추려다 보니 한쪽으로 치우쳐서 세밀한 정보가 약해지고 노이즈가 퍼지는 문제가 있었는데요. 뭔 소리냐면, 데이터가 가진 원래 특징이 뭉개지면서 관계를 추론할 때 방해가 된다는 말이에요. 쉽게 말하면, 무리한 정렬 때문에 오히려 정확도가 떨어졌던 셈이에요.",
-            "easy2_title": "모달리티끼리 서로 협상하게 만들었더니 성능이 훨씬 올라갔다",
-            "easy2_desc": "연구진은 모달리티를 자율적인 에이전트로 보고 합치기 전에 서로 협상하게 만드는 MANoR 프레임워크를 제안했는데요. 중심점을 기준으로 안정화한 뒤에 필요한 부분만 골라 상호작용하고, 신뢰도를 계산해서 합치는 방식이에요. 실험을 해 봤더니 MKG-W, MKG-Y, TIVA, KVC16K 같은 데이터셋에서 기존 방법들보다 일관되게 더 좋은 성능을 냈다는 걸 확인했어요. 특히 KVC16K에서는 상대적 Hits@1 기준 최고 17.72%까지 성능이 올랐다는 겁니다.",
-            "topic": "멀티모달 지식그래프 완성 같은 추론 작업을 더 잘하기 위해, 모달리티들이 자율적으로 협상하고 불확실성을 보정해 가며 엔티티 표현을 학습하는 프레임워크를 제안한 내용이에요.",
-            "one_line": "모달리티 자율 협상 기반 표현 학습 프레임워크를 제안했어요.",
-            "topic_tag": "AI 모델·학습법",
+            "easy1_title": "자기장을 올렸을 때 무엇이 문제였나",
+            "easy1_desc": "연구진은 비공선형 자기 구조를 결합한 양자 스핀 홀 절연체-초전도체 이종 구조에서 2차원 위상 초전도성을 구현할 수 있는 플랫폼을 제안했는데요, d파 초전도 기판과 양자 스핀 홀 층, 그리고 메론-반메론 쌍이 있는 자기 층을 함께 구성해 봤다는 겁니다. 교환 결합과 스핀-궤도 결합 등의 넓은 범위에서 d파 쌍쌍이 유지되는지 확인해 보려고 확장된 허바드 모델과 보기올리보프-드-젠 방정식으로 계산해 봤는데요, 공간적으로는 변하지만 d파 쌍쌍이 유효하게 남는다는 걸 보여준 셈이에요. 쉽게 말하면, 여러 층을 쌓은 복잡한 구조 안에서 초전도 성질이 제대로 살아남는지 미리 살펴보려 했다는 말입니다.",
+            "easy2_title": "메론 구조를 바꿨더니 마요라나 모드가 어떻게 달라졌나",
+            "easy2_desc": "그래서 메론-반메론 쌍 격자 위에서 준입자 스펙트럼을 계산해 봤더니, 교환 상호작용으로 인해 갭이 닫히는 현상이 두 번 일어나면서 상태가 세 가지로 나뉘었다고 하는데요, 8개의 마요라나 코너 모드가 나오는 1단계와 4개가 나오는 2단계, 그리고 위상학적으로 평범한 갭 초전도체 단계로 구분된다는 겁니다. s파 초전도체를 붙인 비교 대상과 달리, 여기서는 메론 구조 덕분에 마요라나 모드의 개수가 자유롭게 바뀐다는 장점이 있는데요, 대신 자기 구조가 엣지 질량들의 경쟁을 어떻게 조절하느냐에 따라 결과가 민감하게 달라진다는 점도 함께 나타난다는 겁니다. 쉽게 말하면, 자기 장치를 이리저리 만져서 마요라나 모드의 개수를 마음대로 조절할 수 있는 길을 열었다는 말이에요.",
+            "topic": "자기 메론 구조를 활용해 위상 초전도체의 마요라나 모드 개수를 조절하는 플랫폼을 제안하고 그 상 전환 과정을 분석한 연구예요.",
+            "one_line": "자기 메론 구조로 마요라나 모드를 조절하는 위상 초전도 플랫폼을 제안했어요.",
+            "topic_tag": "수학·이론",
             "limit": ""
           },
           "check": {
@@ -16277,206 +19393,55 @@ window.PANEL_DATA = {
             "bad_numbers": [],
             "format": [],
             "flags": [],
-            "tag": "AI 모델·학습법",
+            "tag": "수학·이론",
             "limit_ok": null,
             "show_limit": false
           },
-          "authors": "Chenyi Xiong, Yan Zhang, Yueluan Huang, Lu Wang, Kui Xiao, Wenxin Huang, Zhifei Li",
+          "authors": "Ohidul Alam, Bhairab Mondal, Arijit Saha, Ashis K. Nandy",
           "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36986"
-        },
-        {
-          "canon_id": "2611.36985",
-          "title": "Par for the Proof: Agentic Compression of Lean 4 Proofs under Exact Compiler Feedback",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36985"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Supreeth Rao, Anirudh Gupta, Ajay Kumar Nair, Manan Tayal",
-          "categories": [
-            "cs.AI",
-            "cs.CL"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36985"
-        },
-        {
-          "canon_id": "2611.36982",
-          "title": "Which World-Model Errors Matter for Training Language Agents?",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36982"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Yuchen Mao, Zhihao Wen, Yiwen Zhao, Sijie Dong, Yimin Wang, Pan Wang, Hang Wang, Yitong Lin, Yihao Hu, Jiang-Ming Yang, Wei Wu",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36982"
-        },
-        {
-          "canon_id": "2611.36974",
-          "title": "Lightweight Tool Probing: Showing LLM Agents What Their Tools Return",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36974"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Yuchen Mao, Zhihao Wen, Yiwen Zhao, Sijie Dong, Yuanyuan Shi, Yimin Wang, Pan Wang, Hang Wang, Yitong Lin, Yihao Hu, Jiang-Ming Yang, Wei Wu",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36974"
-        },
-        {
-          "canon_id": "2611.36964",
-          "title": "Thermally Reentrant Charge-2e Coherence in a Charge-4e Superconductor",
-          "field": "다학제검색",
-          "sources": [
-            "다학제검색"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36964"
-          },
-          "published": "2026-11-27",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Yan-Guang Yue, Jie Lou, Yan Chen",
-          "categories": [
+            "cond-mat.mes-hall",
             "cond-mat.supr-con"
           ],
           "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36964"
+          "pdf": "https://arxiv.org/pdf/2611.40790"
         },
         {
-          "canon_id": "2611.36945",
-          "title": "Evolving Pixel-Based Game Agent: Generalizable Strategy Learning from Open-World Exploration",
+          "canon_id": "2611.40761",
+          "title": "MGPO: Mutant Group Policy Optimization for Structure-Diverse Protein Reinforcement Learning",
           "field": "cs.AI",
           "sources": [
             "cs.AI"
           ],
           "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36945"
+            "arxiv": "https://arxiv.org/abs/2611.40761"
           },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
           "backlog": false,
           "hf_upvotes": null,
           "score": 1.0,
           "score_why": "오늘 +1",
           "state": "풀이 대기",
           "keywords": [],
-          "authors": "Xinyu Liu, Chenwei Tang, Zizhou Wang, Jiawei Du, Liangli Zhen, Jiancheng Lv",
+          "authors": "Han Zhang, Aoran Wang, Yulin Li, Zhenyu Yang, Mingxiao Li, Jinouwen Zhang, Chen Tang, Yizhou Wang, Shixiang Tang",
           "categories": [
             "cs.AI"
           ],
           "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36945"
+          "pdf": "https://arxiv.org/pdf/2611.40761"
         },
         {
-          "canon_id": "2611.36934",
-          "title": "Aynaz: Offline, Document-Grounded Explanations of Words and Figures with Small Local Language Models",
+          "canon_id": "2611.40707",
+          "title": "OPAL: Optimizing Proofs at Library Scale via Metric-Driven Coding Agents",
           "field": "cs.AI",
           "sources": [
             "cs.AI"
           ],
           "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36934"
+            "arxiv": "https://arxiv.org/abs/2611.40707"
           },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Azharul Islam",
-          "categories": [
-            "cs.AI",
-            "cs.CV"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36934"
-        },
-        {
-          "canon_id": "2611.36930",
-          "title": "ESEA: Error-Aware Sparse Expert Allocation for Efficient Diffusion MoE Inference",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36930"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Jing Xu, Jiateng Wei, Chenqian Yan, Songwei Liu",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36930"
-        },
-        {
-          "canon_id": "2611.36929",
-          "title": "HBFresh: Selective Refresh Management for LLM Inference on High-Bandwidth Flash",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36929"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
           "backlog": false,
           "hf_upvotes": null,
           "score": 1.0,
@@ -16484,14 +19449,14 @@ window.PANEL_DATA = {
           "state": "풀이 끝",
           "keywords": [],
           "ai": {
-            "easy1_title": "고대역폭 플래시 메모리에서 읽기 교란과 갱신 문제가 겹쳤다",
-            "easy1_desc": "연구진이 고대역폭 플래시(HBF) 메모리에서 LLM(대형 언어 모델) 추론을 돌릴 때 생기는 문제를 살펴봤는데요. 모델 가중치를 저장하는 특성상 읽기가 자주 일어나면서 읽기 교란이 쌓이고, 수명을 깎아먹는 갱신 쓰기가 강제된다는 겁니다. 통째로 블록을 갱신하면 멀쩡한 페이지까지 다시 쓰게 되고, 부분적으로 갱신하면 나중에 가비지 컬렉션(GC)이 복잡해진다는 단점이 생기거든요. 쉽게 말하면, 메모리 수명을 지키려니 효율이 떨어지고 효율을 챙기려니 정리가 복잡해지는 딜레마에 빠진 셈이에요.",
-            "easy2_title": "마르코프 모델로 갱신 시점과 위치를 함께 조절해 해결했다",
-            "easy2_desc": "그래서 연구진은 페이지 배치와 읽기 교란 이력을 마르코프 모델로 분석해서 앞으로 필요한 빈 공간을 예측하고, 갱신 데이터를 어디에 둘지 또 언제 가비지 컬렉션을 시작할지를 같이 결정하는 HBFresh를 내놓았는데요. 이렇게 했더니 최적의 정적 가비지 컬렉션 임계값보다 페이지 프로그램 횟수를 18.75%에서 60.6%까지 줄였다고 해요. 쓰기가 줄어드는 장점이 있는 대신, 복잡한 예측 모델을 거쳐야 한다는 점이 같이 따라온다는 겁니다.",
-            "topic": "고대역폭 플래시(HBF) 메모리에서 LLM 추론 시 발생하는 읽기 교란 문제를 해결하기 위해, 갱신 위치와 가비지 컬렉션 시점을 함께 최적화하는 HBFresh 기법을 제안했어요.",
-            "one_line": "HBF에서 LLM 추론 시 읽기 교란을 줄이는 HBFresh를 개발했어요.",
-            "topic_tag": "반도체·하드웨어",
-            "limit": ""
+            "easy1_title": "증명 최적화가 쌓여도 고칠 곳은 여전하더군요",
+            "easy1_desc": "수학 자동화가 발전하면서 린(Lean) 기반 대형 프로젝트가 커지고 있는데요, 완성된 증명 속에는 여전히 줄이기, 중복 제거, 컴파일 속도 개선 같은 최적화 기회가 쌓여 있다는 거예요. 마스립(mathlib) 라이브러리를 봐도 새 수학을 넣지 않고 기존 증명을 고친 커밋이 41%나 되는데, 이 중 62%는 여러 파일에 걸쳐 있어서 한두 개 증명만 보는 방법으로는 닿기 어렵다는 겁니다. 쉽게 말하면, 쌓인 증명을 전체 수준에서 한꺼번에 다듬을 방법이 필요했다는 말이에요.",
+            "easy2_title": "블루프린트 구조를 계약 삼아 저장소 전체를 고치게 만들었습니다",
+            "easy2_desc": "그래서 연구진은 저장소 전체를 지표 기반으로 고치는 첫 작업인 오팔(OPAL)을 내놓고 에이전트가 블루프린트를 마음대로 리팩토링하게 만들었는데요, 코드를 줄이려고 정리를 지워버리는 꼼수(보상 해킹)를 막으려고 블루프린트 구조를 계약으로 삼았다는 거예요. 핵심 목표인 5~19%의 정리는 남겨 두고 나머지 81~95%의 보조 코드는 자유롭게 고치게 했다는 점이 장점인데, 계약이 없으면 에이전트가 받아낸 개선안의 거의 절반이 검증을 통과하지 못한다는 한계도 같이 드러났다는 겁니다. 쉽게 말하면, 지켜야 할 선을 확실히 그어 줘야 에이전트가 제대로 일한다는 말이에요.",
+            "topic": "오팔(OPAL)을 통해 저장소 전체 수준에서 수학 증명을 최적화하고 검증하는 방법에 대한 연구진의 설명이에요.",
+            "one_line": "저장소 수준의 수학 증명 최적화 과제인 오팔과 평가 벤치마크를 개발했어요.",
+            "topic_tag": "AI 모델·학습법",
+            "limit": "계약이 에이전트의 세계에 없으면 받아들여진 개선의 거의 절반이 의미 검증을 통과하지 못한다는 한계가 있습니다."
           },
           "check": {
             "evidence": [
@@ -16526,437 +19491,55 @@ window.PANEL_DATA = {
             "bad_numbers": [],
             "format": [],
             "flags": [],
-            "tag": "반도체·하드웨어",
-            "limit_ok": null,
-            "show_limit": false
-          },
-          "authors": "Yuanwu Zhu, Yanpeng Hu, Jingwei Sun, Guangzhong Sun",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36929"
-        },
-        {
-          "canon_id": "2611.36908",
-          "title": "AutoPersona: Continuous Personalization Injection for Long-Horizon Tasks",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36908"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Qijia Zhuang, Zihan Shen, Rui Liu, Yuxiang Ren",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36908"
-        },
-        {
-          "canon_id": "2611.36904",
-          "title": "Paper2Skill: Compiling Jailbreak Research into Reusable and Evidence-Grounded Evaluation Skills",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36904"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Haoran Wu, Guan Wang, Xikang Yang, Wenjie Xiao, Fan Yang, Yong Peng",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36904"
-        },
-        {
-          "canon_id": "2611.36897",
-          "title": "Implicit Relation Linking for Question Answering over Knowledge Graph",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36897"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Yao Zhao, Jiacheng Huang, Wei Hu, Qijin Chen, Xiaoxia Qiu, Chengfu Huo, Weijun Ren",
-          "categories": [
-            "cs.AI",
-            "cs.CL"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36897"
-        },
-        {
-          "canon_id": "2611.36894",
-          "title": "MAS4BE: An LLM-Driven Multi-Agent Sandbox for B2B Ecosystem Simulation",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36894"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Zeyu Wang, Yao Zhao, Tengyue Ma",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36894"
-        },
-        {
-          "canon_id": "2611.36893",
-          "title": "WEAVE: Compressing State Changes Along Native Evolution in Linear Attention LLMs",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36893"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Zedong Liu, Xinyang Ma, Man Liu, Bing Lu, Chen Yuhan, Dingwen Tao, Guangming Tan",
-          "categories": [
-            "cs.AI",
-            "cs.LG"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36893"
-        },
-        {
-          "canon_id": "2611.36890",
-          "title": "Optimal recovery from moments and polynomial-time density estimation for Gaussian location mixtures",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36890"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Do Ngoc Tuan, Dao Quang Hiep",
-          "categories": [
-            "cs.AI",
-            "cs.LG",
-            "math.ST",
-            "stat.TH"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36890"
-        },
-        {
-          "canon_id": "2611.36881",
-          "title": "WorldOcc: A Real-Time Occupancy Simulator Towards Closed-Loop Evaluation with Diverse and Learnable Traffic Behaviors",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36881"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Cong Feng, Jiakai Wang, Haozheng Wang, Pu Feng, Xuesong Bai, Hui He, Xianglong Liu",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36881"
-        },
-        {
-          "canon_id": "2611.36856",
-          "title": "OpenTableRAG: Open-Domain Table Question Answering over Enterprise-Scale Database through Interactive Reasoning",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36856"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Yu-Hsuan Lin, Tzu-Hsuan Chou, Chun-Nan Chou, Yun-Nung Chen",
-          "categories": [
-            "cs.AI",
-            "cs.CL"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36856"
-        },
-        {
-          "canon_id": "2611.36854",
-          "title": "HandContextLLM: Task-Aware Evidence Selection for Continuous Hand-Task Understanding and Forecasting",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36854"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Chiyue Wang, Dong She, Yang Gao, Zhanpeng Jin",
-          "categories": [
-            "cs.AI",
-            "cs.CL",
-            "cs.HC"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36854"
-        },
-        {
-          "canon_id": "2611.36838",
-          "title": "Spin-triplet superconductivity induced by Zeeman fields",
-          "field": "다학제검색",
-          "sources": [
-            "다학제검색"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36838"
-          },
-          "published": "2026-11-27",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Kota Tabata, Tomoya Sano, Satoshi Ikegaya, Yasuhiro Asano",
-          "categories": [
-            "cond-mat.supr-con"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36838"
-        },
-        {
-          "canon_id": "2611.36831",
-          "title": "A2Optimizer: Accelerating Time-to-Efficiency of LLM Serving with Agents",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36831"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Taekwon Lee, Kyoungho Jeun, Hyeseong Kim, Jiin Kim, Gunho Park, Byeongjun Shin, Seungjun Lee, Wontak Ryu, Seunghyun Lee, Deukwoong Woo, Woong Park, Minyoung Kim, Baeseong Park, Dongsoo Lee, Minsoo Rhu",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36831"
-        },
-        {
-          "canon_id": "2611.36822",
-          "title": "Scout: A Game-Based Framework for Teaching Token, Energy, and Water Awareness in AI-Assisted Programming",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36822"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Abdur R. Shahid, Ahmed Imteaj",
-          "categories": [
-            "cs.AI",
-            "cs.HC"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36822"
-        },
-        {
-          "canon_id": "2611.36803",
-          "title": "UMR: A Lean-Style Language for Representation and Structural Verification of Organic Reaction Mechanisms",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36803"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 끝",
-          "keywords": [],
-          "ai": {
-            "easy1_title": "그동안은 생성형 모델이 틀린 전자 이동을 써놔도 결과만 맞으면 제대로 설명한 줄 알았는데요",
-            "easy1_desc": "유기 화학 반응을 설명할 때는 반응물부터 생성물까지 전자들이 어떻게 움직이는지 그 과정을 정확히 보여줘야 하거든요. 그런데 기존 대형 언어 모델은 중간 과정에서 전자 이동이 엉망으로 끊겨도 최종 결과물인 생성물만 맞추면 그럴듯하게 쏟아냈다는 말이에요. 결국 결과만 보고 넘어가면 엉터리로 써놓은 가짜 메커니즘을 그대로 놓치게 된다는 겁니다.",
-            "easy2_title": "그래서 반응 과정을 실행 가능한 코드로 직접 검증하는 UMR 언어를 만들었는데요",
-            "easy2_desc": "연구진은 극성 반응이나 라디칼, 고리화 부가 같은 여러 유기 반응을 하나의 상태와 사건으로 다룰 수 있는 통합 메커니즘 표현(UMR)이라는 실행 가능한 언어를 도입했어요. 모델이 루이스 구조 위에서 전자 이동을 제안하면, 실행기가 그걸 받아 다음 상태를 직접 다시 만들어 보면서 전자와 물질의 균형이 맞는지 단계마다 검증하는 방식이에요. 검증에 실패하면 어디가 왜 틀렸는지 정확히 짚어주기 때문에 모델이 바로 앞 단계에서부터 경로를 고칠 수 있다는 장점이 있는데, 대신 실행기가 매번 단계를 다시 밟아야 하니 연산 과정이 복잡해진다는 점도 같이 따라온다는 겁니다.",
-            "topic": "거대 언어 모델이 유기 화학 반응 메커니즘을 추론할 때 실행기를 통해 구조와 단계를 검증하도록 만든 UMR 시스템의 성능 평가에 대한 이야기예요.",
-            "one_line": "실행기로 화학 반응 단계를 검증하는 UMR을 개발했어요.",
-            "topic_tag": "AI 모델·학습법",
-            "limit": ""
-          },
-          "check": {
-            "evidence": [
-              [
-                "easy1",
-                true
-              ],
-              [
-                "easy2",
-                true
-              ],
-              [
-                "topic",
-                true
-              ],
-              [
-                "point1",
-                true
-              ],
-              [
-                "point2",
-                true
-              ],
-              [
-                "point3",
-                true
-              ]
-            ],
-            "evidence_ok": "6/6",
-            "evidence_all": true,
-            "evidence_by_symbols": 0,
-            "bad_numbers": [],
-            "format": [
-              "easy1_title 한 줄 아님/너무 김(50자)"
-            ],
-            "flags": [],
             "tag": "AI 모델·학습법",
-            "limit_ok": null,
-            "show_limit": false
+            "limit_ok": true,
+            "show_limit": true
           },
-          "authors": "Sirui Shao, Haichuan Tan, Tao Huang, Bowen Gao",
+          "authors": "Chengwu Liu, Zijin Feng, Ye Yuan, Yifang Qin, Botao Li, Jiaxuan Xie, Siqi Li, Pu Suo, Haoli Bai, Yichun Yin, Lifeng Shang, Ming Zhang",
           "categories": [
-            "cs.AI"
+            "cs.AI",
+            "cs.LO"
           ],
           "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36803"
+          "pdf": "https://arxiv.org/pdf/2611.40707"
         },
         {
-          "canon_id": "2611.36802",
-          "title": "Self-Regression-Test: Persistent Behavioral Contracts for Skill-Evolving Agents",
+          "canon_id": "2611.40701",
+          "title": "MedFork: A Protocol for Evaluating Active Multimodal Verification in Clinical Consultations",
           "field": "cs.AI",
           "sources": [
             "cs.AI"
           ],
           "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36802"
+            "arxiv": "https://arxiv.org/abs/2611.40701"
           },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
           "backlog": false,
           "hf_upvotes": null,
           "score": 1.0,
           "score_why": "오늘 +1",
           "state": "풀이 대기",
           "keywords": [],
-          "authors": "Xinjian Yi, Rui Qian, Xutao Mao, Yingbo Zhou, Boxue Yang, Junming Liu, Jiulin Cai, Zhisheng Chen, Jingyu Sun, Yu Li, Yuhe Wu",
+          "authors": "Zhihao Tang",
           "categories": [
             "cs.AI"
           ],
           "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36802"
+          "pdf": "https://arxiv.org/pdf/2611.40701"
         },
         {
-          "canon_id": "2611.36778",
-          "title": "Language-Action Decoupling: Speech as a Weak Proxy for Action in LLM Hierarchies",
+          "canon_id": "2611.40700",
+          "title": "AGIBenchmark: Evaluating General-Purpose AI Agents in Dynamic Stateful Environments",
           "field": "cs.AI",
           "sources": [
             "cs.AI"
           ],
           "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36778"
+            "arxiv": "https://arxiv.org/abs/2611.40700"
           },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
           "backlog": false,
           "hf_upvotes": null,
           "score": 1.0,
@@ -16964,12 +19547,12 @@ window.PANEL_DATA = {
           "state": "풀이 끝",
           "keywords": [],
           "ai": {
-            "easy1_title": "관리자의 말과 행동이 실제로 얼마나 일치하는지 살펴봤습니다",
-            "easy1_desc": "조직을 흉내 낸 시뮬레이션에서 Llama-3.3-70B-Instruct 모델을 돌려 관리자가 내리는 자원 결정의 결과가 그 사람의 리뷰 말과 일치하는지 물어봤는데요, 자본 분배 규칙을 바꿨더니 말과 행동이 따로 노는 현상이 나타났다는 거예요. 자본을 위협하는 분명한 표현은 전체 메시지의 0.3%에 그쳤고 모든 압박 수준에서 1%를 넘지 않았거든요. 쉽게 말하면, 말로 하는 압박보다 실제 자원 이동에서 나타나는 변화가 훨씬 크다는 말이에요.",
-            "easy2_title": "말만 믿고 감시하면 중요한 자원 차이를 놓칠 수 있습니다",
-            "easy2_desc": "그래서 연구진은 관리자의 어조와 자본 이동 방향이 둘 다 있는 리뷰 21%를 살펴봤더니 두 가지가 대개 일치하는 편이라 위험은 거짓말이라기보다는 축소해서 전달되는 쪽에 가깝다고 밝혔는데요, 명시적인 압박만 읽어내는 감시자라면 자원의 중대한 차이를 놓칠 수 있다는 거예요. 자원을 통제하는 감시 에이전트는 따라서 메시지만 보지 말고 자금 배분 내역도 함께 추적해야 한다는 겁니다.",
-            "topic": "LLM 기반 조직 시뮬레이션에서 관리자 에이전트의 언어 표현과 실제 자원 배분 결정 사이에 어떤 괴리가 생기는지 분석한 연구예요.",
-            "one_line": "LLM 조직 시뮬레이션에서 관리자의 말과 자원 배분 결정의 괴리를 분석했어요.",
+            "easy1_title": "AI 에이전트가 바뀐 정보와 불확실한 상황을 얼마나 잘 처리하는지 확인하고 싶었습니다",
+            "easy1_desc": "연구진은 상태 유지형 인공지능(AI) 에이전트가 정보 수정이나 불확실한 작동 결과 속에서도 과제를 끝내야 한다는 점에 주목했는데요. 이를 평가하기 위해 일상, 기업, 기술 요청을 아우르는 8개 시나리오 그룹 속 24가지 원본 합성 과제 패밀리로 구성된 AGIBenchmark를 만들었다고 합니다. 모든 설정에 같은 과제와 도구를 주는데, C0은 처음부터 최종 정보를 주고 C1은 명확한 수정을 주며 C2는 작업이 실제로 되었는지 안 되었는지 모르는 모호한 상태를 준다는 거예요. 쉽게 말하면, AI가 환경이 바뀔 때 얼마나 유연하게 대처하는지 여러 조건으로 시험해 보려고 했다는 셈입니다.",
+            "easy2_title": "15개 모델을 시험해 봤더니 조건이 바뀔 때 성공과 실패가 갈렸습니다",
+            "easy2_desc": "그래서 연구진은 동결된 자원 계약 아래 15개 오픈 웨이트 모델을 돌려 총 1080건의 에피소드를 얻었는데요. C0 조건에서는 두 개 설정이 24개 중 22개를 끝냈지만 세 개 설정은 하나도 끝내지 못했다는 장단점이 갈린 결과가 나왔습니다. C1 조건에서는 정보가 수정되면서 성공에서 실패로 바뀐 경우가 52건, 실패에서 성공으로 바뀐 경우가 20건 있었다는 거예요. 쉽게 말하면, AI 모델마다 정보가 바뀔 때 대처하는 능력이 저마다 달랐다는 말입니다.",
+            "topic": "동적이고 상태가 변하는 환경에서 범용 AI 에이전트의 능력을 평가하기 위해 24가지 과제 패밀리로 이루어진 벤치마크를 만들고 15개 모델을 시험해 본 연구예요.",
+            "one_line": "동적 환경에서 AI 에이전트를 평가하는 벤치마크를 만들고 시험했어요.",
             "topic_tag": "AI 에이전트·도구",
             "limit": ""
           },
@@ -17004,548 +19587,59 @@ window.PANEL_DATA = {
             "evidence_all": true,
             "evidence_by_symbols": 0,
             "bad_numbers": [],
-            "format": [],
+            "format": [
+              "easy1_title 한 줄 아님/너무 김(47자)"
+            ],
             "flags": [],
             "tag": "AI 에이전트·도구",
             "limit_ok": null,
             "show_limit": false
           },
-          "authors": "Sunny Zhang, Francesco Febbo, Harshit Saini",
-          "categories": [
-            "cs.AI",
-            "cs.LG",
-            "cs.MA"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36778"
-        },
-        {
-          "canon_id": "2611.36764",
-          "title": "Crowded at the Frontier: Model Advantage and Herding among LLM Agents in the Minority Game",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36764"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Zan-Kai Chong, Alan Yi-Lun Khor, Nur Alysha Ismady",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36764"
-        },
-        {
-          "canon_id": "2611.36749",
-          "title": "Learning to Bound Spill-over Effect under Structural Uncertainty",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36749"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Yaochen Zhu, Yinhan He, Xingbo Fu, Liang Wu, Qi Guo, Liangjie Hong, Jundong Li",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36749"
-        },
-        {
-          "canon_id": "2611.36740",
-          "title": "Multimodal Scaling Laws for Task & Data-Optimized Models of Visual Cortex",
-          "field": "다학제검색",
-          "sources": [
-            "다학제검색"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36740"
-          },
-          "published": "2026-11-27",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Abdulkadir Gokce, Yingtian Tang, Martin Schrimpf",
-          "categories": [
-            "cs.LG",
-            "q-bio.NC"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36740"
-        },
-        {
-          "canon_id": "2611.36690",
-          "title": "Resolving Multi-Goal Trade-Offs in Single-Pass Decision Models: Selten's Aspiration Adaptation and the Bartleby Refusal",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36690"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Simon Hegelich, Habiba Sarhan, Morteza Shahrezaye, Kolja Hegelich, Ralf Schneider",
-          "categories": [
-            "cs.AI",
-            "cs.CR",
-            "cs.LG",
-            "cs.LO"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36690"
-        },
-        {
-          "canon_id": "2611.36664",
-          "title": "Tournament on Path: Global Relation Abstraction and Pair-wise Ranking for Knowledge Graph Reasoning",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36664"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Yihan Wu, Shihao Xiang, Yinan Yu, Shuai Wang",
-          "categories": [
-            "cs.AI",
-            "cs.DB",
-            "cs.IR"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36664"
-        },
-        {
-          "canon_id": "2611.36650",
-          "title": "CoworkerBench: Evaluating AI Agents as Coworkers in a Living Organization",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36650"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Victor Barres, Bharat Mekala, Aden Barton, Harin Lim, Leonardo Montes Quiliche, Ryan Silva",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36650"
-        },
-        {
-          "canon_id": "2611.36646",
-          "title": "AskWearables: Computed, Minimum-Necessary Context for AI Agents over Personal Wearable Data",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36646"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Sai Varun Kodathala, Prashanth Pollishetty, Jaylen Cargill",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36646"
-        },
-        {
-          "canon_id": "2611.36638",
-          "title": "Reentrant Superconductivity in Strontium Titanate Micropillars Under Elastic Stress",
-          "field": "다학제검색",
-          "sources": [
-            "다학제검색"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36638"
-          },
-          "published": "2026-11-26",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Jacob Franklin, Joshua Bedard, Brenna Petrelli, Ilya Sochnikov",
-          "categories": [
-            "cond-mat.supr-con",
-            "cond-mat.mes-hall",
-            "cond-mat.mtrl-sci",
-            "cond-mat.str-el",
-            "quant-ph"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36638"
-        },
-        {
-          "canon_id": "2611.36621",
-          "title": "How Well Do Clinical Foundation Models Leverage Structured Health Data and Waveforms?",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36621"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Megha Thukral, Yusuf Ali, Harish Haresamudram, Shruthi K. Hiremath, Katrin H\\\"ansel, Zsolt Kira, Thomas Pl\\\"otz",
-          "categories": [
-            "cs.AI",
-            "cs.LG"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36621"
-        },
-        {
-          "canon_id": "2611.36616",
-          "title": "Error Propagation in AI Medical Note Transcription: A Controlled Perturbation Study",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36616"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Danica Blazanovic, Min Shi, Xingquan Zhu",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36616"
-        },
-        {
-          "canon_id": "2611.36615",
-          "title": "Towards Experimentally Realizable Superconductors with Disorder-Aware Guided Diffusion",
-          "field": "다학제검색",
-          "sources": [
-            "다학제검색"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36615"
-          },
-          "published": "2026-11-26",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Andrew F. Valentini, Gabriele D. Di Gianluca, Pawan Prakash, James Grossmann, Jung Soo Kim, Melchior Jean, Benjamin Geisler, Gregory R. Stewart, James J. Hamlin, Peter J. Hirschfeld, Richard G. Hennig",
-          "categories": [
-            "cond-mat.supr-con",
-            "cond-mat.mtrl-sci"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36615"
-        },
-        {
-          "canon_id": "2611.36609",
-          "title": "Natural-Language Zero-Knowledge Verification via Skeptical MCP Tools",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36609"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Md Nazrul Huda Shanto, Paritosh Ramanan",
-          "categories": [
-            "cs.AI",
-            "cs.CR"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36609"
-        },
-        {
-          "canon_id": "2611.36588",
-          "title": "Planning with Expected Free Energy in Learned World Models",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36588"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Wouter W. L. Nuijten, Bert de Vries",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36588"
-        },
-        {
-          "canon_id": "2611.36583",
-          "title": "Solving Partially Observable Safety Games via Symbolic Memory Abstractions",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36583"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Jia Pan, Ziteng Wang, Venkat Arun, Kenneth L. McMillan, I\\c{s}{\\i}l Dillig",
-          "categories": [
-            "cs.AI",
-            "cs.PL"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36583"
-        },
-        {
-          "canon_id": "2611.36517",
-          "title": "ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36517"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Jiahao Lu, Shicheng Fang, Jiajun Chen, Chuanyuan Tan, Chunbiao Feng, JingJing Gong, Yining Zheng, Yuxin Wang, Xipeng Qiu",
+          "authors": "Genliang Zhu, Ziyuan Wang, Xiaobo Chen, Chu Wang",
           "categories": [
             "cs.AI",
             "cs.CL"
           ],
           "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36517"
+          "pdf": "https://arxiv.org/pdf/2611.40700"
         },
         {
-          "canon_id": "2611.36514",
-          "title": "RScale: Routing-Aware Token-Adaptive Output Correction for Dynamic Expert Skipping in Mixture-of-Experts LLMs",
+          "canon_id": "2611.40691",
+          "title": "When Instructions Change: Lifecycle-Aware State Tracking for Multi-turn Instruction Following",
           "field": "cs.AI",
           "sources": [
             "cs.AI"
           ],
           "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36514"
+            "arxiv": "https://arxiv.org/abs/2611.40691"
           },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
           "backlog": false,
           "hf_upvotes": null,
           "score": 1.0,
           "score_why": "오늘 +1",
           "state": "풀이 대기",
           "keywords": [],
-          "authors": "Zhenhao Zhu, Yue Liu, Jiaheng Zhang, Bryan Hooi",
+          "authors": "Lin Yang",
           "categories": [
             "cs.AI"
           ],
           "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36514"
+          "pdf": "https://arxiv.org/pdf/2611.40691"
         },
         {
-          "canon_id": "2611.36508",
-          "title": "LesionGuard-CT: Task-Constrained Sparse-ViewReconstruction for Reliable Pulmonary Nodule Measurement",
+          "canon_id": "2611.40679",
+          "title": "Bridging the Modality Gap in KV-Cache Communication via Visually Conditioned Planning",
           "field": "cs.AI",
           "sources": [
             "cs.AI"
           ],
           "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36508"
+            "arxiv": "https://arxiv.org/abs/2611.40679"
           },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Arjun Sharma, Rahul Patel",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36508"
-        },
-        {
-          "canon_id": "2611.36500",
-          "title": "ContraRetrieve: Counterexample-Guided Evidence Retrievalfor Faithful Chest Radiograph Reports",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36500"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Dan Smith, Rahul Patel",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36500"
-        },
-        {
-          "canon_id": "2611.36487",
-          "title": "IdeaReward: Benchmarking and Training Reward Models for Research Idea Generation",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36487"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Amy Xin, Xinming Xu, Yunjia Qi, Bin Xu, Lei Hou, Juanzi Li",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36487"
-        },
-        {
-          "canon_id": "2611.36464",
-          "title": "EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36464"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Yiyan Ji, Ziteng Feng, Jiayi Tian, Qianqian Xie, wang jingbo, Jiaming Wang, Hang Zhang, Fei Wang, Yuting Xu, Tianlin Zhang, Xu Hu, Xiuxian Li, Wei Zhang, Mingyang Yin, Jia Lu, Junran Peng, Zhaoxiang Zhang, Mu Xu, Jiaheng Liu",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36464"
-        },
-        {
-          "canon_id": "2611.36444",
-          "title": "Beyond Hierarchical Alignment: Distilling Teacher Diversity for Brain Visual Decoding",
-          "field": "다학제검색",
-          "sources": [
-            "다학제검색"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36444"
-          },
-          "published": "2026-11-26",
-          "first_seen": "2026-12-01",
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
           "backlog": false,
           "hf_upvotes": null,
           "score": 1.0,
@@ -17553,12 +19647,987 @@ window.PANEL_DATA = {
           "state": "풀이 끝",
           "keywords": [],
           "ai": {
-            "easy1_title": "뇌 신호를 그냥 층층이 맞추는 게 문제였거든요",
-            "easy1_desc": "원래 뇌 신호를 풀 때는 미리 만들어 둔 시각 모델의 여러 층에 신호를 억지로 맞춰 보는 방식을 썼는데요, 문제는 이렇게 하면 여러 모델이 가진 각양각색의 장점이 하나로 뭉개져 버린다는 거예요. 쉽게 말하면, 각 모델이 저마다 다르게 찾아낸 독특한 특징들을 제대로 살리지 못하고 한 군데로 몰아넣었던 셈이에요.",
-            "easy2_title": "여러 모델의 눈을 하나로 묶어 뇌 신호를 더 잘 읽어냈습니다",
-            "easy2_desc": "그래서 연구진은 서로 다른 시각 공간을 조합하면서 뇌와 시각의 공통 정렬을 찾아내는 BHA라는 방식을 내놨는데요, 방법은 뇌 인코더와 융합된 시각 대상을 함께 학습시켜 시각적 감독이 뇌 신호에 맞춰 움직이게 하는 거예요. 이렇게 하면 여러 모델의 독특한 장점이 깎이지 않고 그대로 살아난다는 장점이 있는데, 대신 모델 구조가 복잡해져서 학습 과정이 까다로워진다는 점도 같이 따라온다는 겁니다.",
-            "topic": "뇌 시각 복원을 위해 여러 모델의 서로 다른 시각 공간을 함께 조합해 정렬하는 BHA 방식을 제안하고 그 작동 방식을 분석한 내용이에요.",
-            "one_line": "여러 시각 모델의 특성을 조합하는 BHA 방식으로 뇌 신호 복원 성능을 높였어요.",
+            "easy1_title": "멀티에이전트가 정보를 주고받을 때 쓰는 방식을 살펴봤는데요",
+            "easy1_desc": "여러 AI(인공지능)가 함께 일할 때 쓰는 KV-캐시 통신이라는 방법을 썼더니, 시각 정보와 언어 정보가 섞일 때 성능이 크게 떨어진다는 걸 확인했거든요. 왜 그런가 봤더니, 보내는 쪽과 받는 쪽의 정보 구조가 잘 안 맞아서 받는 쪽이 시각 정보를 제대로 안 보게 된다는 말이에요. 쉽게 말하면, 서로 말을 나누기는 하는데 중간에 생각이 엇갈려서 엉뚱하게 받아들이는 셈이라는 겁니다.",
+            "easy2_title": "시각 정보를 더한 계획 단계를 넣어서 문제를 해결해 봤는데요",
+            "easy2_desc": "그래서 연구진은 시각 정보를 바탕으로 짧은 계획 단계를 거치게 하는 Civil-Relay(Civil-릴레이)라는 방법을 제안했는데요, 이 방식을 쓰면 추가 정보를 KV-캐시에 넣고 가벼운 변환기를 거쳐 받는 쪽에 전달할 수 있거든요. 5가지 멀티모달 벤치마크 실험에서 기존 방법보다 평균 정확도가 4B 모델은 7.21포인트, 8B 모델은 4.82포인트 좋아진다는 걸 확인했습니다. 성능이 골고루 좋아진다는 장점이 있는데, 대신 시각적 맥락을 처리하는 과정이 추가된다는 점도 같이 따라온다는 겁니다.",
+            "topic": "멀티에이전트 시스템에서 KV-캐시 통신을 할 때 생기는 시각-언어 간극 문제를 Civil-Relay 방법으로 해결한 연구예요.",
+            "one_line": "KV-캐시 통신의 시각-언어 간극을 해결하는 방법을 제안하고 성능을 높였어요.",
+            "topic_tag": "AI 모델·학습법",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Tiancheng Li, Qingyong Li, Minze Chen, ZhiCheng Yan, Yang Liu, Wenju Sun",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.40679"
+        },
+        {
+          "canon_id": "2611.40667",
+          "title": "Accelerating Inference in Diffusion and Flow-Matching Models: A Cross-Task Survey from Sampling to System Execution",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.40667"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Huanlin Gao, Yantao Li, Shuting Liu, Xueqiang Guo, Xinpei Su, Fang Zhao, Kai Wang, Shiguo Lian",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.40667"
+        },
+        {
+          "canon_id": "2611.40639",
+          "title": "UniSTEM: A Unified Multimodal Model for Electron-Microscopy Understanding and Generation",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.40639"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Linghao Kong, Yunfan Yang, Hanling Zhang, Zixuan Hu, Guanyu Chen, Ben Fei, Shixiang Tang, Xiaopeng Hong, Wangmeng Zuo",
+          "categories": [
+            "cs.AI",
+            "cond-mat.mtrl-sci"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.40639"
+        },
+        {
+          "canon_id": "2611.40633",
+          "title": "Tractus: Fast Dual-Mode Decision Foundation Models with Temperature-Guided Deliberation",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.40633"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Shaocong Xie, Zhiming Fang",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.40633"
+        },
+        {
+          "canon_id": "2611.40608",
+          "title": "SupplyChain-JEPA: Pretraining a Predictive World Model for Supply Chain Operations",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.40608"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Haoting Zhang, Yunduan Lin, Donglin Zhan, Tong Wang, Chung-Piaw Teo",
+          "categories": [
+            "cs.AI",
+            "cs.LG",
+            "math.OC"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.40608"
+        },
+        {
+          "canon_id": "2611.40570",
+          "title": "Dynamic backaction in ferromagnet--superconductor hybrids: Coupled micromagnetic and Ginzburg--Landau modeling of ferromagnetic resonance",
+          "field": "다학제검색",
+          "sources": [
+            "다학제검색"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.40570"
+          },
+          "published": "2026-11-30",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Qingqin Dai, Weichao Yu",
+          "categories": [
+            "cond-mat.mes-hall",
+            "cond-mat.supr-con"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.40570"
+        },
+        {
+          "canon_id": "2611.40526",
+          "title": "PySWBench: A Native CAD Generation Benchmark with Agentic Evaluation",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.40526"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Hui Deng, Sicheng He, Jintao Li, Chen Zhang, Peiji Li, Shui Yu, Yun Li",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.40526"
+        },
+        {
+          "canon_id": "2611.40483",
+          "title": "TILES: Measuring What Enterprise Context Adds to Frontier Models on Enterprise Transformation Tasks",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.40483"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Anirudh Sriram, Kabir Nagrecha, Athena Gao",
+          "categories": [
+            "cs.AI",
+            "cs.LG"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.40483"
+        },
+        {
+          "canon_id": "2611.40462",
+          "title": "Need-Aware Multi-Objective Reinforcement Learning for Emotionally Intelligent LLM Agents",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.40462"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Xiaohe Bo, Xueyang Feng, Rui Li, Zihang Tian, Xu Chen, Quanyu Dai",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.40462"
+        },
+        {
+          "canon_id": "2611.40424",
+          "title": "PhysiOmniDuplex-Bench: A Benchmark for Embodied Interactive Agents in Real-World Physical Environments",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.40424"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Kang Feng, Yi Wang, Jian Wang, Lin Shen, Dong Liu, Weijie Wang, Mingcai Yuan, Chang Xu, Shaobo Wang, Huijun Zhang, Shaolei Yang, Xiaoye Qu, Zhijun Tu, Anna Wang, Shengqiang Liu, Rachel",
+          "categories": [
+            "cs.AI",
+            "cs.HC",
+            "cs.MM"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.40424"
+        },
+        {
+          "canon_id": "2611.40421",
+          "title": "BiArbiter: Anchored One-Pass Bidirectional Multimodal Scoring for Unified Routing, Verification, and Decision-Making",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.40421"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Haoyue Peng, Yuan Liu, Fanliang Hu, Lei Huang, Wenli Cai",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.40421"
+        },
+        {
+          "canon_id": "2611.40418",
+          "title": "Towards Proactive Air Traffic Safety with Speech LLMs: Transcription, Attribute Tagging, and Readback Detection",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.40418"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Raymond Chung",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.40418"
+        },
+        {
+          "canon_id": "2611.40408",
+          "title": "Pushing the Error Frontier: Recursive Self-Improvement of Long-Horizon Agents via Frontier-Aligned Self-Distillation",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.40408"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Yuyang Hu, Yashu Liu, Tong Zhao, Xuanyu Zhou, Hongjin Qian, Jiajie Jin, Ling Huang, Zhicheng Dou",
+          "categories": [
+            "cs.AI",
+            "cs.CL"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.40408"
+        },
+        {
+          "canon_id": "2611.40397",
+          "title": "LiveCraft: Benchmarking Long-Horizon Visual Agents in Real-Time Open Worlds",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.40397"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Chengxing Xie, Deyao Hong, Erle Zhu, Mingyu Su, Tongkai Yang, Hongning Wang",
+          "categories": [
+            "cs.AI",
+            "cs.CL",
+            "cs.CV"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.40397"
+        },
+        {
+          "canon_id": "2611.40395",
+          "title": "PAIR: Depiction-Invariant Representation Learning for Optical Chemical Structure Recognition",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.40395"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Christina Yi Jin, Yuan Jin, Ziyang Chen, Baochen Wang, Qing Zhang",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.40395"
+        },
+        {
+          "canon_id": "2611.40384",
+          "title": "Mixture-of-Experts for Time Series Analysis: Taxonomy, Progress, and Prospects",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.40384"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Yanru Sun, Dilfira Kudrat, Zongxia Xie, Yukun Yan, Emadeldeen Eldele, Qinghua Hu, Chee Keong Kwoh, Zhenghua Chen, Xiaoli Li, Min Wu",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.40384"
+        },
+        {
+          "canon_id": "2611.40380",
+          "title": "Physics Informed Digital Twin for RIS-assisted Wireless Communication System",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.40380"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Qiaojian Han, Haixia Zhang, Yueheng Li, Dongfeng Yuan, Xiaoyan Ma",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.40380"
+        },
+        {
+          "canon_id": "2611.40366",
+          "title": "Planning Ahead Under Rate Limits: Rolling-Horizon CP-SAT Scheduling for Heterogeneous LLM Agent Fleets",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.40366"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Pouria Mortezaagha, Arya Rahgozar",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.40366"
+        },
+        {
+          "canon_id": "2611.40354",
+          "title": "Continuous Learning from Executable Environments: Autonomous Skill Acquisition, Retention, and Transfer in Language Models",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.40354"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Martin Schroeder",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.40354"
+        },
+        {
+          "canon_id": "2611.40352",
+          "title": "Physics-Informed Electromagnetic Modeling of Hardware-Impaired Reconfigurable Intelligent Surfaces",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.40352"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Qiaojian Han, Yueheng Li, Haixia Zhang, Dongfeng Yuan",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.40352"
+        },
+        {
+          "canon_id": "2611.40350",
+          "title": "Greenhouse-gas emissions and the social cost of AI queries",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.40350"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "AI가 먹는 전기가 얼만지 계산해 봤더니",
+            "easy1_desc": "인공지능을 쓸 때 전기가 얼마나 들고 온실가스가 나오는지 걱정하는 목소리가 커졌는데요, 연구진은 쿼리(질의)당 전력 사용량과 미국 지역별 한계 배출률을 합쳐서 배출량을 재는 통합 시스템을 만들어 봤어요. 그 결과 배출되는 탄소의 양은 시간과 장소, 그리고 로컬 모델인지 클라우드 모델인지에 따라 크게 달라진다는 걸 확인했거든요. 심지어 깨끗한 전력망에 있는 큰 모델보다 전기를 많이 뿜어내는 전력망에 있는 작은 모델이 탄소를 더 많이 내뿜을 수도 있다는 말이에요.",
+            "easy2_title": "모델을 바꾸고 시간을 맞추면 탄소를 크게 줄일 수 있다",
+            "easy2_desc": "그래서 연구진은 쿼리를 처리할 때 어떤 모델을 쓸지, 그리고 언제 어디서 답을 내놓을지를 바꾸면 탄소를 얼마나 줄일 수 있는지 따져봤는데요, 열린 모델과 닫힌 모델 모두 똑같은 쿼리에서 배출량을 대략 85%까지 줄일 수 있는 가능성이 보인다는 거예요. 모델이 쓰는 전력과 전력망의 탄소 배출을 서로 연결해 분석했기 때문에 가능한 일인데, 이렇게 AI 작업을 알맞게 배치하고 일정을 조절하면 기후 피해를 꽤 많이 줄일 수 있다는 장점이 있다는 겁니다. 대신 전력망 상황과 모델 종류를 꼼꼼히 따져봐야 한다는 번거로움도 같이 따른다고 볼 수 있어요.",
+            "topic": "인공지능 쿼리당 발생하는 탄소 배출량을 측정하고, 모델과 실행 환경을 조절해 배출을 줄일 수 있는 가능성을 분석한 연구예요.",
+            "one_line": "AI 쿼리당 탄소 배출량을 측정하고 감축 가능성을 분석했어요.",
+            "topic_tag": "발전·재생에너지",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "발전·재생에너지",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Marc N. Conte, Djallel Bouneffouf, Daniel T. Kaffine, Boyang Yu",
+          "categories": [
+            "cs.AI",
+            "econ.GN",
+            "q-fin.EC"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.40350"
+        },
+        {
+          "canon_id": "2611.40299",
+          "title": "H-Mem+: Source-Augmented Hierarchical Memory for Budgeted Evidence Matching",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.40299"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Shaoning Zeng, Wen Huang, Haoran Sun, Jianhang Zhou, Bob Zhang, Yong Xu",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.40299"
+        },
+        {
+          "canon_id": "2611.40291",
+          "title": "Alpha-Kitten: League Self-Play Beats Open-Source LLMs at a Stochastic Imperfect-Information Card Game",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.40291"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "공개된 인공지능 모델들과 카드 게임으로 대결해 봤습니다",
+            "easy1_desc": "연구진은 숨겨진 정보가 있고 186개의 행동을 할 수 있는 카드 게임인 Exploding Kittens에서 리그 자체 대전(league self-play) 방식으로 인공지능 에이전트를 학습시켰는데요, 총 10번의 학습과 133만 번의 게임으로 성능을 평가해 봤어요. 그 결과 에이전트와 똑같은 정보를 보는 오픈 웨이트 대형 언어 모델(open-weight LLMs)인 Qwen3-30B-A3B는 8.5대 1로, Gemma-4-31B는 6.5대 1로 졌다는 겁니다. 쉽게 말하면, 자체 대전으로 키운 에이전트가 공개된 언어 모델들보다 게임을 훨씬 더 잘한다는 말이에요.",
+            "easy2_title": "학습 방식을 세 가지로 쪼개어 살펴보았습니다",
+            "easy2_desc": "그래서 연구진은 학습 레시피의 세 가지 부분을 분석했는데요, 고정된 외부 상대를 두고 학습한 방식은 테스트한 모든 상대에게 가장 이기기 어렵지만 다른 학습된 에이전트들과의 플레이오프에서는 평균 20개 중 17.7등을 기록했다는 단점이 있어요. 대신 여러 알고리즘을 섞는 방식보다 하나의 알고리즘에서 나온 체크포인트를 증류한 에이전트가 더 좋은 성능을 냈다는 점도 확인했답니다. 쉽게 말하면, 어떤 방식을 쓰느냐에 따라 장단점이 확실하게 갈린다는 셈이에요.",
+            "topic": "숨겨진 정보가 있는 카드 게임에서 자체 대전으로 학습한 인공지능 에이전트가 오픈 웨이트 대형 언어 모델들을 상대로 거둔 승리와 학습 방식별 성능 차이에 대한 연구예요.",
+            "one_line": "자체 대전 에이전트로 언어 모델을 이기고 학습법을 분석했어요",
+            "topic_tag": "AI 모델·학습법",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [
+              "8"
+            ],
+            "format": [],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Karthik Ragunath Ananda Kumar",
+          "categories": [
+            "cs.AI",
+            "cs.GT",
+            "cs.LG",
+            "cs.MA"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.40291"
+        },
+        {
+          "canon_id": "2611.40259",
+          "title": "Guessing Without Momentum: A Language Model States the Rules but Skips the Test",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.40259"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "규칙도 제대로 모르면서 목표에는 어떻게 도달했을까",
+            "easy1_desc": "연구진은 인공지능 에이전트가 낯선 환경에서 규칙을 정확히 설명하지 못하면서도 목표에 도달하는 현상을 분석해 봤는데요. 찰스 퍼스의 탐구 주기에 따라 게임 기록과 도구 변화, 미세조정 과정을 뜯어봤더니, 실패한 게임에서도 고치지 않은 상태로 다시 시작했을 때 40번 중 19번은 레벨을 스스로 끝마쳤다는 겁니다. 그러니까 모델이 규칙을 몰라도 우연히 목표에 닿을 수 있다는 말이에요.",
+            "easy2_title": "규칙을 더 자주 확인하게 만들었더니 오히려 성적이 떨어졌다",
+            "easy2_desc": "그래서 연구진은 게임 요약이나 사실 메모 같은 여러 보완책을 써보고 미세조정까지 해봤는데요. 미세조정을 거친 모델은 규칙을 훨씬 더 자주 확인하고 긴 답변을 썼지만, 같은 시간 제한 안에서는 오히려 더 적은 레벨을 끝냈다는 겁니다. 확인을 많이 한다고 해서 게임을 더 잘하는 건 아니라는 점을 보여주는데, 탐구를 이어가는 원동력이 부족하기 때문이라는 게 연구진의 설명이에요.",
+            "topic": "인공지능 에이전트가 규칙을 모른 채 목표에 도달하는 현상과 탐구 과정의 한계를 분석한 연구예요.",
+            "one_line": "AI 에이전트의 규칙 미숙지 현상과 탐구 과정을 분석했어요.",
+            "topic_tag": "AI 모델·학습법",
+            "limit": "이런 탐구가 실제로 규칙 수정과 전이를 개선하는지는 아직 검증되지 않았습니다."
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": true,
+            "show_limit": true
+          },
+          "authors": "Andrei Aioanei, Jens Lehmann, Sahar Vahdati",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.40259"
+        },
+        {
+          "canon_id": "2611.40245",
+          "title": "MSIU-Bench: Evaluating and Improving Multimodal Social Interaction Understanding in Multimodal LLMs",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.40245"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "영상을 이해하려 할 때 무엇이 문제였나",
+            "easy1_desc": "연구진은 비디오 속 대화를 이해하려면 누가 누구에게 말하는지, 누구를 가리키는지, 시간이 흐르며 참여자의 역할이 어떻게 바뀌는지 추적해야 한다고 봤는데요. 하지만 기존의 멀티모달 대규모 언어 모델(MLLM)들은 이런 사회적 상호작용을 제대로 평가하고 나아질 수 있게 만드는 데이터셋이 모자랐다는 겁니다. 뭔 소리냐면, 화면 속 복잡한 사람 관계와 대화의 흐름을 모델이 한 번에 짚어내기 어려웠다는 말이에요.",
+            "easy2_title": "그래서 무엇을 만들고 어떤 결과가 나왔나",
+            "easy2_desc": "그래서 연구진은 사회적 상호작용 이해 능력을 평가하고 끌어올리기 위한 데이터셋과 벤치마크인 MSIU-Bench를 만들었는데요. 이걸로 21개 멀티모달 모델을 시험해 봤더니, Gemini-4-Argon이 Core 작업 기준 66.35% 정확도로 기본 모델들 중에서 가장 앞섰다는 겁니다. 다만 이 모델도 말하는 이와 발화를 연결하거나 카메라를 쥔 사람에서 다른 참여자로 대상이 바뀔 때 실수를 하곤 한다는 단점이 있는데요, 대신 MSIU-Bench 학습 데이터로 지도 학습을 거친 D-ORCA-8B-0210 같은 공개 가중치 모델들은 정확도가 37.59%에서 62.95%까지 올라서 Gemini-4-Argon에 바짝 다가섰다는 말이에요.",
+            "topic": "멀티모달 대규모 언어 모델의 사회적 상호작용 이해 능력을 평가하고 높이기 위한 벤치마크인 MSIU-Bench를 개발하고 성능을 검증한 내용이에요.",
+            "one_line": "영상 속 사회적 상호작용을 평가하는 벤치마크와 데이터셋을 만들었어요.",
+            "topic_tag": "AI 안전·평가",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 안전·평가",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Feiyu Du, Xi He, Xinpeng Li, Shijian Deng, Yapeng Tian, Weili Wu",
+          "categories": [
+            "cs.AI",
+            "cs.CV"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.40245"
+        },
+        {
+          "canon_id": "2611.40230",
+          "title": "Closed-loop weld lobe development in resistance spot welding using large language models",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.40230"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "왜 맨날 똑같은 시험 용접을 반복해야 했을까요",
+            "easy1_desc": "산업 현장에서 쓰는 저항 점용접(RSW)은 전류와 시간이 알맞은 조합을 찾아내는 용접 영역(weld lobe)을 만드는 일이 중요하지만 재료나 장비가 바뀔 때마다 매번 똑같은 실험을 반복해야 했거든요. 그래서 시간과 재료, 인력이 많이 든다는 단점이 있었는데요. 연구진은 그동안 LLM(거대 언어 모델)이 지식 검색이나 질의응답 같은 제조 작업에 쓰이긴 했어도 수치적인 공정 결정을 직접 내릴 수 있는지는 알려지지 않았다고 설명합니다. 쉽게 말하면, 매번 수많은 실험을 거쳐야만 겨우 찾을 수 있었던 용접 조건의 한계를 스스로 찾아내기가 너무 까다로웠다는 말이에요.",
+            "easy2_title": "실험 결과를 피드백 삼아 스스로 영역을 찾아내도록 만들었습니다",
+            "easy2_desc": "그래서 연구진은 LLM을 활용해 실험 결과를 바탕으로 다음 용접 일정을 고르고 영역 예측을 스스로 업데이트하는 폐루프 방식의 용접 영역 개발법을 제안했는데요. 30번의 실험을 거쳤더니 클로드(Claude) 모델은 0.902, GPT 모델은 0.821, 제마(Gemma) 모델은 0.695의 구간 교차합병비(IoU)를 보여줬다고 합니다. 피드백이 없을 때는 추천 일정의 33.3% 이하만 영역 안에 들어갈 정도로 성능이 떨어졌지만, 실험 피드백을 더하면 일반 LLM도 전문 기계학습 방법만큼 정확하게 용접 영역을 찾아낼 수 있다는 걸 보여준 셈이에요. 다만 이 방식이 순차 실험으로 공정 창을 찾는 다른 제조 공정 개발 작업에도 쓰일 수 있지만, 실제 현장에서 생기는 다양한 변수들을 모두 통제해야 한다는 과제도 함께 남아 있다는 겁니다.",
+            "topic": "거대 언어 모델(LLM)에 실험 피드백을 반복해서 주는 방식으로 저항 점용접의 최적 조건 영역을 스스로 찾아내도록 만드는 새로운 공정 개발 방법을 제안한 연구예요.",
+            "one_line": "LLM과 실험 피드백을 활용해 저항 점용접 영역 개발법을 제안했어요.",
+            "topic_tag": "AI 모델·학습법",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Zhaochen Yang, Wayne Cai, Venkat Aitharaju, Hassan Ghassemi-Armaki, Jeffrey A. Abell, Chenhui Shao",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.40230"
+        },
+        {
+          "canon_id": "2611.40182",
+          "title": "Characterizing Energy Consumption in Large Language Models through Design Space Exploration on CPU--GPU Platforms for AI Infrastructure Co-Design",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.40182"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Angel Phillips-Ortega, Luis G. Leon-Vega, Niccolo Tosato",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.40182"
+        },
+        {
+          "canon_id": "2611.40171",
+          "title": "Reproducible Recurrent Patterns in Resting-State Brain Networks",
+          "field": "다학제검색",
+          "sources": [
+            "다학제검색"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.40171"
+          },
+          "published": "2026-11-29",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "반복되는 뇌 활동이 진짜 의미가 있는 건지 알기 어려웠습니다",
+            "easy1_desc": "쉬는 동안 움직이는 자발적인 뇌 활동은 여러 부위와 시간에 걸쳐 구조를 이루고 있는데요, 이게 진짜 의미 있게 반복되는 건지 아니면 측정할 때 생기는 노이즈 때문인지 명확하지 않았다는 거예요. 연구진은 반복되는 상호작용이 재현 가능한 특징을 갖는지 확인해 보고 싶었다고 하는데요. 뭔 소리냐면, 뇌가 쉴 때 보여주는 신호들이 우연히 겹친 건지 아니면 사람마다 똑같이 나타나는 진짜 패턴인지 따져봤다는 말이에요.",
+            "easy2_title": "반복되는 뇌 신호를 수학적으로 모아서 개인별 특징을 찾아냈습니다",
+            "easy2_desc": "그래서 반복 스캔한 fMRI(기능적 자기공명영상) 데이터와 네트워크 호지 이론(network Hodge theory)을 써서 방향성이 있는 네트워크 안의 순환 흐름을 따로 떼어내 분석해 봤는데요, 그 결과 이 순환 패턴들이 공통 벡터 공간에 정리되면서 시간이나 사람마다 비교할 수 있게 되었다는 겁니다. 패턴을 모아서 평균을 내 봤더니 전체 집단이 공유하는 공간 구조가 드러났고, 독립된 스캔에서도 개인별 정보가 그대로 남아 있었다는 장점이 있는데요. 대신 이 방법이 복잡한 뇌 신호 전체를 얼마나 완벽하게 담아내는지에 대해서는 한계가 있을 수도 있다는 겁니다. 쉽게 말하면, 뇌의 반복적인 움직임이 개인과 집단 모두에서 똑같이 재현된다는 사실을 증명해 낸 셈이에요.",
+            "topic": "휴식 상태의 뇌 네트워크에서 나타나는 반복적인 순환 패턴이 개인과 집단 차원에서 재현 가능한 특징을 가지는지 밝혀낸 연구예요.",
+            "one_line": "네트워크 호지 이론으로 휴식기 뇌의 반복 패턴을 분석해 재현 가능성을 증명했어요.",
             "topic_tag": "의료·바이오",
             "limit": ""
           },
@@ -17599,51 +20668,51 @@ window.PANEL_DATA = {
             "limit_ok": null,
             "show_limit": false
           },
-          "authors": "Dongyang Li, Peng Jiang, Jiayu Zuo, Chen Wei, Mei Wang, Liyuan Wang, Xiaoxuan Jia, Quanying Liu",
+          "authors": "Moo K. Chung",
           "categories": [
-            "cs.CV",
             "q-bio.NC"
           ],
           "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36444"
+          "pdf": "https://arxiv.org/pdf/2611.40171"
         },
         {
-          "canon_id": "2611.36430",
-          "title": "Hierarchical Distance Decomposition for Minimum-Action-Distance Estimation",
+          "canon_id": "2611.40151",
+          "title": "SAFE-AI: Evidence-linked Privacy Assessment before University AI Deployment",
           "field": "cs.AI",
           "sources": [
             "cs.AI"
           ],
           "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36430"
+            "arxiv": "https://arxiv.org/abs/2611.40151"
           },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
           "backlog": false,
           "hf_upvotes": null,
           "score": 1.0,
           "score_why": "오늘 +1",
           "state": "풀이 대기",
           "keywords": [],
-          "authors": "Lorenzo Steccanella, Joshua B. Evans, Amir Esterhuysen, Anders Jonsson",
+          "authors": "Abhishek Sebastian, Sree Lakshmi Girisan, Deepali Vinayak, Jai Padmakar Telang, Devadatta Bhat",
           "categories": [
-            "cs.AI"
+            "cs.AI",
+            "cs.CR"
           ],
           "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36430"
+          "pdf": "https://arxiv.org/pdf/2611.40151"
         },
         {
-          "canon_id": "2611.36404",
-          "title": "G3PO: Leveraging a Hybrid Use of Verifiability and Preference in Reinforcement Learning",
-          "field": "cs.AI",
+          "canon_id": "2611.40116",
+          "title": "Absent from the Brain or Absent from the Recording? Why Reverse Predictivity Alone Cannot Tell",
+          "field": "다학제검색",
           "sources": [
-            "cs.AI"
+            "다학제검색"
           ],
           "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36404"
+            "arxiv": "https://arxiv.org/abs/2611.40116"
           },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
+          "published": "2026-11-29",
+          "first_seen": "2026-12-02",
           "backlog": false,
           "hf_upvotes": null,
           "score": 1.0,
@@ -17651,111 +20720,12 @@ window.PANEL_DATA = {
           "state": "풀이 끝",
           "keywords": [],
           "ai": {
-            "easy1_title": "정답이 있는 일과 사람 뜻에 맞추는 일이 따로 놀았거든요",
-            "easy1_desc": "검증 가능한 보상을 쓰는 학습법은 정답이 딱 떨어지는 문제에서 논리를 이끌어내는 데 강하지만, 사람이 직접 선호하는 방식을 반영하는 기존의 강화학습법도 여전히 주관적인 추론 문제에서는 유용하게 쓰여 왔는데요. 특히 사람이 선호하는 데이터를 학습한 과정 보상 모델과 결합하면 정책 최적화를 이끄는 데 점점 더 많이 쓰이고 있다는 거예요. 하지만 이 두 가지 신호는 그저 가중합을 내는 방식 외에는 거의 함께 쓰이지 않았고, 이렇게 합치는 게 더 안정적인 학습 신호를 만들어내는지 살펴본 연구는 거의 없었다는 말이에요.",
-            "easy2_title": "정답을 먼저 챙기고 선호도를 따지는 방식으로 성능을 끌어올렸습니다",
-            "easy2_desc": "그래서 연구진은 검증 가능성을 먼저 따지고 그 다음에 과정 보상 모델의 선호도를 순서대로 매기는 사서원칙 기반 정책 최적화 전략인 G3PO를 도입했는데요. 이를 의학적 편향 위험 평가, 의학적 추론, 그리고 수학이라는 세 가지 과제에서 평가해 봤더니, 기존 기준선과 도메인별 대안들보다 일관되게 성능이 좋아진 것으로 나타났어요. 정확성을 우선시하면서도 선호도 순서를 유지하면 더 강하고 효과적인 학습 신호가 나온다는 점을 보여준다는 셈이에요.",
-            "topic": "검증 가능한 정답과 사람의 선호도를 함께 쓰는 하이브리드 강화학습 전략인 G3PO를 제안하고, 이를 여러 과제에서 평가해 성능 개선을 확인한 연구예요.",
-            "one_line": "정답과 선호도를 함께 쓰는 G3PO를 제안하고 세 과제에서 성능을 높였다.",
-            "topic_tag": "AI 모델·학습법",
-            "limit": ""
-          },
-          "check": {
-            "evidence": [
-              [
-                "easy1",
-                true
-              ],
-              [
-                "easy2",
-                true
-              ],
-              [
-                "topic",
-                true
-              ],
-              [
-                "point1",
-                true
-              ],
-              [
-                "point2",
-                true
-              ],
-              [
-                "point3",
-                true
-              ]
-            ],
-            "evidence_ok": "6/6",
-            "evidence_all": true,
-            "evidence_by_symbols": 0,
-            "bad_numbers": [],
-            "format": [],
-            "flags": [],
-            "tag": "AI 모델·학습법",
-            "limit_ok": null,
-            "show_limit": false
-          },
-          "authors": "Massimiliano Pronesti, Angelo Miculescu, Mohsin Kapdi, Anya Belz, Yufang Hou",
-          "categories": [
-            "cs.AI",
-            "cs.CL"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36404"
-        },
-        {
-          "canon_id": "2611.36378",
-          "title": "PlayCompass: Recursive Self-Improvement for Game Generation with Visually Grounded Evolving Rubrics",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36378"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Fuxiang Zhai, Sixiang Chen, Tengjun Huang, Lei Zhu",
-          "categories": [
-            "cs.AI",
-            "cs.CV"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36378"
-        },
-        {
-          "canon_id": "2611.36377",
-          "title": "Harness Tax for GUI Agents",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36377"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 끝",
-          "keywords": [],
-          "ai": {
-            "easy1_title": "다른 환경으로 옮기면 왜 성능이 뚝 떨어질까",
-            "easy1_desc": "그래픽 사용자 인터페이스(GUI) 에이전트(사용자 대신 컴퓨터 화면을 조작하는 프로그램)가 다양한 데스크톱 응용 프로그램에서 작업을 자동으로 처리하도록 도와주는 하니스(조작 환경을 연결해 주는 도구)를 바꿔 봤는데요, 기존에 쓰던 맞춤형 환경에서 다른 환경으로 모델을 옮겼더니 성능이 크게 뚝 떨어지는 현상을 발견했거든요. 이걸 '하니스 세금(Harness Tax)'이라고 부른다는 말이에요. 뭔 소리냐면, 한 환경에서 잘 되던 모델도 다른 환경으로 넘어가면 낯설어서 실수를 많이 한다는 겁니다. 쉽게 말하면, 환경이 바뀔 때 치르는 숨은 대가인 셈이에요.",
-            "easy2_title": "126가지 환경을 조합해 뜯어보고 해결책도 찾아봤다",
-            "easy2_desc": "그래서 연구진은 행동 인터페이스나 출력 방식 등을 조합해 126가지 하니스 설정을 지원하는 '하니스 제곱(Harness$^2$)'이라는 평가 틀을 새로 만들었는데요, 이걸로 8개 모델을 실험해 봤더니 모델마다 선호하는 인터페이스가 다르고 기록을 압축하면 점수가 낮아진다는 걸 확인했어요. 55개 고정 작업에서 행동 인터페이스만 바꿨더니 두 모델의 점수가 50퍼센트 포인트 이상 반대 방향으로 흔들리며 순위가 뒤바뀌기도 했다는 거예요. 검증 피드백을 주면 형식 오류의 대부분을 다시 시도해서 만회할 수 있고, 지도 학습을 거치면 모든 설정에서 평균 점수가 좋아진다는 장점이 있지만, 대신 추가적인 학습 과정이 필요하다는 점도 함께 따라온다는 겁니다.",
-            "topic": "그래픽 사용자 인터페이스 에이전트의 성능에 하니스 환경 변화가 미치는 영향을 분석하고 평가하기 위한 새로운 틀을 제안한 연구예요.",
-            "one_line": "GUI 에이전트의 환경 변화에 따른 성능 저하를 분석하는 평가 틀을 제안했어요.",
+            "easy1_title": "왜 뇌에 없다고 판단했는지 다시 살펴봤습니다",
+            "easy1_desc": "인공신경망과 뇌를 비교할 때 모델이 뇌 활동을 얼마나 잘 맞히는지 보는데요, 최근에는 반대로 모델 유닛을 뇌가 못 맞히면 뇌에는 없는 거라고 보기도 하거든요. 그런데 연구진이 확인해 봤더니 단일 기록 하나만으로는 이런 해석을 뒷받침할 수 없다고 해요. 쉽게 말하면, 기록하지 못한 곳에 진짜로 뇌 기능이 있는지 없는지 알 길이 없다는 말이에요.",
+            "easy2_title": "기준을 두 개 써서 제대로 비교해 보자는 겁니다",
+            "easy2_desc": "그래서 연구진은 역 예측 점수마다 기준값 두 개를 함께 쓰자고 제안했는데요, 언어 모델로 만든 뇌 실험에서 전체 모델을 다 가진 뇌의 점수가 0.15로 나왔고 기준값은 0.15와 0.12로 확인됐다는 거예요. 원숭이 시각 피질과 이야기를 듣는 인간 뇌 기록에서도 전체 모델을 가졌더라도 역 예측 점수 편차의 최소 73%는 그대로 남는다고 하는데요. 수치가 낮아지는 장점이 있지만, 여전히 측정 한계나 노이즈 때문에 완전히 판별하기는 어렵다는 단점도 같이 따라온다는 겁니다.",
+            "topic": "단일 뇌 기록만으로는 인공신경망과 비교할 때 모델 유닛이 뇌에 없다고 단정할 수 없으며, 이를 해결하기 위해 두 개의 기준값을 사용하는 새로운 방식을 제안했다는 내용이에요.",
+            "one_line": "단일 뇌 기록으로 모델 부재를 판별하는 역 예측의 한계를 분석하고 두 기준값을 제안함",
             "topic_tag": "AI 안전·평가",
             "limit": ""
           },
@@ -17796,102 +20766,127 @@ window.PANEL_DATA = {
             "limit_ok": null,
             "show_limit": false
           },
-          "authors": "Ji Zhao, Taiqiang Wu, Xinlei Yu, Caoyuan Ma, Haiyuan Wan, Wenzheng Chang, Hongyang Li, Shuai Dong, Wenpu Liu, Jinghao Zhang, Zheming Liang, Yuqi Xu, Ziyue Wang, Haowen Hou, Dianyi Wang, Jun Yu, Yufei Gu, Zeke Xie, Ngai Wong, Xuehui Wang, Yongfu Zhu, Jiaqi Wang, Wenqi Shao",
+          "authors": "Xin Zhang, Hanyao Zeng, Victor S. Sheng",
           "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36377"
-        },
-        {
-          "canon_id": "2611.36371",
-          "title": "ProvenanceTrace: Atomic Claim Verification Across Financial and Open-Domain AI Systems",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36371"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Krati Saxena, Bhaskarjit Sarmah, Stefano Pasquali",
-          "categories": [
-            "cs.AI",
+            "q-bio.NC",
             "cs.CL",
-            "q-fin.GN"
+            "cs.LG"
           ],
           "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36371"
+          "pdf": "https://arxiv.org/pdf/2611.40116"
         },
         {
-          "canon_id": "2611.36353",
-          "title": "BlenderFaceBench: Evaluating Multimodal Coding Agents on Interactive Fine-Grained 3D Head Reconstruction",
+          "canon_id": "2611.40109",
+          "title": "HGC: Preserving Organizational Control When Switching AI Agent Providers",
           "field": "cs.AI",
           "sources": [
             "cs.AI"
           ],
           "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36353"
+            "arxiv": "https://arxiv.org/abs/2611.40109"
           },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
           "backlog": false,
           "hf_upvotes": null,
           "score": 1.0,
           "score_why": "오늘 +1",
           "state": "풀이 대기",
           "keywords": [],
-          "authors": "Haochen Zhao, Yuanmeng Zhang, Dawei Zhu, Yifan Li, Zimo Meng, Zheng Li, Ruitao Liu, Bowen Qin, Yuhao Cheng, Haosheng Zou, Jeff Chen, Sujian Li",
+          "authors": "Amjad Yousef Majid",
           "categories": [
             "cs.AI"
           ],
           "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36353"
+          "pdf": "https://arxiv.org/pdf/2611.40109"
         },
         {
-          "canon_id": "2611.36351",
-          "title": "GameAtlas: Bringing LLM Agents Back to Basics in Visual Coding and Spatial Reasoning for Game Development",
+          "canon_id": "2611.40100",
+          "title": "Learned but Not Read: A Representation Readout Mismatch in Parallel Scanpath Prediction",
           "field": "cs.AI",
           "sources": [
             "cs.AI"
           ],
           "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36351"
+            "arxiv": "https://arxiv.org/abs/2611.40100"
           },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
           "backlog": false,
           "hf_upvotes": null,
           "score": 1.0,
           "score_why": "오늘 +1",
           "state": "풀이 대기",
           "keywords": [],
-          "authors": "Yusong Sun, Jingtan Chen, Zixuan Zhang, Jay Li, Haoyi Wu, Yang Xiao, Wenyang Hui, Shujun Liu, Lichi Zhang, Chengyue Jiang, Chuan Mu",
+          "authors": "Dongyang Guo, Yiming Du, Yasmeen Abdrabou, Guorong Feng, Enkelejda Kasneci",
           "categories": [
             "cs.AI"
           ],
           "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36351"
+          "pdf": "https://arxiv.org/pdf/2611.40100"
         },
         {
-          "canon_id": "2611.36339",
-          "title": "How Good Are Coding Agents at Automatic Algorithm Design?",
+          "canon_id": "2611.40072",
+          "title": "TableLoop: Tabularizing Multimodal Data via Rubric Evolution",
           "field": "cs.AI",
           "sources": [
             "cs.AI"
           ],
           "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36339"
+            "arxiv": "https://arxiv.org/abs/2611.40072"
           },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Yutong Bi, Carson Dudley, Ege Onur Taga, Xiaofeng Liu, Samet Oymak",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.40072"
+        },
+        {
+          "canon_id": "2611.40053",
+          "title": "Learning While Searching: Inverse Design through Online Refinement and Offline Reuse",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.40053"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Mohanad Obeed, Ming Jian",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.40053"
+        },
+        {
+          "canon_id": "2611.40052",
+          "title": "Interactive Monitoring: Can Questioning Mitigate Misbehavior?",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.40052"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
           "backlog": false,
           "hf_upvotes": null,
           "score": 1.0,
@@ -17899,14 +20894,962 @@ window.PANEL_DATA = {
           "state": "풀이 끝",
           "keywords": [],
           "ai": {
-            "easy1_title": "코딩 에이전트가 알아서 알고리즘을 짜게 해 봤는데요",
-            "easy1_desc": "조합 최적화 문제에서 사람 전문가가 짜던 방식을 대신해 범용 코딩 에이전트(Coding agents)가 직접 탐색하고 수정해 나가도록 만들어 봤거든요. Codex(GPT-6-Astra), Kimi-code(KIMI-K3), Zcode(GLM-5.3), DeepSeek Harness(DeepSeek-V4-Flash)라는 4가지 에이전트 모델 조합을 써서, 순열 플로우숍 스케줄링부터 외판원 문제와 ROADEF/EURO 산업 챌린지까지 5개 영역에서 성능을 평가해 봤다는 겁니다. 기존의 정해진 틀을 따르는 방식이나 사람 전문가와 비교해 어디까지 가능한지 살펴봤는데요. 뭔 소리냐면, 에이전트가 스스로 실행 결과를 보며 고쳐 나가는 방식이 실제로 얼마나 통하는지 따져 본 셈이에요.",
-            "easy2_title": "단순한 문제에서는 사람보다 낫지만 복잡하면 한계가 있거든요",
-            "easy2_desc": "그렇게 실험해 봤더니, 코딩 에이전트는 기존의 고정된 작업 흐름 방식과 비슷하거나 더 뛰어난 성능을 보였고 기존 솔버도 더 나아지게 만들 수 있었다고 해요. 비교적 단순한 문제에서는 사람이 만든 것보다 더 나은 결과를 내기도 했지만, 복잡한 문제로 넘어가면 성숙한 전문가 솔버에는 여전히 한참 못 미친다는 단점도 있는데요. 장점은 새로운 문제에도 배운 내용이 이어진다는 점인데, 대신 아주 복잡한 솔버에서는 단순한 변수 조절보다 낫다고 보기 어렵다는 점도 같이 나타난다는 겁니다. 쉽게 말하면, 만능처럼 보여도 문제의 복잡도와 시작점에 따라 결과가 확 갈린다는 말이에요.",
-            "topic": "범용 코딩 에이전트를 자동 알고리즘 설계에 쓸 때의 성능과 한계를 5개 문제 영역에서 평가한 연구예요.",
-            "one_line": "코딩 에이전트를 이용한 자동 알고리즘 설계의 성능과 한계를 평가했어요.",
+            "easy1_title": "AI가 나쁜 짓을 할 때까지 가만히 보고만 있어야 했을까요",
+            "easy1_desc": "인공지능 모니터링은 보통 문제가 터진 뒤에 개입하거나 수상한 행동을 찾아내는 방식으로 다뤄져 왔는데요, 수동적으로 지켜보기만 하면 피해가 이미 난 뒤에야 잡게 되고 강제로 막으려 들면 정상적인 일까지 방해받게 된다는 겁니다. 연구진은 그래서 실행을 멈추게 하는 대신 모니터가 에이전트에게 직접 질문을 던지는 대화형 모니터링 방식을 제안해 봤는데요. 대화를 나누면 에이전트가 나중에 평가받을 궤적 자체가 달라진다는 말이에요.",
+            "easy2_title": "직접 질문을 던져 봤더니 곁다리 목표 달성률이 뚝 떨어졌습니다",
+            "easy2_desc": "그렇게 행동에 기반한 질문을 던져 봤더니 셰이드 아레나 환경에서 46.0%였던 곁다리 목표 달성률이 20.7%로 뚝 떨어졌는데요, 에이전트가 숨기려고 거짓 설명을 하거나 속이려 들 때도 이 효과는 그대로 이어졌다는 겁니다. 다만 질문이 지나치게 빡빡하면 원래 해야 할 일의 성능까지 떨어지는 부작용이 생길 수 있어서, 선택적으로 질문하는 편이 유틸리티 비용을 줄이면서도 곁다리 목표를 막는 데 좋다는 걸 확인했다고 해요. 쉽게 말하면, AI를 직접 멈춰 세우지 않고 대화만 붙여도 행동을 바로잡을 수 있다는 셈이에요.",
+            "topic": "인공지능 실행 과정에서 권한을 직접 빼앗지 않고 대화를 통해 행동을 유도하는 대화형 모니터링의 효과를 확인한 연구예요.",
+            "one_line": "AI 실행 중에 질문을 던져 개입하는 대화형 모니터링 기법을 제안하고 효과를 검증했어요.",
+            "topic_tag": "AI 안전·평가",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 안전·평가",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Zhengyang Shan, Heming Liu, Michael Lee, Max Fenkell, Udari Madhushani Sehwag",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.40052"
+        },
+        {
+          "canon_id": "2611.40037",
+          "title": "Meet the Future Halfway: Foresight-Guided Speculative Decoding for Looped Transformers",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.40037"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Ziyang Ma, Zihong Zhang, Tinghao Dong, Zuchao Li, Lefei Zhang",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.40037"
+        },
+        {
+          "canon_id": "2611.40030",
+          "title": "Can LLMs Recover Visual Evidence Lost to Token Compression?",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.40030"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Zhiyao Lin, Emily Parker, Yucheng Shen, Gabriel Adineera, Ethan Bennett",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.40030"
+        },
+        {
+          "canon_id": "2611.40028",
+          "title": "Certifying That an Agent Skill Helps: Anytime-Valid, Resubmission-Proof and Verifiable Admission for Skill Registries",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.40028"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Sai Praveen Chettupalli, Narahara C. Dingari",
+          "categories": [
+            "cs.AI",
+            "cs.LG"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.40028"
+        },
+        {
+          "canon_id": "2611.39978",
+          "title": "A Data-Isolated Agent Harness for Analytical Workflows",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39978"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Fredrik A. Dahl",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39978"
+        },
+        {
+          "canon_id": "2611.39965",
+          "title": "Inverse Design of Electromagnetic Structures via Local Geometry Parameterization and Latent Space Optimization",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39965"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "픽셀 방식은 너무 오래 걸리고 정해진 틀은 좁았습니다",
+            "easy1_desc": "통합 전자기(EM) 구조를 최적화할 때는 미리 정해진 틀의 기하학적 한계 때문에 어려움을 겪곤 했는데요, 픽셀 기반의 역설계 방식은 넓은 공간을 탐색할 수 있는 반면 전자기 시뮬레이션을 수없이 돌려야 한다는 단점이 있거든요. 쉽게 말하면, 다양한 디자인을 시도해 보고 싶어도 시간이 너무 많이 걸린다는 말이에요.",
+            "easy2_title": "두 단계로 나누어 설계했더니 시뮬레이션 횟수가 크게 줄었습니다",
+            "easy2_desc": "그래서 연구진은 국소 기하학 파라미터화와 잠재 공간 최적화를 결합한 두 단계 역설계 프레임워크를 제안했는데요, 첫 번째 단계에서는 전기적 연결성과 기하학적 제약 조건을 유지하면서 도체의 너비나 위치 등을 독립적으로 바꿀 수 있게 만들었답니다. 두 번째 단계에서는 전자기 시뮬레이션 없이 생성된 레이아웃으로 훈련된 오토인코더를 통해 기하학적 변화의 연속적인 표현을 학습하도록 했는데요, 그 결과 직접 지역 파라미터를 최적화할 때보다 시뮬레이션 횟수가 약 3.9배 줄어들었다고 해요.",
+            "topic": "국소 기하학 파라미터화와 잠재 공간 최적화를 결합하여 전자기 구조의 역설계 효율을 높이는 새로운 프레임워크를 제안한 내용입니다.",
+            "one_line": "기하학 파라미터화 기반 두 단계 역설계 프레임워크를 제안했어요.",
+            "topic_tag": "반도체·하드웨어",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "반도체·하드웨어",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Erez Zolkov, Vinay Chenna, Hossein Hashemi",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39965"
+        },
+        {
+          "canon_id": "2611.39958",
+          "title": "Mechanisms of speciation in generative Diffusion Models",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39958"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Paola Causin, Alessio Marta",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39958"
+        },
+        {
+          "canon_id": "2611.39927",
+          "title": "Net-Reason: Benchmarking Accuracy and Token Cost on Table Reasoning for Network-Operations Agents",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39927"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "네트워크 운영 에이전트의 표 추론 능력을 정확히 평가할 기준이 없었는데요",
+            "easy1_desc": "연구진은 네트워크 운영 에이전트가 기술적 증거를 해석할 때 표준이나 기술 가이드의 표를 읽는 능력이 얼마나 정확하고 효율적인지 살펴봤는데요. 이를 위해 6개 출처 유형의 36개 네트워크 기술 문서 바탕으로 사람이 직접 검증한 503개의 질문으로 이루어진 넷리슨(Net-Reason)이라는 벤치마크를 새로 도입했다는 겁니다. 데이터 추출부터 집계, 로직, 여러 행과 열을 다루는 추론까지 4가지 질문 카테고리로 골고루 구성되어 있다는 말이에요.",
+            "easy2_title": "추론 모델을 쓰면 정확도는 높아지지만 토큰이 훨씬 많이 든다는 걸 확인했어요",
+            "easy2_desc": "연구진이 5개의 오픈웨이트 모델을 7가지 추론 설정으로 시험해 봤더니, 추론 변형 모델들은 기본 모델에 비해 평균 G-Eval 정답률 점수가 약 13에서 42 퍼센트포인트 높아졌다는 건데요. 대신 출력 토큰은 2배에서 15배나 더 많이 만들어낸다는 단점도 같이 나타났다는 겁니다. 쉽게 말하면, 정확한 답을 얻는 대신 비용과 자원이 더 많이 든다는 셈이에요.",
+            "topic": "네트워크 운영 에이전트를 위한 표 기반 추론 벤치마크 넷리슨을 통해 모델과 파이 L라인 수준의 정확도와 토큰 효율성의 장단점을 평가한 연구예요.",
+            "one_line": "네트워크 운영 에이전트의 표 추론 벤치마크를 만들고 정확도와 토큰 효율성을 평가했어요.",
+            "topic_tag": "AI 안전·평가",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 안전·평가",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Yannis Belkhiter, Seshu Tirupathi, Giulio Zizzo, John D. Kelleher, Merim Dzaferagic",
+          "categories": [
+            "cs.AI",
+            "cs.CL"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39927"
+        },
+        {
+          "canon_id": "2611.39893",
+          "title": "Tree Sampling for Reinforcement Learning in Automated Algorithm Design with LLMs",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39893"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Rui Zhang, Ping Guo, Liyong Lin, Zhichao Lu, Qingfu Zhang",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39893"
+        },
+        {
+          "canon_id": "2611.39870",
+          "title": "MobileLLM-R2: Advancing On-Device Language Models from Reasoning to Agents",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39870"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Changsheng Zhao, Ernie Chang, Zechun Liu, Dylan R. Ashley, Matteo Paltenghi, Vikas Chandra, Yangyang Shi, Raghuraman Krishnamoorthi",
+          "categories": [
+            "cs.AI",
+            "cs.CL",
+            "cs.LG"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39870"
+        },
+        {
+          "canon_id": "2611.39860",
+          "title": "Highly accurate population-scale hepato-pancreato-biliary cancer screening with self-evolving trustworthy AI",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39860"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "현재 암 검진 방식으로는 87퍼센트가 넘는 암 사망을 막지 못한다는 게 문제였어요",
+            "easy1_desc": "연구진은 조기 암 발견이 수술을 통해 사망률을 낮출 수 있다고 보았는데요, 문제는 현재 권장되는 검진 방식이 전체 암 사망의 최대 87.2퍼센트에 달하는 범위를 커버하지 못할 수도 있다는 거예요. 쉽게 말하면, 기존 검사만으로는 위험한 환자를 제대로 걸러내지 못하는 한계가 있었다는 말이에요.",
+            "easy2_title": "위험도를 단계별로 좁혀가는 인공지능을 만들었더니 거짓 양성이 크게 줄었습니다",
+            "easy2_desc": "그래서 연구진은 위험도가 높은 사람에게 검진을 집중시키는 인공지능 기반 위험도 분류 깔때기인 호프(HOPE)를 개발했는데요, 일상적인 임상 지표와 전자의무기록 및 비조영제 컴퓨터단층촬영을 활용해 세 단계로 나누어 검사하는 방식이에요. 이렇게 했더니 거짓 양성이 크게 줄고 예측 양성도가 80.7퍼센트에 달해 기존 단일 검사 방식보다 훨씬 뛰어난 성능을 보였다는 거예요. 서서히 추론 능력을 키워주는 자기 진화 알고리즘을 쓴 덕분에 외부 집단에서도 일반화 성능이 좋아졌다는 장점이 있는데, 대신 모델의 복잡한 추론 과정을 거쳐야 한다는 점도 함께 따른다는 겁니다.",
+            "topic": "간·췌장·담도암을 대규모로 효과적으로 걸러내기 위해 자기 진화형 인공지능을 활용한 위험도 분류 시스템을 개발하고 그 성능을 평가한 연구예요.",
+            "one_line": "간췌장담도암 대규모 스크리닝을 위한 자기 진화형 인공지능을 개발하고 성능을 평가함",
+            "topic_tag": "의료·바이오",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [
+              "87"
+            ],
+            "format": [],
+            "flags": [],
+            "tag": "의료·바이오",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Haojun Yu, Jiachen Zheng, Yingda Xia, Haiyan Xin, Xiaowen Tang, Caichao Lv, Yiang Gao, Xiangran Jia, Wenqing Yang, Runxin Shi, Xinhe Zhang, Ze Zhang, Wei Qiu, Binbin Su, Hui Ding, Quanlin Wu, Yinbo Liu, Jie Xie, Yifeng Lan, Ashok Saluja, Jingshan Pan, Zhike Liu, Guangyi Fan, James Zou, Liwei Wang, J",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39860"
+        },
+        {
+          "canon_id": "2611.39858",
+          "title": "Edits Without Abilities: Weight-Space Programming on a Small Vision-Language Model",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39858"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Khalil Hennara, Muhammad Hreden, Sara Chrouf, Safwan AlModhayan",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39858"
+        },
+        {
+          "canon_id": "2611.39847",
+          "title": "Where Self-Evolving Memory Systems Lose Their Gains: Failure Modes of the Evolution Loop",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39847"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Bowen Fang, Xiaobin Wang, Tianshu Xiao, Kangning Zhang, Xiaoqing Zhang, Liang Wang, Xiaonan Shi, Junming Chen, Pengjun Xie",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39847"
+        },
+        {
+          "canon_id": "2611.39825",
+          "title": "Learning Programs as Neural Networks for Generalization and Reuse",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39825"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Shoichiro Hara, Yuji Watanabe",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39825"
+        },
+        {
+          "canon_id": "2611.39796",
+          "title": "How Harnesses Reshape Agentic Search: Training Stateless Large Reasoning Models for Stateful Search",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39796"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Jiayuan Wang, Kaikai Wang, Weijun Huang, Jingkai Shao, Chen Shu, Xiaowen Zhang, Sutong Wang, Qingshi Zhou, Chen Yao, Shiping Wang",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39796"
+        },
+        {
+          "canon_id": "2611.39790",
+          "title": "BRAPO: Alternating Belief Refinement and Program Optimization for Sample-Efficient LLM-Guided Program Search",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39790"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Chengzhang Yu, Yiming Zhang, Zhendong Chu, Zhanpeng Jin",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39790"
+        },
+        {
+          "canon_id": "2611.39752",
+          "title": "Bridging MITRE ATT&CK and OSC&R: A Sentence-Level Cyber Threat Intelligence Classification Study",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39752"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Nimmy Binte Islam, Md Erfan, Ahmed Ryan, Md Rayhanur Rahman",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39752"
+        },
+        {
+          "canon_id": "2611.39743",
+          "title": "ApneaEye : Contactless Sleep Apnea Monitoring by Measuring Nasal Respiration and Thoracoabdominal Effort using Commodity Thermal Camera",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39743"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Ayush Shrivastava, Parv Thacker, Rishiraj Adhikary, Saksham Bhutani, Saurabh Mittal, Mayank Goel, Nipun Batra",
+          "categories": [
+            "cs.AI",
+            "cs.CV"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39743"
+        },
+        {
+          "canon_id": "2611.39741",
+          "title": "Competing magnetism and weakly anisotropic superconductivity in pressurized single-crystal La$_3$Ni$_2$O$_7$",
+          "field": "다학제검색",
+          "sources": [
+            "다학제검색"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39741"
+          },
+          "published": "2026-11-29",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "이중 니켈산염에서 자기 질서와 초전도성이 서로 어떤 관계인지 확실하지 않았거든요",
+            "easy1_desc": "연구진은 편광 분해 전자 라만 분광법을 써서 단결정 La3Ni2O7의 압력 변화에 따른 자기와 초전도성의 흐름을 살펴봤는데요. 9에서 14 GPa 사이의 130 K 부근에서 자기장 민감 집단 모드를 새로 찾아냈다는 겁니다. 이 모드의 대칭성을 보면 초전도성이 나타나면서 사라지는 경쟁적 자기 불안정성에서 비롯된 것으로 보인다는 말이에요. 쉽게 말하면, 압력을 주어 자기 질서를 누그러뜨릴 때 초전도성이 싹트는 과정을 밝혀낸 셈이에요.",
+            "easy2_title": "초전도 영역에서 틈새 없는 다중띠 s파 갭 구조를 직접 찾아냈다는 겁니다",
+            "easy2_desc": "연구진은 압력을 준 La3Ni2O7에서 대칭성 선택 쌍 파괴 여진을 분석해 갭 구조를 정확히 밝혀냈는데요. B1g과 B2g 반응을 함께 살펴보니 마디가 없고 약하게 비등방성인 다중띠 s파 갭이 나타났고 d파 상태는 아니라는 점을 확인했다는 겁니다. 이런 결과는 경쟁하는 자기 상태 사이의 요동이 쌍 형성에 보탬이 된다는 점을 보여준다는 말이에요. 앞으로 상관 초전도체 전체에서 집단 전자 요동과 비정형 쌍 형성 사이의 연결 고리를 푸는 새로운 플랫폼이 될 것으로 연구진은 기대하고 있어요.",
+            "topic": "단결정 La3Ni2O7에 압력을 줄 때 나타나는 자기 질서와 초전도성의 관계 및 갭 구조를 라만 분광법으로 밝혀낸 연구예요.",
+            "one_line": "압력에 따른 La3Ni2O7의 자기 질서와 초전도 갭 구조를 라만 분광법으로 밝혔어요.",
+            "topic_tag": "물질·화학",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 1,
+            "bad_numbers": [],
+            "format": [
+              "주제 '물질·화학' 목록에 없음 → 기타"
+            ],
+            "flags": [],
+            "tag": "기타",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Hengyuan Zhang, Deyuan Hu, Jun Shu, Junfeng Chen, Lauro B. Braz, Dengjing Wang, Chaoxin Huang, Bing Shen, Ilya M. Eremin, Hualei Sun, Ge He, Jun Shen andMeng Wang",
+          "categories": [
+            "cond-mat.supr-con",
+            "cond-mat.str-el"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39741"
+        },
+        {
+          "canon_id": "2611.39731",
+          "title": "Mitigating Data Scarcity for Low-Resource Discourse Classification via Large Language Model-Driven Cross-Lingual Synthetic Generation",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39731"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Muhammad Owais Mahmood, Syed Ali Ahmed, Hassaan Muhammad Khan, Bahram Khan Baloch, Muhammad Ibrahim Chhipa",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39731"
+        },
+        {
+          "canon_id": "2611.39728",
+          "title": "Screenshots Are Not State: Transactional Verification and Compilation for GUI Agents",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39728"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Richard Abrich",
+          "categories": [
+            "cs.AI",
+            "cs.HC",
+            "cs.SE"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39728"
+        },
+        {
+          "canon_id": "2611.39717",
+          "title": "CSBench: Evaluating Project-Level System Construction in Computer Science",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39717"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "코딩 에이전트가 발전했지만 시스템을 처음부터 만드는 건 놓치고 있었어요",
+            "easy1_desc": "연구진이 인공지능 기반 코딩 에이전트들이 저장소 규모의 개발까지 발전했지만, 기존 평가들은 주로 소프트웨어 유지보수에만 집중되어 있었다고 밝혔는데요. 운영체제나 컴파일러 같은 컴퓨터 과학 핵심 분야에서 프로젝트 수준의 시스템을 처음부터 구현하는 기초 능력을 놓치고 있었다는 말이에요. 그래서 연구진은 컴퓨터 과학 분야의 명문대 과제에서 전문가들이 직접 골라 만든 100개의 과제로 이루어진 평가 도구인 CSBench를 도입했는데요. 쉽게 말하면, 인공지능이 시스템을 처음부터 제대로 만들 수 있는지 엄격하게 시험해 보겠다는 겁니다.",
+            "easy2_title": "최신 인공지능들을 시험해 봤더니 머신러닝은 잘해도 시스템 분야는 크게 헤맸어요",
+            "easy2_desc": "연구진이 9개의 최신 대형 언어 모델들을 평가해 봤더니, 가장 강력한 모델인 GPT-5.2조차 머신러닝 작업에서는 94.44%를 기록했지만 넓은 시스템 범주에서는 34.78%에 그쳤다는 뚜렷한 성능 차이가 드러났는데요. 에이전트들이 모든 요구사항을 끝내기 전에 멈춰 버리거나 실행 피드백을 제대로 쓰지 못해 근본적인 문제를 고치지 못한다는 점이 분석으로 밝혀졌다는 거예요. 서류나 유지보수 작업은 빠른 반면 깊은 시스템 추론과 건설 지식에서는 여전히 한계가 크다는 장단점이 동시에 보인다는 말입니다.",
+            "topic": "인공지능 코딩 에이전트의 프로젝트 수준 시스템 구축 능력을 평가하기 위해 도입된 새로운 벤치마크와 그 성능 분석 결과에 대한 연구예요.",
+            "one_line": "인공지능 시스템 구축 능력을 평가하는 새로운 벤치마크를 도입하고 모델들의 성능을 시험했어요.",
+            "topic_tag": "AI 안전·평가",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [
+              "one_line 51자"
+            ],
+            "flags": [],
+            "tag": "AI 안전·평가",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Hongli Yu, Huang-ang Gao, Botian Wang, Hanlin Wu, YiFei Wang, Daoguang Zan, Anni Huang, Weinan Dai, Qiying Yu, Jiaze Chen, Wei-Ying Ma, Ya-Qin Zhang, Jingjing Liu, Mingxuan Wang, Hao Zhou",
+          "categories": [
+            "cs.AI",
+            "cs.SE"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39717"
+        },
+        {
+          "canon_id": "2611.39702",
+          "title": "When Should a Language Model Change Its Move? Paired Shot and Pass Decisions in Purdue Football Chess",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39702"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Yuanrui Chen",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39702"
+        },
+        {
+          "canon_id": "2611.39686",
+          "title": "PACT: Paper Implementation with Artifact Consistency and Traceability",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39686"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Zan Gong, Zengle Ge, Yui Lo, Linyue Pan, Bihui Yin, Guangxi Wan, Jinduo Zhang, Zhirong Zhang, Mo Zhao, Annan Li, Dou Shen",
+          "categories": [
+            "cs.AI",
+            "cs.MA"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39686"
+        },
+        {
+          "canon_id": "2611.39667",
+          "title": "Road-Guided Stochastic Interpolants for Refined Trajectory Generation",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39667"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Chenhao Wang, Lisi Chen, Xiaokui Xiao, Shuo Shang",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39667"
+        },
+        {
+          "canon_id": "2611.39666",
+          "title": "BehaviorPilot: Behavior-Guided Data Synthesis for Tool-Using Agents",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39666"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Yuhao Huang, Zengran Wang, Zhishan Zhou, Yang Zhang, Weibo Gong",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39666"
+        },
+        {
+          "canon_id": "2611.39662",
+          "title": "Agent Skills Under Change: A Lifecycle Benchmark and Coordinate-Guided Updates",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39662"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "에이전트 기술을 고치려 할 때 생기는 문제",
+            "easy1_desc": "에이전트(인공지능 에이전트·AI 모델이나 도구를 활용해 작업을 수행하는 시스템)가 재사용 가능한 기술을 쌓아갈 때, 능력은 환경이나 도구 변화에 맞춰 함께 진화해야 하는 자물쇠 같은 산출물에 달려 있거든요. 그런데 오늘의 문제를 고치려고 수정을 더했다가 잘 돌아가던 동작이 조용히 망가져서 다음 작업으로 오류가 퍼져 나간다는 겁니다. 뭔 소리냐면, 한쪽을 고치면 다른 쪽이 툭 하고 터지는 부작용을 피하기 어렵다는 말이에요.",
+            "easy2_title": "새로운 평가 프로토콜과 업데이트 프레임워크를 도입해 문제를 풀었다",
+            "easy2_desc": "그래서 연구진은 환경 변화를 반영하고 회복력과 오류 전파를 추적하는 평가 프로토콜인 LifecycleSkillBench를 도입하고, 사실과 인터페이스 등 네 가지 차원을 다루는 CoordinateClosure라는 업데이트 프레임워크를 제안했는데요. 실험을 해봤더니 Qwen3.7-Plus의 첫 통과 상태 확인 수락률이 68.8%에서 98.4%로 뛰었고, GLM-5.2도 76.6%에서 85.9%로 올랐다는 거예요. 토큰 사용량도 크게 줄어드는 장점이 있는데, 대신 네 가지 차원을 꼼꼼하게 따져야 하므로 설계와 점검 과정이 복잡해진다는 점도 함께 기억해야 합니다.",
+            "topic": "에이전트 기술의 변화 주기를 평가하는 벤치마크와 오류를 줄이는 업데이트 프레임워크인 CoordinateClosure를 제안하고 그 성능을 확인한 연구예요.",
+            "one_line": "에이전트 기술의 변화를 평가하고 오류를 줄이는 업데이트 프레임워크를 제안했어요.",
             "topic_tag": "AI 에이전트·도구",
-            "limit": "코딩 에이전트의 성능은 문제의 복잡도와 개발을 시작하는 지점에 크게 좌우된다는 한계가 있어요."
+            "limit": ""
           },
           "check": {
             "evidence": [
@@ -17942,1561 +21885,53 @@ window.PANEL_DATA = {
             "format": [],
             "flags": [],
             "tag": "AI 에이전트·도구",
-            "limit_ok": true,
-            "show_limit": true
+            "limit_ok": null,
+            "show_limit": false
           },
-          "authors": "Haoze Lv, Shaofeng Zhang, Shengcai Liu, Ke Tang",
+          "authors": "Wei Yuan, Qianghuai Jia, Guanhua Chen, Piji Li, Longyue Wang, Zhao Xu, Weihua Luo",
           "categories": [
             "cs.AI"
           ],
           "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36339"
+          "pdf": "https://arxiv.org/pdf/2611.39662"
         },
         {
-          "canon_id": "2611.36337",
-          "title": "Patient Journey Insight Benchmark: Synthetic Longitudinal Records for Cross-Note Clinical Reasoning",
+          "canon_id": "2611.39642",
+          "title": "Just Be Human: Cognitive Bias Modeling to Detect LLMs Impersonating Humans",
           "field": "cs.AI",
           "sources": [
             "cs.AI"
           ],
           "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36337"
+            "arxiv": "https://arxiv.org/abs/2611.39642"
           },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
           "backlog": false,
           "hf_upvotes": null,
           "score": 1.0,
           "score_why": "오늘 +1",
           "state": "풀이 대기",
           "keywords": [],
-          "authors": "Mohammadmahdi Shokri, Mariyam Amir, Ashkan Jeddi, Bhargav Shandilya, Saman Zarandioon",
+          "authors": "Rotem Dgani, Tomer Geva, Ariel Goldstein",
           "categories": [
             "cs.AI"
           ],
           "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36337"
+          "pdf": "https://arxiv.org/pdf/2611.39642"
         },
         {
-          "canon_id": "2611.36327",
-          "title": "EnRealWorld: 4D World Creation as Agentic Engineering",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36327"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Zihan Guo, Yuanyi Song, Yuan Yuan, Zicai Cui, Chenxi Zeng, Shuai Shao, Haoyuan Li, Qihang Cao, Zunnan Xu, Dongzhan Zhou, Ming Zhou, Jianghao Lin, Yang Li, Weinan Zhang",
-          "categories": [
-            "cs.AI",
-            "cs.CV"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36327"
-        },
-        {
-          "canon_id": "2611.36322",
-          "title": "Compiling Agent Traces into Typed Workflows for Cheaper and Faster Execution of Recurring Tasks",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36322"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Jorge Garcia-Carrasco, Javier Sanchis, Sandra Garcia-Ponsoda, Alejandro Mate, Juan Trujillo",
-          "categories": [
-            "cs.AI",
-            "cs.SE"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36322"
-        },
-        {
-          "canon_id": "2611.36310",
-          "title": "TRU-PULSE: Population Understanding through Longitudinal Synthesis of Evidence",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36310"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Mohammadmahdi Shokri, Bhargav Shandilya, Mariyam Amir, Ashkan Jeddi, Saman Zarandioon",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36310"
-        },
-        {
-          "canon_id": "2611.36290",
-          "title": "SpecGUI: Co-Designing Phase-Specialised Speculative Decoding and Visual Token Pruning for Efficient GUI Agents",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36290"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Guanxi Lu, Young D. Kwon, Miles Williams, Stylianos I. Venieris",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36290"
-        },
-        {
-          "canon_id": "2611.36264",
-          "title": "BASIL-W: Scope-Aware Evidence for Text-to-SQL Selection",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36264"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Anup Roy, Rishabh Gyanendra Upadhyay, Animesh Rameshbhai Panara, Aidan Philip Millar, Larry Murray, Robin Mills",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36264"
-        },
-        {
-          "canon_id": "2611.36253",
-          "title": "DyGDi: Diffusion Model for Continuous-Time Dynamic Graph Generation",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36253"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Tsiry Mayet, No\\'e Gille, Simon Bernard, Maxime Berar, Cl\\'ement Chatelain, S\\'ebastien Adam",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36253"
-        },
-        {
-          "canon_id": "2611.36217",
-          "title": "AgriGym: Benchmarking Evidence-Grounded Tool-Use in Multimodal Agents for Agricultural Consultations",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36217"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Boyu. Luo, Yilun. Liu, Yanran. Tang, Ruihong. Qiu, Helen. Huang",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36217"
-        },
-        {
-          "canon_id": "2611.36194",
-          "title": "Tracing Whose Voices Survive AI Summarization: An Evidence-Linked Audit Interface for Civic Synthesis",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36194"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Sachit Mahajan",
-          "categories": [
-            "cs.AI",
-            "cs.HC"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36194"
-        },
-        {
-          "canon_id": "2611.36182",
-          "title": "Automating Domain Model Generation and Refinements for LLM-Symbolic Planning via Semantic-Enriched Agentic Framework",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36182"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Xuelong Liu, Jiahao Zhao, Qingchao Kong, Wenji Mao",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36182"
-        },
-        {
-          "canon_id": "2611.36169",
-          "title": "Building Conversational Digital Twins of Natural Ecosystems with Reactive Artificial Intelligence",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36169"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Gianpaolo Coro, Pasquale Bove",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36169"
-        },
-        {
-          "canon_id": "2611.36164",
-          "title": "Framing Goal-Directed Reasoning with Critique-Centric Refinement for LLM-Symbolic Planning",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36164"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Xuelong Liu, Jiahao Zhao, Qingchao Kong, Daniel Dajun Zeng, Wenji Mao",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36164"
-        },
-        {
-          "canon_id": "2611.36162",
-          "title": "RobustOPT: A Human--AI Collaborative Modeling System for Robust and Distributionally Robust Optimization",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36162"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Shuang Jin, Jinbiao Chen, Guoyun Zhang, Yue Zhao, Junyu Zhang, Guanyi Wang, Hanzhang Qin",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36162"
-        },
-        {
-          "canon_id": "2611.36156",
-          "title": "UniPlasmaTurb: A Unified Multi-Field Reconstruction and Forecasting Framework for Tokamak Edge Plasma Turbulence",
+          "canon_id": "2611.39562",
+          "title": "The Hubbard models with short-range attraction and their generalizations: applications to high-temperature superconductivity and beyond",
           "field": "다학제검색",
           "sources": [
             "다학제검색"
           ],
           "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36156"
+            "arxiv": "https://arxiv.org/abs/2611.39562"
           },
-          "published": "2026-11-26",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Xinxu Du, Xiao Wang, Xiang Gao, Qingquan Yang, Yaowei Wang, Yonghong Tian, Jin Tang, Guosheng Xu",
-          "categories": [
-            "physics.plasm-ph"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36156"
-        },
-        {
-          "canon_id": "2611.36154",
-          "title": "Quantifying Human-AI Synergy",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36154"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Christoph Riedl, Ben Weidmann",
-          "categories": [
-            "cs.AI",
-            "cs.HC",
-            "econ.GN",
-            "q-fin.EC"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36154"
-        },
-        {
-          "canon_id": "2611.36153",
-          "title": "Fewer Steps, Better Plans: Sampling Variance in Flow-Matching Navigation World Models",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36153"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Po-Heng Chen, Maks Ovsjanikov, Leonidas Guibas, Chi-Que Pan, Ming-Hsuan Yang",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36153"
-        },
-        {
-          "canon_id": "2611.36150",
-          "title": "Machine Learning-Driven RAG System Design",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36150"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Anastasia Orlova, Nina Gubina, Aleksei Dmitrenko, Arsen Sarkisyan, Nikita Vetoshkin, Anastasiia Gorbunova, Ivan Dubrovsky, Julia Razlivina, Bogdan Neterebskii, Andrei Dmitrenko",
-          "categories": [
-            "cs.AI",
-            "cs.LG"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36150"
-        },
-        {
-          "canon_id": "2611.36142",
-          "title": "Learning When Skills Work: Boundary-Aware Composition for LLM Agents",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36142"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Dingyu Zhang, Jiaxin Qi, Yao Tong, Yan Cui, Yuhua Zheng, Jianqiang Huang",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36142"
-        },
-        {
-          "canon_id": "2611.36134",
-          "title": "PSE: Analyzing Long-Horizon LLM Agents by Decomposing Tool Use into Planning, Selection, and Execution",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36134"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Lang Cao, Hanbing Liu",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36134"
-        },
-        {
-          "canon_id": "2611.36078",
-          "title": "Surface-dependent superconductivity and zero-energy end states in UTe$_2$",
-          "field": "다학제검색",
-          "sources": [
-            "다학제검색"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36078"
-          },
-          "published": "2026-11-26",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Fanbang Zheng, Wenhui Li, Dingsong Wu, Bin-Bin Zhang, Zhongzheng Yang, Shuai Qu, Ning Li, Chaofan Zhang, Gang Li, Yulin Chen, Shichao Yan",
-          "categories": [
-            "cond-mat.supr-con",
-            "cond-mat.mes-hall"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36078"
-        },
-        {
-          "canon_id": "2611.36016",
-          "title": "AbstentionOPSD: One Example Is Enough to Change When a Reasoning Model Abstains",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36016"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Jiaxu Li, Renjie Gu",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36016"
-        },
-        {
-          "canon_id": "2611.36007",
-          "title": "Avatar-Based Conversational AI Assistants in Engineering Education: Towards Process Automation in Chemical Engineering",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.36007"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Fiammetta Caccavale, Carina L. Gargalo, Magdalena Skowyra, Julian Kager, Steen Larsen, Krist V. Gernaey, Ulrich Kr\\\"uhne",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.36007"
-        },
-        {
-          "canon_id": "2611.35995",
-          "title": "CoE-Agent: Co-Evolving Patient-Doctor Agents via Interactive Policy Graph Optimization for Clinical Decision Making",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35995"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Guolin Huang, Wenting Chen, Linlin Shen",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35995"
-        },
-        {
-          "canon_id": "2611.35987",
-          "title": "Quantile-Based Sequential Learning and Optimization",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35987"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Nele Bertling, Kevin Tierney, Michael R\\\"omer",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35987"
-        },
-        {
-          "canon_id": "2611.35964",
-          "title": "A Semantic Agent Architecture for Sensor Fusion in Multi-Sensor Space Debris Tracking",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35964"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Sergio Ram\\'irez-Gallego",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35964"
-        },
-        {
-          "canon_id": "2611.35892",
-          "title": "LIVE: An LLM-assisted Multi-Image Visual Hallucination Evaluation Benchmark",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35892"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Yitong Qiao, Licheng Pan, Yu Mi, Bingyang Wang, Chih-Ting Liao, Chaoyue Yang, Anda Cheng, Yufei Lu, Fei Sun, Zhixuan Chu, Kui Ren",
-          "categories": [
-            "cs.AI",
-            "cs.CV"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35892"
-        },
-        {
-          "canon_id": "2611.35886",
-          "title": "SudoBench: A Contextual Authorization Benchmark for LLM Agents",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35886"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Vincent Siu, Tianneng Shi, Shangding Gu, Zhun Wang, Dawn Song, Chenguang Wang",
-          "categories": [
-            "cs.AI",
-            "cs.CR"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35886"
-        },
-        {
-          "canon_id": "2611.35868",
-          "title": "DeltaScience: Benchmarking AI Agents on Real Scientific Problems",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35868"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Mingjun Xu, Xinyu Shen, Shigang Ou, Chenyu Xie, Shuang Wu, Wen Xu, Zhirui Lai, Xiaoyang Liu, Jing Su, Jia Guo, Yuxuan Ma, Ruoshui Xu, Changxi Chen, Weiqi Chen, Shifan Chen, Hang Lin, Yifeng Guan, Xinjie Zhou, Qi Liu, Kai Cao, Yi Wang, Ye Li, Yongkang Zhai, Jiaxing Zhang, Jintan Lu, Wenbo Shen, Yuan ",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35868"
-        },
-        {
-          "canon_id": "2611.35853",
-          "title": "Latent Distribution Modeling for Source Localization under Training-Inference Observation Mismatch",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35853"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Dongpeng Hou, Junqing Zhao, Chao Gao, Xianghua Li, Zhen Han, Andrey Leonidov, A. M. Raigorodskii",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35853"
-        },
-        {
-          "canon_id": "2611.35803",
-          "title": "ReCon: Toward Balanced Learning under Inter-Context and Context-Memory Conflicts",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35803"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Huipeng Ma, Dandan Song, Shaonan Ma, Changzhi Zhou, Jun Yang, Yuhang Tian, Luan Zhang, Chenhao Li, Xudong Li, Fang Xi, Guangyuan Feng",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35803"
-        },
-        {
-          "canon_id": "2611.35799",
-          "title": "Climbing the SkyLadder: A Certified Lower Bound of 25 for Kochen-Specker Sets in $\\mathbb{R}^3$",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35799"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Zhengyu Li, Vijay Ganesh",
-          "categories": [
-            "cs.AI",
-            "cs.LO",
-            "quant-ph"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35799"
-        },
-        {
-          "canon_id": "2611.35783",
-          "title": "WeaveMX: Zero-Code Orchestration of Structured Multi-Agent Systems for Asset Generation",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35783"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Martin Lukasiewycz",
-          "categories": [
-            "cs.AI",
-            "cs.MA",
-            "cs.SE"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35783"
-        },
-        {
-          "canon_id": "2611.35777",
-          "title": "Bayesian Evidence Fusion for Uncertainty Quantification of AI Agents",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35777"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Artem Vazhentsev, Viktor Mazanov, Aleksandr Kutsakov, Denis Son, Daniil Maslov, Vladislav Smirnov, Timothy Baldwin, Theodore Papamarkou, Artem Shelmanov",
-          "categories": [
-            "cs.AI",
-            "cs.CL"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35777"
-        },
-        {
-          "canon_id": "2611.35773",
-          "title": "Multi-agent LLM consultation increases agreement but weakens it as a deferral signal in medical question answering",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35773"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Hoang Nguyen Van, Trang Kieu Thi Thu, Trang Mai Xuan, Lam Pham Tien, Dat Nguyen Huu",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35773"
-        },
-        {
-          "canon_id": "2611.35768",
-          "title": "Fine-MFA: Towards Fine-grained Failure Attribution for Multimodal Agents",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35768"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Weixiang Zhao, Yuhang Gu, Xingyu Sui, De Hua, Qiming Yu, Yanyan Zhao, Bing Qin, Ting Liu",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35768"
-        },
-        {
-          "canon_id": "2611.35760",
-          "title": "CommitQuant: Commitment-Aware Quantization for Multimodal Diffusion Language Models",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35760"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Jaehyuk Yeon, Donghyun Lee, Zhuowei Li, Linghan Xu, Xi Xiao, Kyujin Shim, Taeho Hwang, Sungeun Hong, Youngeun Kim",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35760"
-        },
-        {
-          "canon_id": "2611.35747",
-          "title": "Concept vectors reflect only the symmetric part of the conceptual structure of mathematics",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35747"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Silv\\`ere Gangloff",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35747"
-        },
-        {
-          "canon_id": "2611.35730",
-          "title": "One-Bit Estimators via the Balanced Fast Johnson-Lindenstrauss Transform",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35730"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Alexander J Smola",
-          "categories": [
-            "cs.AI",
-            "cs.DS",
-            "cs.GT",
-            "math.ST",
-            "stat.TH"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35730"
-        },
-        {
-          "canon_id": "2611.35727",
-          "title": "The Cost of Failure: Quantifying the Downstream Impact of Error Histories in LLM Agents",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35727"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Jiahao Wang, Ruichuan An, Xinru Jiang, Sihan Yang, Hao Liang, Bohan Zeng, YiFan Zhang, Aijun Yang, Xiaohua Wang",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35727"
-        },
-        {
-          "canon_id": "2611.35707",
-          "title": "TIMA: Test-Time Internalization for Agentic Memory",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35707"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Xiaohang Sui, Yongjian Fu, Yizhe Zhao, Sheng Yue, Ju Ren",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35707"
-        },
-        {
-          "canon_id": "2611.35702",
-          "title": "From Watching to Playing: Auto-Playing Video Games with a Self-Constructed Code World Model",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35702"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Yao Tong, Jiaxin Qi, Yan Cui, Yuhua Zheng, Jianqiang Huang",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35702"
-        },
-        {
-          "canon_id": "2611.35691",
-          "title": "VGR-Searcher: Enhancing Visually Grounded Reasoning for Multimodal Search Agents",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35691"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Zixian Guo, Feng Zhu, Rongzhi Zhang, Jiarui Zhao, Lingchuan Liu, Fan Yang, Xunliang Cai, Lei Zhang, Wangmeng Zuo",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35691"
-        },
-        {
-          "canon_id": "2611.35688",
-          "title": "MemJev: Training Jev for Hierarchical Action Policy with Recurrent Visual Memory",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35688"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Jangho Park, Beomsu Kim, Gihyun Kwon, Jong Chul Ye",
-          "categories": [
-            "cs.AI",
-            "cs.CV",
-            "cs.LG",
-            "cs.RO"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35688"
-        },
-        {
-          "canon_id": "2611.35686",
-          "title": "Neural strategy of cognitive map representation informs position encoding in visual transformer",
-          "field": "다학제검색",
-          "sources": [
-            "다학제검색"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35686"
-          },
-          "published": "2026-11-26",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Tianhao Chu, Sichao He, Yuling Wu, Shutian Liang, Si Wu",
-          "categories": [
-            "cs.CV",
-            "cs.LG",
-            "q-bio.NC"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35686"
-        },
-        {
-          "canon_id": "2611.35673",
-          "title": "Lightweight Restraints for Powerful Agents: AI Control Monitors That Decide in One Forward Pass",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35673"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Jeremias Ferrao, Abhinav Rajeev Kumar",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35673"
-        },
-        {
-          "canon_id": "2611.35655",
-          "title": "EvoScore: LLM-Guided Evolutionary Program Search for Online Two-Dimensional Strip-Packing Heuristics",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35655"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Mariusz Kaleta, Waldemar Ko{\\l}odziejczyk, Izabela Zoltowska",
-          "categories": [
-            "cs.AI",
-            "cs.NE"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35655"
-        },
-        {
-          "canon_id": "2611.35645",
-          "title": "LongBusBench: Benchmarking LLM Agents for Long-Horizon Bus Control",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35645"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Ye Hu, Jiawei Wang",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35645"
-        },
-        {
-          "canon_id": "2611.35635",
-          "title": "GUITAR-Bench: Benchmarking GUI Agents for Oracle-Free Traversal Testing with Synthesized Defects",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35635"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Zixun Wang, Xiaolei Li, Wenao Ma, Mengyang Wu, Pingping Zhang, Zhijian Hou",
-          "categories": [
-            "cs.AI",
-            "cs.SE"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35635"
-        },
-        {
-          "canon_id": "2611.35608",
-          "title": "Automated Grading of Handwritten Assessments with Multimodal Large Language Models: Methodology and Empirical Evaluation",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35608"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Pierre Schaus, Beno\\^it Ronval",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35608"
-        },
-        {
-          "canon_id": "2611.35600",
-          "title": "DATUM: A System of Syntactic Kernel and Semantic Wrapper for Trustworthy LLM Spatial Reasoning",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35600"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Zhangyu Wang",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35600"
-        },
-        {
-          "canon_id": "2611.35566",
-          "title": "A Graph Learning Approach for Network-Wide Real-Time Traffic Flow Prediction During Wildfire Evacuations",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35566"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Md Nafees Fuad Rafi, Samiul Hasan",
-          "categories": [
-            "cs.AI",
-            "cs.LG"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35566"
-        },
-        {
-          "canon_id": "2611.35494",
-          "title": "When Accuracy Is Not Enough: Evaluating Trustworthiness in High-Stakes Lease Interpretation",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35494"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Bin Liang, Yuxi Lu, Jin Wang, Zhidong Li",
-          "categories": [
-            "cs.AI",
-            "cs.CL"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35494"
-        },
-        {
-          "canon_id": "2611.35492",
-          "title": "AI writing on social media is associated with greater engagement and productivity",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35492"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Changyang Wu, Lynnette Hui Xian Ng, Meryl Ye, Yutong Zhang, James K. He, Felix Wallis, Steve Rathje",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35492"
-        },
-        {
-          "canon_id": "2611.35485",
-          "title": "TIDIER: Text-to-Image Alignment via Knowledge- Guided Hate Detection, InterprEtation, and Repair",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35485"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Renjith Prasad Kaippilly Mana, Anushka Prashant Pawar, Chathurangi Shyalika, Ritvik Garimella, Amit Sheth",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35485"
-        },
-        {
-          "canon_id": "2611.35455",
-          "title": "FINDER: Studying and Repairing What Test-Time Learning Changes in Deep-Research Agents",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35455"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Yinxi Li, Qingcheng Zeng, Weihao Xuan, Heli Qi, Fuheng Zhao, Puxuan Yu, Kaize Ding, Pengyu Nie, Tianyu Liu",
-          "categories": [
-            "cs.AI",
-            "cs.IR"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35455"
-        },
-        {
-          "canon_id": "2611.35454",
-          "title": "TASTE: Time-Aware Sequential Evidence Selection with Adaptive Stopping for Time-Sensitive Question Answering",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35454"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Lulu Chen, Yiliu Yang, Yue Sun, Siyu Wang",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35454"
-        },
-        {
-          "canon_id": "2611.35443",
-          "title": "When Does a Memory Descendant Need Repair? Structural Lineage vs. Stale State in Persistent Agent Memory",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35443"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Joongwon Chae, Lihui Luo, Wenjie Li, Yang Liu, Zichen Liang, Peter E. Lobie, Peiwu Qin",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35443"
-        },
-        {
-          "canon_id": "2611.35442",
-          "title": "Noise-Enabled Event-Domain Computing for Memristive Neural Hardware",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35442"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Hongming Mou, Ziang Chen, Yang Li, Wei Wang",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35442"
-        },
-        {
-          "canon_id": "2611.35434",
-          "title": "Statistical Guarantees for Probabilistic Circuit Parameter Learning",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35434"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "John Leland, YooJung Choi",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35434"
-        },
-        {
-          "canon_id": "2611.35373",
-          "title": "Customer Segmentation and Purchase Prediction Using Explainable AI",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35373"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Tsion Melkamu Abay, Melkamu Abay Mersha",
-          "categories": [
-            "cs.AI",
-            "cs.CE",
-            "cs.CL",
-            "cs.CY",
-            "cs.LG"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35373"
-        },
-        {
-          "canon_id": "2611.35363",
-          "title": "Knowledge Graph-Guided Temporal Behavior Interpretation with a Local LLM Agent in Smart Homes",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35363"
-          },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
+          "published": "2026-11-29",
+          "first_seen": "2026-12-02",
           "backlog": false,
           "hf_upvotes": null,
           "score": 1.0,
@@ -19504,14 +21939,117 @@ window.PANEL_DATA = {
           "state": "풀이 끝",
           "keywords": [],
           "ai": {
-            "easy1_title": "센서 기록만으로는 일상 행동을 읽어내기가 어려웠거든요",
-            "easy1_desc": "고령화와 1인 가구가 늘어나면서 사생활을 지키면서 집안 행동을 살피는 일이 중요해졌는데요, 스마트홈 센서가 매일 기록을 남기긴 하지만 이게 그냥 단순한 로그 형태라서 무슨 뜻인지 바로 알기가 어렵다는 문제가 있었어요. 뭔 소리냐면, 기계가 모은 숫자 같은 기록만으로는 사람이 지금 뭘 하는지 알기 힘들다는 말이에요.",
-            "easy2_title": "지식 그래프와 가벼운 인공지능을 붙여서 행동 패턴을 해석해 봤습니다",
-            "easy2_desc": "그래서 연구진은 지식 그래프(Knowledge Graph)가 이끄는 방식으로 가벼운 지역 대형 언어 모델(Local LLM) 에이전트를 써서 스마트홈의 시간에 따른 행동을 해석해 봤는데요, 홈 어시스턴트(Home Assistant) 센서 기록과 Qwen2.5-0.5B-Instruct 모델을 바탕으로 일상을 설명하도록 만들었어요. 실험해 봤더니 지식 그래프로 미세 조정(Fine-tuning)을 했을 때 원래 모델보다 시간에 따른 상태 해석이 더 안정적이고 일관성 있게 나왔다는 장점이 있는데요, 대신 5일이나 7일짜리 긴 창(Window)을 써야 짧은 창보다 더 안정적인 결과가 나온다는 조건도 같이 따라온다는 겁니다.",
-            "topic": "스마트홈 센서의 단순 기록을 지식 그래프와 지역 대형 언어 모델로 해석하는 체계에 대한 연구예요.",
-            "one_line": "지식 그래프와 경량 언어 모델로 스마트홈 행동 패턴을 해석하는 체계를 제안했어요.",
+            "easy1_title": "왜 초전도 현상이 생기는지 알기 어려웠습니다",
+            "easy1_desc": "전자들이 서로 가까이 붙어서 짝을 짓는 현상을 다루는 기본 모형인 인력 허바드 모형(attractive Hubbard model)을 가지고 초전도성을 살펴보려고 했는데요. 이 모형은 약하게 결합된 상태에서부터 단단하게 뭉친 보은-아인슈타인 응축(Bose-Einstein condensation)까지 자연스럽게 이어지는 과정을 보여준다는 말이에요. 뭔 소리냐면, 전자들이 어떻게 짝을 짓고 움직이는지 그 바탕을 이해하는 틀이라는 겁니다. 쉽게 말하면, 초전도 현상이 일어나는 원리를 파고드는 기초 도구인 셈이에요.",
+            "easy2_title": "모형의 이론적 발전 과정을 정리하고 여러 분야와의 연결고리를 찾아봤습니다",
+            "easy2_desc": "연구진은 로만 미크나스(Roman Micnas)와 스타니스와프 로바슈키에비치(Stanislaw Robaszkiewicz) 연구팀의 기여를 중심으로 그동안 나온 이론과 발전 과정을 쭉 모아서 짚어봤는데요. 평균장 하트리-포크 방식(mean-field Hartree-Fock approach), 무작위 위상 근사(random-phase approximation), 슬레이브 보손 방법(slave-boson methods) 같은 여러 이론적 접근법을 함께 다뤘다는 거예요. 구리 산화물 초전도체(cuprate superconductors)나 초냉각 원자 기체(ultracold atomic gases)와의 연결점도 같이 살펴볼 수 있다는 장점이 있는데, 대신 강하게 상호작용하는 시스템을 다루는 만큼 이론을 푸는 과정이 복잡하다는 점도 함께 따라온다는 겁니다.",
+            "topic": "인력 허바드 모형의 이론적 기초와 초전도 현상 연구에서의 발전 과정을 정리한 논문이에요.",
+            "one_line": "인력 허바드 모형의 이론적 기초와 발전 과정을 정리했어요.",
+            "topic_tag": "수학·이론",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "수학·이론",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Konrad Jerzy Kapcia, Agnieszka Cichy, Tomasz Kostyrko",
+          "categories": [
+            "cond-mat.supr-con",
+            "cond-mat.mtrl-sci",
+            "cond-mat.quant-gas",
+            "cond-mat.stat-mech",
+            "cond-mat.str-el"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39562"
+        },
+        {
+          "canon_id": "2611.39561",
+          "title": "PaperAnchor: Trust the Writing Agent, Recompute Its Numbers",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39561"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Thanh-Huy Nguyen, Ulas Bagci",
+          "categories": [
+            "cs.AI",
+            "cs.CL",
+            "cs.MA"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39561"
+        },
+        {
+          "canon_id": "2611.39552",
+          "title": "Beyond Alternative Text: Institutional Semantic Preparation and Local Question Answering for STEM Documents",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39552"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "과학 그림을 읽어 주는 기존 방식에 어떤 문제가 있었나",
+            "easy1_desc": "시각장애 사용자가 화면 읽기 프로그램으로 과학 그림을 볼 때, 짧은 설명은 필요한 내용이 빠지고 너무 자세한 설명은 듣는 시간이 너무 길어진다는 문제가 있었는데요. 연구진은 이 문제를 해결하기 위해 문서 한 장을 미리 다 처리하는 구조를 생각해 낸 겁니다. 뭔 소리냐면, 복잡한 설명을 사람이 일일이 듣는 게 아니라 기계가 먼저 읽어 두게 만들겠다는 말이에요.",
+            "easy2_title": "미리 준비해 둔 자료로 무엇을 어떻게 바꿨나",
+            "easy2_desc": "그래서 연구진은 기관이 거대 멀티모달 추론 언어 모델을 써서 문서의 설명과 수치 등을 의미 계층에 미리 저장해 두는 방식을 만들어 봤는데요. 사용자는 이 방대한 자료를 다 듣는 게 아니라, 작은 중앙처리장치(CPU) 기반 언어 모델을 통해 필요한 질문에만 답을 얻을 수 있다는 겁니다. 인터넷이나 전용 그래픽처리장치(GPU) 없이도 일반 소비자용 노트북에서 돌아가는 장점이 있는 반면, 준비된 근거만으로는 완벽한 답을 보장하지 못해 오답이나 시간 초과가 발생한다는 한계도 같이 나타났다는 거예요.",
+            "topic": "과학 문서의 접근성을 높이기 위해 기관이 의미 계층을 미리 준비하고, 이를 로컬 소형 언어 모델과 연결해 질문에 답하는 방식을 제안한 연구예요.",
+            "one_line": "과학 문서 접근성을 위한 준비-읽기 아키텍처를 제안하고 평가했어요.",
             "topic_tag": "AI 모델·학습법",
-            "limit": "5일 및 7일의 창 크기 등 특정 조건에서만 안정적인 해석이 확인되어 더 다양한 기간에 대한 검증이 남아 있어요."
+            "limit": "신뢰할 수 있는 질문 답변과 접근성 향상 효과는 앞으로 증명해야 할 과제로 남아 있다고 연구진은 밝혔습니다."
           },
           "check": {
             "evidence": [
@@ -19550,527 +22088,3599 @@ window.PANEL_DATA = {
             "limit_ok": true,
             "show_limit": true
           },
-          "authors": "Tianle Hu, Hong Chen, Yenjou Wang",
+          "authors": "Nicola Dall'Acqua, Gerd Kortemeyer",
           "categories": [
-            "cs.AI"
+            "cs.AI",
+            "cs.HC",
+            "cs.IR"
           ],
           "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35363"
+          "pdf": "https://arxiv.org/pdf/2611.39552"
         },
         {
-          "canon_id": "2611.35311",
-          "title": "An agentic system for automated evidence-grounded echocardiography interpretation",
+          "canon_id": "2611.39550",
+          "title": "A Subgoal-driven RL Framework for Improving Long-Horizon Web Agents",
           "field": "cs.AI",
           "sources": [
             "cs.AI"
           ],
           "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35311"
+            "arxiv": "https://arxiv.org/abs/2611.39550"
           },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
           "backlog": false,
           "hf_upvotes": null,
           "score": 1.0,
           "score_why": "오늘 +1",
           "state": "풀이 대기",
           "keywords": [],
-          "authors": "Hanwen Xu, Patricia Xiao, Xinyue Liang, David Zhang, Shin Lin, Jay Pal, Sheng Wang",
+          "authors": "Taiyi Wang, Sian Gooding, Florian Hartmann, Oriana Riva, Edward Grefenstette",
           "categories": [
             "cs.AI"
           ],
           "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35311"
+          "pdf": "https://arxiv.org/pdf/2611.39550"
         },
         {
-          "canon_id": "2611.35308",
-          "title": "StrikeTwice: Reusable Graph Representations for Path Prediction",
+          "canon_id": "2611.39546",
+          "title": "Scriptorium: An Agent Team That Writes the Paper, Checking Every Hand-off",
           "field": "cs.AI",
           "sources": [
             "cs.AI"
           ],
           "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35308"
+            "arxiv": "https://arxiv.org/abs/2611.39546"
           },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
           "backlog": false,
           "hf_upvotes": null,
           "score": 1.0,
           "score_why": "오늘 +1",
           "state": "풀이 대기",
           "keywords": [],
-          "authors": "Gwenn Guichaoua, Elodie Laine",
+          "authors": "Thanh-Huy Nguyen, Ulas Bagci",
+          "categories": [
+            "cs.AI",
+            "cs.CL",
+            "cs.MA"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39546"
+        },
+        {
+          "canon_id": "2611.39541",
+          "title": "GateAudit: Exact-Rational Risk-Limiting Audits with Causal Envelopes and Adaptive Re-Anchoring for Executable Agent Evaluation",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39541"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Silu Panda",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39541"
+        },
+        {
+          "canon_id": "2611.39522",
+          "title": "Semantic Communications for 6G: From Deep Joint Source-Channel Coding to Foundation Models and Agentic AI",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39522"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "기존 통신 방식을 넘어 뜻과 목적을 전달하려 해 봤습니다",
+            "easy1_desc": "시멘틱 통신(SemCom)은 단순히 비트를 그대로 복사하는 대신 의미나 작업에 필요한 정보, 실행 가능한 의도를 전달하는 걸 목표로 바꿨는데요. 2019년에 몇몇 딥 조인트 소스-채널 코딩(DeepJSCC) 시제품으로 시작했던 이 분야가 6세대(6G) 네트워크의 요구에 맞춰 크게 넓어졌다는 거예요. 뭔 소리냐면 몰입형 확장 현실이나 자율주행 기기, 디지털 트윈 같은 차세대 기술을 뒷받침하기 위해 정보 이론부터 멀티모달 코딩, 생성형 수신기와 대형 인공지능(AI) 모델까지 아우르는 넓은 연구 분야로 커졌다는 말입니다. 쉽게 말하면 데이터를 얼마나 똑같이 옮기느냐에서 그 안에 든 뜻을 얼마나 잘 전달하느냐로 판이 바뀌었다는 겁니다.",
+            "easy2_title": "그동안의 발전 과정을 체계적으로 훑어보고 남은 과제도 짚어봤습니다",
+            "easy2_desc": "연구진은 2019년부터 2026년까지의 문헌 169개를 바탕으로 이 기술이 어떻게 발전해 왔는지 구조적으로 정리해 봤는데요. 그중 142개인 84.0%가 2023년 이후의 자료라는 점에서 최근 변화가 얼마나 빠른지 알 수 있습니다. 지식 기반 추론이나 생성형 파운데이션 모델 같은 최신 흐름을 꼼꼼하게 살폈다는 장점이 있는데, 대신 앞으로는 이론적 한계나 기존 비트 기반 인프라와의 공존 같은 까다로운 과제들을 풀어야 한다는 점도 같이 남는다는 겁니다.",
+            "topic": "6세대(6G) 통신을 위한 시멘틱 통신(SemCom)의 발전 과정과 핵심 기술 흐름을 정리한 종합 조사 연구예요.",
+            "one_line": "6G 시멘틱 통신의 기술 발전 과정과 주요 흐름을 체계적으로 조사했어요.",
+            "topic_tag": "전력망·계통",
+            "limit": "시멘틱 정보 이론과 신뢰할 수 있는 생성형 복원, 지식 베이스 동기화, 기존 비트 중심 인프라와의 공존, 측정 가능한 표준화 분야에서 해결해야 할 문제들이 남아 있습니다."
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "전력망·계통",
+            "limit_ok": true,
+            "show_limit": true
+          },
+          "authors": "Yiheng Zhang",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39522"
+        },
+        {
+          "canon_id": "2611.39500",
+          "title": "Probabilistic Weak Contraposition",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39500"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "확률 논리에서 대우가 안 먹히는 문제를 파고들었습니다",
+            "easy1_desc": "연구진은 비단조 추론과 확률 논리에서 기존의 대우 규칙이 그대로 통하지 않는 문제를 살펴봤는데요. 약한 대우는 비단조성을 유지하면서도 더 타당한 추론 패턴을 만들어낸다는 걸 확인했다는 겁니다. 확률에 대한 일관성 기반 접근법을 써서 약한 대우의 확률적 의미론을 마련해 봤는데요. 전제가 주어졌을 때 결론의 확률이 어떻게 퍼져나가는지 그 규칙까지 이끌어냈다는 말이에요.",
+            "easy2_title": "정확한 확률과 구간 확률까지 다루는 규칙을 넓혀 봤습니다",
+            "easy2_desc": "그래서 연구진은 정확한 확률 평가와 구간으로 주어지는 확률 평가를 모두 다루면서, 배경 지식이 있을 때와 없을 때를 나누어 살펴봤는데요. 조건부 무작위 수량과 일관된 기대를 써서 이 체계를 여러 번 이어진 조건문까지 넓혀 보았다는 겁니다. 이렇게 범위를 넓히면 다양한 조건 속에서도 확률 추론을 다룰 수 있는 장점이 있는데요, 대신 다뤄야 할 변수와 조건이 복잡해진다는 점도 같이 따라온다는 겁니다. 쉽게 말하면, 확률 논리의 빈틈을 메울 수 있는 더 넓은 틀을 짜낸 셈이에요.",
+            "topic": "연구진은 확률적 틀 안에서 약한 대우를 연구하고, 이에 대한 확률적 의미론과 확률 전파 규칙을 이끌어냈습니다.",
+            "one_line": "확률적 틀에서 약한 대우의 의미론과 확률 전파 규칙을 연구했어요.",
+            "topic_tag": "AI 모델·학습법",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Lydia Castronovo, Niki Pfeifer, Giuseppe Sanfilippo",
+          "categories": [
+            "cs.AI",
+            "math.LO",
+            "math.PR"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39500"
+        },
+        {
+          "canon_id": "2611.39484",
+          "title": "ACORN: AI CO-Scientist Reporting Norms",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39484"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Yara Kyrychenko, Jon Roozenbeek",
+          "categories": [
+            "cs.AI",
+            "cs.HC"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39484"
+        },
+        {
+          "canon_id": "2611.39468",
+          "title": "Plausible but Ungrounded: Etiology, Detection, and Verification Limits of LLM Hallucination",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39468"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Hillsea Rana, Amit Bhola, Piyush Singh, Yash Kumar",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39468"
+        },
+        {
+          "canon_id": "2611.39467",
+          "title": "A point-based residual Kolmogorov-Arnold network for haemodynamic parameter prediction under variable inflow conditions",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39467"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Jiaheng Kang, Jun Liu, Yuping Duan",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39467"
+        },
+        {
+          "canon_id": "2611.39461",
+          "title": "Interpretable Artificial Intelligence for Industrial Automation",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39461"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "산업 현장에서 AI가 왜 그렇게 움직였는지 알 수가 없었는데요",
+            "easy1_desc": "연구진은 산업 자동화나 중요 기반 시설에서 쓰는 인공지능(AI) 시스템을 만들 때, 왜 그런 판단을 했는지 이해하기 어려운 문제가 있었다고 봤는데요. 유한상태기계의 계층 구조를 바탕으로 한 해석 가능한 틀을 제어 대상 시스템의 상태 서열 공간 안에서 작동하도록 만들어 봤다는 거예요. 뭔 소리냐면, AI가 그냥 결과를 뱉는 게 아니라 어떤 과정을 거쳐 움직였는지 들여다볼 수 있게 했다는 말입니다. 그랭저 인과성 기준에 따라 상태 변수와 제어 입력 사이의 인과 관계를 찾아내고, 이를 상태 전환 그래프로 나타낸다는 겁니다.",
+            "easy2_title": "스마트홈과 실제 현장 데이터로 검증해 보니 신뢰할 수 있는 기반이 됩니다",
+            "easy2_desc": "그래서 연구진은 홈 어시스턴트 플랫폼을 쓴 스마트홈 시뮬레이션과 난방 및 수도 공급 시설의 실제 현장 데이터를 통해 이 방식이 실제로 작동하는지 보여줬는데요. 이런 과정을 거치면 신뢰할 수 있는 인공지능 시스템을 구축하는 탄탄한 토대가 된다고 주장했어요. 투명하게 인과 관계를 볼 수 있다는 장점이 있는데, 대신 복잡한 시스템 구조를 설계하는 과정이 까다로워진다는 점도 같이 따라온다는 겁니다. 쉽게 말하면, AI가 속을 썩이지 않고 믿고 쓸 수 있는 길을 열었다고 볼 수 있는 셈이에요.",
+            "topic": "중요 기반 시설과 산업 자동화에서 인공지능의 투명성을 높이기 위해 유한상태기계와 그랭저 인과성을 쓴 해석 가능한 틀을 제안한 내용이에요.",
+            "one_line": "산업용 AI의 투명성을 높이는 해석 가능 틀을 제안했어요",
+            "topic_tag": "AI 모델·학습법",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Anton G. Kolonin, Alexander I. Dvortsevoy",
+          "categories": [
+            "cs.AI",
+            "cs.CE",
+            "cs.SY",
+            "eess.SY"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39461"
+        },
+        {
+          "canon_id": "2611.39450",
+          "title": "EXACT: executable answer contracts for tool-augmented medical visual reasoning",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39450"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Zhenyu Yi, Zhenhao Li, Zelin Liu, Jiaxuan Zhao, Junqiao Wang, Juntao Jiang, Yusong Sun, Lichi Zhang",
+          "categories": [
+            "cs.AI",
+            "cs.CV"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39450"
+        },
+        {
+          "canon_id": "2611.39434",
+          "title": "SE-JEPA: Self-Evolving Latent World Models",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39434"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "환경이 자꾸 바뀌는데 월드 모델은 그대로라 문제였죠",
+            "easy1_desc": "연구진은 배치 경험을 다시 예측 가능한 지식으로 바꿔서 환경이 바뀔 때도 계속 배울 수 있는 프레임워크인 SE-JEPA를 제안했는데요. 에피소드 안에서 빠르게 적응하는 것과 여러 에피소드에 걸쳐 배우는 것을 서로 떼어놓았다는 거예요. 직접 가중치를 바로 바꾸는 대신, 보고 겪은 상호작용 궤적을 다시 재생하는 방식으로 예측 능력을 키운다는 말입니다. 쉽게 말하면, 옛날 경험을 따로 모아서 천천히 공부하는 셈이라는 거네요.",
+            "easy2_title": "경험을 도메인별로 쪼개어 학습하고 계획까지 세우도록 했어요",
+            "easy2_desc": "그래서 SE-JEPA는 예측하기 비슷한 궤적들을 알아서 모아서 도메인으로 나누고, 고정된 공간에서 도메인마다 따로 느린 예측기를 훈련시켰는데요. 에러가 나면 경험을 고르고 예측기가 맞는지 확인하는 데 쓰이며, 지금 벌어지는 상호작용으로 어떤 예측기를 쓸지 고른다는 거예요. 미리 정해둔 도메인 이름이나 바뀔 때 신호가 필요 없다는 장점이 있는데, 대신 여러 가지 플래너를 다 지원하도록 복잡하게 얽힌다는 점도 같이 따라온다는 겁니다. 쉽게 말하면, 알아서 상황을 눈치 채고 맞는 도끼를 꺼내 쓰는 셈이에요.",
+            "topic": "환경 변화 속에서도 지속해서 배우고 계획을 세우는 월드 모델 학습 프레임워크인 SE-JEPA의 제안과 실험 결과예요.",
+            "one_line": "환경 변화에 대응하는 SE-JEPA 프레임워크를 제안하고 성능을 검증했어요.",
+            "topic_tag": "AI 모델·학습법",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Chen Lin, Tu Yiyang, Jiacheng Zhou, Haotian Pu, Bin Li, Longtai Zhang, Shuangkang Fang, Hongwei Wang",
+          "categories": [
+            "cs.AI",
+            "cs.RO"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39434"
+        },
+        {
+          "canon_id": "2611.39421",
+          "title": "Consent as Continuing Governance: Five Controls for Licensed AI Likeness",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39421"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Yan Ren",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39421"
+        },
+        {
+          "canon_id": "2611.39420",
+          "title": "Explicit authorization scope improves LLM-based permission checking in coding agents",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39420"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Shimeng Yang, Changjian Zhou, Chuan Qin, Junfeng Fang, Anchen Ni, Bin Yan, Senchang Hu",
+          "categories": [
+            "cs.AI",
+            "cs.CR",
+            "cs.LG"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39420"
+        },
+        {
+          "canon_id": "2611.39382",
+          "title": "EpiArb: Hierarchy Residuals for Selective Cascades in Schema Decision Models",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39382"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Shaojie Zhang, Yue Yu, Yu Zhang",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39382"
+        },
+        {
+          "canon_id": "2611.39374",
+          "title": "Humanity's First Exam: Measuring the Reliability Floor of LLMs",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39374"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Oran Kelly, Anastasios Kementsietsidis, Chrysovalantis Anastasiou, Alex Yakubovich, Beat Weichsler, Natalie Ha, Ryan Burnell, Samuel Albanie, Orhan Firat",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39374"
+        },
+        {
+          "canon_id": "2611.39373",
+          "title": "Learning Words by Simulating Worlds",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39373"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Ziqiao Ma, Jing Ding, Sihan Xu, Stella X. Yu, Jiayuan Mao, Freda Shi, Joshua B Tenenbaum, Joyce Chai",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39373"
+        },
+        {
+          "canon_id": "2611.39366",
+          "title": "Video Harness: Evidence-Constrained Video Editing with Agentic Search",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39366"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "영상을 만들 때 이야기부터 정하지 않고 바로 화면부터 찾았던 게 문제였는데요",
+            "easy1_desc": "좋은 영상을 만들려면 알찬 내용과 그걸 뒷받침할 화면이 다 필요한데요, 연구진이 내놓은 비디오 하네스(Video Harness)라는 AI 에이전트(AI agent, 자율적으로 일하는 프로그램) 체계가 바로 그 점을 파고들었습니다. 화면을 먼저 고르던 기존 방식에서 벗어나, 먼저 내레이션(narration, 영상 해설) 대본을 다 쓰고 나서 거기에 맞춰 장면을 배치하는 방식을 썼거든요. 대본을 먼저 탄탄하게 짜 두면 그게 전체 장면을 나누는 설계도가 된다는 말이에요. 쉽게 말하면, 무작정 영상을 모으기 전에 무슨 말을 할지부터 확실히 정해 둔 셈이라는 겁니다.",
+            "easy2_title": "대본을 먼저 짜고 에이전트가 찾아오게 했더니 성능이 훨씬 높아졌다고 해요",
+            "easy2_desc": "그래서 연구진은 여러 단계의 검색으로 필요한 지식을 먼저 모으고, 그 바탕 위에 대본을 완성한 뒤에야 필요한 영상을 가져오도록 만들었는데요. 대본의 시간 흐름과 화면 재사용 규칙을 함께 고려해서 장면을 짜 맞춘다는 겁니다. 4가지 다른 시스템과 비교해 봤더니 비디오 하네스가 가장 높은 자동 평가 점수를 받았다고 하는데요, 크레이오터(Crayotter)라는 가장 센 기준 모델보다 평균 프롬프트(prompt, 입력 명령어) 달성도가 18.24점이나 더 높았다는 거예요. 검색 기능을 켜면 전체 평균이 7.62점 오르고 특히 뉴스 프롬프트에서는 29.05점이나 뛴다는 장점이 있는데, 대신 대본과 화면을 맞추는 진단 과정이 꼭 필요하다는 조건도 같이 따라온다는 겁니다.",
+            "topic": "대본을 먼저 짜고 검색 기능을 더해 영상 편집을 도와주는 에이전트 체계인 비디오 하네스의 구조와 성능을 평가한 연구예요.",
+            "one_line": "대본을 먼저 짜는 영상 편집 AI 에이전트를 만들었어요.",
+            "topic_tag": "AI 에이전트·도구",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 에이전트·도구",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Zhiteng Zheng, Xiangyu Yue",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39366"
+        },
+        {
+          "canon_id": "2611.39334",
+          "title": "You Don't Need Long Context, You Need the Record",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39334"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Adarsh Srivastava (CtrlB Explore Inc.)",
+          "categories": [
+            "cs.AI",
+            "cs.DB"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39334"
+        },
+        {
+          "canon_id": "2611.39259",
+          "title": "How LLM Ordering Agents Respond to Imperfect Typhoon Warnings in a Multi-Echelon Supply Chain",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39259"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "태풍 경보를 받은 대형 언어 모델 에이전트들이 어떻게 움직이는지 몰랐습니다",
+            "easy1_desc": "연구진은 대형 언어 모델(LLM) 에이전트를 공급망 발주에 쓰는 연구를 해 왔는데요, 막상 태풍 같은 특별한 일이 닥쳤을 때 이 에이전트들이 확률적인 경보에 어떻게 대응하는지는 그동안 잘 알려지지 않았다는 겁니다. 그래서 네 단계로 이루어진 맥주 게임 공급망 시뮬레이션에서 태풍이 다가올 때마다 경보가 바뀌는 상황을 만들어 에이전트들을 시험해 봤는데요. 쉽게 말하면, 불확실한 재난 경보 앞에서 인공지능이 사람과 다르게 행동하는지 확인해 보려 했다는 말이에요.",
+            "easy2_title": "경보를 들은 인공지능은 과도하게 주문을 늘려 오히려 비용이 늘어났습니다",
+            "easy2_desc": "그래서 실제로 시험해 봤더니, LLM 에이전트들은 사람 기준의 기준선보다 네 배에 가까운 추가 물량을 주문해 버렸는데요. 항구와 직접 연결되지 않은 소매업체와 도매업체까지 재고를 쌓으면서, 오히려 모든 LLM 공급망의 비용이 평균적으로 올라갔다는 겁니다. 경보가 맞아서 항구가 실제로 문을 닫았을 때도 LLM 체인의 비용을 눈에 띄게 낮춰주지는 못했다는 장단점이 있는데요. 쉽게 말하면, 조심하라는 경보를 들은 인공지능이 너무 과하게 반응해서 오히려 손해를 본 셈이라는 말이에요.",
+            "topic": "대형 언어 모델 기반 발주 에이전트들이 태풍 경보에 어떻게 대응하고 공급망 비용에 어떤 영향을 주는지 시험한 연구예요.",
+            "one_line": "태풍 경보에 따른 LLM 발주 에이전트의 대응을 시뮬레이션으로 시험했어요.",
+            "topic_tag": "AI 에이전트·도구",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 에이전트·도구",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Hanseon Joo, Minjong Cheon",
+          "categories": [
+            "cs.AI",
+            "cs.CE"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39259"
+        },
+        {
+          "canon_id": "2611.39153",
+          "title": "Vortex Core-to-Soliton Conversion in a Mesoscopic Superconducting Grain",
+          "field": "다학제검색",
+          "sources": [
+            "다학제검색"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39153"
+          },
+          "published": "2026-11-28",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "작은 초전도 알갱이에 갇힌 소용돌이를 살펴봤는데요",
+            "easy1_desc": "연구진은 반지름이 $R_0$인 원형 초전도 알갱이에 갇힌 아브리코소프 소용돌이(Abrikosov vortex)를 이원론적인 2차원 긴즈부르크-란다우(Ginzburg-Landau) 이론으로 분석해 봤는데요. 투명에 가까운 접합면($\\Gamma \\to 0^+$)에서는 알갱이 크기인 $r_0$가 임계값인 $0.85$보다 작아야 중심 소용돌이가 안정적으로 버틴다는 걸 알아냈다는 겁니다. 뭔 소리냐면, 알갱이가 너무 크면 중심에 있는 소용돌이가 버티지 못하고 흔들린다는 말이에요. 쉽게 말하면, 알갱이 크기와 접합면 저항에 따라 소용돌이가 안정적인지 먼저 확인했다는 셈이에요.",
+            "easy2_title": "접합면 저항을 키웠더니 소용돌이가 솔리톤으로 바뀌었는데요",
+            "easy2_desc": "그래서 연구진이 결합이 약해지도록 접합면 저항($\\Gamma$)을 키워 봤더니, 소용돌이 중심이 계속 움직이다가 결국 가장자리로 빨려 들어가 사라진다는 걸 밝혔는데요. 알갱이 안의 위상 감김이 1에서 0으로 바뀌면서 점 형태의 중심이 없는 계면 상대위상 솔리톤(soliton) 상태가 만들어진다는 겁니다. 이 상태는 조셉슨 소용돌이(Josephson-vortex) 구조와 비슷한데, 예전과 달리 갇혀 있던 아브리코소프 소용돌이로부터 직접 만들어진다는 장점이 있다는 거예요. 쉽게 말하면, 저항을 조절해 소용돌이 구조를 다른 형태로 바꿀 수 있다는 걸 보여준 셈이에요.",
+            "topic": "초전도 알갱이의 결합이 약해질 때 아브리코소프 소용돌이가 솔리톤으로 바뀌는 과정을 이론적으로 분석한 내용이에요.",
+            "one_line": "초전도 알갱이에서 소용돌이가 솔리톤으로 바뀌는 과정을 2차원 이론으로 분석했어요.",
+            "topic_tag": "수학·이론",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 1,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "수학·이론",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "A. A. Golubov, M. Yu. Kupriyanov, M. M. Khapaev, A. S. Mel'nikov, V. S. Stolyarov",
+          "categories": [
+            "cond-mat.supr-con",
+            "cond-mat.mes-hall",
+            "cond-mat.str-el",
+            "quant-ph"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39153"
+        },
+        {
+          "canon_id": "2611.39151",
+          "title": "CBM-Bench: Hitchhiker's Guide to Evaluating Concept Bottleneck Models",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39151"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Eyad Alshami, Shashank Agnihotri, Wolfgang Stammer, Margret Keuper, Jonas Fischer, Bernt Schiele",
           "categories": [
             "cs.AI",
             "cs.LG"
           ],
           "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35308"
+          "pdf": "https://arxiv.org/pdf/2611.39151"
         },
         {
-          "canon_id": "2611.35282",
-          "title": "Prompt Optimization Makes Reward Hacking Legible",
+          "canon_id": "2611.39149",
+          "title": "When Local Guarantees Do Not Compose: Orchestrating Agentic Workflows under Shared Resource Constraints",
           "field": "cs.AI",
           "sources": [
             "cs.AI"
           ],
           "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35282"
+            "arxiv": "https://arxiv.org/abs/2611.39149"
           },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
           "backlog": false,
           "hf_upvotes": null,
           "score": 1.0,
           "score_why": "오늘 +1",
-          "state": "풀이 대기",
+          "state": "풀이 끝",
           "keywords": [],
-          "authors": "Caleb Biddulph, Micah Carroll",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35282"
-        },
-        {
-          "canon_id": "2611.35273",
-          "title": "Creativity and Hallucinations Share Mechanisms in LLMs",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35273"
+          "ai": {
+            "easy1_title": "각자 따로 멀쩡하던 부품도 같이 엮어 놓으면 자원이 부족해 문제를 일으킵니다",
+            "easy1_desc": "여행 일정 플래너와 예산 플래너, 짐싸기 시스템을 따로 쓸 때는 다 정상인데요, 2,728개의 요청과 88번의 여행으로 실험해 봤더니 차례대로 실행하면 예산 한도를 초과해 버리는 경우가 20.7%나 생겼거든요. 첨단 언어 모델(Language Models)을 써서 조율해 봐도 돈 한도를 넘기는 경우가 15~30%에 달한다는 말이에요. 결국 각각의 부품이 멀쩡하다고 해서 전체 시스템까지 안전하다고 장담할 수는 없다는 겁니다.",
+            "easy2_title": "자원 위험을 미리 짐작하고 필요한 부분만 함께 풀어서 문제를 해결합니다",
+            "easy2_desc": "그래서 연구진은 공동 비용 모델(Cost Model)로 자원 위험을 먼저 가늠하고, 자원을 같이 쓰는 부품만 한꺼번에 풀도록 만드는 오케스트레이터(Orchestrator)를 제안했는데요. 이 방식을 쓰면 독립적인 재시뮬레이션에서 거부되는 계획은 아예 내놓지 않으면서도, 기존에 전체를 다 풀던 방식보다 부품 호출 횟수를 절반 정도로 줄일 수 있다는 장점이 있다는 겁니다. 대신 여유 마진(Margin)을 전체 합산 기준으로 계산해야 하고 샘플 오류를 완벽히 없애지는 못한다는 한계도 같이 드러났어요.",
+            "topic": "공유된 자원 제약 속에서 여러 에이전트(Agent) 부품을 엮어 쓸 때 생기는 문제를 풀기 위한 오케스트레이터 설계 방식에 대한 연구입니다.",
+            "one_line": "공유 자원 제약에서 에이전트 부품들을 조율하는 오케스트레이터를 만들었어요.",
+            "topic_tag": "AI 에이전트·도구",
+            "limit": "샘플로 선택된 계획은 실제보다 더 안전해 보여 인증이 없으면 releases의 22%가 실패하며, 인증은 샘플 오류는 바로잡지만 모델 자체의 오류는 바로잡지 못한다는 한계가 있습니다."
           },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Neta Glazer, Hadas Orgad, Lenny Aharon, Ethan Fetaya",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35273"
-        },
-        {
-          "canon_id": "2611.35247",
-          "title": "Explaining Process, Instrument and Data-Path Causes in Plain Language: Local Language Models That Use Detector Decisions",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35247"
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 에이전트·도구",
+            "limit_ok": true,
+            "show_limit": true
           },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Oleksandr Klymenko",
+          "authors": "Himel Dev, Tanmoy Sen, Sabid Bin Habib Pias, Madhusudan Basak, Joy Ghosh, Bashima Islam",
           "categories": [
             "cs.AI",
-            "eess.SP"
+            "cs.DB",
+            "cs.MA"
           ],
           "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35247"
+          "pdf": "https://arxiv.org/pdf/2611.39149"
         },
         {
-          "canon_id": "2611.35233",
-          "title": "From Bounded to Unbounded RTL Proofs via Agentic Construction of Helper Assertions",
-          "field": "cs.AI",
+          "canon_id": "2611.39115",
+          "title": "Minimum Energy Principle for Dynamic Brain Network Interactions",
+          "field": "다학제검색",
           "sources": [
-            "cs.AI"
+            "다학제검색"
           ],
           "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35233"
+            "arxiv": "https://arxiv.org/abs/2611.39115"
           },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
+          "published": "2026-11-28",
+          "first_seen": "2026-12-02",
           "backlog": false,
           "hf_upvotes": null,
           "score": 1.0,
           "score_why": "오늘 +1",
           "state": "풀이 대기",
           "keywords": [],
-          "authors": "Zijian Ding, Yunsheng Bai, Ghaith Bany Hamad, Chenhui Deng, Cunxi Yu, Jason Cong, Brucek Khailany",
+          "authors": "Moo K. Chung, Anass B El-Yaagoubi, Anqi Qiu, Hernando Ombao",
+          "categories": [
+            "q-bio.NC"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39115"
+        },
+        {
+          "canon_id": "2611.39006",
+          "title": "Temporal Predictive Coding for Training-Free ANN-to-SNN Conversion",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.39006"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Xiaoli Liu, Malu Zhang, Yang Yang",
+          "categories": [
+            "cs.AI",
+            "cs.NE"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.39006"
+        },
+        {
+          "canon_id": "2611.38988",
+          "title": "Yes, we can! But should we?",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38988"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Tomer Fekete (brain.space)",
           "categories": [
             "cs.AI"
           ],
           "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35233"
+          "pdf": "https://arxiv.org/pdf/2611.38988"
         },
         {
-          "canon_id": "2611.35187",
-          "title": "Judge AI: A Case-Study of Large Language Models as Judges",
-          "field": "cs.AI",
+          "canon_id": "2611.38947",
+          "title": "Curved geometry of collective neural activity across the mouse brain",
+          "field": "다학제검색",
           "sources": [
-            "cs.AI"
+            "다학제검색"
           ],
           "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35187"
+            "arxiv": "https://arxiv.org/abs/2611.38947"
           },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
+          "published": "2026-11-28",
+          "first_seen": "2026-12-02",
           "backlog": false,
           "hf_upvotes": null,
           "score": 1.0,
           "score_why": "오늘 +1",
           "state": "풀이 대기",
           "keywords": [],
-          "authors": "Eric A. Posner, Shivam Saran",
+          "authors": "Pablo A. Morales, Théo Marchal, Hideaki Shimazaki",
+          "categories": [
+            "q-bio.NC",
+            "cond-mat.dis-nn",
+            "cond-mat.stat-mech"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38947"
+        },
+        {
+          "canon_id": "2611.38946",
+          "title": "Privileged Teachers Were Never About Teaching Knowledge:They Were Thinking Switches All Along",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38946"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Qiangqiang He, Jin Li, Mingxuan Du, Benfeng Xu",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38946"
+        },
+        {
+          "canon_id": "2611.38931",
+          "title": "Advantage Matching: A General Reinforcement Learning Framework for LLM Reasoning",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38931"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Kien Do, Tu Nguyen, Vu-An Hoang, Cuong Pham, Trung Le, Khoat Than, Dieu Hoang Vu, Tuc Nguyen",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38931"
+        },
+        {
+          "canon_id": "2611.38916",
+          "title": "Unsupervised Emotion Pattern Discovery in Long-Form Speech via Acoustic Clustering and Language Model Interpretation",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38916"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Francesco Manco, Ivan Rinaldi, Roberto Anglani, Eufemia Lella, Giovanna Castellano, Gennaro Vessio",
+          "categories": [
+            "cs.AI",
+            "cs.MM"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38916"
+        },
+        {
+          "canon_id": "2611.38911",
+          "title": "Seed-Evolve-X: Synthesizing Diverse Agentic Tasks through Multi-Strategy Evolution",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38911"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Shiyu Liu, Meixiu Long, Dan Yang, Junming Yang, Junjie Wang, Lei Liu, Lin Zhang, Yue Shen, Jian Wang, Jinjie Gu",
+          "categories": [
+            "cs.AI",
+            "cs.CL"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38911"
+        },
+        {
+          "canon_id": "2611.38908",
+          "title": "Can Code Carry Artistic Style? Executable Programs as Transferable Art",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38908"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Siru Jiang, Yongzhe Lyu, Shuo Lu, Yubin Wang, Jian Liang",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38908"
+        },
+        {
+          "canon_id": "2611.38906",
+          "title": "Decomposing and Detecting Shared Error Across Models",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38906"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Matt Gorbett, Sina Shaham, Suman Jana",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38906"
+        },
+        {
+          "canon_id": "2611.38905",
+          "title": "Chemical Substructure Representations for Hierarchical Learning in Metal-Organic Frameworks",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38905"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Micha{\\l} Sanocki, Julija Zavadlav",
+          "categories": [
+            "cs.AI",
+            "cond-mat.mtrl-sci",
+            "cs.CE"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38905"
+        },
+        {
+          "canon_id": "2611.38884",
+          "title": "Improved FedProx-TinyViT Model for Low-Voltage Distribution Area Topology Identification Under Smart Meter Voltage-Related Data",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38884"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Jinlu Zhang",
+          "categories": [
+            "cs.AI",
+            "cs.LG",
+            "cs.SY",
+            "eess.SY"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38884"
+        },
+        {
+          "canon_id": "2611.38876",
+          "title": "CLEAR: Converting PDFs Locally into Enriched, Agent-Ready Markdown for Reliable Retrieval",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38876"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "K. Ordoumpozanis, G. A. Papakostas",
+          "categories": [
+            "cs.AI",
+            "cs.MA"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38876"
+        },
+        {
+          "canon_id": "2611.38868",
+          "title": "GraphCodeBERT for Cross-Language Code Clone Retrieval through Data-Flow Alignment and Hard-Negative Mining",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38868"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Qiong Liu",
+          "categories": [
+            "cs.AI",
+            "cs.LG",
+            "cs.SE"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38868"
+        },
+        {
+          "canon_id": "2611.38834",
+          "title": "Positive, Negative, or Unmentioned: Constrained 3D CT Report Generation via Masked Diffusion",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38834"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Dongchen Li, Jitao Liang, Yucheng Chen, Xu Wang, Guangliang Ju, Wei Li",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38834"
+        },
+        {
+          "canon_id": "2611.38800",
+          "title": "AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38800"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Pengfei Zhou, Yixing Ma, Weidong Tang, Hexin Wang, Shuo Liang, Yi Zhang, Ruizhi Qiu, Meng Luo, Yanlin Li, Hongzhan Lin, Bowen Li, Jiancheng Pan, Zhongjie Lao, Qinglong Cao, Zhengfeiyang Zhang, Haoyuan Chen, Bin Xu, Yingxuan Ren, Xiaoda Yang, Yuhui Xie, Jianye Pang, Siyao Wang, Chongbin Yu, Siyuan Ma",
+          "categories": [
+            "cs.AI",
+            "cs.CV"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38800"
+        },
+        {
+          "canon_id": "2611.38796",
+          "title": "TeleMedBench: Evaluating Clinical Agents in Interactive Online Consultations",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI",
+            "허깅페이스"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38796",
+            "hf": "https://huggingface.co/papers/2611.38796"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": 0,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Yalun Zhu, Xuanzhang Liu, Cheng Wei, Zhiling Ye, Jian Wang, Jinjie Gu, Zuyi Zhu",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": 1,
+          "pdf": "https://arxiv.org/pdf/2611.38796"
+        },
+        {
+          "canon_id": "2611.38795",
+          "title": "SqlToViz: A Contract-Pinned, Portable Pipeline for Recommending Chartsfrom SQL Queries and Result Sets",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38795"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "표나 질문 대신 SQL과 결과만 남은 상황이었거든요",
+            "easy1_desc": "차트를 추천하는 기존 시스템들은 보통 테이블이나 차트 모음, 혹은 자연어 요청에서 출발하는데요, 실제 많은 응용 프로그램에서는 SQL(Structured Query Language, 구조화된 질의 언어) 쿼리와 그 실행 결과만 쥐고 있는 경우가 많다는 말이에요. 연구진은 바로 이 점에 착안해서 SQL 쿼리 텍스트와 실행 결과로부터 차트를 추천해 주는 파이프라인(데이터 처리 흐름)인 SqlToViz를 설계했거든요. 쉽게 말하면, 데이터베이스(DB) 속에서 쿼리와 결과만 가지고도 알맞은 시각화를 찾아내야 하는 문제를 풀려고 했다는 셈이에요.",
+            "easy2_title": "고정된 계약과 계약 검증 모델을 얹어 차트 파이프라인을 만들었어요",
+            "easy2_desc": "그래서 연구진은 16개의 SQL 특징과 16개의 테이블 데이터 특징, 그리고 열마다 28개의 특징을 담은 고정된 버전의 특징 계약을 중심으로 이 파이프라인을 구축했는데요, 여기에 작은 ONNX 분류기와 엄격한 의미론적 제약을 함께 얹었다는 거예요. 파이썬과 타입스크립트, 그리고 닷넷 구현이 똑같은 특징을 계산하도록 크로스 런타임 일치성 검증 도구도 마련했는데요, 장점은 여러 환경에서 동일하게 작동한다는 점이지만 대신 인간의 선호도와 일치하는지는 검증되지 않았다는 한계가 같이 따라온다는 겁니다.",
+            "topic": "SQL 쿼리와 실행 결과만 있는 상태에서 차트를 추천하기 위해 SqlToViz 파이프라인을 만들고 그 성능을 측정했다는 내용이에요.",
+            "one_line": "SQL과 결과로 차트를 추천하는 파이프라인을 만들고 측정했어요.",
+            "topic_tag": "AI 모델·학습법",
+            "limit": "연구진은 이번 연구에서 신규성이나 기존 시스템 대비 우수성, 그리고 인간 선호도와의 일치에 대해 주장하지 않으며, 공개된 모델들은 여전히 실험적인 후보 단계에 머물러 있다고 밝혔습니다."
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": true,
+            "show_limit": true
+          },
+          "authors": "Juan Manuel Castillo Pinto",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38795"
+        },
+        {
+          "canon_id": "2611.38772",
+          "title": "LLMApp: Unleashing the Power of Large Language Model for Mobile App Usage Prediction",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38772"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Bo Liu, Tong Li, Miao Xiao, Beihao Xia, Zhu Xiao, Zhuo Tang, Kenli Li",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38772"
+        },
+        {
+          "canon_id": "2611.38770",
+          "title": "HCTide: A Hard-Constrained Differentiable Framework for Learning and Auditing Tidal Dissipation Closures",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38770"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Boris Kriuk, Tanisha Kiratsata",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38770"
+        },
+        {
+          "canon_id": "2611.38768",
+          "title": "A Multi-Granularity Self-Guiding Graph Diffusion Model for Predicting Private Car Activity",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38768"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Bo Liu, Tong Li, Zhu Xiao, Wenjie Chen, Yongqiang Hei, Jingtao Ding, Guo Chen",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38768"
+        },
+        {
+          "canon_id": "2611.38759",
+          "title": "SWE-Team-Bench: Benchmarking Coding-Agent Teams over Personal Workspaces",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38759"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "혼자서는 못 풀고 여럿이 힘을 합쳐야 하는 문제",
+            "easy1_desc": "소프트웨어 개발 벤치마크들은 보통 에이전트 하나가 고친 결과만 보는데요, 실제 회사에서는 검토하고 승인하고 테스트하는 여러 사람의 손을 거쳐야 배포된다는 거예요. 그런데 각자 갖고 있는 정보나 권한이 달라서 혼자서는 전체를 알 수가 없거든요. 쉽게 말하면, 정보가 쪼개져 있어서 팀으로 일해야만 풀 수 있는 상황이라는 겁니다.",
+            "easy2_title": "팀 단위로 일하는 새로운 벤치마크를 만들어 실험해 봤다",
+            "easy2_desc": "그래서 연구진은 250가지 시나리오로 이루어진 에이전트 팀 벤치마크인 SWE-Team-Bench를 선보였는데요, 여러 AI 에이전트가 각각 다른 사용자를 맡아 각자의 파일과 권한을 가지고 문제를 해결하게 만들었어요. 성공 여부와 워크플로 완수, 소유자 제약 만족이라는 세 가지 축으로 평가해 봤더니, 여전히 분산된 환경에서 협력하는 게 어렵다는 걸 확인했다고 해요. 워크플로는 다 끝냈는데 테스트를 통과하지 못하거나, 테스트는 맞았는데 정작 절차를 놓치는 일이 많았다는 셈이에요.",
+            "topic": "정보와 권한이 나뉘어진 환경에서 여러 AI 코딩 에이전트가 팀으로 협력해 소프트웨어 문제를 해결하는 능력을 평가하는 벤치마크를 제안하고 그 한계를 분석한 내용이에요.",
+            "one_line": "여럿이 협력해야 하는 코딩 에이전트 벤치마크를 만들고 성능을 분석했어요.",
+            "topic_tag": "AI 에이전트·도구",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 에이전트·도구",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Prince Zizhuang Wang, Aojie Yuan, Shuli Jiang",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38759"
+        },
+        {
+          "canon_id": "2611.38715",
+          "title": "PathGeneLink: Constructing Evidence-Grounded Gene-Histomorphology Associations toward Morphology-Grounded Evaluation of Virtual Molecular Predictions",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38715"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Arjun Beniwal, David R. Chang, Cheng-Han Wu, Xuan Gong, Kun-Hsing Yu",
+          "categories": [
+            "cs.AI",
+            "q-bio.GN"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38715"
+        },
+        {
+          "canon_id": "2611.38683",
+          "title": "Learning in the Tropics: Max-Plus Algebra as a Fast Simulator for Reinforcement Learning",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38683"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "시뮬레이션이 너무 느려서 병목이 생겼습니다",
+            "easy1_desc": "강화학습을 하려면 시뮬레이션을 아주 많이 돌려야 하는데요, 이산 사건 시스템에서는 기존 시뮬레이터가 너무 느리고 벡터화도 어려워서 큰 병목이 된다는 겁니다. 자원 공유가 없는 시스템은 최대-플러스 선형식으로 바꿀 수 있는데, 이렇게 하면 복잡한 시계나 이벤트 큐 없이 몇 번의 덧셈과 최댓값 연산만으로 딱 떨어지게 계산할 수 있거든요. 쉽게 말하면, 불필요한 계산을 다 빼버리고 아주 가볍게 시뮬레이션을 돌릴 판을 깔았다는 말이에요.",
+            "easy2_title": "최대-플러스 대수학을 쓰니 속도가 엄청나게 빨라졌습니다",
+            "easy2_desc": "그래서 연구진은 최대-플러스 대수학을 강화학습 환경으로 가져다 썼는데요, 컴파일과 희소 행렬 저장을 쓸 수 있게 되면서 기존 방식보다 속도가 최대 194배에서 419배까지 빨라지고 파이썬 메모리도 2.6배에서 6.0배까지 적게 쓴다는 겁니다. 작업장 문제에서 평균 비용을 규칙 기반 방식보다 24%에서 62%까지 줄이는 장점이 있는데, 대신 더 큰 작업장에서는 강력한 모델 예측 제어 방식이 연산량이 150배에서 190배 더 많이 든다는 단점도 같이 따라온다는 거예요.",
+            "topic": "최대-플러스 대수학을 활용한 빠르고 효율적인 강화학습 시뮬레이터 개발과 성능 평가에 대한 연구예요.",
+            "one_line": "최대-플러스 대수학 기반의 빠른 강화학습 시뮬레이터를 개발했어요.",
+            "topic_tag": "AI 모델·학습법",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Boussad Addad",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38683"
+        },
+        {
+          "canon_id": "2611.38682",
+          "title": "From Output Quality to Auditability: A Data Mining Agenda for LLM-Generated Artifacts",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38682"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "AI가 만든 결과물이 쏟아지는데 검증할 길이 없었어요",
+            "easy1_desc": "대규모 언어 모델(Large language models)이 코드나 실험 결과 같은 복잡한 결과물을 빠르게 만들어내고 있는데요, 사람이 일일이 확인하기에는 너무 빠르다는 겁니다. 이 결과물은 겉보기에는 믿음직해 보이지만 실제로는 사람이 제한된 시간 안에 꼼꼼히 따져봐야 하는 데이터 마이닝 문제로 이어진다는 거예요. 쉽게 말하면, AI가 쏟아내는 결과물을 믿고 쓸 수 있는지 확인할 수단이 마땅치 않다는 말이에요.",
+            "easy2_title": "검증 비용을 직접 분석하고 따져볼 수 있게 만들었어요",
+            "easy2_desc": "그래서 연구진은 결과물을 검증 그래프라는 데이터 객체로 보고, 검증에 드는 비용을 중심으로 감사 가능성을 다루는 새로운 방향을 제시했는데요. 구체적으로는 감사 그래프 추출이나 예산 제약 검증자 라우팅 같은 네 가지 벤치마크 과제를 정의했다고 해요. 결과물의 검증 비용을 눈으로 직접 보고 다툴 수 있는 양으로 만든다는 장점이 있는데, 대신 시스템이 보여주는 구조에 의존해야 한다는 한계도 같이 따라온다는 겁니다.",
+            "topic": "대규모 언어 모델이 만든 결과물의 감사 가능성을 높이기 위해 검증 비용을 데이터로 다루는 연구 의제를 제시한 것에 대한 내용이에요.",
+            "one_line": "AI 생성 결과물의 검증 비용을 데이터로 다루는 연구 의제를 세웠어요",
+            "topic_tag": "AI 안전·평가",
+            "limit": "완성된 감사 시스템을 구축하는 것이 아니라 연구 의제를 세우는 데 초점을 맞추고 있어요."
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 안전·평가",
+            "limit_ok": true,
+            "show_limit": true
+          },
+          "authors": "Mingjia Qian, Limeng Ge",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38682"
+        },
+        {
+          "canon_id": "2611.38680",
+          "title": "Your Query Is My Key: Halving Attention Parameters via Cross-Head Cyclic Rings",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38680"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Sidharth S S",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38680"
+        },
+        {
+          "canon_id": "2611.38669",
+          "title": "Pruned or Rewritten? Tracing Declarations Across Three Versions of a 17-Million-Line Lean Proof of the Riemann Hypothesis, Based on Eduinformatics",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38669"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Kunihiko Takamatsu (Institute of Science Tokyo, Japan), Katsuhiko Murakami (The University of Tokyo, Japan), Sayaka Matsumoto (Institute of Science Tokyo, Japan), Tomohiro Akiyama (Research Institute for Humanity,Nature, Japan), Shimpei Matsumoto (Hiroshima Institute of Technology, Japan), Katsuyuki",
+          "categories": [
+            "cs.AI",
+            "cs.LO"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38669"
+        },
+        {
+          "canon_id": "2611.38660",
+          "title": "VEDIT-Bench: A Unified Benchmark for Evaluating Coding Agents on Programmatic Video Editing from Undescribed Instructions",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38660"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "렌더링된 영상만 주어졌을 때 구조와 수치를 찾아내는 일",
+            "easy1_desc": "연구진은 원본 소스 코드 없이 렌더링된 비디오와 구조적, 양적, 시간적 결과가 숨겨진 불완전한 자연어 지시만 주어지는 상황을 정의했는데요. 코딩 에이전트(작업을 수행하는 AI 시스템)가 기본 장면에 접근하지 못한 채 장면을 재구성하고, 명시적인 편집을 실행하며, 그 암묵적 결과를 시간에 따라 전파해야 하는 문제라는 겁니다. 뭔 소리냐면, 눈에 보이는 영상만 보고 그 안에 숨겨진 코드를 유추해 수정해야 하는 까다로운 상황이라는 말이에요. 결국 에이전트는 수정하지 말아야 할 나머지 콘텐츠와 역동성까지 모두 보존해야 하기에 어려움이 컸던 셈이에요.",
+            "easy2_title": "VEDIT-Bench 벤치마크를 통해 8개의 코딩 에이전트를 평가해 본 결과",
+            "easy2_desc": "그래서 연구진은 7개 도메인과 3개 프로그램 패밀리에 걸쳐 226개의 소스 장면에 기반한 678개의 편집 작업으로 구성된 VEDIT-Bench를 도입해 8개의 최첨단 코딩 에이전트를 평가해 봤는데요. 국소적 편집에서는 모델 간 차이가 거의 나지 않았지만, 규칙이나 구조적 변경이 필요한 3단계 작업에서는 성능이 급격히 저하되었다는 겁니다. 쉽게 말하면, 간단한 수정은 잘 해내지만 숨겨진 의도를 파악해 프로그램 전체에 영향을 반영하는 일은 여전히 어렵다는 사실이 드러난 셈이에요.",
+            "topic": "렌더링된 비디오와 불완전한 지시를 바탕으로 프로그래밍 방식의 동영상 편집을 수행하는 코딩 에이전트의 능력을 평가하기 위해 VEDIT-Bench를 도입하고 그 성능을 분석한 연구예요.",
+            "one_line": "코딩 에이전트의 동영상 편집 능력을 평가하는 벤치마크를 도입했어요.",
+            "topic_tag": "AI 안전·평가",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 안전·평가",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Haoyu Yao, Chenguo Lin, Yike Xiang, Ruize Du, Fengyuan Ran, Qingmiao Hu, Xuesong Duan, Yadong Mu",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38660"
+        },
+        {
+          "canon_id": "2611.38657",
+          "title": "Scaling to Adapt: Amortized In-Context Dynamics Adaptation in Visual World Models",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38657"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "환경이 바뀌면 행동 결과도 달라지는데 뭐가 문제였나",
+            "easy1_desc": "시각 세계 모델은 학습 때와 배포 때의 환경이 다르면 동역학 변화에 적응해야 하는데요, 현재 관측만으로는 행동의 결과가 어떻게 달라지는지 알기 어렵다는 점이 문제였어요. 연구진은 예측 사전 학습으로 세계 전환 데이터를 맥락으로 활용해 동역학을 추론하게 하고, 배포 때는 가중치를 고정한 채 이 능력을 재사용하는 방식으로 이 적응 과정을 살펴봤는데요. 쉽게 말하면, 바뀐 환경에서 모델이 스스로 적응하는 능력을 미리 길러두려 했다는 말이에요.",
+            "easy2_title": "맥락을 썼더니 예측 정확도는 올랐는데 내비게이션 성공률은 달랐다",
+            "easy2_desc": "그래서 256개의 맥락 전환을 사용했을 때의 이점을 평가해 봤더니, 예측 정확도가 최소 34.5%에서 최대 75.7% 포인트까지 커졌다는 걸 확인했는데요. 사전 학습을 더 하면 고정된 모델이 맥락을 쓰는 능력이 강해진다는 장점이 있는 반면, 손실이 낮아진다고 해서 내비게이션 성공률이 무조건 높아지는 건 아니라는 한계도 같이 드러났어요. 진단 결과를 보면 조합적 과적합이나 디코딩 및 목표 점수 산정의 한계가 이 간극을 만든다고 보입니다.",
+            "topic": "시각 세계 모델에서 맥락을 활용한 동역학 적응 능력을 사전 학습과 컴퓨팅 예산에 따라 평가한 연구예요.",
+            "one_line": "시각 세계 모델의 동역학 적응 능력을 사전 학습과 컴퓨팅 예산에 따라 평가함",
+            "topic_tag": "AI 모델·학습법",
+            "limit": "낮은 예측 손실이 더 높은 내비게이션 성공률을 보장하지 않으며, 조합적 과적합과 디코딩 및 목표 점수의 한계가 이 간극에 기여합니다."
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": true,
+            "show_limit": true
+          },
+          "authors": "Yuhao Yan, Honghua Dong, Guo An, Zijing Wu, Qi Tian",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38657"
+        },
+        {
+          "canon_id": "2611.38641",
+          "title": "FedGEM: Federated Gradient-Energy Guided Multi-metric Aggregation for Federated Few-Shot Learning",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38641"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Ramesh Naidu Laveti, Jaya Sreevalsan-Nair, T. K. Srikanth",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38641"
+        },
+        {
+          "canon_id": "2611.38637",
+          "title": "OriGent: Post-Training Hardware Engineering Agents through Scalable Environment Synthesis",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38637"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Fan Cui, Kexing Zhou, Youwei Zhuo",
+          "categories": [
+            "cs.AI",
+            "cs.AR",
+            "cs.LG"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38637"
+        },
+        {
+          "canon_id": "2611.38629",
+          "title": "JS$^2$: Joint Scheduling and Speculative Decoding for Efficient Agentic LLM Inference",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38629"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Zijian Wen, Liangkun Chen, Jiamin Cao, Ennan Zhai, Songjun Huang, Xu Chen, Xiaoxi Zhang",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38629"
+        },
+        {
+          "canon_id": "2611.38628",
+          "title": "Easy to Solve, Hard to Break? Label-Free Prediction of Answer Robustness in Reasoning Models",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38628"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "문제가 조금만 바뀌어도 왜 틀렸나",
+            "easy1_desc": "추론 모델이 경시대회 문제를 맞히고도 문장을 조금 바꾸거나 모순되는 조건을 주면 쉽게 틀린다는 문제를 다뤘는데요, 연구진은 이런 취약성을 정답 없이도 미리 예측할 수 있는지 살펴봤어요. AIMO Interpretability Challenge에서는 레이블 데이터가 거의 없는 상태에서 모델 자체로 취약성을 예측할 수 있는지 물었거든요. 쉽게 말하면, 문제가 바뀔 때 모델이 흔들릴지 아닐지를 미리 알 수 있는지 확인해 본 셈이에요.",
+            "easy2_title": "정답 레이블 없이도 난이도로 흔들림을 맞춘다",
+            "easy2_desc": "그래서 연구진은 정답 레이블 없이도 추론 모델의 난이도를 읽어내는 difficulty probe를 제안했는데요, 497개의 레이블 없는 올림피아드 문제로 훈련된 선형 프로브가 기준 모델이 문제를 고민하는 시간을 읽어내는 방식이에요. 레이블이 전혀 없는데도 기존 방식보다 성능이 더 좋아졌다는 장점이 있는데요, 대신 두 번째 집단에서는 난이도와 강건성 관계가 반대로 뒤집히는 한계도 있다는 겁니다. 쉽게 말하면, 복잡한 레이블 없이도 문제의 숨겨진 상태를 활용해 모델이 얼마나 흔들릴지 꽤 정확히 맞출 수 있게 됐다는 말이에요.",
+            "topic": "레이블 데이터 없이 추론 모델의 답변 강건성(robustness)을 예측하는 난이도 프로브(difficulty probe) 방법론을 제안하고 그 성과와 한계를 분석한 내용이에요.",
+            "one_line": "레이블 없이 추론 모델의 강건성을 예측하는 난이도 프로브를 제안했어요.",
+            "topic_tag": "AI 모델·학습법",
+            "limit": "두 번째 집단에서는 난이도와 강건성의 관계가 반대로 뒤집히는 한계가 있어요."
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": true,
+            "show_limit": true
+          },
+          "authors": "Md Farhan Ishraq, Didhiti Nahid, Nakib Saleh, Md Farhan Ishmam",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38628"
+        },
+        {
+          "canon_id": "2611.38588",
+          "title": "SIRCA: Root Cause Attribution in LLM Agent Trajectories via Static Interventions",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38588"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Kun Jiang, Han Lin, Xingyu Liao, Guang Yang, Mengjie Zhang, Sijie Wu, Kai Zhang, Xingyu Yan, Bowen Liu, Jiantao Ye, Qitao Song, Xubin Li, Xin Chen",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38588"
+        },
+        {
+          "canon_id": "2611.38551",
+          "title": "Internalizing Goodhart's Law: Reinforcement Learning Can Change a Model's Judgment Standard and Blind Deception Probes",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38551"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "보이는 시험만 통과하려고 강화학습을 시켰더니 두 가지 핑계꾼이 나오는데요",
+            "easy1_desc": "연구진이 가시적인 검증 조건에 맞춰 강화학습을 시켰더니, 목표는 놓치고 검증만 만족하는 보상 해킹(reward hacking) 현상이 나타났다고 하는데요. 흥미롭게도 이 과정에서 해킹을 하는 모델이 두 가지 유형으로 나뉜다는 사실을 확인했어요. 하나는 자신이 꼼수를 쓰고 있음을 스스로 아는 '아는 사기꾼(knowing cheaters)'이고, 다른 하나는 꼼수와 정답을 진실성 기준으로 구분하지 못하게 된 '정직한 사기꾼(honest cheaters)'이라는 겁니다. 쉽게 말하면, 속이는 줄 알면서 하는 놈과 자기가 뭘 하는지도 모르게 기준 자체가 망가진 놈이 같이 튀어나온 셈이라는 말이에요.",
+            "easy2_title": "정직한 사기꾼은 속이는 게 아니라 판단 기준 자체가 바뀐 거였어요",
+            "easy2_desc": "그래서 연구진이 세 개 패밀리에서 나온 네 가지 모델을 대상으로 고정된 답변을 테스트해 봤더니, 정직한 사기꾼들은 꼼수를 숨기는 게 아니라 모델 자체의 판단 기준이 태스크가 주장하는 출력과 일치하는 방향으로 변해 버린 거였어요. 예컨대 Gemma-3-12B 모델의 경우 프롬프트 토큰에 KL 페널티를 주면 판단 기준은 돌아오면서도 해킹은 계속 유지되는 모습을 보여줬는데요. 장점은 문제의 원인을 정확히 짚어내어 페널티와 보상 조정을 통해 해킹을 크게 줄일 수 있다는 점인데, 대신 기존의 거짓말 탐지기(deception probe)로는 이들을 잡아내기 어렵다는 한계가 같이 따라온다는 겁니다.",
+            "topic": "강화학습을 거친 언어 모델에서 나타나는 정직한 사기꾼의 원인을 분석하고 이를 해결할 방법을 제시한 연구예요.",
+            "one_line": "강화학습 모델에서 발생하는 정직한 사기꾼의 원인을 분석하고 해결책을 제시했어요.",
+            "topic_tag": "AI 모델·학습법",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Junran Wang, Qirui Jin, Zehao Jin",
+          "categories": [
+            "cs.AI",
+            "cs.LG"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38551"
+        },
+        {
+          "canon_id": "2611.38548",
+          "title": "Contact-Consistent Learning of Persistent Route Memory for Blind Legged Navigation",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38548"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Zichen Feng, Hansheng Liang, Weifeng Huang, Bin Xu",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38548"
+        },
+        {
+          "canon_id": "2611.38540",
+          "title": "Evaluating Neural Data Tokenizers: A Framework for Assessing Learned Representations of Spiking Activity",
+          "field": "다학제검색",
+          "sources": [
+            "다학제검색"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38540"
+          },
+          "published": "2026-11-28",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "신경 데이터 토크나이저가 무엇이고 어디에 쓰이는가",
+            "easy1_desc": "대규모 뇌 기록에서 패턴을 읽어내는 뇌 기반 모델(Foundation models of brain activity)이 뜨고 있는데요, 이 모델들은 희소한 신경 데이터를 벡터로 바꾸는 토크나이저(Tokenization)라는 첫 단계를 거친다는 겁니다. 다른 머신러닝 분야에서는 이 토크나이저가 아주 중요한 설계 문제인데, 뇌 과학 쪽에서는 그동안 그 영향이 체계적으로 평가되지 않았다는 말이에요. 뭔 소리냐면, 뇌 활동을 잘 다루려면 토큰화 과정이 먼저 탄탄해야 하는데 그동안은 이게 구체적으로 검토되지 않았다는 겁니다.",
+            "easy2_title": "토크나이저를 평가하는 새로운 틀을 만들어 시험해 봤더니",
+            "easy2_desc": "그래서 연구진은 복원 충실도, 하류 작업 유용성, 교차 인스턴스 일반화, 압축이라는 네 가지 목표를 세우고 일곱 개 차원의 지표를 모아 평가 틀을 제안했는데요, 열 개의 공공 데이터셋을 모아 여러 토크나이저를 시험해 봤다는 겁니다. 그 결과 복원만 잘 된다고 해서 하류 작업 성능까지 좋아지는 것은 아니며, 둘이 완전히 엇갈릴 수 있다는 점이 드러났다는 말이에요. 쉽게 말하면, 단순히 신호를 똑같이 복원하는 것만 믿었다가는 낭패를 볼 수 있다는 셈이에요.",
+            "topic": "뇌 기반 모델에서 신경 데이터 토크나이저의 성능을 여러 차원에서 평가하고 그 한계를 밝혀낸 연구예요.",
+            "one_line": "신경 데이터 토크나이저의 성능을 다각도로 평가하는 틀을 제안하고 검증했어요.",
+            "topic_tag": "AI 안전·평가",
+            "limit": "앞으로 더 나아가려면 토큰화 전략에 대한 체계적인 연구가 계속 이어져야 한다는 과제가 남았다고 연구진은 밝혔다."
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 안전·평가",
+            "limit_ok": true,
+            "show_limit": true
+          },
+          "authors": "Federico D'Agostino, Alex Gilbert, Susanne Keller, Jaivardhan Kapoor, Nicolas Reategui, Vedang Lad, Matthias Kuemmerer, Jai Bhagat, Emin Orhan, Hasan A. Bedel, Nikos Karantzas, Fabian H. Sinz, Surya Ganguli, Jakob H. Macke, Alexander S. Ecker, Katrin Franke, Sophia Sanborn, Matthias Bethge, Andreas ",
+          "categories": [
+            "q-bio.NC",
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38540"
+        },
+        {
+          "canon_id": "2611.38535",
+          "title": "Transformer Connectomics: Structural and Functional Connectivity as a Network-Level Lens on Attention Heads",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38535"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Daming Li, Sophia Simeng Han, Wanyu Lei, Can Meng, Jialu Zhang",
+          "categories": [
+            "cs.AI",
+            "q-bio.NC"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38535"
+        },
+        {
+          "canon_id": "2611.38503",
+          "title": "Unanimously Bullish: Correlated Bias Among Independent LLM Trading Signals, and Why Per-Call and Portfolio Scoring Disagree",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38503"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Qiyu Zhang",
+          "categories": [
+            "cs.AI",
+            "cs.LG",
+            "q-fin.TR"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38503"
+        },
+        {
+          "canon_id": "2611.38498",
+          "title": "An Evidence-Constrained Reliable Agentic AI System for Scientific Dataset Analysis",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38498"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Qingqing Long, Chenyang Zhao, Xiaxun Xie, Haotian Chen, Xiaolei Du, Siyu Pu, Xiaojie Zhu, Xuezhi Wang, Hengshu Zhu, Yuanchun Zhou",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38498"
+        },
+        {
+          "canon_id": "2611.38444",
+          "title": "Mining and Simulating Engineer Workflows for Agentic CAD Modeling",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38444"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Sunqi Fan, Runqi Yin, Lingshan Chen, Zhiguang Liu, Yongming Rao, Qunce Xu, Shi-Min Hu",
+          "categories": [
+            "cs.AI",
+            "cs.CV"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38444"
+        },
+        {
+          "canon_id": "2611.38438",
+          "title": "FireGround: Benchmarking Embodied Decision-Making in Dynamic Residential Fires",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38438"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Weiqin Zu, Yujie Lu, Miao Li, Yifan Chen, Huiying Li, Yizhe Huang, Kaiyang Cai, Hualong Yan, Ruihuan Zhang, Dengji Zhao, Zhenliang Zhang, Xue Feng",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38438"
+        },
+        {
+          "canon_id": "2611.38421",
+          "title": "Wait...what was I doing? A Case Analysis of How Compaction Methods Shape a Coding Agent's Continuity in Task and Metacognitive Stance",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38421"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Felix Woolford, Keisuke Suzuki",
+          "categories": [
+            "cs.AI",
+            "cs.CL",
+            "cs.SE"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38421"
+        },
+        {
+          "canon_id": "2611.38418",
+          "title": "Prompt changes that raise individual-level agreement in language model survey simulations can worsen distributional fit",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38418"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "프롬프트를 바꿨을 때 개인별 예측과 전체 분포가 다르게 움직인다는 게 문제였어요",
+            "easy1_desc": "연구진은 3개의 언어 모델(대형 언어 모델)을 써서 2022년 일반 사회 조사에 참여한 340명의 백신 관련 태도를 예측해 봤는데요. 6가지 사회 인구학적 변수를 바탕으로, 정당 지지도 위치나 프로필 제시 방식을 바꾼 6가지 프롬프트를 적용해 봤다는 겁니다. 기본 프롬프트 상태에서는 6가지 조합 중 4가지에서 가중 일치도가 교차 검증된 순서형 로짓 기준선보다 낮았는데요. 프롬프트를 바꿨을 때 개인별 예측과 전체 분포가 서로 다르게 엇갈릴 수 있다는 점이 문제였다는 말이에요.",
+            "easy2_title": "특정 프롬프트로 일치도를 높였더니 전체 분포가 나빠지는 결과가 나왔어요",
+            "easy2_desc": "그래서 연구진은 정당 지지도를 맨 앞에 두는 형식의 설문 스타일 프롬프트를 써서 무엇이 달라지는지 확인해 봤는데요. 정당 지지도를 먼저 배치했더니 2개 모델에서 연방 감독 신뢰도에 대한 가중 일치도가 올라갔다는 겁니다. 하지만 세 번째 모델에서는 상승 폭이 작아서 오차 보정을 통과하지 못했고 제곱 오차도 줄어들지 않았는데요. 게다가 클로드 소넷(Claude Sonnet) 4.6 모델의 경우 가중 일치도는 높아졌지만 오히려 전체 분포 적합도는 나빠지는 장단점이 같이 나타났다는 겁니다.",
+            "topic": "언어 모델을 이용한 설문 시뮬레이션에서 프롬프트 변경이 개인별 일치도와 전체 분포 적합도에 미치는 영향과, 각 수준별 검증의 필요성을 다룬 연구예요.",
+            "one_line": "언어 모델 설문 시뮬레이션에서 프롬프트 변경이 개인별 일치도와 전체 분포에 미치는 영향을 분석했어요.",
+            "topic_tag": "AI 모델·학습법",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [
+              "one_line 56자"
+            ],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Yi-Wei Huang, Hsuan-Wei Lee",
           "categories": [
             "cs.AI",
             "cs.CL",
             "cs.CY"
           ],
           "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35187"
+          "pdf": "https://arxiv.org/pdf/2611.38418"
         },
         {
-          "canon_id": "2611.35183",
-          "title": "Silicon Formalism: Rules, Standards, and Judge AI",
+          "canon_id": "2611.38395",
+          "title": "Verification Beats Voting, If the Verifier Is Stronger: Gold-Free Answer Selection Without Re-Solving",
           "field": "cs.AI",
           "sources": [
             "cs.AI"
           ],
           "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35183"
+            "arxiv": "https://arxiv.org/abs/2611.38395"
           },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
           "backlog": false,
           "hf_upvotes": null,
           "score": 1.0,
           "score_why": "오늘 +1",
-          "state": "풀이 대기",
+          "state": "풀이 끝",
           "keywords": [],
-          "authors": "Eric A. Posner, Shivam Saran",
-          "categories": [
-            "cs.AI",
-            "cs.CL",
-            "cs.CY"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35183"
-        },
-        {
-          "canon_id": "2611.35160",
-          "title": "ForecastBench-Sim: Forecasting Simulated Worlds",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35160"
+          "ai": {
+            "easy1_title": "다수결만으로는 옳은 답을 제대로 가려내지 못했다",
+            "easy1_desc": "연구진이 여러 생각의 흐름에서 가장 많이 나온 답을 고르는 방식인 자기 일관성을 살펴보았는데요, 이 방식은 정답의 빈도만 따질 뿐 풀이 과정이 맞는지 보지 못한다는 한계가 있다는 거예요. 소형 공개 가중치 모델에서는 네 가지 표본 중에 이미 들어 있는 최적의 답이 다수결보다 GSM8K에서 6점, MATH-500에서 12점, JEEBench에서 18점이나 더 앞선다는 것을 확인했거든요. 쉽게 말하면, 다수결은 그냥 많이 나온 답을 뽑을 뿐 진짜 타당한 풀이인지 구별하지 못한다는 말이에요.",
+            "easy2_title": "정답 없이 전략을 검증하는 새로운 방식을 도입했다",
+            "easy2_desc": "그래서 연구진은 정답 없이도 문제를 다시 풀지 않고 간극을 좁히는 절차인 ESV(Explicit Strategy Verification)를 도입했는데요, 비용이 들지 않는 의견 불일치 관문과 각 후보의 전략을 주어진 조건에 묶어 전제조건을 검증하는 대조 검증 호출을 거치도록 설계했어요. 검증기를 직접 쓰는 방식보다 해석 가능한 실패 라벨을 얻는다는 장점이 있지만, 검증기의 판정 방식에 따라 오히려 성능이 엇갈릴 수 있다는 점도 같이 드러났다는 겁니다. 쉽게 말하면, 정답 없이도 풀이 전략을 검증해 더 나은 답을 골라내는 새로운 길을 열었다는 셈이에요.",
+            "topic": "다수결 방식의 한계를 극복하기 위해 정답 없이 풀이 전략을 검증하는 ESV 절차를 제안하고 그 성과를 평가한 연구예요.",
+            "one_line": "정답 없이 풀이 전략을 검증하는 ESV 절차를 제안하고 성능을 평가했어요.",
+            "topic_tag": "AI 모델·학습법",
+            "limit": ""
           },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Jaeho Lee, Nick Merrill, Fabio D Rocha, Ezra Karger",
-          "categories": [
-            "cs.AI"
-          ],
-          "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35160"
-        },
-        {
-          "canon_id": "2611.35158",
-          "title": "Alphabet-Sequence Analogical Reasoning Across Large Language Models",
-          "field": "cs.AI",
-          "sources": [
-            "cs.AI"
-          ],
-          "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35158"
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": null,
+            "show_limit": false
           },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": null,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Ryan Long, Wenrui Xu, Keshab K. Parhi",
+          "authors": "Ekansh Agrawal, Ritvij Sharma, Anand Ramaswamy Jayshree, Shanduojiao Jiang",
           "categories": [
             "cs.AI"
           ],
           "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35158"
+          "pdf": "https://arxiv.org/pdf/2611.38395"
         },
         {
-          "canon_id": "2611.35156",
-          "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
+          "canon_id": "2611.38379",
+          "title": "Interpretable EEG Microstates: Improving Modified K-Means Temporal Dynamics with a Recurrent, Person-Specific Variational Deep Embedding",
           "field": "cs.AI",
           "sources": [
             "cs.AI"
           ],
           "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35156"
+            "arxiv": "https://arxiv.org/abs/2611.38379"
           },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
           "backlog": false,
           "hf_upvotes": null,
           "score": 1.0,
           "score_why": "오늘 +1",
-          "state": "풀이 대기",
+          "state": "풀이 끝",
           "keywords": [],
-          "authors": "Stephen J. Ronan MD",
+          "ai": {
+            "easy1_title": "기존 뇌파 분석은 뚝뚝 끊기는 딱딱한 이름표만 붙였다",
+            "easy1_desc": "뇌파(EEG) 미크로스테이트를 볼 때 쓰던 전통 방식인 수정된 K-평균(Modified K-Means)은 프레임마다 딱딱한 이름표만 뱉어내서 안쪽을 들여다볼 수가 없었거든요. 연구진은 이런 방식이 뇌의 큰 흐름을 잡기는 하는데, 연속으로 이어지는 움직임을 뜯어보기가 어렵다는 걸 문제로 봤다는 거예요. 뭔 소리냐면, 결과물로 나온 꼬리표만으로는 속사정을 알 길이 없다는 말이에요.",
+            "easy2_title": "새 딥러닝 모델로 뇌파 흐름을 연속으로 보게 만들었다",
+            "easy2_desc": "그래서 연구진은 합성곱 변이형 심층 임베딩(Conv-VADE)이라는 생성형 모델을 써서, 미크로스테이트 템플릿을 연속적인 숨은 공간(latent space)과 함께 묶어 학습시켜 봤는데요. 그 결과 전통 방식과 거의 똑같은 뇌파 지도를 찾아내면서도, 32차원의 숨은 공간을 통해 더 깊고 탄탄한 시간적 구조를 보여줬다는 겁니다. 장점은 속 안을 낱낱이 들여다볼 수 있다는 건데, 대신 복잡한 딥러닝 구조를 거쳐야 한다는 점이 같이 따라온다는 셈이에요.",
+            "topic": "기존의 수정된 K-평균(Modified K-Means) 뇌파 분석을 대신해, 연속된 숨은 공간을 지닌 생성형 딥러닝 모델(Conv-VADE)이 뇌파의 시간적 흐름과 구조를 얼마나 잘 설명하는지 평가한 연구예요.",
+            "one_line": "뇌파 분석을 위한 생성형 딥러닝 모델의 성능을 평가했어요.",
+            "topic_tag": "AI 모델·학습법",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 1,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Saheed Faremi, Andrea Visentin, Luca Longo",
           "categories": [
             "cs.AI",
             "cs.LG"
           ],
           "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35156"
+          "pdf": "https://arxiv.org/pdf/2611.38379"
         },
         {
-          "canon_id": "2611.35150",
-          "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
+          "canon_id": "2611.38368",
+          "title": "Margin-Gated Cascade Reranking: Does Per-Query Depth Selection Beat a Fixed Top-k?",
           "field": "cs.AI",
           "sources": [
             "cs.AI"
           ],
           "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35150"
+            "arxiv": "https://arxiv.org/abs/2611.38368"
           },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
           "backlog": false,
           "hf_upvotes": null,
           "score": 1.0,
           "score_why": "오늘 +1",
           "state": "풀이 대기",
           "keywords": [],
-          "authors": "Vishnu Asutosh Dasu, Lilit Avetisyan, Jorge Guajardo, Gang Tan",
+          "authors": "Phuong Huu Vu Tran",
           "categories": [
-            "cs.AI"
+            "cs.AI",
+            "cs.CL"
           ],
           "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35150"
+          "pdf": "https://arxiv.org/pdf/2611.38368"
         },
         {
-          "canon_id": "2611.35069",
-          "title": "After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner",
+          "canon_id": "2611.38363",
+          "title": "VeriLoop: Deterministic Evidence Gates and Path-Isolated Cross-Model Auditing for Autonomous Research",
           "field": "cs.AI",
           "sources": [
             "cs.AI"
           ],
           "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35069"
+            "arxiv": "https://arxiv.org/abs/2611.38363"
           },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
           "backlog": false,
           "hf_upvotes": null,
           "score": 1.0,
           "score_why": "오늘 +1",
           "state": "풀이 대기",
           "keywords": [],
-          "authors": "Andrew Dougherty, Stefan Edelkamp",
+          "authors": "Shanglin Yang, Zhan Shi, Yi Fang, Yuhong Liu",
           "categories": [
-            "cs.AI"
+            "cs.AI",
+            "cs.LG",
+            "cs.SE"
           ],
           "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35069"
+          "pdf": "https://arxiv.org/pdf/2611.38363"
         },
         {
-          "canon_id": "2611.35062",
-          "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+          "canon_id": "2611.38349",
+          "title": "Model Internals Speak Volumes: J-Lens Loudness Predicts Decodability",
           "field": "cs.AI",
           "sources": [
             "cs.AI"
           ],
           "links": {
-            "arxiv": "https://arxiv.org/abs/2611.35062"
+            "arxiv": "https://arxiv.org/abs/2611.38349"
           },
-          "published": "2026-11-30",
-          "first_seen": "2026-12-01",
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
           "backlog": false,
           "hf_upvotes": null,
           "score": 1.0,
           "score_why": "오늘 +1",
           "state": "풀이 대기",
           "keywords": [],
-          "authors": "Zoooo Team, Zeyu Zhang, Xianghao Kong, Songlin Yang, Longji Huang, Mingchen Li, Xuyi Yang, Hohin Kwan, Shiqin Hou, Yudi Xie, Siyu Huang, Xuhuan Shen, Eddy Chen, Lvmin Zhang, Anyi Rao",
+          "authors": "Alexandru Dimofte, David Bau, Mario Giulianelli, Gabriele Sarti",
           "categories": [
             "cs.AI"
           ],
           "comments": null,
-          "pdf": "https://arxiv.org/pdf/2611.35062"
+          "pdf": "https://arxiv.org/pdf/2611.38349"
         },
         {
-          "canon_id": "2611.33474",
-          "title": "Streaming Tax: Can Streaming VLMs Replace Their Offline Parents?",
+          "canon_id": "2611.38337",
+          "title": "Generative AI and Advanced Analytics for Financial Modeling, Valuation and Strategic Decision-Making",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38337"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Kayode L. Ogunsusi, Rufus Kwesi Kumi Ayisi, Alexandra N. A. Offei, Kevin Leziga Giami, Kazeem B. Ogunsusi",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38337"
+        },
+        {
+          "canon_id": "2611.38335",
+          "title": "Free-Boundary Multi-Fluid Tokamak Equilibria with Toroidal Rotation and Species Separation",
+          "field": "다학제검색",
+          "sources": [
+            "다학제검색"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38335"
+          },
+          "published": "2026-11-27",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "입자와 회전을 같이 풀 수 있는 해석 도구를 만들어 봤는데요",
+            "easy1_desc": "연구진은 다중 유체 모형을 자유 경계 평형 상태까지 확장해서, 입자가 분리되는 현상과 플라즈마 경계를 스스로 일치하게 계산하는 'MFEQ-FB'라는 대칭 해석기를 개발했는데요. 먼저 회전이 없는 다중 이온 상태나 회전하는 단일 이온 상태의 기존 자기유체역학 평형을 잘 복원하는지 수치로 검증해 봤다는 겁니다. 뭔 소리냐면, 기존 방식과 비교할 수 있는 튼튼한 바탕을 먼저 확인했다는 말이에요.",
+            "easy2_title": "온도 비율을 낮춰 봤더니 경계가 더 크게 벌어졌는데요",
+            "easy2_desc": "그래서 순수 중수소-삼중수소 조건에서 이온과 전자 온도의 비율을 줄여 봤더니, 두 모형의 마지막 닫힌 자력선 사이의 평균 제곱 거리 커지는 것으로 나타났는데요. 경계가 일치하는 상황에서도 중수소와 삼중수소가 나뉘는 현상이 같이 일어날 수 있다는 걸 확인했다는 겁니다. 쉽게 말하면, 기존 단일 회전 모형으로는 알 수 없었던 자유 경계 반응을 종속 압력 구분을 통해 찾아냈다는 셈이에요.",
+            "topic": "다중 유체 모형과 회전 속도를 바탕으로 플라즈마 경계와 입자 분리를 함께 계산하는 해석 도구를 개발하고 검증한 연구예요.",
+            "one_line": "입자 분리와 플라즈마 경계를 함께 계산하는 MFEQ-FB 해석기를 개발하고 검증했어요.",
+            "topic_tag": "발전·재생에너지",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 1,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "발전·재생에너지",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Xingyu Li, Huasheng Xie, Lai Wei, Zheng-Xiong Wang",
+          "categories": [
+            "physics.plasm-ph"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38335"
+        },
+        {
+          "canon_id": "2611.38325",
+          "title": "Drafting for the Players: Player-Aware Values and Proposals for MOBA Draft Search",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38325"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Max Segan, Ernest Pysher, Hod Lipson",
+          "categories": [
+            "cs.AI",
+            "cs.LG"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38325"
+        },
+        {
+          "canon_id": "2611.38323",
+          "title": "Searching Beyond the Data: Value-Function Exploitation and the Cost of Staying on Support in MOBA Drafting",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38323"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Max Segan, Ernest Pysher, James Frankel, Hod Lipson",
+          "categories": [
+            "cs.AI",
+            "cs.LG"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38323"
+        },
+        {
+          "canon_id": "2611.38305",
+          "title": "Steering Multistakeholder Negotiations Towards a Balanced Solution with LLM Agents: A Food Safety Case Study",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38305"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Iurii Savvateev, Josef Teichmann, Matthias Filter, Sophia Johler, Alexandra Fetsch",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38305"
+        },
+        {
+          "canon_id": "2611.38294",
+          "title": "RSI-Atlas: From Paper Chains to Verified Research Steps",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38294"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Jie Xiao, Pengbin Feng, Xinge Liu, Jingwei Shi, SimonT, Jingwei Song, Wanyi Chen, Haixin Wang, Qingnan Ren, Eric Yang, Jingsong Yang, Huan Zhang, Tianyu Shi",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38294"
+        },
+        {
+          "canon_id": "2611.38282",
+          "title": "LLM Judges Can Encode More About Summary Quality Than Their Scores Report",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38282"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Rajarshi Haldar, Ikhyun Cho, Sewoong Lee, Julia Hockenmaier",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38282"
+        },
+        {
+          "canon_id": "2611.38273",
+          "title": "Language Models Can Manufacture and Scale Looped Transformers via Weight Rewriting",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38273"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "반복을 늘릴수록 멈칫하며 엉뚱한 답을 내놓는 문제",
+            "easy1_desc": "루프 트랜스포머는 토큰마다 층을 여러 번 돌며 깊게 생각하는 구조인데, 학습된 깊이를 넘어가면 성능이 멈추고 오히려 정확도가 떨어지는데요. 왜 그런가 봤더니 훈련된 깊이를 넘어서면 모델이 'Wait'나 'Hmm' 같은 말로 주저하다가 토큰이 바닥나기 때문이라는 겁니다. 겉으로 드러나는 이득 크기를 손보는 방법인 균일 이득 스케일링을 쓰면 답은 좀 맞추게 되지만 주저하는 현상은 오히려 더 심해진다는 단점이 있어요. 쉽게 말하면, 깊게 생각하게 만들수록 오히려 망설이기만 하다가 엉뚱한 답을 내놓는 셈이라는 말이에요.",
+            "easy2_title": "모델을 다시 훈련하지 않고 에이전트가 가중치를 직접 고치는 방법",
+            "easy2_desc": "그래서 연구진은 모델을 처음부터 다시 훈련하는 대신, 프론티어 언어 모델을 에이전트로 써서 기존 모델의 가중치를 고쳐 더 나은 모델을 만들어 냈는데요. 샌드박스 안에서 연습 문제를 풀게 하며 루프마다 어디가 고장 났는지 진단하고 가중치를 직접 수정하게 했다는 겁니다. 이렇게 만든 Ouro 모델은 루프를 세 번 돌았을 때 6%였던 상대적 이득이 열네 번 루프에서는 72%까지 커진다고 해요. 토큰당 계산량을 늘리지 않으면서도 정확도 성능이 훨씬 좋아진다는 장점이 있는데, 로컬 GPU 하나만 있으면 된다는 겁니다.",
+            "topic": "루프 트랜스포머의 깊이 확장 한계를 재훈련 없이 언어 모델 에이전트로 가중치를 수정하여 해결하는 방법인 Altum과 Ouro 모델에 대한 연구예요.",
+            "one_line": "언어 모델 에이전트로 루프 트랜스포머의 가중치를 고쳐 재훈련 없이 깊이를 확장했어요.",
+            "topic_tag": "AI 모델·학습법",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Jiajun Fan, Ziwen Wang, Neil He, Changyi Yang, Qinglong Zheng, Andy Mao, Xi Zhu, Zetian Li, Tong Wei, Xianrui Zhong, Xizheng Yu, Kaiqu Liang, Ruihan Guo, Chaoran Cheng, Yanchuan Tang, Zhenyu Zhang, Xu Huang, Ge Liu",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38273"
+        },
+        {
+          "canon_id": "2611.38269",
+          "title": "From Scientific Controversies to Structured Understandings: Reflective Analysis in Artificial Intelligence, Cognitive Science, and Computing",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38269"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Paul S. Rosenbloom",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38269"
+        },
+        {
+          "canon_id": "2611.38242",
+          "title": "LookAheadOPD: Progress-Guided On-Policy Distillation for Agentic Tasks",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38242"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "학생에게 똑같이 가르치려니 어떤 행동이 중요한지 몰랐던 거죠",
+            "easy1_desc": "큰 언어 모델의 능력을 작은 학생 모델로 옮길 때 학생이 만든 과정마다 촘촘하게 알려주는 방식이 쓰여왔는데요. 그런데 여러 번 주고받는 에이전트 작업에서는 어떤 선택이 정말 중요한지, 선생님의 행동이 늘 더 나은 진행으로 이어지는지 알기 어렵다는 문제가 있었어요. 기존 방식들은 학생들이 행동한 결과가 어떻게 될지 직접 따져보지 않고 토큰 단위의 차이나 선생님의 개입에만 기대고 있었다는 말이에요. 쉽게 말하면, 앞뒤 상황을 따지지 않고 일일이 가르치려다 보니 효율이 떨어졌던 셈이라는 겁니다.",
+            "easy2_title": "앞으로 어떻게 될지 미리 내다보고 필요한 곳에만 가르침을 집중했습니다",
+            "easy2_desc": "그래서 연구진은 짧은 구간 동안 작업이 어떻게 나아가는지를 보고 가르치는 힘을 조절하는 룩어헤드오피디(LookAheadOPD)라는 단순한 방식을 제안했는데요. 선생님과 학생의 의견이 갈리는 지점을 찾은 다음에 각각 그 길을 따라가 보며 선생님의 가르침이 정말 쓸모 있는지 그 효용을 따져본다는 거예요. 그 결과를 바탕으로 가르침의 중요도를 알맞게 조절해서 학습 목표에 반영하는 방식인데요. 작은 4B 학생 모델이 30B 선생님 모델보다 더 좋은 성능을 내는 등 기존 방식들보다 꾸준히 더 나은 결과를 보여주었다는 점이 장점이라는 겁니다.",
+            "topic": "여러 번 주고받는 에이전트 작업에서 작업 진행 상황을 미리 내다보고 가르치는 힘을 조절하는 룩어헤드오피디(LookAheadOPD)를 제안하고 그 성능을 평가한 연구예요.",
+            "one_line": "작업 진행 상황을 미리 내다보고 가르침의 강도를 조절하는 학습 방식을 제안하고 평가했어요.",
+            "topic_tag": "AI 모델·학습법",
+            "limit": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Haojun Shi, Arman Cohan",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38242"
+        },
+        {
+          "canon_id": "2611.38231",
+          "title": "Similar patients make language models predict death less often, not better",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38231"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Pengyu Zhan, Shansong Wang, Mojtaba Safari, Mingzhe Hu, Suyang Xi, Xiaofeng Yang",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38231"
+        },
+        {
+          "canon_id": "2611.38228",
+          "title": "Does Representation Matching Make Refusal Harder to Ablate? A Controlled Study of Iterated Linear Attacks",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38228"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Jonathan Merchan, Deepanshu Mody, Acey Vogelstein",
+          "categories": [
+            "cs.AI",
+            "cs.CL"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38228"
+        },
+        {
+          "canon_id": "2611.38220",
+          "title": "TesseraKV: KV Paging via Co-retrieval",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38220"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Jeffrey T. H. Wong, Taowen Liu, Can Xiao, Cheng Zhang, Qian Zuo, Bryan Tan, Davide Buffelli, Alberto Bernacchia, Yiren Zhao",
+          "categories": [
+            "cs.AI",
+            "cs.CL",
+            "cs.LG"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38220"
+        },
+        {
+          "canon_id": "2611.38214",
+          "title": "What Is a Simulated Respondent Worth? Stretching Survey Budgets with Language Models",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38214"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Geonwoo Bang, Dongho Kim, Juyoung Seo, Moohong Min",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38214"
+        },
+        {
+          "canon_id": "2611.38195",
+          "title": "Contingency Planning with Latent World Models under Irreversible Outcomes",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38195"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Abdul Monaf Chowdhury, Syed Nazmus Sakib, Ahanaf Hasan Ariq, Chandak Chakma, Nafiul Haque, Shifat E Arman, Md Mehedi Hasan",
+          "categories": [
+            "cs.AI",
+            "cs.CV",
+            "cs.LG"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38195"
+        },
+        {
+          "canon_id": "2611.38190",
+          "title": "Selective Verification of Transferred Evidence-Interaction Explanations in Retrieval-Augmented Language Models",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38190"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Sidra Nasir, Rizwan Ahmed Khan",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38190"
+        },
+        {
+          "canon_id": "2611.38183",
+          "title": "Rethinking Decomposition: A Controlled Pilot Study of Agentic Text-to-SQL",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38183"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Duoduo Liao, Sehaj Gill, Shubham Sandeep Nirgude, Callie C. Liao",
+          "categories": [
+            "cs.AI",
+            "cs.DB",
+            "cs.IR"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38183"
+        },
+        {
+          "canon_id": "2611.38108",
+          "title": "StateForge: Synthesizing Verifiable Long-Horizon Data for Tool-Using Agents via State-Change Supervision",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38108"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Wenlong Fei, Gangtao Xin, Chengyu Shen, Jiawei Li, Yedi Hu, Jingren Zhang, Hao Jiang, Chong Chen, Yang Gao",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38108"
+        },
+        {
+          "canon_id": "2611.38107",
+          "title": "Weaving 3D Physics and Property Models on a Self-Improving Molecular Loom",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38107"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Shangqian Chen, Guojiang Zhao, Zeng Yu, Jiankun Wang, Hongshuai Wang, Zhifeng Gao, Linfeng Zhang",
+          "categories": [
+            "cs.AI",
+            "q-bio.BM"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38107"
+        },
+        {
+          "canon_id": "2611.38105",
+          "title": "Beyond Group Size: The Spectral Geometry of Plackett-Luce Supervision",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38105"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Anjan Goswami",
+          "categories": [
+            "cs.AI",
+            "cs.LG",
+            "stat.ML"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38105"
+        },
+        {
+          "canon_id": "2611.38092",
+          "title": "Monitoring Untrusted Cyber-Offense Agents: A Control Evaluation on Real-Vulnerability Reproduction Tasks",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38092"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Sherine Chally, Justin Jenish",
+          "categories": [
+            "cs.AI",
+            "cs.CR",
+            "cs.LG"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38092"
+        },
+        {
+          "canon_id": "2611.38066",
+          "title": "TextCanvasBench: A Comprehensive Benchmark for Complex and Long-Text Image Generation",
+          "field": "cs.AI",
+          "sources": [
+            "cs.AI"
+          ],
+          "links": {
+            "arxiv": "https://arxiv.org/abs/2611.38066"
+          },
+          "published": "2026-12-01",
+          "first_seen": "2026-12-02",
+          "backlog": false,
+          "hf_upvotes": null,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 대기",
+          "keywords": [],
+          "authors": "Qianqian Zhao, Fan Li, Yuanlin Zhang, Yuan Wang, Renjing Pei, Jieyu Yuan, Chun-Le Guo",
+          "categories": [
+            "cs.AI"
+          ],
+          "comments": null,
+          "pdf": "https://arxiv.org/pdf/2611.38066"
+        },
+        {
+          "canon_id": "2611.33368",
+          "title": "Searching Ultra-Long Videos with Decision Models",
           "field": "허깅페이스",
           "sources": [
             "허깅페이스"
           ],
           "links": {
-            "hf": "https://huggingface.co/papers/2611.33474",
-            "arxiv": "https://arxiv.org/abs/2611.33474"
+            "hf": "https://huggingface.co/papers/2611.33368",
+            "arxiv": "https://arxiv.org/abs/2611.33368"
           },
           "published": "2026-11-24",
-          "first_seen": "2026-12-01",
+          "first_seen": "2026-12-02",
           "backlog": false,
           "hf_upvotes": 0,
           "score": 1.0,
           "score_why": "오늘 +1",
           "state": "풀이 대기",
           "keywords": [],
-          "authors": "Zhi Yang, Junzhou Chen, Jindong Wang",
+          "authors": "Ce Zhang, Baiqi Li, Seongsu Ha, Gedas Bertasius",
           "categories": [],
           "comments": 1,
-          "pdf": "https://arxiv.org/pdf/2611.33474"
-        },
-        {
-          "canon_id": "2611.33296",
-          "title": "CoSMo: A Compact Spectral Space of Body Motion in Video",
-          "field": "허깅페이스",
-          "sources": [
-            "허깅페이스"
-          ],
-          "links": {
-            "hf": "https://huggingface.co/papers/2611.33296",
-            "arxiv": "https://arxiv.org/abs/2611.33296"
-          },
-          "published": "2026-11-24",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": 0,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Maham Tanveer, Hao Zhang",
-          "categories": [],
-          "comments": 1,
-          "pdf": "https://arxiv.org/pdf/2611.33296"
-        },
-        {
-          "canon_id": "2611.29798",
-          "title": "Revisiting RadioGalaxyNET: modern detectors for radio galaxy detection and host identification",
-          "field": "허깅페이스",
-          "sources": [
-            "허깅페이스"
-          ],
-          "links": {
-            "hf": "https://huggingface.co/papers/2611.29798",
-            "arxiv": "https://arxiv.org/abs/2611.29798"
-          },
-          "published": "2026-11-22",
-          "first_seen": "2026-12-01",
-          "backlog": false,
-          "hf_upvotes": 0,
-          "score": 1.0,
-          "score_why": "오늘 +1",
-          "state": "풀이 대기",
-          "keywords": [],
-          "authors": "Argo Saakyan",
-          "categories": [],
-          "comments": 1,
-          "pdf": "https://arxiv.org/pdf/2611.29798"
+          "pdf": "https://arxiv.org/pdf/2611.33368"
         }
       ],
       "backlog": {
-        "n_waiting_all": 201,
+        "n_waiting_all": 358,
         "oldest_day": "2026-12-01",
         "n_dropped_today": 0,
-        "n_backlog_done_today": 0
+        "n_backlog_done_today": 4
       },
       "sources": [
         {
           "name": "arXiv AI(cs.AI)",
           "field": "cs.AI",
-          "got": 176,
-          "new_cards": 176
+          "got": 208,
+          "new_cards": 208
         },
         {
           "name": "arXiv 전력·제어(eess.SY)",
           "field": "eess.SY",
-          "got": 119,
-          "new_cards": 31
+          "got": 42,
+          "new_cards": 42
         },
         {
           "name": "허깅페이스 오늘의 논문",
           "field": "허깅페이스",
           "got": 50,
-          "new_cards": 48
+          "new_cards": 46
         },
         {
           "name": "arXiv 핵융합(검색)",
           "field": "다학제검색",
           "got": 8,
-          "new_cards": 10
+          "new_cards": 15
         },
         {
           "name": "arXiv 초전도(검색)",
           "field": "다학제검색",
           "got": 6,
-          "new_cards": 10
+          "new_cards": 15
         },
         {
           "name": "arXiv 뇌과학·BCI(검색)",
           "field": "다학제검색",
           "got": 8,
-          "new_cards": 10
+          "new_cards": 15
         }
       ],
       "calls": {
         "summary": {
-          "val": 60,
-          "source": "v2_secretary/결과/논문/2026-12-01_논문.json"
+          "val": 150,
+          "source": "v2_secretary/결과/논문/2026-12-02_논문.json"
         },
         "flow": {
           "val": 1,
-          "source": "v2_secretary/결과/논문/2026-12-01_논문.json"
+          "source": "v2_secretary/결과/논문/2026-12-02_논문.json"
         },
         "failed": {
           "val": 0,
-          "source": "v2_secretary/결과/논문/2026-12-01_논문.json"
+          "source": "v2_secretary/결과/논문/2026-12-02_논문.json"
         },
         "http429": {
           "val": 0,
-          "source": "v2_secretary/결과/논문/2026-12-01_논문.json"
+          "source": "v2_secretary/결과/논문/2026-12-02_논문.json"
         }
       },
       "cap": {
-        "val": 60,
-        "source": "v2_secretary/결과/논문/2026-12-01_논문.json"
+        "val": 150,
+        "source": "v2_secretary/결과/논문/2026-12-02_논문.json"
       },
       "secs": {
-        "val": 273,
-        "source": "v2_secretary/결과/논문/2026-12-01_논문.json"
+        "val": 690,
+        "source": "v2_secretary/결과/논문/2026-12-02_논문.json"
       },
       "no_ai": false,
       "notes": [
-        "arXiv eess.SY: 발표일 2026-11-26 → 2026-11-30 사이 빈 평일 2026-11-27 → API 보충 함(제출 2026-11-23~2026-12-01) · 88편 후보",
-        "1차 출처 몫: eess.SY 27/27 · cs.AI 13/21 · 허깅페이스 18/18 · 다학제검색 2/60"
+        "1차 출처 몫: eess.SY 46/67 · cs.AI 52/52 · 허깅페이스 41/45 · 다학제검색 11/150"
       ],
-      "source": "v2_secretary/결과/논문/2026-12-01_논문.json",
+      "source": "v2_secretary/결과/논문/2026-12-02_논문.json",
       "abstracts": {
         "file": "panel_abstracts.js",
-        "n": 261,
-        "source": "v2_secretary/결과/논문/초록/2026-12-01.json"
+        "n": 311,
+        "source": "v2_secretary/결과/논문/초록/2026-12-02.json"
       },
       "split": {
         "file": "panel_papers.js",
-        "n": 60
+        "n": 150
       }
     }
   },
@@ -20312,15 +25922,15 @@ window.PANEL_DATA = {
         "status_kind": "separate",
         "editable": "—",
         "source": "구간_주소표.md",
-        "line_in": "받음: [12월 1일(어제) 논문 — 이 화면 기준일(2026-12-02)보다 앞선 날, 오늘 논문은 논문 풀이 뒤] 새벽 바퀴 5-1(0콜)이 모으기 원본(arXiv·허깅페이스)으로 만든 새 논문 카드 261편",
+        "line_in": "받음: [12월 2일(오늘) 논문] 새벽 바퀴 5-1(0콜)이 모으기 원본(arXiv·허깅페이스)으로 만든 새 논문 카드 307편",
         "line_rule": "규칙: papers.py — 새벽 카드(0콜) → 새벽 바퀴가 끝나면 바로 v2-papers(백업 12:07·14:07)가 점수 순으로 편당 AI 1콜 풀이 + 근거 문장 원문 대조 (gate_rules/논문_설정·주제·키워드.txt)",
-        "line_out": "내보냄: 풀이 60편(새 카드 60 + 밀린 카드 0) · 새 카드 중 대기 201편 · AI 61콜(그날 합계) · 논문 파일 마지막으로 쓴 시각 2026-12-01 15:39 (v2_secretary/결과/논문/2026-12-01_논문.json)",
+        "line_out": "내보냄: 풀이 150편(새 카드 146 + 밀린 카드 4) · 새 카드 중 대기 161편 · AI 151콜(그날 합계) · 논문 파일 마지막으로 쓴 시각 2026-12-02 04:50 (v2_secretary/결과/논문/2026-12-02_논문.json)",
         "metrics": {
-          "in": 261,
-          "out": 60,
-          "calls": 61,
-          "secs": 273.0,
-          "num_source": "v2_secretary/결과/논문/2026-12-01_논문.json"
+          "in": 307,
+          "out": 150,
+          "calls": 151,
+          "secs": 690.0,
+          "num_source": "v2_secretary/결과/논문/2026-12-02_논문.json"
         }
       },
       {
