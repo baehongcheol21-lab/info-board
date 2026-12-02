@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;700&family=IBM+Plex+Sans+KR:wght@400;500;700&family=Noto+Sans+JP:wght@400;700&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="./jp_module.css?v=20261129n">
+<link rel="stylesheet" href="./jp_module.css?v=20261203c">
 <style>
 /* panel/index.html 5벌 옷 CSS 변수 그대로 이식 (자동 호환 검증용) */
 [data-theme="sticker"] {
@@ -178,7 +178,7 @@ body {
 <div class="pv-wrap">
   <header class="pv-bar">
     <div>
-      <div class="pv-title">일본어 학습기 (ADD-21-b 독립 모듈)</div>
+      <div class="pv-title">일본어 학습기 (초·중·상 3저장소 · 부수·어원 팩 · 동사 활용 드릴)</div>
       <div class="pv-sub" id="saveStatus">PC 저장소 연결 확인 중…</div>
     </div>
     <div class="pv-btns" id="themeBtns">
@@ -989,7 +989,7 @@ body {
   ]
 }
 </script>
-<script src="./jp_module.js?v=20261129o"></script>
+<script src="./jp_module.js?v=20261203b"></script>
 <script>
 (function () {
   var logEl = document.getElementById('actionLog');
@@ -1036,9 +1036,19 @@ body {
     };
   }
 
-  // jp_app_server.py compute_mastery()를 그대로 옮긴 것 (같은 기록 → 같은 숙달도)
+  // ── 12-03: PC 숙달도 스냅샷(jp_mastery_seed.json) 위에 이 기기 기록을 이어 쌓는다 ──
+  // 스냅샷 = PC jp_history.jsonl 앞 248줄을 계산한 결과 (마지막 줄 시각 2026-12-03 03:01:45, Claude 실측 대조 일치).
+  // 그 시각 이전 기록은 이미 스냅샷에 들어 있으므로 다시 세지 않는다 → PC 기록 파일을 통째로 가져와도 두 번 안 셈.
+  var SEED = null;
+  var SEED_CUTOFF_TS = '2026-12-03 03:01:45';
+  function cloneObj(o) { try { return JSON.parse(JSON.stringify(o || {})); } catch (e) { return {}; } }
+
+  // jp_app_server.py compute_mastery()를 그대로 옮긴 것 (같은 기록 → 같은 숙달도). 스냅샷이 있으면 거기서 시작.
   function computeMastery(rows) {
-    var cards = {}, daily = {};
+    var cards = SEED ? cloneObj(SEED.cards) : {};
+    var daily = SEED ? cloneObj(SEED.daily) : {};
+    var cutoff = SEED ? String(SEED.last_ts || SEED_CUTOFF_TS) : '';
+    var used = 0;
     var today = dayOf(new Date());
     function ensure(cid) {
       if (!cards[cid]) cards[cid] = { seen: 0, correct: 0, wrong: 0, streak: 0, wrong_streak: 0, status: '',
@@ -1047,6 +1057,8 @@ body {
     }
     rows.forEach(function (r) {
       if (!r || typeof r !== 'object') return;
+      if (cutoff && String(r.ts || '') <= cutoff) return;  // 스냅샷에 이미 든 기록
+      used += 1;
       var day = r.day || '', t = r.type || '', cid = r.id || '';
       var d = day ? (daily[day] = daily[day] || { total: 0, ok: 0, wrong: 0 }) : null;
       if (t === 'quiz_answer' && cid) {
@@ -1074,12 +1086,16 @@ body {
       else if (st.streak >= 3) st.level = 'familiar';
       else st.level = 'learning';
     });
-    return { today: today, total_events: rows.length, history_file: '이 기기 브라우저 저장소', cards: cards, daily: daily };
+    return { today: today, total_events: (SEED ? (SEED.total_events || 0) : 0) + used, history_file: '이 기기 브라우저 저장소',
+      cards: cards, daily: daily, local_used: used };
   }
 
   function localStatus(extra) {
     var n = loadLocalEvents().length;
-    statusEl.textContent = '이 기기에 저장 중 (브라우저 저장소 · 누적 ' + n + '건)' + (extra ? ' · ' + extra : '');
+    var head = SEED
+      ? 'PC 진도 ' + (SEED.total_events || 0) + '건(' + SEED_CUTOFF_TS.slice(5, 16) + '까지) + 이 기기 기록 ' + n + '건'
+      : '이 기기에 저장 중 (브라우저 저장소 · 누적 ' + n + '건)';
+    statusEl.textContent = head + (extra ? ' · ' + extra : '');
   }
 
   function pushMastery(st) {
@@ -1207,8 +1223,11 @@ body {
         incoming.forEach(function (r) { var k = evKey(r); if (!seen[k]) { seen[k] = 1; cur.push(r); added++; } });
         cur.sort(function (a, b) { return String(a.ts).localeCompare(String(b.ts)); });
         if (!saveLocalEvents(cur)) { alert('저장 실패 — 이 브라우저가 저장소를 막고 있어요.'); return; }
-        pushMastery(computeMastery(cur));
-        localStatus('가져옴 ' + added + '건 (겹친 ' + (incoming.length - added) + '건 건너뜀)');
+        var mm = computeMastery(cur);
+        pushMastery(mm);
+        var oldN = SEED ? incoming.filter(function (r) { return String(r.ts || '') <= SEED_CUTOFF_TS; }).length : 0;
+        localStatus('가져옴 ' + added + '건 (겹친 ' + (incoming.length - added) + '건 건너뜀' +
+          (oldN ? ', PC 진도에 이미 든 ' + oldN + '건은 다시 안 셈' : '') + ')');
       } catch (e) { alert('가져오기 실패: ' + e.message); }
     };
     rd.onerror = function () { alert('파일을 읽지 못했어요.'); };
@@ -1227,26 +1246,40 @@ body {
     });
   });
 
-  function mountAll(data, mastery, etymology) {
+  function mountAll(decks, mastery, etymology) {
+    try { if (instStrip && instStrip.unmount) instStrip.unmount(); } catch (e) {}
+    try { if (instDeck && instDeck.unmount) instDeck.unmount(); } catch (e) {}
     instStrip = window.StudyModules.jp.mount(document.getElementById('slotStrip'), {
-      data: data,
+      decks: decks,
       mastery: mastery,
       mode: 'strip',
       todayIndex: 0,
       onAction: handleAction
     });
     instDeck = window.StudyModules.jp.mount(document.getElementById('slotDeck'), {
-      data: data,
+      decks: decks,
       etymology: etymology,
       mastery: mastery,
       mode: 'deck',
+      defaultTier: 'beginner',
       onAction: handleAction
     });
   }
 
-  // 데이터 + PC 숙달도 장부 + 부수·어원 팩 동시 로드 (캐시 방지)
+  function fetchJsonOptional(url) {
+    try {
+      return fetch(url, { cache: 'no-store' })
+        .then(function (r) { if (!r.ok) return null; return r.json(); })
+        .catch(function () { return null; });
+    } catch (e) { return Promise.resolve(null); }
+  }
+
+  // 12-03: 3저장소(초·중·상) 덱 + PC 숙달도 스냅샷 + 부수·어원 팩 동시 로드 (캐시 방지)
+  var bust = '?v=20261203';
   Promise.all([
-    fetch('./jp_data.json?v=20261129a', { cache: 'no-store' }).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }),
+    fetchJsonOptional('./jp_deck_beginner.json' + bust),
+    fetchJsonOptional('./jp_deck_intermediate.json' + bust),
+    fetchJsonOptional('./jp_deck_advanced.json' + bust),
     // 깃허브 페이지(github.io)에는 PC 서버가 없으니 묻지 않고 바로 이 기기 저장으로 (빨간 404 줄 방지)
     (/\.github\.io$/i.test(location.hostname) || location.protocol === 'file:'
       ? Promise.reject(new Error('no-api'))
@@ -1256,22 +1289,35 @@ body {
         statusEl.textContent = 'PC 영구 저장 연결됨 (' + st.history_file + ' · 누적 ' + st.total_events + '건)';
         return st;
       })
-      .catch(function () {
-        serverAlive = false;
-        localStatus();
-        return computeMastery(loadLocalEvents());
-      }),
-    fetch('./jp_kanji_etymology.json?v=20261129m', { cache: 'no-store' }).then(function (r) { if (!r.ok) return null; return r.json(); }).catch(function () { return null; })
+      .catch(function () { serverAlive = false; return null; }),
+    fetchJsonOptional('./jp_kanji_etymology.json' + bust),
+    fetchJsonOptional('./jp_mastery_seed.json' + bust)
   ])
-    .then(function (triple) {
-      mountAll(triple[0], triple[1], triple[2]);
+    .then(function (res) {
+      var beg = res[0], mid = res[1], adv = res[2];
+      if (!beg && !mid && !adv) throw new Error('no-decks');
+      var mastery = res[3];
+      if (!serverAlive) {
+        var seed = res[5];
+        SEED = (seed && seed.cards && typeof seed.cards === 'object') ? seed : null;
+        mastery = computeMastery(loadLocalEvents());
+        localStatus(SEED ? '' : 'PC 진도 스냅샷을 못 읽음');
+      }
+      mountAll({
+        beginner: beg || { cards: [] },
+        intermediate: mid || { cards: [] },
+        advanced: adv || { cards: [] }
+      }, mastery, res[4]);
     })
     .catch(function () {
       var fb = document.getElementById('jpFallbackData');
       if (!fb) return;
       serverAlive = false;
-      localStatus('단어 파일을 못 읽어 내장 사본 사용');
-      try { mountAll(JSON.parse(fb.textContent), computeMastery(loadLocalEvents()), null); } catch (e) {}
+      localStatus('단어 파일을 못 읽어 내장 사본(손필기 52장) 사용');
+      try {
+        mountAll({ beginner: { cards: [] }, intermediate: JSON.parse(fb.textContent), advanced: { cards: [] } },
+          computeMastery(loadLocalEvents()), null);
+      } catch (e) {}
     });
 })();
 </script>

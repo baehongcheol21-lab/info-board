@@ -1,0 +1,5435 @@
+{
+  "schema_version": "2.0",
+  "tier": "beginner",
+  "label": "초급덱",
+  "source_note": "일본어 필수 동사 200개 + 초급 명사·숙어 (동사 활용 드릴 + 부수·어원 연동)",
+  "types": {
+    "jukugo": "2글자 숙어",
+    "noun": "명사·관용구",
+    "adj": "형용사 파생",
+    "verb": "동사"
+  },
+  "cards": [
+    {
+      "id": "jp-b001",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "教える",
+      "meaning": "가르치다",
+      "reading_ko": "오시에루",
+      "reading_kana": "おしえる",
+      "rule_tag": "2류(1단)",
+      "kanji": [
+        {
+          "char": "教",
+          "kr_hun": "가르칠",
+          "kr_eum": "교",
+          "jp_kun": "おしえる",
+          "jp_on": "キョウ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b002",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "歩く",
+      "meaning": "걷다",
+      "reading_ko": "아루쿠",
+      "reading_kana": "あるく",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "歩",
+          "kr_hun": "걸을",
+          "kr_eum": "보",
+          "jp_kun": "あるく",
+          "jp_on": "ホ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b003",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "待つ",
+      "meaning": "기다리다",
+      "reading_ko": "마츠",
+      "reading_kana": "まつ",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "待",
+          "kr_hun": "기다릴",
+          "kr_eum": "대",
+          "jp_kun": "まつ",
+          "jp_on": "タイ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b004",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "出す",
+      "meaning": "내다",
+      "reading_ko": "다스",
+      "reading_kana": "だす",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "出",
+          "kr_hun": "날",
+          "kr_eum": "출",
+          "jp_kun": "でる·だす",
+          "jp_on": "シュツ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b005",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "降りる",
+      "meaning": "내리다",
+      "reading_ko": "오리루",
+      "reading_kana": "おりる",
+      "rule_tag": "2류(1단)",
+      "kanji": [
+        {
+          "char": "降",
+          "kr_hun": "내릴",
+          "kr_eum": "강",
+          "jp_kun": "おりる·おろす",
+          "jp_on": "コウ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b006",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "遊ぶ",
+      "meaning": "놀다",
+      "reading_ko": "아소부",
+      "reading_kana": "あそぶ",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "遊",
+          "kr_hun": "놀",
+          "kr_eum": "유",
+          "jp_kun": "あそぶ",
+          "jp_on": "ユウ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b007",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "閉める",
+      "meaning": "닫다",
+      "reading_ko": "시메루",
+      "reading_kana": "しめる",
+      "rule_tag": "2류(1단)",
+      "kanji": [
+        {
+          "char": "閉",
+          "kr_hun": "닫을",
+          "kr_eum": "폐",
+          "jp_kun": "しめる·しまる",
+          "jp_on": "ヘイ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b008",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1_exc"
+      ],
+      "vgroup": "1_exc",
+      "head": "走る",
+      "meaning": "달리다",
+      "reading_ko": "하시루",
+      "reading_kana": "はしる",
+      "rule_tag": "예외 1류",
+      "kanji": [
+        {
+          "char": "走",
+          "kr_hun": "달릴",
+          "kr_eum": "주",
+          "jp_kun": "はしる",
+          "jp_on": "ソウ"
+        }
+      ],
+      "margin_note": "예외 1류(5단): ~いる 형태지만 1류처럼 走ります·走らない·走って"
+    },
+    {
+      "id": "jp-b009",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1_exc"
+      ],
+      "vgroup": "1_exc",
+      "head": "帰る",
+      "meaning": "돌아가다",
+      "reading_ko": "카에루",
+      "reading_kana": "かえる",
+      "rule_tag": "예외 1류",
+      "kanji": [
+        {
+          "char": "帰",
+          "kr_hun": "돌아갈",
+          "kr_eum": "귀",
+          "jp_kun": "かえる",
+          "jp_on": "キ"
+        }
+      ],
+      "margin_note": "예외 1류(5단): 変える(2류, 바꾸다)와 발음 같지만 帰ります·帰らない·帰って"
+    },
+    {
+      "id": "jp-b010",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "回す",
+      "meaning": "돌리다",
+      "reading_ko": "마와스",
+      "reading_kana": "まわす",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "回",
+          "kr_hun": "돌",
+          "kr_eum": "회",
+          "jp_kun": "まわる·まわす",
+          "jp_on": "カイ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b011",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "聞く",
+      "meaning": "듣다",
+      "reading_ko": "키쿠",
+      "reading_kana": "きく",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "聞",
+          "kr_hun": "들을",
+          "kr_eum": "문",
+          "jp_kun": "きく",
+          "jp_on": "ブン·モン"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b012",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1_exc"
+      ],
+      "vgroup": "1_exc",
+      "head": "入る",
+      "meaning": "들어가다",
+      "reading_ko": "하이루",
+      "reading_kana": "はいる",
+      "rule_tag": "예외 1류",
+      "kanji": [
+        {
+          "char": "入",
+          "kr_hun": "들",
+          "kr_eum": "입",
+          "jp_kun": "いる·はいる",
+          "jp_on": "ニュウ"
+        }
+      ],
+      "margin_note": "예외 1류(5단): ~いる 형태지만 入ります·入らない·入って"
+    },
+    {
+      "id": "jp-b013",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "飲む",
+      "meaning": "마시다",
+      "reading_ko": "노무",
+      "reading_kana": "のむ",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "飲",
+          "kr_hun": "마실",
+          "kr_eum": "음",
+          "jp_kun": "のむ",
+          "jp_on": "イン"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b014",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "会う",
+      "meaning": "만나다",
+      "reading_ko": "아우",
+      "reading_kana": "あう",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "会",
+          "kr_hun": "모일",
+          "kr_eum": "회",
+          "jp_kun": "あう",
+          "jp_on": "カイ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b015",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "作る",
+      "meaning": "만들다",
+      "reading_ko": "츠쿠루",
+      "reading_kana": "つくる",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "作",
+          "kr_hun": "지을",
+          "kr_eum": "작",
+          "jp_kun": "つくる",
+          "jp_on": "サク"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b016",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "食べる",
+      "meaning": "먹다",
+      "reading_ko": "타베루",
+      "reading_kana": "たべる",
+      "rule_tag": "2류(1단)",
+      "kanji": [
+        {
+          "char": "食",
+          "kr_hun": "먹을",
+          "kr_eum": "식",
+          "jp_kun": "たべる",
+          "jp_on": "ショク"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b017",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "押す",
+      "meaning": "밀다",
+      "reading_ko": "오스",
+      "reading_kana": "おす",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "押",
+          "kr_hun": "누를",
+          "kr_eum": "압",
+          "jp_kun": "おす",
+          "jp_on": "オウ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b018",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "信じる",
+      "meaning": "믿다",
+      "reading_ko": "신지루",
+      "reading_kana": "しんじる",
+      "rule_tag": "2류(1단)",
+      "kanji": [
+        {
+          "char": "信",
+          "kr_hun": "믿을",
+          "kr_eum": "신",
+          "jp_kun": "",
+          "jp_on": "シン"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b019",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "変える",
+      "meaning": "바꾸다",
+      "reading_ko": "카에루",
+      "reading_kana": "かえる",
+      "rule_tag": "2류(1단)",
+      "kanji": [
+        {
+          "char": "変",
+          "kr_hun": "변할",
+          "kr_eum": "변",
+          "jp_kun": "かわる·かえる",
+          "jp_on": "ヘン"
+        }
+      ],
+      "margin_note": "2류 동사: 帰る(예외 1류, 돌아가다)와 동음이의어 구분 주의"
+    },
+    {
+      "id": "jp-b020",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "もらう",
+      "meaning": "받다",
+      "reading_ko": "모라우",
+      "reading_kana": "もらう",
+      "rule_tag": "1류(5단)",
+      "kanji": [],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b021",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "捨てる",
+      "meaning": "버리다",
+      "reading_ko": "스테루",
+      "reading_kana": "すてる",
+      "rule_tag": "2류(1단)",
+      "kanji": [
+        {
+          "char": "捨",
+          "kr_hun": "버릴",
+          "kr_eum": "사",
+          "jp_kun": "すてる",
+          "jp_on": "シャ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b022",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "見る",
+      "meaning": "보다",
+      "reading_ko": "미루",
+      "reading_kana": "みる",
+      "rule_tag": "2류(1단)",
+      "kanji": [
+        {
+          "char": "見",
+          "kr_hun": "볼",
+          "kr_eum": "견",
+          "jp_kun": "みる",
+          "jp_on": "ケン"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b023",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "送る",
+      "meaning": "보내다",
+      "reading_ko": "오쿠루",
+      "reading_kana": "おくる",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "送",
+          "kr_hun": "보낼",
+          "kr_eum": "송",
+          "jp_kun": "おくる",
+          "jp_on": "ソウ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b024",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "呼ぶ",
+      "meaning": "부르다",
+      "reading_ko": "요부",
+      "reading_kana": "よぶ",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "呼",
+          "kr_hun": "부를",
+          "kr_eum": "호",
+          "jp_kun": "よぶ",
+          "jp_on": "コ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b025",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "借りる",
+      "meaning": "빌리다",
+      "reading_ko": "카리루",
+      "reading_kana": "かりる",
+      "rule_tag": "2류(1단)",
+      "kanji": [
+        {
+          "char": "借",
+          "kr_hun": "빌릴",
+          "kr_eum": "차",
+          "jp_kun": "かりる",
+          "jp_on": "シャク"
+        }
+      ],
+      "margin_note": "2류 동사: '빌리다' (참고: '빌려주다'는 貸す·카스)"
+    },
+    {
+      "id": "jp-b026",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "買う",
+      "meaning": "사다",
+      "reading_ko": "카우",
+      "reading_kana": "かう",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "買",
+          "kr_hun": "살",
+          "kr_eum": "매",
+          "jp_kun": "かう",
+          "jp_on": "バイ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b027",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "考える",
+      "meaning": "생각하다",
+      "reading_ko": "칸가에루",
+      "reading_kana": "かんがえる",
+      "rule_tag": "2류(1단)",
+      "kanji": [
+        {
+          "char": "考",
+          "kr_hun": "생각할",
+          "kr_eum": "고",
+          "jp_kun": "かんがえる",
+          "jp_on": "コウ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b028",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "急ぐ",
+      "meaning": "서두르다",
+      "reading_ko": "이소구",
+      "reading_kana": "いそぐ",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "急",
+          "kr_hun": "급할",
+          "kr_eum": "급",
+          "jp_kun": "いそぐ",
+          "jp_on": "キュウ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b029",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "休む",
+      "meaning": "쉬다",
+      "reading_ko": "야스무",
+      "reading_kana": "やすむ",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "休",
+          "kr_hun": "쉴",
+          "kr_eum": "휴",
+          "jp_kun": "야스무",
+          "jp_on": "큐우"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b030",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "書く",
+      "meaning": "쓰다",
+      "reading_ko": "카쿠",
+      "reading_kana": "かく",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "書",
+          "kr_hun": "쓸",
+          "kr_eum": "서",
+          "jp_kun": "かく",
+          "jp_on": "ショ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b031",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "洗う",
+      "meaning": "씻다",
+      "reading_ko": "아라우",
+      "reading_kana": "あらう",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "洗",
+          "kr_hun": "씻을",
+          "kr_eum": "세",
+          "jp_kun": "あらう",
+          "jp_on": "セン"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b032",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1_exc"
+      ],
+      "vgroup": "1_exc",
+      "head": "知る",
+      "meaning": "알다",
+      "reading_ko": "시루",
+      "reading_kana": "しる",
+      "rule_tag": "예외 1류",
+      "kanji": [
+        {
+          "char": "知",
+          "kr_hun": "알",
+          "kr_eum": "지",
+          "jp_kun": "しる",
+          "jp_on": "チ"
+        }
+      ],
+      "margin_note": "예외 1류(5단): ~いる 형태지만 知ります·知らない·知って"
+    },
+    {
+      "id": "jp-b033",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "開ける",
+      "meaning": "열다",
+      "reading_ko": "아케루",
+      "reading_kana": "あける",
+      "rule_tag": "2류(1단)",
+      "kanji": [
+        {
+          "char": "開",
+          "kr_hun": "열",
+          "kr_eum": "개",
+          "jp_kun": "あける·あく",
+          "jp_on": "カイ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b034",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-3_kuru"
+      ],
+      "vgroup": "3_kuru",
+      "head": "来る",
+      "meaning": "오다",
+      "reading_ko": "쿠루",
+      "reading_kana": "くる",
+      "rule_tag": "3류(来る)",
+      "kanji": [
+        {
+          "char": "来",
+          "kr_hun": "올",
+          "kr_eum": "래",
+          "jp_kun": "くる",
+          "jp_on": "ライ"
+        }
+      ],
+      "margin_note": "3류 불규칙(카행 변격): 来ます(き)·来ない(こ)·来て(き)·来られる(こ)·来よう(こ)·来い(こ)"
+    },
+    {
+      "id": "jp-b035",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "話す",
+      "meaning": "이야기하다",
+      "reading_ko": "하나스",
+      "reading_kana": "はなす",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "話",
+          "kr_hun": "말씀",
+          "kr_eum": "화",
+          "jp_kun": "はなす",
+          "jp_on": "ワ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b036",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "起きる",
+      "meaning": "일어나다",
+      "reading_ko": "오키루",
+      "reading_kana": "おきる",
+      "rule_tag": "2류(1단)",
+      "kanji": [
+        {
+          "char": "起",
+          "kr_hun": "일어날",
+          "kr_eum": "기",
+          "jp_kun": "おきる",
+          "jp_on": "キ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b037",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "読む",
+      "meaning": "읽다",
+      "reading_ko": "요무",
+      "reading_kana": "よむ",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "読",
+          "kr_hun": "읽을",
+          "kr_eum": "독",
+          "jp_kun": "よむ",
+          "jp_on": "ドク"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b038",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "着る",
+      "meaning": "입다",
+      "reading_ko": "키루",
+      "reading_kana": "きる",
+      "rule_tag": "2류(1단)",
+      "kanji": [
+        {
+          "char": "着",
+          "kr_hun": "붙을",
+          "kr_eum": "착",
+          "jp_kun": "츠쿠",
+          "jp_on": "챠쿠"
+        }
+      ],
+      "margin_note": "2류 동사: 切る(예외 1류, 자르다)와 동음이의어 구분 주의"
+    },
+    {
+      "id": "jp-b039",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "忘れる",
+      "meaning": "잊다",
+      "reading_ko": "와스레루",
+      "reading_kana": "わすれる",
+      "rule_tag": "2류(1단)",
+      "kanji": [
+        {
+          "char": "忘",
+          "kr_hun": "잊을",
+          "kr_eum": "망",
+          "jp_kun": "わすれる",
+          "jp_on": "ボウ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b040",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "寝る",
+      "meaning": "자다",
+      "reading_ko": "네루",
+      "reading_kana": "ねる",
+      "rule_tag": "2류(1단)",
+      "kanji": [
+        {
+          "char": "寝",
+          "kr_hun": "잘",
+          "kr_eum": "침",
+          "jp_kun": "ねる",
+          "jp_on": "シン"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b041",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1_exc"
+      ],
+      "vgroup": "1_exc",
+      "head": "切る",
+      "meaning": "자르다",
+      "reading_ko": "키루",
+      "reading_kana": "きる",
+      "rule_tag": "예외 1류",
+      "kanji": [
+        {
+          "char": "切",
+          "kr_hun": "끊을",
+          "kr_eum": "절",
+          "jp_kun": "きる",
+          "jp_on": "セツ"
+        }
+      ],
+      "margin_note": "예외 1류(5단): 着る(2류, 입다)와 발음 같지만 切ります·切らない·切って"
+    },
+    {
+      "id": "jp-b042",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "あげる",
+      "meaning": "주다",
+      "reading_ko": "아게루",
+      "reading_kana": "あげる",
+      "rule_tag": "2류(1단)",
+      "kanji": [],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b043",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "死ぬ",
+      "meaning": "죽다",
+      "reading_ko": "시누",
+      "reading_kana": "しぬ",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "死",
+          "kr_hun": "죽을",
+          "kr_eum": "사",
+          "jp_kun": "しぬ",
+          "jp_on": "シ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b044",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "乗る",
+      "meaning": "타다",
+      "reading_ko": "노루",
+      "reading_kana": "のる",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "乗",
+          "kr_hun": "탈",
+          "kr_eum": "승",
+          "jp_kun": "のる",
+          "jp_on": "ジョウ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b045",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "売る",
+      "meaning": "팔다",
+      "reading_ko": "우루",
+      "reading_kana": "うる",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "売",
+          "kr_hun": "팔",
+          "kr_eum": "매",
+          "jp_kun": "うる",
+          "jp_on": "バイ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b046",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1_exc"
+      ],
+      "vgroup": "1_exc",
+      "head": "要る",
+      "meaning": "필요하다",
+      "reading_ko": "이루",
+      "reading_kana": "いる",
+      "rule_tag": "예외 1류",
+      "kanji": [
+        {
+          "char": "要",
+          "kr_hun": "요긴할",
+          "kr_eum": "요",
+          "jp_kun": "いる",
+          "jp_on": "ヨウ"
+        }
+      ],
+      "margin_note": "예외 1류(5단): いる(2류, 있다)와 발음 같지만 要ります·要らない·要って"
+    },
+    {
+      "id": "jp-b047",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "泳ぐ",
+      "meaning": "헤엄치다",
+      "reading_ko": "오요구",
+      "reading_kana": "およぐ",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "泳",
+          "kr_hun": "헤엄칠",
+          "kr_eum": "영",
+          "jp_kun": "およぐ",
+          "jp_on": "エイ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b048",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "行く",
+      "meaning": "가다",
+      "reading_ko": "이쿠",
+      "reading_kana": "いく",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "行",
+          "kr_hun": "갈",
+          "kr_eum": "행",
+          "jp_kun": "いく",
+          "jp_on": "コウ·ギョウ"
+        }
+      ],
+      "margin_note": "て형 특수 예외: く 어미지만 行いて가 아니라 行って (촉음편)"
+    },
+    {
+      "id": "jp-b049",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "調べる",
+      "meaning": "조사하다",
+      "reading_ko": "시라베루",
+      "reading_kana": "しらべる",
+      "rule_tag": "2류(1단)",
+      "kanji": [
+        {
+          "char": "調",
+          "kr_hun": "고를",
+          "kr_eum": "조",
+          "jp_kun": "しらべる",
+          "jp_on": "チョウ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b050",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "持つ",
+      "meaning": "가지다/들다",
+      "reading_ko": "모츠",
+      "reading_kana": "もつ",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "持",
+          "kr_hun": "가질",
+          "kr_eum": "지",
+          "jp_kun": "もつ",
+          "jp_on": "ジ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b051",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "乗り換える",
+      "meaning": "갈아타다",
+      "reading_ko": "노리카에루",
+      "reading_kana": "のりかえる",
+      "rule_tag": "2류(1단)",
+      "kanji": [
+        {
+          "char": "乗",
+          "kr_hun": "탈",
+          "kr_eum": "승",
+          "jp_kun": "のる",
+          "jp_on": "ジョウ"
+        },
+        {
+          "char": "換",
+          "kr_hun": "바꿀",
+          "kr_eum": "환",
+          "jp_kun": "かえる",
+          "jp_on": "カン"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b052",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "渡る",
+      "meaning": "건너다",
+      "reading_ko": "와타루",
+      "reading_kana": "わたる",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "渡",
+          "kr_hun": "건널",
+          "kr_eum": "도",
+          "jp_kun": "わたる·わたす",
+          "jp_on": "ト"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b053",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "かける",
+      "meaning": "걸다/쓰다(안경)",
+      "reading_ko": "카케루",
+      "reading_kana": "かける",
+      "rule_tag": "2류(1단)",
+      "kanji": [],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b054",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "決める",
+      "meaning": "결정하다/정하다",
+      "reading_ko": "키메루",
+      "reading_kana": "きめる",
+      "rule_tag": "2류(1단)",
+      "kanji": [
+        {
+          "char": "決",
+          "kr_hun": "결단할",
+          "kr_eum": "결",
+          "jp_kun": "きめる",
+          "jp_on": "ケツ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b055",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-3_suru"
+      ],
+      "vgroup": "3_suru",
+      "head": "結婚する",
+      "meaning": "결혼하다",
+      "reading_ko": "켓콘스루",
+      "reading_kana": "けっこんする",
+      "rule_tag": "3류(する)",
+      "kanji": [
+        {
+          "char": "結",
+          "kr_hun": "맺을",
+          "kr_eum": "결",
+          "jp_kun": "むすぶ",
+          "jp_on": "ケツ"
+        },
+        {
+          "char": "婚",
+          "kr_hun": "혼인할",
+          "kr_eum": "혼",
+          "jp_kun": "",
+          "jp_on": "コン"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b056",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-3_suru"
+      ],
+      "vgroup": "3_suru",
+      "head": "勉強する",
+      "meaning": "공부하다",
+      "reading_ko": "벤쿄오스루",
+      "reading_kana": "べんきょうする",
+      "rule_tag": "3류(する)",
+      "kanji": [
+        {
+          "char": "勉",
+          "kr_hun": "힘쓸",
+          "kr_eum": "면",
+          "jp_kun": "",
+          "jp_on": "ベン"
+        },
+        {
+          "char": "強",
+          "kr_hun": "강할",
+          "kr_eum": "강",
+          "jp_kun": "つよい",
+          "jp_on": "キョウ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b057",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "覚える",
+      "meaning": "기억하다/외우다",
+      "reading_ko": "오보에루",
+      "reading_kana": "おぼえる",
+      "rule_tag": "2류(1단)",
+      "kanji": [
+        {
+          "char": "覚",
+          "kr_hun": "깨달을",
+          "kr_eum": "각",
+          "jp_kun": "おぼえる",
+          "jp_on": "カク"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b058",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "取り出す",
+      "meaning": "꺼내다",
+      "reading_ko": "토리다스",
+      "reading_kana": "とりだす",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "取",
+          "kr_hun": "가질",
+          "kr_eum": "취",
+          "jp_kun": "とる",
+          "jp_on": "シュ"
+        },
+        {
+          "char": "出",
+          "kr_hun": "날",
+          "kr_eum": "출",
+          "jp_kun": "でる·だす",
+          "jp_on": "シュツ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b059",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "消す",
+      "meaning": "끄다/지우다",
+      "reading_ko": "케스",
+      "reading_kana": "けす",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "消",
+          "kr_hun": "사라질",
+          "kr_eum": "소",
+          "jp_kun": "けす",
+          "jp_on": "ショウ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b060",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "終わる",
+      "meaning": "끝나다",
+      "reading_ko": "오와루",
+      "reading_kana": "おわる",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "終",
+          "kr_hun": "마칠",
+          "kr_eum": "종",
+          "jp_kun": "おわる",
+          "jp_on": "シュウ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b061",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "出る",
+      "meaning": "나가다/나오다",
+      "reading_ko": "데루",
+      "reading_kana": "でる",
+      "rule_tag": "2류(1단)",
+      "kanji": [
+        {
+          "char": "出",
+          "kr_hun": "날",
+          "kr_eum": "출",
+          "jp_kun": "でる·だす",
+          "jp_on": "シュツ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b062",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "飛ぶ",
+      "meaning": "날다",
+      "reading_ko": "토부",
+      "reading_kana": "とぶ",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "飛",
+          "kr_hun": "날",
+          "kr_eum": "비",
+          "jp_kun": "とぶ",
+          "jp_on": "ヒ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b063",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "入れる",
+      "meaning": "넣다",
+      "reading_ko": "이레루",
+      "reading_kana": "いれる",
+      "rule_tag": "2류(1단)",
+      "kanji": [
+        {
+          "char": "入",
+          "kr_hun": "들",
+          "kr_eum": "입",
+          "jp_kun": "いる·はいる",
+          "jp_on": "ニュウ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b064",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "歌う",
+      "meaning": "노래하다",
+      "reading_ko": "우타우",
+      "reading_kana": "うたう",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "歌",
+          "kr_hun": "노래",
+          "kr_eum": "가",
+          "jp_kun": "うた·うたう",
+          "jp_on": "カ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b065",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "置く",
+      "meaning": "놓다/두다",
+      "reading_ko": "오쿠",
+      "reading_kana": "おく",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "置",
+          "kr_hun": "둘",
+          "kr_eum": "치",
+          "jp_kun": "おく",
+          "jp_on": "チ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b066",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "撮る",
+      "meaning": "찍다(사진)",
+      "reading_ko": "토루",
+      "reading_kana": "とる",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "撮",
+          "kr_hun": "찍을",
+          "kr_eum": "촬",
+          "jp_kun": "とる",
+          "jp_on": "サツ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b067",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "答える",
+      "meaning": "대답하다",
+      "reading_ko": "코타에루",
+      "reading_kana": "こたえる",
+      "rule_tag": "2류(1단)",
+      "kanji": [
+        {
+          "char": "答",
+          "kr_hun": "대답할",
+          "kr_eum": "답",
+          "jp_kun": "こたえる",
+          "jp_on": "トウ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b068",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "手伝う",
+      "meaning": "돕다/거들다",
+      "reading_ko": "테츠다우",
+      "reading_kana": "てつだう",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "手",
+          "kr_hun": "손",
+          "kr_eum": "수",
+          "jp_kun": "테",
+          "jp_on": "슈"
+        },
+        {
+          "char": "伝",
+          "kr_hun": "전할",
+          "kr_eum": "전",
+          "jp_kun": "つたえる",
+          "jp_on": "デン"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b069",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "返す",
+      "meaning": "돌려주다/반납하다",
+      "reading_ko": "카에스",
+      "reading_kana": "かえす",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "返",
+          "kr_hun": "돌아올",
+          "kr_eum": "반",
+          "jp_kun": "かえす",
+          "jp_on": "ヘン"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b070",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "着く",
+      "meaning": "도착하다",
+      "reading_ko": "츠쿠",
+      "reading_kana": "つく",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "着",
+          "kr_hun": "붙을",
+          "kr_eum": "착",
+          "jp_kun": "츠쿠",
+          "jp_on": "챠쿠"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b071",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "迎える",
+      "meaning": "마중 나가다/맞이하다",
+      "reading_ko": "무카에루",
+      "reading_kana": "むかえる",
+      "rule_tag": "2류(1단)",
+      "kanji": [
+        {
+          "char": "迎",
+          "kr_hun": "맞을",
+          "kr_eum": "영",
+          "jp_kun": "むかえる",
+          "jp_on": "ゲイ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b072",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "言う",
+      "meaning": "말하다",
+      "reading_ko": "이우",
+      "reading_kana": "いう",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "言",
+          "kr_hun": "말씀",
+          "kr_eum": "언",
+          "jp_kun": "いう",
+          "jp_on": "ゲン·ゴン"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b073",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "止める",
+      "meaning": "멈추다/세우다(타동사)",
+      "reading_ko": "토메루",
+      "reading_kana": "とめる",
+      "rule_tag": "2류(1단)",
+      "kanji": [
+        {
+          "char": "止",
+          "kr_hun": "그칠",
+          "kr_eum": "지",
+          "jp_kun": "とまる·とめる",
+          "jp_on": "シ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b074",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "止まる",
+      "meaning": "멈추다(자동사)",
+      "reading_ko": "토마루",
+      "reading_kana": "とまる",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "止",
+          "kr_hun": "그칠",
+          "kr_eum": "지",
+          "jp_kun": "とまる·とめる",
+          "jp_on": "シ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b075",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "分かる",
+      "meaning": "알다/이해하다",
+      "reading_ko": "와카루",
+      "reading_kana": "わかる",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "分",
+          "kr_hun": "나눌",
+          "kr_eum": "분",
+          "jp_kun": "わける·わかる",
+          "jp_on": "ブン·フン"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b076",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "浴びる",
+      "meaning": "목욕하다/뒤집어쓰다",
+      "reading_ko": "아비루",
+      "reading_kana": "あびる",
+      "rule_tag": "2류(1단)",
+      "kanji": [
+        {
+          "char": "浴",
+          "kr_hun": "목욕할",
+          "kr_eum": "욕",
+          "jp_kun": "あびる",
+          "jp_on": "ヨク"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b077",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-3_suru"
+      ],
+      "vgroup": "3_suru",
+      "head": "質問する",
+      "meaning": "질문하다",
+      "reading_ko": "시츠몬스루",
+      "reading_kana": "しつもんする",
+      "rule_tag": "3류(する)",
+      "kanji": [
+        {
+          "char": "質",
+          "kr_hun": "바탕",
+          "kr_eum": "질",
+          "jp_kun": "",
+          "jp_on": "シツ"
+        },
+        {
+          "char": "問",
+          "kr_hun": "물을",
+          "kr_eum": "문",
+          "jp_kun": "とう",
+          "jp_on": "モン"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b078",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "脱ぐ",
+      "meaning": "벗다",
+      "reading_ko": "누구",
+      "reading_kana": "ぬぐ",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "脱",
+          "kr_hun": "벗을",
+          "kr_eum": "탈",
+          "jp_kun": "ぬぐ",
+          "jp_on": "ダツ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b079",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "見せる",
+      "meaning": "보여주다",
+      "reading_ko": "미세루",
+      "reading_kana": "みせる",
+      "rule_tag": "2류(1단)",
+      "kanji": [
+        {
+          "char": "見",
+          "kr_hun": "볼",
+          "kr_eum": "견",
+          "jp_kun": "みる",
+          "jp_on": "ケン"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b080",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "貸す",
+      "meaning": "빌려주다",
+      "reading_ko": "카스",
+      "reading_kana": "かす",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "貸",
+          "kr_hun": "빌려줄",
+          "kr_eum": "대",
+          "jp_kun": "かす",
+          "jp_on": "タイ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b081",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "住む",
+      "meaning": "살다/거주하다",
+      "reading_ko": "스무",
+      "reading_kana": "すむ",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "住",
+          "kr_hun": "살",
+          "kr_eum": "주",
+          "jp_kun": "すむ",
+          "jp_on": "ジュウ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b082",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "立つ",
+      "meaning": "서다",
+      "reading_ko": "타츠",
+      "reading_kana": "たつ",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "立",
+          "kr_hun": "설",
+          "kr_eum": "립",
+          "jp_kun": "たつ",
+          "jp_on": "リツ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b083",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "始める",
+      "meaning": "시작하다",
+      "reading_ko": "하지메루",
+      "reading_kana": "はじめる",
+      "rule_tag": "2류(1단)",
+      "kanji": [
+        {
+          "char": "始",
+          "kr_hun": "비로소",
+          "kr_eum": "시",
+          "jp_kun": "はじめる·はじまる",
+          "jp_on": "シ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b084",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "座る",
+      "meaning": "앉다",
+      "reading_ko": "스와루",
+      "reading_kana": "すわる",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "座",
+          "kr_hun": "자리",
+          "kr_eum": "좌",
+          "jp_kun": "すわる",
+          "jp_on": "ザ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b085",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "働く",
+      "meaning": "일하다",
+      "reading_ko": "하타라쿠",
+      "reading_kana": "はたらく",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "働",
+          "kr_hun": "일할",
+          "kr_eum": "동",
+          "jp_kun": "はたらく",
+          "jp_on": "ドウ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b086",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "ある",
+      "meaning": "있다(무생물)",
+      "reading_ko": "아루",
+      "reading_kana": "ある",
+      "rule_tag": "1류(5단)",
+      "kanji": [],
+      "margin_note": "ない형 특수 예외: あらない가 아니라 ない"
+    },
+    {
+      "id": "jp-b087",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "いる",
+      "meaning": "있다(생물)",
+      "reading_ko": "이루",
+      "reading_kana": "いる",
+      "rule_tag": "2류(1단)",
+      "kanji": [],
+      "margin_note": "2류 동사: 要る(예외 1류, 필요하다)와 동음이의어 구분 주의"
+    },
+    {
+      "id": "jp-b088",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-3_suru"
+      ],
+      "vgroup": "3_suru",
+      "head": "掃除する",
+      "meaning": "청소하다",
+      "reading_ko": "소오지스루",
+      "reading_kana": "そうじする",
+      "rule_tag": "3류(する)",
+      "kanji": [
+        {
+          "char": "掃",
+          "kr_hun": "쓸",
+          "kr_eum": "소",
+          "jp_kun": "はく",
+          "jp_on": "ソウ"
+        },
+        {
+          "char": "除",
+          "kr_hun": "덜",
+          "kr_eum": "제",
+          "jp_kun": "노조쿠",
+          "jp_on": "지·죠"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b089",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "つける",
+      "meaning": "켜다/붙이다",
+      "reading_ko": "츠케루",
+      "reading_kana": "つける",
+      "rule_tag": "2류(1단)",
+      "kanji": [],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b090",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-3_suru"
+      ],
+      "vgroup": "3_suru",
+      "head": "する",
+      "meaning": "하다",
+      "reading_ko": "스루",
+      "reading_kana": "する",
+      "rule_tag": "3류(する)",
+      "kanji": [],
+      "margin_note": "3류 불규칙(사행 변격): します·しない·して·できる·しよう·しろ·すれば·される·させる"
+    },
+    {
+      "id": "jp-b091",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "落とす",
+      "meaning": "떨어뜨리다/잃어버리다",
+      "reading_ko": "오토스",
+      "reading_kana": "おとす",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "落",
+          "kr_hun": "떨어질",
+          "kr_eum": "락",
+          "jp_kun": "おちる·おとす",
+          "jp_on": "ラク"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b092",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "落ちる",
+      "meaning": "떨어지다/불합격하다",
+      "reading_ko": "오치루",
+      "reading_kana": "おちる",
+      "rule_tag": "2류(1단)",
+      "kanji": [
+        {
+          "char": "落",
+          "kr_hun": "떨어질",
+          "kr_eum": "락",
+          "jp_kun": "おちる·おとす",
+          "jp_on": "ラク"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b093",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "壊す",
+      "meaning": "부수다/고장 내다",
+      "reading_ko": "코와스",
+      "reading_kana": "こわす",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "壊",
+          "kr_hun": "무너질",
+          "kr_eum": "괴",
+          "jp_kun": "こわす·こわれる",
+          "jp_on": "カイ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b094",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "壊れる",
+      "meaning": "부서지다/고장 나다",
+      "reading_ko": "코와레루",
+      "reading_kana": "こわれる",
+      "rule_tag": "2류(1단)",
+      "kanji": [
+        {
+          "char": "壊",
+          "kr_hun": "무너질",
+          "kr_eum": "괴",
+          "jp_kun": "こわす·こわれる",
+          "jp_on": "カイ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b095",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "直す",
+      "meaning": "고치다/수리하다",
+      "reading_ko": "나오스",
+      "reading_kana": "なおす",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "直",
+          "kr_hun": "곧을",
+          "kr_eum": "직",
+          "jp_kun": "なおす",
+          "jp_on": "チョク·ジキ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b096",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "探す",
+      "meaning": "찾다/검색하다",
+      "reading_ko": "사가스",
+      "reading_kana": "さがす",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "探",
+          "kr_hun": "찾을",
+          "kr_eum": "탐",
+          "jp_kun": "さがす",
+          "jp_on": "タン"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b097",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "集める",
+      "meaning": "모으다/수집하다",
+      "reading_ko": "아츠메루",
+      "reading_kana": "あつめる",
+      "rule_tag": "2류(1단)",
+      "kanji": [
+        {
+          "char": "集",
+          "kr_hun": "모을",
+          "kr_eum": "집",
+          "jp_kun": "あつめる",
+          "jp_on": "シュウ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b098",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-3_suru"
+      ],
+      "vgroup": "3_suru",
+      "head": "喧嘩する",
+      "meaning": "싸우다/다투다",
+      "reading_ko": "켄카스루",
+      "reading_kana": "けんかする",
+      "rule_tag": "3류(する)",
+      "kanji": [
+        {
+          "char": "喧",
+          "kr_hun": "시끄러울",
+          "kr_eum": "훤",
+          "jp_kun": "",
+          "jp_on": "ケン"
+        },
+        {
+          "char": "嘩",
+          "kr_hun": "떠들썩할",
+          "kr_eum": "화",
+          "jp_kun": "",
+          "jp_on": "カ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b099",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "勝つ",
+      "meaning": "이기다",
+      "reading_ko": "카츠",
+      "reading_kana": "かつ",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "勝",
+          "kr_hun": "이길",
+          "kr_eum": "승",
+          "jp_kun": "かつ",
+          "jp_on": "ショウ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b100",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "負ける",
+      "meaning": "지다",
+      "reading_ko": "마케루",
+      "reading_kana": "まける",
+      "rule_tag": "2류(1단)",
+      "kanji": [
+        {
+          "char": "負",
+          "kr_hun": "질",
+          "kr_eum": "부",
+          "jp_kun": "まける",
+          "jp_on": "フ"
+        }
+      ],
+      "margin_note": "2류 동사: '(시합에서) 지다' + '값을 깎아주다' 뜻도 있음 (반댓말: 勝つ·카츠)"
+    },
+    {
+      "id": "jp-b101",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "笑う",
+      "meaning": "웃다",
+      "reading_ko": "와라우",
+      "reading_kana": "わらう",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "笑",
+          "kr_hun": "웃을",
+          "kr_eum": "소",
+          "jp_kun": "わらう",
+          "jp_on": "ショウ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b102",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "泣く",
+      "meaning": "울다",
+      "reading_ko": "나쿠",
+      "reading_kana": "なく",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "泣",
+          "kr_hun": "울",
+          "kr_eum": "읍",
+          "jp_kun": "なく",
+          "jp_on": "キュウ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b103",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "怒る",
+      "meaning": "화내다",
+      "reading_ko": "오코루",
+      "reading_kana": "おこる",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "怒",
+          "kr_hun": "성낼",
+          "kr_eum": "노",
+          "jp_kun": "おこる",
+          "jp_on": "ド"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b104",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "喜ぶ",
+      "meaning": "기뻐하다",
+      "reading_ko": "요로코부",
+      "reading_kana": "よろこぶ",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "喜",
+          "kr_hun": "기쁠",
+          "kr_eum": "희",
+          "jp_kun": "よろこぶ",
+          "jp_on": "キ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b105",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "悲しむ",
+      "meaning": "슬퍼하다",
+      "reading_ko": "카나시무",
+      "reading_kana": "かなしむ",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "悲",
+          "kr_hun": "슬플",
+          "kr_eum": "비",
+          "jp_kun": "かなしい·かなしむ",
+          "jp_on": "ヒ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b106",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "驚く",
+      "meaning": "놀라다",
+      "reading_ko": "오도로쿠",
+      "reading_kana": "おどろく",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "驚",
+          "kr_hun": "놀랄",
+          "kr_eum": "경",
+          "jp_kun": "おどろく",
+          "jp_on": "キョウ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b107",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "疲れる",
+      "meaning": "피곤하다/지치다",
+      "reading_ko": "츠카레루",
+      "reading_kana": "つかれる",
+      "rule_tag": "2류(1단)",
+      "kanji": [
+        {
+          "char": "疲",
+          "kr_hun": "지칠",
+          "kr_eum": "피",
+          "jp_kun": "つかれる",
+          "jp_on": "ヒ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b108",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "眠る",
+      "meaning": "잠들다/자다",
+      "reading_ko": "네무루",
+      "reading_kana": "ねむる",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "眠",
+          "kr_hun": "잠잘",
+          "kr_eum": "면",
+          "jp_kun": "ねむる",
+          "jp_on": "ミン"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b109",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "夢見る",
+      "meaning": "꿈꾸다",
+      "reading_ko": "유메미루",
+      "reading_kana": "ゆめみる",
+      "rule_tag": "2류(1단)",
+      "kanji": [
+        {
+          "char": "夢",
+          "kr_hun": "꿈",
+          "kr_eum": "몽",
+          "jp_kun": "ゆめ",
+          "jp_on": "ム"
+        },
+        {
+          "char": "見",
+          "kr_hun": "볼",
+          "kr_eum": "견",
+          "jp_kun": "みる",
+          "jp_on": "ケン"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b110",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1_exc"
+      ],
+      "vgroup": "1_exc",
+      "head": "焦る",
+      "meaning": "초조해하다/조급해하다",
+      "reading_ko": "아세루",
+      "reading_kana": "あせる",
+      "rule_tag": "예외 1류",
+      "kanji": [
+        {
+          "char": "焦",
+          "kr_hun": "탈",
+          "kr_eum": "초",
+          "jp_kun": "아세루",
+          "jp_on": "쇼우"
+        }
+      ],
+      "margin_note": "예외 1류(5단): ~える 형태지만 焦ります·焦らない·焦って"
+    },
+    {
+      "id": "jp-b111",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-3_suru"
+      ],
+      "vgroup": "3_suru",
+      "head": "安心する",
+      "meaning": "안심하다",
+      "reading_ko": "안신스루",
+      "reading_kana": "あんしんする",
+      "rule_tag": "3류(する)",
+      "kanji": [
+        {
+          "char": "安",
+          "kr_hun": "편안할",
+          "kr_eum": "안",
+          "jp_kun": "やすい",
+          "jp_on": "アン"
+        },
+        {
+          "char": "心",
+          "kr_hun": "마음",
+          "kr_eum": "심",
+          "jp_kun": "こころ",
+          "jp_on": "シン"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b112",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-3_suru"
+      ],
+      "vgroup": "3_suru",
+      "head": "心配する",
+      "meaning": "걱정하다",
+      "reading_ko": "신파이스루",
+      "reading_kana": "しんぱいする",
+      "rule_tag": "3류(する)",
+      "kanji": [
+        {
+          "char": "心",
+          "kr_hun": "마음",
+          "kr_eum": "심",
+          "jp_kun": "こころ",
+          "jp_on": "シン"
+        },
+        {
+          "char": "配",
+          "kr_hun": "짝",
+          "kr_eum": "배",
+          "jp_kun": "くばる",
+          "jp_on": "ハイ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b113",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-3_suru"
+      ],
+      "vgroup": "3_suru",
+      "head": "練習する",
+      "meaning": "연습하다",
+      "reading_ko": "렌슈우스루",
+      "reading_kana": "れんしゅうする",
+      "rule_tag": "3류(する)",
+      "kanji": [
+        {
+          "char": "練",
+          "kr_hun": "익힐",
+          "kr_eum": "련",
+          "jp_kun": "ねる",
+          "jp_on": "レン"
+        },
+        {
+          "char": "習",
+          "kr_hun": "익힐",
+          "kr_eum": "습",
+          "jp_kun": "ならう",
+          "jp_on": "シュウ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b114",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-3_suru"
+      ],
+      "vgroup": "3_suru",
+      "head": "復習する",
+      "meaning": "복습하다",
+      "reading_ko": "후쿠슈우스루",
+      "reading_kana": "ふくしゅうする",
+      "rule_tag": "3류(する)",
+      "kanji": [
+        {
+          "char": "復",
+          "kr_hun": "회복할",
+          "kr_eum": "복",
+          "jp_kun": "",
+          "jp_on": "フク"
+        },
+        {
+          "char": "習",
+          "kr_hun": "익힐",
+          "kr_eum": "습",
+          "jp_kun": "ならう",
+          "jp_on": "シュウ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b115",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-3_suru"
+      ],
+      "vgroup": "3_suru",
+      "head": "予習する",
+      "meaning": "예습하다",
+      "reading_ko": "요슈우스루",
+      "reading_kana": "よしゅうする",
+      "rule_tag": "3류(する)",
+      "kanji": [
+        {
+          "char": "予",
+          "kr_hun": "미리",
+          "kr_eum": "예",
+          "jp_kun": "",
+          "jp_on": "ヨ"
+        },
+        {
+          "char": "習",
+          "kr_hun": "익힐",
+          "kr_eum": "습",
+          "jp_kun": "ならう",
+          "jp_on": "シュウ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b116",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-3_suru"
+      ],
+      "vgroup": "3_suru",
+      "head": "説明する",
+      "meaning": "설명하다",
+      "reading_ko": "세츠메이스루",
+      "reading_kana": "せつめいする",
+      "rule_tag": "3류(する)",
+      "kanji": [
+        {
+          "char": "説",
+          "kr_hun": "설명할",
+          "kr_eum": "설",
+          "jp_kun": "とく",
+          "jp_on": "セツ"
+        },
+        {
+          "char": "明",
+          "kr_hun": "밝을",
+          "kr_eum": "명",
+          "jp_kun": "あかるい",
+          "jp_on": "メイ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b117",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-3_suru"
+      ],
+      "vgroup": "3_suru",
+      "head": "紹介する",
+      "meaning": "소개하다",
+      "reading_ko": "쇼오카이스루",
+      "reading_kana": "しょうかいする",
+      "rule_tag": "3류(する)",
+      "kanji": [
+        {
+          "char": "紹",
+          "kr_hun": "이을",
+          "kr_eum": "소",
+          "jp_kun": "",
+          "jp_on": "ショウ"
+        },
+        {
+          "char": "介",
+          "kr_hun": "낄",
+          "kr_eum": "개",
+          "jp_kun": "",
+          "jp_on": "카이"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b118",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-3_suru"
+      ],
+      "vgroup": "3_suru",
+      "head": "案内する",
+      "meaning": "안내하다",
+      "reading_ko": "안나이스루",
+      "reading_kana": "あんないする",
+      "rule_tag": "3류(する)",
+      "kanji": [
+        {
+          "char": "案",
+          "kr_hun": "책상",
+          "kr_eum": "안",
+          "jp_kun": "",
+          "jp_on": "アン"
+        },
+        {
+          "char": "内",
+          "kr_hun": "안",
+          "kr_eum": "내",
+          "jp_kun": "うち",
+          "jp_on": "ナイ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b119",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-3_suru"
+      ],
+      "vgroup": "3_suru",
+      "head": "予約する",
+      "meaning": "예약하다",
+      "reading_ko": "요야쿠스루",
+      "reading_kana": "よやくする",
+      "rule_tag": "3류(する)",
+      "kanji": [
+        {
+          "char": "予",
+          "kr_hun": "미리",
+          "kr_eum": "예",
+          "jp_kun": "",
+          "jp_on": "ヨ"
+        },
+        {
+          "char": "約",
+          "kr_hun": "맺을",
+          "kr_eum": "약",
+          "jp_kun": "",
+          "jp_on": "ヤク"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b120",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-3_suru"
+      ],
+      "vgroup": "3_suru",
+      "head": "注文する",
+      "meaning": "주문하다",
+      "reading_ko": "츄우몬스루",
+      "reading_kana": "ちゅうもんする",
+      "rule_tag": "3류(する)",
+      "kanji": [
+        {
+          "char": "注",
+          "kr_hun": "부을",
+          "kr_eum": "주",
+          "jp_kun": "そそぐ",
+          "jp_on": "チュウ"
+        },
+        {
+          "char": "文",
+          "kr_hun": "글월",
+          "kr_eum": "문",
+          "jp_kun": "ふみ",
+          "jp_on": "ブン·モン"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b121",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "払う",
+      "meaning": "계산하다/지불하다",
+      "reading_ko": "하라우",
+      "reading_kana": "はらう",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "払",
+          "kr_hun": "떨칠",
+          "kr_eum": "불",
+          "jp_kun": "はらう",
+          "jp_on": "フツ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b122",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "貯める",
+      "meaning": "저축하다/모으다(돈)",
+      "reading_ko": "타메루",
+      "reading_kana": "ためる",
+      "rule_tag": "2류(1단)",
+      "kanji": [
+        {
+          "char": "貯",
+          "kr_hun": "쌓을",
+          "kr_eum": "저",
+          "jp_kun": "ためる",
+          "jp_on": "チョ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b123",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "選ぶ",
+      "meaning": "고르다/선택하다",
+      "reading_ko": "에라부",
+      "reading_kana": "えらぶ",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "選",
+          "kr_hun": "가릴",
+          "kr_eum": "선",
+          "jp_kun": "えらぶ",
+          "jp_on": "セン"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b124",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "比べる",
+      "meaning": "비교하다",
+      "reading_ko": "쿠라베루",
+      "reading_kana": "くらべる",
+      "rule_tag": "2류(1단)",
+      "kanji": [
+        {
+          "char": "比",
+          "kr_hun": "견줄",
+          "kr_eum": "비",
+          "jp_kun": "くらべる",
+          "jp_on": "ヒ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b125",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "数える",
+      "meaning": "세다",
+      "reading_ko": "카조에루",
+      "reading_kana": "かぞえる",
+      "rule_tag": "2류(1단)",
+      "kanji": [
+        {
+          "char": "数",
+          "kr_hun": "셈",
+          "kr_eum": "수",
+          "jp_kun": "かず·かぞえる",
+          "jp_on": "スウ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b126",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "測る",
+      "meaning": "재다/측정하다",
+      "reading_ko": "하카루",
+      "reading_kana": "はかる",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "測",
+          "kr_hun": "잴",
+          "kr_eum": "측",
+          "jp_kun": "はかる",
+          "jp_on": "ソク"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b127",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "使う",
+      "meaning": "사용하다/쓰다",
+      "reading_ko": "츠카우",
+      "reading_kana": "つかう",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "使",
+          "kr_hun": "부릴",
+          "kr_eum": "사",
+          "jp_kun": "つかう",
+          "jp_on": "シ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b128",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "役に立つ",
+      "meaning": "도움이 되다",
+      "reading_ko": "야쿠니타츠",
+      "reading_kana": "やくにたつ",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "役",
+          "kr_hun": "부릴",
+          "kr_eum": "역",
+          "jp_kun": "",
+          "jp_on": "ヤク·エキ"
+        },
+        {
+          "char": "立",
+          "kr_hun": "설",
+          "kr_eum": "립",
+          "jp_kun": "たつ",
+          "jp_on": "リツ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b129",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "動く",
+      "meaning": "움직이다(자동사)",
+      "reading_ko": "우고쿠",
+      "reading_kana": "うごく",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "動",
+          "kr_hun": "움직일",
+          "kr_eum": "동",
+          "jp_kun": "うごく",
+          "jp_on": "ドウ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b130",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "動かす",
+      "meaning": "움직이다(타동사)",
+      "reading_ko": "우고카스",
+      "reading_kana": "うごかす",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "動",
+          "kr_hun": "움직일",
+          "kr_eum": "동",
+          "jp_kun": "うごく",
+          "jp_on": "ドウ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b131",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "上がる",
+      "meaning": "오르다/올라가다",
+      "reading_ko": "아가루",
+      "reading_kana": "あがる",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "上",
+          "kr_hun": "위",
+          "kr_eum": "상",
+          "jp_kun": "うえ·あがる",
+          "jp_on": "ジョウ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b132",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "上げる",
+      "meaning": "올리다",
+      "reading_ko": "아게루",
+      "reading_kana": "あげる",
+      "rule_tag": "2류(1단)",
+      "kanji": [
+        {
+          "char": "上",
+          "kr_hun": "위",
+          "kr_eum": "상",
+          "jp_kun": "うえ·あがる",
+          "jp_on": "ジョウ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b133",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "下げる",
+      "meaning": "내리다/낮추다",
+      "reading_ko": "사게루",
+      "reading_kana": "さげる",
+      "rule_tag": "2류(1단)",
+      "kanji": [
+        {
+          "char": "下",
+          "kr_hun": "아래",
+          "kr_eum": "하",
+          "jp_kun": "した·さがる",
+          "jp_on": "カ·ゲ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b134",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "下がる",
+      "meaning": "내려가다/떨어지다",
+      "reading_ko": "사가루",
+      "reading_kana": "さがる",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "下",
+          "kr_hun": "아래",
+          "kr_eum": "하",
+          "jp_kun": "した·さがる",
+          "jp_on": "カ·ゲ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b135",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "開く",
+      "meaning": "열리다(자동사)",
+      "reading_ko": "아쿠",
+      "reading_kana": "あく",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "開",
+          "kr_hun": "열",
+          "kr_eum": "개",
+          "jp_kun": "あける·あく",
+          "jp_on": "カイ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b136",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "閉まる",
+      "meaning": "닫히다(자동사)",
+      "reading_ko": "시마루",
+      "reading_kana": "しまる",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "閉",
+          "kr_hun": "닫을",
+          "kr_eum": "폐",
+          "jp_kun": "しめる·しまる",
+          "jp_on": "ヘイ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b137",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "始まる",
+      "meaning": "시작되다(자동사)",
+      "reading_ko": "하지마루",
+      "reading_kana": "はじまる",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "始",
+          "kr_hun": "비로소",
+          "kr_eum": "시",
+          "jp_kun": "はじめる·はじまる",
+          "jp_on": "シ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b138",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "続ける",
+      "meaning": "계속하다",
+      "reading_ko": "츠즈케루",
+      "reading_kana": "つづける",
+      "rule_tag": "2류(1단)",
+      "kanji": [
+        {
+          "char": "続",
+          "kr_hun": "이을",
+          "kr_eum": "속",
+          "jp_kun": "つづく·つづける",
+          "jp_on": "ゾク"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b139",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "続く",
+      "meaning": "계속되다",
+      "reading_ko": "츠즈쿠",
+      "reading_kana": "つづく",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "続",
+          "kr_hun": "이을",
+          "kr_eum": "속",
+          "jp_kun": "つづく·つづける",
+          "jp_on": "ゾク"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b140",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "変わる",
+      "meaning": "바뀌다/변하다",
+      "reading_ko": "카와루",
+      "reading_kana": "かわる",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "変",
+          "kr_hun": "변할",
+          "kr_eum": "변",
+          "jp_kun": "かわる·かえる",
+          "jp_on": "ヘン"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b141",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-3_suru"
+      ],
+      "vgroup": "3_suru",
+      "head": "故障する",
+      "meaning": "고장 나다",
+      "reading_ko": "코쇼오스루",
+      "reading_kana": "こしょうする",
+      "rule_tag": "3류(する)",
+      "kanji": [
+        {
+          "char": "故",
+          "kr_hun": "연고",
+          "kr_eum": "고",
+          "jp_kun": "",
+          "jp_on": "コ"
+        },
+        {
+          "char": "障",
+          "kr_hun": "막을",
+          "kr_eum": "장",
+          "jp_kun": "さわる",
+          "jp_on": "ショウ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b142",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "治る",
+      "meaning": "낫다/회복되다",
+      "reading_ko": "나오루",
+      "reading_kana": "なおる",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "治",
+          "kr_hun": "다스릴",
+          "kr_eum": "치",
+          "jp_kun": "なおる·なおす",
+          "jp_on": "チ·ジ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b143",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "治す",
+      "meaning": "치료하다/고치다(병)",
+      "reading_ko": "나오스",
+      "reading_kana": "なおす",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "治",
+          "kr_hun": "다스릴",
+          "kr_eum": "치",
+          "jp_kun": "なおる·なおす",
+          "jp_on": "チ·ジ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b144",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "かかる",
+      "meaning": "걸리다(감기·시간)",
+      "reading_ko": "카카루",
+      "reading_kana": "かかる",
+      "rule_tag": "1류(5단)",
+      "kanji": [],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b145",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "磨く",
+      "meaning": "닦다/갈고닦다",
+      "reading_ko": "미가쿠",
+      "reading_kana": "みがく",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "磨",
+          "kr_hun": "갈",
+          "kr_eum": "마",
+          "jp_kun": "みがく",
+          "jp_on": "マ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b146",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "拭く",
+      "meaning": "닦다/훔치다",
+      "reading_ko": "후쿠",
+      "reading_kana": "ふく",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "拭",
+          "kr_hun": "닦을",
+          "kr_eum": "식",
+          "jp_kun": "ふく",
+          "jp_on": "ショク"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b147",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-3_suru"
+      ],
+      "vgroup": "3_suru",
+      "head": "洗濯する",
+      "meaning": "빨래하다",
+      "reading_ko": "센타쿠스루",
+      "reading_kana": "せんたくする",
+      "rule_tag": "3류(する)",
+      "kanji": [
+        {
+          "char": "洗",
+          "kr_hun": "씻을",
+          "kr_eum": "세",
+          "jp_kun": "あらう",
+          "jp_on": "セン"
+        },
+        {
+          "char": "濯",
+          "kr_hun": "빨",
+          "kr_eum": "탁",
+          "jp_kun": "",
+          "jp_on": "タク"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b148",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-3_suru"
+      ],
+      "vgroup": "3_suru",
+      "head": "料理する",
+      "meaning": "요리하다",
+      "reading_ko": "료오리스루",
+      "reading_kana": "りょうりする",
+      "rule_tag": "3류(する)",
+      "kanji": [
+        {
+          "char": "料",
+          "kr_hun": "헤아릴",
+          "kr_eum": "료",
+          "jp_kun": "",
+          "jp_on": "リョウ"
+        },
+        {
+          "char": "理",
+          "kr_hun": "다스릴",
+          "kr_eum": "리",
+          "jp_kun": "",
+          "jp_on": "リ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b149",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "焼く",
+      "meaning": "굽다/태우다",
+      "reading_ko": "야쿠",
+      "reading_kana": "やく",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "焼",
+          "kr_hun": "태울",
+          "kr_eum": "소",
+          "jp_kun": "やく",
+          "jp_on": "ショウ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b150",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "沸かす",
+      "meaning": "끓이다",
+      "reading_ko": "와카스",
+      "reading_kana": "わかす",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "沸",
+          "kr_hun": "끓을",
+          "kr_eum": "비",
+          "jp_kun": "わく·わかす",
+          "jp_on": "フツ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b151",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "沸く",
+      "meaning": "끓다",
+      "reading_ko": "와쿠",
+      "reading_kana": "わく",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "沸",
+          "kr_hun": "끓을",
+          "kr_eum": "비",
+          "jp_kun": "わく·わかす",
+          "jp_on": "フツ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b152",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "冷める",
+      "meaning": "식다",
+      "reading_ko": "사메루",
+      "reading_kana": "さめる",
+      "rule_tag": "2류(1단)",
+      "kanji": [
+        {
+          "char": "冷",
+          "kr_hun": "찰",
+          "kr_eum": "랭",
+          "jp_kun": "つめたい·さめる",
+          "jp_on": "レイ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b153",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "冷ます",
+      "meaning": "식히다",
+      "reading_ko": "사마스",
+      "reading_kana": "さます",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "冷",
+          "kr_hun": "찰",
+          "kr_eum": "랭",
+          "jp_kun": "つめたい·さめる",
+          "jp_on": "レイ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b154",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "乾く",
+      "meaning": "마르다",
+      "reading_ko": "카와쿠",
+      "reading_kana": "かわく",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "乾",
+          "kr_hun": "마를",
+          "kr_eum": "건",
+          "jp_kun": "かわく",
+          "jp_on": "カン"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b155",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "乾かす",
+      "meaning": "말리다",
+      "reading_ko": "카와카스",
+      "reading_kana": "かわかす",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "乾",
+          "kr_hun": "마를",
+          "kr_eum": "건",
+          "jp_kun": "かわく",
+          "jp_on": "カン"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b156",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "濡れる",
+      "meaning": "젖다",
+      "reading_ko": "누레루",
+      "reading_kana": "ぬれる",
+      "rule_tag": "2류(1단)",
+      "kanji": [
+        {
+          "char": "濡",
+          "kr_hun": "젖을",
+          "kr_eum": "유",
+          "jp_kun": "ぬれる",
+          "jp_on": "ジュ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b157",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "汚れる",
+      "meaning": "더러워지다",
+      "reading_ko": "요고레루",
+      "reading_kana": "よごれる",
+      "rule_tag": "2류(1단)",
+      "kanji": [
+        {
+          "char": "汚",
+          "kr_hun": "더러울",
+          "kr_eum": "오",
+          "jp_kun": "よごれる·よごす",
+          "jp_on": "オ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b158",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "汚す",
+      "meaning": "어지럽히다/더럽히다",
+      "reading_ko": "요고스",
+      "reading_kana": "よごす",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "汚",
+          "kr_hun": "더러울",
+          "kr_eum": "오",
+          "jp_kun": "よごれる·よごす",
+          "jp_on": "オ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b159",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "片付ける",
+      "meaning": "정리하다",
+      "reading_ko": "카타즈케루",
+      "reading_kana": "かたづける",
+      "rule_tag": "2류(1단)",
+      "kanji": [
+        {
+          "char": "片",
+          "kr_hun": "조각",
+          "kr_eum": "편",
+          "jp_kun": "かた",
+          "jp_on": "ヘン"
+        },
+        {
+          "char": "付",
+          "kr_hun": "붙을",
+          "kr_eum": "부",
+          "jp_kun": "つく·つける",
+          "jp_on": "フ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b160",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "残す",
+      "meaning": "남기다",
+      "reading_ko": "노코스",
+      "reading_kana": "のこす",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "残",
+          "kr_hun": "남을",
+          "kr_eum": "잔",
+          "jp_kun": "のこる·のこす",
+          "jp_on": "ザン"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b161",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "残る",
+      "meaning": "남다",
+      "reading_ko": "노코루",
+      "reading_kana": "のこる",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "残",
+          "kr_hun": "남을",
+          "kr_eum": "잔",
+          "jp_kun": "のこる·のこす",
+          "jp_on": "ザン"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b162",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "足りる",
+      "meaning": "충분하다/족하다",
+      "reading_ko": "타리루",
+      "reading_kana": "たりる",
+      "rule_tag": "2류(1단)",
+      "kanji": [
+        {
+          "char": "足",
+          "kr_hun": "발",
+          "kr_eum": "족",
+          "jp_kun": "あし·たりる",
+          "jp_on": "ソク"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b163",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "増える",
+      "meaning": "늘어나다/증가하다",
+      "reading_ko": "후에루",
+      "reading_kana": "ふえる",
+      "rule_tag": "2류(1단)",
+      "kanji": [
+        {
+          "char": "増",
+          "kr_hun": "더할",
+          "kr_eum": "증",
+          "jp_kun": "ふえる·ふやす",
+          "jp_on": "ゾウ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b164",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "増やす",
+      "meaning": "늘리다",
+      "reading_ko": "후야스",
+      "reading_kana": "ふやす",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "増",
+          "kr_hun": "더할",
+          "kr_eum": "증",
+          "jp_kun": "ふえる·ふやす",
+          "jp_on": "ゾウ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b165",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1_exc"
+      ],
+      "vgroup": "1_exc",
+      "head": "減る",
+      "meaning": "줄어들다/감소하다",
+      "reading_ko": "헤루",
+      "reading_kana": "へる",
+      "rule_tag": "예외 1류",
+      "kanji": [
+        {
+          "char": "減",
+          "kr_hun": "덜",
+          "kr_eum": "감",
+          "jp_kun": "へる·へらす",
+          "jp_on": "ゲン"
+        }
+      ],
+      "margin_note": "예외 1류(5단): ~える 형태지만 減ります·減らない·減って (짝: 減らす)"
+    },
+    {
+      "id": "jp-b166",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "減らす",
+      "meaning": "줄이다",
+      "reading_ko": "헤라스",
+      "reading_kana": "へらす",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "減",
+          "kr_hun": "덜",
+          "kr_eum": "감",
+          "jp_kun": "へる·へらす",
+          "jp_on": "ゲン"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b167",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "見つける",
+      "meaning": "발견하다/찾아내다",
+      "reading_ko": "미츠케루",
+      "reading_kana": "みつける",
+      "rule_tag": "2류(1단)",
+      "kanji": [
+        {
+          "char": "見",
+          "kr_hun": "볼",
+          "kr_eum": "견",
+          "jp_kun": "みる",
+          "jp_on": "ケン"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b168",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "見つかる",
+      "meaning": "발견되다/찾아지다",
+      "reading_ko": "미츠카루",
+      "reading_kana": "みつかる",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "見",
+          "kr_hun": "볼",
+          "kr_eum": "견",
+          "jp_kun": "みる",
+          "jp_on": "ケン"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b169",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "なくす",
+      "meaning": "잃어버리다/분실하다",
+      "reading_ko": "나쿠스",
+      "reading_kana": "なくす",
+      "rule_tag": "1류(5단)",
+      "kanji": [],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b170",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "なくなる",
+      "meaning": "없어지다/사라지다",
+      "reading_ko": "나쿠나루",
+      "reading_kana": "なくなる",
+      "rule_tag": "1류(5단)",
+      "kanji": [],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b171",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "逃げる",
+      "meaning": "도망치다",
+      "reading_ko": "니게루",
+      "reading_kana": "にげる",
+      "rule_tag": "2류(1단)",
+      "kanji": [
+        {
+          "char": "逃",
+          "kr_hun": "도망할",
+          "kr_eum": "도",
+          "jp_kun": "にげる",
+          "jp_on": "トウ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b172",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "追う",
+      "meaning": "쫓다/뒤쫓다",
+      "reading_ko": "오우",
+      "reading_kana": "おう",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "追",
+          "kr_hun": "쫓을",
+          "kr_eum": "추",
+          "jp_kun": "おう",
+          "jp_on": "ツイ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b173",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "捕まえる",
+      "meaning": "잡다/붙잡다",
+      "reading_ko": "츠카마에루",
+      "reading_kana": "つかまえる",
+      "rule_tag": "2류(1단)",
+      "kanji": [
+        {
+          "char": "捕",
+          "kr_hun": "잡을",
+          "kr_eum": "포",
+          "jp_kun": "つかまえる",
+          "jp_on": "ホ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b174",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "触る",
+      "meaning": "만지다",
+      "reading_ko": "사와루",
+      "reading_kana": "さわる",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "触",
+          "kr_hun": "닿을",
+          "kr_eum": "촉",
+          "jp_kun": "さわる",
+          "jp_on": "ショク"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b175",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "叩く",
+      "meaning": "두드리다/치다",
+      "reading_ko": "타타쿠",
+      "reading_kana": "たたく",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "叩",
+          "kr_hun": "두드릴",
+          "kr_eum": "고",
+          "jp_kun": "たたく",
+          "jp_on": "コウ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b176",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "引く",
+      "meaning": "당기다/끌다",
+      "reading_ko": "히쿠",
+      "reading_kana": "ひく",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "引",
+          "kr_hun": "끌",
+          "kr_eum": "인",
+          "jp_kun": "ひく",
+          "jp_on": "イン"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b177",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "折れる",
+      "meaning": "부러지다/접히다",
+      "reading_ko": "오레루",
+      "reading_kana": "おれる",
+      "rule_tag": "2류(1단)",
+      "kanji": [
+        {
+          "char": "折",
+          "kr_hun": "꺾을",
+          "kr_eum": "절",
+          "jp_kun": "おる·おれる",
+          "jp_on": "セツ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b178",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "折る",
+      "meaning": "꺾다/접다",
+      "reading_ko": "오루",
+      "reading_kana": "おる",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "折",
+          "kr_hun": "꺾을",
+          "kr_eum": "절",
+          "jp_kun": "おる·おれる",
+          "jp_on": "セツ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b179",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "破る",
+      "meaning": "찢다",
+      "reading_ko": "야부루",
+      "reading_kana": "やぶる",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "破",
+          "kr_hun": "깨뜨릴",
+          "kr_eum": "파",
+          "jp_kun": "やぶる·やぶれる",
+          "jp_on": "ハ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b180",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "破れる",
+      "meaning": "찢어지다",
+      "reading_ko": "야부레루",
+      "reading_kana": "やぶれる",
+      "rule_tag": "2류(1단)",
+      "kanji": [
+        {
+          "char": "破",
+          "kr_hun": "깨뜨릴",
+          "kr_eum": "파",
+          "jp_kun": "やぶる·やぶれる",
+          "jp_on": "ハ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b181",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "つく",
+      "meaning": "붙다/달라붙다",
+      "reading_ko": "츠쿠",
+      "reading_kana": "つく",
+      "rule_tag": "1류(5단)",
+      "kanji": [],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b182",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "貼る",
+      "meaning": "붙이다",
+      "reading_ko": "하루",
+      "reading_kana": "はる",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "貼",
+          "kr_hun": "붙일",
+          "kr_eum": "첩",
+          "jp_kun": "はる",
+          "jp_on": "チョウ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b183",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "結ぶ",
+      "meaning": "묶다/매다",
+      "reading_ko": "무스부",
+      "reading_kana": "むすぶ",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "結",
+          "kr_hun": "맺을",
+          "kr_eum": "결",
+          "jp_kun": "むすぶ",
+          "jp_on": "ケツ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b184",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "解く",
+      "meaning": "풀다/해결하다",
+      "reading_ko": "토쿠",
+      "reading_kana": "とく",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "解",
+          "kr_hun": "풀",
+          "kr_eum": "해",
+          "jp_kun": "토쿠",
+          "jp_on": "카이·게"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b185",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "包む",
+      "meaning": "싸다/포장하다",
+      "reading_ko": "츠츠무",
+      "reading_kana": "つつむ",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "包",
+          "kr_hun": "쌀",
+          "kr_eum": "포",
+          "jp_kun": "つつむ",
+          "jp_on": "ホウ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b186",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "運ぶ",
+      "meaning": "나르다/운반하다",
+      "reading_ko": "하코부",
+      "reading_kana": "はこぶ",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "運",
+          "kr_hun": "옮길",
+          "kr_eum": "운",
+          "jp_kun": "하코부",
+          "jp_on": "운"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b187",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "乗せる",
+      "meaning": "싣다/올려놓다",
+      "reading_ko": "노세루",
+      "reading_kana": "のせる",
+      "rule_tag": "2류(1단)",
+      "kanji": [
+        {
+          "char": "乗",
+          "kr_hun": "탈",
+          "kr_eum": "승",
+          "jp_kun": "のる",
+          "jp_on": "ジョウ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b188",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "降ろす",
+      "meaning": "내리다(짐/사람을)",
+      "reading_ko": "오로스",
+      "reading_kana": "おろす",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "降",
+          "kr_hun": "내릴",
+          "kr_eum": "강",
+          "jp_kun": "おりる·おろす",
+          "jp_on": "コウ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b189",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "渡す",
+      "meaning": "건네주다",
+      "reading_ko": "와타스",
+      "reading_kana": "わたす",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "渡",
+          "kr_hun": "건널",
+          "kr_eum": "도",
+          "jp_kun": "わたる·わたす",
+          "jp_on": "ト"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b190",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "受け取る",
+      "meaning": "받다/수령하다",
+      "reading_ko": "우케토루",
+      "reading_kana": "うけとる",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "受",
+          "kr_hun": "받을",
+          "kr_eum": "수",
+          "jp_kun": "うける",
+          "jp_on": "ジュ"
+        },
+        {
+          "char": "取",
+          "kr_hun": "가질",
+          "kr_eum": "취",
+          "jp_kun": "とる",
+          "jp_on": "シュ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b191",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "過ごす",
+      "meaning": "보내다/지내다",
+      "reading_ko": "스고스",
+      "reading_kana": "すごす",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "過",
+          "kr_hun": "지날",
+          "kr_eum": "과",
+          "jp_kun": "すごす",
+          "jp_on": "カ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b192",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "生きる",
+      "meaning": "살다/생존하다",
+      "reading_ko": "이키루",
+      "reading_kana": "いきる",
+      "rule_tag": "2류(1단)",
+      "kanji": [
+        {
+          "char": "生",
+          "kr_hun": "날",
+          "kr_eum": "생",
+          "jp_kun": "いきる·うまれる",
+          "jp_on": "セイ·ショウ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b193",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "生まれる",
+      "meaning": "태어나다",
+      "reading_ko": "우마레루",
+      "reading_kana": "うまれる",
+      "rule_tag": "2류(1단)",
+      "kanji": [
+        {
+          "char": "生",
+          "kr_hun": "날",
+          "kr_eum": "생",
+          "jp_kun": "いきる·うまれる",
+          "jp_on": "セイ·ショウ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b194",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "育てる",
+      "meaning": "기르다/키우다",
+      "reading_ko": "소다테루",
+      "reading_kana": "そだてる",
+      "rule_tag": "2류(1단)",
+      "kanji": [
+        {
+          "char": "育",
+          "kr_hun": "기를",
+          "kr_eum": "육",
+          "jp_kun": "そだつ·そだてる",
+          "jp_on": "イク"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b195",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "育つ",
+      "meaning": "자라다/성장하다",
+      "reading_ko": "소다츠",
+      "reading_kana": "そだつ",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "育",
+          "kr_hun": "기를",
+          "kr_eum": "육",
+          "jp_kun": "そだつ·そだてる",
+          "jp_on": "イク"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b196",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "助ける",
+      "meaning": "돕다/구하다",
+      "reading_ko": "타스케루",
+      "reading_kana": "たすける",
+      "rule_tag": "2류(1단)",
+      "kanji": [
+        {
+          "char": "助",
+          "kr_hun": "도울",
+          "kr_eum": "조",
+          "jp_kun": "たすける",
+          "jp_on": "ジョ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b197",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "助かる",
+      "meaning": "도움을 받다/살아나다",
+      "reading_ko": "타스카루",
+      "reading_kana": "たすかる",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "助",
+          "kr_hun": "도울",
+          "kr_eum": "조",
+          "jp_kun": "たすける",
+          "jp_on": "ジョ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b198",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "head": "褒める",
+      "meaning": "칭찬하다",
+      "reading_ko": "호메루",
+      "reading_kana": "ほめる",
+      "rule_tag": "2류(1단)",
+      "kanji": [
+        {
+          "char": "褒",
+          "kr_hun": "기릴",
+          "kr_eum": "포",
+          "jp_kun": "ほめる",
+          "jp_on": "ホウ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b199",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "叱る",
+      "meaning": "꾸짖다/혼내다",
+      "reading_ko": "시카루",
+      "reading_kana": "しかる",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "叱",
+          "kr_hun": "꾸짖을",
+          "kr_eum": "질",
+          "jp_kun": "しかる",
+          "jp_on": "シツ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b200",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "essential-verb-200",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "head": "謝る",
+      "meaning": "사과하다",
+      "reading_ko": "아야마루",
+      "reading_kana": "あやまる",
+      "rule_tag": "1류(5단)",
+      "kanji": [
+        {
+          "char": "謝",
+          "kr_hun": "사례할",
+          "kr_eum": "사",
+          "jp_kun": "あやまる",
+          "jp_on": "シャ"
+        }
+      ],
+      "margin_note": ""
+    },
+    {
+      "id": "jp-b201",
+      "tier": "beginner",
+      "type": "jukugo",
+      "tags": [
+        "user-vocab-20261202"
+      ],
+      "head": "選手",
+      "meaning": "운동선수",
+      "reading_ko": "센슈",
+      "reading_kana": "せんしゅ",
+      "rule_tag": "",
+      "margin_note": "참고: '먼저 손씀'은 先手(센테)",
+      "kanji": [
+        {
+          "char": "選",
+          "kr_hun": "가릴",
+          "kr_eum": "선",
+          "jp_kun": "えらぶ",
+          "jp_on": "セン"
+        },
+        {
+          "char": "手",
+          "kr_hun": "손",
+          "kr_eum": "수",
+          "jp_kun": "테",
+          "jp_on": "슈"
+        }
+      ]
+    },
+    {
+      "id": "jp-b202",
+      "tier": "beginner",
+      "type": "jukugo",
+      "tags": [
+        "user-vocab-20261202"
+      ],
+      "head": "決勝",
+      "meaning": "결승(전)",
+      "reading_ko": "켓쇼우",
+      "reading_kana": "けっしょう",
+      "rule_tag": "촉음화 (케츠+쇼우→켓쇼우)",
+      "margin_note": "예: 決勝戦(결승전)",
+      "kanji": [
+        {
+          "char": "決",
+          "kr_hun": "결단할",
+          "kr_eum": "결",
+          "jp_kun": "きめる",
+          "jp_on": "ケツ"
+        },
+        {
+          "char": "勝",
+          "kr_hun": "이길",
+          "kr_eum": "승",
+          "jp_kun": "かつ",
+          "jp_on": "ショウ"
+        }
+      ]
+    },
+    {
+      "id": "jp-b203",
+      "tier": "beginner",
+      "type": "jukugo",
+      "tags": [
+        "user-vocab-20261202"
+      ],
+      "head": "試合",
+      "meaning": "시합, 경기",
+      "reading_ko": "시아이",
+      "reading_kana": "しあい",
+      "rule_tag": "",
+      "margin_note": "",
+      "kanji": [
+        {
+          "char": "試",
+          "kr_hun": "시험할",
+          "kr_eum": "시",
+          "jp_kun": "ためす",
+          "jp_on": "シ"
+        },
+        {
+          "char": "合",
+          "kr_hun": "합할",
+          "kr_eum": "합",
+          "jp_kun": "あう",
+          "jp_on": "ゴウ"
+        }
+      ]
+    },
+    {
+      "id": "jp-b204",
+      "tier": "beginner",
+      "type": "jukugo",
+      "tags": [
+        "user-vocab-20261202"
+      ],
+      "head": "事故",
+      "meaning": "사고",
+      "reading_ko": "지코",
+      "reading_kana": "じこ",
+      "rule_tag": "",
+      "margin_note": "예: 交通事故(교통사고)",
+      "kanji": [
+        {
+          "char": "事",
+          "kr_hun": "일",
+          "kr_eum": "사",
+          "jp_kun": "こと",
+          "jp_on": "ジ"
+        },
+        {
+          "char": "故",
+          "kr_hun": "연고",
+          "kr_eum": "고",
+          "jp_kun": "",
+          "jp_on": "コ"
+        }
+      ]
+    },
+    {
+      "id": "jp-b205",
+      "tier": "beginner",
+      "type": "noun",
+      "tags": [
+        "web-import"
+      ],
+      "head": "親切",
+      "meaning": "친절",
+      "reading_ko": "신세츠",
+      "reading_kana": "しんせつ",
+      "rule_tag": "",
+      "kanji": [
+        {
+          "char": "親",
+          "kr_hun": "친할·스스로",
+          "kr_eum": "친",
+          "jp_kun": "したしい・みる",
+          "jp_on": "シン"
+        },
+        {
+          "char": "切",
+          "kr_hun": "끊을",
+          "kr_eum": "절",
+          "jp_kun": "きる",
+          "jp_on": "セツ"
+        }
+      ],
+      "margin_note": "반댓말: 不親切(ふしんせつ, 불친절)"
+    },
+    {
+      "id": "jp-b206",
+      "tier": "beginner",
+      "type": "noun",
+      "tags": [
+        "web-import"
+      ],
+      "head": "傷",
+      "meaning": "상처",
+      "reading_ko": "키즈",
+      "reading_kana": "きず",
+      "rule_tag": "",
+      "kanji": [
+        {
+          "char": "傷",
+          "kr_hun": "상처 입을",
+          "kr_eum": "상",
+          "jp_kun": "きず・いたむ・いためる",
+          "jp_on": "ショウ"
+        }
+      ],
+      "margin_note": "예문: 傷がつく(상처가 나다)"
+    },
+    {
+      "id": "jp-b207",
+      "tier": "beginner",
+      "type": "noun",
+      "tags": [
+        "web-import"
+      ],
+      "head": "昔の",
+      "meaning": "옛날의",
+      "reading_ko": "무카시노",
+      "reading_kana": "むかしの",
+      "rule_tag": "",
+      "kanji": [
+        {
+          "char": "昔",
+          "kr_hun": "옛",
+          "kr_eum": "석",
+          "jp_kun": "むかし",
+          "jp_on": "セキ・シャク"
+        }
+      ],
+      "margin_note": "기본 명사: 昔(むかし, 옛날)"
+    },
+    {
+      "id": "jp-b208",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "web-import",
+        "vgroup-1"
+      ],
+      "head": "頑張る",
+      "meaning": "열심히 하다, 분발하다",
+      "reading_ko": "간바루",
+      "reading_kana": "がんばる",
+      "rule_tag": "1류(5단) 동사",
+      "kanji": [
+        {
+          "char": "頑",
+          "kr_hun": "완고할",
+          "kr_eum": "완",
+          "jp_kun": "",
+          "jp_on": "ガン"
+        },
+        {
+          "char": "張",
+          "kr_hun": "베풀·당길",
+          "kr_eum": "장",
+          "jp_kun": "はる",
+          "jp_on": "チョウ"
+        }
+      ],
+      "margin_note": "과거형: 頑張った(がんばった, 열심히 했다)",
+      "vgroup": "1"
+    },
+    {
+      "id": "jp-b209",
+      "tier": "beginner",
+      "type": "adj",
+      "tags": [
+        "web-import"
+      ],
+      "head": "安い",
+      "meaning": "싸다",
+      "reading_ko": "야스이",
+      "reading_kana": "やすい",
+      "rule_tag": "",
+      "kanji": [
+        {
+          "char": "安",
+          "kr_hun": "편안할",
+          "kr_eum": "안",
+          "jp_kun": "やすい",
+          "jp_on": "アン"
+        }
+      ],
+      "margin_note": "반댓말: 高い(たかい, 비싸다·높다)"
+    },
+    {
+      "id": "jp-b210",
+      "tier": "beginner",
+      "type": "jukugo",
+      "tags": [
+        "web-import"
+      ],
+      "head": "物価",
+      "meaning": "물가",
+      "reading_ko": "붓카",
+      "reading_kana": "ぶっか",
+      "rule_tag": "촉음화",
+      "kanji": [
+        {
+          "char": "物",
+          "kr_hun": "물건",
+          "kr_eum": "물",
+          "jp_kun": "もの",
+          "jp_on": "ブツ・モツ"
+        },
+        {
+          "char": "価",
+          "kr_hun": "값",
+          "kr_eum": "가",
+          "jp_kun": "あたい",
+          "jp_on": "カ"
+        }
+      ],
+      "margin_note": "예문: 物価が上がる(물가가 오르다)"
+    },
+    {
+      "id": "jp-b211",
+      "tier": "beginner",
+      "type": "noun",
+      "tags": [
+        "web-import"
+      ],
+      "head": "近道",
+      "meaning": "지름길",
+      "reading_ko": "치카미치",
+      "reading_kana": "ちかみち",
+      "rule_tag": "연탁",
+      "kanji": [
+        {
+          "char": "近",
+          "kr_hun": "가까울",
+          "kr_eum": "근",
+          "jp_kun": "ちかい",
+          "jp_on": "キン"
+        },
+        {
+          "char": "道",
+          "kr_hun": "길",
+          "kr_eum": "도",
+          "jp_kun": "みち",
+          "jp_on": "ドウ・トウ"
+        }
+      ],
+      "margin_note": "近(ちか-, 가까운) + 道(みち→みち, 길)"
+    },
+    {
+      "id": "jp-b212",
+      "tier": "beginner",
+      "type": "jukugo",
+      "tags": [
+        "web-import"
+      ],
+      "head": "夫婦",
+      "meaning": "부부",
+      "reading_ko": "후우후",
+      "reading_kana": "ふうふ",
+      "rule_tag": "장음",
+      "kanji": [
+        {
+          "char": "婦",
+          "kr_hun": "며느리·아내",
+          "kr_eum": "부",
+          "jp_kun": "",
+          "jp_on": "フ"
+        }
+      ],
+      "margin_note": "예문: 夫婦共働き(맞벌이 부부)"
+    }
+  ]
+}

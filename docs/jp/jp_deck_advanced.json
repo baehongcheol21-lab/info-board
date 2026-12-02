@@ -1,0 +1,37 @@
+{
+  "schema_version": "2.0",
+  "tier": "advanced",
+  "label": "상급덱",
+  "source_note": "상급 어휘·한자 저장소 (추후 추가 예정)",
+  "types": {
+    "jukugo": "2글자 숙어",
+    "noun": "명사·관용구",
+    "adj": "형용사 파생",
+    "verb": "동사"
+  },
+  "cards": [
+    {
+      "id": "jp-a001",
+      "tier": "advanced",
+      "type": "adj",
+      "tags": [
+        "web-import"
+      ],
+      "head": "泥まみれ",
+      "meaning": "진흙투성이, 흙범벅",
+      "reading_ko": "도로마미레",
+      "reading_kana": "どろまみれ",
+      "rule_tag": "",
+      "kanji": [
+        {
+          "char": "泥",
+          "kr_hun": "진흙",
+          "kr_eum": "니",
+          "jp_kun": "どろ",
+          "jp_on": "デイ"
+        }
+      ],
+      "margin_note": "泥(どろ, 진흙) + まみれ(범벅·투성이)"
+    }
+  ]
+}

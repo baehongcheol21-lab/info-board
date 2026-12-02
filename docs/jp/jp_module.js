@@ -464,17 +464,418 @@
     return '다음 복습 D-' + d;
   }
 
+  var TIER_LABELS = {
+    beginner: '초급',
+    intermediate: '중급',
+    advanced: '상급'
+  };
+
+  var TIER_PRESETS = [
+    { key: 'beginner',     label: '초급',   tiers: ['beginner'] },
+    { key: 'beg_int',      label: '초중급', tiers: ['beginner', 'intermediate'] },
+    { key: 'intermediate', label: '중급',   tiers: ['intermediate'] },
+    { key: 'int_adv',      label: '중상급', tiers: ['intermediate', 'advanced'] },
+    { key: 'advanced',     label: '상급',   tiers: ['advanced'] },
+    { key: 'all',          label: '전체',   tiers: ['beginner', 'intermediate', 'advanced'] }
+  ];
+
+  var SORT_MODES = [
+    { key: 'unknown_first', label: '모르는 것 우선' },
+    { key: 'unseen_first',  label: '안 본 것(0회) 우선' },
+    { key: 'low_acc',       label: '정답률 낮은 순' },
+    { key: 'default',       label: '등록순' }
+  ];
+
+  function sortByMastery(list, getStatFn, mode) {
+    if (!mode || mode === 'default') return list.slice();
+    var rankUnknown = { weak: 0, new: 1, learning: 2, familiar: 3, mastered: 4 };
+    var rankUnseen  = { new: 0, weak: 1, learning: 2, familiar: 3, mastered: 4 };
+    return list.map(function (item, idx) {
+      var st = getStatFn(item) || defaultCardStat();
+      var lv = st.level || classifyLevel(st);
+      var rate = st.seen > 0 ? (st.correct / st.seen) : -1;
+      return { item: item, idx: idx, st: st, lv: lv, rate: rate };
+    }).sort(function (a, b) {
+      if (mode === 'low_acc') {
+        // 풀어봤는데 틀린 적 있는 카드(정답률 < 1) 최우선 -> 미학습(0회) -> 다 맞힌 카드 맨 아래
+        var ga = (a.st.seen > 0 && a.rate < 1) ? 0 : (a.st.seen === 0 ? 1 : 2);
+        var gb = (b.st.seen > 0 && b.rate < 1) ? 0 : (b.st.seen === 0 ? 1 : 2);
+        if (ga !== gb) return ga - gb;
+        if (ga === 0) {
+          if (a.rate !== b.rate) return a.rate - b.rate;
+          if (b.st.wrong !== a.st.wrong) return b.st.wrong - a.st.wrong;
+        }
+        if (ga === 2 && a.st.seen !== b.st.seen) return a.st.seen - b.st.seen;
+        return a.idx - b.idx;
+      }
+      var rMap = (mode === 'unseen_first') ? rankUnseen : rankUnknown;
+      var ra = rMap[a.lv] != null ? rMap[a.lv] : 2;
+      var rb = rMap[b.lv] != null ? rMap[b.lv] : 2;
+      if (ra !== rb) return ra - rb;
+      if (a.lv === 'weak') {
+        var ar = a.rate >= 0 ? a.rate : 1;
+        var br = b.rate >= 0 ? b.rate : 1;
+        if (ar !== br) return ar - br;
+        if (b.st.wrong !== a.st.wrong) return b.st.wrong - a.st.wrong;
+      } else if (a.st.seen !== b.st.seen) {
+        return a.st.seen - b.st.seen;
+      }
+      return a.idx - b.idx;
+    }).map(function (x) { return x.item; });
+  }
+
+  function sortPacksByMastery(packs, masteryMap, weakWordKanjiMap, mode) {
+    if (!mode || mode === 'default') return packs.slice();
+    return packs.map(function (p, idx) {
+      var items = p.items || [];
+      var weakCnt = 0, unseenCnt = 0, solvedCnt = 0, okSum = 0, seenSum = 0;
+      items.forEach(function (it) {
+        var st = masteryMap['kanji-' + it.char];
+        var lv = st ? classifyLevel(st) : 'new';
+        if (lv === 'weak' || (weakWordKanjiMap && weakWordKanjiMap[it.char])) weakCnt += 1;
+        if (!st || !st.seen) unseenCnt += 1;
+        else {
+          solvedCnt += 1;
+          okSum += (st.correct || 0);
+          seenSum += (st.seen || 0);
+        }
+      });
+      var acc = seenSum > 0 ? (okSum / seenSum) : 1;
+      var doneRatio = items.length ? (solvedCnt / items.length) : 1;
+      return { p: p, idx: idx, weakCnt: weakCnt, unseenCnt: unseenCnt, acc: acc, doneRatio: doneRatio };
+    }).sort(function (a, b) {
+      if (mode === 'unseen_first') {
+        if (b.unseenCnt !== a.unseenCnt) return b.unseenCnt - a.unseenCnt;
+        if (b.weakCnt !== a.weakCnt) return b.weakCnt - a.weakCnt;
+        return a.idx - b.idx;
+      }
+      if (mode === 'low_acc') {
+        if (a.acc !== b.acc) return a.acc - b.acc;
+        if (b.weakCnt !== a.weakCnt) return b.weakCnt - a.weakCnt;
+        if (b.unseenCnt !== a.unseenCnt) return b.unseenCnt - a.unseenCnt;
+        return a.idx - b.idx;
+      }
+      // unknown_first: 취약 포함 팩 최우선 -> 덜 푼(미학습 비율 높은) 팩 -> 다 푼 팩 맨 아래
+      if ((b.weakCnt > 0) !== (a.weakCnt > 0)) return b.weakCnt - a.weakCnt;
+      if (b.weakCnt !== a.weakCnt) return b.weakCnt - a.weakCnt;
+      if (a.doneRatio !== b.doneRatio) return a.doneRatio - b.doneRatio;
+      return a.idx - b.idx;
+    }).map(function (x) { return x.p; });
+  }
+
+  var CONJ_FORMS = [
+    { key: 'mix',         label: '전체 섞기',   hint: '9가지 활용 랜덤' },
+    { key: 'masu',        label: 'ます형',      hint: '~합니다 (정중)' },
+    { key: 'nai',         label: 'ない형',      hint: '~하지 않는다 (부정)' },
+    { key: 'te',          label: 'て형',        hint: '~하고/~해 (연결)' },
+    { key: 'potential',   label: '가능형',      hint: '~할 수 있다' },
+    { key: 'volitional',  label: '의지형',      hint: '~하자/~할까' },
+    { key: 'imperative',  label: '명령형',      hint: '~해라!' },
+    { key: 'conditional', label: '조건형(~ば)', hint: '~하면' },
+    { key: 'passive',     label: '수동형',      hint: '~당하다' },
+    { key: 'causative',   label: '사역형',      hint: '~시키다' }
+  ];
+
+  var CONJ_FORM_KEYS = ['masu', 'nai', 'te', 'potential', 'volitional', 'imperative', 'conditional', 'passive', 'causative'];
+
+  var G1_TABLE = {
+    'う': { a: 'わ', i: 'い', e: 'え', o: 'お', te: 'って', teRule: 'う·つ·る 패거리 → 촉음편 って' },
+    'く': { a: 'か', i: 'き', e: 'け', o: 'こ', te: 'いて', teRule: 'く 어미 → 이음편 いて' },
+    'ぐ': { a: 'が', i: 'ぎ', e: 'げ', o: 'ご', te: 'いで', teRule: '탁점 ぐ 어미 → 탁점 유지 いで' },
+    'す': { a: 'さ', i: 'し', e: 'せ', o: 'そ', te: 'して', teRule: 'す 어미 → して' },
+    'つ': { a: 'た', i: 'ち', e: 'て', o: 'と', te: 'って', teRule: 'う·つ·る 패거리 → 촉음편 って' },
+    'ぬ': { a: 'な', i: 'に', e: 'ね', o: 'の', te: 'んで', teRule: 'ぬ·ぶ·む 패거리 → 발음편 んで' },
+    'ぶ': { a: 'ば', i: 'び', e: 'べ', o: 'ぼ', te: 'んで', teRule: 'ぬ·ぶ·む 패거리 → 발음편 んで' },
+    'む': { a: 'ま', i: 'み', e: 'め', o: 'も', te: 'んで', teRule: 'ぬ·ぶ·む 패거리 → 발음편 んで' },
+    'る': { a: 'ら', i: 'り', e: 'れ', o: 'ろ', te: 'って', teRule: 'う·つ·る 패거리 → 촉음편 って' }
+  };
+
+  function conjugateVerb(card, formKey) {
+    var head = card.head || '';
+    var vg = card.vgroup || '1';
+    var res = null;
+
+    if (vg === '3_kuru' || head === '来る') {
+      var kuruMap = {
+        masu:        ['来ます（きます）',     '来ります（くります）', '3류 불규칙 「来る」는 어간이 く→き로 바뀌어 来ます(きます)가 됩니다.'],
+        nai:         ['来ない（こない）',     '来ない（きない）',     '3류 불규칙 「来る」의 ない형은 어간이 こ로 바뀌어 来ない(こない)입니다.'],
+        te:          ['来て（きて）',         '来て（くて）',         '3류 불규칙 「来る」의 て형은 어간이 き로 바뀌어 来て(きて)입니다.'],
+        potential:   ['来られる（こられる）', '来れる（きれる）',     '3류 불규칙 「来る」의 가능형은 来られる(こられる)입니다.'],
+        volitional:  ['来よう（こよう）',     '来よう（きよう）',     '3류 불규칙 「来る」의 의지형은 来よう(こよう)입니다.'],
+        imperative:  ['来い（こい）',         '来ろ（きろ）',         '3류 불규칙 「来る」의 명령형은 来い(こい)입니다.'],
+        conditional: ['来れば（くれば）',     '来れば（これば）',     '3류 불규칙 「来る」의 조건형은 어간 く를 유지해 来れば(くれば)입니다.'],
+        passive:     ['来られる（こられる）', '来される（こされる）', '3류 불규칙 「来る」의 수동형은 来られる(こられる)입니다.'],
+        causative:   ['来させる（こさせる）', '来らせる（こらせる）', '3류 불규칙 「来る」의 사역형은 来させる(こさせる)입니다.']
+      };
+      var km = kuruMap[formKey];
+      if (km) res = { answer: km[0], trap: km[1], explain: km[2] };
+    } else if (vg === '3_suru' || head === 'する' || head.slice(-2) === 'する') {
+      var pfx = head.slice(0, -2);
+      var suruMap = {
+        masu:        [pfx + 'します',   pfx + 'すります', '3류 「する」는 어미가 し로 바뀌어 ' + pfx + 'します가 됩니다.'],
+        nai:         [pfx + 'しない',   pfx + 'すない',   '3류 「する」의 부정형은 ' + pfx + 'しない입니다.'],
+        te:          [pfx + 'して',     pfx + 'すって',   '3류 「する」의 て형은 ' + pfx + 'して입니다.'],
+        potential:   [pfx + 'できる',   pfx + 'しられる', '3류 「する」의 가능형은 아예 「できる」로 바뀝니다.'],
+        volitional:  [pfx + 'しよう',   pfx + 'すろう',   '3류 「する」의 의지형은 ' + pfx + 'しよう입니다.'],
+        imperative:  [pfx + 'しろ',     pfx + 'すれ',     '3류 「する」의 명령형은 ' + pfx + 'しろ입니다.'],
+        conditional: [pfx + 'すれば',   pfx + 'しれば',   '3류 「する」의 조건형은 ' + pfx + 'すれば입니다.'],
+        passive:     [pfx + 'される',   pfx + 'しられる', '3류 「する」의 수동형은 ' + pfx + 'される입니다.'],
+        causative:   [pfx + 'させる',   pfx + 'しさせる', '3류 「する」의 사역형은 ' + pfx + 'させる입니다.']
+      };
+      var sm = suruMap[formKey];
+      if (sm) res = { answer: sm[0], trap: sm[1], explain: sm[2] };
+    } else if (vg === '2') {
+      var st2 = head.slice(0, -1);
+      var g2Map = {
+        masu:        [st2 + 'ます',   st2 + 'ります', '2류 동사 「' + head + '」는 る만 떼고 ます를 붙여 ' + st2 + 'ます가 됩니다.'],
+        nai:         [st2 + 'ない',   st2 + 'らない', '2류 동사 「' + head + '」는 る만 떼고 ない를 붙여 ' + st2 + 'ない가 됩니다.'],
+        te:          [st2 + 'て',     st2 + 'って',   '2류 동사 「' + head + '」는 촉음(っ) 없이 る만 떼고 て를 붙여 ' + st2 + 'て가 됩니다.'],
+        potential:   [st2 + 'られる', st2 + 'れる',   '2류 동사의 표준 가능형은 る 탈락 + られる(' + st2 + 'られる)입니다. (' + st2 + 'れる는 회화체 줄임말)'],
+        volitional:  [st2 + 'よう',   st2 + 'ろう',   '2류 동사 의지형은 る 탈락 + よう(' + st2 + 'よう)입니다.'],
+        imperative:  [st2 + 'ろ',     st2 + 'れ',     '2류 동사 명령형은 る 탈락 + ろ(' + st2 + 'ろ)입니다.'],
+        conditional: [st2 + 'れば',   st2 + 'ば',     '2류 동사 조건형은 る 탈락 + れば(' + st2 + 'れば)입니다.'],
+        passive:     [st2 + 'られる', st2 + 'れる',   '2류 동사 수동형은 る 탈락 + られる(' + st2 + 'られる)입니다.'],
+        causative:   [st2 + 'させる', st2 + 'せる',   '2류 동사 사역형은 る 탈락 + させる(' + st2 + 'させる)입니다.']
+      };
+      var m2 = g2Map[formKey];
+      if (m2) res = { answer: m2[0], trap: m2[1], explain: m2[2] };
+    } else {
+      // 1류(5단) 및 예외 1류
+      var last = head.slice(-1);
+      var st1 = head.slice(0, -1);
+      var row = G1_TABLE[last];
+      if (!row) return null;
+      var isExc = (vg === '1_exc');
+      var gLabel = isExc ? '예외 1류 동사' : '1류(5단) 동사';
+
+      if (formKey === 'masu') {
+        var trapMasu = isExc ? (st1 + 'ます') : (st1 + row.e + 'ます');
+        res = {
+          answer: st1 + row.i + 'ます',
+          trap: trapMasu,
+          explain: gLabel + ' 「' + head + '」는 어미 ' + last + '를 い단(' + row.i + ')으로 바꾸고 ます를 붙여 ' + st1 + row.i + 'ます가 됩니다.'
+        };
+      } else if (formKey === 'nai') {
+        if (head === 'ある') {
+          res = { answer: 'ない', trap: 'あらない', explain: '「ある」의 부정형은 특수 예외로 あらない가 아니라 「ない」입니다.' };
+        } else {
+          var trapNai = isExc ? (st1 + 'ない') : (last === 'う' ? (st1 + 'あない') : (st1 + row.i + 'ない'));
+          var naiNote = last === 'う'
+            ? 'う로 끝나는 1류 동사는 あ가 아니라 わ로 바뀌어 ' + st1 + 'わない가 됩니다.'
+            : gLabel + ' 「' + head + '」는 어미 ' + last + '를 あ단(' + row.a + ')으로 바꾸고 ない를 붙입니다.';
+          res = { answer: st1 + row.a + 'ない', trap: trapNai, explain: naiNote };
+        }
+      } else if (formKey === 'te') {
+        if (head === '行く') {
+          res = { answer: '行って', trap: '行いて', explain: '「行く」는 く로 끝나지만 특수 예외로 촉음편 「行って」가 됩니다.' };
+        } else {
+          var trapTe = isExc ? (st1 + 'て')
+            : last === 'ぐ' ? (st1 + 'いて')
+            : last === 'く' ? (st1 + 'いで')
+            : (last === 'ぬ' || last === 'ぶ' || last === 'む') ? (st1 + 'って')
+            : (last === 'す') ? (st1 + 'って')
+            : (st1 + 'んで');
+          res = {
+            answer: st1 + row.te,
+            trap: trapTe,
+            explain: gLabel + ' 「' + head + '」: ' + row.teRule + ' → 「' + st1 + row.te + '」.'
+          };
+        }
+      } else if (formKey === 'potential') {
+        res = {
+          answer: st1 + row.e + 'る',
+          trap: st1 + row.e + 'られる',
+          explain: gLabel + ' 가능형은 어미를 え단(' + row.e + ') + る로 바꿉니다. (' + st1 + row.e + 'られる는 이중 가능형 오답)'
+        };
+      } else if (formKey === 'volitional') {
+        res = {
+          answer: st1 + row.o + 'う',
+          trap: st1 + row.i + 'よう',
+          explain: gLabel + ' 의지형은 어미를 お단(' + row.o + ') + う로 바꿉니다.'
+        };
+      } else if (formKey === 'imperative') {
+        res = {
+          answer: st1 + row.e,
+          trap: st1 + row.i + 'ろ',
+          explain: gLabel + ' 명령형은 어미를 え단(' + row.e + ')으로 끝냅니다.'
+        };
+      } else if (formKey === 'conditional') {
+        var trapCond = (last === 'る') ? (st1 + 'りば') : (st1 + 'れば');
+        res = {
+          answer: st1 + row.e + 'ば',
+          trap: trapCond,
+          explain: gLabel + ' 조건형은 어미를 え단(' + row.e + ') + ば로 바꿉니다.'
+        };
+      } else if (formKey === 'passive') {
+        res = {
+          answer: st1 + row.a + 'れる',
+          trap: st1 + row.a + 'られる',
+          explain: gLabel + ' 수동형은 어미를 あ단(' + row.a + ') + れる로 바꿉니다.'
+        };
+      } else if (formKey === 'causative') {
+        res = {
+          answer: st1 + row.a + 'せる',
+          trap: st1 + row.a + 'させる',
+          explain: gLabel + ' 사역형은 어미를 あ단(' + row.a + ') + せる로 바꿉니다.'
+        };
+      }
+    }
+    return res;
+  }
+
+  var CONJ_SHORT_LABELS = {
+    masu: 'ます',
+    nai: 'ない',
+    te: 'て',
+    potential: '가능',
+    volitional: '의지',
+    imperative: '명령',
+    conditional: 'ば',
+    passive: '수동',
+    causative: '사역'
+  };
+
+  function buildConjDrill(verbCards, masteryMap, formMode, count, opts) {
+    var o = opts || {};
+    var roundNum = o.roundNum || 1;
+    var verbLastRound = o.verbLastRound || {};
+    var cooldownRounds = o.cooldownRounds != null ? o.cooldownRounds : 2;
+    var today = todayStr();
+    var targetCount = Math.min(count || 10, verbCards.length);
+    var forms = (formMode && formMode !== 'mix') ? [formMode] : CONJ_FORM_KEYS;
+
+    function pickBestFormForVerb(c) {
+      var weakF = [], unseenF = [], dueF = [], doneF = [];
+      forms.forEach(function (fk) {
+        var conj = conjugateVerb(c, fk);
+        if (!conj || conj.answer === conj.trap) return;
+        var statKey = c.id + ':' + fk;
+        var st = masteryMap[statKey] || defaultCardStat();
+        var rate = st.seen > 0 ? (st.correct / st.seen) : -1;
+        var entry = { formKey: fk, statKey: statKey, conj: conj, st: st, rate: rate };
+        if (st.seen > 0 && (st.wrong_streak >= 1 || rate < 0.7)) {
+          weakF.push(entry);
+        } else if (st.seen === 0) {
+          unseenF.push(entry);
+        } else if (st.next_due && st.next_due <= today) {
+          dueF.push(entry);
+        } else {
+          doneF.push(entry);
+        }
+      });
+
+      if (weakF.length) {
+        weakF.sort(function (a, b) { return a.rate - b.rate || b.st.wrong - a.st.wrong; });
+        return Object.assign(weakF[0], { formTier: 1 });
+      }
+      if (unseenF.length) {
+        var pickU = shuffle(unseenF)[0];
+        return Object.assign(pickU, { formTier: 2 });
+      }
+      if (dueF.length) {
+        dueF.sort(function (a, b) { return String(a.st.next_due).localeCompare(String(b.st.next_due)); });
+        return Object.assign(dueF[0], { formTier: 3 });
+      }
+      if (doneF.length) {
+        doneF.sort(function (a, b) { return a.st.seen - b.st.seen; });
+        return Object.assign(doneF[0], { formTier: 4 });
+      }
+      return null;
+    }
+
+    var freshPool = [];
+    var cooldownPool = [];
+    verbCards.forEach(function (c) {
+      if (!c.vgroup) return;
+      var best = pickBestFormForVerb(c);
+      if (!best) return;
+      var lastR = verbLastRound[c.id] || 0;
+      var inCooldown = lastR > 0 && (roundNum - lastR) <= cooldownRounds;
+      var cand = {
+        card: c,
+        formKey: best.formKey,
+        statKey: best.statKey,
+        conj: best.conj,
+        formTier: best.formTier,
+        rate: best.rate,
+        wrong: best.st.wrong || 0,
+        seen: best.st.seen || 0
+      };
+      if (inCooldown) cooldownPool.push(cand);
+      else freshPool.push(cand);
+    });
+
+    function sortTiered(pool) {
+      var t1 = pool.filter(function (x) { return x.formTier === 1; })
+        .sort(function (a, b) { return a.rate - b.rate || b.wrong - a.wrong; });
+      var t2 = shuffle(pool.filter(function (x) { return x.formTier === 2; }));
+      var t3 = pool.filter(function (x) { return x.formTier === 3; });
+      var t4 = shuffle(pool.filter(function (x) { return x.formTier === 4; }));
+      return t1.concat(t2).concat(t3).concat(t4);
+    }
+
+    var ranked = sortTiered(freshPool).concat(sortTiered(cooldownPool));
+    var chosen = [];
+    var deferredSuru = [];
+    var usedIds = {};
+    var suruCnt = 0;
+    var maxSuru = Math.max(2, Math.floor(targetCount * 0.2));
+
+    for (var i = 0; i < ranked.length && chosen.length < targetCount; i++) {
+      var cand = ranked[i];
+      if (usedIds[cand.card.id]) continue;
+      if (cand.card.vgroup === '3_suru' && suruCnt >= maxSuru) {
+        deferredSuru.push(cand);
+        continue;
+      }
+      usedIds[cand.card.id] = true;
+      if (cand.card.vgroup === '3_suru') suruCnt += 1;
+      chosen.push(cand);
+    }
+    for (var j = 0; j < deferredSuru.length && chosen.length < targetCount; j++) {
+      var dCand = deferredSuru[j];
+      if (usedIds[dCand.card.id]) continue;
+      usedIds[dCand.card.id] = true;
+      chosen.push(dCand);
+    }
+
+    return chosen.map(function (x) {
+      var ansLeft = Math.random() < 0.5;
+      return {
+        card: x.card,
+        formKey: x.formKey,
+        statKey: x.statKey,
+        left: ansLeft ? x.conj.answer : x.conj.trap,
+        right: ansLeft ? x.conj.trap : x.conj.answer,
+        correctSide: ansLeft ? 'left' : 'right',
+        answer: x.conj.answer,
+        explain: x.conj.explain
+      };
+    });
+  }
+
   function renderCard(card, opts) {
     var st = opts.stat || defaultCardStat();
     var status = st.status || '';
     var masked = !!opts.masked;
     var today = todayStr();
     var typeLabel = TYPE_LABELS[card.type] || card.type || '일본어';
+    var tierLabel = card.tier ? (TIER_LABELS[card.tier] || card.tier) : '';
     var lvl = st.level || classifyLevel(st);
+    var hasKanji = !!(card.kanji && card.kanji.length);
     var kanjiHtml = (card.kanji || []).map(renderKanjiRow).join('');
     var derivedHtml = renderDerivedList(card.derived);
     var noteHtml = card.margin_note
       ? '<div class="jp-margin-note jp-maskable">' + esc(card.margin_note) + '</div>'
+      : '';
+
+    var conjMatrix = opts.conjMatrix || null;
+    var conjChipsHtml = (conjMatrix && conjMatrix.length)
+      ? '<div class="jp-conj-chips" aria-label="활용형별 숙달도">' +
+          conjMatrix.map(function (cm) {
+            return '<span class="jp-conj-chip" data-lv="' + esc(cm.lv) + '" title="' + esc(cm.title) + '">' + esc(cm.short) + '</span>';
+          }).join('') +
+        '</div>'
       : '';
 
     var weakEtyChars = opts.weakEtyChars || [];
@@ -503,7 +904,10 @@
     return (
       '<article class="jp-card' + (masked ? ' jp-masked' : '') + '" data-id="' + esc(card.id) + '" data-status="' + esc(status) + '">' +
         '<div class="jp-card-top">' +
-          '<span class="jp-type-pill">' + esc(typeLabel) + '</span>' +
+          '<div class="jp-card-pills">' +
+            (tierLabel ? '<span class="jp-tier-pill" data-tier="' + esc(card.tier) + '">' + esc(tierLabel) + '</span>' : '') +
+            '<span class="jp-type-pill">' + esc(typeLabel) + '</span>' +
+          '</div>' +
           (card.rule_tag ? '<span class="jp-rule-tag jp-maskable">' + esc(card.rule_tag) + '</span>' : '') +
         '</div>' +
         '<div class="jp-card-stats">' +
@@ -511,8 +915,9 @@
           statNumsHtml +
           miniBarHtml +
         '</div>' +
-        '<div class="jp-body">' +
-          '<div class="jp-kanji-col">' + kanjiHtml + '</div>' +
+        conjChipsHtml +
+        '<div class="jp-body' + (hasKanji ? '' : ' jp-body-single') + '">' +
+          (hasKanji ? '<div class="jp-kanji-col">' + kanjiHtml + '</div>' : '') +
           '<div class="jp-answer-col">' +
             '<div class="jp-word-head" lang="ja">' + esc(card.head) + '</div>' +
             '<div class="jp-word-meaning jp-maskable">' + esc(card.meaning) + '</div>' +
@@ -541,8 +946,33 @@
   function mount(containerEl, options) {
     if (!containerEl) return null;
     var opts = options || {};
-    var rawData = opts.data || {};
-    var cards = Array.isArray(rawData) ? rawData : (rawData.cards || []);
+    var storageCounts = { beginner: 0, intermediate: 0, advanced: 0 };
+    var allCards = [];
+
+    if (opts.decks && typeof opts.decks === 'object') {
+      ['beginner', 'intermediate', 'advanced'].forEach(function (tk) {
+        var d = opts.decks[tk];
+        var arr = Array.isArray(d) ? d : ((d && d.cards) || []);
+        storageCounts[tk] = arr.length;
+        arr.forEach(function (c) {
+          var copy = Object.assign({}, c);
+          if (!copy.tier) copy.tier = tk;
+          allCards.push(copy);
+        });
+      });
+    } else {
+      var rawData = opts.data || {};
+      var legacyArr = Array.isArray(rawData) ? rawData : (rawData.cards || []);
+      legacyArr.forEach(function (c) {
+        var copy = Object.assign({}, c);
+        var tk = copy.tier || 'intermediate';
+        copy.tier = tk;
+        if (storageCounts[tk] != null) storageCounts[tk] += 1;
+        allCards.push(copy);
+      });
+    }
+
+    var cards = allCards;
     var etymology = opts.etymology || null;
     var onAction = typeof opts.onAction === 'function' ? opts.onAction : function () {};
     var mode = opts.mode === 'strip' ? 'strip' : 'deck';
@@ -566,23 +996,142 @@
       });
     }
 
+    var defaultPreset = opts.defaultTier || (storageCounts.beginner > 0 ? 'beginner' : 'intermediate');
     var state = {
       mainTab: 'cards',       // 'cards'(단어 카드·퀴즈) | 'radicals'(부수·어원 팩)
+      tierPreset: defaultPreset, // 'beginner'|'beg_int'|'intermediate'|'int_adv'|'advanced'
+      sortBy: 'unknown_first',   // 'unknown_first'|'unseen_first'|'low_acc'|'default'
+      lastMovedNotice: null,     // { id, head, type }
       selectedPackId: '',     // ''이면 바둑판 팩 목록, 값이 있으면 해당 팩 내부
       filter: 'all',
       recall: false,
       revealed: {},
       stripOpen: false,
-      stripIdx: Math.max(0, Math.min(Number(opts.todayIndex) || 0, Math.max(0, cards.length - 1))),
+      stripIdx: Math.max(0, Math.min(Number(opts.todayIndex) || 0, Math.max(0, allCards.length - 1))),
       quizStrategy: 'ambush', // 'ambush'(기습 섞기) | 'sweep'(1회독 우선)
       quizKind: 'reading',    // 'reading'(읽기·발음) | 'meaning'(의미·뜻)
+      conjForm: 'te',         // 'mix'|'masu'|'nai'|'te'|'potential'|'volitional'|'imperative'|'conditional'|'passive'|'causative'
       showLedger: false,
       roundNum: 0,
       lastRoundMap: {},
       wrongRoundMap: {},
+      conjRoundNum: 0,
+      conjVerbLastRound: {},
+      conjLimit10: false,     // false = 무한 연속 모드(기본), true = 10문제씩 끊기
+      quizLimit5: false,      // false = 읽기/의미 퀴즈 무한 연속 모드(기본), true = 5문제씩 끊기
       quiz: null,
+      conjDrill: null,        // { formMode, items, idx, pickedSide, answers, combo, done, slideSeq }
       etyQuiz: null // { label, items, idx, activeSlot, results: [{char, ok}], done }
     };
+
+    function getPresetDef(key) {
+      for (var i = 0; i < TIER_PRESETS.length; i++) {
+        if (TIER_PRESETS[i].key === key) return TIER_PRESETS[i];
+      }
+      return TIER_PRESETS[0];
+    }
+
+    function getActiveCards() {
+      var preset = getPresetDef(state.tierPreset);
+      return allCards.filter(function (c) {
+        return preset.tiers.indexOf(c.tier || 'intermediate') !== -1;
+      });
+    }
+
+    function getActiveConjVerbs() {
+      return getActiveCards().filter(function (c) { return !!c.vgroup; });
+    }
+
+    function filterEtyPacksByTiers(tiersArr) {
+      var rawPacks = (etymology && etymology.packs) || [];
+      var out = [];
+      rawPacks.forEach(function (p) {
+        var matched = (p.items || []).filter(function (it) {
+          var its = it.tiers || ['intermediate'];
+          return its.some(function (t) { return tiersArr.indexOf(t) !== -1; });
+        });
+        if (matched.length) {
+          out.push(Object.assign({}, p, {
+            count: matched.length,
+            chars: matched.map(function (x) { return x.char; }),
+            items: matched
+          }));
+        }
+      });
+      return out;
+    }
+
+    function getActiveEtyPacks() {
+      var preset = getPresetDef(state.tierPreset);
+      return filterEtyPacksByTiers(preset.tiers);
+    }
+
+    function renderRadicalsTierBar() {
+      var btnsHtml = TIER_PRESETS.map(function (p) {
+        var pks = filterEtyPacksByTiers(p.tiers);
+        var kCnt = pks.reduce(function (s, pk) { return s + pk.count; }, 0);
+        var active = (state.tierPreset === p.key);
+        return (
+          '<button type="button" class="jp-tier-btn" data-tier-preset="' + esc(p.key) + '" aria-pressed="' + (active ? 'true' : 'false') + '">' +
+            esc(p.label) + ' <span class="jp-tier-cnt">' + kCnt + '자</span>' +
+          '</button>'
+        );
+      }).join('');
+      return (
+        '<div class="jp-tier-bar" role="group" aria-label="부수·어원 팩 난이도 5단계 조합">' +
+          '<div class="jp-tier-btns">' + btnsHtml + '</div>' +
+          '<div class="jp-tier-meta">전체 어원 저장소: ' + ((etymology && etymology.total_kanji) || 0) + '자 · ' + ((etymology && etymology.total_packs) || 0) + '팩</div>' +
+        '</div>'
+      );
+    }
+
+    function getCardStat(cid) {
+      var base = masteryMap[cid] ? Object.assign(defaultCardStat(), masteryMap[cid]) : defaultCardStat();
+      var prefix = cid + ':';
+      var hasSub = false;
+      var maxStreak = base.streak || 0;
+      var maxWrongStreak = base.wrong_streak || 0;
+      var lastSeen = base.last_seen || '';
+      var nextDue = base.next_due || '';
+
+      var clearedForms = 0;
+      Object.keys(masteryMap).forEach(function (k) {
+        if (k.indexOf(prefix) !== 0) return;
+        var sub = masteryMap[k];
+        if (!sub || !sub.seen) return;
+        hasSub = true;
+        base.seen += (sub.seen || 0);
+        base.correct += (sub.correct || 0);
+        base.wrong += (sub.wrong || 0);
+        if ((sub.correct || 0) > 0 && !(sub.wrong_streak >= 1)) clearedForms += 1;
+        if ((sub.streak || 0) > maxStreak) maxStreak = sub.streak || 0;
+        if ((sub.wrong_streak || 0) > maxWrongStreak) maxWrongStreak = sub.wrong_streak || 0;
+        if (sub.last_seen && (!lastSeen || sub.last_seen > lastSeen)) lastSeen = sub.last_seen;
+        if (sub.next_due && (!nextDue || sub.next_due < nextDue)) nextDue = sub.next_due;
+      });
+
+      if (hasSub) {
+        base.streak = maxWrongStreak > 0 ? 0 : (base.wrong === 0 ? base.correct : maxStreak);
+        base.wrong_streak = maxWrongStreak;
+        base.last_seen = lastSeen;
+        base.next_due = nextDue;
+      }
+      base.level = classifyLevel(base);
+      if (hasSub && base.status !== 'confirm' && base.level === 'mastered' && clearedForms < 3) {
+        base.level = 'familiar';
+      }
+      return base;
+    }
+
+    function getConjMatrixForCard(card) {
+      if (!card || !card.vgroup) return null;
+      return CONJ_FORM_KEYS.map(function (fk) {
+        var st = masteryMap[card.id + ':' + fk] || defaultCardStat();
+        var lv = classifyLevel(st);
+        var title = getFormLabel(fk) + ': ' + (st.seen > 0 ? ('총 ' + st.seen + '회 · 맞힘 ' + st.correct + ' · 틀림 ' + st.wrong) : '미학습');
+        return { key: fk, short: CONJ_SHORT_LABELS[fk] || fk, lv: lv, title: title };
+      });
+    }
 
     var root = document.createElement('div');
     root.className = 'jp-root';
@@ -622,20 +1171,68 @@
 
     function toggleCardAction(type, id) {
       var st = masteryMap[id] || defaultCardStat();
+      var prev = st.status || '';
       st.status = (st.status === type) ? '' : type;
       if (st.status === 'review') st.next_due = todayStr();
       st.level = classifyLevel(st);
       masteryMap[id] = st;
+      if (state.sortBy !== 'default') {
+        var cardObj = allCards.find(function (c) { return c.id === id; });
+        state.lastMovedNotice = {
+          id: id,
+          head: cardObj ? cardObj.head : id,
+          type: type,
+          nextStatus: st.status,
+          prevStatus: prev
+        };
+      }
       emitAction({ kind: 'jp', type: type, id: id });
       render();
     }
 
+    function renderSortBar() {
+      var btns = SORT_MODES.map(function (m) {
+        var active = (state.sortBy === m.key);
+        return (
+          '<button type="button" class="jp-sort-btn" data-sort-by="' + esc(m.key) + '" aria-pressed="' + (active ? 'true' : 'false') + '">' +
+            esc(m.label) +
+          '</button>'
+        );
+      }).join('');
+      return (
+        '<div class="jp-sort-bar" role="group" aria-label="카드 정렬 순서">' +
+          '<span class="jp-sort-label">정렬</span>' +
+          '<div class="jp-sort-btns">' + btns + '</div>' +
+        '</div>'
+      );
+    }
+
+    function renderMovedNotice() {
+      var n = state.lastMovedNotice;
+      if (!n) return '';
+      var label = n.nextStatus === 'confirm' ? '외웠음 처리 · 아래로 이동됨'
+        : n.nextStatus === 'review' ? '복습 표시 · 상단으로 이동됨'
+        : '상태 해제됨';
+      return (
+        '<div class="jp-move-notice">' +
+          '<span><strong lang="ja">' + esc(n.head) + '</strong> (' + esc(label) + ')</span>' +
+          '<div class="jp-sort-btns">' +
+            '<button type="button" class="jp-move-undo" data-undo-move="1">되돌리기</button>' +
+            '<button type="button" class="jp-move-undo" data-dismiss-move="1">닫기</button>' +
+          '</div>' +
+        '</div>'
+      );
+    }
+
     function startQuiz(overrideKind) {
+      var curCards = mode === 'strip' ? allCards : getActiveCards();
+      if (!curCards.length) return;
       if (overrideKind === 'reading' || overrideKind === 'meaning') {
         state.quizKind = overrideKind;
       }
+      state.conjDrill = null;
       state.roundNum += 1;
-      var items = buildSmartQuiz(cards, masteryMap, 5, {
+      var items = buildSmartQuiz(curCards, masteryMap, 5, {
         strategy: state.quizStrategy,
         quizKind: state.quizKind,
         roundNum: state.roundNum,
@@ -644,10 +1241,11 @@
       });
       items.forEach(function (it) { state.lastRoundMap[it.card.id] = state.roundNum; });
 
+      var preset = getPresetDef(state.tierPreset);
       var kindTitle = state.quizKind === 'meaning' ? '의미·뜻 퀴즈' : '읽기·발음 퀴즈';
       var modeTitle = state.quizStrategy === 'sweep' ? '1회독 우선' : '기습 복습';
       state.quiz = {
-        label: kindTitle + ' (' + modeTitle + ') · ' + todayStr(),
+        label: '[' + preset.label + '] ' + kindTitle + ' (' + modeTitle + ') · ' + todayStr(),
         strategy: state.quizStrategy,
         quizKind: state.quizKind,
         items: items,
@@ -661,10 +1259,357 @@
       render();
     }
 
+    function answerWordQuiz(optIdx) {
+      var q = state.quiz;
+      if (!q || q.done || q.pickedOptIdx !== null) return;
+      var cur = q.items[q.idx];
+      if (!cur || !cur.options || optIdx < 0 || optIdx >= cur.options.length) return;
+      var picked = cur.options[optIdx];
+      var ok = !!(picked && picked.correct);
+      q.pickedOptIdx = optIdx;
+      q.combo = ok ? q.combo + 1 : 0;
+      q.answers.push({ id: cur.card.id, type: cur.card.type, ok: ok });
+
+      if (!ok) state.wrongRoundMap[cur.card.id] = state.roundNum;
+      recordAnswerLocal(cur.card.id, ok, picked ? picked.main : '');
+      emitAction({
+        kind: 'jp',
+        type: 'quiz_answer',
+        id: cur.card.id,
+        qmode: cur.qmode,
+        choice: picked ? picked.main : '',
+        ok: ok
+      });
+      render();
+    }
+
+    function finishWordQuiz() {
+      var q = state.quiz;
+      if (!q || q.done) return;
+      q.done = true;
+      var okCnt = q.answers.filter(function (a) { return a.ok; }).length;
+      emitAction({
+        kind: 'jp',
+        type: 'quiz_done',
+        score: okCnt,
+        total: q.answers.length
+      });
+      render();
+    }
+
+    function nextWordQuiz() {
+      var q = state.quiz;
+      if (!q || q.done || q.pickedOptIdx === null) return;
+      if (q.idx + 1 < q.items.length) {
+        q.idx += 1;
+        q.pickedOptIdx = null;
+        render();
+        return;
+      }
+      if (!state.quizLimit5) {
+        var curCards = mode === 'strip' ? allCards : getActiveCards();
+        if (curCards.length) {
+          state.roundNum += 1;
+          var more = buildSmartQuiz(curCards, masteryMap, 5, {
+            strategy: state.quizStrategy,
+            quizKind: q.quizKind || state.quizKind,
+            roundNum: state.roundNum,
+            lastRoundMap: state.lastRoundMap,
+            wrongRoundMap: state.wrongRoundMap
+          });
+          if (more.length) {
+            more.forEach(function (it) { state.lastRoundMap[it.card.id] = state.roundNum; });
+            q.items = q.items.concat(more);
+            q.idx += 1;
+            q.pickedOptIdx = null;
+            render();
+            return;
+          }
+        }
+      }
+      finishWordQuiz();
+    }
+
+    function startConjDrill(overrideForm) {
+      if (overrideForm) state.conjForm = overrideForm;
+      var verbs = getActiveConjVerbs();
+      if (!verbs.length) return;
+      state.quiz = null;
+      state.conjRoundNum += 1;
+      var items = buildConjDrill(verbs, masteryMap, state.conjForm, 10, {
+        roundNum: state.conjRoundNum,
+        verbLastRound: state.conjVerbLastRound,
+        cooldownRounds: 2
+      });
+      if (!items.length) return;
+      items.forEach(function (it) {
+        state.conjVerbLastRound[it.card.id] = state.conjRoundNum;
+      });
+      state.conjDrill = {
+        formMode: state.conjForm,
+        items: items,
+        idx: 0,
+        pickedSide: null,
+        answers: [],
+        combo: 0,
+        done: false,
+        slideSeq: 1
+      };
+      render();
+    }
+
+    function answerConjDrill(side) {
+      var d = state.conjDrill;
+      if (!d || d.done || d.pickedSide !== null) return;
+      if (side !== 'left' && side !== 'right') return;
+      var item = d.items[d.idx];
+      var ok = (side === item.correctSide);
+      var pickedText = (side === 'left') ? item.left : item.right;
+      d.pickedSide = side;
+      if (ok) d.combo += 1;
+      else d.combo = 0;
+      d.answers.push({
+        id: item.statKey,
+        cardId: item.card.id,
+        head: item.card.head,
+        meaning: item.card.meaning,
+        formKey: item.formKey,
+        answer: item.answer,
+        picked: pickedText,
+        ok: ok
+      });
+      recordAnswerLocal(item.statKey, ok, pickedText);
+      emitAction({
+        kind: 'jp',
+        type: 'quiz_answer',
+        id: item.statKey,
+        qmode: 'conj_' + item.formKey,
+        choice: pickedText,
+        ok: ok
+      });
+      render();
+    }
+
+    function finishConjDrill() {
+      var d = state.conjDrill;
+      if (!d || d.done) return;
+      d.done = true;
+      var okCnt = d.answers.filter(function (a) { return a.ok; }).length;
+      emitAction({
+        kind: 'jp',
+        type: 'quiz_done',
+        score: okCnt,
+        total: d.answers.length
+      });
+      render();
+    }
+
+    function nextConjDrill() {
+      var d = state.conjDrill;
+      if (!d || d.done || d.pickedSide === null) return;
+      if (d.idx + 1 < d.items.length) {
+        d.idx += 1;
+        d.pickedSide = null;
+        d.slideSeq += 1;
+        render();
+        return;
+      }
+      if (!state.conjLimit10) {
+        var verbs = getActiveConjVerbs();
+        if (verbs.length) {
+          state.conjRoundNum += 1;
+          var more = buildConjDrill(verbs, masteryMap, d.formMode, 10, {
+            roundNum: state.conjRoundNum,
+            verbLastRound: state.conjVerbLastRound,
+            cooldownRounds: 2
+          });
+          if (more.length) {
+            more.forEach(function (it) {
+              state.conjVerbLastRound[it.card.id] = state.conjRoundNum;
+            });
+            d.items = d.items.concat(more);
+            d.idx += 1;
+            d.pickedSide = null;
+            d.slideSeq += 1;
+            render();
+            return;
+          }
+        }
+      }
+      finishConjDrill();
+    }
+
+    function renderTierBar() {
+      var btnsHtml = TIER_PRESETS.map(function (p) {
+        var cnt = allCards.filter(function (c) {
+          return p.tiers.indexOf(c.tier || 'intermediate') !== -1;
+        }).length;
+        var active = (state.tierPreset === p.key);
+        return (
+          '<button type="button" class="jp-tier-btn" data-tier-preset="' + esc(p.key) + '" aria-pressed="' + (active ? 'true' : 'false') + '">' +
+            esc(p.label) + ' <span class="jp-tier-cnt">' + cnt + '</span>' +
+          '</button>'
+        );
+      }).join('');
+
+      return (
+        '<div class="jp-tier-bar" role="group" aria-label="출제 난이도 5단계 조합">' +
+          '<div class="jp-tier-btns">' + btnsHtml + '</div>' +
+          '<div class="jp-tier-meta">저장소 3개: 초급 ' + storageCounts.beginner + ' · 중급 ' + storageCounts.intermediate + ' · 상급 ' + storageCounts.advanced + '</div>' +
+        '</div>'
+      );
+    }
+
+    function getFormLabel(fk) {
+      for (var i = 0; i < CONJ_FORMS.length; i++) {
+        if (CONJ_FORMS[i].key === fk) return CONJ_FORMS[i].label;
+      }
+      return fk;
+    }
+
+    function renderConjDrillBox() {
+      var d = state.conjDrill;
+      if (!d || !d.items.length) return '';
+
+      var verbs = getActiveConjVerbs();
+      var formStats = {};
+      var totalClearedSlots = 0;
+      var totalWeakSlots = 0;
+      CONJ_FORM_KEYS.forEach(function (fk) {
+        var cleared = 0, weak = 0;
+        verbs.forEach(function (v) {
+          var st = masteryMap[v.id + ':' + fk];
+          if (!st || !st.seen) return;
+          var lv = classifyLevel(st);
+          if (lv === 'weak') weak += 1;
+          else cleared += 1;
+        });
+        formStats[fk] = { cleared: cleared, weak: weak };
+        totalClearedSlots += cleared;
+        totalWeakSlots += weak;
+      });
+
+      var formPillsHtml = CONJ_FORMS.map(function (f) {
+        var active = (d.formMode === f.key);
+        var metaText = '';
+        if (f.key === 'mix') {
+          metaText = ' ' + totalClearedSlots + '/' + (verbs.length * CONJ_FORM_KEYS.length);
+        } else {
+          var fs = formStats[f.key] || { cleared: 0, weak: 0 };
+          metaText = ' ' + fs.cleared + '/' + verbs.length + (fs.weak ? (' · 취약' + fs.weak) : '');
+        }
+        return (
+          '<button type="button" class="jp-conj-form-btn" data-conj-form="' + esc(f.key) + '" aria-pressed="' + (active ? 'true' : 'false') + '" title="' + esc(f.hint) + '">' +
+            esc(f.label) + '<span class="jp-conj-fstat">' + esc(metaText) + '</span>' +
+          '</button>'
+        );
+      }).join('');
+
+      if (d.done) {
+        var okCnt = d.answers.filter(function (a) { return a.ok; }).length;
+        var missed = d.answers.filter(function (a) { return !a.ok; });
+        var missedHtml = missed.length
+          ? '<div class="jp-conj-missed">' +
+              '<div class="jp-conj-missed-title">틀린 문제 복습 (' + missed.length + '건)</div>' +
+              missed.map(function (m) {
+                return '<div class="jp-conj-missed-row">' +
+                  '<span class="jp-conj-m-tag">' + esc(getFormLabel(m.formKey)) + '</span>' +
+                  '<strong lang="ja">' + esc(m.head) + '</strong> (' + esc(m.meaning) + ') → ' +
+                  '<span class="jp-stat-ok" lang="ja">' + esc(m.answer) + '</span>' +
+                  ' <span class="jp-stat-no">(내 선택: ' + esc(m.picked) + ')</span>' +
+                '</div>';
+              }).join('') +
+            '</div>'
+          : '<div class="jp-conj-allok">이번 세트 전부 맞혔습니다!</div>';
+
+        return (
+          '<section class="jp-conj-box" aria-label="동사 활용 드릴 결과">' +
+            '<div class="jp-quiz-head">' +
+              '<div class="jp-quiz-heading">⚡ 동사 활용 드릴 완료 · ' + okCnt + ' / ' + d.items.length + ' 정답</div>' +
+              '<button type="button" class="jp-mini-btn" data-conj-close="1">닫기</button>' +
+            '</div>' +
+            '<div class="jp-conj-forms">' + formPillsHtml + '</div>' +
+            missedHtml +
+            '<div class="jp-conj-done-actions">' +
+              '<button type="button" class="jp-quiz-cta" data-conj-start="' + esc(d.formMode) + '">⚡ 다시 풀기</button>' +
+              '<button type="button" class="jp-mini-btn" data-conj-close="1">목록으로</button>' +
+            '</div>' +
+          '</section>'
+        );
+      }
+
+      var item = d.items[d.idx];
+      var solved = (d.pickedSide !== null);
+      var isOk = solved && (d.pickedSide === item.correctSide);
+      var runOk = d.answers.filter(function (a) { return a.ok; }).length;
+      var runNo = d.answers.length - runOk;
+      var headingText = state.conjLimit10
+        ? ('⚡ 동사 활용 드릴 · 문제 ' + (d.idx + 1) + ' / ' + d.items.length)
+        : ('⚡ 동사 활용 드릴 (∞ 무한) · ' + (d.idx + 1) + '번 (맞힘 ' + runOk + ' · 틀림 ' + runNo + ')');
+
+      function sideState(side) {
+        if (!solved) return '';
+        if (side === item.correctSide) return 'ok';
+        if (side === d.pickedSide) return 'no';
+        return 'dim';
+      }
+
+      var nextBtnLabel = (!state.conjLimit10 || d.idx + 1 < d.items.length)
+        ? '다음 문제 풀기 (ㅓ) →'
+        : '결과 보기 (ㅓ) →';
+
+      var feedbackHtml = solved
+        ? '<div class="jp-conj-fb" data-ok="' + (isOk ? 'true' : 'false') + '">' +
+            '<div class="jp-conj-fb-head">' +
+              (isOk ? '✓ 정답입니다!' : '✗ 아쉽습니다! 정답은 「' + esc(item.answer) + '」') +
+              (d.combo >= 2 ? ' <span class="jp-conj-combo">🔥 ' + d.combo + '연속</span>' : '') +
+            '</div>' +
+            '<div class="jp-conj-fb-exp">' + esc(item.explain) + '</div>' +
+            '<button type="button" class="jp-conj-next-btn" data-conj-next="1">' + nextBtnLabel + '</button>' +
+          '</div>'
+        : '<div class="jp-conj-keyhint">키보드 단축키: 왼쪽 <strong>ㅇ</strong>(D) · 오른쪽 <strong>ㅏ</strong>(K) · 다음 문제 <strong>ㅓ</strong>(J) / 클릭도 가능</div>';
+
+      return (
+        '<section class="jp-conj-box" aria-label="동사 활용 2지선다 드릴">' +
+          '<div class="jp-quiz-head">' +
+            '<div class="jp-quiz-heading">' + esc(headingText) + '</div>' +
+            '<div class="jp-toolbar-right">' +
+              '<button type="button" class="jp-mini-btn" data-conj-limit-toggle="1" aria-pressed="' + (state.conjLimit10 ? 'true' : 'false') + '" title="켜면 10문제마다 끊어서 결과를 보여줍니다">' +
+                (state.conjLimit10 ? '10문제 끊기 ON' : '∞ 무한 모드') +
+              '</button>' +
+              (d.answers.length > 0 ? '<button type="button" class="jp-mini-btn" data-conj-finish="1">결과 보고 끝내기</button>' : '') +
+              '<button type="button" class="jp-mini-btn" data-conj-close="1">닫기</button>' +
+            '</div>' +
+          '</div>' +
+          '<div class="jp-conj-forms">' + formPillsHtml + '</div>' +
+          '<div class="jp-conj-card jp-slide-in" data-slide="' + d.slideSeq + '">' +
+            '<div class="jp-conj-prompt-top">' +
+              '<span class="jp-conj-form-badge">' + esc(getFormLabel(item.formKey)) + '</span>' +
+              '<span class="jp-conj-meaning">' + esc(item.card.meaning) + '</span>' +
+            '</div>' +
+            '<div class="jp-conj-word" lang="ja">' + esc(item.card.head) + '</div>' +
+            '<div class="jp-conj-read">' + esc(item.card.reading_kana) + ' · ' + esc(item.card.reading_ko) + '</div>' +
+            '<div class="jp-conj-choices">' +
+              '<button type="button" class="jp-conj-opt" data-conj-pick="left" data-state="' + sideState('left') + '"' + (solved ? ' disabled' : '') + '>' +
+                '<span class="jp-conj-keycap">ㅇ</span>' +
+                '<span class="jp-conj-opt-text" lang="ja">' + esc(item.left) + '</span>' +
+              '</button>' +
+              '<button type="button" class="jp-conj-opt" data-conj-pick="right" data-state="' + sideState('right') + '"' + (solved ? ' disabled' : '') + '>' +
+                '<span class="jp-conj-keycap">ㅏ</span>' +
+                '<span class="jp-conj-opt-text" lang="ja">' + esc(item.right) + '</span>' +
+              '</button>' +
+            '</div>' +
+            feedbackHtml +
+          '</div>' +
+        '</section>'
+      );
+    }
+
     function renderLedgerBox() {
       if (!state.showLedger) return '';
-      var rows = cards.map(function (c) {
-        var st = masteryMap[c.id] || defaultCardStat();
+      var curCards = getActiveCards();
+      var rows = curCards.map(function (c) {
+        var st = getCardStat(c.id);
         var rate = st.seen > 0 ? Math.round((st.correct / st.seen) * 100) : 999;
         return { card: c, st: st, rate: rate };
       }).sort(function (a, b) {
@@ -708,14 +1653,15 @@
     }
 
     function renderMasteryBar() {
-      if (!cards.length) return '';
+      var curCards = getActiveCards();
+      if (!curCards.length) return '';
       var cnt = { mastered: 0, familiar: 0, learning: 0, weak: 0, new: 0 };
-      cards.forEach(function (c) {
-        var st = masteryMap[c.id] || defaultCardStat();
+      curCards.forEach(function (c) {
+        var st = getCardStat(c.id);
         var lv = classifyLevel(st);
         cnt[lv] = (cnt[lv] || 0) + 1;
       });
-      var tot = cards.length;
+      var tot = curCards.length;
       var segs = ['mastered', 'familiar', 'learning', 'weak', 'new'].map(function (lv) {
         var w = ((cnt[lv] / tot) * 100).toFixed(1);
         return '<div class="jp-m-seg" data-lv="' + lv + '" style="width:' + w + '%" title="' + LEVEL_LABELS[lv] + ' ' + cnt[lv] + '장"></div>';
@@ -744,10 +1690,11 @@
       var total = q.items.length;
 
       if (q.done) {
+        var answeredTotal = Math.max(1, q.answers.length);
         var okCount = q.answers.filter(function (a) { return a.ok; }).length;
-        var pct = Math.round((okCount / total) * 100);
+        var pct = Math.round((okCount / answeredTotal) * 100);
         var r = 40, circ = 2 * Math.PI * r;
-        var offset = circ * (1 - okCount / total);
+        var offset = circ * (1 - okCount / answeredTotal);
 
         var byType = { jukugo: [0, 0], noun: [0, 0], adj: [0, 0], verb: [0, 0] };
         q.answers.forEach(function (a) {
@@ -798,7 +1745,7 @@
                 '</svg>' +
                 '<div class="jp-score-center">' +
                   '<span class="jp-score-num">' + pct + '점</span>' +
-                  '<span class="jp-score-den">' + okCount + ' / ' + total + '</span>' +
+                  '<span class="jp-score-den">' + okCount + ' / ' + q.answers.length + '</span>' +
                 '</div>' +
               '</div>' +
               '<div class="jp-bars">' + barsHtml + '</div>' +
@@ -825,14 +1772,17 @@
         return '<span class="jp-qdot" data-st="' + st + '"></span>';
       }).join('');
 
+      var QUIZ_KEYCAPS = ['ㅇ', 'ㄹ', 'ㅓ', 'ㅏ'];
       var optsHtml = item.options.map(function (o, i) {
         var res = '';
         if (solved) {
           if (o.correct) res = 'correct';
           else if (i === q.pickedOptIdx) res = 'wrong';
         }
+        var kc = QUIZ_KEYCAPS[i] || String(i + 1);
         return (
           '<button type="button" class="jp-quiz-opt" data-quiz-opt="' + i + '" data-res="' + res + '"' + (solved ? ' disabled' : '') + '>' +
+            '<span class="jp-quiz-keycap">' + esc(kc) + '</span>' +
             '<span>' + esc(o.main) + '</span>' +
             (o.sub ? '<span class="jp-opt-sub">' + esc(o.sub) + '</span>' : '') +
           '</button>'
@@ -844,12 +1794,15 @@
         var picked = item.options[q.pickedOptIdx];
         var ok = picked && picked.correct;
         var c = item.card;
-        var curStat = masteryMap[c.id] || defaultCardStat();
+        var curStat = getCardStat(c.id);
         var kanjiPills = (c.kanji || []).map(function (k) {
           return '<span class="jp-ek-pill" lang="ja"><strong>' + esc(k.char) + '</strong> ' +
             esc((k.kr_hun ? '(' + k.kr_hun + ') ' : '') + k.kr_eum) + ' · ' +
             esc((k.jp_kun ? '(' + k.jp_kun + ') ' : '') + k.jp_on) + '</span>';
         }).join('');
+        var nextQLabel = (!state.quizLimit5 || q.idx + 1 < total)
+          ? '다음 문제 풀기 (ㅓ) →'
+          : '결과 성적표 보기 (ㅓ) →';
         explainHtml =
           '<div class="jp-explain">' +
             '<div class="jp-explain-head">' + (ok ? '✓ 맞았습니다!' : '✕ 틀렸습니다 — 정답: ' + esc(item.answerMain)) +
@@ -863,12 +1816,19 @@
               (c.margin_note ? '<div style="margin-top:6px">' + esc(c.margin_note) + '</div>' : '') +
             '</div>' +
             '<div class="jp-quiz-foot">' +
-              '<button type="button" class="jp-quiz-cta" data-quiz-next="1">' +
-                (q.idx + 1 < total ? '다음 문제 (' + (q.idx + 2) + '/' + total + ') →' : '결과 성적표 보기 →') +
-              '</button>' +
+              '<button type="button" class="jp-quiz-cta" data-quiz-next="1">' + nextQLabel + '</button>' +
             '</div>' +
           '</div>';
+      } else {
+        explainHtml = '<div class="jp-conj-keyhint">키보드 단축키: 1번 <strong>ㅇ</strong>(D) · 2번 <strong>ㄹ</strong>(F) · 3번 <strong>ㅓ</strong>(J) · 4번 <strong>ㅏ</strong>(K) · 다음 문제 <strong>ㅓ</strong>(J) / 클릭도 가능</div>';
       }
+
+      var qRunOk = q.answers.filter(function (a) { return a.ok; }).length;
+      var qRunNo = q.answers.length - qRunOk;
+      var ringText = state.quizLimit5 ? ((q.idx + 1) + '/' + total) : String(q.idx + 1);
+      var qHeading = state.quizLimit5
+        ? q.label
+        : (q.label + ' (∞ 무한 · 맞힘 ' + qRunOk + ' · 틀림 ' + qRunNo + ')');
 
       return (
         '<section class="jp-quiz-box" aria-label="맞춤 일본어 퀴즈">' +
@@ -879,14 +1839,20 @@
                   '<circle class="jp-ring-bg" cx="23" cy="23" r="' + ringR + '"></circle>' +
                   '<circle class="jp-ring-fg" cx="23" cy="23" r="' + ringR + '" stroke-dasharray="' + ringCirc.toFixed(1) + '" stroke-dashoffset="' + ringOffset.toFixed(1) + '"></circle>' +
                 '</svg>' +
-                '<div class="jp-ring-txt">' + (q.idx + 1) + '/' + total + '</div>' +
+                '<div class="jp-ring-txt">' + esc(ringText) + '</div>' +
               '</div>' +
               '<div class="jp-quiz-meta">' +
-                '<div class="jp-quiz-heading">' + esc(q.label) + '</div>' +
-                '<div class="jp-quiz-dots">' + dotsHtml + (q.combo >= 2 ? ' <span class="jp-combo-pill">' + q.combo + '연속</span>' : '') + '</div>' +
+                '<div class="jp-quiz-heading">' + esc(qHeading) + '</div>' +
+                '<div class="jp-quiz-dots">' + (state.quizLimit5 ? dotsHtml : '') + (q.combo >= 2 ? ' <span class="jp-combo-pill">' + q.combo + '연속</span>' : '') + '</div>' +
               '</div>' +
             '</div>' +
-            '<button type="button" class="jp-mini-btn" data-quiz-close="1">닫기</button>' +
+            '<div class="jp-toolbar-right">' +
+              '<button type="button" class="jp-mini-btn" data-quiz-limit-toggle="1" aria-pressed="' + (state.quizLimit5 ? 'true' : 'false') + '" title="켜면 5문제마다 끊어서 성적표를 보여줍니다">' +
+                (state.quizLimit5 ? '5문제 끊기 ON' : '∞ 무한 모드') +
+              '</button>' +
+              (q.answers.length > 0 ? '<button type="button" class="jp-mini-btn" data-quiz-finish="1">결과 보고 끝내기</button>' : '') +
+              '<button type="button" class="jp-mini-btn" data-quiz-close="1">닫기</button>' +
+            '</div>' +
           '</div>' +
           renderDiagram(item, solved) +
           '<div class="jp-qprompt">' + esc(item.prompt) + '</div>' +
@@ -902,7 +1868,7 @@
         return;
       }
       var card = cards[state.stripIdx] || cards[0];
-      var st = masteryMap[card.id] || defaultCardStat();
+      var st = getCardStat(card.id);
       var typeLabel = TYPE_LABELS[card.type] || '일본어';
       var navHtml = state.quiz ? '' : (
         '<div class="jp-strip-nav">' +
@@ -952,9 +1918,13 @@
     }
 
     function renderRadicalsView() {
-      var packs = (etymology && etymology.packs) || [];
-      if (!packs.length) {
+      if (!etymology || !etymology.packs || !etymology.packs.length) {
         return '<div class="jp-empty">부수·어원 팩 데이터가 아직 연결되지 않았어요.</div>';
+      }
+      var packs = getActiveEtyPacks();
+      var preset = getPresetDef(state.tierPreset);
+      if (!packs.length) {
+        return '<div class="jp-empty">[' + esc(preset.label) + '] 난이도에 해당하는 한자 부수 팩이 아직 없어요. 다른 난이도를 선택해 주세요.</div>';
       }
 
       // 스토리 본문 속 한자·부수 문자를 자동으로 큰 강조 배지로 감싸기
@@ -1359,7 +2329,8 @@
 
       // 1단계: 바둑판 팩 선택 화면
       if (!state.selectedPackId) {
-        var tilesHtml = packs.map(function (p) {
+        var sortedPacks = sortPacksByMastery(packs, masteryMap, weakWordKanjiMap, state.sortBy);
+        var tilesHtml = sortedPacks.map(function (p) {
           var preview = (p.chars || []).slice(0, 6).join(' ') + ((p.chars || []).length > 6 ? ' …' : '');
           var pItems = p.items || [];
           var pDone = pItems.filter(function (it) {
@@ -1383,9 +2354,10 @@
         return (
           renderEtyMasteryBar(allEtyItems(), '내 한자 숙달도 현황') +
           renderXrefBanner(weakWordKanjiMap) +
+          renderSortBar() +
           '<div class="jp-pack-intro jp-pack-intro-row">' +
             '<div><strong>부수(의부) 바둑판</strong> — 전체 한방 퀴즈와 팩별 퀴즈 기록이 모두 공유됩니다.</div>' +
-            '<button type="button" class="jp-quiz-cta" data-eq-start="all">⚡ 전체 83자 한방 빈칸 퀴즈</button>' +
+            '<button type="button" class="jp-quiz-cta" data-eq-start="all">⚡ 전체 ' + allEtyItems().length + '자 한방 빈칸 퀴즈</button>' +
           '</div>' +
           (state.etyQuiz ? renderEtyQuizBox() : '') +
           '<div class="jp-pack-grid">' + tilesHtml + '</div>'
@@ -1394,7 +2366,10 @@
 
       // 2단계: 선택한 부수 팩 내부 — 큰 한자 + (훈)음 / (훈독)음독 + 숙달도 + 취약 단어 연동 + 큰 부품 조립 + 한자 확대 스토리 카드
       var pack = packs.find(function (p) { return p.id === state.selectedPackId; }) || packs[0];
-      var etyCardsHtml = (pack.items || []).map(function (it) {
+      var sortedPackItems = sortByMastery(pack.items || [], function (it) {
+        return masteryMap['kanji-' + it.char] || defaultCardStat();
+      }, state.sortBy);
+      var etyCardsHtml = sortedPackItems.map(function (it) {
         var st = masteryMap['kanji-' + it.char] || defaultCardStat();
         var lv = classifyLevel(st);
         var rate = st.seen > 0 ? Math.round((st.correct / st.seen) * 100) : 0;
@@ -1453,6 +2428,7 @@
 
       return (
         renderEtyMasteryBar(pack.items || [], pack.name + ' 팩 숙달도') +
+        renderSortBar() +
         '<div class="jp-pack-detail-bar">' +
           '<div class="jp-pack-detail-title">' +
             '<div class="jp-pack-detail-sym" lang="ja">' + esc(pack.radical) + '</div>' +
@@ -1472,20 +2448,32 @@
     }
 
     function renderDeck() {
-      if (!cards.length) {
+      if (!allCards.length) {
         root.innerHTML = '<div class="jp-empty">표시할 일본어 카드가 아직 없어요.</div>';
         return;
       }
 
       if (state.mainTab === 'radicals' && etymology) {
-        root.innerHTML = renderMainTabs() + renderRadicalsView();
+        root.innerHTML = renderMainTabs() + renderRadicalsTierBar() + renderRadicalsView();
         return;
       }
 
-      var counts = { all: cards.length, jukugo: 0, noun: 0, adj: 0, verb: 0, weak: 0 };
-      cards.forEach(function (c) {
+      var curCards = getActiveCards();
+      var conjVerbs = getActiveConjVerbs();
+      var preset = getPresetDef(state.tierPreset);
+
+      if (!curCards.length) {
+        root.innerHTML =
+          renderMainTabs() +
+          renderTierBar() +
+          '<div class="jp-empty">[' + esc(preset.label) + '] 저장소에 아직 등록된 카드가 없어요. 다른 난이도 조합을 선택하거나 단어를 추가해 주세요.</div>';
+        return;
+      }
+
+      var counts = { all: curCards.length, jukugo: 0, noun: 0, adj: 0, verb: 0, weak: 0 };
+      curCards.forEach(function (c) {
         if (counts[c.type] != null) counts[c.type] += 1;
-        var st = masteryMap[c.id] || defaultCardStat();
+        var st = getCardStat(c.id);
         if (classifyLevel(st) === 'weak') counts.weak += 1;
       });
 
@@ -1495,14 +2483,15 @@
         ['jukugo', '2글자 숙어'],
         ['noun', '명사·관용구'],
         ['adj', '형용사 파생'],
-        ['verb', '동사 연결']
+        ['verb', '동사']
       ];
 
-      var filtered = cards.filter(function (c) {
+      var filtered = curCards.filter(function (c) {
         if (state.filter === 'all') return true;
-        if (state.filter === 'weak') return classifyLevel(masteryMap[c.id] || defaultCardStat()) === 'weak';
+        if (state.filter === 'weak') return classifyLevel(getCardStat(c.id)) === 'weak';
         return c.type === state.filter;
       });
+      var sortedFiltered = sortByMastery(filtered, function (c) { return getCardStat(c.id); }, state.sortBy);
 
       var filtersHtml = filterDefs.map(function (pair) {
         var key = pair[0], label = pair[1];
@@ -1513,20 +2502,27 @@
         );
       }).join('');
 
-      var cardsHtml = filtered.length
-        ? '<div class="jp-grid">' + filtered.map(function (c) {
+      var cardsHtml = sortedFiltered.length
+        ? '<div class="jp-grid">' + sortedFiltered.map(function (c) {
             var isMasked = state.recall && !state.revealed[c.id];
             var weakEty = (c.kanji || []).map(function (k) { return k.char; }).filter(function (ch) {
               var kst = masteryMap['kanji-' + ch];
               return kst && kst.seen > 0 && classifyLevel(kst) === 'weak';
             });
-            return renderCard(c, { stat: masteryMap[c.id] || defaultCardStat(), masked: isMasked, weakEtyChars: weakEty });
+            return renderCard(c, { stat: getCardStat(c.id), masked: isMasked, weakEtyChars: weakEty, conjMatrix: getConjMatrixForCard(c) });
           }).join('') + '</div>'
         : '<div class="jp-empty">이 분류에 해당하는 카드가 없어요.</div>';
 
+      var conjBtnHtml = conjVerbs.length
+        ? '<button type="button" class="jp-quiz-cta jp-conj-cta" data-conj-start="' + esc(state.conjForm) + '">⚡ 동사 활용 드릴 (ㅇ/ㅏ · ' + conjVerbs.length + ')</button>'
+        : '';
+
       root.innerHTML =
         renderMainTabs() +
+        renderTierBar() +
         renderMasteryBar() +
+        renderSortBar() +
+        renderMovedNotice() +
         '<div class="jp-toolbar">' +
           '<div class="jp-filters" role="group" aria-label="유형 필터">' + filtersHtml + '</div>' +
           '<div class="jp-toolbar-right">' +
@@ -1534,6 +2530,7 @@
               '<button type="button" class="jp-mode-btn" data-qstrat="ambush" aria-pressed="' + (state.quizStrategy === 'ambush' ? 'true' : 'false') + '" title="안 푼 카드 우선 + 틀린 카드는 2세트 쿨다운 뒤 1~2개 기습 출제">기습 섞기</button>' +
               '<button type="button" class="jp-mode-btn" data-qstrat="sweep" aria-pressed="' + (state.quizStrategy === 'sweep' ? 'true' : 'false') + '" title="안 푼 카드 1회독을 끝낸 뒤 틀린 카드 집중 출제">1회독 우선</button>' +
             '</div>' +
+            conjBtnHtml +
             '<button type="button" class="jp-quiz-cta" data-quiz-start="reading">⚡ 읽기·발음 퀴즈</button>' +
             '<button type="button" class="jp-quiz-cta" data-quiz-start="meaning">⚡ 의미·뜻 퀴즈</button>' +
             '<button type="button" class="jp-mini-btn" data-ledger-toggle="1">' + (state.showLedger ? '📊 기록표 닫기' : '📊 누적 기록표') + '</button>' +
@@ -1543,6 +2540,7 @@
           '</div>' +
         '</div>' +
         renderLedgerBox() +
+        (state.conjDrill ? renderConjDrillBox() : '') +
         (state.quiz ? renderQuizBox() : '') +
         cardsHtml;
     }
@@ -1595,9 +2593,17 @@
       if (jumpWordBtn) {
         ev.preventDefault();
         var wid = jumpWordBtn.getAttribute('data-jump-word') || '';
+        var targetCard = allCards.find(function (c) { return c.id === wid; });
+        if (targetCard) {
+          var curPreset = getPresetDef(state.tierPreset);
+          if (curPreset.tiers.indexOf(targetCard.tier || 'intermediate') === -1) {
+            state.tierPreset = targetCard.tier || 'intermediate';
+          }
+        }
         state.mainTab = 'cards';
         state.filter = 'all';
         state.quiz = null;
+        state.conjDrill = null;
         render();
         if (wid) flashTarget('.jp-card[data-id="' + wid.replace(/"/g, '') + '"]');
         return;
@@ -1607,7 +2613,12 @@
       if (jumpKanjiBtn && etymology && etymology.packs) {
         ev.preventDefault();
         var ch = jumpKanjiBtn.getAttribute('data-jump-kanji') || '';
-        var targetPack = (etymology.packs || []).find(function (p) { return (p.chars || []).indexOf(ch) !== -1; });
+        var activePacks = getActiveEtyPacks();
+        var targetPack = activePacks.find(function (p) { return (p.chars || []).indexOf(ch) !== -1; });
+        if (!targetPack) {
+          state.tierPreset = 'beg_int';
+          targetPack = getActiveEtyPacks().find(function (p) { return (p.chars || []).indexOf(ch) !== -1; });
+        }
         state.mainTab = 'radicals';
         state.selectedPackId = targetPack ? targetPack.id : '';
         state.etyQuiz = null;
@@ -1620,13 +2631,14 @@
       if (eqStart && etymology && etymology.packs) {
         ev.preventDefault();
         var scope = eqStart.getAttribute('data-eq-start');
-        var packsList = etymology.packs || [];
+        var packsList = getActiveEtyPacks();
         var srcItems = [];
-        var qLabel = '전체 83자 한방 빈칸 퀴즈';
+        var presetLbl = getPresetDef(state.tierPreset).label;
+        var qLabel = '[' + presetLbl + '] 전체 한방 빈칸 퀴즈';
         if (scope === 'xref') {
           var weakSet = {};
-          cards.forEach(function (c) {
-            var st = masteryMap[c.id];
+          getActiveCards().forEach(function (c) {
+            var st = getCardStat(c.id);
             if (st && st.seen > 0 && (classifyLevel(st) === 'weak' || st.wrong >= 2)) {
               (c.kanji || []).forEach(function (k) { if (k.char) weakSet[k.char] = true; });
             }
@@ -1634,12 +2646,12 @@
           packsList.forEach(function (p) {
             (p.items || []).forEach(function (it) { if (weakSet[it.char]) srcItems.push(it); });
           });
-          qLabel = '🔗 단어 취약 연동 한자 집중 퀴즈';
+          qLabel = '🔗 [' + presetLbl + '] 단어 취약 연동 한자 집중 퀴즈';
         } else if (scope === 'pack' && state.selectedPackId) {
           var pk = packsList.find(function (p) { return p.id === state.selectedPackId; });
           if (pk) {
             srcItems = pk.items || [];
-            qLabel = pk.name + ' 팩 한방 빈칸 퀴즈';
+            qLabel = '[' + presetLbl + '] ' + pk.name + ' 팩 한방 빈칸 퀴즈';
           }
         }
         if (!srcItems.length) {
@@ -1876,45 +2888,26 @@
       var qOpt = target.closest('[data-quiz-opt]');
       if (qOpt && state.quiz && state.quiz.pickedOptIdx === null) {
         ev.preventDefault();
-        var optIdx = Number(qOpt.getAttribute('data-quiz-opt'));
-        var cur = state.quiz.items[state.quiz.idx];
-        var picked = cur.options[optIdx];
-        var ok = !!(picked && picked.correct);
-        state.quiz.pickedOptIdx = optIdx;
-        state.quiz.combo = ok ? state.quiz.combo + 1 : 0;
-        state.quiz.answers.push({ id: cur.card.id, type: cur.card.type, ok: ok });
-
-        // 즉시 로컬 숙달도 반영 + 틀린 카드는 2세트 쿨다운 기록 + 바깥(PC 서버)으로 전달
-        if (!ok) state.wrongRoundMap[cur.card.id] = state.roundNum;
-        recordAnswerLocal(cur.card.id, ok, picked ? picked.main : '');
-        emitAction({
-          kind: 'jp',
-          type: 'quiz_answer',
-          id: cur.card.id,
-          qmode: cur.qmode,
-          choice: picked ? picked.main : '',
-          ok: ok
-        });
-        render();
+        answerWordQuiz(Number(qOpt.getAttribute('data-quiz-opt')));
         return;
       }
 
       if (target.closest('[data-quiz-next]') && state.quiz) {
         ev.preventDefault();
-        if (state.quiz.idx + 1 < state.quiz.items.length) {
-          state.quiz.idx += 1;
-          state.quiz.pickedOptIdx = null;
-        } else {
-          state.quiz.done = true;
-          var okCnt = state.quiz.answers.filter(function (a) { return a.ok; }).length;
-          emitAction({
-            kind: 'jp',
-            type: 'quiz_done',
-            score: okCnt,
-            total: state.quiz.items.length
-          });
-        }
+        nextWordQuiz();
+        return;
+      }
+
+      if (target.closest('[data-quiz-limit-toggle]')) {
+        ev.preventDefault();
+        state.quizLimit5 = !state.quizLimit5;
         render();
+        return;
+      }
+
+      if (target.closest('[data-quiz-finish]') && state.quiz) {
+        ev.preventDefault();
+        finishWordQuiz();
         return;
       }
 
@@ -1970,6 +2963,92 @@
         return;
       }
 
+      var sortBtn = target.closest('[data-sort-by]');
+      if (sortBtn) {
+        ev.preventDefault();
+        state.sortBy = sortBtn.getAttribute('data-sort-by') || 'unknown_first';
+        state.lastMovedNotice = null;
+        render();
+        return;
+      }
+
+      if (target.closest('[data-undo-move]') && state.lastMovedNotice) {
+        ev.preventDefault();
+        var n = state.lastMovedNotice;
+        state.lastMovedNotice = null;
+        toggleCardAction(n.type, n.id);
+        state.lastMovedNotice = null;
+        render();
+        return;
+      }
+
+      if (target.closest('[data-dismiss-move]')) {
+        ev.preventDefault();
+        state.lastMovedNotice = null;
+        render();
+        return;
+      }
+
+      var tierBtn = target.closest('[data-tier-preset]');
+      if (tierBtn) {
+        ev.preventDefault();
+        state.tierPreset = tierBtn.getAttribute('data-tier-preset') || 'beginner';
+        state.filter = 'all';
+        state.selectedPackId = '';
+        state.quiz = null;
+        state.conjDrill = null;
+        state.etyQuiz = null;
+        render();
+        return;
+      }
+
+      var conjStartBtn = target.closest('[data-conj-start]');
+      if (conjStartBtn) {
+        ev.preventDefault();
+        startConjDrill(conjStartBtn.getAttribute('data-conj-start') || state.conjForm);
+        return;
+      }
+
+      var conjFormBtn = target.closest('[data-conj-form]');
+      if (conjFormBtn) {
+        ev.preventDefault();
+        startConjDrill(conjFormBtn.getAttribute('data-conj-form') || 'mix');
+        return;
+      }
+
+      var conjPickBtn = target.closest('[data-conj-pick]');
+      if (conjPickBtn) {
+        ev.preventDefault();
+        answerConjDrill(conjPickBtn.getAttribute('data-conj-pick'));
+        return;
+      }
+
+      if (target.closest('[data-conj-next]')) {
+        ev.preventDefault();
+        nextConjDrill();
+        return;
+      }
+
+      if (target.closest('[data-conj-limit-toggle]')) {
+        ev.preventDefault();
+        state.conjLimit10 = !state.conjLimit10;
+        render();
+        return;
+      }
+
+      if (target.closest('[data-conj-finish]')) {
+        ev.preventDefault();
+        finishConjDrill();
+        return;
+      }
+
+      if (target.closest('[data-conj-close]')) {
+        ev.preventDefault();
+        state.conjDrill = null;
+        render();
+        return;
+      }
+
       var mvBtn = target.closest('[data-strip-move]');
       if (mvBtn) {
         ev.preventDefault();
@@ -1979,6 +3058,62 @@
         render();
       }
     });
+
+    function onKeyDown(ev) {
+      if (mode !== 'deck') return;
+      if (ev.ctrlKey || ev.metaKey || ev.altKey) return;
+      var tag = ev.target && ev.target.tagName ? ev.target.tagName.toLowerCase() : '';
+      if (tag === 'input' || tag === 'textarea' || tag === 'select') return;
+
+      var code = ev.code || '';
+      var key = ev.key || '';
+
+      // 1) 동사 활용 드릴 (ㅇ=왼쪽, ㅏ=오른쪽, ㅓ=다음)
+      if (state.conjDrill && !state.conjDrill.done) {
+        if (state.conjDrill.pickedSide === null) {
+          if (code === 'KeyD' || key === 'ㅇ' || key === 'd' || key === 'D' || code === 'ArrowLeft') {
+            ev.preventDefault();
+            answerConjDrill('left');
+          } else if (code === 'KeyK' || key === 'ㅏ' || key === 'k' || key === 'K' || code === 'ArrowRight') {
+            ev.preventDefault();
+            answerConjDrill('right');
+          }
+        } else {
+          if (code === 'KeyJ' || key === 'ㅓ' || key === 'j' || key === 'J' || code === 'Enter' || code === 'Space') {
+            ev.preventDefault();
+            nextConjDrill();
+          }
+        }
+        return;
+      }
+
+      // 2) 읽기·발음 / 의미·뜻 4지선다 퀴즈 (ㅇ=1, ㄹ=2, ㅓ=3, ㅏ=4 / 다음=ㅓ·Enter·Space)
+      if (state.quiz && !state.quiz.done) {
+        if (state.quiz.pickedOptIdx === null) {
+          if (code === 'KeyD' || key === 'ㅇ' || key === 'd' || key === 'D' || key === '1') {
+            ev.preventDefault();
+            answerWordQuiz(0);
+          } else if (code === 'KeyF' || key === 'ㄹ' || key === 'f' || key === 'F' || key === '2') {
+            ev.preventDefault();
+            answerWordQuiz(1);
+          } else if (code === 'KeyJ' || key === 'ㅓ' || key === 'j' || key === 'J' || key === '3') {
+            ev.preventDefault();
+            answerWordQuiz(2);
+          } else if (code === 'KeyK' || key === 'ㅏ' || key === 'k' || key === 'K' || key === '4') {
+            ev.preventDefault();
+            answerWordQuiz(3);
+          }
+        } else {
+          if (code === 'KeyJ' || key === 'ㅓ' || key === 'j' || key === 'J' || code === 'Enter' || code === 'Space') {
+            ev.preventDefault();
+            nextWordQuiz();
+          }
+        }
+      }
+    }
+    if (mode === 'deck') {
+      document.addEventListener('keydown', onKeyDown);
+    }
 
     render();
 
@@ -1992,10 +3127,14 @@
         render();
       },
       startQuiz: startQuiz,
+      startConjDrill: startConjDrill,
       getState: function () {
         return Object.assign({}, masteryMap);
       },
       unmount: function () {
+        if (mode === 'deck') {
+          document.removeEventListener('keydown', onKeyDown);
+        }
         containerEl.innerHTML = '';
       }
     };
@@ -2003,7 +3142,9 @@
 
   window.StudyModules = window.StudyModules || {};
   window.StudyModules.jp = {
-    version: '0.3.0',
-    mount: mount
+    version: '0.4.1',
+    mount: mount,
+    conjugateVerb: conjugateVerb,
+    buildConjDrill: buildConjDrill
   };
 })();

@@ -1778,3 +1778,510 @@
 }
 
 
+
+
+/* ── 8. 3저장소 · 5단계 난이도 출제 바 (.jp-tier-*) ── */
+.jp-tier-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  background: var(--card, #fff);
+  border: 1px solid var(--rule, #d4cfc7);
+}
+
+.jp-tier-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.jp-tier-btn {
+  min-height: 40px;
+  padding: 6px 13px;
+  border-radius: 9px;
+  border: 1px solid var(--rule, #d4cfc7);
+  background: color-mix(in oklab, var(--ink, #1f1c18) 5%, var(--card, #fff));
+  color: var(--ink, #1f1c18);
+  font: inherit;
+  font-size: 13.5px;
+  font-weight: 700;
+  cursor: pointer;
+  touch-action: manipulation;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.jp-tier-btn[aria-pressed="true"] {
+  background: var(--accent, #2563eb);
+  border-color: var(--accent, #2563eb);
+  color: #fff;
+}
+
+.jp-tier-cnt {
+  font-size: 12px;
+  opacity: 0.85;
+  font-weight: 600;
+}
+
+.jp-tier-meta {
+  font-size: 12.5px;
+  color: var(--muted, #666);
+}
+
+.jp-card-pills {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.jp-tier-pill {
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 6px;
+  border: 1px solid var(--accent, #2563eb);
+  color: var(--accent, #2563eb);
+  background: color-mix(in oklab, var(--accent, #2563eb) 10%, var(--card, #fff));
+}
+
+.jp-tier-pill[data-tier="intermediate"] {
+  border-color: var(--ink2, #333);
+  color: var(--ink2, #333);
+  background: color-mix(in oklab, var(--ink, #1f1c18) 7%, var(--card, #fff));
+}
+
+.jp-body-single {
+  grid-template-columns: 1fr;
+}
+
+/* ── 9. 동사 활용 2지선다 드릴 (.jp-conj-*) ── */
+.jp-conj-cta {
+  background: var(--accent, #2563eb);
+  border-color: var(--accent, #2563eb);
+  color: #fff;
+}
+
+.jp-conj-box {
+  background: var(--card, #fff);
+  border: 1.5px solid var(--accent, #2563eb);
+  border-radius: 14px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.jp-conj-forms {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.jp-conj-form-btn {
+  min-height: 36px;
+  padding: 5px 11px;
+  border-radius: 8px;
+  border: 1px solid var(--rule, #d4cfc7);
+  background: color-mix(in oklab, var(--ink, #1f1c18) 4%, var(--card, #fff));
+  color: var(--ink, #1f1c18);
+  font: inherit;
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.jp-conj-form-btn[aria-pressed="true"] {
+  background: var(--accent, #2563eb);
+  border-color: var(--accent, #2563eb);
+  color: #fff;
+}
+
+.jp-conj-card {
+  border-radius: 14px;
+  border: 1px solid var(--rule, #d4cfc7);
+  background: color-mix(in oklab, var(--ink, #1f1c18) 3%, var(--card, #fff));
+  padding: 20px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  text-align: center;
+}
+
+@keyframes jpSlideIn {
+  from { opacity: 0; transform: translateX(22px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+.jp-slide-in {
+  animation: jpSlideIn .22s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .jp-slide-in {
+    animation: none;
+  }
+}
+
+.jp-conj-prompt-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.jp-conj-form-badge {
+  font-size: 13px;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--accent, #2563eb);
+  color: #fff;
+}
+
+.jp-conj-meaning {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--ink, #1f1c18);
+}
+
+.jp-conj-word {
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--ink, #1f1c18);
+}
+
+.jp-conj-read {
+  font-size: 14px;
+  color: var(--muted, #666);
+}
+
+.jp-conj-choices {
+  width: 100%;
+  max-width: 680px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 6px;
+}
+
+.jp-conj-opt {
+  min-height: 78px;
+  padding: 14px 12px;
+  border-radius: 13px;
+  border: 1.5px solid var(--rule, #d4cfc7);
+  background: var(--card, #fff);
+  color: var(--ink, #1f1c18);
+  font: inherit;
+  cursor: pointer;
+  touch-action: manipulation;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  position: relative;
+  transition: border-color .15s ease, background-color .15s ease, transform .1s ease;
+}
+
+.jp-conj-opt:hover:not(:disabled) {
+  border-color: var(--accent, #2563eb);
+  background: color-mix(in oklab, var(--accent, #2563eb) 8%, var(--card, #fff));
+}
+
+.jp-conj-opt[data-state="ok"] {
+  border-color: var(--accent, #2563eb);
+  background: var(--accent, #2563eb);
+  color: #fff;
+}
+
+.jp-conj-opt[data-state="no"] {
+  border-style: dashed;
+  border-color: var(--ink, #1f1c18);
+  background: color-mix(in oklab, var(--ink, #1f1c18) 10%, var(--card, #fff));
+  color: var(--ink, #1f1c18);
+}
+
+.jp-conj-opt[data-state="dim"] {
+  opacity: 0.5;
+}
+
+.jp-conj-keycap {
+  position: absolute;
+  top: 8px;
+  left: 10px;
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 1px 6px;
+  border-radius: 5px;
+  border: 1px solid currentColor;
+  opacity: 0.7;
+}
+
+.jp-conj-opt-text {
+  font-size: 23px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.jp-conj-keyhint {
+  font-size: 12.5px;
+  color: var(--muted, #666);
+  margin-top: 4px;
+}
+
+.jp-conj-fb {
+  width: 100%;
+  max-width: 680px;
+  margin-top: 6px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  border: 1.5px solid var(--accent, #2563eb);
+  background: var(--card, #fff);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.jp-conj-fb[data-ok="false"] {
+  border-style: dashed;
+  border-color: var(--ink, #1f1c18);
+}
+
+.jp-conj-fb-head {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--ink, #1f1c18);
+}
+
+.jp-conj-combo {
+  font-size: 13px;
+  color: var(--accent, #2563eb);
+  margin-left: 6px;
+}
+
+.jp-conj-fb-exp {
+  font-size: 14px;
+  color: var(--ink2, #333);
+  line-height: 1.6;
+}
+
+.jp-conj-next-btn {
+  min-height: 44px;
+  padding: 10px 22px;
+  border-radius: 10px;
+  border: none;
+  background: var(--accent, #2563eb);
+  color: #fff;
+  font: inherit;
+  font-size: 14.5px;
+  font-weight: 700;
+  cursor: pointer;
+  touch-action: manipulation;
+  margin-top: 4px;
+}
+
+.jp-conj-missed {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 12px;
+  border-radius: 10px;
+  background: color-mix(in oklab, var(--ink, #1f1c18) 4%, var(--card, #fff));
+  border: 1px solid var(--rule, #d4cfc7);
+}
+
+.jp-conj-missed-title {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--ink, #1f1c18);
+}
+
+.jp-conj-missed-row {
+  font-size: 13.5px;
+  color: var(--ink2, #333);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.jp-conj-m-tag {
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 6px;
+  border: 1px solid var(--rule, #d4cfc7);
+  background: var(--card, #fff);
+}
+
+.jp-conj-allok {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--accent, #2563eb);
+  padding: 10px 0;
+}
+
+.jp-conj-done-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+@media (max-width: 520px) {
+  .jp-conj-word { font-size: 30px; }
+  .jp-conj-opt-text { font-size: 19px; }
+  .jp-conj-choices { gap: 8px; }
+}
+
+
+/* ── 10. 활용형별 미니 진행도 칩 (.jp-conj-chips / .jp-conj-fstat) ── */
+.jp-conj-fstat {
+  font-size: 11px;
+  font-weight: 600;
+  opacity: 0.8;
+  margin-left: 3px;
+}
+
+.jp-conj-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: -2px;
+}
+
+.jp-conj-chip {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: 5px;
+  border: 1px solid var(--rule, #d4cfc7);
+  background: color-mix(in oklab, var(--ink, #1f1c18) 3%, var(--card, #fff));
+  color: var(--muted, #666);
+}
+
+.jp-conj-chip[data-lv="learning"],
+.jp-conj-chip[data-lv="familiar"] {
+  border-color: var(--accent, #2563eb);
+  background: color-mix(in oklab, var(--accent, #2563eb) 14%, var(--card, #fff));
+  color: var(--accent, #2563eb);
+}
+
+.jp-conj-chip[data-lv="mastered"] {
+  border-color: var(--accent, #2563eb);
+  background: var(--accent, #2563eb);
+  color: #fff;
+}
+
+.jp-conj-chip[data-lv="weak"] {
+  border-style: dashed;
+  border-color: var(--ink, #1f1c18);
+  background: color-mix(in oklab, var(--ink, #1f1c18) 12%, var(--card, #fff));
+  color: var(--ink, #1f1c18);
+}
+
+
+/* ── 11. 전역 정렬 선택 바 & 이동 되돌리기 알림 (.jp-sort-* / .jp-move-*) ── */
+.jp-sort-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  background: var(--card, #fff);
+  border: 1px solid var(--rule, #d4cfc7);
+}
+
+.jp-sort-label {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--muted, #666);
+}
+
+.jp-sort-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.jp-sort-btn {
+  min-height: 34px;
+  padding: 4px 11px;
+  border-radius: 8px;
+  border: 1px solid var(--rule, #d4cfc7);
+  background: color-mix(in oklab, var(--ink, #1f1c18) 4%, var(--card, #fff));
+  color: var(--ink, #1f1c18);
+  font: inherit;
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.jp-sort-btn[aria-pressed="true"] {
+  background: var(--accent, #2563eb);
+  border-color: var(--accent, #2563eb);
+  color: #fff;
+}
+
+.jp-move-notice {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--accent, #2563eb);
+  background: color-mix(in oklab, var(--accent, #2563eb) 10%, var(--card, #fff));
+  font-size: 13px;
+  color: var(--ink, #1f1c18);
+}
+
+.jp-move-undo {
+  min-height: 30px;
+  padding: 3px 10px;
+  border-radius: 7px;
+  border: 1px solid var(--accent, #2563eb);
+  background: var(--card, #fff);
+  color: var(--accent, #2563eb);
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+
+/* ── 12. 4지선다 퀴즈 키캡 (.jp-quiz-keycap) ── */
+.jp-quiz-opt {
+  position: relative;
+  padding-left: 44px;
+}
+
+.jp-quiz-keycap {
+  position: absolute;
+  top: 50%;
+  left: 12px;
+  transform: translateY(-50%);
+  min-width: 22px;
+  text-align: center;
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 2px 5px;
+  border-radius: 5px;
+  border: 1px solid currentColor;
+  opacity: 0.7;
+  line-height: 1.1;
+}
