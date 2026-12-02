@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-02",
-  "generated_at": "2026-12-02 04:50:43",
-  "made_iso": "2026-12-02T04:50:43+09:00",
+  "generated_at": "2026-12-02 12:08:25",
+  "made_iso": "2026-12-02T12:08:25+09:00",
   "freshness": {
     "lines": [
       "실패 단계 1개",
@@ -12,7 +12,190 @@ window.PANEL_DATA = {
     "pc_locked": "",
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
-  "refresh": {},
+  "refresh": {
+    "tag": "1206",
+    "made_iso": "2026-12-02T12:06:45+09:00",
+    "new": 362,
+    "news_new": 300,
+    "calls": 2,
+    "error": "",
+    "times": [
+      "1206"
+    ],
+    "picks": [
+      {
+        "seat": "뉴스",
+        "title": "전력기기 수출 증가",
+        "easy": "한국 전력기기 수출이 5년 새 2배로 불어났는데요. AI와 노후 전력망 교체 수요가 늘어난 덕분이라는 말이에요. 쉽게 말하면 미국 변전과 송전 시장에서 2위 자리를 차지할 정도로 수출이 크게 늘어난 셈이에요.",
+        "score": 0.6,
+        "macro": [],
+        "n": 9,
+        "arts": [
+          {
+            "t": "[Biz 포커스] AI가 키운 전력망 시장…K-전력기기 수출 94억달러 돌파",
+            "s": "뉴시안",
+            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TVWs4WXMyeFprUkl5Q0ZqczVtaDJXa2NJTDFMTzVSWjlQSlUycEN4Q0UweDVTc3NhWFpGYjZGc1JjSGN6N3FCbnZ1NGRRa21zVjFpYTNlRXVvV05LT3JySUlTTTJ6a2ljcHVfYg?oc=5"
+          },
+          {
+            "t": "韓 전력기기 수출 5년 새 두 배로…美 수출은 4배 이상 증가",
+            "s": "서울경제TV",
+            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA4Z1lZZEdiUnBoZldGbFVURUo1VDc1Q0hDOXlFSmxsSGE1NE1IY1c2Smk5bllHR3ZBaEhKcEV2OVRnLUFaTUpXNS0wRFNuTGhBZUllY01PTzFPcWFQaFJIekN1OU0?oc=5"
+          },
+          {
+            "t": "AI·노후 전력망 교체에 韓 전력기기 수출 5년 새 두 배…美 변전·송전 시장 2위",
+            "s": "이투데이",
+            "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1kQUNLVlBBQWtSUDZwQ2pSY3dyRXNSTGl3Qi15Y2x4cXhiZWZkQmdVekJSN2xZa01wVUJVOHUxSUhjZ096N0Znd3pLanRBaXZCTHdIZw?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "삼성전자·SK하이닉스 주가 상승",
+        "easy": "미국 증시에서 반도체주가 큰 폭으로 오르면서 국내 증시도 함께 웃었습니다. 삼성전자와 SK하이닉스 주가가 나란히 강세를 보였는데요. 뭔 소리냐면 반도체 수출이 사상 최대를 기록하고 업황 회복 기대감이 커졌다는 겁니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 7,
+        "arts": [
+          {
+            "t": "美 3대지수 급등에 국내 증시도 ‘훈풍’…삼전닉스 장중 3~4%대 ‘쑥’",
+            "s": "매일경제 증권",
+            "u": "https://www.mk.co.kr/news/stock/12223690"
+          },
+          {
+            "t": "[특징주] 삼전닉스, 3%·4%대↑…장중 '20만전자·130만닉스' 회복(종합)",
+            "s": "연합뉴스 마켓+",
+            "u": "https://www.yna.co.kr/view/AKR20261202045151008"
+          },
+          {
+            "t": "[특징주] 삼성전자·SK하이닉스, 美 반도체주 급등에 '강세'",
+            "s": "글로벌이코노믹",
+            "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdzB3R3p3aXh4RnlMSmxldGhkRENuM2gtZUdnS1Z5dXVKRGVpenItTzdhUFF5WVc3UGViS2tEdzB2TU5INkNEb2hrQW9XRHJibGhadDNaYm1kQmN1ajhZMzlDSFdXTFhCX1pZalR0WWNXZFQ4cGdnQ0I1Ymp0N0ItaXIwUGZhcTYw?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "젠슨 황 청문회 발언",
+        "easy": "젠슨 황 엔비디아 최고경영자가 미국 의회에 출석해 반도체 수출과 중국 스파이 의혹에 대해 직접 해명했습니다. 기밀 정보를 준 적이 없다고 밝혔는데요. 트럼프 미국 대통령은 그 발언이 진실해 보인다고 두둔하며 눈길을 끌었습니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 7,
+        "arts": [
+          {
+            "t": "블랙리스트 올려놓고 1조원어치?…젠슨 황 해명 뒤흔든 기록 [이슈+]",
+            "s": "한국경제 경제",
+            "u": "https://www.hankyung.com/article/202612023843g"
+          },
+          {
+            "t": "젠슨 황, 국가안보 위협 부인 \"기밀정보 안 줬다\"",
+            "s": "OhmyNews",
+            "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBVdm1oQ1J2YmdTaEhRRDA1eFA3WmdTcVRPMFE1SnQydG1aUGVld1dqZk9HOGdQdW1pNk5fd3RiZ0ZLeTZxd2t2NlpaMXhDR0dTVW44eWVFZWFRNmJlTzNCbXZiZmFfelpLZGZPTkltV0xqYTFKR2Rr0gF0QVVfeXFMTXUxeFlwcDV0MXhZNGV5MHNGZDh6OTl2ek9PQS1faFY4RVU2b21VUTEtYk5VcXI4OUQzWlNxcTVUNDM2TjdQV3ZLMGtUM2I3NnhqcVprMzJweUlQcW9SWVRmS2NYcnJUcERMa01ucW1Hc2JnS2Y?oc=5"
+          },
+          {
+            "t": "트럼프 \"'앨리스황 中 스파이 의혹 부인' 젠슨황 발언 진실해 보여\"",
+            "s": "조세일보",
+            "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OWWlzcDh3NVlielY1SGx1LXZfUktHeExEa3dfME00ckFYSmdYTndfcjJKcGpVZEVibWxGVVgteWd1VUY3RkJGR1QxRVE1R3cwTnE4TXJfS1NEYXBGN3Bj?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "한국전력 지역사회공헌 인정",
+        "easy": "한국전력이 '지역사회공헌 인정제'에서 4년 연속 인정기관으로 선정되었습니다. 올해는 본부 19곳도 함께 이름을 올렸는데요. 쉽게 말하면 상생경영을 꾸준히 이어온 성과를 공식적으로 인정받은 셈이에요.",
+        "score": 0.55,
+        "macro": [],
+        "n": 4,
+        "arts": [
+          {
+            "t": "한국전력, '지역사회공헌 인정제' 4년 연속 인정기관 선정",
+            "s": "머니투데이",
+            "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYRXpvR0RKZE5VMWdyc3VhNGJQR2w3azkwYlhzZ3pweFdRV2N4d3M2SnNRekh5SDA4dFNMdkluX2x2MHRNZ2tRcUdGdWlnWWstNy16Z2JtR2w1enM2OUxNcHFCRUhBcmEyN1HSAW9BVV95cUxOOFBXS05RVFlRR056REt5V1VGVWV1VkhoVEdQUUpDZU5vM2IxdEdhMjFUSDd4ME5DNUkxSjRhZzdJOXJ3dkJDQmRJeDZ1anEwZGhFaV9aQ2g0WE4tbUhJVHhnUU5idEJPdEZkenA1bFE?oc=5"
+          },
+          {
+            "t": "한전, '지역사회공헌 인정제' 4년 연속 인정기관 선정",
+            "s": "에너지데일리",
+            "u": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYMXhkQUw1Q2pOa0ZtdHExS1ZjUkxwVE5LdW9BOW5vWnJmR0JQeE1nWmRiU3ZzYkVPeDdZYnI1Yl9FNldvRGdvSVRLOFB3RmtGZWcwbHZjUW56TTFJTHMtazB3eE9oYl9zUXdiU0dSUXMxQQ?oc=5"
+          },
+          {
+            "t": "한국전력, 4년 연속 지역사회공헌 인정기관···올해 본부 19곳 선정",
+            "s": "팍스경제TV",
+            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vZW9pZVluNGo2Wnc2RGdOUnhPUGdtZXdJV3dab0s4N2hEaDZ6cnVsYzJBWGt5RFpWSDRYXzRCOU5IUDJQNE9VRHI5NFZZeFJqdmh0UzJGd3c4RHNyQi1UOWxYT1A3b1E?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "엔플로우 휴머노이드 배터리 소재",
+        "easy": "엔플로우가 휴머노이드 로봇용 배터리 소재 시장 진출을 위해 양산 공장 건립에 속도를 내고 있습니다. 천안공장을 중심으로 준비하고 있는데요. 쉽게 말하면 로봇 산업 성장에 맞춰 핵심 소재 양산 체계를 서둘러 구축하고 있다는 겁니다.",
+        "score": 0.55,
+        "macro": [],
+        "n": 4,
+        "arts": [
+          {
+            "t": "엔플로우, 휴머노이드 로봇용 고체전해질 생산공장 건립 속도",
+            "s": "서울경제TV",
+            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Ja0I5azNUWXpadFpGSTZRNDM4SUg1TjZpRUF2SkROalVRR2xMejNMLXJZbzVZUV9UQ25weHBtNGEzbkN5VV9ZRXlUZ1U4dDdzYXBQUUQ5U29nbmdidFI2bkNHbjU?oc=5"
+          },
+          {
+            "t": "엔플로우, 휴머노이드용 배터리소재 양산 추진",
+            "s": "헤럴드경제",
+            "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zeF9JbWkyV1Fya21vaG5qZG9Lak9uZkJaZXhWYVY4WGwtUUZOUHUzUXM4dUd0UGxIZGRRczZaYy1UUXZYRzN0TndRcWJaSjNzVGRlNVFR?oc=5"
+          },
+          {
+            "t": "엔플로우, 휴머노이드 로봇용 배터리 소재 시장 진출 추진...천안공장 건립 속도",
+            "s": "더페어",
+            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9FTDRKLUU2NEdndmZqa0d2Qks3RHBzOXZUejYzODRjY2JDX3F0LWh4c0hDNW1aenBGZkZ1ZGtGbTZMVFY5YTRSaDdoaDluUV8yZjB2b0V4eExaZ2YtYm05MXowT1BYM0podVlGU3NHQ2HSAXRBVV95cUxQQVBqMl9UVVE3Y29LSV9JQXhmZnlCSXVqX1RxX0l4TlIzZVVqcG9QZVk2RE9Tc0FRVkJRcDRTdTg4M3prNjVHSGd3cWU0YlZ3VHRudVZyallGRzVJaDNUcUlzQWxDeDYybUxBc1JfUEZXN1hiLQ?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "거시",
+        "title": "미국 국채금리 5% 재돌파",
+        "easy": "미국 국채 10년물 금리가 5%선을 다시 넘어섰습니다. 연방준비제도의 추가 금리 인상 전망이 커졌기 때문인데요. 쉽게 말하면 경기 호조 속에서 금리가 오르면서 채권 시장에 부담으로 작용하고 있다는 말이에요.",
+        "score": 0.3,
+        "macro": [
+          "국채"
+        ],
+        "n": 6,
+        "arts": [
+          {
+            "t": "美 국채 10년물 금리, 5%선 재돌파…연준 추가 금리 인상 전망 확대",
+            "s": "블루밍비트",
+            "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE40T18zR2pabXdUY195Z3ZZNUtXVHVXcEhOYjdCZXBrS0NTQk5Ga0RybTdWR1FYRzhSNUZtaXJXd2c5LWlUOVJ3c3lDWmZfTDND?oc=5"
+          },
+          {
+            "t": "[뉴욕채권] 연준 압박 재료 총공세에 빅스텝 베팅…10년물 5% 돌파 |",
+            "s": "연합인포맥스",
+            "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1qUTRHem1zcnlKc1NkVjdjc09iMEt0eEZTcEZDa3d4T2lPYmZiRjBWX0ZWcWN5OEgxMFQyZ2tsQm9UWGJxbGh5SGFoczhyZC1CbGRkemJaMDRoSmlhSjhYaklER0dydG05VnFSWTNrREVmcGZi?oc=5"
+          },
+          {
+            "t": "美 10년물 국채금리 5% 재돌파…경기 호조에 연준 추가 금리 인상 전망 확산",
+            "s": "더구루",
+            "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBPNVV1b1NMMnRrY2s1Tlc3U2RFMl92ZEpVT1R4WE5tN3Fnb3pHMW1yVkxSc1ZoZ1pBcEdxWVBQUHdZSVFnb0xJc0dUbDhzQzhmREQwdW1SUjE0Uy1uVTZ6eHZHdw?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "거시",
+        "title": "[GAM] 옵션시장, 내년 후반 연준 금리 인하 베팅 추가 확대",
+        "easy": "",
+        "score": 0.1,
+        "macro": [
+          "금리",
+          "연준"
+        ],
+        "n": 1,
+        "arts": [
+          {
+            "t": "[GAM] 옵션시장, 내년 후반 연준 금리 인하 베팅 추가 확대",
+            "s": "뉴스핌",
+            "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0zLUdEWWU2LXNRWW9CajEtN0NDa0toWWR0akFDd20tekd2ZkVsOU00bGQ5Z1M4cU51ci1rQjIzSU1TZG55b0FYSktsMGJUZkdGd2pDOUpQSHEzeXpJ?oc=5"
+          }
+        ]
+      }
+    ],
+    "source": "v2_secretary/결과/갱신/2026-12-02_1206.json"
+  },
   "flows": {
     "day": "2026-12-02",
     "same_day": true,
@@ -1558,17 +1741,17 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-02",
-      "start": "2026-12-02 04:13:32",
+      "start": "2026-12-02 12:06:45",
       "by": "github",
       "where": "GitHub",
-      "mode": "run",
-      "end": "2026-12-02 04:38:11",
-      "secs": 1479,
+      "mode": "refresh",
+      "flows_retry_exit": 0,
+      "indicators_refresh_exit": 0,
+      "end": "2026-12-02 12:08:25",
+      "secs": 100,
       "exit": 0,
-      "result_md": true,
-      "failed_stages": 1,
-      "calls": 79,
-      "result": "partial"
+      "calls": 2,
+      "result": "ok"
     },
     "last_auto_run_source": "v2_secretary/data/auto/runs.jsonl",
     "papers": {
@@ -25824,12 +26007,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 1번 · 장부 새 줄 5개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 15.5초",
+        "line_out": "내보냄: 오늘 받기 2번 · 장부 새 줄 16개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 15.5초",
         "metrics": {
-          "in": 1,
-          "out": 5,
+          "in": 2,
+          "out": 16,
           "calls": 0,
-          "secs": 15.5,
+          "secs": 29.8,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -26304,9 +26487,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1479초 · AI 79콜 · partial",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1479초 · AI 79콜 · partial · 그 뒤 낮 갱신·지표만 1번",
         "metrics": {
-          "in": 1,
+          "in": 2,
           "out": 1,
           "calls": 79,
           "secs": 1479.0,
