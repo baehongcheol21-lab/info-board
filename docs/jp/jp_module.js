@@ -24,6 +24,50 @@
 
   var INTERVAL_DAYS = [0, 1, 3, 7, 14, 30];
 
+  // ── 12-04 Claude 추가 (사용자 "하사마루 쿄우 고 카츠! 이렇게 한글로 … 읽는거만큼은"):
+  // 한자의 일본어 읽기(jp_kun·jp_on)는 파일엔 가나로 두고, 화면에는 전부 한글 소리로 보여 준다.
+  // 예) はさまる → 하사마루, キョウ → 쿄우, ちゃく → 챠쿠, ニン → 닌, ガッコウ → 갓코우. 이미 한글이면 그대로.
+  var KANA_JAMO = (function () {
+    var t = {}, V = { a: 0, i: 20, u: 13, e: 5, o: 8 };
+    function row(chars, ini, vows) { for (var i = 0; i < chars.length; i++) t[chars[i]] = [ini[i] != null ? ini[i] : ini, V[vows[i]]]; }
+    function std(chars, c) { row(chars, [c, c, c, c, c], 'aiueo'); }
+    std('あいうえお', 11); std('かきくけこ', 15); std('がぎぐげご', 0); std('なにぬねの', 2); std('はひふへほ', 18);
+    std('ばびぶべぼ', 7); std('ぱぴぷぺぽ', 17); std('まみむめも', 6); std('らりるれろ', 5);
+    row('さしすせそ', [9, 9, 9, 9, 9], 'aiueo'); t['す'][1] = 18;
+    row('ざじずぜぞ', [12, 12, 12, 12, 12], 'aiueo'); t['ず'][1] = 18;
+    row('たちつてと', [16, 14, 14, 16, 16], 'aiueo'); t['つ'][1] = 18;
+    row('だぢづでど', [3, 12, 12, 3, 3], 'aiueo'); t['づ'][1] = 18;
+    t['や'] = [11, 2]; t['ゆ'] = [11, 17]; t['よ'] = [11, 12]; t['わ'] = [11, 9]; t['を'] = [11, 8]; t['ゔ'] = [7, 13];
+    t['ぁ'] = [11, 0]; t['ぃ'] = [11, 20]; t['ぅ'] = [11, 13]; t['ぇ'] = [11, 5]; t['ぉ'] = [11, 8];
+    return t;
+  })();
+  function kanaToHangul(s) {
+    var str = String(s == null ? '' : s), out = [], prev = null;  // prev: 마지막 글자의 [초성, 중성, 종성] (out 끝에 아직 안 붙임)
+    function flush() { if (prev) { out.push(String.fromCharCode(0xAC00 + (prev[0] * 21 + prev[1]) * 28 + prev[2])); prev = null; } }
+    for (var i = 0; i < str.length; i++) {
+      var ch = str[i], code = ch.charCodeAt(0);
+      if (code >= 0x30A1 && code <= 0x30F6) ch = String.fromCharCode(code - 0x60);  // 가타카나 → 히라가나
+      var small = { 'ゃ': 2, 'ゅ': 17, 'ょ': 12 }[ch];
+      if (small != null && prev && prev[1] === 20) { prev[1] = small; continue; }   // き+ゃ → 캬
+      if ((ch === 'ぁ' || ch === 'ぃ' || ch === 'ぅ' || ch === 'ぇ' || ch === 'ぉ') && prev) { prev[1] = KANA_JAMO[ch][1]; continue; }
+      if (ch === 'ん') { if (prev && !prev[2]) { prev[2] = 4; continue; } flush(); out.push('ㄴ'); continue; }
+      if (ch === 'っ') { if (prev && !prev[2]) { prev[2] = 19; continue; } continue; }
+      if (ch === 'ー') { flush(); out.push('-'); continue; }
+      var j = KANA_JAMO[ch];
+      if (j) { flush(); prev = [j[0], j[1], 0]; continue; }
+      flush(); out.push(str[i]);
+    }
+    flush();
+    return out.join('');
+  }
+  function hangulReadings(k) {
+    if (!k || typeof k !== 'object') return k;
+    var c = Object.assign({}, k);
+    if (c.jp_kun) c.jp_kun = kanaToHangul(c.jp_kun);
+    if (c.jp_on) c.jp_on = kanaToHangul(c.jp_on);
+    return c;
+  }
+
   function esc(v) {
     return String(v == null ? '' : v)
       .replace(/&/g, '&amp;')
@@ -1011,8 +1055,13 @@
       });
     }
 
+    // 12-04 Claude: 한자 일본어 읽기를 화면용 한글로 (원본 데이터는 건드리지 않게 복사본에서)
+    allCards.forEach(function (c) { if (Array.isArray(c.kanji)) c.kanji = c.kanji.map(hangulReadings); });
     var cards = allCards;
-    var etymology = opts.etymology || null;
+    var etymology = opts.etymology ? JSON.parse(JSON.stringify(opts.etymology)) : null;
+    if (etymology && Array.isArray(etymology.packs)) {
+      etymology.packs.forEach(function (p) { if (Array.isArray(p.items)) p.items = p.items.map(hangulReadings); });
+    }
     var onAction = typeof opts.onAction === 'function' ? opts.onAction : function () {};
     var mode = opts.mode === 'strip' ? 'strip' : 'deck';
 
@@ -3358,6 +3407,7 @@
     version: '0.4.1',
     mount: mount,
     conjugateVerb: conjugateVerb,
-    buildConjDrill: buildConjDrill
+    buildConjDrill: buildConjDrill,
+    kanaToHangul: kanaToHangul
   };
 })();
