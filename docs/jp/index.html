@@ -989,7 +989,7 @@ body {
   ]
 }
 </script>
-<script src="./jp_module.js?v=20261203b"></script>
+<script src="./jp_module.js?v=20261203g"></script>
 <script>
 (function () {
   var logEl = document.getElementById('actionLog');
@@ -1032,22 +1032,31 @@ body {
     return {
       ts: ev.ts || tsOf(now), day: ev.day || dayOf(now), kind: ev.kind || 'jp',
       type: ev.type || '', id: ev.id || '', qmode: ev.qmode || '', choice: ev.choice || '',
-      ok: (ev.ok === undefined) ? null : ev.ok
+      ok: (ev.ok === undefined) ? null : ev.ok,
+      src: ev.src || ''   // 'web' = 이 기기에서 누름, 'pc' = PC 기록 파일에서 가져옴
     };
   }
 
   // ── 12-03: PC 숙달도 스냅샷(jp_mastery_seed.json) 위에 이 기기 기록을 이어 쌓는다 ──
-  // 스냅샷 = PC jp_history.jsonl 앞 248줄을 계산한 결과 (마지막 줄 시각 2026-12-03 03:01:45, Claude 실측 대조 일치).
-  // 그 시각 이전 기록은 이미 스냅샷에 들어 있으므로 다시 세지 않는다 → PC 기록 파일을 통째로 가져와도 두 번 안 셈.
+  // 스냅샷 = PC jp_history.jsonl 전체를 PC 서버 계산식으로 낸 결과. last_ts = 그 안 마지막 기록 시각.
+  // PC에서 가져온 기록(src 'pc') 중 last_ts 이전 것은 이미 스냅샷에 있으니 다시 세지 않는다.
+  // 이 기기에서 누른 기록(src 'web')은 PC에 없으므로 시각과 상관없이 늘 센다.
   var SEED = null;
-  var SEED_CUTOFF_TS = '2026-12-03 03:01:45';
+  var LEGACY_CUTOFF_TS = '2026-12-03 03:01:45';  // src 표시가 없던 12-03 첫 배포판 기록용 (그때 규칙 그대로)
+  function seedCutoff() { return SEED ? String(SEED.last_ts || LEGACY_CUTOFF_TS) : ''; }
+  function alreadyInSeed(r) {
+    if (!SEED) return false;
+    var ts = String(r.ts || '');
+    if (r.src === 'web') return false;
+    if (r.src === 'pc') return ts <= seedCutoff();
+    return ts <= LEGACY_CUTOFF_TS;
+  }
   function cloneObj(o) { try { return JSON.parse(JSON.stringify(o || {})); } catch (e) { return {}; } }
 
   // jp_app_server.py compute_mastery()를 그대로 옮긴 것 (같은 기록 → 같은 숙달도). 스냅샷이 있으면 거기서 시작.
   function computeMastery(rows) {
     var cards = SEED ? cloneObj(SEED.cards) : {};
     var daily = SEED ? cloneObj(SEED.daily) : {};
-    var cutoff = SEED ? String(SEED.last_ts || SEED_CUTOFF_TS) : '';
     var used = 0;
     var today = dayOf(new Date());
     function ensure(cid) {
@@ -1057,7 +1066,7 @@ body {
     }
     rows.forEach(function (r) {
       if (!r || typeof r !== 'object') return;
-      if (cutoff && String(r.ts || '') <= cutoff) return;  // 스냅샷에 이미 든 기록
+      if (alreadyInSeed(r)) return;  // 스냅샷에 이미 든 기록
       used += 1;
       var day = r.day || '', t = r.type || '', cid = r.id || '';
       var d = day ? (daily[day] = daily[day] || { total: 0, ok: 0, wrong: 0 }) : null;
@@ -1093,7 +1102,7 @@ body {
   function localStatus(extra) {
     var n = loadLocalEvents().length;
     var head = SEED
-      ? 'PC 진도 ' + (SEED.total_events || 0) + '건(' + SEED_CUTOFF_TS.slice(5, 16) + '까지) + 이 기기 기록 ' + n + '건'
+      ? 'PC 진도 ' + (SEED.total_events || 0) + '건(' + seedCutoff().slice(5, 16) + '까지) + 이 기기 기록 ' + n + '건'
       : '이 기기에 저장 중 (브라우저 저장소 · 누적 ' + n + '건)';
     statusEl.textContent = head + (extra ? ' · ' + extra : '');
   }
@@ -1106,7 +1115,8 @@ body {
   function saveLocal(payload) {
     try {
       var arr = loadLocalEvents();
-      arr.push(toRecord(payload));
+      var rec = toRecord(payload); rec.src = 'web';
+      arr.push(rec);
       if (!saveLocalEvents(arr)) { statusEl.textContent = '저장 실패 — 이 브라우저가 저장소를 막고 있어요(사생활 보호 모드 등)'; return; }
       pushMastery(computeMastery(arr));
       localStatus();
@@ -1215,6 +1225,9 @@ body {
         var incoming = parseHistoryText(rd.result).filter(function (r) {
           return r && typeof r === 'object' && typeof r.type === 'string' && (r.type === 'quiz_answer' || r.type === 'confirm' || r.type === 'review');
         }).map(toRecord);
+        // 이 페이지가 내보낸 파일(source 'browser')이면 폰 기록, 아니면(jp_history.jsonl 등) PC 기록
+        var defSrc = /"source"\s*:\s*"browser"/.test(String(rd.result || '')) ? 'web' : 'pc';
+        incoming.forEach(function (r) { if (!r.src) r.src = defSrc; });
         if (!incoming.length) { alert('가져올 기록이 없어요. jp_history.jsonl 또는 내보낸 .json 파일인지 확인해 주세요.'); return; }
         var cur = loadLocalEvents();
         var seen = {};
@@ -1225,7 +1238,7 @@ body {
         if (!saveLocalEvents(cur)) { alert('저장 실패 — 이 브라우저가 저장소를 막고 있어요.'); return; }
         var mm = computeMastery(cur);
         pushMastery(mm);
-        var oldN = SEED ? incoming.filter(function (r) { return String(r.ts || '') <= SEED_CUTOFF_TS; }).length : 0;
+        var oldN = incoming.filter(alreadyInSeed).length;
         localStatus('가져옴 ' + added + '건 (겹친 ' + (incoming.length - added) + '건 건너뜀' +
           (oldN ? ', PC 진도에 이미 든 ' + oldN + '건은 다시 안 셈' : '') + ')');
       } catch (e) { alert('가져오기 실패: ' + e.message); }
@@ -1275,7 +1288,7 @@ body {
   }
 
   // 12-03: 3저장소(초·중·상) 덱 + PC 숙달도 스냅샷 + 부수·어원 팩 동시 로드 (캐시 방지)
-  var bust = '?v=20261203';
+  var bust = '?v=20261203-2046';  // 올릴 때마다 바꿈 (폰이 어제 덱을 붙잡지 않게)
   Promise.all([
     fetchJsonOptional('./jp_deck_beginner.json' + bust),
     fetchJsonOptional('./jp_deck_intermediate.json' + bust),

@@ -337,7 +337,7 @@
       "kanji": [
         {
           "char": "情",
-          "kr_hun": "뜻",
+          "kr_hun": "정·인정",
           "kr_eum": "정",
           "jp_kun": "나사케",
           "jp_on": "죠우·세이"
@@ -819,7 +819,7 @@
       "kanji": [
         {
           "char": "焦",
-          "kr_hun": "탈",
+          "kr_hun": "초조할·탈",
           "kr_eum": "초",
           "jp_kun": "아세루",
           "jp_on": "쇼우"
@@ -1546,7 +1546,7 @@
       "kanji": [
         {
           "char": "著",
-          "kr_hun": "나타날",
+          "kr_hun": "뚜렷할·나타날",
           "kr_eum": "저",
           "jp_kun": "이치지루시이",
           "jp_on": "쵸"
@@ -1583,7 +1583,7 @@
         },
         {
           "char": "訳",
-          "kr_hun": "번역할",
+          "kr_hun": "까닭·번역할",
           "kr_eum": "역",
           "jp_kun": "와케",
           "jp_on": "야쿠"
@@ -1611,7 +1611,7 @@
       "kanji": [
         {
           "char": "訳",
-          "kr_hun": "번역할",
+          "kr_hun": "까닭·번역할",
           "kr_eum": "역",
           "jp_kun": "와케",
           "jp_on": "야쿠"
@@ -2177,7 +2177,7 @@
       "kanji": [
         {
           "char": "要",
-          "kr_hun": "요긴할",
+          "kr_hun": "필요할·요긴할",
           "kr_eum": "요",
           "jp_kun": "いる",
           "jp_on": "ヨウ"
@@ -2517,7 +2517,7 @@
       "kanji": [
         {
           "char": "機",
-          "kr_hun": "틀·기회",
+          "kr_hun": "베틀·기회",
           "kr_eum": "기",
           "jp_kun": "はた",
           "jp_on": "キ"
@@ -2644,14 +2644,14 @@
       "kanji": [
         {
           "char": "態",
-          "kr_hun": "모습·태도",
+          "kr_hun": "일부러·모습",
           "kr_eum": "태",
           "jp_kun": "わざ",
           "jp_on": "タイ"
         },
         {
           "char": "度",
-          "kr_hun": "법도·정도",
+          "kr_hun": "번·때·법도",
           "kr_eum": "도",
           "jp_kun": "たび",
           "jp_on": "ド・ト・タク"
@@ -2819,7 +2819,7 @@
       "kanji": [
         {
           "char": "調",
-          "kr_hun": "고를",
+          "kr_hun": "조사할·고를",
           "kr_eum": "조",
           "jp_kun": "しらべる",
           "jp_on": "チョウ"
@@ -2833,6 +2833,902 @@
         }
       ],
       "margin_note": "동사형: 調整する(ちょうせいする, 조정하다)"
+    },
+    {
+      "id": "jp-94",
+      "tier": "intermediate",
+      "type": "jukugo",
+      "tags": [
+        "web-import"
+      ],
+      "head": "記憶",
+      "meaning": "기억",
+      "reading_ko": "키오쿠",
+      "reading_kana": "きおく",
+      "rule_tag": "",
+      "kanji": [
+        {
+          "char": "記",
+          "kr_hun": "기록할",
+          "kr_eum": "기",
+          "jp_kun": "しるす",
+          "jp_on": "キ"
+        },
+        {
+          "char": "憶",
+          "kr_hun": "생각할·기억할",
+          "kr_eum": "억",
+          "jp_kun": "",
+          "jp_on": "オク"
+        }
+      ],
+      "margin_note": "동사형: 記憶する(きおくする, 기억하다)"
+    },
+    {
+      "id": "jp-95",
+      "tier": "intermediate",
+      "type": "adj",
+      "tags": [
+        "web-import"
+      ],
+      "head": "曖昧",
+      "meaning": "애매하다, 모호하다",
+      "reading_ko": "아이마이",
+      "reading_kana": "あいまい",
+      "rule_tag": "",
+      "kanji": [
+        {
+          "char": "曖",
+          "kr_hun": "어두울·애매할",
+          "kr_eum": "애",
+          "jp_kun": "",
+          "jp_on": "アイ"
+        },
+        {
+          "char": "昧",
+          "kr_hun": "어두울·모호할",
+          "kr_eum": "매",
+          "jp_kun": "くらい",
+          "jp_on": "マイ・バイ"
+        }
+      ],
+      "margin_note": "나형용사: 曖昧だ(あいまいだ). 예문: 曖昧な返事(애매한 대답)"
+    },
+    {
+      "id": "jp-96",
+      "tier": "intermediate",
+      "type": "jukugo",
+      "tags": [
+        "web-import"
+      ],
+      "head": "妨害",
+      "meaning": "방해",
+      "reading_ko": "보우가이",
+      "reading_kana": "ぼうがい",
+      "rule_tag": "장음",
+      "kanji": [
+        {
+          "char": "妨",
+          "kr_hun": "방해할",
+          "kr_eum": "방",
+          "jp_kun": "さまたげる",
+          "jp_on": "ボウ"
+        },
+        {
+          "char": "害",
+          "kr_hun": "해칠",
+          "kr_eum": "해",
+          "jp_kun": "",
+          "jp_on": "ガイ"
+        }
+      ],
+      "margin_note": "동사형: 妨害する(ぼうがいする, 방해하다)"
+    },
+    {
+      "id": "jp-97",
+      "tier": "intermediate",
+      "type": "adj",
+      "tags": [
+        "web-import"
+      ],
+      "head": "利口",
+      "meaning": "영리하다, 똑똑하다",
+      "reading_ko": "리코우",
+      "reading_kana": "りこう",
+      "rule_tag": "장음",
+      "kanji": [
+        {
+          "char": "利",
+          "kr_hun": "효과날·이로울",
+          "kr_eum": "리",
+          "jp_kun": "きく",
+          "jp_on": "リ"
+        },
+        {
+          "char": "口",
+          "kr_hun": "입",
+          "kr_eum": "구",
+          "jp_kun": "くち",
+          "jp_on": "コウ・ク"
+        }
+      ],
+      "margin_note": "나형용사: 利口だ(りこうだ). 예문: 利口な犬(영리한 개)"
+    },
+    {
+      "id": "jp-98",
+      "tier": "intermediate",
+      "type": "noun",
+      "tags": [
+        "web-import"
+      ],
+      "head": "飼い主",
+      "meaning": "주인 (반려동물·가축의)",
+      "reading_ko": "카이누시",
+      "reading_kana": "かいぬし",
+      "rule_tag": "",
+      "kanji": [
+        {
+          "char": "飼",
+          "kr_hun": "기를",
+          "kr_eum": "사",
+          "jp_kun": "かう",
+          "jp_on": "シ"
+        },
+        {
+          "char": "主",
+          "kr_hun": "주인",
+          "kr_eum": "주",
+          "jp_kun": "ぬし・おも",
+          "jp_on": "シュ・ス"
+        }
+      ],
+      "margin_note": "飼う(かう, 기르다) + 主(ぬし, 주인)"
+    },
+    {
+      "id": "jp-99",
+      "tier": "intermediate",
+      "type": "jukugo",
+      "tags": [
+        "web-import"
+      ],
+      "head": "記事",
+      "meaning": "기사",
+      "reading_ko": "키지",
+      "reading_kana": "きじ",
+      "rule_tag": "",
+      "kanji": [
+        {
+          "char": "記",
+          "kr_hun": "기록할",
+          "kr_eum": "기",
+          "jp_kun": "しるす",
+          "jp_on": "キ"
+        },
+        {
+          "char": "事",
+          "kr_hun": "일",
+          "kr_eum": "사",
+          "jp_kun": "こと",
+          "jp_on": "ジ"
+        }
+      ],
+      "margin_note": "예문: 新聞記事(しんぶんきじ, 신문 기사)"
+    },
+    {
+      "id": "jp-100",
+      "tier": "intermediate",
+      "type": "noun",
+      "tags": [
+        "web-import"
+      ],
+      "head": "道のり",
+      "meaning": "여정, 노정, 거리",
+      "reading_ko": "미치노리",
+      "reading_kana": "みちのり",
+      "rule_tag": "",
+      "kanji": [
+        {
+          "char": "道",
+          "kr_hun": "길",
+          "kr_eum": "도",
+          "jp_kun": "みち",
+          "jp_on": "ドウ・トウ"
+        }
+      ],
+      "margin_note": "道(みち, 길) + のり(단위·정도)"
+    },
+    {
+      "id": "jp-101",
+      "tier": "intermediate",
+      "type": "adj",
+      "tags": [
+        "web-import"
+      ],
+      "head": "気の毒",
+      "meaning": "안쓰럽다, 가엾다",
+      "reading_ko": "키노도쿠",
+      "reading_kana": "きのどく",
+      "rule_tag": "연탁",
+      "kanji": [
+        {
+          "char": "気",
+          "kr_hun": "기운",
+          "kr_eum": "기",
+          "jp_kun": "",
+          "jp_on": "キ・ケ"
+        },
+        {
+          "char": "毒",
+          "kr_hun": "독",
+          "kr_eum": "독",
+          "jp_kun": "",
+          "jp_on": "ドク"
+        }
+      ],
+      "margin_note": "나형용사: 気の毒だ. 気の毒と(안쓰럽다고)"
+    },
+    {
+      "id": "jp-102",
+      "tier": "intermediate",
+      "type": "verb",
+      "tags": [
+        "web-import",
+        "vgroup-2"
+      ],
+      "head": "差し伸べる",
+      "meaning": "내밀다, 뻗다",
+      "reading_ko": "사시노베루",
+      "reading_kana": "さしのべる",
+      "rule_tag": "2류(하1단) 동사",
+      "kanji": [
+        {
+          "char": "差",
+          "kr_hun": "비칠·내밀·차이",
+          "kr_eum": "차",
+          "jp_kun": "さす",
+          "jp_on": "サ・シャ"
+        },
+        {
+          "char": "伸",
+          "kr_hun": "펼",
+          "kr_eum": "신",
+          "jp_kun": "のばす・のびる",
+          "jp_on": "シン"
+        }
+      ],
+      "margin_note": "예문: 手を差し伸べる(손을 내밀다)",
+      "vgroup": "2"
+    },
+    {
+      "id": "jp-103",
+      "tier": "intermediate",
+      "type": "jukugo",
+      "tags": [
+        "web-import"
+      ],
+      "head": "興味",
+      "meaning": "흥미",
+      "reading_ko": "쿄우미",
+      "reading_kana": "きょうみ",
+      "rule_tag": "장음",
+      "kanji": [
+        {
+          "char": "興",
+          "kr_hun": "일어날·흥",
+          "kr_eum": "흥",
+          "jp_kun": "おこる・おこす",
+          "jp_on": "キョウ・コウ"
+        },
+        {
+          "char": "味",
+          "kr_hun": "맛",
+          "kr_eum": "미",
+          "jp_kun": "あじ・あじわう",
+          "jp_on": "ミ"
+        }
+      ],
+      "margin_note": "예문: 興味を持つ(흥미를 가지다)"
+    },
+    {
+      "id": "jp-104",
+      "tier": "intermediate",
+      "type": "jukugo",
+      "tags": [
+        "web-import"
+      ],
+      "head": "事実",
+      "meaning": "사실",
+      "reading_ko": "지지츠",
+      "reading_kana": "じじつ",
+      "rule_tag": "",
+      "kanji": [
+        {
+          "char": "事",
+          "kr_hun": "일",
+          "kr_eum": "사",
+          "jp_kun": "こと",
+          "jp_on": "ジ"
+        },
+        {
+          "char": "実",
+          "kr_hun": "열매",
+          "kr_eum": "실",
+          "jp_kun": "미·미노루",
+          "jp_on": "지츠"
+        }
+      ],
+      "margin_note": "예문: 事実を確認する(사실을 확인하다)"
+    },
+    {
+      "id": "jp-105",
+      "tier": "intermediate",
+      "type": "jukugo",
+      "tags": [
+        "web-import"
+      ],
+      "head": "資金",
+      "meaning": "자금",
+      "reading_ko": "시키ン",
+      "reading_kana": "しきん",
+      "rule_tag": "",
+      "kanji": [
+        {
+          "char": "資",
+          "kr_hun": "재물·바탕",
+          "kr_eum": "자",
+          "jp_kun": "",
+          "jp_on": "シ"
+        },
+        {
+          "char": "金",
+          "kr_hun": "쇠·돈",
+          "kr_eum": "금",
+          "jp_kun": "かね・かな",
+          "jp_on": "キン・コン"
+        }
+      ],
+      "margin_note": "예문: 資金調達(자금 조달)"
+    },
+    {
+      "id": "jp-106",
+      "tier": "intermediate",
+      "type": "verb",
+      "tags": [
+        "web-import",
+        "vgroup-1"
+      ],
+      "head": "補う",
+      "meaning": "보충하다, 보완하다",
+      "reading_ko": "오기나우",
+      "reading_kana": "おぎなう",
+      "rule_tag": "1류(5단) 동사",
+      "kanji": [
+        {
+          "char": "補",
+          "kr_hun": "기울·보충할",
+          "kr_eum": "보",
+          "jp_kun": "おぎなう",
+          "jp_on": "ホ"
+        }
+      ],
+      "margin_note": "예문: 不足を補う(부족을 보충하다)",
+      "vgroup": "1"
+    },
+    {
+      "id": "jp-107",
+      "tier": "intermediate",
+      "type": "verb",
+      "tags": [
+        "web-import",
+        "vgroup-1"
+      ],
+      "head": "限る",
+      "meaning": "한정하다, 제한하다",
+      "reading_ko": "카기루",
+      "reading_kana": "かぎる",
+      "rule_tag": "1류(5단) 동사",
+      "kanji": [
+        {
+          "char": "限",
+          "kr_hun": "한정할",
+          "kr_eum": "한",
+          "jp_kun": "かぎる",
+          "jp_on": "ゲン"
+        }
+      ],
+      "margin_note": "부정형: 限らない(〜とは限らない, 꼭 〜라고는 할 수 없다)",
+      "vgroup": "1"
+    },
+    {
+      "id": "jp-108",
+      "tier": "intermediate",
+      "type": "jukugo",
+      "tags": [
+        "web-import"
+      ],
+      "head": "総所得",
+      "meaning": "총소득",
+      "reading_ko": "소우쇼토쿠",
+      "reading_kana": "そうしょとく",
+      "rule_tag": "장음",
+      "kanji": [
+        {
+          "char": "総",
+          "kr_hun": "모두·총",
+          "kr_eum": "총",
+          "jp_kun": "",
+          "jp_on": "ソウ"
+        },
+        {
+          "char": "所",
+          "kr_hun": "곳·바",
+          "kr_eum": "소",
+          "jp_kun": "ところ",
+          "jp_on": "ショ"
+        },
+        {
+          "char": "得",
+          "kr_hun": "얻을",
+          "kr_eum": "득",
+          "jp_kun": "える・うる",
+          "jp_on": "トク"
+        }
+      ],
+      "margin_note": "総(そう, 총·전부) + 所得(しょとく, 소득)"
+    },
+    {
+      "id": "jp-109",
+      "tier": "intermediate",
+      "type": "adj",
+      "tags": [
+        "web-import"
+      ],
+      "head": "豊か",
+      "meaning": "풍족하다, 풍부하다",
+      "reading_ko": "유타카",
+      "reading_kana": "ゆたか",
+      "rule_tag": "",
+      "kanji": [
+        {
+          "char": "豊",
+          "kr_hun": "풍족할",
+          "kr_eum": "풍",
+          "jp_kun": "ゆたか",
+          "jp_on": "ホウ・ブ"
+        }
+      ],
+      "margin_note": "나형용사: 豊かだ. 豊かとは(풍족하다고는)"
+    },
+    {
+      "id": "jp-110",
+      "tier": "intermediate",
+      "type": "jukugo",
+      "tags": [
+        "web-import"
+      ],
+      "head": "兵器",
+      "meaning": "병기, 무기",
+      "reading_ko": "헤이키",
+      "reading_kana": "へいき",
+      "rule_tag": "",
+      "kanji": [
+        {
+          "char": "兵",
+          "kr_hun": "군사·무기",
+          "kr_eum": "병",
+          "jp_kun": "つわもの",
+          "jp_on": "ヘイ・ヒョウ"
+        },
+        {
+          "char": "器",
+          "kr_hun": "그릇",
+          "kr_eum": "기",
+          "jp_kun": "우츠와",
+          "jp_on": "키"
+        }
+      ],
+      "margin_note": "동음이의어 주의: 平気(へいき, 괜찮음·평온함)"
+    },
+    {
+      "id": "jp-111",
+      "tier": "intermediate",
+      "type": "adj",
+      "tags": [
+        "web-import"
+      ],
+      "head": "不器用",
+      "meaning": "서투르다, 재주가 없다",
+      "reading_ko": "부키요우",
+      "reading_kana": "ぶきよう",
+      "rule_tag": "장음",
+      "kanji": [
+        {
+          "char": "不",
+          "kr_hun": "아니 불",
+          "kr_eum": "불",
+          "jp_kun": "",
+          "jp_on": "フ・ブ"
+        },
+        {
+          "char": "器",
+          "kr_hun": "그릇",
+          "kr_eum": "기",
+          "jp_kun": "우츠와",
+          "jp_on": "키"
+        },
+        {
+          "char": "用",
+          "kr_hun": "쓸",
+          "kr_eum": "용",
+          "jp_kun": "もちいる",
+          "jp_on": "ヨウ"
+        }
+      ],
+      "margin_note": "나형용사: 不器用だ. 반댓말: 器用(きよう, 재주 있음·손재주 좋음)"
+    },
+    {
+      "id": "jp-112",
+      "tier": "intermediate",
+      "type": "jukugo",
+      "tags": [
+        "web-import"
+      ],
+      "head": "自慢",
+      "meaning": "자랑",
+      "reading_ko": "지만",
+      "reading_kana": "じまん",
+      "rule_tag": "",
+      "kanji": [
+        {
+          "char": "自",
+          "kr_hun": "스스로",
+          "kr_eum": "자",
+          "jp_kun": "みずから・おのずから",
+          "jp_on": "ジ・シ"
+        },
+        {
+          "char": "慢",
+          "kr_hun": "거만할·자랑할",
+          "kr_eum": "만",
+          "jp_kun": "",
+          "jp_on": "マン"
+        }
+      ],
+      "margin_note": "예문: 自慢です(자랑입니다), 自慢する(자랑하다)"
+    },
+    {
+      "id": "jp-113",
+      "tier": "intermediate",
+      "type": "adj",
+      "tags": [
+        "web-import"
+      ],
+      "head": "熱心",
+      "meaning": "열심, 열성적임",
+      "reading_ko": "넷신",
+      "reading_kana": "ねっしん",
+      "rule_tag": "촉음화",
+      "kanji": [
+        {
+          "char": "熱",
+          "kr_hun": "더울·열심",
+          "kr_eum": "열",
+          "jp_kun": "あつい",
+          "jp_on": "ネツ"
+        },
+        {
+          "char": "心",
+          "kr_hun": "마음",
+          "kr_eum": "심",
+          "jp_kun": "こころ",
+          "jp_on": "シン"
+        }
+      ],
+      "margin_note": "나형용사: 熱心だ(ねっしんだ, 열심이다)"
+    },
+    {
+      "id": "jp-114",
+      "tier": "intermediate",
+      "type": "jukugo",
+      "tags": [
+        "web-import"
+      ],
+      "head": "教師",
+      "meaning": "교사",
+      "reading_ko": "쿄우시",
+      "reading_kana": "きょうし",
+      "rule_tag": "장음",
+      "kanji": [
+        {
+          "char": "教",
+          "kr_hun": "가르칠",
+          "kr_eum": "교",
+          "jp_kun": "おしえる",
+          "jp_on": "キョウ"
+        },
+        {
+          "char": "師",
+          "kr_hun": "스승·군대",
+          "kr_eum": "사",
+          "jp_kun": "",
+          "jp_on": "シ"
+        }
+      ],
+      "margin_note": "예문: 学校教師(학교 교사)"
+    },
+    {
+      "id": "jp-115",
+      "tier": "intermediate",
+      "type": "adj",
+      "tags": [
+        "web-import"
+      ],
+      "head": "賢い",
+      "meaning": "똑똑하다, 영리하다",
+      "reading_ko": "카시코이",
+      "reading_kana": "かしこい",
+      "rule_tag": "",
+      "kanji": [
+        {
+          "char": "賢",
+          "kr_hun": "어질",
+          "kr_eum": "현",
+          "jp_kun": "카시코이",
+          "jp_on": "켄"
+        }
+      ],
+      "margin_note": "부사형: 賢く(かしこく, 똑똑하게)"
+    },
+    {
+      "id": "jp-116",
+      "tier": "intermediate",
+      "type": "jukugo",
+      "tags": [
+        "web-import"
+      ],
+      "head": "地域",
+      "meaning": "지역",
+      "reading_ko": "치이키",
+      "reading_kana": "ちいき",
+      "rule_tag": "",
+      "kanji": [
+        {
+          "char": "地",
+          "kr_hun": "땅",
+          "kr_eum": "지",
+          "jp_kun": "",
+          "jp_on": "チ・ジ"
+        },
+        {
+          "char": "域",
+          "kr_hun": "지경·지역",
+          "kr_eum": "역",
+          "jp_kun": "",
+          "jp_on": "イキ"
+        }
+      ],
+      "margin_note": "예문: 地域社会(지역 사회)"
+    },
+    {
+      "id": "jp-117",
+      "tier": "intermediate",
+      "type": "verb",
+      "tags": [
+        "web-import",
+        "vgroup-2"
+      ],
+      "head": "慰める",
+      "meaning": "위로하다, 달래다",
+      "reading_ko": "나구사메루",
+      "reading_kana": "なぐさめる",
+      "rule_tag": "2류(하1단) 동사",
+      "kanji": [
+        {
+          "char": "慰",
+          "kr_hun": "위로할",
+          "kr_eum": "위",
+          "jp_kun": "なぐさめる",
+          "jp_on": "イ"
+        }
+      ],
+      "margin_note": "예문: 友達を慰める(친구를 위로하다)",
+      "vgroup": "2"
+    },
+    {
+      "id": "jp-118",
+      "tier": "intermediate",
+      "type": "verb",
+      "tags": [
+        "web-import",
+        "vgroup-2"
+      ],
+      "head": "積み重ねる",
+      "meaning": "차곡차곡 쌓다, 거듭하다",
+      "reading_ko": "츠미카사네루",
+      "reading_kana": "つみかさねる",
+      "rule_tag": "2류(하1단) 동사",
+      "kanji": [
+        {
+          "char": "積",
+          "kr_hun": "쌓을",
+          "kr_eum": "적",
+          "jp_kun": "つむ・つもる",
+          "jp_on": "セキ"
+        },
+        {
+          "char": "重",
+          "kr_hun": "무거울",
+          "kr_eum": "중",
+          "jp_kun": "오모이·카사네루",
+          "jp_on": "쵸-"
+        }
+      ],
+      "margin_note": "경험 누적: 積み重ねてきた(거듭해 왔다)",
+      "vgroup": "2"
+    },
+    {
+      "id": "jp-119",
+      "tier": "intermediate",
+      "type": "jukugo",
+      "tags": [
+        "web-import"
+      ],
+      "head": "所得",
+      "meaning": "소득",
+      "reading_ko": "쇼토쿠",
+      "reading_kana": "しょとく",
+      "rule_tag": "",
+      "kanji": [
+        {
+          "char": "所",
+          "kr_hun": "곳·바",
+          "kr_eum": "소",
+          "jp_kun": "ところ",
+          "jp_on": "ショ"
+        },
+        {
+          "char": "得",
+          "kr_hun": "얻을",
+          "kr_eum": "득",
+          "jp_kun": "える・うる",
+          "jp_on": "トク"
+        }
+      ],
+      "margin_note": "예문: 所得が増える(소득이 늘다)"
+    },
+    {
+      "id": "jp-120",
+      "tier": "intermediate",
+      "type": "jukugo",
+      "tags": [
+        "web-import"
+      ],
+      "head": "節約",
+      "meaning": "절약",
+      "reading_ko": "세츠야쿠",
+      "reading_kana": "せつやく",
+      "rule_tag": "",
+      "kanji": [
+        {
+          "char": "節",
+          "kr_hun": "마디·절약할",
+          "kr_eum": "절",
+          "jp_kun": "ふし",
+          "jp_on": "セツ・セチ"
+        },
+        {
+          "char": "約",
+          "kr_hun": "맺을",
+          "kr_eum": "약",
+          "jp_kun": "",
+          "jp_on": "ヤク"
+        }
+      ],
+      "margin_note": "동사형: 節約する(せつやくする, 절약하다)"
+    },
+    {
+      "id": "jp-121",
+      "tier": "intermediate",
+      "type": "jukugo",
+      "tags": [
+        "web-import"
+      ],
+      "head": "検定試験",
+      "meaning": "검정시험",
+      "reading_ko": "켄테이시켄",
+      "reading_kana": "けんていしけん",
+      "rule_tag": "장음",
+      "kanji": [
+        {
+          "char": "検",
+          "kr_hun": "검사할",
+          "kr_eum": "검",
+          "jp_kun": "",
+          "jp_on": "ケン"
+        },
+        {
+          "char": "定",
+          "kr_hun": "정할",
+          "kr_eum": "정",
+          "jp_kun": "사다메루",
+          "jp_on": "죠우·테이"
+        },
+        {
+          "char": "試",
+          "kr_hun": "시험할",
+          "kr_eum": "시",
+          "jp_kun": "ためす",
+          "jp_on": "シ"
+        },
+        {
+          "char": "験",
+          "kr_hun": "검증할·시험",
+          "kr_eum": "험",
+          "jp_kun": "",
+          "jp_on": "ケン・ゲン"
+        }
+      ],
+      "margin_note": "検定(けんてい, 검정) + 試験(しけん, 시험)"
+    },
+    {
+      "id": "jp-122",
+      "tier": "intermediate",
+      "type": "jukugo",
+      "tags": [
+        "web-import"
+      ],
+      "head": "対策",
+      "meaning": "대책",
+      "reading_ko": "타이사쿠",
+      "reading_kana": "たいさく",
+      "rule_tag": "",
+      "kanji": [
+        {
+          "char": "対",
+          "kr_hun": "대할·짝",
+          "kr_eum": "대",
+          "jp_kun": "",
+          "jp_on": "タイ・ツイ"
+        },
+        {
+          "char": "策",
+          "kr_hun": "꾀·대책",
+          "kr_eum": "책",
+          "jp_kun": "",
+          "jp_on": "サク"
+        }
+      ],
+      "margin_note": "예문: 対策を立てる(대책을 세우다)"
+    },
+    {
+      "id": "jp-123",
+      "tier": "intermediate",
+      "type": "jukugo",
+      "tags": [
+        "web-import"
+      ],
+      "head": "給料",
+      "meaning": "급료, 월급",
+      "reading_ko": "큐우료우",
+      "reading_kana": "きゅうりょう",
+      "rule_tag": "장음",
+      "kanji": [
+        {
+          "char": "給",
+          "kr_hun": "주시다·급료",
+          "kr_eum": "급",
+          "jp_kun": "たまう",
+          "jp_on": "キュウ"
+        },
+        {
+          "char": "料",
+          "kr_hun": "헤아릴",
+          "kr_eum": "료",
+          "jp_kun": "",
+          "jp_on": "リョウ"
+        }
+      ],
+      "margin_note": "유의어: 月給(げっきゅう, 월급)"
     }
   ]
 }

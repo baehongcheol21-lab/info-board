@@ -1136,7 +1136,7 @@
       "kanji": [
         {
           "char": "要",
-          "kr_hun": "요긴할",
+          "kr_hun": "필요할·요긴할",
           "kr_eum": "요",
           "jp_kun": "いる",
           "jp_on": "ヨウ"
@@ -1211,7 +1211,7 @@
       "kanji": [
         {
           "char": "調",
-          "kr_hun": "고를",
+          "kr_hun": "조사할·고를",
           "kr_eum": "조",
           "jp_kun": "しらべる",
           "jp_on": "チョウ"
@@ -1424,7 +1424,7 @@
       "kanji": [
         {
           "char": "覚",
-          "kr_hun": "깨달을",
+          "kr_hun": "외울·깨달을",
           "kr_eum": "각",
           "jp_kun": "おぼえる",
           "jp_on": "カク"
@@ -1738,7 +1738,7 @@
       "kanji": [
         {
           "char": "返",
-          "kr_hun": "돌아올",
+          "kr_hun": "돌려줄·돌아올",
           "kr_eum": "반",
           "jp_kun": "かえす",
           "jp_on": "ヘン"
@@ -2370,7 +2370,7 @@
       "kanji": [
         {
           "char": "直",
-          "kr_hun": "곧을",
+          "kr_hun": "고칠·곧을",
           "kr_eum": "직",
           "jp_kun": "なおす",
           "jp_on": "チョク·ジキ"
@@ -2759,7 +2759,7 @@
       "kanji": [
         {
           "char": "焦",
-          "kr_hun": "탈",
+          "kr_hun": "초조할·탈",
           "kr_eum": "초",
           "jp_kun": "아세루",
           "jp_on": "쇼우"
@@ -2784,7 +2784,7 @@
       "kanji": [
         {
           "char": "安",
-          "kr_hun": "편안할",
+          "kr_hun": "쌀·편안할",
           "kr_eum": "안",
           "jp_kun": "やすい",
           "jp_on": "アン"
@@ -2823,7 +2823,7 @@
         },
         {
           "char": "配",
-          "kr_hun": "짝",
+          "kr_hun": "나눌·짝",
           "kr_eum": "배",
           "jp_kun": "くばる",
           "jp_on": "ハイ"
@@ -3104,7 +3104,7 @@
       "kanji": [
         {
           "char": "払",
-          "kr_hun": "떨칠",
+          "kr_hun": "치를·떨칠",
           "kr_eum": "불",
           "jp_kun": "はらう",
           "jp_on": "フツ"
@@ -3618,7 +3618,7 @@
         },
         {
           "char": "障",
-          "kr_hun": "막을",
+          "kr_hun": "지장줄·막을",
           "kr_eum": "장",
           "jp_kun": "さわる",
           "jp_on": "ショウ"
@@ -3643,7 +3643,7 @@
       "kanji": [
         {
           "char": "治",
-          "kr_hun": "다스릴",
+          "kr_hun": "나을·다스릴",
           "kr_eum": "치",
           "jp_kun": "なおる·なおす",
           "jp_on": "チ·ジ"
@@ -3668,7 +3668,7 @@
       "kanji": [
         {
           "char": "治",
-          "kr_hun": "다스릴",
+          "kr_hun": "나을·다스릴",
           "kr_eum": "치",
           "jp_kun": "なおる·なおす",
           "jp_on": "チ·ジ"
@@ -4864,7 +4864,7 @@
       "kanji": [
         {
           "char": "過",
-          "kr_hun": "지날",
+          "kr_hun": "보낼·지날",
           "kr_eum": "과",
           "jp_kun": "すごす",
           "jp_on": "カ"
@@ -5089,7 +5089,7 @@
       "kanji": [
         {
           "char": "謝",
-          "kr_hun": "사례할",
+          "kr_hun": "사과할·사례할",
           "kr_eum": "사",
           "jp_kun": "あやまる",
           "jp_on": "シャ"
@@ -5340,7 +5340,7 @@
       "kanji": [
         {
           "char": "安",
-          "kr_hun": "편안할",
+          "kr_hun": "쌀·편안할",
           "kr_eum": "안",
           "jp_kun": "やすい",
           "jp_on": "アン"
@@ -5430,6 +5430,585 @@
         }
       ],
       "margin_note": "예문: 夫婦共働き(맞벌이 부부)"
+    },
+    {
+      "id": "jp-b213",
+      "tier": "beginner",
+      "type": "adj",
+      "tags": [
+        "web-import"
+      ],
+      "head": "遅い",
+      "meaning": "느리다, 늦다",
+      "reading_ko": "오소이",
+      "reading_kana": "おそい",
+      "rule_tag": "",
+      "kanji": [
+        {
+          "char": "遅",
+          "kr_hun": "느릴",
+          "kr_eum": "지",
+          "jp_kun": "おそい・おくれる",
+          "jp_on": "チ"
+        }
+      ],
+      "margin_note": "반댓말: 早い(はやい, 이르다·빠르다), 速い(はやい, 빠르다)"
+    },
+    {
+      "id": "jp-b214",
+      "tier": "beginner",
+      "type": "adj",
+      "tags": [
+        "web-import"
+      ],
+      "head": "早い",
+      "meaning": "이르다, 빠르다",
+      "reading_ko": "하야이",
+      "reading_kana": "はやい",
+      "rule_tag": "",
+      "kanji": [
+        {
+          "char": "早",
+          "kr_hun": "이를",
+          "kr_eum": "조",
+          "jp_kun": "はやい・さっさと",
+          "jp_on": "ソウ・サッ"
+        }
+      ],
+      "margin_note": "시간·시기·착수 등이 빠르다. 速い(속도가 빠르다)와 구별"
+    },
+    {
+      "id": "jp-b215",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "web-import",
+        "vgroup-2"
+      ],
+      "head": "倒れる",
+      "meaning": "쓰러지다, 무너지다",
+      "reading_ko": "타오레루",
+      "reading_kana": "たおれる",
+      "rule_tag": "2류(하1단) 동사",
+      "kanji": [
+        {
+          "char": "倒",
+          "kr_hun": "쓰러질",
+          "kr_eum": "도",
+          "jp_kun": "たおれる・たおす",
+          "jp_on": "トウ"
+        }
+      ],
+      "margin_note": "과거형: 倒れた(たおれた, 쓰러졌다). 타동사: 倒す(たおす, 쓰러뜨리다)",
+      "vgroup": "2"
+    },
+    {
+      "id": "jp-b216",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "web-import",
+        "vgroup-1"
+      ],
+      "head": "届く",
+      "meaning": "닿다, 도달하다",
+      "reading_ko": "토도쿠",
+      "reading_kana": "とどく",
+      "rule_tag": "1류(5단) 동사",
+      "kanji": [
+        {
+          "char": "届",
+          "kr_hun": "이를·전할",
+          "kr_eum": "계",
+          "jp_kun": "とどく・とどける",
+          "jp_on": "カイ"
+        }
+      ],
+      "margin_note": "타동사: 届ける(とどける, 전달하다·도달시키다)",
+      "vgroup": "1"
+    },
+    {
+      "id": "jp-b217",
+      "tier": "beginner",
+      "type": "noun",
+      "tags": [
+        "web-import"
+      ],
+      "head": "本当だ",
+      "meaning": "정말이다, 진짜다",
+      "reading_ko": "혼토우다",
+      "reading_kana": "ほんとうだ",
+      "rule_tag": "장음",
+      "kanji": [
+        {
+          "char": "本",
+          "kr_hun": "근본·책",
+          "kr_eum": "본",
+          "jp_kun": "もと",
+          "jp_on": "ホン"
+        },
+        {
+          "char": "当",
+          "kr_hun": "마땅할·해당할",
+          "kr_eum": "당",
+          "jp_kun": "あたる・あてる",
+          "jp_on": "トウ"
+        }
+      ],
+      "margin_note": "기본 명사: 本当(ほんとう, 정말·진짜)"
+    },
+    {
+      "id": "jp-b218",
+      "tier": "beginner",
+      "type": "adj",
+      "tags": [
+        "web-import"
+      ],
+      "head": "遠い",
+      "meaning": "멀다",
+      "reading_ko": "토오이",
+      "reading_kana": "とおい",
+      "rule_tag": "",
+      "kanji": [
+        {
+          "char": "遠",
+          "kr_hun": "멀",
+          "kr_eum": "원",
+          "jp_kun": "とおい",
+          "jp_on": "エン・オン"
+        }
+      ],
+      "margin_note": "반댓말: 近い(ちかい, 가깝다)"
+    },
+    {
+      "id": "jp-b219",
+      "tier": "beginner",
+      "type": "jukugo",
+      "tags": [
+        "web-import"
+      ],
+      "head": "週末",
+      "meaning": "주말",
+      "reading_ko": "슈우마츠",
+      "reading_kana": "しゅうまつ",
+      "rule_tag": "장음",
+      "kanji": [
+        {
+          "char": "週",
+          "kr_hun": "주·둘레",
+          "kr_eum": "주",
+          "jp_kun": "",
+          "jp_on": "シュウ"
+        },
+        {
+          "char": "末",
+          "kr_hun": "끝",
+          "kr_eum": "말",
+          "jp_kun": "すえ",
+          "jp_on": "マツ・バツ"
+        }
+      ],
+      "margin_note": "반댓말: 平日(へいじつ, 평일)"
+    },
+    {
+      "id": "jp-b220",
+      "tier": "beginner",
+      "type": "adj",
+      "tags": [
+        "web-import"
+      ],
+      "head": "怖い",
+      "meaning": "무섭다",
+      "reading_ko": "코와이",
+      "reading_kana": "こわい",
+      "rule_tag": "",
+      "kanji": [
+        {
+          "char": "怖",
+          "kr_hun": "두려워할",
+          "kr_eum": "포",
+          "jp_kun": "こわい",
+          "jp_on": "フ"
+        }
+      ],
+      "margin_note": "예문: 怖い話(무서운 이야기)"
+    },
+    {
+      "id": "jp-b221",
+      "tier": "beginner",
+      "type": "noun",
+      "tags": [
+        "web-import"
+      ],
+      "head": "間違い",
+      "meaning": "실수, 잘못",
+      "reading_ko": "마치가이",
+      "reading_kana": "まちがい",
+      "rule_tag": "",
+      "kanji": [
+        {
+          "char": "間",
+          "kr_hun": "사이·동안",
+          "kr_eum": "간",
+          "jp_kun": "あいだ・ま",
+          "jp_on": "カン・ケン"
+        },
+        {
+          "char": "違",
+          "kr_hun": "어긋날",
+          "kr_eum": "위",
+          "jp_kun": "치가우",
+          "jp_on": "이"
+        }
+      ],
+      "margin_note": "동사 기본형: 間違う(まちがう, 틀리다·실수하다)"
+    },
+    {
+      "id": "jp-b222",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "web-import",
+        "vgroup-1"
+      ],
+      "head": "進む",
+      "meaning": "나아가다, 진행되다",
+      "reading_ko": "스스무",
+      "reading_kana": "すすむ",
+      "rule_tag": "1류(5단) 동사",
+      "kanji": [
+        {
+          "char": "進",
+          "kr_hun": "나아갈",
+          "kr_eum": "진",
+          "jp_kun": "すすむ・すすめる",
+          "jp_on": "シン"
+        }
+      ],
+      "margin_note": "부정형: 進まない(すすまない, 나아가지 않다). 타동사: 進める(すすめる)",
+      "vgroup": "1"
+    },
+    {
+      "id": "jp-b223",
+      "tier": "beginner",
+      "type": "adj",
+      "tags": [
+        "web-import"
+      ],
+      "head": "寂しい",
+      "meaning": "외롭다, 허전하다",
+      "reading_ko": "사비시이",
+      "reading_kana": "さびしい",
+      "rule_tag": "",
+      "kanji": [
+        {
+          "char": "寂",
+          "kr_hun": "고요할·쓸쓸할",
+          "kr_eum": "적",
+          "jp_kun": "さびしい・しずか",
+          "jp_on": "セキ・ジャク"
+        }
+      ],
+      "margin_note": "표기 변형: 淋しい(さびしい)"
+    },
+    {
+      "id": "jp-b224",
+      "tier": "beginner",
+      "type": "noun",
+      "tags": [
+        "web-import"
+      ],
+      "head": "医者",
+      "meaning": "의사",
+      "reading_ko": "이샤",
+      "reading_kana": "いしゃ",
+      "rule_tag": "",
+      "kanji": [
+        {
+          "char": "医",
+          "kr_hun": "의원·고칠",
+          "kr_eum": "의",
+          "jp_kun": "",
+          "jp_on": "イ"
+        },
+        {
+          "char": "者",
+          "kr_hun": "사람",
+          "kr_eum": "자",
+          "jp_kun": "모노",
+          "jp_on": "샤"
+        }
+      ],
+      "margin_note": "예문: 医者に行く(의사에게 가다)"
+    },
+    {
+      "id": "jp-b225",
+      "tier": "beginner",
+      "type": "jukugo",
+      "tags": [
+        "web-import"
+      ],
+      "head": "宿題",
+      "meaning": "숙제",
+      "reading_ko": "슈쿠다이",
+      "reading_kana": "しゅくだい",
+      "rule_tag": "장음",
+      "kanji": [
+        {
+          "char": "宿",
+          "kr_hun": "잘·숙소",
+          "kr_eum": "숙",
+          "jp_kun": "やど・やどる",
+          "jp_on": "シュク"
+        },
+        {
+          "char": "題",
+          "kr_hun": "제목·주제",
+          "kr_eum": "제",
+          "jp_kun": "",
+          "jp_on": "ダイ"
+        }
+      ],
+      "margin_note": "예문: 宿題をする(숙제를 하다)"
+    },
+    {
+      "id": "jp-b226",
+      "tier": "beginner",
+      "type": "adj",
+      "tags": [
+        "web-import"
+      ],
+      "head": "優しい",
+      "meaning": "상냥하다, 다정하다",
+      "reading_ko": "야사시이",
+      "reading_kana": "やさしい",
+      "rule_tag": "",
+      "kanji": [
+        {
+          "char": "優",
+          "kr_hun": "넉넉할·뛰어날",
+          "kr_eum": "우",
+          "jp_kun": "やさしい・すぐれる",
+          "jp_on": "ユウ"
+        }
+      ],
+      "margin_note": "동음이의어 주의: 易しい(やさしい, 문제가 쉽다)"
+    },
+    {
+      "id": "jp-b227",
+      "tier": "beginner",
+      "type": "adj",
+      "tags": [
+        "web-import"
+      ],
+      "head": "苦しい",
+      "meaning": "괴롭다, 힘들다",
+      "reading_ko": "쿠루시이",
+      "reading_kana": "くるしい",
+      "rule_tag": "",
+      "kanji": [
+        {
+          "char": "苦",
+          "kr_hun": "쓸·괴로울",
+          "kr_eum": "고",
+          "jp_kun": "くるしい・にがい",
+          "jp_on": "ク"
+        }
+      ],
+      "margin_note": "예문: 苦しい立場(괴로운 처지)"
+    },
+    {
+      "id": "jp-b228",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "web-import",
+        "vgroup-3_suru"
+      ],
+      "head": "怪我する",
+      "meaning": "다치다, 부상을 입다",
+      "reading_ko": "케가스루",
+      "reading_kana": "けがする",
+      "rule_tag": "3류(する) 복합동사",
+      "kanji": [
+        {
+          "char": "怪",
+          "kr_hun": "괴이할",
+          "kr_eum": "괴",
+          "jp_kun": "あやしい",
+          "jp_on": "カイ・ケ"
+        }
+      ],
+      "margin_note": "명사: 怪我(けが, 부상·상처)",
+      "vgroup": "3_suru"
+    },
+    {
+      "id": "jp-b229",
+      "tier": "beginner",
+      "type": "noun",
+      "tags": [
+        "web-import"
+      ],
+      "head": "手紙",
+      "meaning": "편지",
+      "reading_ko": "테가미",
+      "reading_kana": "てがみ",
+      "rule_tag": "연탁",
+      "kanji": [
+        {
+          "char": "手",
+          "kr_hun": "손",
+          "kr_eum": "수",
+          "jp_kun": "테",
+          "jp_on": "슈"
+        },
+        {
+          "char": "紙",
+          "kr_hun": "종이",
+          "kr_eum": "지",
+          "jp_kun": "かみ",
+          "jp_on": "シ"
+        }
+      ],
+      "margin_note": "手(て, 손) + 紙(かみ→がみ, 종이)"
+    },
+    {
+      "id": "jp-b230",
+      "tier": "beginner",
+      "type": "adj",
+      "tags": [
+        "web-import"
+      ],
+      "head": "下手",
+      "meaning": "서투르다, 미숙하다",
+      "reading_ko": "헤타",
+      "reading_kana": "へた",
+      "rule_tag": "",
+      "kanji": [
+        {
+          "char": "下",
+          "kr_hun": "아래",
+          "kr_eum": "하",
+          "jp_kun": "した·さがる",
+          "jp_on": "カ·ゲ"
+        },
+        {
+          "char": "手",
+          "kr_hun": "손",
+          "kr_eum": "수",
+          "jp_kun": "테",
+          "jp_on": "슈"
+        }
+      ],
+      "margin_note": "반댓말: 上手(じょうず, 능숙하다·잘하다)"
+    },
+    {
+      "id": "jp-b231",
+      "tier": "beginner",
+      "type": "adj",
+      "tags": [
+        "web-import"
+      ],
+      "head": "低い",
+      "meaning": "낮다",
+      "reading_ko": "히쿠이",
+      "reading_kana": "ひくい",
+      "rule_tag": "",
+      "kanji": [
+        {
+          "char": "低",
+          "kr_hun": "낮을",
+          "kr_eum": "저",
+          "jp_kun": "ひくい",
+          "jp_on": "テイ"
+        }
+      ],
+      "margin_note": "반댓말: 高い(たかい, 높다)"
+    },
+    {
+      "id": "jp-b232",
+      "tier": "beginner",
+      "type": "jukugo",
+      "tags": [
+        "web-import"
+      ],
+      "head": "試験",
+      "meaning": "시험",
+      "reading_ko": "시켄",
+      "reading_kana": "しけん",
+      "rule_tag": "",
+      "kanji": [
+        {
+          "char": "試",
+          "kr_hun": "시험할",
+          "kr_eum": "시",
+          "jp_kun": "ためす",
+          "jp_on": "シ"
+        },
+        {
+          "char": "験",
+          "kr_hun": "검증할·시험",
+          "kr_eum": "험",
+          "jp_kun": "",
+          "jp_on": "ケン・ゲン"
+        }
+      ],
+      "margin_note": "예문: 試験を受ける(시험을 치르다)"
+    },
+    {
+      "id": "jp-b233",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "web-import",
+        "vgroup-2"
+      ],
+      "head": "受ける",
+      "meaning": "치르다, 받다",
+      "reading_ko": "우케루",
+      "reading_kana": "うける",
+      "rule_tag": "2류(하1단) 동사",
+      "kanji": [
+        {
+          "char": "受",
+          "kr_hun": "받을",
+          "kr_eum": "수",
+          "jp_kun": "うける",
+          "jp_on": "ジュ"
+        }
+      ],
+      "margin_note": "예문: 試験を受ける(시험을 보다·치르다)",
+      "vgroup": "2"
+    },
+    {
+      "id": "jp-b234",
+      "tier": "beginner",
+      "type": "jukugo",
+      "tags": [
+        "web-import"
+      ],
+      "head": "両親",
+      "meaning": "부모님",
+      "reading_ko": "료우신",
+      "reading_kana": "りょうしん",
+      "rule_tag": "장음",
+      "kanji": [
+        {
+          "char": "両",
+          "kr_hun": "두·양쪽",
+          "kr_eum": "량",
+          "jp_kun": "ふたつ",
+          "jp_on": "リョウ"
+        },
+        {
+          "char": "親",
+          "kr_hun": "친할·스스로",
+          "kr_eum": "친",
+          "jp_kun": "したしい・みる",
+          "jp_on": "シン"
+        }
+      ],
+      "margin_note": "両(りょう, 양쪽·둘) + 親(しん, 부모)"
     }
   ]
 }
