@@ -3230,5 +3230,5 @@
     }
   },
   "last_ts": "2026-12-03 20:46:51",
-  "note": "PC jp_history.jsonl 전체를 jp_app_server.compute_mastery로 계산한 스냅샷. last_ts 이전 기록은 이미 포함."
+  "note": "PC jp_history.jsonl 전체를 jp_app_server.compute_mastery로 계산한 스냅샷. last_ts 이전 PC 기록은 이미 포함."
 }
