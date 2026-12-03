@@ -39,15 +39,15 @@
           "char": "実",
           "kr_hun": "열매",
           "kr_eum": "실",
-          "jp_kun": "미·미노루",
-          "jp_on": "지츠"
+          "jp_kun": "み・みのる",
+          "jp_on": "ジツ"
         },
         {
           "char": "践",
           "kr_hun": "밟을",
           "kr_eum": "천",
           "jp_kun": "",
-          "jp_on": "센"
+          "jp_on": "セン"
         }
       ],
       "margin_note": "실(지츠) + 천(센)이 만나 앞 받침 つ가 촉음(っ)으로 바뀜",
@@ -69,15 +69,15 @@
           "char": "拡",
           "kr_hun": "넓힐",
           "kr_eum": "확",
-          "jp_kun": "히로가루·히로게루",
-          "jp_on": "카쿠"
+          "jp_kun": "ひろがる・ひろげる",
+          "jp_on": "カク"
         },
         {
           "char": "充",
           "kr_hun": "채울",
           "kr_eum": "충",
-          "jp_kun": "아테루·미타스",
-          "jp_on": "쥬우"
+          "jp_kun": "あてる・みたす",
+          "jp_on": "ジュウ"
         }
       ],
       "margin_note": "",
@@ -99,15 +99,15 @@
           "char": "貴",
           "kr_hun": "귀할",
           "kr_eum": "귀",
-          "jp_kun": "토우토이·타토이",
-          "jp_on": "키"
+          "jp_kun": "とうとい・たっとい",
+          "jp_on": "キ"
         },
         {
           "char": "重",
           "kr_hun": "무거울",
           "kr_eum": "중",
-          "jp_kun": "오모이·카사네루",
-          "jp_on": "쵸-"
+          "jp_kun": "おもい・かさねる",
+          "jp_on": "ジュウ・チョウ"
         }
       ],
       "margin_note": "",
@@ -129,15 +129,15 @@
           "char": "削",
           "kr_hun": "깎을",
           "kr_eum": "삭",
-          "jp_kun": "케즈루",
-          "jp_on": "사쿠"
+          "jp_kun": "けずる",
+          "jp_on": "サク"
         },
         {
           "char": "除",
           "kr_hun": "덜",
           "kr_eum": "제",
-          "jp_kun": "노조쿠",
-          "jp_on": "지·죠"
+          "jp_kun": "のぞく",
+          "jp_on": "ジョ・ジ"
         }
       ],
       "margin_note": "",
@@ -159,15 +159,15 @@
           "char": "運",
           "kr_hun": "옮길",
           "kr_eum": "운",
-          "jp_kun": "하코부",
-          "jp_on": "운"
+          "jp_kun": "はこぶ",
+          "jp_on": "ウン"
         },
         {
           "char": "賃",
           "kr_hun": "품삯",
           "kr_eum": "임",
           "jp_kun": "",
-          "jp_on": "친"
+          "jp_on": "チン"
         }
       ],
       "margin_note": "표준 음독 검수 반영: 賃 = ちん(친)",
@@ -189,15 +189,15 @@
           "char": "偶",
           "kr_hun": "짝·우연할",
           "kr_eum": "우",
-          "jp_kun": "타마",
-          "jp_on": "구우"
+          "jp_kun": "たま",
+          "jp_on": "グウ"
         },
         {
           "char": "然",
           "kr_hun": "그럴",
           "kr_eum": "연",
           "jp_kun": "",
-          "jp_on": "젠"
+          "jp_on": "ゼン・ネン"
         }
       ],
       "margin_note": "",
@@ -220,14 +220,14 @@
           "kr_hun": "낄",
           "kr_eum": "개",
           "jp_kun": "",
-          "jp_on": "카이"
+          "jp_on": "カイ"
         },
         {
           "char": "護",
           "kr_hun": "도울",
           "kr_eum": "호",
-          "jp_kun": "",
-          "jp_on": "고"
+          "jp_kun": "まもる",
+          "jp_on": "ゴ"
         }
       ],
       "margin_note": "",
@@ -249,15 +249,15 @@
           "char": "握",
           "kr_hun": "쥘",
           "kr_eum": "악",
-          "jp_kun": "니기루",
-          "jp_on": "아쿠"
+          "jp_kun": "にぎる",
+          "jp_on": "アク"
         },
         {
           "char": "手",
           "kr_hun": "손",
           "kr_eum": "수",
-          "jp_kun": "테",
-          "jp_on": "슈"
+          "jp_kun": "て",
+          "jp_on": "シュ"
         }
       ],
       "margin_note": "표준 발음 검수 반영: 아쿠슈우(X) → 아쿠슈(あくしゅ, 단음)",
@@ -279,15 +279,15 @@
           "char": "衣",
           "kr_hun": "옷",
           "kr_eum": "의",
-          "jp_kun": "코로모",
-          "jp_on": "이"
+          "jp_kun": "ころも",
+          "jp_on": "イ"
         },
         {
           "char": "装",
           "kr_hun": "꾸밀",
           "kr_eum": "장",
-          "jp_kun": "요소우",
-          "jp_on": "소우·쇼우"
+          "jp_kun": "よそおう",
+          "jp_on": "ソウ・ショウ"
         }
       ],
       "margin_note": "",
@@ -310,14 +310,14 @@
           "kr_hun": "도울",
           "kr_eum": "찬",
           "jp_kun": "",
-          "jp_on": "산"
+          "jp_on": "サン"
         },
         {
           "char": "否",
           "kr_hun": "아닐·막힐",
           "kr_eum": "부",
-          "jp_kun": "이나",
-          "jp_on": "히"
+          "jp_kun": "いな",
+          "jp_on": "ヒ"
         }
       ],
       "margin_note": "한국어 '찬반'을 일본어에서는 賛否(찬부)로 표기. 산 + 히 → 산피",
@@ -339,15 +339,15 @@
           "char": "情",
           "kr_hun": "정·인정",
           "kr_eum": "정",
-          "jp_kun": "나사케",
-          "jp_on": "죠우·세이"
+          "jp_kun": "なさけ",
+          "jp_on": "ジョウ・セイ"
         },
         {
           "char": "景",
           "kr_hun": "볕",
           "kr_eum": "경",
           "jp_kun": "",
-          "jp_on": "케이"
+          "jp_on": "ケイ"
         }
       ],
       "margin_note": "",
@@ -369,15 +369,15 @@
           "char": "背",
           "kr_hun": "등",
           "kr_eum": "배",
-          "jp_kun": "세·세이",
-          "jp_on": "하이"
+          "jp_kun": "せ・せい",
+          "jp_on": "ハイ"
         },
         {
           "char": "骨",
           "kr_hun": "뼈",
           "kr_eum": "골",
-          "jp_kun": "호네",
-          "jp_on": "코츠"
+          "jp_kun": "ほね",
+          "jp_on": "コツ"
         }
       ],
       "margin_note": "명사 훈독 결합: 세(背) + 호네(骨) → 연탁으로 세보네",
@@ -399,15 +399,15 @@
           "char": "善",
           "kr_hun": "착할",
           "kr_eum": "선",
-          "jp_kun": "요이",
-          "jp_on": "젠"
+          "jp_kun": "よい",
+          "jp_on": "ゼン"
         },
         {
           "char": "良",
           "kr_hun": "어질",
           "kr_eum": "량",
-          "jp_kun": "요이",
-          "jp_on": "료우"
+          "jp_kun": "よい",
+          "jp_on": "リョウ"
         }
       ],
       "margin_note": "",
@@ -430,14 +430,14 @@
           "kr_hun": "길",
           "kr_eum": "도",
           "jp_kun": "",
-          "jp_on": "토"
+          "jp_on": "ト"
         },
         {
           "char": "端",
           "kr_hun": "끝",
           "kr_eum": "단",
-          "jp_kun": "하시·하타",
-          "jp_on": "탄"
+          "jp_kun": "はし・はた",
+          "jp_on": "タン"
         }
       ],
       "margin_note": "",
@@ -459,8 +459,8 @@
           "char": "腕",
           "kr_hun": "팔뚝",
           "kr_eum": "완",
-          "jp_kun": "우데",
-          "jp_on": "완"
+          "jp_kun": "うで",
+          "jp_on": "ワン"
         }
       ],
       "derived": [
@@ -489,8 +489,8 @@
           "char": "肩",
           "kr_hun": "어깨",
           "kr_eum": "견",
-          "jp_kun": "카타",
-          "jp_on": "켄"
+          "jp_kun": "かた",
+          "jp_on": "ケン"
         }
       ],
       "derived": [],
@@ -513,8 +513,8 @@
           "char": "膝",
           "kr_hun": "무릎",
           "kr_eum": "슬",
-          "jp_kun": "히자",
-          "jp_on": "시츠"
+          "jp_kun": "ひざ",
+          "jp_on": "シツ"
         }
       ],
       "derived": [],
@@ -537,8 +537,8 @@
           "char": "肘",
           "kr_hun": "팔꿈치",
           "kr_eum": "주",
-          "jp_kun": "히지",
-          "jp_on": "츄우"
+          "jp_kun": "ひじ",
+          "jp_on": "チュウ"
         }
       ],
       "derived": [],
@@ -561,8 +561,8 @@
           "char": "荒",
           "kr_hun": "거칠",
           "kr_eum": "황",
-          "jp_kun": "아라이",
-          "jp_on": "코우"
+          "jp_kun": "あらい・あれる",
+          "jp_on": "コウ"
         }
       ],
       "derived": [
@@ -598,8 +598,8 @@
           "char": "賢",
           "kr_hun": "어질",
           "kr_eum": "현",
-          "jp_kun": "카시코이",
-          "jp_on": "켄"
+          "jp_kun": "かしこい",
+          "jp_on": "ケン"
         }
       ],
       "derived": [
@@ -629,8 +629,8 @@
           "char": "厚",
           "kr_hun": "두터울",
           "kr_eum": "후",
-          "jp_kun": "아츠이",
-          "jp_on": "코우"
+          "jp_kun": "あつい",
+          "jp_on": "コウ"
         }
       ],
       "derived": [
@@ -666,8 +666,8 @@
           "char": "乏",
           "kr_hun": "모자랄",
           "kr_eum": "핍",
-          "jp_kun": "토보시이",
-          "jp_on": "보우"
+          "jp_kun": "とぼしい",
+          "jp_on": "ボウ"
         }
       ],
       "derived": [
@@ -697,8 +697,8 @@
           "char": "勇",
           "kr_hun": "날랠",
           "kr_eum": "용",
-          "jp_kun": "이사마시이",
-          "jp_on": "유우"
+          "jp_kun": "いさましい",
+          "jp_on": "ユウ"
         }
       ],
       "derived": [
@@ -728,8 +728,8 @@
           "char": "鮮",
           "kr_hun": "고울",
           "kr_eum": "선",
-          "jp_kun": "아자야카",
-          "jp_on": "센"
+          "jp_kun": "あざやか",
+          "jp_on": "セン"
         }
       ],
       "derived": [
@@ -759,8 +759,8 @@
           "char": "穏",
           "kr_hun": "편안할",
           "kr_eum": "온",
-          "jp_kun": "오다야카",
-          "jp_on": "온"
+          "jp_kun": "おだやか",
+          "jp_on": "オン"
         }
       ],
       "derived": [
@@ -790,8 +790,8 @@
           "char": "定",
           "kr_hun": "정할",
           "kr_eum": "정",
-          "jp_kun": "사다메루",
-          "jp_on": "죠우·테이"
+          "jp_kun": "さだめる",
+          "jp_on": "テイ・ジョウ"
         }
       ],
       "derived": [
@@ -823,8 +823,8 @@
           "char": "焦",
           "kr_hun": "초조할·탈",
           "kr_eum": "초",
-          "jp_kun": "아세루",
-          "jp_on": "쇼우"
+          "jp_kun": "あせる・こげる",
+          "jp_on": "ショウ"
         }
       ],
       "derived": [
@@ -857,8 +857,8 @@
           "char": "収",
           "kr_hun": "거둘",
           "kr_eum": "수",
-          "jp_kun": "오사마루",
-          "jp_on": "슈우"
+          "jp_kun": "おさまる・おさめる",
+          "jp_on": "シュウ"
         }
       ],
       "derived": [
@@ -891,8 +891,8 @@
           "char": "絡",
           "kr_hun": "얽을",
           "kr_eum": "락",
-          "jp_kun": "카라마루",
-          "jp_on": "라쿠"
+          "jp_kun": "からむ・からまる",
+          "jp_on": "ラク"
         }
       ],
       "derived": [
@@ -925,8 +925,8 @@
           "char": "静",
           "kr_hun": "고요할",
           "kr_eum": "정",
-          "jp_kun": "시즈마루",
-          "jp_on": "세이·죠우"
+          "jp_kun": "しずか・しずまる",
+          "jp_on": "セイ・ジョウ"
         }
       ],
       "derived": [
@@ -959,8 +959,8 @@
           "char": "挟",
           "kr_hun": "끼이다",
           "kr_eum": "협",
-          "jp_kun": "하사마루",
-          "jp_on": "쿄우"
+          "jp_kun": "はさむ・はさまる",
+          "jp_on": "キョウ"
         }
       ],
       "derived": [
@@ -993,8 +993,8 @@
           "char": "務",
           "kr_hun": "역할·힘쓸",
           "kr_eum": "무",
-          "jp_kun": "츠토메루",
-          "jp_on": "무"
+          "jp_kun": "つとめる",
+          "jp_on": "ム"
         }
       ],
       "derived": [
@@ -1027,8 +1027,8 @@
           "char": "崩",
           "kr_hun": "무너질",
           "kr_eum": "붕",
-          "jp_kun": "쿠즈레루",
-          "jp_on": "호우"
+          "jp_kun": "くずれる・くずす",
+          "jp_on": "ホウ"
         }
       ],
       "derived": [
@@ -1061,15 +1061,15 @@
           "char": "運",
           "kr_hun": "옮길",
           "kr_eum": "운",
-          "jp_kun": "하코부",
-          "jp_on": "운"
+          "jp_kun": "はこぶ",
+          "jp_on": "ウン"
         },
         {
           "char": "搬",
           "kr_hun": "옮길",
           "kr_eum": "반",
           "jp_kun": "",
-          "jp_on": "한"
+          "jp_on": "ハン"
         }
       ],
       "margin_note": "ん + 하행(한) → 반탁음화로 운판(うんぱん)",
@@ -1091,15 +1091,15 @@
           "char": "解",
           "kr_hun": "풀",
           "kr_eum": "해",
-          "jp_kun": "토쿠",
-          "jp_on": "카이·게"
+          "jp_kun": "とく・とける",
+          "jp_on": "カイ・ゲ"
         },
         {
           "char": "散",
           "kr_hun": "흩을",
           "kr_eum": "산",
-          "jp_kun": "치루",
-          "jp_on": "산"
+          "jp_kun": "ちる・ちらす",
+          "jp_on": "サン"
         }
       ],
       "margin_note": "",
@@ -1121,15 +1121,15 @@
           "char": "快",
           "kr_hun": "쾌할",
           "kr_eum": "쾌",
-          "jp_kun": "코코로요이",
-          "jp_on": "카이"
+          "jp_kun": "こころよい",
+          "jp_on": "カイ"
         },
         {
           "char": "癒",
           "kr_hun": "나을",
           "kr_eum": "유",
-          "jp_kun": "이에루",
-          "jp_on": "유"
+          "jp_kun": "いえる・いやす",
+          "jp_on": "ユ"
         }
       ],
       "margin_note": "",
@@ -1152,14 +1152,14 @@
           "kr_hun": "살",
           "kr_eum": "활",
           "jp_kun": "",
-          "jp_on": "카츠"
+          "jp_on": "カツ"
         },
         {
           "char": "躍",
           "kr_hun": "뛸",
           "kr_eum": "약",
-          "jp_kun": "오도루",
-          "jp_on": "야쿠"
+          "jp_kun": "おどる",
+          "jp_on": "ヤク"
         }
       ],
       "margin_note": "",
@@ -1181,15 +1181,15 @@
           "char": "休",
           "kr_hun": "쉴",
           "kr_eum": "휴",
-          "jp_kun": "야스무",
-          "jp_on": "큐우"
+          "jp_kun": "やすむ",
+          "jp_on": "キュウ"
         },
         {
           "char": "養",
           "kr_hun": "기를",
           "kr_eum": "양",
-          "jp_kun": "야시나우",
-          "jp_on": "요우"
+          "jp_kun": "やしなう",
+          "jp_on": "ヨウ"
         }
       ],
       "margin_note": "",
@@ -1211,15 +1211,15 @@
           "char": "恐",
           "kr_hun": "두려울",
           "kr_eum": "공",
-          "jp_kun": "오소레루",
-          "jp_on": "쿄우"
+          "jp_kun": "おそれる・おそろしい",
+          "jp_on": "キョウ"
         },
         {
           "char": "縮",
           "kr_hun": "줄일",
           "kr_eum": "축",
-          "jp_kun": "치지무",
-          "jp_on": "슈쿠"
+          "jp_kun": "ちぢむ・ちぢめる",
+          "jp_on": "シュク"
         }
       ],
       "margin_note": "",
@@ -1242,14 +1242,14 @@
           "kr_hun": "겨룰·막을",
           "kr_eum": "항",
           "jp_kun": "",
-          "jp_on": "코우"
+          "jp_on": "コウ"
         },
         {
           "char": "議",
           "kr_hun": "의논할",
           "kr_eum": "의",
           "jp_kun": "",
-          "jp_on": "기"
+          "jp_on": "ギ"
         }
       ],
       "margin_note": "",
@@ -1271,15 +1271,15 @@
           "char": "交",
           "kr_hun": "사귈",
           "kr_eum": "교",
-          "jp_kun": "마지와루",
-          "jp_on": "코우"
+          "jp_kun": "まじわる・まじる",
+          "jp_on": "コウ"
         },
         {
           "char": "渉",
           "kr_hun": "건널",
           "kr_eum": "섭",
-          "jp_kun": "와타루",
-          "jp_on": "쇼우"
+          "jp_kun": "わたる",
+          "jp_on": "ショウ"
         }
       ],
       "margin_note": "",
@@ -1302,14 +1302,14 @@
           "kr_hun": "큰물",
           "kr_eum": "홍",
           "jp_kun": "",
-          "jp_on": "코우"
+          "jp_on": "コウ"
         },
         {
           "char": "水",
           "kr_hun": "물",
           "kr_eum": "수",
-          "jp_kun": "미즈",
-          "jp_on": "스이"
+          "jp_kun": "みず",
+          "jp_on": "スイ"
         }
       ],
       "margin_note": "연탁 현상: 스이(すい) → 즈이(ずい)",
@@ -1331,15 +1331,15 @@
           "char": "構",
           "kr_hun": "얽을",
           "kr_eum": "구",
-          "jp_kun": "카마에루",
-          "jp_on": "코우"
+          "jp_kun": "かまえる・かまう",
+          "jp_on": "コウ"
         },
         {
           "char": "想",
           "kr_hun": "생각",
           "kr_eum": "상",
           "jp_kun": "",
-          "jp_on": "소우"
+          "jp_on": "ソウ・ソ"
         }
       ],
       "margin_note": "",
@@ -1362,14 +1362,14 @@
           "kr_hun": "목",
           "kr_eum": "항",
           "jp_kun": "",
-          "jp_on": "코우"
+          "jp_on": "コウ"
         },
         {
           "char": "目",
           "kr_hun": "눈",
           "kr_eum": "목",
-          "jp_kun": "메",
-          "jp_on": "모쿠"
+          "jp_kun": "め",
+          "jp_on": "モク・ボク"
         }
       ],
       "margin_note": "",
@@ -1391,15 +1391,15 @@
           "char": "示",
           "kr_hun": "보일",
           "kr_eum": "시",
-          "jp_kun": "시메스",
-          "jp_on": "시·지"
+          "jp_kun": "しめす",
+          "jp_on": "シ・ジ"
         },
         {
           "char": "唆",
           "kr_hun": "부추길",
           "kr_eum": "사",
-          "jp_kun": "소소노카스",
-          "jp_on": "사"
+          "jp_kun": "そそのかす",
+          "jp_on": "サ"
         }
       ],
       "margin_note": "",
@@ -1421,15 +1421,15 @@
           "char": "執",
           "kr_hun": "잡을",
           "kr_eum": "집",
-          "jp_kun": "토루",
-          "jp_on": "시츠"
+          "jp_kun": "とる",
+          "jp_on": "シツ・シュウ"
         },
         {
           "char": "筆",
           "kr_hun": "붓",
           "kr_eum": "필",
-          "jp_kun": "후데",
-          "jp_on": "히츠"
+          "jp_kun": "ふで",
+          "jp_on": "ヒツ"
         }
       ],
       "margin_note": "시츠 + 히츠 → 촉음화 + 반탁음화로 싯피츠(しっぴつ)",
@@ -1451,15 +1451,15 @@
           "char": "執",
           "kr_hun": "잡을",
           "kr_eum": "집",
-          "jp_kun": "토루",
-          "jp_on": "슈우·시츠"
+          "jp_kun": "とる",
+          "jp_on": "シツ・シュウ"
         },
         {
           "char": "着",
           "kr_hun": "붙을",
           "kr_eum": "착",
-          "jp_kun": "츠쿠",
-          "jp_on": "챠쿠"
+          "jp_kun": "きる・つく",
+          "jp_on": "チャク"
         }
       ],
       "margin_note": "※ '츄우'가 아니라 장음 슈우(しゅうちゃく)",
@@ -1481,15 +1481,15 @@
           "char": "相",
           "kr_hun": "서로",
           "kr_eum": "상",
-          "jp_kun": "아이",
-          "jp_on": "소우"
+          "jp_kun": "あい",
+          "jp_on": "ソウ・ショウ"
         },
         {
           "char": "違",
           "kr_hun": "어긋날",
           "kr_eum": "위",
-          "jp_kun": "치가우",
-          "jp_on": "이"
+          "jp_kun": "ちがう",
+          "jp_on": "イ"
         }
       ],
       "margin_note": "",
@@ -1512,14 +1512,14 @@
           "kr_hun": "오장",
           "kr_eum": "장",
           "jp_kun": "",
-          "jp_on": "조우"
+          "jp_on": "ゾウ"
         },
         {
           "char": "器",
           "kr_hun": "그릇",
           "kr_eum": "기",
-          "jp_kun": "우츠와",
-          "jp_on": "키"
+          "jp_kun": "うつわ",
+          "jp_on": "キ"
         }
       ],
       "margin_note": "",
@@ -1541,15 +1541,15 @@
           "char": "中",
           "kr_hun": "가운데",
           "kr_eum": "중",
-          "jp_kun": "나카",
-          "jp_on": "츄우"
+          "jp_kun": "なか",
+          "jp_on": "チュウ"
         },
         {
           "char": "継",
           "kr_hun": "이을",
           "kr_eum": "계",
-          "jp_kun": "츠구",
-          "jp_on": "케이"
+          "jp_kun": "つぐ",
+          "jp_on": "ケイ"
         }
       ],
       "margin_note": "",
@@ -1571,15 +1571,15 @@
           "char": "著",
           "kr_hun": "뚜렷할·나타날",
           "kr_eum": "저",
-          "jp_kun": "이치지루시이",
-          "jp_on": "쵸"
+          "jp_kun": "いちじるしい・あらわす",
+          "jp_on": "チョ"
         },
         {
           "char": "者",
           "kr_hun": "사람",
           "kr_eum": "자",
-          "jp_kun": "모노",
-          "jp_on": "샤"
+          "jp_kun": "もの",
+          "jp_on": "シャ"
         }
       ],
       "margin_note": "",
@@ -1601,15 +1601,15 @@
           "char": "通",
           "kr_hun": "통할",
           "kr_eum": "통",
-          "jp_kun": "토오루",
-          "jp_on": "츠우"
+          "jp_kun": "とおる・かよう",
+          "jp_on": "ツウ"
         },
         {
           "char": "訳",
           "kr_hun": "까닭·번역할",
           "kr_eum": "역",
-          "jp_kun": "와케",
-          "jp_on": "야쿠"
+          "jp_kun": "わけ",
+          "jp_on": "ヤク"
         }
       ],
       "margin_note": "",
@@ -1636,8 +1636,8 @@
           "char": "訳",
           "kr_hun": "까닭·번역할",
           "kr_eum": "역",
-          "jp_kun": "와케",
-          "jp_on": "야쿠"
+          "jp_kun": "わけ",
+          "jp_on": "ヤク"
         }
       ]
     },
@@ -1923,7 +1923,7 @@
       "kanji": [
         {
           "char": "不",
-          "kr_hun": "아니 불",
+          "kr_hun": "아닐",
           "kr_eum": "불",
           "jp_kun": "",
           "jp_on": "フ・ブ"
@@ -2485,7 +2485,7 @@
       "kanji": [
         {
           "char": "不",
-          "kr_hun": "아니 불",
+          "kr_hun": "아닐",
           "kr_eum": "불",
           "jp_kun": "",
           "jp_on": "フ・ブ"
@@ -2617,7 +2617,7 @@
           "kr_hun": "생각",
           "kr_eum": "상",
           "jp_kun": "",
-          "jp_on": "소우"
+          "jp_on": "ソウ・ソ"
         }
       ],
       "margin_note": "동사형: 予想する(よそうする, 예상하다)"
@@ -3176,8 +3176,8 @@
           "char": "実",
           "kr_hun": "열매",
           "kr_eum": "실",
-          "jp_kun": "미·미노루",
-          "jp_on": "지츠"
+          "jp_kun": "み・みのる",
+          "jp_on": "ジツ"
         }
       ],
       "margin_note": "예문: 事実を確認する(사실을 확인하다)"
@@ -3243,7 +3243,7 @@
       "type": "verb",
       "tags": [
         "web-import",
-        "vgroup-1"
+        "vgroup-1_exc"
       ],
       "head": "限る",
       "meaning": "한정하다, 제한하다",
@@ -3260,7 +3260,7 @@
         }
       ],
       "margin_note": "부정형: 限らない(〜とは限らない, 꼭 〜라고는 할 수 없다)",
-      "vgroup": "1"
+      "vgroup": "1_exc"
     },
     {
       "id": "jp-108",
@@ -3346,8 +3346,8 @@
           "char": "器",
           "kr_hun": "그릇",
           "kr_eum": "기",
-          "jp_kun": "우츠와",
-          "jp_on": "키"
+          "jp_kun": "うつわ",
+          "jp_on": "キ"
         }
       ],
       "margin_note": "동음이의어 주의: 平気(へいき, 괜찮음·평온함)"
@@ -3367,7 +3367,7 @@
       "kanji": [
         {
           "char": "不",
-          "kr_hun": "아니 불",
+          "kr_hun": "아닐",
           "kr_eum": "불",
           "jp_kun": "",
           "jp_on": "フ・ブ"
@@ -3376,8 +3376,8 @@
           "char": "器",
           "kr_hun": "그릇",
           "kr_eum": "기",
-          "jp_kun": "우츠와",
-          "jp_on": "키"
+          "jp_kun": "うつわ",
+          "jp_on": "キ"
         },
         {
           "char": "用",
@@ -3496,8 +3496,8 @@
           "char": "賢",
           "kr_hun": "어질",
           "kr_eum": "현",
-          "jp_kun": "카시코이",
-          "jp_on": "켄"
+          "jp_kun": "かしこい",
+          "jp_on": "ケン"
         }
       ],
       "margin_note": "부사형: 賢く(かしこく, 똑똑하게)"
@@ -3582,8 +3582,8 @@
           "char": "重",
           "kr_hun": "무거울",
           "kr_eum": "중",
-          "jp_kun": "오모이·카사네루",
-          "jp_on": "쵸-"
+          "jp_kun": "おもい・かさねる",
+          "jp_on": "ジュウ・チョウ"
         }
       ],
       "margin_note": "경험 누적: 積み重ねてきた(거듭해 왔다)",
@@ -3673,8 +3673,8 @@
           "char": "定",
           "kr_hun": "정할",
           "kr_eum": "정",
-          "jp_kun": "사다메루",
-          "jp_on": "죠우·테이"
+          "jp_kun": "さだめる",
+          "jp_on": "テイ・ジョウ"
         },
         {
           "char": "試",
@@ -4036,14 +4036,14 @@
           "kr_hun": "길",
           "kr_eum": "도",
           "jp_kun": "",
-          "jp_on": "토"
+          "jp_on": "ト"
         },
         {
           "char": "中",
           "kr_hun": "가운데",
           "kr_eum": "중",
-          "jp_kun": "나카",
-          "jp_on": "츄우"
+          "jp_kun": "なか",
+          "jp_on": "チュウ"
         }
       ],
       "margin_note": "예문: 帰る途中(돌아가는 길 도중)"
@@ -4200,7 +4200,7 @@
           "kr_hun": "생각",
           "kr_eum": "상",
           "jp_kun": "",
-          "jp_on": "소우"
+          "jp_on": "ソウ・ソ"
         }
       ],
       "margin_note": "発(はつ, 내다·떠오르다) + 想(そう, 생각)"
