@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-03",
-  "generated_at": "2026-12-03 04:14:04",
-  "made_iso": "2026-12-03T04:14:04+09:00",
+  "generated_at": "2026-12-03 12:26:14",
+  "made_iso": "2026-12-03T12:26:14+09:00",
   "freshness": {
     "lines": [
       "실패 단계 2개",
@@ -12,7 +12,182 @@ window.PANEL_DATA = {
     "pc_locked": "",
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
-  "refresh": {},
+  "refresh": {
+    "tag": "1206",
+    "made_iso": "2026-12-03T12:06:44+09:00",
+    "new": 396,
+    "news_new": 314,
+    "calls": 2,
+    "error": "",
+    "times": [
+      "1206"
+    ],
+    "picks": [
+      {
+        "seat": "뉴스",
+        "title": "엔비디아 칩 중국 우회 유출 논란",
+        "easy": "미 하원 외교위원장이 엔비디아 법무총괄의 진술이 젠슨 황 CEO의 발언과 배치된다고 밝혔습니다. 젠슨 황이 엔비디아 칩의 중국 유출을 일부 인정하면서도 핵심 질문에는 답변을 회피했기 때문인데요, 뭔 소리냐면 미국 의회와 트럼프 대통령 등 주변 반응이 엇갈리고 있다는 말이에요. 쉽게 말하면 엔비디아의 중국 밀반입 논란을 두고 진실 공방이 이어지는 셈입니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 8,
+        "arts": [
+          {
+            "t": "\"엔비디아 법무총괄 진술, 젠슨 황과 배치돼\" 〈미 하원 외교위원장〉",
+            "s": "MBC 뉴스",
+            "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VNlZUZUo0WEdlN3FIMzA1Sk9lQkRtOWlITjJVMXUzZjloNWx2TmNObS16WUE5U0RlTzljNTIzNXRIZjFiWmd2Z3k4cDlVZ2IxZzBXSXJmMUNyc0JId0tIUjVlMHRXNVRxbFh1bjFEYlZSb3hf0gF0QVVfeXFMT1U2VlRlSjRYR2U3cUgzMDVKT2VCRG05aUhOMlUxdTNmOWg1bHZOY05tLXpZQTlTRGVPOWM1MjM1dEhmMWJaZ3ZneThwOVVnYjFnMFdJcmYxQ3JzQkh3S0hSNWUwdFc1VHFsWHVuMURiVlJveF8?oc=5"
+          },
+          {
+            "t": "美하원 외교위원장 \"엔비디아 법무총괄 진술, 젠슨황과 배치돼\"",
+            "s": "연합뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Yb3EtOFRHUHd5Vm92LXNxOUw4M29nRElTdldIMmZFRzIwV0ZKcEtyTzNUMUhFZGdtQWdEVHVhYkU2UEU4N1lnaGFUUi1hRWk2dExYMS1UbHo1NUHSAWBBVV95cUxQZEhOcHZ1NHJyNjZJR2hnNTZxZTRzdGJjZ29pZDgtVW5oN3Bsb0YtUFJvVkUtbk9YTVNHQldpMUZkX0tiNGJRcVQyMXBGWjBmNDkyQVFyOXZnNlRTcUE5eDY?oc=5"
+          },
+          {
+            "t": "젠슨 황 “앨리스 황에 기밀정보 안줘”…트럼프 “발언 진실해보여”",
+            "s": "KBS 뉴스",
+            "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Wa0ktbGRIakUtU2VPWC04Q0praDlvVnYyYUI3MGdzdUMwYmhmdmJZeHNBa29KdnJKVnVFN253N25nSm5lU183UGhiMnJFLUU5OTQwQl9fRzJ1c3M5V0RVT3BReGdfZV93Q3hj?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "구글 데이터센터 170억달러 투자",
+        "easy": "구글이 데이터센터 규제 움직임 속에서도 170억달러 규모의 투자를 단행했습니다. AI 인프라를 확장하기 위한 행보인데요, 그게 뭔 소리냐면 조지아주 등지에서 전력설비와 데이터센터 확충에 나섰다는 말이에요. 쉽게 말하면 규제 우려에도 불구하고 조 단위의 대규모 자금이 투입되는 셈입니다.",
+        "score": 0.5,
+        "macro": [],
+        "n": 3,
+        "arts": [
+          {
+            "t": "구글, 데이터센터 규제 움직임에도 170억달러 투자…AI 인프라 확장",
+            "s": "블루밍비트",
+            "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE10eTFtZjZrbHl1QUpSZ1N1UFl3NWlEUTYwNmNYeU10d08wTkg0V3p0VENzX2NXa2xyWFo4X3lJM0dRTkJJZmM5XzMyLW1UeGxn?oc=5"
+          },
+          {
+            "t": "데이터센터 규제에도 구글, 조지아주에 170억달러 투자",
+            "s": "연합뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lQzJ1UHNQbXdLTnRjcm1HT2FCU2xta2VmQVJxVVR0MEk5aEdyYWs5ZlNwejRlaGRHTEYwcEV2TGFKTi0wdjJPNE1BTGM3UXNKcGxTaUxUdVJleHVtSFVYNNIBYEFVX3lxTE5lQzJ1UHNQbXdLTnRjcm1HT2FCU2xta2VmQVJxVVR0MEk5aEdyYWs5ZlNwejRlaGRHTEYwcEV2TGFKTi0wdjJPNE1BTGM3UXNKcGxTaUxUdVJleHVtSFVYNA?oc=5"
+          },
+          {
+            "t": "구글, 데이터센터에 23조 투자…주민 전기료 부담은?",
+            "s": "엠에스투데이",
+            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zYjNiLW9sSHN3V0E1bmo2X05GMmtMZVhSYktyLWRiTXVhd3JFUDM1M3BTUFpPc0Q0eWlnaUxGMHJCNmZFNmVSeTVVS29lWHR5T0ZrU3Nuc3NxX0h6eUxsT3ZrdEdQYkxZMnVSNNIBcEFVX3lxTFA1UTlFYWpVM3BMN0JjblFQcFROdjgweWlZRG9WOTRjOTRIMndka1ZLSUNYQmJBZ0lURFAwUjJvcjFWRmV6Mkp1OGk4UHRoa1BsYkxBbUhlaDN0dW9xNXJpX0FQeHNLLTV5V05PZ2tfa20?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "스페이스X ESS 및 연료전지 구상",
+        "easy": "스페이스X의 대규모 에너지저장장치(ESS) 및 연료전지 구상에 국내 배터리와 전력기기 업체들이 수혜 기대감을 나타내고 있습니다. AI 데이터센터에 원전 3기급 전력을 공급하기 위한 협력이 논의되고 있는데요, 뭔 소리냐면 LG, 삼성, SK 등 배터리 3사와 두산퓨얼셀 등이 북미 시장 공략에 속도를 내고 있다는 말이에요. 쉽게 말하면 스페이스X 관련 인프라 수요가 관련 주가 급등을 이끌고 있는 겁니다.",
+        "score": 0.5,
+        "macro": [],
+        "n": 3,
+        "arts": [
+          {
+            "t": "'스페이스X 24GWh ESS 구상'…LG·삼성·SK, 북미 수주전",
+            "s": "신아일보",
+            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xVElIaUpnaW5yMnlDOXA3WjFMdHRwTnY0d2gtY3BEdmVoWFJpOXJ6c2hXU0hFNFhEZkd2VHlaX2lQVlVYajdXem5rUXNjd2FtUUlFai1Mang5RFVMRkQwTlNFWWxyUVNDLU5EblRrdXE?oc=5"
+          },
+          {
+            "t": "'적자 지속' 두산퓨얼셀, 스페이스X 연료전지 기대에 11%대 급등",
+            "s": "CNews",
+            "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzelBTUjVfekxGRjRXSDdmZ1BYTFVhRkNVbTl1bmNQN0xrNEpoenNwcFc1NmVPUEJDNWNzYlZjdVRob2VHbGVuMUFIZmo1dWJwZHNGbk5sSENMS0JESGtTTS1FYWZQVjBRUG4xb3JpdEcxQlRmTnVV?oc=5"
+          },
+          {
+            "t": "스페이스X, AI센터에 원전 3기급 4.3GW 연료전지 추진",
+            "s": "에너지안전신문",
+            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9qQjR4R3ozMEVGdkcwSUwxWkY2TW41Rk1vUmxvU3hTR2h6NlVpQlZwZFlwNWpkNWVxeGstS0M4aEdlOVBlZVhGbHlYR3JMSGdJcHNvU0owOFNPRkJ6WVVEWHpDSTc?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "기후에너지환경부 내년 예산 확정",
+        "easy": "기후에너지환경부의 내년도 예산이 25조1986억원으로 확정됐습니다. 전력망 확충과 전기차 지원, 반도체용수 인프라 구축 등에 방점이 찍혔는데요, 그게 뭔 소리냐면 내년에 전기차 43만대 지원과 에너지 대전환 사업이 본격 추진된다는 말이에요. 쉽게 말하면 정부 예산이 첨단산업 인프라와 탄소중립에 집중되는 셈입니다.",
+        "score": 0.5,
+        "macro": [],
+        "n": 3,
+        "arts": [
+          {
+            "t": "내년 기후부 예산 25.2조…전력망 확충·전기차 43만대 지원",
+            "s": "전자신문",
+            "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1KT0RnUXpxMHZDTDhxdFRiRWxRZF9iSmdRTTRhckFZbXNjbjZ5N1ZGT0hOcXhmUlZsQUFoUHhFTUhHRnY5NWFYTmtLNGR2QQ?oc=5"
+          },
+          {
+            "t": "내년 기후부 예산 25조1986억원 확정…전력·용수 인프라 확대",
+            "s": "머니투데이",
+            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16T2xydTVoZXlqVk9EanJvaW1QRDlBMGdGTHI4cV9DZzdCUG5DMzlfNnZGTWtHRGt3RFdyYUdsOENveU1FTC13ZENORVBZNlp6ck1oeDcxMFVkclgwdzBTcGVpMlBjbWVUQVU1OHhfRVLSAXBBVV95cUxNek9scnU1aGV5alZPRGpyb2ltUEQ5QTBnRkxyOHFfQ2c3QlBuQzM5XzZ2Rk1rR0Rrd0RXcmFHbDhDb3lNRUwtd2RDTkVQWTZaenJNaHg3MTBVZHJYMHcwU3BlaTJQY21lVEFVNTh4X0VS?oc=5"
+          },
+          {
+            "t": "기후부 내년 예산 25조1986억원 확정…전력·용수 인프라 및 E 대전환에 방점",
+            "s": "전기신문",
+            "u": "https://www.electimes.com/news/articleView.html?idxno=375627"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "자영업자 변동금리 대출 부담",
+        "easy": "자영업자의 변동금리 대출이 747조원에 육박했습니다. 금리가 뛸 때마다 이자 부담이 눈덩이처럼 불어나고 있는데요, 그게 뭔 소리냐면 금리가 0.5%포인트만 올라도 이자가 수조 원씩 폭증한다는 말이에요. 쉽게 말하면 고금리 장기화 속에 자영업자들의 빚 뇌관이 커지고 있는 셈입니다.",
+        "score": 0.45,
+        "macro": [],
+        "n": 4,
+        "arts": [
+          {
+            "t": "자영업자 변동금리 빚 747조 육박…금리 뛸 때마다 연 이자 ‘눈덩이’",
+            "s": "서울경제TV",
+            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBFOE1SNDRWUWg1NkVXRmRhVHNBZWdmaXhIQ2FBYURPWUFZZmdiRVJIeGJ2Y01fLURsaWNTb2dIbHRxSlZleC0xQmh4dHAybEx1cE5WSEg4NXBHRWlOaGVENVRQSGQ?oc=5"
+          },
+          {
+            "t": "자영업자 변동금리 대출 급증…금리 인상에 이자 부담 가중",
+            "s": "금융소비자뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRT0dSQkJQUFlkR1BaZFpBQWVKeEZOQ2xqLW1iUE5kQ3NNWFU1bElFQ0FYaGVmV1hwb0JGbGs2d2RQajBuQUZWS1J6Z1Z6OGVrYUFNUkZoVzhseFFtUHhtNG1xS1BtZ0lFTFE?oc=5"
+          },
+          {
+            "t": "자영업자 변동금리 대출 747조원…금리 인상에 이자 부담 가중",
+            "s": "산경투데이",
+            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PeERhcnBuUXh2b2NROXphTFo5RV96RUFCQmFpT3FCWFhkeGNyRDVJclp1YWRDQWQ1TGpYT3NHa0ZGUXQ1NFVYaUFFVWFhQ2hCOUVJOU5DSVR5eENNNXpjTmQ4Tm1YNkhyTHRYa0pZQjjSAXRBVV95cUxPbzYtWmt0TGRUMDh1NFEtUEpaSk53N183ZEVJTGFSMmpiN0QxVlFoV1pROVJnalN3UTdVS3BYVG9wMU1JcTNXRVRmaWdta2VYMVJsWDVDU2w1MEw4MnVvNjROWXEzWWRKUEpKaXBoRWMyWlV4Vw?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "거시",
+        "title": "美 연준, 금리 올리고 돈 푸나…국채 매입 재개설에 암호화폐 촉각",
+        "easy": "",
+        "score": 0.3,
+        "macro": [
+          "국채",
+          "금리",
+          "연준"
+        ],
+        "n": 1,
+        "arts": [
+          {
+            "t": "美 연준, 금리 올리고 돈 푸나…국채 매입 재개설에 암호화폐 촉각",
+            "s": "디지털투데이",
+            "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1qT1N6UUR5YWh0NExfMUZWTHZRNlBTZWhfQUpZMTJsNGJEZkVQOHM4VWVLMFJwTnQ5OERVVFZlMmRZWV9ISTRuM1BjSWRHSUMwbVFseGphYlp2MUJYM0dXX1ctcDFDc3NWbnFsemdRaUhCNVE?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "거시",
+        "title": "美 연준, 12월 금리 인상 전망 만장일치…세계 경제 '고금리 장기화' 경고등",
+        "easy": "",
+        "score": 0.3,
+        "macro": [
+          "금리",
+          "연준"
+        ],
+        "n": 1,
+        "arts": [
+          {
+            "t": "美 연준, 12월 금리 인상 전망 만장일치…세계 경제 '고금리 장기화' 경고등",
+            "s": "지이코노미",
+            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14eWtHVHBlcHBNRFU1MmxtOHJKTVJpaVZrSmdiU25YenJXTnhGZTlIdkdlejN0WHV6NGlJTlNLaWEydUJYcTYyMkVXZmdieFBLTEpCd1I5REpUVHRzNW1vSmlpMXVLbkE?oc=5"
+          }
+        ]
+      }
+    ],
+    "source": "v2_secretary/결과/갱신/2026-12-03_1206.json"
+  },
   "flows": {
     "day": "2026-12-02",
     "same_day": false,
@@ -1577,14 +1752,16 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-03",
-      "start": "2026-12-03 04:13:46",
+      "start": "2026-12-03 12:06:44",
       "by": "github",
       "where": "GitHub",
-      "mode": "indicators",
-      "end": "2026-12-03 04:14:04",
-      "secs": 17,
+      "mode": "refresh",
+      "flows_retry_exit": 0,
       "indicators_refresh_exit": 0,
-      "calls": 0,
+      "end": "2026-12-03 12:26:13",
+      "secs": 1169,
+      "exit": 0,
+      "calls": 15,
       "result": "ok"
     },
     "last_auto_run_source": "v2_secretary/data/auto/runs.jsonl",
@@ -22545,12 +22722,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 4번 · 장부 새 줄 5개 · 새벽: 지표 20/21 받음 · 새 줄 4개 · 못 받음: renewable_share · 33.0초",
+        "line_out": "내보냄: 오늘 받기 5번 · 장부 새 줄 16개 · 새벽: 지표 20/21 받음 · 새 줄 4개 · 못 받음: renewable_share · 33.0초",
         "metrics": {
-          "in": 4,
-          "out": 5,
+          "in": 5,
+          "out": 16,
           "calls": 0,
-          "secs": 76.4,
+          "secs": 99.1,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -23025,9 +23202,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 00:35 시작 · 1774초 · AI 86콜 · partial · 그 뒤 낮 갱신·지표만 3번",
+        "line_out": "내보냄: 새벽 바퀴 00:35 시작 · 1774초 · AI 86콜 · partial · 그 뒤 낮 갱신·지표만 4번",
         "metrics": {
-          "in": 4,
+          "in": 5,
           "out": 1,
           "calls": 86,
           "secs": 1774.0,
