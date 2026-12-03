@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "total_kanji": 422,
+  "total_kanji": 423,
   "total_packs": 71,
   "packs": [
     {
@@ -187,7 +187,7 @@
           "category": "초급·기초 핵심 한자",
           "radical": "言",
           "radical_name": "말씀 언",
-          "kr_hun": "고를",
+          "kr_hun": "조사할·고를",
           "kr_eum": "조",
           "jp_kun": "しらべる",
           "jp_on": "チョウ",
@@ -209,7 +209,7 @@
           "category": "초급·기초 핵심 한자",
           "radical": "言",
           "radical_name": "말씀 언",
-          "kr_hun": "사례할",
+          "kr_hun": "사과할·사례할",
           "kr_eum": "사",
           "jp_kun": "あやまる",
           "jp_on": "シャ",
@@ -553,7 +553,7 @@
           "category": "초급·기초 핵심 한자",
           "radical": "氵",
           "radical_name": "삼수변 · 물 수",
-          "kr_hun": "다스릴",
+          "kr_hun": "나을·다스릴",
           "kr_eum": "치",
           "jp_kun": "なおる·なおす",
           "jp_on": "チ·ジ",
@@ -1263,7 +1263,7 @@
           "category": "초급·기초 핵심 한자",
           "radical": "扌",
           "radical_name": "재방변 · 손 수",
-          "kr_hun": "떨칠",
+          "kr_hun": "치를·떨칠",
           "kr_eum": "불",
           "jp_kun": "はらう",
           "jp_on": "フツ",
@@ -2666,7 +2666,7 @@
           "category": "초급·기초 핵심 한자",
           "radical": "辶",
           "radical_name": "책받침 · 갈 착",
-          "kr_hun": "돌아올",
+          "kr_hun": "돌려줄·돌아올",
           "kr_eum": "반",
           "jp_kun": "かえす",
           "jp_on": "ヘン",
@@ -2756,7 +2756,7 @@
           "category": "초급·기초 핵심 한자",
           "radical": "辶",
           "radical_name": "책받침 · 갈 착",
-          "kr_hun": "지날",
+          "kr_hun": "보낼·지날",
           "kr_eum": "과",
           "jp_kun": "すごす",
           "jp_on": "カ",
@@ -4122,7 +4122,7 @@
           "category": "초급·기초 핵심 한자",
           "radical": "目",
           "radical_name": "눈 목",
-          "kr_hun": "곧을",
+          "kr_hun": "고칠·곧을",
           "kr_eum": "직",
           "jp_kun": "なおす",
           "jp_on": "チョク·ジキ",
@@ -4676,7 +4676,7 @@
           "category": "초급·기초 핵심 한자",
           "radical": "宀",
           "radical_name": "갓머리 · 집",
-          "kr_hun": "편안할",
+          "kr_hun": "쌀·편안할",
           "kr_eum": "안",
           "jp_kun": "やすい",
           "jp_on": "アン",
@@ -6052,7 +6052,7 @@
           "category": "초급·기초 핵심 한자",
           "radical": "見",
           "radical_name": "볼 견",
-          "kr_hun": "깨달을",
+          "kr_hun": "외울·깨달을",
           "kr_eum": "각",
           "jp_kun": "おぼえる",
           "jp_on": "カク",
@@ -6575,7 +6575,7 @@
           "category": "초급·기초 핵심 한자",
           "radical": "阝",
           "radical_name": "좌부방 · 언덕",
-          "kr_hun": "막을",
+          "kr_hun": "지장줄·막을",
           "kr_eum": "장",
           "jp_kun": "さわる",
           "jp_on": "ショウ",
@@ -6583,6 +6583,78 @@
           "story": "언덕(阝)처럼 큰 벽(章)이 앞길을 가로막아 탈이 난 데서 '고장·장애'가 되었습니다.",
           "used_in": [
             "故障する · 코쇼오스루 (고장 나다)"
+          ],
+          "tiers": [
+            "beginner"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rad-戈",
+      "radical": "戈",
+      "name": "창 과",
+      "count": 3,
+      "chars": [
+        "戦",
+        "成",
+        "我"
+      ],
+      "tiers": [
+        "intermediate",
+        "beginner"
+      ],
+      "items": [
+        {
+          "char": "戦",
+          "category": "사용자 추가 한자",
+          "radical": "戈",
+          "radical_name": "창 과",
+          "kr_hun": "싸울",
+          "kr_eum": "전",
+          "jp_kun": "いくさ・たたかう",
+          "jp_on": "セン",
+          "formula": "[単(홀로 단) + 戈(창 과)]",
+          "story": "창(戈)을 들고 맞서 싸우는(単) 치열한 '싸움·전쟁'을 뜻합니다.",
+          "used_in": [
+            "戦争 · 센소우 (전쟁)",
+            "挑戦 · 쵸우센 (도전)"
+          ],
+          "tiers": [
+            "intermediate"
+          ]
+        },
+        {
+          "char": "成",
+          "category": "사용자 추가 한자",
+          "radical": "戈",
+          "radical_name": "창 과",
+          "kr_hun": "이룰",
+          "kr_eum": "성",
+          "jp_kun": "なる・なす",
+          "jp_on": "セイ・ジョウ",
+          "formula": "[戊(창 무) + 丁(받침 정)]",
+          "story": "창과 무기(戊)가 제 받침(丁)을 갖추어 완성되는 '이루다·성장'을 뜻합니다.",
+          "used_in": [
+            "成長 · 세이쵸우 (성장)"
+          ],
+          "tiers": [
+            "intermediate"
+          ]
+        },
+        {
+          "char": "我",
+          "category": "사용자 추가 한자",
+          "radical": "戈",
+          "radical_name": "창 과",
+          "kr_hun": "나",
+          "kr_eum": "아",
+          "jp_kun": "われ・わ",
+          "jp_on": "ガ",
+          "formula": "[戈(창 과)]",
+          "story": "톱니 날이 달린 창(戈)을 본뜬 글자인데, 소리를 빌려 '나·자기'라는 뜻으로 쓰게 됐습니다. 怪我(けが, 다침)에 들어갑니다.",
+          "used_in": [
+            "怪我する · 케가스루 (다치다, 부상을 입다)"
           ],
           "tiers": [
             "beginner"
@@ -7873,58 +7945,6 @@
       ]
     },
     {
-      "id": "rad-戈",
-      "radical": "戈",
-      "name": "창 과",
-      "count": 2,
-      "chars": [
-        "戦",
-        "成"
-      ],
-      "tiers": [
-        "intermediate"
-      ],
-      "items": [
-        {
-          "char": "戦",
-          "category": "사용자 추가 한자",
-          "radical": "戈",
-          "radical_name": "창 과",
-          "kr_hun": "싸울",
-          "kr_eum": "전",
-          "jp_kun": "いくさ・たたかう",
-          "jp_on": "セン",
-          "formula": "[単(홀로 단) + 戈(창 과)]",
-          "story": "창(戈)을 들고 맞서 싸우는(単) 치열한 '싸움·전쟁'을 뜻합니다.",
-          "used_in": [
-            "戦争 · 센소우 (전쟁)",
-            "挑戦 · 쵸우센 (도전)"
-          ],
-          "tiers": [
-            "intermediate"
-          ]
-        },
-        {
-          "char": "成",
-          "category": "사용자 추가 한자",
-          "radical": "戈",
-          "radical_name": "창 과",
-          "kr_hun": "이룰",
-          "kr_eum": "성",
-          "jp_kun": "なる・なす",
-          "jp_on": "セイ・ジョウ",
-          "formula": "[戊(창 무) + 丁(받침 정)]",
-          "story": "창과 무기(戊)가 제 받침(丁)을 갖추어 완성되는 '이루다·성장'을 뜻합니다.",
-          "used_in": [
-            "成長 · 세이쵸우 (성장)"
-          ],
-          "tiers": [
-            "intermediate"
-          ]
-        }
-      ]
-    },
-    {
       "id": "rad-single",
       "radical": "單",
       "name": "단독 핵심 부수 모음",
@@ -8489,7 +8509,7 @@
           "category": "초급·기초 핵심 한자",
           "radical": "襾",
           "radical_name": "덮을 아",
-          "kr_hun": "요긴할",
+          "kr_hun": "필요할·요긴할",
           "kr_eum": "요",
           "jp_kun": "いる",
           "jp_on": "ヨウ",
@@ -8509,7 +8529,7 @@
           "category": "초급·기초 핵심 한자",
           "radical": "酉",
           "radical_name": "닭 유 · 술병",
-          "kr_hun": "짝",
+          "kr_hun": "나눌·짝",
           "kr_eum": "배",
           "jp_kun": "くばる",
           "jp_on": "ハイ",

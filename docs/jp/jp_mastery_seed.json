@@ -198,18 +198,31 @@
       "next_due": "2026-11-30",
       "level": "learning"
     },
-    "jp-17": {
-      "seen": 4,
-      "correct": 2,
-      "wrong": 2,
-      "streak": 2,
-      "wrong_streak": 0,
+    "jp-17a": {
+      "seen": 9,
+      "correct": 3,
+      "wrong": 6,
+      "streak": 0,
+      "wrong_streak": 2,
       "status": "",
-      "last_seen": "2026-11-26",
-      "last_choice": "히자 · 히지",
-      "last_ok": true,
-      "next_due": "2026-11-29",
-      "level": "learning"
+      "last_seen": "2026-12-03",
+      "last_choice": "어깨",
+      "last_ok": false,
+      "next_due": "2026-12-03",
+      "level": "weak"
+    },
+    "jp-17b": {
+      "seen": 11,
+      "correct": 3,
+      "wrong": 8,
+      "streak": 0,
+      "wrong_streak": 3,
+      "status": "",
+      "last_seen": "2026-12-03",
+      "last_choice": "무카시노",
+      "last_ok": false,
+      "next_due": "2026-12-03",
+      "level": "weak"
     },
     "jp-09": {
       "seen": 2,
@@ -418,32 +431,6 @@
       "last_ok": true,
       "next_due": "2026-11-27",
       "level": "learning"
-    },
-    "jp-17b": {
-      "seen": 7,
-      "correct": 1,
-      "wrong": 6,
-      "streak": 0,
-      "wrong_streak": 3,
-      "status": "",
-      "last_seen": "2026-12-03",
-      "last_choice": "무카시노",
-      "last_ok": false,
-      "next_due": "2026-12-03",
-      "level": "weak"
-    },
-    "jp-17a": {
-      "seen": 5,
-      "correct": 1,
-      "wrong": 4,
-      "streak": 0,
-      "wrong_streak": 2,
-      "status": "",
-      "last_seen": "2026-12-03",
-      "last_choice": "어깨",
-      "last_ok": false,
-      "next_due": "2026-12-03",
-      "level": "weak"
     },
     "jp-40": {
       "seen": 1,
@@ -3230,5 +3217,6 @@
     }
   },
   "last_ts": "2026-12-03 20:46:51",
+  "web_keys": [],
   "note": "PC jp_history.jsonl 전체를 jp_app_server.compute_mastery로 계산한 스냅샷. last_ts 이전 PC 기록은 이미 포함."
 }

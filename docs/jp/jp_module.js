@@ -627,7 +627,7 @@
   };
 
   function conjugateVerb(card, formKey) {
-    var head = card.head || '';
+    var head = card.conj_head || card.head || ''; // 12-03 Claude: 한자만 적힌 카드(焦 등)는 conj_head(焦る)로 활용
     var vg = card.vgroup || '1';
     var res = null;
 
@@ -1631,7 +1631,7 @@
       d.answers.push({
         id: item.statKey,
         cardId: item.card.id,
-        head: item.card.head,
+        head: item.card.conj_head || item.card.head,
         meaning: item.card.meaning,
         formKey: item.formKey,
         answer: item.answer,
@@ -1848,7 +1848,7 @@
               '<span class="jp-conj-form-badge">' + esc(getFormLabel(item.formKey)) + '</span>' +
               '<span class="jp-conj-meaning">' + esc(item.card.meaning) + '</span>' +
             '</div>' +
-            '<div class="jp-conj-word" lang="ja">' + esc(item.card.head) + '</div>' +
+            '<div class="jp-conj-word" lang="ja">' + esc(item.card.conj_head || item.card.head) + '</div>' +
             '<div class="jp-conj-read">' + esc(item.card.reading_kana) + ' · ' + esc(item.card.reading_ko) + '</div>' +
             '<div class="jp-conj-choices">' +
               '<button type="button" class="jp-conj-opt" data-conj-pick="left" data-state="' + sideState('left') + '"' + (solved ? ' disabled' : '') + '>' +
@@ -1885,7 +1885,7 @@
         var lv = classifyLevel(r.st);
         return (
           '<tr>' +
-            '<td lang="ja"><strong>' + esc(r.card.head) + '</strong></td>' +
+            '<td lang="ja"><strong>' + esc(r.card.conj_head || r.card.head) + '</strong></td>' +
             '<td>' + esc(r.card.reading_ko) + ' · ' + esc(r.card.meaning) + '</td>' +
             '<td><span class="jp-lvl-chip" data-lv="' + esc(lv) + '">' + esc(LEVEL_LABELS[lv]) + '</span></td>' +
             '<td>' + r.st.seen + '회</td>' +

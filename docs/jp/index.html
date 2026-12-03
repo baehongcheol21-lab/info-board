@@ -989,7 +989,7 @@ body {
   ]
 }
 </script>
-<script src="./jp_module.js?v=94fe7791"></script>
+<script src="./jp_module.js?v=af2d36a0"></script>
 <script>
 (function () {
   var logEl = document.getElementById('actionLog');
@@ -1044,16 +1044,23 @@ body {
   var SEED = null;
   var LEGACY_CUTOFF_TS = '2026-12-03 03:01:45';  // src 표시가 없던 12-03 첫 배포판 기록용 (그때 규칙 그대로)
   function seedCutoff() { return SEED ? String(SEED.last_ts || LEGACY_CUTOFF_TS) : ''; }
+  var _seedWebKeys = null;
+  function seedWebKeys() {
+    if (!_seedWebKeys) { _seedWebKeys = {}; (SEED.web_keys || []).forEach(function (k) { _seedWebKeys[k] = 1; }); }
+    return _seedWebKeys;
+  }
   function alreadyInSeed(r) {
     if (!SEED) return false;
     var ts = String(r.ts || '');
-    if (r.src === 'web') return false;
+    // 12-03 Claude: 폰 기록을 PC로 가져가 다시 올리면 스냅샷 안에 들어 있다 → web_keys 로 두 번 세기 막음
+    if (r.src === 'web') return !!(SEED.web_keys && seedWebKeys()[evKey(r)]);
     if (r.src === 'pc') return ts <= seedCutoff();
     return ts <= LEGACY_CUTOFF_TS;
   }
   function cloneObj(o) { try { return JSON.parse(JSON.stringify(o || {})); } catch (e) { return {}; } }
 
   // jp_app_server.py compute_mastery()를 그대로 옮긴 것 (같은 기록 → 같은 숙달도). 스냅샷이 있으면 거기서 시작.
+  var ID_ALIASES = { 'jp-17': ['jp-17a', 'jp-17b'] };
   function computeMastery(rows) {
     var cards = SEED ? cloneObj(SEED.cards) : {};
     var daily = SEED ? cloneObj(SEED.daily) : {};
@@ -1064,12 +1071,17 @@ body {
         last_seen: '', last_choice: '', last_ok: null, next_due: '', level: 'new' };
       return cards[cid];
     }
+    // PC 와 같이 시각 순으로 (가져온 기록이 뒤에 붙어도 순서가 맞게)
+    rows = rows.slice().sort(function (a, b) { var x = String((a && a.ts) || ''), y = String((b && b.ts) || ''); return x < y ? -1 : (x > y ? 1 : 0); });
     rows.forEach(function (r) {
       if (!r || typeof r !== 'object') return;
       if (alreadyInSeed(r)) return;  // 스냅샷에 이미 든 기록
       used += 1;
-      var day = r.day || '', t = r.type || '', cid = r.id || '';
-      var d = day ? (daily[day] = daily[day] || { total: 0, ok: 0, wrong: 0 }) : null;
+      var day = r.day || '', t = r.type || '', rid = r.id || '';
+      var d0 = day ? (daily[day] = daily[day] || { total: 0, ok: 0, wrong: 0 }) : null;
+      // 12-03 Claude: 나뉜 카드의 옛 기록 잇기 (PC jp_app_server.ID_ALIASES 와 같은 표)
+      (ID_ALIASES[rid] || [rid]).forEach(function (cid, ai) {
+      var d = ai === 0 ? d0 : null;
       if (t === 'quiz_answer' && cid) {
         var st = ensure(cid), ok = !!r.ok;
         st.seen += 1; st.last_seen = day; st.last_choice = r.choice || ''; st.last_ok = ok;
@@ -1086,6 +1098,7 @@ body {
         if (s2.status === t) s2.status = '';
         else { s2.status = t; if (t === 'review') s2.next_due = day || today; }
       }
+      });
     });
     Object.keys(cards).forEach(function (k) {
       var st = cards[k];
@@ -1288,7 +1301,7 @@ body {
   }
 
   // 12-03: 3저장소(초·중·상) 덱 + PC 숙달도 스냅샷 + 부수·어원 팩 동시 로드 (캐시 방지)
-  var bust = '?v=e1bed72b';  // 올릴 때마다 바꿈 (폰이 어제 덱을 붙잡지 않게)
+  var bust = '?v=478a1661';  // 올릴 때마다 바꿈 (폰이 어제 덱을 붙잡지 않게)
   Promise.all([
     fetchJsonOptional('./jp_deck_beginner.json' + bust),
     fetchJsonOptional('./jp_deck_intermediate.json' + bust),
@@ -1313,6 +1326,9 @@ body {
       if (!serverAlive) {
         var seed = res[5];
         SEED = (seed && seed.cards && typeof seed.cards === 'object') ? seed : null;
+        _seedWebKeys = null;
+        // 12-03 Claude: 아이폰 사파리가 오래 안 연 사이트의 저장 기록을 지우지 않게 '지켜 달라'고 요청 (지원 안 하면 조용히 넘어감)
+        try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist(); } catch (e) {}
         mastery = computeMastery(loadLocalEvents());
         localStatus(SEED ? '' : 'PC 진도 스냅샷을 못 읽음');
       }

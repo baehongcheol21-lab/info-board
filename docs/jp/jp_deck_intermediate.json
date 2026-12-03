@@ -805,8 +805,10 @@
       "margin_note": "숙어 확장: 決定(결정) = 決(케츠) + 定(테이) → 켓테이 (촉음화)",
       "tier": "intermediate",
       "tags": [
-        "handwritten-note"
-      ]
+        "handwritten-note",
+        "vgroup-2"
+      ],
+      "vgroup": "2"
     },
     {
       "id": "jp-26",
@@ -836,8 +838,11 @@
       "margin_note": "",
       "tier": "intermediate",
       "tags": [
-        "handwritten-note"
-      ]
+        "handwritten-note",
+        "vgroup-1_exc"
+      ],
+      "vgroup": "1_exc",
+      "conj_head": "焦る"
     },
     {
       "id": "jp-27",
@@ -867,8 +872,11 @@
       "margin_note": "💭 내 질문: 뜻을 거두다? 왜 진정되는 게 '거둔다'일까? (흩어진 기운·소동이 제자리로 거둬들여지는 감각)",
       "tier": "intermediate",
       "tags": [
-        "handwritten-note"
-      ]
+        "handwritten-note",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "conj_head": "収まる"
     },
     {
       "id": "jp-28",
@@ -898,8 +906,11 @@
       "margin_note": "",
       "tier": "intermediate",
       "tags": [
-        "handwritten-note"
-      ]
+        "handwritten-note",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "conj_head": "絡まる"
     },
     {
       "id": "jp-29",
@@ -929,8 +940,11 @@
       "margin_note": "",
       "tier": "intermediate",
       "tags": [
-        "handwritten-note"
-      ]
+        "handwritten-note",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "conj_head": "静まる"
     },
     {
       "id": "jp-30",
@@ -960,8 +974,11 @@
       "margin_note": "",
       "tier": "intermediate",
       "tags": [
-        "handwritten-note"
-      ]
+        "handwritten-note",
+        "vgroup-1"
+      ],
+      "vgroup": "1",
+      "conj_head": "挟まる"
     },
     {
       "id": "jp-31",
@@ -991,8 +1008,11 @@
       "margin_note": "+ 勤める(근무하다) · 努める(노력하다) — 발음은 모두 '츠토메루'로 동일",
       "tier": "intermediate",
       "tags": [
-        "handwritten-note"
-      ]
+        "handwritten-note",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "conj_head": "務める"
     },
     {
       "id": "jp-32",
@@ -1022,8 +1042,11 @@
       "margin_note": "",
       "tier": "intermediate",
       "tags": [
-        "handwritten-note"
-      ]
+        "handwritten-note",
+        "vgroup-2"
+      ],
+      "vgroup": "2",
+      "conj_head": "崩れる"
     },
     {
       "id": "jp-33",
