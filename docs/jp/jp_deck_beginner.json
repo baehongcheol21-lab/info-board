@@ -6009,6 +6009,570 @@
         }
       ],
       "margin_note": "両(りょう, 양쪽·둘) + 親(しん, 부모)"
+    },
+    {
+      "id": "jp-b235",
+      "tier": "beginner",
+      "type": "noun",
+      "tags": [
+        "web-import"
+      ],
+      "head": "土産",
+      "meaning": "특산물, 선물",
+      "reading_ko": "오미야게",
+      "reading_kana": "おみやげ",
+      "rule_tag": "연탁",
+      "kanji": [
+        {
+          "char": "土",
+          "kr_hun": "흙·땅",
+          "kr_eum": "토",
+          "jp_kun": "つち",
+          "jp_on": "ド・ト"
+        },
+        {
+          "char": "産",
+          "kr_hun": "낳을·물산",
+          "kr_eum": "산",
+          "jp_kun": "うむ・うまれる",
+          "jp_on": "サン"
+        }
+      ],
+      "margin_note": "노트 표기: 土産(おみやげ). お(미화) + 宮笥(みやげ)"
+    },
+    {
+      "id": "jp-b236",
+      "tier": "beginner",
+      "type": "noun",
+      "tags": [
+        "web-import"
+      ],
+      "head": "菓子",
+      "meaning": "과자",
+      "reading_ko": "오카시",
+      "reading_kana": "おかし",
+      "rule_tag": "",
+      "kanji": [
+        {
+          "char": "菓",
+          "kr_hun": "과자·열매",
+          "kr_eum": "과",
+          "jp_kun": "",
+          "jp_on": "カ"
+        },
+        {
+          "char": "子",
+          "kr_hun": "아들·아이",
+          "kr_eum": "자",
+          "jp_kun": "こ",
+          "jp_on": "シ・ス"
+        }
+      ],
+      "margin_note": "보통 お菓子(おかしの) 형태로 많이 씀"
+    },
+    {
+      "id": "jp-b237",
+      "tier": "beginner",
+      "type": "noun",
+      "tags": [
+        "web-import"
+      ],
+      "head": "友達",
+      "meaning": "친구",
+      "reading_ko": "토모다치",
+      "reading_kana": "ともだち",
+      "rule_tag": "",
+      "kanji": [
+        {
+          "char": "友",
+          "kr_hun": "벗",
+          "kr_eum": "우",
+          "jp_kun": "とも",
+          "jp_on": "ユウ"
+        },
+        {
+          "char": "達",
+          "kr_hun": "통달할·무리",
+          "kr_eum": "달",
+          "jp_kun": "たつ",
+          "jp_on": "タツ"
+        }
+      ],
+      "margin_note": "유의어: 友人(ゆうじん, 친구·벗)"
+    },
+    {
+      "id": "jp-b238",
+      "tier": "beginner",
+      "type": "adj",
+      "tags": [
+        "web-import"
+      ],
+      "head": "不便",
+      "meaning": "불편하다",
+      "reading_ko": "후벤",
+      "reading_kana": "ふべん",
+      "rule_tag": "",
+      "kanji": [
+        {
+          "char": "不",
+          "kr_hun": "아니 불",
+          "kr_eum": "불",
+          "jp_kun": "",
+          "jp_on": "フ・ブ"
+        },
+        {
+          "char": "便",
+          "kr_hun": "편할·편지",
+          "kr_eum": "편",
+          "jp_kun": "たより",
+          "jp_on": "ベン・ビン"
+        }
+      ],
+      "margin_note": "나형용사: 不便だ. 반댓말: 便利(べんり, 편리하다)"
+    },
+    {
+      "id": "jp-b239",
+      "tier": "beginner",
+      "type": "noun",
+      "tags": [
+        "web-import"
+      ],
+      "head": "荷物",
+      "meaning": "짐",
+      "reading_ko": "니모츠",
+      "reading_kana": "にもつ",
+      "rule_tag": "",
+      "kanji": [
+        {
+          "char": "荷",
+          "kr_hun": "짐·연꽃",
+          "kr_eum": "하",
+          "jp_kun": "に",
+          "jp_on": "カ"
+        },
+        {
+          "char": "物",
+          "kr_hun": "물건",
+          "kr_eum": "물",
+          "jp_kun": "もの",
+          "jp_on": "ブツ・モツ"
+        }
+      ],
+      "margin_note": "예문: 荷物を持つ(짐을 들다)"
+    },
+    {
+      "id": "jp-b240",
+      "tier": "beginner",
+      "type": "noun",
+      "tags": [
+        "web-import"
+      ],
+      "head": "棚",
+      "meaning": "선반",
+      "reading_ko": "타나",
+      "reading_kana": "たな",
+      "rule_tag": "",
+      "kanji": [
+        {
+          "char": "棚",
+          "kr_hun": "선반",
+          "kr_eum": "붕",
+          "jp_kun": "たな",
+          "jp_on": "ホウ"
+        }
+      ],
+      "margin_note": "예문: 本棚(ほんだな, 책장·책선반)"
+    },
+    {
+      "id": "jp-b241",
+      "tier": "beginner",
+      "type": "noun",
+      "tags": [
+        "web-import"
+      ],
+      "head": "引っ越し",
+      "meaning": "이사",
+      "reading_ko": "힛코시",
+      "reading_kana": "ひっこし",
+      "rule_tag": "촉음화",
+      "kanji": [
+        {
+          "char": "引",
+          "kr_hun": "끌",
+          "kr_eum": "인",
+          "jp_kun": "ひく",
+          "jp_on": "イン"
+        },
+        {
+          "char": "越",
+          "kr_hun": "넘을",
+          "kr_eum": "월",
+          "jp_kun": "こえる・こす",
+          "jp_on": "エツ"
+        }
+      ],
+      "margin_note": "동사형: 引っ越す(ひっこす, 이사하다)"
+    },
+    {
+      "id": "jp-b242",
+      "tier": "beginner",
+      "type": "noun",
+      "tags": [
+        "web-import"
+      ],
+      "head": "箱",
+      "meaning": "상자",
+      "reading_ko": "하코",
+      "reading_kana": "はこ",
+      "rule_tag": "",
+      "kanji": [
+        {
+          "char": "箱",
+          "kr_hun": "상자",
+          "kr_eum": "상",
+          "jp_kun": "はこ",
+          "jp_on": "ソウ"
+        }
+      ],
+      "margin_note": "예문: 段ボール箱(골판지 상자)"
+    },
+    {
+      "id": "jp-b243",
+      "tier": "beginner",
+      "type": "jukugo",
+      "tags": [
+        "web-import"
+      ],
+      "head": "郵便局",
+      "meaning": "우체국",
+      "reading_ko": "유우빈쿄쿠",
+      "reading_kana": "ゆうびんきょく",
+      "rule_tag": "장음",
+      "kanji": [
+        {
+          "char": "郵",
+          "kr_hun": "우편",
+          "kr_eum": "우",
+          "jp_kun": "",
+          "jp_on": "ユウ"
+        },
+        {
+          "char": "便",
+          "kr_hun": "편할·편지",
+          "kr_eum": "편",
+          "jp_kun": "たより",
+          "jp_on": "ベン・ビン"
+        },
+        {
+          "char": "局",
+          "kr_hun": "판·관청",
+          "kr_eum": "국",
+          "jp_kun": "",
+          "jp_on": "キョク"
+        }
+      ],
+      "margin_note": "郵便(ゆうびん, 우편) + 局(きょく, 국)"
+    },
+    {
+      "id": "jp-b244",
+      "tier": "beginner",
+      "type": "noun",
+      "tags": [
+        "web-import"
+      ],
+      "head": "切手",
+      "meaning": "우표",
+      "reading_ko": "킷테",
+      "reading_kana": "きって",
+      "rule_tag": "촉음화",
+      "kanji": [
+        {
+          "char": "切",
+          "kr_hun": "끊을",
+          "kr_eum": "절",
+          "jp_kun": "きる",
+          "jp_on": "セツ"
+        },
+        {
+          "char": "手",
+          "kr_hun": "손",
+          "kr_eum": "수",
+          "jp_kun": "테",
+          "jp_on": "슈"
+        }
+      ],
+      "margin_note": "예문: 切手を貼る(우표를 붙이다)"
+    },
+    {
+      "id": "jp-b245",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "web-import",
+        "vgroup-2"
+      ],
+      "head": "気を付ける",
+      "meaning": "조심하다, 주의하다",
+      "reading_ko": "키오츠케루",
+      "reading_kana": "きをつける",
+      "rule_tag": "2류(하1단) 관용동사",
+      "kanji": [
+        {
+          "char": "気",
+          "kr_hun": "기운",
+          "kr_eum": "기",
+          "jp_kun": "",
+          "jp_on": "キ・ケ"
+        },
+        {
+          "char": "付",
+          "kr_hun": "붙을",
+          "kr_eum": "부",
+          "jp_kun": "つく·つける",
+          "jp_on": "フ"
+        }
+      ],
+      "margin_note": "노트 표기: 気を付けて(〜て형, 조심해서)",
+      "vgroup": "2"
+    },
+    {
+      "id": "jp-b246",
+      "tier": "beginner",
+      "type": "adj",
+      "tags": [
+        "web-import"
+      ],
+      "head": "軽い",
+      "meaning": "가볍다",
+      "reading_ko": "카루이",
+      "reading_kana": "かるい",
+      "rule_tag": "",
+      "kanji": [
+        {
+          "char": "軽",
+          "kr_hun": "가벼울",
+          "kr_eum": "경",
+          "jp_kun": "かるい・かろやか",
+          "jp_on": "ケイ"
+        }
+      ],
+      "margin_note": "노트 표기: 軽く(부사형, 가볍게). 반댓말: 重い(おもい, 무겁다)"
+    },
+    {
+      "id": "jp-b247",
+      "tier": "beginner",
+      "type": "adj",
+      "tags": [
+        "web-import"
+      ],
+      "head": "美味しい",
+      "meaning": "맛있다",
+      "reading_ko": "오이시이",
+      "reading_kana": "おいしい",
+      "rule_tag": "",
+      "kanji": [
+        {
+          "char": "美",
+          "kr_hun": "아름다울·맛있을",
+          "kr_eum": "미",
+          "jp_kun": "うつくしい",
+          "jp_on": "ビ"
+        },
+        {
+          "char": "味",
+          "kr_hun": "맛",
+          "kr_eum": "미",
+          "jp_kun": "あじ・あじわう",
+          "jp_on": "ミ"
+        }
+      ],
+      "margin_note": "노트 표기: 美味(おいし, 구어체/간략 표기)"
+    },
+    {
+      "id": "jp-b248",
+      "tier": "beginner",
+      "type": "jukugo",
+      "tags": [
+        "web-import"
+      ],
+      "head": "新聞",
+      "meaning": "신문",
+      "reading_ko": "신분",
+      "reading_kana": "しんぶん",
+      "rule_tag": "연탁",
+      "kanji": [
+        {
+          "char": "新",
+          "kr_hun": "새로울",
+          "kr_eum": "신",
+          "jp_kun": "あたらしい・あらた・にい",
+          "jp_on": "シン"
+        },
+        {
+          "char": "聞",
+          "kr_hun": "들을",
+          "kr_eum": "문",
+          "jp_kun": "きく",
+          "jp_on": "ブン·モン"
+        }
+      ],
+      "margin_note": "新(しん, 새) + 聞(ぶん, 듣다·소식)"
+    },
+    {
+      "id": "jp-b249",
+      "tier": "beginner",
+      "type": "noun",
+      "tags": [
+        "web-import"
+      ],
+      "head": "誰か",
+      "meaning": "누군가, 누구",
+      "reading_ko": "다레카",
+      "reading_kana": "だれか",
+      "rule_tag": "",
+      "kanji": [
+        {
+          "char": "誰",
+          "kr_hun": "누구",
+          "kr_eum": "수",
+          "jp_kun": "だれ",
+          "jp_on": "スイ"
+        }
+      ],
+      "margin_note": "誰(だれ, 누구) + か(부정조사)"
+    },
+    {
+      "id": "jp-b250",
+      "tier": "beginner",
+      "type": "noun",
+      "tags": [
+        "web-import"
+      ],
+      "head": "味",
+      "meaning": "맛",
+      "reading_ko": "아지",
+      "reading_kana": "あじ",
+      "rule_tag": "",
+      "kanji": [
+        {
+          "char": "味",
+          "kr_hun": "맛",
+          "kr_eum": "미",
+          "jp_kun": "あじ・あじわう",
+          "jp_on": "ミ"
+        }
+      ],
+      "margin_note": "동사형: 味わう(あじわう, 맛보다·음미하다)"
+    },
+    {
+      "id": "jp-b251",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "web-import",
+        "vgroup-1"
+      ],
+      "head": "合う",
+      "meaning": "어울리다, 맞다",
+      "reading_ko": "아우",
+      "reading_kana": "あう",
+      "rule_tag": "1류(5단) 동사",
+      "kanji": [
+        {
+          "char": "合",
+          "kr_hun": "합할",
+          "kr_eum": "합",
+          "jp_kun": "あう",
+          "jp_on": "ゴウ"
+        }
+      ],
+      "margin_note": "예문: 口に合う(입에 맞다), 色が合う(색이 어울리다)",
+      "vgroup": "1"
+    },
+    {
+      "id": "jp-b252",
+      "tier": "beginner",
+      "type": "noun",
+      "tags": [
+        "web-import"
+      ],
+      "head": "仕方がない",
+      "meaning": "어쩔 수 없다, 불가피하다",
+      "reading_ko": "시카타가나이",
+      "reading_kana": "しかたがない",
+      "rule_tag": "연탁",
+      "kanji": [
+        {
+          "char": "仕",
+          "kr_hun": "섬길",
+          "kr_eum": "사",
+          "jp_kun": "つかえる",
+          "jp_on": "シ・ジ"
+        },
+        {
+          "char": "方",
+          "kr_hun": "방법·방향",
+          "kr_eum": "방",
+          "jp_kun": "かた",
+          "jp_on": "ホウ"
+        }
+      ],
+      "margin_note": "노트 표기: 仕方が(〜が, 어쩔 수 없이). 仕方(しかた, 방법)"
+    },
+    {
+      "id": "jp-b253",
+      "tier": "beginner",
+      "type": "adj",
+      "tags": [
+        "web-import"
+      ],
+      "head": "残念",
+      "meaning": "아쉽다, 유감스럽다",
+      "reading_ko": "잔넨",
+      "reading_kana": "ざんねん",
+      "rule_tag": "",
+      "kanji": [
+        {
+          "char": "残",
+          "kr_hun": "남을",
+          "kr_eum": "잔",
+          "jp_kun": "のこる·のこす",
+          "jp_on": "ザン"
+        },
+        {
+          "char": "念",
+          "kr_hun": "생각할",
+          "kr_eum": "념",
+          "jp_kun": "",
+          "jp_on": "ネン"
+        }
+      ],
+      "margin_note": "나형용사: 残念だ(ざんねんだ)"
+    },
+    {
+      "id": "jp-b254",
+      "tier": "beginner",
+      "type": "verb",
+      "tags": [
+        "web-import",
+        "vgroup-1"
+      ],
+      "head": "掛かる",
+      "meaning": "(비용·시간이) 들다, 걸리다",
+      "reading_ko": "카카루",
+      "reading_kana": "かかる",
+      "rule_tag": "1류(5단) 동사",
+      "kanji": [
+        {
+          "char": "掛",
+          "kr_hun": "걸·들",
+          "kr_eum": "괘",
+          "jp_kun": "かける・かかる",
+          "jp_on": "ケイ"
+        }
+      ],
+      "margin_note": "노트 표기: 料がかかって(비용이 들어서)",
+      "vgroup": "1"
     }
   ]
 }

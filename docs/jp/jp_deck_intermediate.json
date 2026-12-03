@@ -3729,6 +3729,578 @@
         }
       ],
       "margin_note": "유의어: 月給(げっきゅう, 월급)"
+    },
+    {
+      "id": "jp-124",
+      "tier": "intermediate",
+      "type": "noun",
+      "tags": [
+        "web-import"
+      ],
+      "head": "葉書",
+      "meaning": "엽서",
+      "reading_ko": "하가키",
+      "reading_kana": "はがき",
+      "rule_tag": "연탁",
+      "kanji": [
+        {
+          "char": "葉",
+          "kr_hun": "잎",
+          "kr_eum": "엽",
+          "jp_kun": "は",
+          "jp_on": "ヨウ"
+        },
+        {
+          "char": "書",
+          "kr_hun": "쓸",
+          "kr_eum": "서",
+          "jp_kun": "かく",
+          "jp_on": "ショ"
+        }
+      ],
+      "margin_note": "葉(は, 잎) + 書(かき→がき, 글·쓰기)"
+    },
+    {
+      "id": "jp-125",
+      "tier": "intermediate",
+      "type": "jukugo",
+      "tags": [
+        "web-import"
+      ],
+      "head": "封筒",
+      "meaning": "봉투",
+      "reading_ko": "후우토우",
+      "reading_kana": "ふうとう",
+      "rule_tag": "장음",
+      "kanji": [
+        {
+          "char": "封",
+          "kr_hun": "봉할",
+          "kr_eum": "봉",
+          "jp_kun": "",
+          "jp_on": "フウ・ホウ"
+        },
+        {
+          "char": "筒",
+          "kr_hun": "통",
+          "kr_eum": "통",
+          "jp_kun": "つつ",
+          "jp_on": "トウ"
+        }
+      ],
+      "margin_note": "封(ふう, 봉함) + 筒(とう, 통·봉투)"
+    },
+    {
+      "id": "jp-126",
+      "tier": "intermediate",
+      "type": "jukugo",
+      "tags": [
+        "web-import"
+      ],
+      "head": "課長",
+      "meaning": "과장",
+      "reading_ko": "카쵸우",
+      "reading_kana": "かちょう",
+      "rule_tag": "장음",
+      "kanji": [
+        {
+          "char": "課",
+          "kr_hun": "과목·부서",
+          "kr_eum": "과",
+          "jp_kun": "",
+          "jp_on": "カ"
+        },
+        {
+          "char": "長",
+          "kr_hun": "길·어른",
+          "kr_eum": "장",
+          "jp_kun": "ながい",
+          "jp_on": "チョウ"
+        }
+      ],
+      "margin_note": "課(か, 과) + 長(ちょう, 장·우두머리)"
+    },
+    {
+      "id": "jp-127",
+      "tier": "intermediate",
+      "type": "noun",
+      "tags": [
+        "web-import"
+      ],
+      "head": "待ち合わせ",
+      "meaning": "만남, 약속 장소·시간에 만남",
+      "reading_ko": "마치아와세",
+      "reading_kana": "まちあわせ",
+      "rule_tag": "",
+      "kanji": [
+        {
+          "char": "待",
+          "kr_hun": "기다릴",
+          "kr_eum": "대",
+          "jp_kun": "まつ",
+          "jp_on": "タイ"
+        },
+        {
+          "char": "合",
+          "kr_hun": "합할",
+          "kr_eum": "합",
+          "jp_kun": "あう",
+          "jp_on": "ゴウ"
+        }
+      ],
+      "margin_note": "待つ(まつ, 기다리다) + 合わせる(あわせる, 맞추다)"
+    },
+    {
+      "id": "jp-128",
+      "tier": "intermediate",
+      "type": "verb",
+      "tags": [
+        "web-import",
+        "vgroup-1"
+      ],
+      "head": "誘う",
+      "meaning": "권하다, 초대하다, 꾀다",
+      "reading_ko": "사소우",
+      "reading_kana": "さそう",
+      "rule_tag": "1류(5단) 동사",
+      "kanji": [
+        {
+          "char": "誘",
+          "kr_hun": "꾈·권할",
+          "kr_eum": "유",
+          "jp_kun": "さそう",
+          "jp_on": "ユウ"
+        }
+      ],
+      "margin_note": "노트 표기: 誘い(さそい, 명사형: 권유·초대)",
+      "vgroup": "1"
+    },
+    {
+      "id": "jp-129",
+      "tier": "intermediate",
+      "type": "jukugo",
+      "tags": [
+        "web-import"
+      ],
+      "head": "研修",
+      "meaning": "연수",
+      "reading_ko": "켄슈우",
+      "reading_kana": "けんしゅう",
+      "rule_tag": "장음",
+      "kanji": [
+        {
+          "char": "研",
+          "kr_hun": "갈",
+          "kr_eum": "연",
+          "jp_kun": "",
+          "jp_on": "ケン"
+        },
+        {
+          "char": "修",
+          "kr_hun": "닦을",
+          "kr_eum": "수",
+          "jp_kun": "おさめる",
+          "jp_on": "シュウ・シュ"
+        }
+      ],
+      "margin_note": "研(けん, 갈다·연구) + 修(しゅう, 닦다·수련)"
+    },
+    {
+      "id": "jp-130",
+      "tier": "intermediate",
+      "type": "jukugo",
+      "tags": [
+        "web-import"
+      ],
+      "head": "参加",
+      "meaning": "참가",
+      "reading_ko": "산카",
+      "reading_kana": "さんか",
+      "rule_tag": "",
+      "kanji": [
+        {
+          "char": "参",
+          "kr_hun": "참여할",
+          "kr_eum": "참",
+          "jp_kun": "まいる",
+          "jp_on": "サン・シン"
+        },
+        {
+          "char": "加",
+          "kr_hun": "더할",
+          "kr_eum": "가",
+          "jp_kun": "くわえる・くわわる",
+          "jp_on": "カ"
+        }
+      ],
+      "margin_note": "동사형: 参加する(さんかする, 참가하다)"
+    },
+    {
+      "id": "jp-131",
+      "tier": "intermediate",
+      "type": "jukugo",
+      "tags": [
+        "web-import"
+      ],
+      "head": "体調",
+      "meaning": "컨디션, 몸 상태",
+      "reading_ko": "타이쵸우",
+      "reading_kana": "たいちょう",
+      "rule_tag": "장음",
+      "kanji": [
+        {
+          "char": "体",
+          "kr_hun": "몸",
+          "kr_eum": "체",
+          "jp_kun": "からだ",
+          "jp_on": "タイ・テイ"
+        },
+        {
+          "char": "調",
+          "kr_hun": "조사할·고를",
+          "kr_eum": "조",
+          "jp_kun": "しらべる",
+          "jp_on": "チョウ"
+        }
+      ],
+      "margin_note": "体(たい, 몸) + 調(ちょう, 조자·상태)"
+    },
+    {
+      "id": "jp-132",
+      "tier": "intermediate",
+      "type": "jukugo",
+      "tags": [
+        "web-import"
+      ],
+      "head": "調子",
+      "meaning": "컨디션, 상태, 조자",
+      "reading_ko": "쵸우시",
+      "reading_kana": "ちょうし",
+      "rule_tag": "장음",
+      "kanji": [
+        {
+          "char": "調",
+          "kr_hun": "조사할·고를",
+          "kr_eum": "조",
+          "jp_kun": "しらべる",
+          "jp_on": "チョウ"
+        },
+        {
+          "char": "子",
+          "kr_hun": "아들·아이",
+          "kr_eum": "자",
+          "jp_kun": "こ",
+          "jp_on": "シ・ス"
+        }
+      ],
+      "margin_note": "예문: 調子がいい(컨디션이 좋다)"
+    },
+    {
+      "id": "jp-133",
+      "tier": "intermediate",
+      "type": "jukugo",
+      "tags": [
+        "web-import"
+      ],
+      "head": "途中",
+      "meaning": "도중, 중간",
+      "reading_ko": "토츄우",
+      "reading_kana": "とちゅう",
+      "rule_tag": "장음",
+      "kanji": [
+        {
+          "char": "途",
+          "kr_hun": "길",
+          "kr_eum": "도",
+          "jp_kun": "",
+          "jp_on": "토"
+        },
+        {
+          "char": "中",
+          "kr_hun": "가운데",
+          "kr_eum": "중",
+          "jp_kun": "나카",
+          "jp_on": "츄우"
+        }
+      ],
+      "margin_note": "예문: 帰る途中(돌아가는 길 도중)"
+    },
+    {
+      "id": "jp-134",
+      "tier": "intermediate",
+      "type": "jukugo",
+      "tags": [
+        "web-import"
+      ],
+      "head": "講師",
+      "meaning": "강사",
+      "reading_ko": "코우시",
+      "reading_kana": "こうし",
+      "rule_tag": "장음",
+      "kanji": [
+        {
+          "char": "講",
+          "kr_hun": "익힐·강의할",
+          "kr_eum": "강",
+          "jp_kun": "",
+          "jp_on": "コウ"
+        },
+        {
+          "char": "師",
+          "kr_hun": "스승·군대",
+          "kr_eum": "사",
+          "jp_kun": "",
+          "jp_on": "シ"
+        }
+      ],
+      "margin_note": "講(こう, 강의) + 師(し, 스승·강사)"
+    },
+    {
+      "id": "jp-135",
+      "tier": "intermediate",
+      "type": "jukugo",
+      "tags": [
+        "web-import"
+      ],
+      "head": "工夫",
+      "meaning": "궁리, 고안",
+      "reading_ko": "쿠후우",
+      "reading_kana": "くふう",
+      "rule_tag": "장음",
+      "kanji": [
+        {
+          "char": "工",
+          "kr_hun": "장인·일",
+          "kr_eum": "공",
+          "jp_kun": "たくみ",
+          "jp_on": "コウ・ク"
+        },
+        {
+          "char": "夫",
+          "kr_hun": "지아비·사내",
+          "kr_eum": "부",
+          "jp_kun": "おっと",
+          "jp_on": "フ・フウ"
+        }
+      ],
+      "margin_note": "동사형: 工夫する(くふうする, 궁리하다)"
+    },
+    {
+      "id": "jp-136",
+      "tier": "intermediate",
+      "type": "noun",
+      "tags": [
+        "web-import"
+      ],
+      "head": "知恵の輪",
+      "meaning": "지혜의 고리, 퍼즐 고리",
+      "reading_ko": "치에노와",
+      "reading_kana": "ちえのわ",
+      "rule_tag": "",
+      "kanji": [
+        {
+          "char": "知",
+          "kr_hun": "알",
+          "kr_eum": "지",
+          "jp_kun": "しる",
+          "jp_on": "チ"
+        },
+        {
+          "char": "恵",
+          "kr_hun": "은혜",
+          "kr_eum": "혜",
+          "jp_kun": "めぐむ",
+          "jp_on": "ケイ・エ"
+        },
+        {
+          "char": "輪",
+          "kr_hun": "바퀴·고리",
+          "kr_eum": "륜",
+          "jp_kun": "わ",
+          "jp_on": "リン"
+        }
+      ],
+      "margin_note": "知恵(ちえ, 지혜) + の + 輪(わ, 고리)"
+    },
+    {
+      "id": "jp-137",
+      "tier": "intermediate",
+      "type": "jukugo",
+      "tags": [
+        "web-import"
+      ],
+      "head": "挑戦",
+      "meaning": "도전",
+      "reading_ko": "쵸우센",
+      "reading_kana": "ちょうせん",
+      "rule_tag": "장음",
+      "kanji": [
+        {
+          "char": "挑",
+          "kr_hun": "돋울·도전할",
+          "kr_eum": "도",
+          "jp_kun": "いどむ",
+          "jp_on": "チョウ"
+        },
+        {
+          "char": "戦",
+          "kr_hun": "싸울",
+          "kr_eum": "전",
+          "jp_kun": "いくさ・たたかう",
+          "jp_on": "セン"
+        }
+      ],
+      "margin_note": "동사형: 挑戦する(ちょうせんする, 도전하다)"
+    },
+    {
+      "id": "jp-138",
+      "tier": "intermediate",
+      "type": "jukugo",
+      "tags": [
+        "web-import"
+      ],
+      "head": "発想",
+      "meaning": "발상",
+      "reading_ko": "핫소우",
+      "reading_kana": "はっそう",
+      "rule_tag": "촉음화·장음",
+      "kanji": [
+        {
+          "char": "発",
+          "kr_hun": "필·발할",
+          "kr_eum": "발",
+          "jp_kun": "",
+          "jp_on": "ハツ・ホツ"
+        },
+        {
+          "char": "想",
+          "kr_hun": "생각",
+          "kr_eum": "상",
+          "jp_kun": "",
+          "jp_on": "소우"
+        }
+      ],
+      "margin_note": "発(はつ, 내다·떠오르다) + 想(そう, 생각)"
+    },
+    {
+      "id": "jp-139",
+      "tier": "intermediate",
+      "type": "jukugo",
+      "tags": [
+        "web-import"
+      ],
+      "head": "成長",
+      "meaning": "성장",
+      "reading_ko": "세이쵸우",
+      "reading_kana": "せいちょう",
+      "rule_tag": "장음",
+      "kanji": [
+        {
+          "char": "成",
+          "kr_hun": "이룰",
+          "kr_eum": "성",
+          "jp_kun": "なる・なす",
+          "jp_on": "セイ・ジョウ"
+        },
+        {
+          "char": "長",
+          "kr_hun": "길·어른",
+          "kr_eum": "장",
+          "jp_kun": "ながい",
+          "jp_on": "チョウ"
+        }
+      ],
+      "margin_note": "동사형: 成長する(せいちょうする, 성장하다)"
+    },
+    {
+      "id": "jp-140",
+      "tier": "intermediate",
+      "type": "jukugo",
+      "tags": [
+        "web-import"
+      ],
+      "head": "発見",
+      "meaning": "발견",
+      "reading_ko": "핫켄",
+      "reading_kana": "はっけん",
+      "rule_tag": "촉음화",
+      "kanji": [
+        {
+          "char": "発",
+          "kr_hun": "필·발할",
+          "kr_eum": "발",
+          "jp_kun": "",
+          "jp_on": "ハツ・ホツ"
+        },
+        {
+          "char": "見",
+          "kr_hun": "볼",
+          "kr_eum": "견",
+          "jp_kun": "みる",
+          "jp_on": "ケン"
+        }
+      ],
+      "margin_note": "동사형: 発見する(はっけんする, 발견하다)"
+    },
+    {
+      "id": "jp-141",
+      "tier": "intermediate",
+      "type": "jukugo",
+      "tags": [
+        "web-import"
+      ],
+      "head": "課題",
+      "meaning": "과제",
+      "reading_ko": "카다이",
+      "reading_kana": "かだい",
+      "rule_tag": "",
+      "kanji": [
+        {
+          "char": "課",
+          "kr_hun": "과목·부서",
+          "kr_eum": "과",
+          "jp_kun": "",
+          "jp_on": "カ"
+        },
+        {
+          "char": "題",
+          "kr_hun": "제목·주제",
+          "kr_eum": "제",
+          "jp_kun": "",
+          "jp_on": "ダイ"
+        }
+      ],
+      "margin_note": "課(か, 과목·과제) + 題(だい, 주제·문제)"
+    },
+    {
+      "id": "jp-142",
+      "tier": "intermediate",
+      "type": "jukugo",
+      "tags": [
+        "web-import"
+      ],
+      "head": "反省",
+      "meaning": "반성",
+      "reading_ko": "한세이",
+      "reading_kana": "はんせい",
+      "rule_tag": "장음",
+      "kanji": [
+        {
+          "char": "反",
+          "kr_hun": "돌이킬·반대",
+          "kr_eum": "반",
+          "jp_kun": "かえす・かえる",
+          "jp_on": "ハン・タン・ホン"
+        },
+        {
+          "char": "省",
+          "kr_hun": "살필·덜",
+          "kr_eum": "성",
+          "jp_kun": "かえりみる・はぶく",
+          "jp_on": "セイ・ショウ"
+        }
+      ],
+      "margin_note": "동사형: 反省する(はんせいする, 반성하다)"
     }
   ]
 }
