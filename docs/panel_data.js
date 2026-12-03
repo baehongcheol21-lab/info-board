@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-03",
-  "generated_at": "2026-12-03 17:02:08",
-  "made_iso": "2026-12-03T17:02:08+09:00",
+  "generated_at": "2026-12-03 21:13:12",
+  "made_iso": "2026-12-03T21:13:12+09:00",
   "freshness": {
     "lines": [
       "실패 단계 2개",
@@ -13,173 +13,182 @@ window.PANEL_DATA = {
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
   "refresh": {
-    "tag": "1606",
-    "made_iso": "2026-12-03T16:06:30+09:00",
-    "new": 476,
-    "news_new": 324,
+    "tag": "2109",
+    "made_iso": "2026-12-03T21:09:01+09:00",
+    "new": 569,
+    "news_new": 391,
     "calls": 2,
     "error": "",
     "times": [
       "1206",
-      "1606"
+      "1606",
+      "2109"
     ],
     "picks": [
       {
         "seat": "뉴스",
-        "title": "대우건설 원전 사업 확장",
-        "easy": "대우건설이 국내외 원전 사업 참여를 대폭 확대하고 나섰습니다. 35년 동안 쌓아온 시공 경험과 기술력을 바탕으로 상용 원전부터 해체, 소형모듈원자로(SMR)까지 전주기 역량을 강화한다는 건데요. 뭔 소리냐면, 원자력 전주기 솔루션 기업으로 도약하겠다는 말이에요.",
+        "title": "젠슨 황 AI 반도체 수출 통제 발언 논란",
+        "easy": "엔비디아의 젠슨 황 CEO와 법무책임자의 수출 통제 관련 발언이 서로 배치된다는 지적이 미국 의회에서 나왔습니다. 중국 우회 수출 의혹을 철저히 규명하겠다는 젠슨 황의 다짐과 달리 내부 진술이 엇갈리면서 논란이 커지는 모습입니다.",
         "score": 0.6,
         "macro": [],
         "n": 6,
         "arts": [
           {
-            "t": "한국 원전·SMR 기업에 열리는 3대 기회",
-            "s": "에너지안전신문",
-            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YeC05MGJIdWRrR2dhX0xZYkVFdEx2b3dicUY5YjNRTnJYdGFQNC0zVTlZUHBoeHEtOHdIaG94RS1RUHdYb1lfZFlIY2g1UHUtUnhJUG53dDY0alZlSkZncVNCYTI?oc=5"
+            "t": "미 의원들, '젠슨 황 발언과 엔비디아의 수석 변호사 발언 갈린다'",
+            "s": "BBC",
+            "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE02RVdFMW9Ydkt1dnIxamJLcnVJWUs1RWVzZ2NnR2tsS2htc2VfQVZJcHc2RkJnanY5bm9vVllHSnBRT3BZZExvbkVIaXdXOExZWVZjLUxlVFlKZThQYmfSAWNBVV95cUxOb2Y0RFNfODcyejZOaGwzUnZnQ0RUazJCNHZRWTdjNEt3OFlZcV9Mcm01SHo1NGliX2pWS196UUh3TUdTbF9FVEFJSzFubnVqY25FdmxKd1ZJTlZkQXBpMDlHZlU?oc=5"
           },
           {
-            "t": "대우건설, 국내외 원전 사업 참여 확대… 상용 원전·해체·SMR 전주기 역량 강화",
-            "s": "이코리아",
-            "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4elZfel9nOXlfT2kyWHdGRktiYW9ZdV9OX25nRzhnc1VRYnl1LWo5N0ZEdTNXT0dGU25RTklTd0ZtUXRIT0VqZUlGWnItd3BDSWVUOGdwYzY2NjBHd0xHUWhMU2kwVzRWMkJ1aTJBOA?oc=5"
+            "t": "엔비디아 ‘수출 통제’ 누가 맡았나…젠슨 황·법무책임자 진술 엇갈려",
+            "s": "한겨레",
+            "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tUkMtYkh6cjA4T2RQZV81dUNEdDlIMEVOTjBjUUtqVkRMOEVrZDViM1dmZXMzdFVDU2x5ZWc4THItNEduZ05ZTkJ5di1xN1QxX3k2OG4zY21TcXNHMjBZS2pHUmMydDhHQ2RDTVdBcw?oc=5"
           },
           {
-            "t": "대우건설, 원전 시공 경험·기술력 앞세워 국내외 수주 확대 추진",
-            "s": "브릿지경제",
-            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBYWERJR1YxRFB0cVBkTW5JRHdDTWFmZS1MS1hxQmZiNXVoTl9fSE02M1hvd3JQTjRjTE9KNF9fVm5JVFIzR2FXVjBFMERxRHUxekRqVTNyc09TUQ?oc=5"
+            "t": "젠슨 황 \"AI 반도체 수출통제 준수 강화하겠다\"",
+            "s": "지디넷코리아",
+            "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nbEVDM0xRMlJ4X09hQkNHYUhGdVdxR2JzejUzNlB0VnVid2ZJeG42dDdzNVU5R0prbUktNHlwNEVkSC1aM2p0dWNfUWtLQkxsTEZ4YWtn?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "K-전력기기 수출 5년새 두 배",
-        "easy": "변전과 송전을 주력으로 하는 K-전력기기 수출이 5년 사이 두 배로 성장했습니다. 글로벌 전력 수요가 급증한 덕분인데요. 쉽게 말하면 미국 수입 시장에서 2위를 차지하는 등 가파른 성장세를 보였다는 겁니다.",
+        "title": "반도체 기술 유출 로펌 대표 구속",
+        "easy": "삼성전자 자회사의 반도체 핵심 기술을 유출하는 데 가담한 혐의로 대형 로펌 대표 변호사가 구속되었습니다. 기술 유출 사건에 로펌 대표가 직접 연루된 사실이 알려지면서 큰 충격을 주고 있는데요. 법원이 범죄 혐의가 무겁다고 판단한 셈입니다.",
         "score": 0.6,
         "macro": [],
         "n": 5,
         "arts": [
           {
-            "t": "변전·송전 주력 K-전력기기 수출 5년 새 두 배 성장… 사우디 시장서는 중국에 밀려 점유율 하락",
-            "s": "기계신문",
-            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xN05ndWFVNFU3bTlEREtIbFZtYWRMeGVwNExVUEh6ZmE1VnVteVUzS1NvQ0NQUlhVb21tTFdxQ2szOGkxczl0YzRlV09hZkc0Ykh5LVN0NFZqX3RtcThLT0JOWDd4X28?oc=5"
+            "t": "10대 로펌 대표가 반도체 기술유출 가담 혐의…삼성전자 자회사 기술 빼돌렸다",
+            "s": "중앙일보",
+            "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNLXgwWkZ2a2ZHellPWUpNN3ZEYVJEYXgwdWFXQ0EtdWFYSGNIZlBTbHRqdHI4UHFXX1hYb0pnOFF4S0Q2R2tyNzhjU3B4RFdMTmV0QjRB?oc=5"
           },
           {
-            "t": "韓 전력기기 수출 5년새 두 배…美 변전·송전 시장 점유율 2위",
-            "s": "에너지경제신문",
-            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ITUxYWlo0U0VGcTVUSGthV2FORlZXeWV2SDEtd2QzdXdnV0Z3UUlMakpLTFlrQmZmb3d5TEdMQzdFZU9xR01jZ3NvbC03N251T0NaSUdDcmRibXc?oc=5"
+            "t": "삼성전자 반도체 핵심기술 유출 의혹, 대형 로펌 대표 변호사 '구속'",
+            "s": "뉴스로드",
+            "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmOFpZTzVxeDFJUHpObVQ2OWtiU0dJTUFBRHVDZmpJNzl0azJiMlMzQ01nalgzVUZ4WlRuSVlSZnNKbHdvbEtJa2dFUVptSmRPMWVQSlZ4eW45RUZ5a0ZDVUtaRl9JUkRPd05N0gFvQVVfeXFMT1liUHB4ZWRCLUpaYlltVUNMbTMzSHlsbS16TVdJYWV3OVBKcjlkclZ6UkNwOFJFTmQ4a0dzRDZtUGNtT0F3cndiS0VhY2pPX1NQbGlxUHdFZmt5OEhMSml0N1hNNks2cU9pSXkwMUVz?oc=5"
           },
           {
-            "t": "글로벌 전력 수요 급증에..韓 전력기기 수출 5년 새 두배",
-            "s": "머니투데이",
-            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ydS14T1h4ZVdNUGN6SS1EbDJnWVJVLVZDVXZtRnU1ZExMcVU5b1M3VkZGNXZ5bXRnOHBLVUo5b0Qwa3RzOFE0NVpSQWhOckpDSjgtN0N3NnFnWmRtc0NCUzhEd0pIUWxSZGcwZtIBckFVX3lxTE5rTXdpRk1zcDhpNjVNR2hhM3Rab2w5aDVJMU4wUnVFRGlZc1lzYTYwSmFMMWpLOUE3SGExVEdzRnRiSWhmT0ozcUNEVlZKOTlDeWFlTGFVUUhvV2Z3ZWdYeE5TY05oTnVrcFRjZXBLb1Atdw?oc=5"
+            "t": "대형로펌대표가… ‘반도체 기술유출 가담’ 충격",
+            "s": "문화일보",
+            "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qbjQyaERtbmRCTXpOX3JfYkxiTVdZakVLOTBEWEFnRlBfZkRpelNiUDRUOVRwOFBmT1E5b29qUWJFb194WXVKT3Etb0sxOGF6?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "한전 AI 윤리헌장 개정",
-        "easy": "한국전력이 일렉코노미 시대에 맞춰 AI 윤리헌장을 신설하고 개정했습니다. 디지털 전환에 발맞추어 책임 경영을 강화하려는 목적인데요. 뭔 소리냐면, 투명한 경영을 위해 인공지능 활용 지침을 다듬었다는 말이에요.",
+        "title": "내년 정부 R&D 예산 확정",
+        "easy": "내년 정부 연구개발(R&D) 예산이 역대 최대 규모인 39조 4천억 원으로 확정되었습니다. 특히 AI 분야에만 4조 원을 집중 투입하기로 했는데요. 과학기술을 통해 국가 대도약을 이루겠다는 정부의 의지가 담겨 있습니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 5,
+        "arts": [
+          {
+            "t": "과학기술로 대도약 씨앗 심는다…내년 정부 R&D 예산 39.4조 |",
+            "s": "연합인포맥스",
+            "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9wendYU3hHenNFaEpJN2xMOUFVb3VweGtMYVVvcUJIaEdQbzBOUlpPLUNlLXRGTmMxMVd5anpxYW5Nb1FXTnhjN05zU01UZTJFbWI4VkxaSU1kRTAzRHJGRHZudzh5em9KVV85eXlIQWd6VmtC?oc=5"
+          },
+          {
+            "t": "내년 정부 R&D 예산 ‘역대 최대’ 39.4조원…AI에 4조원 집중 투입",
+            "s": "경향신문",
+            "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aNWlHb1p2U3F5TzRnZnR2RUYxd3prcXdZamo1dFAtSlRIY3laVTU3QmNmQW5IYWNKV2hTUXVCWC1scXNUbUZjYS1GQUF5VVF3V2hDUHVnYmMybUdCLUhv0gFfQVVfeXFMTVo1aUdvWnZTcXlPNGdmdHZFRjF3emtxd1lqajV0UC1KVEhjeVpVNTdCY2ZBbkhhY0pXaFNRdUJYLWxxc1RtRmNhLUZBQXlVUXdXaENQdWdiYzJtR0ItSG8?oc=5"
+          },
+          {
+            "t": "2027년 정부 R&D 예산 39조4000억원 확정, AI 연구개발에 4조원",
+            "s": "기독일보",
+            "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1nbzNOaFNWQVY0UlJTb3h3WkdGSng5ejBnRTAyY1pFQTNPS0U4N25NV3BHODUxanVnZ0h0d3Y2N01lMVY2M1VxeHFuVTJHdGd1RFlmWmRfSdIBXEFVX3lxTE9nU0hKckFtOGFPRVdITE15ZE5LYUNFcEVKSzB4blZPQ3hiQjdfLS1mR1hxOGZuYlk3SFpnQ0R6RzBNcXRjUDlIaFhrSlJxNDZJbEFCNFcwUFNGX05M?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "삼성전자·SK하이닉스 HBM 조직 개편",
+        "easy": "삼성전자와 SK하이닉스가 차세대 고대역폭메모리(HBM) 시장을 잡기 위해 조직을 개편했습니다. 삼성은 개발 직할 체제를, SK는 고객 밀착형 조직을 강화했는데요. AI 반도체 시장에서 주도권을 잡기 위한 두 기업의 전략이 엇갈리는 셈입니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 5,
+        "arts": [
+          {
+            "t": "삼성은 ‘개발 직할’, SK는 ‘고객 밀착’…차세대 HBM 조직개편의 두 해법",
+            "s": "비즈한국",
+            "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPU0p4d3p5U195VUFJNlRMbTlodTdnY3lKOENNdVZiN2N0X25yb2V6emk1SnktU3JMU2ZvR2VhLXNKNmhobS1WMzBGdXdlaWlGRU9UbVE2R1g0bnF4aFY1NUV0RmFwdUI5TFozek1WYU1HQjlHVU5aMm1KcHBsc1NCcQ?oc=5"
+          },
+          {
+            "t": "삼성전자·SK하이닉스 \"커스텀 HBM에 승부 건다\"…개발조직·美 거점 재편",
+            "s": "서울이코노미뉴스",
+            "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1URGtqX0F6enNWcHZDd3BBUDhnWkdBZzZ4a3RpWTNReHdxTWF1Y1JyZ09HTlRRMkZMcHZfSnZpdFNKRVdHTXhsS1BTS0ZSTXVQeEMwVUxWWVJLZG1BeHlqWTZNUHNzQ2NTYVlzbHV3?oc=5"
+          },
+          {
+            "t": "SK하이닉스, 2027년 조직개편 및 임원인사 단행",
+            "s": "SK hynix",
+            "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVTcwYXlMX2FpWGNlZXdZWmpDRW83a0trTzBsbTIzT0V1Wldza3kyc1RGQVFUYTdQZ0RWUm9xVmRuVDdTdDY1SnRKdHFGTW5kRERBSzFxMUlmODFxSmdHQkhsUnd2TERua01jTEZ6ZVRheUhRUV9heVZPS0NZYUpjRGliamtlMEV3YVRVU2pYcw?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "한전 계통안정화 ESS 사업자 선정",
+        "easy": "한국전력이 발주한 나주와 논공 변전소의 계통안정화 에너지저장장치(ESS) 구축 사업자가 결정되었습니다. 에타솔라와 지투파워가 각각 사업을 따냈는데요. 지투파워는 227억 원 규모의 공급 계약을 체결했습니다.",
         "score": 0.55,
         "macro": [],
-        "n": 4,
+        "n": 5,
         "arts": [
           {
-            "t": "한전, 윤리헌장에 AI 윤리 명시…책임경영 강화",
+            "t": "나주·논공 한전 계통안정화 ESS, 에타솔라·지투파워 품에",
             "s": "전기신문",
-            "u": "https://www.electimes.com/news/articleView.html?idxno=375658"
+            "u": "https://www.electimes.com/news/articleView.html?idxno=375641"
           },
-          {
-            "t": "한전, ‘일렉코노미 시대’ 맞아 청렴·윤리경영 전면 강화한다",
-            "s": "에너지데일리",
-            "u": "https://news.google.com/rss/articles/CBMickFVX3lxTFBmcmpHV2NPZVZrZ1d3MGpuNWU1RGNnZjhQNlVwQjduemhrU1JEMnRYUmhzOThzMzE3SmEteEo1TDQzemdyUnQwNWQxbXE5eGZ5R2Nha1BEM1VuTVZ4NnN1Z3hKTEJnb01ReDI0Ui1MVllzdw?oc=5"
-          },
-          {
-            "t": "한전, ‘일렉코노미’ 시대 맞춰 청렴·윤리경영 고삐…AI 윤리헌장 신설 의결",
-            "s": "전기공업신문",
-            "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1uQVAyWGM1enMtZk43bFJ4STRhZ2pWXzlVZlpKNFZhelJLRDlaSjZVc3A0aU9YcFU3Mm15WF9tUVBRSWlQdUNMMzU0bWdGSUk0bzE3TWoxd19EQlhSZHo1QzVnWjlhRHJsVXBJ?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "엔비디아 젠슨 황 청문회 발언 논란",
-        "easy": "미 하원 외교위원회에서 엔비디아 법무총괄의 발언이 젠슨 황 최고경영자의 증언과 모순된다는 지적이 나왔습니다. AI 칩의 중국 우회 반입 의혹과 관련해서인데요. 뭔 소리냐면, 고위 임원들의 진술이 서로 엇갈리면서 정치권의 압박이 커지고 있다는 말이에요.",
-        "score": 0.5,
-        "macro": [],
-        "n": 3,
-        "arts": [
-          {
-            "t": "\"엔비디아 법무총괄 진술, 젠슨 황과 배치돼\" 〈미 하원 외교위원장〉",
-            "s": "MBC 뉴스",
-            "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1jZmRPUEpKQVRoSmNJZ0ZmcXltMDMzMnZJNWN6WEZhRnRaNUYxSDh3UUlMOHJ1YnRNVFYwcVBBaGhvYmdsVm5xOE1hbDJZb3QyREc2VW1ha2F3V240VmdaUmFNTDllb2kxVWJRUy16RF92QVAz0gF0QVVfeXFMT1U2VlRlSjRYR2U3cUgzMDVKT2VCRG05aUhOMlUxdTNmOWg1bHZOY05tLXpZQTlTRGVPOWM1MjM1dEhmMWJaZ3ZneThwOVVnYjFnMFdJcmYxQ3JzQkh3S0hSNWUwdFc1VHFsWHVuMURiVlJveF8?oc=5"
-          },
-          {
-            "t": "美하원 외교위 \"엔비디아 법무총괄 발언, 젠슨 황 증언과 모순돼\"",
-            "s": "뉴스핌",
-            "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBvZFJqVTNCUXBTcEdpMjlQcjkzeENuUVFuMG5aYXNMZmJBVnRoWk51LUo0dEtCNjJMOHk5WVltbC1fTXpfczdyTUdXbXBFaGZpZzJnWFVxZDV0OHlz?oc=5"
-          },
-          {
-            "t": "“엔비디아 법무총괄 증언, 젠슨 황 발언과 배치”｜Global Money Club",
-            "s": "중앙일보",
-            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMTTlEUUxmcDN4d2xhQ25PRTQ4TjVEbzVqdGJjVEdPcUk3WmFRZm56RzJzWENXUHl3V2kwNXQwTFB0aGh3WHY1aFczXzF3Y3J4SzhCblZLdHZHeTQ?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "한전 ESS 공급계약 체결",
-        "easy": "지투파워가 한국전력공사와 227억원 규모의 에너지저장장치(ESS) 공급계약을 체결했습니다. 내용을 살펴봤더니, 나주와 논공 변전소 계통안정화를 위한 사업인데요. 쉽게 말하면 한전이 발주한 대규모 전력 설비 사업을 지투파워가 따낸 셈이에요.",
-        "score": 0.45,
-        "macro": [],
-        "n": 2,
-        "arts": [
           {
             "t": "지투파워, 한국전력공사와 227억원 규모 ESS 공급계약 체결",
             "s": "뉴스핌",
             "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1USmVCY3J2NUUzWExuZmVjdEJ3YVlYX1AzZ3lvRC1kYXpZci1YbjJ6WjhoSDNaSS1PWDFLMkRkY0RLRUUtdUhBSE9xNk5OaHBfWTRWbVBTc1dNUEtr?oc=5"
           },
           {
-            "t": "[속보] 지투파워, 한국전력공사와 207억원 규모 공급계약…지난해 매출액 대비 26.78%",
-            "s": "CBC뉴스",
-            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5HcnVNVTF4bmwtbnVwczFERTFiV05sX09pN3RVdjNVWGh0Mnl5XzNmakNhOEpUUWppdW5LenZYU2F4dG15RFItc3llYjNFcDBXR0dYR0lBaXo1UG1URzM2NVlfYnZaS1ht?oc=5"
+            "t": "지투파워, 한국전력공사와 227억원 ESS 공급계약 체결",
+            "s": "한국원자력신문",
+            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ZMHlOaHgwbF9ub0xyWnpxYl8teVVHNDR1RzlLV3l5NHB4TllaUjRyMkc4bnJTMmZ6OW1VbzdveUZReFpEc1BVU3dGdVdianZwYnNvOHdxMlpMRmNWLVZ4WGVNbU96SGc?oc=5"
           }
         ]
       },
       {
         "seat": "거시",
-        "title": "S&P \"반도체 호황…韓성장률, 올해 3.7%·내년 3.0% 전망\"",
+        "title": "‘반도체 달러’에 외국인들 코스피 귀환…달러 환율 1321원, 26개월 만에 최저",
         "easy": "",
         "score": 0.4,
         "macro": [
-          "s&p"
+          "코스피",
+          "환율"
         ],
         "n": 1,
         "arts": [
           {
-            "t": "S&P \"반도체 호황…韓성장률, 올해 3.7%·내년 3.0% 전망\"",
-            "s": "연합뉴스 경제",
-            "u": "https://www.yna.co.kr/view/AKR20261203148100008"
+            "t": "‘반도체 달러’에 외국인들 코스피 귀환…달러 환율 1321원, 26개월 만에 최저",
+            "s": "경향신문",
+            "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTTRqSUp2bUlwZGZOb3c3LXFnSFE4N1RCdnhNSGZmV2t2VEEzX2VoQ3BlQmcxeEc3bzc3WHpEQWJrNTB5eFJWV2xrendOdThIdEtiR0NaXzhiQkZ0RUJGNVFIdGlYRkctNjNVZkxYeUx3QWtabGJicUt2Rm4zVzRfMlo3TXhwTmw3bk1NY1hWUUxkdDlBRXdrRWpuT3lmeTBhQmtCS3NiV0k2V1920gFfQVVfeXFMTmRXQ2ptWGJvSHJmR0pIZTNUa2RzWFBPOVd4TWVkTGdPeVh0Y0F5QzJtQmV0RTF1amtuMXU0SW9OelhaZTdCNWRjZjRyOFJyUkVoSU55cXlDa0FnRUl"
           }
         ]
       },
       {
         "seat": "거시",
-        "title": "美 USTR 한국산 기본 15%·대안 25% 관세 예고…자동차·반도체는 232조 면제",
+        "title": "[금리·물가 예측] 10년물 5% 뚫자…연준 3월 인상 확률 61%, 7%p 뛰었다",
         "easy": "",
-        "score": 0.4,
+        "score": 0.3,
         "macro": [
-          "관세"
+          "금리",
+          "물가",
+          "연준"
         ],
         "n": 1,
         "arts": [
           {
-            "t": "美 USTR 한국산 기본 15%·대안 25% 관세 예고…자동차·반도체는 232조 면제",
-            "s": "글로벌이코노믹",
-            "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZ3JEb092RUVKc2JkMkV0MWdJX0dra1FQVmE5MGFWS0FMRlk0UFZuSEJNQkxNNUlYek1ack5iN2ZKSGd3OEh5N1R2dGZXWElrNjFvcTZZR0lDT3hYaWdvV1pqOGdlQTlUUzllblAxU2RnbVBBOU04RmQyelJhNHlxMVdpenpiMlRZ?oc=5"
+            "t": "[금리·물가 예측] 10년물 5% 뚫자…연준 3월 인상 확률 61%, 7%p 뛰었다",
+            "s": "코인리더스",
+            "u": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8tTG1mUExmVmdHRnFFUXQ0MlI0bW9DR011TGw0ZjVhX2pCZjZwVjdPRmJDdlV4UFdyWDJVUHlqOEM3djNBZmZGOUlR?oc=5"
           }
         ]
       }
     ],
-    "source": "v2_secretary/결과/갱신/2026-12-03_1606.json"
+    "source": "v2_secretary/결과/갱신/2026-12-03_2109.json"
   },
   "flows": {
     "day": "2026-12-02",
@@ -1748,14 +1757,14 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-03",
-      "start": "2026-12-03 16:06:30",
+      "start": "2026-12-03 21:09:00",
       "by": "github",
       "where": "GitHub",
       "mode": "refresh",
       "flows_retry_exit": 0,
       "indicators_refresh_exit": 0,
-      "end": "2026-12-03 16:13:54",
-      "secs": 444,
+      "end": "2026-12-03 21:13:12",
+      "secs": 252,
       "exit": 0,
       "calls": 15,
       "result": "ok"
@@ -25670,12 +25679,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 6번 · 장부 새 줄 20개 · 새벽: 지표 20/21 받음 · 새 줄 4개 · 못 받음: renewable_share · 33.0초",
+        "line_out": "내보냄: 오늘 받기 7번 · 장부 새 줄 21개 · 새벽: 지표 20/21 받음 · 새 줄 4개 · 못 받음: renewable_share · 33.0초",
         "metrics": {
-          "in": 6,
-          "out": 20,
+          "in": 7,
+          "out": 21,
           "calls": 0,
-          "secs": 115.1,
+          "secs": 128.4,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -26150,9 +26159,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 00:35 시작 · 1774초 · AI 86콜 · partial · 그 뒤 낮 갱신·지표만 5번",
+        "line_out": "내보냄: 새벽 바퀴 00:35 시작 · 1774초 · AI 86콜 · partial · 그 뒤 낮 갱신·지표만 6번",
         "metrics": {
-          "in": 6,
+          "in": 7,
           "out": 1,
           "calls": 86,
           "secs": 1774.0,
