@@ -63,9 +63,19 @@
   function hangulReadings(k) {
     if (!k || typeof k !== 'object') return k;
     var c = Object.assign({}, k);
-    if (c.jp_kun) c.jp_kun = kanaToHangul(c.jp_kun);
-    if (c.jp_on) c.jp_on = kanaToHangul(c.jp_on);
+    c._jp_kun_kana = k.jp_kun || '';
+    c._jp_on_kana = k.jp_on || '';
+    c._jp_kun_ko = c._jp_kun_kana ? kanaToHangul(c._jp_kun_kana) : '';
+    c._jp_on_ko = c._jp_on_kana ? kanaToHangul(c._jp_on_kana) : '';
+    c.jp_kun = c._jp_kun_ko;
+    c.jp_on = c._jp_on_ko;
     return c;
+  }
+
+  function switchItemScript(k, useKana) {
+    if (!k || typeof k !== 'object') return;
+    if (k._jp_kun_kana !== undefined) k.jp_kun = useKana ? k._jp_kun_kana : k._jp_kun_ko;
+    if (k._jp_on_kana !== undefined) k.jp_on = useKana ? k._jp_on_kana : k._jp_on_ko;
   }
 
   function esc(v) {
@@ -1109,6 +1119,7 @@
       quizLimit5: false,      // false = 읽기/의미 퀴즈 무한 연속 모드(기본), true = 5문제씩 끊기
       etyLimit5: false,       // false = 부수·어원 한방 퀴즈 무한 연속 모드(기본), true = 5한자씩 끊기
       etySkipMasteredParts: true, // true = 5연속 정답 또는 수동 스킵 지정한 부품(氵·扌 등) 자동 통과
+      showKana: false,        // false = 한글 발음(기본), true = 일본어 가나로 보기
       quiz: null,
       conjDrill: null,        // { formMode, items, idx, pickedSide, answers, combo, done, slideSeq }
       etyQuiz: null // { label, items, idx, activeSlot, results: [{char, ok}], done }
@@ -1287,6 +1298,21 @@
       render();
     }
 
+    function applyReadingScript(useKana) {
+      allCards.forEach(function (c) {
+        if (Array.isArray(c.kanji)) {
+          c.kanji.forEach(function (k) { switchItemScript(k, useKana); });
+        }
+      });
+      if (etymology && Array.isArray(etymology.packs)) {
+        etymology.packs.forEach(function (p) {
+          if (Array.isArray(p.items)) {
+            p.items.forEach(function (it) { switchItemScript(it, useKana); });
+          }
+        });
+      }
+    }
+
     function renderSortBar() {
       var btns = SORT_MODES.map(function (m) {
         var active = (state.sortBy === m.key);
@@ -1300,6 +1326,9 @@
         '<div class="jp-sort-bar" role="group" aria-label="카드 정렬 및 퀴즈 출제 순서">' +
           '<span class="jp-sort-label">정렬 · 출제순서</span>' +
           '<div class="jp-sort-btns">' + btns + '</div>' +
+          '<button type="button" class="jp-sort-btn" style="margin-left:auto" data-kana-toggle="1" aria-pressed="' + (state.showKana ? 'true' : 'false') + '" title="한자의 일본어 읽기를 한글 발음 ↔ 일본어 가나(히라가나·카타카나)로 전환합니다">' +
+            (state.showKana ? 'あ 가나로 보기 ON' : 'あ 가나로 보기') +
+          '</button>' +
         '</div>'
       );
     }
@@ -3202,6 +3231,17 @@
         ev.preventDefault();
         state.sortBy = sortBtn.getAttribute('data-sort-by') || 'unknown_first';
         state.lastMovedNotice = null;
+        render();
+        return;
+      }
+
+      if (target.closest('[data-kana-toggle]')) {
+        ev.preventDefault();
+        state.showKana = !state.showKana;
+        applyReadingScript(state.showKana);
+        // 진행 중이던 퀴즈 보기에 한글·가나가 섞이지 않도록 초기화
+        state.etyQuiz = null;
+        state.quiz = null;
         render();
         return;
       }
