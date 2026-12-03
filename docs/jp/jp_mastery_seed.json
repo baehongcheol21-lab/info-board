@@ -1,6 +1,6 @@
 {
   "today": "2026-12-04",
-  "total_events": 520,
+  "total_events": 524,
   "history_file": "scratch/jp_module/jp_history.jsonl",
   "cards": {
     "jp-07": {
@@ -1538,17 +1538,17 @@
       "level": "learning"
     },
     "jp-b172": {
-      "seen": 1,
-      "correct": 0,
+      "seen": 2,
+      "correct": 1,
       "wrong": 1,
-      "streak": 0,
-      "wrong_streak": 1,
+      "streak": 1,
+      "wrong_streak": 0,
       "status": "",
-      "last_seen": "2026-12-02",
-      "last_choice": "계속되다",
-      "last_ok": false,
-      "next_due": "2026-12-02",
-      "level": "weak"
+      "last_seen": "2026-12-04",
+      "last_choice": "오우",
+      "last_ok": true,
+      "next_due": "2026-12-05",
+      "level": "learning"
     },
     "jp-b046:volitional": {
       "seen": 1,
@@ -2097,17 +2097,17 @@
       "level": "learning"
     },
     "jp-b025:te": {
-      "seen": 1,
-      "correct": 0,
+      "seen": 2,
+      "correct": 1,
       "wrong": 1,
-      "streak": 0,
-      "wrong_streak": 1,
+      "streak": 1,
+      "wrong_streak": 0,
       "status": "",
-      "last_seen": "2026-12-03",
-      "last_choice": "借りって",
-      "last_ok": false,
-      "next_due": "2026-12-03",
-      "level": "weak"
+      "last_seen": "2026-12-04",
+      "last_choice": "借りて",
+      "last_ok": true,
+      "next_due": "2026-12-05",
+      "level": "learning"
     },
     "jp-b192:te": {
       "seen": 1,
@@ -4838,6 +4838,32 @@
       "last_ok": false,
       "next_due": "2026-12-04",
       "level": "weak"
+    },
+    "jp-b004": {
+      "seen": 1,
+      "correct": 1,
+      "wrong": 0,
+      "streak": 1,
+      "wrong_streak": 0,
+      "status": "",
+      "last_seen": "2026-12-04",
+      "last_choice": "내다",
+      "last_ok": true,
+      "next_due": "2026-12-05",
+      "level": "learning"
+    },
+    "jp-b047": {
+      "seen": 1,
+      "correct": 1,
+      "wrong": 0,
+      "streak": 1,
+      "wrong_streak": 0,
+      "status": "",
+      "last_seen": "2026-12-04",
+      "last_choice": "오요구",
+      "last_ok": true,
+      "next_due": "2026-12-05",
+      "level": "learning"
     }
   },
   "daily": {
@@ -4872,12 +4898,12 @@
       "wrong": 36
     },
     "2026-12-04": {
-      "total": 128,
-      "ok": 87,
+      "total": 132,
+      "ok": 91,
       "wrong": 41
     }
   },
-  "last_ts": "2026-12-04 01:16:02",
+  "last_ts": "2026-12-04 01:24:31",
   "web_keys": [
     "2026-11-29 23:38:31|quiz_answer|kanji-散|ety_fill|OOOO|true",
     "2026-11-29 23:39:05|quiz_answer|kanji-著|ety_fill|OOOX|false",

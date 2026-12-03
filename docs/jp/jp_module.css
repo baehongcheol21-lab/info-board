@@ -2285,3 +2285,40 @@
   opacity: 0.7;
   line-height: 1.1;
 }
+
+/* ── 13. 퀴즈 해설·오답 연관 하이퍼링크 버튼 ── */
+button.jp-ek-pill[data-jump-kanji],
+button.jp-ek-pill[data-jump-word] {
+  font: inherit;
+  font-size: 12.5px;
+  color: var(--ink, #1f1c18);
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: border-color .15s ease, background-color .15s ease, color .15s ease, transform .1s ease;
+}
+
+button.jp-ek-pill[data-jump-kanji]:hover,
+button.jp-ek-pill[data-jump-word]:hover {
+  border-color: var(--accent, #2563eb);
+  background: color-mix(in oklab, var(--accent, #2563eb) 10%, var(--card, #fff));
+  color: var(--accent, #2563eb);
+  transform: translateY(-1px);
+}
+
+button.jp-miss-chip[data-jump-word],
+button.jp-miss-chip[data-jump-kanji] {
+  font: inherit;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: background-color .15s ease, color .15s ease, border-style .15s ease, transform .1s ease;
+}
+
+button.jp-miss-chip[data-jump-word]:hover,
+button.jp-miss-chip[data-jump-kanji]:hover {
+  border-style: solid;
+  background: var(--accent, #2563eb);
+  color: #fff;
+  transform: translateY(-1px);
+}

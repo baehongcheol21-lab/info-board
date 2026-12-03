@@ -1851,9 +1851,12 @@
           ? '<div class="jp-conj-missed">' +
               '<div class="jp-conj-missed-title">틀린 문제 복습 (' + missed.length + '건)</div>' +
               missed.map(function (m) {
+                var headBtn = m.cardId
+                  ? '<button type="button" class="jp-ety-word-chip" data-jump-word="' + esc(m.cardId) + '" title="이 동사 카드로 바로가기" lang="ja">' + esc(m.head) + ' ↗</button>'
+                  : '<strong lang="ja">' + esc(m.head) + '</strong>';
                 return '<div class="jp-conj-missed-row">' +
                   '<span class="jp-conj-m-tag">' + esc(getFormLabel(m.formKey)) + '</span>' +
-                  '<strong lang="ja">' + esc(m.head) + '</strong> (' + esc(m.meaning) + ') → ' +
+                  headBtn + ' (' + esc(m.meaning) + ') → ' +
                   '<span class="jp-stat-ok" lang="ja">' + esc(m.answer) + '</span>' +
                   ' <span class="jp-stat-no">(내 선택: ' + esc(m.picked) + ')</span>' +
                 '</div>';
@@ -1897,6 +1900,18 @@
         ? '다음 문제 풀기 (ㅓ) →'
         : '결과 보기 (ㅓ) →';
 
+      var conjKanjiPills = ((item.card && item.card.kanji) || []).map(function (k) {
+        return '<button type="button" class="jp-ek-pill" data-jump-kanji="' + esc(k.char) + '" title="' + esc(k.char) + ' 부수·어원 팩으로 바로가기" lang="ja"><strong>' + esc(k.char) + '</strong> ' +
+          esc((k.kr_hun ? '(' + k.kr_hun + ') ' : '') + k.kr_eum) + ' · ' +
+          esc((k.jp_kun ? '(' + k.jp_kun + ') ' : '') + k.jp_on) + ' ↗</button>';
+      }).join('');
+      var conjWordLink = item.card && item.card.id
+        ? '<button type="button" class="jp-ek-pill" data-jump-word="' + esc(item.card.id) + '" title="이 동사 카드로 바로가기" lang="ja">' + esc(item.card.conj_head || item.card.head) + ' 카드 ↗</button>'
+        : '';
+      var conjLinksHtml = (conjKanjiPills || conjWordLink)
+        ? '<div class="jp-explain-kanji">' + conjKanjiPills + conjWordLink + '</div>'
+        : '';
+
       var feedbackHtml = solved
         ? '<div class="jp-conj-fb" data-ok="' + (isOk ? 'true' : 'false') + '">' +
             '<div class="jp-conj-fb-head">' +
@@ -1904,6 +1919,7 @@
               (d.combo >= 2 ? ' <span class="jp-conj-combo">🔥 ' + d.combo + '연속</span>' : '') +
             '</div>' +
             '<div class="jp-conj-fb-exp">' + esc(item.explain) + '</div>' +
+            conjLinksHtml +
             '<button type="button" class="jp-conj-next-btn" data-conj-next="1">' + nextBtnLabel + '</button>' +
           '</div>'
         : '<div class="jp-conj-keyhint">키보드 단축키: 왼쪽 <strong>ㅇ</strong>(D) · 오른쪽 <strong>ㅏ</strong>(K) · 다음 문제 <strong>ㅓ</strong>(J) / 클릭도 가능</div>';
@@ -2064,7 +2080,7 @@
               '<div class="jp-quiz-sub" style="margin-bottom:6px">틀린 카드 (' + missed.length + '장) — 자동으로 취약 가중치가 올라가 다음 퀴즈에 우선 출제됩니다</div>' +
               '<div class="jp-miss-list">' +
                 missed.map(function (m) {
-                  return '<span class="jp-miss-chip" lang="ja">' + esc(m.head) + ' · ' + esc(m.reading_ko) + ' (' + esc(m.meaning) + ')</span>';
+                  return '<button type="button" class="jp-miss-chip" data-jump-word="' + esc(m.id) + '" title="이 단어 카드로 바로가기" lang="ja">' + esc(m.head) + ' · ' + esc(m.reading_ko) + ' (' + esc(m.meaning) + ') ↗</button>';
                 }).join('') +
               '</div>' +
             '</div>'
@@ -2135,10 +2151,13 @@
         var c = item.card;
         var curStat = getCardStat(c.id);
         var kanjiPills = (c.kanji || []).map(function (k) {
-          return '<span class="jp-ek-pill" lang="ja"><strong>' + esc(k.char) + '</strong> ' +
+          return '<button type="button" class="jp-ek-pill" data-jump-kanji="' + esc(k.char) + '" title="' + esc(k.char) + ' 부수·어원 팩으로 바로가기" lang="ja"><strong>' + esc(k.char) + '</strong> ' +
             esc((k.kr_hun ? '(' + k.kr_hun + ') ' : '') + k.kr_eum) + ' · ' +
-            esc((k.jp_kun ? '(' + k.jp_kun + ') ' : '') + k.jp_on) + '</span>';
+            esc((k.jp_kun ? '(' + k.jp_kun + ') ' : '') + k.jp_on) + ' ↗</button>';
         }).join('');
+        var wordCardPill = c.id
+          ? '<button type="button" class="jp-ek-pill" data-jump-word="' + esc(c.id) + '" title="이 단어 카드로 바로가기" lang="ja">' + esc(c.head) + ' 카드 ↗</button>'
+          : '';
         var nextQLabel = (!state.quizLimit5 || q.idx + 1 < total)
           ? '다음 문제 풀기 (ㅓ) →'
           : '결과 성적표 보기 (ㅓ) →';
@@ -2151,7 +2170,7 @@
               '<strong lang="ja">' + esc(c.head) + '</strong> · ' + esc(c.reading_ko) +
               (c.reading_kana ? ' (' + esc(c.reading_kana) + ')' : '') + ' — <strong>' + esc(c.meaning) + '</strong>' +
               ' <span style="color:var(--muted)">(총 ' + curStat.seen + '회 · 맞힘 ' + curStat.correct + ' · 틀림 ' + curStat.wrong + ')</span>' +
-              '<div class="jp-explain-kanji">' + kanjiPills + '</div>' +
+              '<div class="jp-explain-kanji">' + kanjiPills + wordCardPill + '</div>' +
               (c.margin_note ? '<div style="margin-top:6px">' + esc(c.margin_note) + '</div>' : '') +
             '</div>' +
             '<div class="jp-quiz-foot">' +
@@ -2429,7 +2448,7 @@
                   (missed.length
                     ? '<div class="jp-quiz-sub" style="margin-bottom:6px">틀린 한자 (' + missed.length + '자)</div><div class="jp-miss-list">' +
                         missed.map(function (m) {
-                          return '<span class="jp-miss-chip" lang="ja">' + esc(m.char) + ' · ' + esc(m.kr) + ' / ' + esc(m.jp) + '</span>';
+                          return '<button type="button" class="jp-miss-chip" data-jump-kanji="' + esc(m.char) + '" title="' + esc(m.char) + ' 부수·어원 카드로 바로가기" lang="ja">' + esc(m.char) + ' · ' + esc(m.kr) + ' / ' + esc(m.jp) + ' ↗</button>';
                         }).join('') + '</div>'
                     : '<div class="jp-explain-body">풀이한 ' + eq.results.length + '한자 모든 빈칸을 정확히 채웠습니다!</div>') +
                 '</div>' +
@@ -2537,6 +2556,12 @@
               ? '<button type="button" class="jp-ety-word-chip" data-jump-word="' + esc(matchedCard.id) + '" title="단어 카드로 이동" lang="ja">' + esc(w) + ' ↗</button>'
               : '<span class="jp-ety-word-chip" lang="ja">' + esc(w) + '</span>';
           }).join('');
+          var kanjiPackBtn = it.char
+            ? '<button type="button" class="jp-ety-word-chip" data-jump-kanji="' + esc(it.char) + '" title="' + esc(it.char) + ' 부수·어원 팩으로 바로가기" lang="ja">' + esc(it.char) + ' 어원 팩 ↗</button>'
+            : '';
+          var etyLinksHtml = (usedHtml || kanjiPackBtn)
+            ? '<div class="jp-ety-used">' + usedHtml + kanjiPackBtn + '</div>'
+            : '';
           var nextEtyLabel = (!state.etyLimit5 || eq.idx + 1 < total)
             ? '다음 한자 풀기 (ㅓ) →'
             : '결과 성적표 보기 (ㅓ) →';
@@ -2544,7 +2569,7 @@
             '<div class="jp-explain">' +
               '<div class="jp-explain-head">' + (allOk ? '✓ 한방에 모든 빈칸을 맞혔습니다!' : '✕ 틀린 빈칸을 확인해 보세요') + '</div>' +
               '<div class="jp-ety-story">' + formatStoryWithBigHanja(it.story) + '</div>' +
-              (usedHtml ? '<div class="jp-ety-used">' + usedHtml + '</div>' : '') +
+              etyLinksHtml +
               '<div class="jp-quiz-foot">' +
                 '<button type="button" class="jp-quiz-cta" data-eq-next="1">' + nextEtyLabel + '</button>' +
               '</div>' +
@@ -2996,7 +3021,7 @@
         var activePacks = getActiveEtyPacks();
         var targetPack = activePacks.find(function (p) { return (p.chars || []).indexOf(ch) !== -1; });
         if (!targetPack) {
-          state.tierPreset = 'beg_int';
+          state.tierPreset = 'all';
           targetPack = getActiveEtyPacks().find(function (p) { return (p.chars || []).indexOf(ch) !== -1; });
         }
         state.mainTab = 'radicals';
