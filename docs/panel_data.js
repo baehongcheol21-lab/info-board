@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-03",
-  "generated_at": "2026-12-03 16:13:54",
-  "made_iso": "2026-12-03T16:13:54+09:00",
+  "generated_at": "2026-12-03 17:02:08",
+  "made_iso": "2026-12-03T17:02:08+09:00",
   "freshness": {
     "lines": [
       "실패 단계 2개",
