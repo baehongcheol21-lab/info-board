@@ -365,7 +365,9 @@
         }
       } else {
         var isMulti = card.reading_ko.indexOf('·') !== -1;
-        prompt = card.type === 'jukugo' ? '이 두 한자가 합쳐진 최종 일본어 발음은?' : '이 한자의 일본어 훈독 발음은?';
+        prompt = card.type === 'jukugo'
+          ? (card.kanji && card.kanji.length >= 3 ? '이 한자들이 합쳐진 최종 일본어 발음은?' : '이 두 한자가 합쳐진 최종 일본어 발음은?')
+          : '이 한자의 일본어 훈독 발음은?';
         answerMain = card.reading_ko;
         answerSub = card.reading_kana || '';
 
@@ -419,20 +421,20 @@
       : '정답을 골라보세요';
 
     if (c.type === 'jukugo' && c.kanji && c.kanji.length >= 2) {
-      var k1 = c.kanji[0], k2 = c.kanji[1];
-      var k1Read = (k1.jp_kun ? '(' + k1.jp_kun + ') ' : '') + (k1.jp_on || '');
-      var k2Read = (k2.jp_kun ? '(' + k2.jp_kun + ') ' : '') + (k2.jp_on || '');
+      var nodesHtml = c.kanji.map(function (k, idx) {
+        var kRead = (k.jp_kun ? '(' + k.jp_kun + ') ' : '') + (k.jp_on || '');
+        return (
+          '<div class="jp-node">' +
+            '<div class="jp-node-kanji" lang="ja">' + esc(k.char) + '</div>' +
+            (solved
+              ? '<div class="jp-node-sub">' + esc((k.kr_hun ? '(' + k.kr_hun + ') ' : '') + k.kr_eum) + '</div><div class="jp-node-on">' + esc(kRead) + '</div>'
+              : '<div class="jp-node-sub">한자 ' + (idx + 1) + '</div>') +
+          '</div>'
+        );
+      }).join('<div class="jp-op"><span>+</span></div>');
       return (
         '<div class="jp-diagram">' +
-          '<div class="jp-node">' +
-            '<div class="jp-node-kanji" lang="ja">' + esc(k1.char) + '</div>' +
-            (solved ? '<div class="jp-node-sub">' + esc((k1.kr_hun ? '(' + k1.kr_hun + ') ' : '') + k1.kr_eum) + '</div><div class="jp-node-on">' + esc(k1Read) + '</div>' : '<div class="jp-node-sub">한자 1</div>') +
-          '</div>' +
-          '<div class="jp-op"><span>+</span></div>' +
-          '<div class="jp-node">' +
-            '<div class="jp-node-kanji" lang="ja">' + esc(k2.char) + '</div>' +
-            (solved ? '<div class="jp-node-sub">' + esc((k2.kr_hun ? '(' + k2.kr_hun + ') ' : '') + k2.kr_eum) + '</div><div class="jp-node-on">' + esc(k2Read) + '</div>' : '<div class="jp-node-sub">한자 2</div>') +
-          '</div>' +
+          nodesHtml +
           '<div class="jp-op">' +
             (solved && c.rule_tag ? '<span class="jp-op-tag">' + esc(c.rule_tag) + '</span>' : '') +
             '<span>→</span>' +
@@ -1094,6 +1096,13 @@
       });
     }
 
+    var QUIZ_SCALES = [0.85, 1, 1.15, 1.3, 1.45, 1.6, 1.8];
+    var initQuizScale = 1;
+    try {
+      var savedScale = Number(window.localStorage.getItem('jp_quiz_scale_v1'));
+      if (QUIZ_SCALES.indexOf(savedScale) !== -1) initQuizScale = savedScale;
+    } catch (_e) {}
+
     var defaultPreset = opts.defaultTier || (storageCounts.beginner > 0 ? 'beginner' : 'intermediate');
     var state = {
       mainTab: 'cards',       // 'cards'(단어 카드·퀴즈) | 'radicals'(부수·어원 팩)
@@ -1120,10 +1129,29 @@
       etyLimit5: false,       // false = 부수·어원 한방 퀴즈 무한 연속 모드(기본), true = 5한자씩 끊기
       etySkipMasteredParts: true, // true = 5연속 정답 또는 수동 스킵 지정한 부품(氵·扌 등) 자동 통과
       showKana: false,        // false = 한글 발음(기본), true = 일본어 가나로 보기
+      quizScale: initQuizScale, // 퀴즈 박스 내부 글자·요소 배율 (0.85~1.8)
       quiz: null,
       conjDrill: null,        // { formMode, items, idx, pickedSide, answers, combo, done, slideSeq }
       etyQuiz: null // { label, items, idx, activeSlot, results: [{char, ok}], done }
     };
+
+    function saveQuizScale(val) {
+      state.quizScale = val;
+      try { window.localStorage.setItem('jp_quiz_scale_v1', String(val)); } catch (_e) {}
+    }
+
+    function renderQuizScaleCtrl() {
+      var pct = Math.round(state.quizScale * 100);
+      var minS = QUIZ_SCALES[0];
+      var maxS = QUIZ_SCALES[QUIZ_SCALES.length - 1];
+      return (
+        '<div class="jp-qscale-ctrl" role="group" aria-label="퀴즈 글자 크기 조절">' +
+          '<button type="button" class="jp-qscale-btn" data-qscale-step="-1" title="퀴즈 글자 작게"' + (state.quizScale <= minS ? ' disabled' : '') + '>가-</button>' +
+          '<button type="button" class="jp-qscale-val" data-qscale-reset="1" title="기본 크기(100%)로 되돌리기">' + pct + '%</button>' +
+          '<button type="button" class="jp-qscale-btn" data-qscale-step="1" title="퀴즈 글자 크게"' + (state.quizScale >= maxS ? ' disabled' : '') + '>가+</button>' +
+        '</div>'
+      );
+    }
 
     function getPresetDef(key) {
       for (var i = 0; i < TIER_PRESETS.length; i++) {
@@ -1865,7 +1893,7 @@
           : '<div class="jp-conj-allok">이번 세트 전부 맞혔습니다!</div>';
 
         return (
-          '<section class="jp-conj-box" aria-label="동사 활용 드릴 결과">' +
+          '<section class="jp-conj-box" style="--jp-qscale:' + state.quizScale + '" aria-label="동사 활용 드릴 결과">' +
             '<div class="jp-quiz-head">' +
               '<div class="jp-quiz-heading">⚡ 동사 활용 드릴 완료 · ' + okCnt + ' / ' + d.items.length + ' 정답</div>' +
               '<button type="button" class="jp-mini-btn" data-conj-close="1">닫기</button>' +
@@ -1925,10 +1953,11 @@
         : '<div class="jp-conj-keyhint">키보드 단축키: 왼쪽 <strong>ㅇ</strong>(D) · 오른쪽 <strong>ㅏ</strong>(K) · 다음 문제 <strong>ㅓ</strong>(J) / 클릭도 가능</div>';
 
       return (
-        '<section class="jp-conj-box" aria-label="동사 활용 2지선다 드릴">' +
+        '<section class="jp-conj-box" style="--jp-qscale:' + state.quizScale + '" aria-label="동사 활용 2지선다 드릴">' +
           '<div class="jp-quiz-head">' +
             '<div class="jp-quiz-heading">' + esc(headingText) + '</div>' +
             '<div class="jp-toolbar-right">' +
+              renderQuizScaleCtrl() +
               '<button type="button" class="jp-mini-btn" data-conj-limit-toggle="1" aria-pressed="' + (state.conjLimit10 ? 'true' : 'false') + '" title="켜면 10문제마다 끊어서 결과를 보여줍니다">' +
                 (state.conjLimit10 ? '10문제 끊기 ON' : '∞ 무한 모드') +
               '</button>' +
@@ -2087,7 +2116,7 @@
           : '<div class="jp-explain-body">출제된 ' + total + '문제를 모두 맞혔습니다. 연속 정답 카드의 출제 간격이 자동으로 늘어났습니다.</div>';
 
         return (
-          '<section class="jp-quiz-box" aria-label="퀴즈 결과">' +
+          '<section class="jp-quiz-box" style="--jp-qscale:' + state.quizScale + '" aria-label="퀴즈 결과">' +
             '<div class="jp-quiz-head">' +
               '<div class="jp-quiz-heading">' + esc(q.label) + ' · 성적표</div>' +
               '<button type="button" class="jp-mini-btn" data-quiz-close="1">닫기</button>' +
@@ -2189,7 +2218,7 @@
         : (q.label + ' (∞ 무한 · 맞힘 ' + qRunOk + ' · 틀림 ' + qRunNo + ')');
 
       return (
-        '<section class="jp-quiz-box" aria-label="맞춤 일본어 퀴즈">' +
+        '<section class="jp-quiz-box" style="--jp-qscale:' + state.quizScale + '" aria-label="맞춤 일본어 퀴즈">' +
           '<div class="jp-quiz-head">' +
             '<div class="jp-quiz-title-wrap">' +
               '<div class="jp-ring-wrap">' +
@@ -2205,6 +2234,7 @@
               '</div>' +
             '</div>' +
             '<div class="jp-toolbar-right">' +
+              renderQuizScaleCtrl() +
               '<button type="button" class="jp-mini-btn" data-quiz-limit-toggle="1" aria-pressed="' + (state.quizLimit5 ? 'true' : 'false') + '" title="켜면 5문제마다 끊어서 성적표를 보여줍니다">' +
                 (state.quizLimit5 ? '5문제 끊기 ON' : '∞ 무한 모드') +
               '</button>' +
@@ -2423,7 +2453,7 @@
           var offset = circ * (1 - okCnt / answeredEty);
           var missed = eq.results.filter(function (x) { return !x.ok; });
           return (
-            '<section class="jp-quiz-box" aria-label="한방 빈칸 퀴즈 성적표">' +
+            '<section class="jp-quiz-box" style="--jp-qscale:' + state.quizScale + '" aria-label="한방 빈칸 퀴즈 성적표">' +
               '<div class="jp-quiz-head">' +
                 '<div class="jp-quiz-heading">' + esc(eq.label) + ' · 성적표</div>' +
                 '<div class="jp-toolbar-right">' +
@@ -2593,7 +2623,7 @@
           : (eq.label + ' (∞ 무한 · 맞힘 ' + etyRunOk + ' · 틀림 ' + etyRunNo + ')');
 
         return (
-          '<section class="jp-quiz-box" aria-label="한방 빈칸 문제카드">' +
+          '<section class="jp-quiz-box" style="--jp-qscale:' + state.quizScale + '" aria-label="한방 빈칸 문제카드">' +
             '<div class="jp-quiz-head">' +
               '<div class="jp-quiz-title-wrap">' +
                 '<div class="jp-ring-wrap">' +
@@ -2609,6 +2639,7 @@
                 '</div>' +
               '</div>' +
               '<div class="jp-toolbar-right">' +
+                renderQuizScaleCtrl() +
                 '<button type="button" class="jp-mini-btn" data-eq-limit-toggle="1" aria-pressed="' + (state.etyLimit5 ? 'true' : 'false') + '" title="켜면 5한자마다 끊어서 성적표를 보여줍니다">' +
                   (state.etyLimit5 ? '5한자 끊기 ON' : '∞ 무한 모드') +
                 '</button>' +
@@ -3256,6 +3287,25 @@
         ev.preventDefault();
         state.sortBy = sortBtn.getAttribute('data-sort-by') || 'unknown_first';
         state.lastMovedNotice = null;
+        render();
+        return;
+      }
+
+      var qScaleStepBtn = target.closest('[data-qscale-step]');
+      if (qScaleStepBtn) {
+        ev.preventDefault();
+        var step = Number(qScaleStepBtn.getAttribute('data-qscale-step')) || 0;
+        var curIdx = QUIZ_SCALES.indexOf(state.quizScale);
+        if (curIdx < 0) curIdx = QUIZ_SCALES.indexOf(1);
+        var nextIdx = Math.max(0, Math.min(QUIZ_SCALES.length - 1, curIdx + step));
+        saveQuizScale(QUIZ_SCALES[nextIdx]);
+        render();
+        return;
+      }
+
+      if (target.closest('[data-qscale-reset]')) {
+        ev.preventDefault();
+        saveQuizScale(1);
         render();
         return;
       }

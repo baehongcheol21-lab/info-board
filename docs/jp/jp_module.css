@@ -2322,3 +2322,120 @@ button.jp-miss-chip[data-jump-kanji]:hover {
   color: #fff;
   transform: translateY(-1px);
 }
+
+/* ── 14. 퀴즈 박스 내부 전체 확대·축소 (.jp-qscale-*) ── */
+.jp-qscale-ctrl {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 9px;
+  border: 1px solid var(--rule, #d4cfc7);
+  background: color-mix(in oklab, var(--ink, #1f1c18) 4%, var(--card, #fff));
+  overflow: hidden;
+}
+
+.jp-qscale-btn,
+.jp-qscale-val {
+  min-height: 32px;
+  padding: 4px 8px;
+  border: 0;
+  background: transparent;
+  color: var(--ink, #1f1c18);
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  touch-action: manipulation;
+  white-space: nowrap;
+}
+
+.jp-qscale-btn:hover:not(:disabled),
+.jp-qscale-val:hover {
+  background: color-mix(in oklab, var(--accent, #2563eb) 14%, var(--card, #fff));
+  color: var(--accent, #2563eb);
+}
+
+.jp-qscale-btn:disabled {
+  opacity: 0.38;
+  cursor: default;
+}
+
+.jp-qscale-val {
+  min-width: 44px;
+  border-left: 1px solid var(--rule, #d4cfc7);
+  border-right: 1px solid var(--rule, #d4cfc7);
+  font-variant-numeric: tabular-nums;
+  color: var(--accent, #2563eb);
+}
+
+/* 퀴즈 박스 내부 전체 비례 확대 (일본어·한국어·보기·해설·한방 퀴즈·동사 드릴 공통) */
+.jp-quiz-box .jp-node {
+  min-width: min(100%, calc(92px * var(--jp-qscale, 1)));
+  padding: calc(10px * var(--jp-qscale, 1)) calc(14px * var(--jp-qscale, 1));
+  gap: calc(4px * var(--jp-qscale, 1));
+}
+.jp-quiz-box .jp-node-kanji { font-size: calc(30px * var(--jp-qscale, 1)); }
+.jp-quiz-box .jp-node-sub   { font-size: calc(12px * var(--jp-qscale, 1)); }
+.jp-quiz-box .jp-node-on    { font-size: calc(12.5px * var(--jp-qscale, 1)); }
+.jp-quiz-box .jp-op         { font-size: calc(16px * var(--jp-qscale, 1)); }
+.jp-quiz-box .jp-target-node {
+  min-width: min(100%, calc(128px * var(--jp-qscale, 1)));
+  padding: calc(12px * var(--jp-qscale, 1)) calc(16px * var(--jp-qscale, 1));
+}
+.jp-quiz-box .jp-target-main { font-size: calc(20px * var(--jp-qscale, 1)); }
+.jp-quiz-box .jp-target-sub  { font-size: calc(12px * var(--jp-qscale, 1)); }
+.jp-quiz-box .jp-qprompt     { font-size: calc(14px * var(--jp-qscale, 1)); }
+
+.jp-quiz-box .jp-quiz-opt {
+  min-height: calc(48px * var(--jp-qscale, 1));
+  font-size: calc(14px * var(--jp-qscale, 1));
+  padding: calc(10px * var(--jp-qscale, 1)) calc(14px * var(--jp-qscale, 1)) calc(10px * var(--jp-qscale, 1)) calc(44px * var(--jp-qscale, 1));
+}
+.jp-quiz-box .jp-quiz-keycap {
+  font-size: calc(11.5px * var(--jp-qscale, 1));
+  min-width: calc(22px * var(--jp-qscale, 1));
+  left: calc(12px * var(--jp-qscale, 1));
+}
+.jp-quiz-box .jp-opt-sub     { font-size: calc(12px * var(--jp-qscale, 1)); }
+.jp-quiz-box .jp-explain-head { font-size: calc(14px * var(--jp-qscale, 1)); }
+.jp-quiz-box .jp-explain-body { font-size: calc(13px * var(--jp-qscale, 1)); }
+.jp-quiz-box .jp-ek-pill,
+.jp-conj-box .jp-ek-pill {
+  font-size: calc(12.5px * var(--jp-qscale, 1));
+  padding: calc(4px * var(--jp-qscale, 1)) calc(9px * var(--jp-qscale, 1));
+}
+.jp-quiz-box .jp-miss-chip { font-size: calc(12.5px * var(--jp-qscale, 1)); }
+.jp-quiz-box .jp-quiz-cta  { font-size: calc(13.5px * var(--jp-qscale, 1)); }
+
+/* 부수·어원 한방 빈칸 퀴즈 확대 */
+.jp-quiz-box .jp-eq-node {
+  min-width: min(100%, calc(148px * var(--jp-qscale, 1)));
+  padding: calc(14px * var(--jp-qscale, 1));
+}
+.jp-quiz-box .jp-eq-node-result { min-width: min(100%, calc(196px * var(--jp-qscale, 1))); }
+.jp-quiz-box .jp-eq-kanji    { font-size: calc(44px * var(--jp-qscale, 1)); }
+.jp-quiz-box .jp-eq-op       { font-size: calc(24px * var(--jp-qscale, 1)); }
+.jp-quiz-box .jp-eq-slot {
+  font-size: calc(13.5px * var(--jp-qscale, 1));
+  min-height: calc(36px * var(--jp-qscale, 1));
+}
+.jp-quiz-box .jp-eq-feedback  { font-size: calc(14px * var(--jp-qscale, 1)); }
+.jp-quiz-box .jp-ety-story    { font-size: calc(14px * var(--jp-qscale, 1)); }
+.jp-quiz-box .jp-ety-word-chip { font-size: calc(12.5px * var(--jp-qscale, 1)); }
+
+/* 동사 활용 드릴 확대 */
+.jp-conj-box .jp-conj-form-badge { font-size: calc(13px * var(--jp-qscale, 1)); }
+.jp-conj-box .jp-conj-meaning    { font-size: calc(16px * var(--jp-qscale, 1)); }
+.jp-conj-box .jp-conj-word       { font-size: calc(36px * var(--jp-qscale, 1)); }
+.jp-conj-box .jp-conj-read       { font-size: calc(14px * var(--jp-qscale, 1)); }
+.jp-conj-box .jp-conj-choices    { max-width: min(100%, calc(680px * var(--jp-qscale, 1))); }
+.jp-conj-box .jp-conj-opt {
+  min-height: calc(78px * var(--jp-qscale, 1));
+  padding: calc(14px * var(--jp-qscale, 1)) calc(12px * var(--jp-qscale, 1));
+}
+.jp-conj-box .jp-conj-opt-text   { font-size: calc(23px * var(--jp-qscale, 1)); }
+.jp-conj-box .jp-conj-keycap     { font-size: calc(11.5px * var(--jp-qscale, 1)); }
+.jp-conj-box .jp-conj-fb         { max-width: min(100%, calc(680px * var(--jp-qscale, 1))); }
+.jp-conj-box .jp-conj-fb-head    { font-size: calc(16px * var(--jp-qscale, 1)); }
+.jp-conj-box .jp-conj-fb-exp     { font-size: calc(14px * var(--jp-qscale, 1)); }
+.jp-conj-box .jp-conj-next-btn   { font-size: calc(14.5px * var(--jp-qscale, 1)); }
+.jp-conj-box .jp-conj-missed-row { font-size: calc(13.5px * var(--jp-qscale, 1)); }
