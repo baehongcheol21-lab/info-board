@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-04",
-  "generated_at": "2026-12-04 21:10:50",
-  "made_iso": "2026-12-04T21:10:50+09:00",
+  "generated_at": "2026-12-05 00:13:40",
+  "made_iso": "2026-12-05T00:13:40+09:00",
   "freshness": {
     "lines": [],
     "pc_locked": "",
