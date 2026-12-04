@@ -2,171 +2,170 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-04",
-  "generated_at": "2026-12-04 15:40:11",
-  "made_iso": "2026-12-04T15:40:11+09:00",
+  "generated_at": "2026-12-04 16:08:21",
+  "made_iso": "2026-12-04T16:08:21+09:00",
   "freshness": {
     "lines": [],
     "pc_locked": "",
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
   "refresh": {
-    "tag": "1206",
-    "made_iso": "2026-12-04T12:06:53+09:00",
-    "new": 385,
-    "news_new": 303,
+    "tag": "1606",
+    "made_iso": "2026-12-04T16:06:24+09:00",
+    "new": 532,
+    "news_new": 333,
     "calls": 2,
     "error": "",
     "times": [
-      "1206"
+      "1206",
+      "1606"
     ],
     "picks": [
       {
         "seat": "뉴스",
-        "title": "코스피 7거래일 연속 상승",
-        "easy": "코스피가 외국인 매수 등에 힘입어 장중 5600선을 돌파하며 7거래일 연속 상승세를 이어갔는데요. 연초 이후 최장 기간 랠리를 기록하며 투자심리에 훈풍이 불고 있거든요. 쉽게 말하면 증시가 연일 오르며 좋은 흐름을 보이고 있다는 셈이에요.",
+        "title": "무역의 날 포상 및 수출 실적",
+        "easy": "정부가 제63회 무역의 날을 맞아 수출 1조달러 돌파를 이끈 무역인과 기업을 포상했습니다. 삼성전자가 사상 처음으로 2000억달러 수출의 탑을 받았고 전력기기 업계도 대거 수상했는데요, 이를 통해 수출 호황 장기화를 기대하는 분위기입니다.",
         "score": 0.6,
-        "macro": [
-          "코스피"
-        ],
-        "n": 10,
+        "macro": [],
+        "n": 13,
         "arts": [
           {
-            "t": "코스피, 7거래일째 오르며 5,600선 안착 시도…상승탄력 다소 둔화",
-            "s": "연합뉴스 경제",
-            "u": "https://www.yna.co.kr/view/AKR20261204075600008"
+            "t": "‘K-전력기기’ 수출 5년 새 2배 껑충…무역의 날 수출탑·포상 대거 수상",
+            "s": "전기신문",
+            "u": "https://www.electimes.com/news/articleView.html?idxno=375698"
           },
           {
-            "t": "코스피 장중 5600선 돌파…7거래일 연속 상승 이어갈까",
-            "s": "매일경제 증권",
-            "u": "https://www.mk.co.kr/news/stock/12225987"
+            "t": "수출 1조달러 넘어 새로운 도약…정부, 新무역·통상비전 제시",
+            "s": "전기신문",
+            "u": "https://www.electimes.com/news/articleView.html?idxno=375689"
           },
           {
-            "t": "코스피, 외국인 매수에 2%대 상승…SK하이닉스 5%대↑",
-            "s": "한국경제 증권",
-            "u": "https://www.hankyung.com/article/2026120494806"
+            "t": "전력기기 분야 첫 산업훈장…전기산업 발전 주역 34점 포상",
+            "s": "전기신문",
+            "u": "https://www.electimes.com/news/articleView.html?idxno=375687"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "젠슨 황 청문회 및 밀반입 인정",
-        "easy": "젠슨 황 엔비디아 최고경영자는 미 상원 청문회에 출석해 엔비디아 칩의 중국 밀반입 가능성을 일부 인정했는데요. 고의성은 없었다고 밝혔지만 미 여야 의원들로부터 집중 포화를 맞았거든요. 쉽게 말하면 중국 밀반입 논란을 두고 거센 추궁이 이어졌다는 말이에요.",
+        "title": "젠슨 황 미 의회 청문회와 밀반입 시인",
+        "easy": "젠슨 황 엔비디아 최고경영자가 미 상원 청문회에 출석해 엔비디아 칩의 중국 밀반입 가능성을 공개적으로 인정했습니다. 다만 고의성은 없었다고 해명했지만 미 양당 의원들은 진술의 신뢰성이 낮다고 강하게 압박했는데요, 이 과정에서 개인적인 논란까지 겹치며 곤욕을 치렀습니다.",
         "score": 0.6,
         "macro": [],
-        "n": 7,
+        "n": 13,
         "arts": [
           {
-            "t": "美 민주·공화 양당 모두 젠슨 황 압박…\"진술 신뢰성 없다\"",
-            "s": "지디넷코리아",
-            "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yRl9TaldMWVVYNUNQVHRkUTVmSHBXTnBuakM3UzRiX1ZvY0ZNTHhDeS1ySWFKcHNrUzViMDZKc3QxUlR0eEJMc3BqendLdG0yMTNfcHBR?oc=5"
-          },
-          {
-            "t": "젠슨 황, 엔비디아칩 중국 밀반입 인정…의혹 대부분은 부인",
-            "s": "연합뉴스TV",
-            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JaWJqU0F0aURsZjVZQnYzWmN0bHFLajVaUTBsUFNoZThIWkhfZUtRUUtMYm9uekdZUzc2Y2RZLXV5a1FQM1BWd01pWmc4cG4wSnRVV0lUbXUzMjdlbGlBSXVEXzN0RDg?oc=5"
+            "t": "트럼프, 젠슨황 손절 수순?...\"엔비디아 중요하지만 의원들 옳은 일 해야\"",
+            "s": "JTBC",
+            "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Dc1hvWEpOX2lkZG41Sk5Mejk2eTlFS25FTDRfbEMteGpPbWRvM2ZxSTJWd2hyYURSZ3ZraFg1cXpqcjl5QUdjZndRbWliSHV1MllIVw?oc=5"
           },
           {
             "t": "젠슨 황, 엔비디아칩 중국 밀반입 첫 인정…앨리스 황 ‘구명’ 시도까지",
             "s": "한겨레",
             "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jYVBaV1ZUQTFHRnkwb3J6aDBTOC1KZFNGYjQ0UjY5MlZaTm5LcXRVVHl3bTZ2clEwT2ZTSEVDVjd2TkNYYmZoaEtmdE04cXJDNDQ3NFBsMzdvSWV4bjVpRHFUOFRkVnFCR3k3UTIzQQ?oc=5"
+          },
+          {
+            "t": "\"미 상무, 엔비디아 밀수 수사 방해‥FBI에 사건 이첩\"",
+            "s": "MBC 뉴스",
+            "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5POHZEbXJXNmo2SHd2am5NNjJJRkx0bFFTNERISXNuNWQxU2tIT3VBMXFOazdjYXhQMWFYUEFHX1ZwT01EUkdDT2hQSFhkNWFsc0NQRGJIcXA4UHZLWWNnN3ZQMm5TT1FrZnR3V2pjam41bXJH0gF0QVVfeXFMTjFqLTVreVkwa01hWTVSYXZ1X2w2MkQ3R1JPdllkUnlRS1gtZlUzR0RQQnVTYXlNd2h5ZlNyajZlNWt2RmE0dEkxZHB2QVJrdFRSYTlGdVBLMkRiV1RmVDJTMlhmV2dtbHdiZzJRU0E4Sm9ZNE4?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "중국 군사용 휴머노이드 로봇 공개",
+        "easy": "중국이 군사용 휴머노이드 로봇을 처음으로 공개했습니다. 로봇 늑대와 협동 작전을 수행하는 모습을 선보였는데요, 인간과 로봇의 유대 관계 규제 논의가 나오는 가운데 미래 전장의 양상을 바꿀지 주목됩니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 6,
+        "arts": [
+          {
+            "t": "[글로벌 밀리터리] 中, 군사용 휴머노이드 첫 공개⋯인간형 로봇까지 전장 투입 모색",
+            "s": "포커스온경제",
+            "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xSGp1WENNQlR3bjJYbWEwNk1vTVB5aWVEWmtfYVNueTRweHFvSVJ3ZFdERXNodUN1bng0RHJaWkFwazhaOC1QbWtQOFR3eVBFeVA3WXVsU3hOVHdtMDZn?oc=5"
+          },
+          {
+            "t": "AI : 중국, 인간과 로봇 '유대 관계' 규제 나선다",
+            "s": "BBC",
+            "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9OcXZsd3hJbElJMFBOOVFfSE13MHlVdm1VS1U1clVRQ0YyOWxteFVsTzRzdVIza0dCdGgtYnpnbGF3WjdvRWV5OGxfRl9kb0VxOEdtSXZpZGtNRDZ2c2fSAWNBVV95cUxNVXBCZ3FnZkppSm41UGN1ZktFWXp3MkpHNkZXLXhZTHdwTmxnRHZ5Y3k4ZF94Ynd1bHB3LXY0TFpVN1pRRWJqMXBqYjhJeENYczdBYVltSG5ISW1PeVY0UEJSU0k?oc=5"
+          },
+          {
+            "t": "[영상] 중국, 로봇 늑대 지휘하는 휴머노이드 병사 공개…미래 전장 바뀔까",
+            "s": "지디넷코리아",
+            "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4OE1jRngwV0hNWkVrd01oSUxLWG8ybGJZS1lTeFZ5RjZ0OXE4aUN0bVJkQVRsaVJTYUJmVFIwX2lVQnc0eFBEZEd3WFJ1dk1PamxqejhR?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
         "title": "한전 디지털학습 지원사업",
-        "easy": "한국전력은 취약계층 초등생 70명을 대상으로 디지털학습 지원사업 장학금 수여식을 개최했는데요. 학습기기를 지급하면서 교육 지원에 나선 겁니다. 쉽게 말하면 아이들에게 필요한 디지털 공부 기기를 챙겨준 셈이에요.",
-        "score": 0.6,
+        "easy": "한국전력이 취약계층 초등생을 위한 디지털학습 지원사업을 펼쳤습니다. 초등학생 70명에게 학습기기를 지급하고 장학금을 수여했는데요, 디지털 교육 격차를 줄이고 취약계층 아이들의 학습 환경을 돕기 위한 활동입니다.",
+        "score": 0.55,
         "macro": [],
-        "n": 5,
+        "n": 4,
         "arts": [
-          {
-            "t": "한국전력, '디지털학습 지원사업 장학금 수여식' 개최",
-            "s": "머니투데이",
-            "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnckpaSFE2cjEyZ0xuOXBmblU0Z29NbTZLT2lkLWlCR0p1aE1TQzdjb3FsNzVwTkFDS3RpRzNrUzUtNnp4ckE2LWdNQkg1ZVJybHhNc2h6WklyOWV0NFkwSEVCTkNTR1EzRmfSAW9BVV95cUxQVEdHbGp5cUtnRTZMaXNPaXhSWExidUJYLWxYS2g4azhMQTBzc3E5TjBucmp1b1A4MzY3LXhfanJkemV5aEhuNmgxWHhOaUFGU0dwdUUtMUpTV240RXVuaXNOM29mZ1VJRTcwbTdVOG8?oc=5"
-          },
-          {
-            "t": "한국전력, 디지털학습 지원사업 장학금 수여식...취약계층 초등생 70명에 학습기기 지급",
-            "s": "생생비즈플러스",
-            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9DOVZXYXIzb0trSXB5U1J0MkpWZ0wtS3Y2NkJyQks2Y1RWWmlyc1BhYVkzVHdVMDVIWTNjSkRHal96dXJpTFd1aWZReTBBanB3b0hkTktIbFAyS011bHZFVjFMempGSkkxOVFXOA?oc=5"
-          },
           {
             "t": "한전, '디지털학습 지원사업' 장학금 수여",
             "s": "에너지데일리",
             "u": "https://news.google.com/rss/articles/CBMickFVX3lxTFBUMk1sdXBKRW1xWDVzNV9ONzdjcWJlb01zaEJrQjRIOFhLS3M1akJidHlwTE11dHM0dHRYb043OGN2MWlpVC1YUzU5ZnMwN0dJSnNTMkc1VVhSejRvNVJHUGlhMGU0QWV3U0pZclN6SXVCdw?oc=5"
+          },
+          {
+            "t": "한전, 취약계층 초등생 70명 디지털 교육 지원",
+            "s": "에너지안전신문",
+            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1xTHlQcFQ3QmQxY1lJaWM3b19pc2FGRmdVbWU1UTBGWi15NjFCVEEtNW8yMzV5cXRuNUpKWmxlSjlNNWdBTGVIRWxWblJaUVVwTVgzckE2ZUNEVVo3UWFLTjZ4NkI?oc=5"
+          },
+          {
+            "t": "한전, 취약계층 초등생 대상 ‘디지털학습 지원사업’ 장학금 수여",
+            "s": "팍스경제TV",
+            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vU2hRcmNfNVk3WFhtWlNKZmpXM3FQaHJkbEttMlJTZkE5Nmk1X2ZyLWVEVlZhLU5oTmpXMUpsQVMzRWZ3SDZ5eldjQjlSOFFPendVcEtNQkRTMjFPNmFuS0dqX2N5cmFV?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "엔비디아 주식 보상 지급",
-        "easy": "엔비디아는 주가 급락에 따른 핵심 인력의 이탈을 막기 위해 일부 직원들에게 2년 뒤 현금화할 수 있는 주식 보상을 지급하기로 했는데요. 인재 유출을 막기 위한 조치로 보입니다. 쉽게 말하면 직원을 붙잡기 위해 주식 카드를 꺼내 든 거예요.",
+        "title": "기후부 내년 예산 25조원 확정",
+        "easy": "내년도 기후에너지환경부 예산 및 기금이 25조 1986억원으로 최종 확정됐습니다. 이는 올해보다 15.8% 늘어난 규모인데요, 전력망 확충과 전기차 43만대 지원 등이 반영되면서 역대 최대 에너지 예산이 마중물 역할을 할지 기대를 모으고 있습니다.",
         "score": 0.55,
         "macro": [],
         "n": 4,
         "arts": [
           {
-            "t": "엔비디아 \"핵심 인력 이탈을 막아라\"…주식 보상",
-            "s": "연합뉴스 마켓+",
-            "u": "https://www.yna.co.kr/view/AKR20261204053300009"
-          },
-          {
-            "t": "엔비디아 \"핵심 인력 이탈을 막아라\"…주식 보상",
-            "s": "연합뉴스",
-            "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5WYk05cVZKV0RUdG0xTTJOQnIxeVFOVUlfSmZaVThueFZ4b3dnd3JsbjVyc1hxUHR2TVlwVjVyTHM3dlV0NUt3ckJFMk0xeFU3WXZBODNBNVB3TFdJYXkzNNIBYEFVX3lxTE5WYk05cVZKV0RUdG0xTTJOQnIxeVFOVUlfSmZaVThueFZ4b3dnd3JsbjVyc1hxUHR2TVlwVjVyTHM3dlV0NUt3ckJFMk0xeFU3WXZBODNBNVB3TFdJYXkzNA?oc=5"
-          },
-          {
-            "t": "엔비디아, ‘인력 유출’ 우려에 주식 보상 시기 앞당겨",
-            "s": "KBS 뉴스",
-            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpN2xSdDFTVkFxMFRHVWVERmZ0S2pENGlVOHVCTE13eGhvZFRWMkhjWXFZblExYWo5MDh4Q09iT2lpUWxxbmNqd2o2b3NpV0YzV0UtT3lSMkxoWWs?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "기후부 예산 25조원 확정",
-        "easy": "기후에너지환경부는 2027년도 예산과 기금을 전년 대비 15.8% 늘어난 25조 1986억 원으로 확정했는데요. 전력망 확충과 전기차 지원 등에 쓰일 예정이거든요. 쉽게 말하면 새해 기후에너지 관련 정부 예산이 크게 불어났다는 말이에요.",
-        "score": 0.55,
-        "macro": [],
-        "n": 4,
-        "arts": [
-          {
-            "t": "기후부, 2027년도 예산 25조1,986억원 확정",
-            "s": "인사이트에너지뉴스",
-            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5OZ1J0R0hJazhDWDdCS1NRSkpfNHpMeks5SGk0YWdWTUQwdWVpbTNxd0E1YUxKYVNhU2ZvUnE4N2FfQ1E3dFZfdkExa3h0ZmRxVzZEeFo0R0p1VVZLaEdtYWwwYUF3SW_SAWtBVV95cUxPUXltYTJHQTd5TGdQay1SZFNMaEFvQnduVXM4LS00aUZjSkh5aUR1Z1ZZQVd2cEkzNUE4WUxMdE56TnNFY1IzQUl2N1VrN2pQWDd6eE9NOHFwdktWaE01TFRIbmk0aHZlUTUzYw?oc=5"
-          },
-          {
-            "t": "내년 기후부 예산 25.2조…전력망 확충·전기차 43만대 지원",
-            "s": "전자신문",
-            "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1KT0RnUXpxMHZDTDhxdFRiRWxRZF9iSmdRTTRhckFZbXNjbjZ5N1ZGT0hOcXhmUlZsQUFoUHhFTUhHRnY5NWFYTmtLNGR2QQ?oc=5"
+            "t": "(사설) 역대 최대 에너지 예산, ‘마중물’이 ‘낙수’로 이어지려면",
+            "s": "전기신문",
+            "u": "https://www.electimes.com/news/articleView.html?idxno=375682"
           },
           {
             "t": "기후부, 새해 예산·기금 15.8% 증가한 25조 1986억원 확정",
             "s": "지디넷코리아",
             "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81SDZvLXk0d2dOeHNKS0xXdUtfSGFxOXBCTFAtN3gzS05MOXZBYmhOT2JPMjRtTjBjMlE5NVVZXzNPeW9YRUhtbXhnbE1HSU1haFNNcWFn?oc=5"
+          },
+          {
+            "t": "내년 기후부 예산 25.2조…전력망 확충·전기차 43만대 지원",
+            "s": "전자신문",
+            "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1KT0RnUXpxMHZDTDhxdFRiRWxRZF9iSmdRTTRhckFZbXNjbjZ5N1ZGT0hOcXhmUlZsQUFoUHhFTUhHRnY5NWFYTmtLNGR2QQ?oc=5"
           }
         ]
       },
       {
         "seat": "거시",
-        "title": "트럼프 연준 금리 인하 압박",
-        "easy": "트럼프 미 대통령은 케빈 워시 연준 의장과 통화하며 기준금리를 내려야 한다고 공개적으로 압박했는데요. 다음 주 연방공개시장위원회 회의를 앞두고 금리 인하 촉구 목소리를 높인 겁니다. 쉽게 말하면 경제가 좋아도 금리를 인하하라는 압력이 계속되고 있다는 셈이에요.",
+        "title": "트럼프 연준 의장 압박과 금리 인하 요구",
+        "easy": "도널드 트럼프 미국 대통령이 케빈 워시 연준 의장과 통화를 가졌습니다. 미국 경제가 강하다는 이유를 들어 인플레이션에 짓눌리지 말고 금리를 내려야 한다고 공개적으로 압박하고 나섰는데요, 다음 주 열릴 에프오엠시를 앞두고 연준의 결정에 어떤 영향을 줄지 주목됩니다.",
         "score": 0.3,
         "macro": [
           "금리",
           "연준"
         ],
-        "n": 6,
+        "n": 8,
         "arts": [
           {
-            "t": "트럼프 \"워시 연준 의장과 통화…금리 인하해야\"",
-            "s": "뉴시스",
-            "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5UUkc1WUg1ei1hak5IRVotOHNFczJzajQ4aVZRckJHT0xZc0lRbFdFcjVBUTNFdEF3aWNNZEFZWGQ5V3NRR190ZmpVOG1rVDNvODJ6NEt5dnR5bmNTMG5DdWpYc2l2RWhYRlA5VExQUUtRRGYzb0duedIBeEFVX3lxTE5UUkc1WUg1ei1hak5IRVotOHNFczJzajQ4aVZRckJHT0xZc0lRbFdFcjVBUTNFdEF3aWNNZEFZWGQ5V3NRR190ZmpVOG1rVDNvODJ6NEt5dnR5bmNTMG5DdWpYc2l2RWhYRlA5VExQUUtRRGYzb0dueQ?oc=5"
+            "t": "달러, 20개월 만에 최고…고용지표·금리 인상 앞두고 주간 강세 전망",
+            "s": "인베스팅 외환",
+            "u": "https://kr.investing.com/news/forex-news/article-2199206"
           },
           {
-            "t": "트럼프 \"케빈 워시 연준 의장과 통화...금리 내려야\"",
-            "s": "YTN",
-            "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QYkZRLWxLOW90a1FDVVc4X1BCdXk1VlhWMl8wYXYzOU96eTlwVWpESVIzczdxOG56empuWWtKY2RRdWRhdk5aWGhKZjhGVzRFbk92cU9TM09qSmFsYWFheVZJSVFyblJEbWNSaUF3RDlvYjNEZ2c?oc=5"
+            "t": "골드만삭스가 고객 549명에 물었더니…연준 최종금리 4.5% 이하 압도적",
+            "s": "연합인포맥스",
+            "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jeUV1Y2ptMnJGM3g1eXRnVE56ZXM5YWtaWjdHVUhnQ1VOTlZIN3lfZHdKUmJrd0ZPUTlnVVByUkJpcmFZX3pmUkRBMTB0eDB5Qk5HV1hfMjI2d2ludWRTTUEyYjFSSTRGdE5NUDFmVVBmZzBB0gF0QVVfeXFMTmN5RXVjam0yckYzeDV5dGdUTnplczlha1paN0dVSGdDVU5OVkg3eV9kd0pSYmt3Rk9ROWdVUHJSQmlyYVlfemZSREExMHR4MHlCTkdXWF8yMjZ3aW51ZFNNQTJiMVJJNEZ0Tk1QMWZVUGZnMEE?oc=5"
           },
           {
             "t": "트럼프 \"연준의장과 통화…'인플레 입스' 말고 금리 내려야\"",
@@ -177,25 +176,24 @@ window.PANEL_DATA = {
       },
       {
         "seat": "거시",
-        "title": "美 국채금리 혼조…고용보고서·연준 금리 결정 앞두고 관망",
+        "title": "누버거 CIO \"연준, 12월·1월 금리 인상한 뒤 3월에 또 할 수도\" |",
         "easy": "",
         "score": 0.1,
         "macro": [
-          "국채",
           "금리",
           "연준"
         ],
         "n": 1,
         "arts": [
           {
-            "t": "美 국채금리 혼조…고용보고서·연준 금리 결정 앞두고 관망",
-            "s": "뉴스1",
-            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5NNVltQzVQVVYtOWtwaWtQQi1mT3JXSkE4REhraW5KNU1KMzFzTzBnTEtfUC1wdDJyM2V2Y1VORThVVUk1ZEFySVhCLXhmVnQ5VFFKYUpWN1Z6bU5XQk5lNENOVFRpWm8?oc=5"
+            "t": "누버거 CIO \"연준, 12월·1월 금리 인상한 뒤 3월에 또 할 수도\" |",
+            "s": "연합인포맥스",
+            "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1wRzFhTWVrakJLYjRoUVJLSFlDQWlzUDhDc2FCUGRSZXFPR2lsZjlRWF9GRVoyMnp2S1ZMajk1amJsQnE0R0FsTHE0WXZqY3ZJalN0cTFzUVJWS0xSYWMzTGthSVhYSFFCRW10VFJpVy1YR0Vt?oc=5"
           }
         ]
       }
     ],
-    "source": "v2_secretary/결과/갱신/2026-12-04_1206.json"
+    "source": "v2_secretary/결과/갱신/2026-12-04_1606.json"
   },
   "flows": {
     "day": "2026-12-04",
@@ -1780,14 +1778,14 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-04",
-      "start": "2026-12-04 12:06:52",
+      "start": "2026-12-04 16:06:24",
       "by": "github",
       "where": "GitHub",
       "mode": "refresh",
       "flows_retry_exit": 0,
       "indicators_refresh_exit": 0,
-      "end": "2026-12-04 12:08:47",
-      "secs": 115,
+      "end": "2026-12-04 16:08:20",
+      "secs": 117,
       "exit": 0,
       "calls": 2,
       "result": "ok"
@@ -26290,12 +26288,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 5번 · 장부 새 줄 16개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 18.3초",
+        "line_out": "내보냄: 오늘 받기 6번 · 장부 새 줄 20개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 18.3초",
         "metrics": {
-          "in": 5,
-          "out": 16,
+          "in": 6,
+          "out": 20,
           "calls": 0,
-          "secs": 108.2,
+          "secs": 129.1,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -26770,9 +26768,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1467초 · AI 89콜 · ok · 그 뒤 낮 갱신·지표만 4번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1467초 · AI 89콜 · ok · 그 뒤 낮 갱신·지표만 5번",
         "metrics": {
-          "in": 5,
+          "in": 6,
           "out": 1,
           "calls": 89,
           "secs": 1467.0,
