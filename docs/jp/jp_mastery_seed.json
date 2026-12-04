@@ -1,6 +1,6 @@
 {
   "today": "2026-12-05",
-  "total_events": 877,
+  "total_events": 889,
   "history_file": "scratch/jp_module/jp_history.jsonl",
   "cards": {
     "jp-07": {
@@ -3319,16 +3319,16 @@
       "level": "weak"
     },
     "part-彐": {
-      "seen": 2,
-      "correct": 0,
+      "seen": 3,
+      "correct": 1,
       "wrong": 2,
-      "streak": 0,
-      "wrong_streak": 2,
+      "streak": 1,
+      "wrong_streak": 0,
       "status": "",
-      "last_seen": "2026-12-04",
-      "last_choice": "사람 인",
-      "last_ok": false,
-      "next_due": "2026-12-04",
+      "last_seen": "2026-12-05",
+      "last_choice": "손",
+      "last_ok": true,
+      "next_due": "2026-12-06",
       "level": "weak"
     },
     "part-心": {
@@ -4333,16 +4333,16 @@
       "level": "weak"
     },
     "part-丶": {
-      "seen": 1,
-      "correct": 1,
+      "seen": 2,
+      "correct": 2,
       "wrong": 0,
-      "streak": 1,
+      "streak": 2,
       "wrong_streak": 0,
       "status": "",
-      "last_seen": "2026-12-04",
-      "last_choice": "뛰는 방울",
+      "last_seen": "2026-12-05",
+      "last_choice": "점 주",
       "last_ok": true,
-      "next_due": "2026-12-05",
+      "next_due": "2026-12-08",
       "level": "learning"
     },
     "part-乚": {
@@ -8803,6 +8803,110 @@
       "last_ok": false,
       "next_due": "2026-12-05",
       "level": "weak"
+    },
+    "part-卜": {
+      "seen": 2,
+      "correct": 2,
+      "wrong": 0,
+      "streak": 2,
+      "wrong_streak": 0,
+      "status": "",
+      "last_seen": "2026-12-05",
+      "last_choice": "아래쪽 표시",
+      "last_ok": true,
+      "next_due": "2026-12-08",
+      "level": "learning"
+    },
+    "kanji-上": {
+      "seen": 1,
+      "correct": 1,
+      "wrong": 0,
+      "streak": 1,
+      "wrong_streak": 0,
+      "status": "",
+      "last_seen": "2026-12-05",
+      "last_choice": "OOOO",
+      "last_ok": true,
+      "next_due": "2026-12-06",
+      "level": "learning"
+    },
+    "kanji-下": {
+      "seen": 1,
+      "correct": 1,
+      "wrong": 0,
+      "streak": 1,
+      "wrong_streak": 0,
+      "status": "",
+      "last_seen": "2026-12-05",
+      "last_choice": "OOOO",
+      "last_ok": true,
+      "next_due": "2026-12-06",
+      "level": "learning"
+    },
+    "part-丨": {
+      "seen": 1,
+      "correct": 0,
+      "wrong": 1,
+      "streak": 0,
+      "wrong_streak": 1,
+      "status": "",
+      "last_seen": "2026-12-05",
+      "last_choice": "길/이동",
+      "last_ok": false,
+      "next_due": "2026-12-05",
+      "level": "weak"
+    },
+    "kanji-不": {
+      "seen": 1,
+      "correct": 0,
+      "wrong": 1,
+      "streak": 0,
+      "wrong_streak": 1,
+      "status": "",
+      "last_seen": "2026-12-05",
+      "last_choice": "OXOOO",
+      "last_ok": false,
+      "next_due": "2026-12-05",
+      "level": "weak"
+    },
+    "part-亅": {
+      "seen": 2,
+      "correct": 1,
+      "wrong": 1,
+      "streak": 1,
+      "wrong_streak": 0,
+      "status": "",
+      "last_seen": "2026-12-05",
+      "last_choice": "붓",
+      "last_ok": true,
+      "next_due": "2026-12-06",
+      "level": "learning"
+    },
+    "kanji-予": {
+      "seen": 1,
+      "correct": 0,
+      "wrong": 1,
+      "streak": 0,
+      "wrong_streak": 1,
+      "status": "",
+      "last_seen": "2026-12-05",
+      "last_choice": "XOO",
+      "last_ok": false,
+      "next_due": "2026-12-05",
+      "level": "weak"
+    },
+    "kanji-事": {
+      "seen": 1,
+      "correct": 1,
+      "wrong": 0,
+      "streak": 1,
+      "wrong_streak": 0,
+      "status": "",
+      "last_seen": "2026-12-05",
+      "last_choice": "OOOOOO",
+      "last_ok": true,
+      "next_due": "2026-12-06",
+      "level": "learning"
     }
   },
   "daily": {
@@ -8842,12 +8946,12 @@
       "wrong": 111
     },
     "2026-12-05": {
-      "total": 4,
-      "ok": 2,
-      "wrong": 2
+      "total": 16,
+      "ok": 10,
+      "wrong": 6
     }
   },
-  "last_ts": "2026-12-05 00:22:13",
+  "last_ts": "2026-12-05 02:35:15",
   "web_keys": [
     "2026-11-29 23:38:31|quiz_answer|kanji-散|ety_fill|OOOO|true",
     "2026-11-29 23:39:05|quiz_answer|kanji-著|ety_fill|OOOX|false",
