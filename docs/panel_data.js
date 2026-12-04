@@ -2,198 +2,205 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-04",
-  "generated_at": "2026-12-04 20:30:44",
-  "made_iso": "2026-12-04T20:30:44+09:00",
+  "generated_at": "2026-12-04 21:10:50",
+  "made_iso": "2026-12-04T21:10:50+09:00",
   "freshness": {
     "lines": [],
     "pc_locked": "",
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
   "refresh": {
-    "tag": "1606",
-    "made_iso": "2026-12-04T16:06:24+09:00",
-    "new": 532,
-    "news_new": 333,
+    "tag": "2108",
+    "made_iso": "2026-12-04T21:08:43+09:00",
+    "new": 581,
+    "news_new": 375,
     "calls": 2,
     "error": "",
     "times": [
       "1206",
-      "1606"
+      "1606",
+      "2108"
     ],
     "picks": [
       {
         "seat": "뉴스",
-        "title": "무역의 날 포상 및 수출 실적",
-        "easy": "정부가 제63회 무역의 날을 맞아 수출 1조달러 돌파를 이끈 무역인과 기업을 포상했습니다. 삼성전자가 사상 처음으로 2000억달러 수출의 탑을 받았고 전력기기 업계도 대거 수상했는데요, 이를 통해 수출 호황 장기화를 기대하는 분위기입니다.",
+        "title": "중국 군사용 휴머노이드 공개",
+        "easy": "중국이 군사용 휴머노이드를 처음으로 공개했습니다. 포복하고 로봇늑대와 협동작전을 수행하는 인간형 로봇의 모습을 시연해 봤더니, 전장 투입을 본격적으로 모색하는 거로 보입니다. 쉽게 말하면 실제 전장에 로봇 병사가 등장하는 셈이에요.",
         "score": 0.6,
         "macro": [],
-        "n": 13,
+        "n": 5,
         "arts": [
           {
-            "t": "‘K-전력기기’ 수출 5년 새 2배 껑충…무역의 날 수출탑·포상 대거 수상",
-            "s": "전기신문",
-            "u": "https://www.electimes.com/news/articleView.html?idxno=375698"
+            "t": "中, 군사용 휴머노이드 첫 공개…’로봇늑대’와 협동작전 수행",
+            "s": "연합뉴스TV",
+            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84QmJDTmY3RG5Wbk9QS0lRaFdET2VRSnpJVlJWSFp6bTlDTjBEOVJXOVNiRjl6dEowcldCem5mcW1qaEpnM251MXNPSW9JTmtlamFfR0k3VUxzTlBGN2N6cDVkUVlFZDg?oc=5"
           },
-          {
-            "t": "수출 1조달러 넘어 새로운 도약…정부, 新무역·통상비전 제시",
-            "s": "전기신문",
-            "u": "https://www.electimes.com/news/articleView.html?idxno=375689"
-          },
-          {
-            "t": "전력기기 분야 첫 산업훈장…전기산업 발전 주역 34점 포상",
-            "s": "전기신문",
-            "u": "https://www.electimes.com/news/articleView.html?idxno=375687"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "젠슨 황 미 의회 청문회와 밀반입 시인",
-        "easy": "젠슨 황 엔비디아 최고경영자가 미 상원 청문회에 출석해 엔비디아 칩의 중국 밀반입 가능성을 공개적으로 인정했습니다. 다만 고의성은 없었다고 해명했지만 미 양당 의원들은 진술의 신뢰성이 낮다고 강하게 압박했는데요, 이 과정에서 개인적인 논란까지 겹치며 곤욕을 치렀습니다.",
-        "score": 0.6,
-        "macro": [],
-        "n": 13,
-        "arts": [
-          {
-            "t": "트럼프, 젠슨황 손절 수순?...\"엔비디아 중요하지만 의원들 옳은 일 해야\"",
-            "s": "JTBC",
-            "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Dc1hvWEpOX2lkZG41Sk5Mejk2eTlFS25FTDRfbEMteGpPbWRvM2ZxSTJWd2hyYURSZ3ZraFg1cXpqcjl5QUdjZndRbWliSHV1MllIVw?oc=5"
-          },
-          {
-            "t": "젠슨 황, 엔비디아칩 중국 밀반입 첫 인정…앨리스 황 ‘구명’ 시도까지",
-            "s": "한겨레",
-            "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jYVBaV1ZUQTFHRnkwb3J6aDBTOC1KZFNGYjQ0UjY5MlZaTm5LcXRVVHl3bTZ2clEwT2ZTSEVDVjd2TkNYYmZoaEtmdE04cXJDNDQ3NFBsMzdvSWV4bjVpRHFUOFRkVnFCR3k3UTIzQQ?oc=5"
-          },
-          {
-            "t": "\"미 상무, 엔비디아 밀수 수사 방해‥FBI에 사건 이첩\"",
-            "s": "MBC 뉴스",
-            "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5POHZEbXJXNmo2SHd2am5NNjJJRkx0bFFTNERISXNuNWQxU2tIT3VBMXFOazdjYXhQMWFYUEFHX1ZwT01EUkdDT2hQSFhkNWFsc0NQRGJIcXA4UHZLWWNnN3ZQMm5TT1FrZnR3V2pjam41bXJH0gF0QVVfeXFMTjFqLTVreVkwa01hWTVSYXZ1X2w2MkQ3R1JPdllkUnlRS1gtZlUzR0RQQnVTYXlNd2h5ZlNyajZlNWt2RmE0dEkxZHB2QVJrdFRSYTlGdVBLMkRiV1RmVDJTMlhmV2dtbHdiZzJRU0E4Sm9ZNE4?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "중국 군사용 휴머노이드 로봇 공개",
-        "easy": "중국이 군사용 휴머노이드 로봇을 처음으로 공개했습니다. 로봇 늑대와 협동 작전을 수행하는 모습을 선보였는데요, 인간과 로봇의 유대 관계 규제 논의가 나오는 가운데 미래 전장의 양상을 바꿀지 주목됩니다.",
-        "score": 0.6,
-        "macro": [],
-        "n": 6,
-        "arts": [
           {
             "t": "[글로벌 밀리터리] 中, 군사용 휴머노이드 첫 공개⋯인간형 로봇까지 전장 투입 모색",
             "s": "포커스온경제",
             "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xSGp1WENNQlR3bjJYbWEwNk1vTVB5aWVEWmtfYVNueTRweHFvSVJ3ZFdERXNodUN1bng0RHJaWkFwazhaOC1QbWtQOFR3eVBFeVA3WXVsU3hOVHdtMDZn?oc=5"
           },
           {
-            "t": "AI : 중국, 인간과 로봇 '유대 관계' 규제 나선다",
-            "s": "BBC",
-            "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9OcXZsd3hJbElJMFBOOVFfSE13MHlVdm1VS1U1clVRQ0YyOWxteFVsTzRzdVIza0dCdGgtYnpnbGF3WjdvRWV5OGxfRl9kb0VxOEdtSXZpZGtNRDZ2c2fSAWNBVV95cUxNVXBCZ3FnZkppSm41UGN1ZktFWXp3MkpHNkZXLXhZTHdwTmxnRHZ5Y3k4ZF94Ynd1bHB3LXY0TFpVN1pRRWJqMXBqYjhJeENYczdBYVltSG5ISW1PeVY0UEJSU0k?oc=5"
-          },
-          {
-            "t": "[영상] 중국, 로봇 늑대 지휘하는 휴머노이드 병사 공개…미래 전장 바뀔까",
-            "s": "지디넷코리아",
-            "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4OE1jRngwV0hNWkVrd01oSUxLWG8ybGJZS1lTeFZ5RjZ0OXE4aUN0bVJkQVRsaVJTYUJmVFIwX2lVQnc0eFBEZEd3WFJ1dk1PamxqejhR?oc=5"
+            "t": "“포복하고 로봇늑대 지휘”…中, 휴머노이드 병사 첫 공개",
+            "s": "동아일보",
+            "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8tc3k0TWhTU3Y0cHE2ZUZtTDM5UlE4blcxOEdZb09oWFJoWmtNMnJQZFFLWUdMZmRISzFJQ2ZxRVJ1MzJmT25TaFByWTlMTU10bmtfSHBOZG5vQXhHVWpVTWtfb01meTBQTXZ1THo0Zy11MFnSAWZBVV95cUxQZVBQRC1ZY25TM1EySUVHWC1PUUFxUXRMNDBmQjJvQ2VYYU95c0M4YThvUF92anVGYUkwZ1hfT3JONThZbkx0X2V4RHhtMnlCZ09nSGIxZ241QmY1cXBma1ZzbExacXc?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "한전 디지털학습 지원사업",
-        "easy": "한국전력이 취약계층 초등생을 위한 디지털학습 지원사업을 펼쳤습니다. 초등학생 70명에게 학습기기를 지급하고 장학금을 수여했는데요, 디지털 교육 격차를 줄이고 취약계층 아이들의 학습 환경을 돕기 위한 활동입니다.",
+        "title": "코스피 오픈AI발 급락",
+        "easy": "오픈AI의 매출 성장 둔화 소식에 7거래일 연속 상승세를 달리던 코스피가 5% 넘게 급락했습니다. 프로그램매도호가 일시효력정지인 사이드카까지 발동되면서 투자 심리가 크게 얼어붙었다는 말이에요.",
         "score": 0.55,
-        "macro": [],
-        "n": 4,
+        "macro": [
+          "코스피"
+        ],
+        "n": 8,
         "arts": [
           {
-            "t": "한전, '디지털학습 지원사업' 장학금 수여",
-            "s": "에너지데일리",
-            "u": "https://news.google.com/rss/articles/CBMickFVX3lxTFBUMk1sdXBKRW1xWDVzNV9ONzdjcWJlb01zaEJrQjRIOFhLS3M1akJidHlwTE11dHM0dHRYb043OGN2MWlpVC1YUzU5ZnMwN0dJSnNTMkc1VVhSejRvNVJHUGlhMGU0QWV3U0pZclN6SXVCdw?oc=5"
+            "t": "[속보] 코스닥 이어 코스피도 매도 사이드카…4%대 급락",
+            "s": "한국경제 증권",
+            "u": "https://www.hankyung.com/article/2026120400207"
           },
           {
-            "t": "한전, 취약계층 초등생 70명 디지털 교육 지원",
-            "s": "에너지안전신문",
-            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1xTHlQcFQ3QmQxY1lJaWM3b19pc2FGRmdVbWU1UTBGWi15NjFCVEEtNW8yMzV5cXRuNUpKWmxlSjlNNWdBTGVIRWxWblJaUVVwTVgzckE2ZUNEVVo3UWFLTjZ4NkI?oc=5"
+            "t": "'검은 금요일' 코스피, 5% 급락…7거래일만에 상승세 꺾여(종합)",
+            "s": "연합뉴스 마켓+",
+            "u": "https://www.yna.co.kr/view/AKR20261204135100008"
           },
           {
-            "t": "한전, 취약계층 초등생 대상 ‘디지털학습 지원사업’ 장학금 수여",
-            "s": "팍스경제TV",
-            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vU2hRcmNfNVk3WFhtWlNKZmpXM3FQaHJkbEttMlJTZkE5Nmk1X2ZyLWVEVlZhLU5oTmpXMUpsQVMzRWZ3SDZ5eldjQjlSOFFPendVcEtNQkRTMjFPNmFuS0dqX2N5cmFV?oc=5"
+            "t": "삼전닉스, 4~7%대 급등하다 6% 급락…7일만 상승세 꺾여(종합)",
+            "s": "연합뉴스 마켓+",
+            "u": "https://www.yna.co.kr/view/AKR20261204041351008"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "기후부 내년 예산 25조원 확정",
-        "easy": "내년도 기후에너지환경부 예산 및 기금이 25조 1986억원으로 최종 확정됐습니다. 이는 올해보다 15.8% 늘어난 규모인데요, 전력망 확충과 전기차 43만대 지원 등이 반영되면서 역대 최대 에너지 예산이 마중물 역할을 할지 기대를 모으고 있습니다.",
+        "title": "AI발 암호체계 위협 대응",
+        "easy": "인공지능 기술이 발전하면서 기존 암호 체계의 안전성을 위협하고 있습니다. 이에 미국 빅테크 기업들과 정부가 공동 경고에 나서고 한국 정부도 PQC 전환 가이드라인을 준비하는 등 대응에 부심하고 있다는 겁니다.",
         "score": 0.55,
         "macro": [],
-        "n": 4,
+        "n": 6,
         "arts": [
           {
-            "t": "(사설) 역대 최대 에너지 예산, ‘마중물’이 ‘낙수’로 이어지려면",
-            "s": "전기신문",
-            "u": "https://www.electimes.com/news/articleView.html?idxno=375682"
+            "t": "AI발 암호체계 위협…美 빅테크 8곳 공동 경고",
+            "s": "더페어",
+            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93Y1lUX3dpUE5WTXg4Z2JzYWZzbGN0NWZFNUx2RmRtQ3hPeFRlNm5HNE5MRVJIQVpFdXVucmo5M3RTTzY0azZ5Qm1nMWplVV9WdjNuemF0U3lBTENiWFNGby1TYzBuLTZQVDdZNmJXRmPSAXRBVV95cUxOREkwY1Q3LWdXeFRIaWU1MndTQkd4WW9qdVF6UGpYaVdFTVBFaXpoakVaZnhWYVE5X2tvWDM2eU9FS1A0dUxKRVFpRkdvS2dTOFRWUmNXYXhEamo1czFDRmpMS19WekNjVlpuTVpac0ZoYWk3NQ?oc=5"
           },
           {
-            "t": "기후부, 새해 예산·기금 15.8% 증가한 25조 1986억원 확정",
-            "s": "지디넷코리아",
-            "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81SDZvLXk0d2dOeHNKS0xXdUtfSGFxOXBCTFAtN3gzS05MOXZBYmhOT2JPMjRtTjBjMlE5NVVZXzNPeW9YRUhtbXhnbE1HSU1haFNNcWFn?oc=5"
+            "t": "[특징주] 양자컴·보안주, 암호체계 우려에 상승했다 하락장에 혼조(종합2보)",
+            "s": "연합뉴스 마켓+",
+            "u": "https://www.yna.co.kr/view/AKR20261204038252008"
+          },
+          {
+            "t": "AI發 암호 위협에 빅테크 경고까지…韓정부·업계도 대응 부심",
+            "s": "연합뉴스 마켓+",
+            "u": "https://www.yna.co.kr/view/AKR20261204120500017"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "배터리 3사 미국 ESS 수주",
+        "easy": "배터리 3사가 전기차 라인을 전환해 올해 미국에서 수조 원 규모의 ESS 계약을 따냈습니다. 전력망 환경심사가 완화되면서 추가 수주 기대감도 커지고 있다는 겁니다.",
+        "score": 0.5,
+        "macro": [],
+        "n": 3,
+        "arts": [
+          {
+            "t": "배터리 3사, 전기차 라인 전환해 올해 美 ESS 수조원 계약…전력망 환경심사 완화로 추가 수주 기대",
+            "s": "필드뉴스",
+            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOa3hmZ0FRVXJFaFN3YzRSb3ZKalJIN2FwdjhwWUtWYzlyQVRRQWRtTGp0ZjdkT25LSGo5S3IwckIxaUJrcmxta3lFZGZrOGNOczRUbld4VENNUmZsdUk5c25LSUNBUFhYZTlqU9IBbEFVX3lxTFBOa3hmZ0FRVXJFaFN3YzRSb3ZKalJIN2FwdjhwWUtWYzlyQVRRQWRtTGp0ZjdkT25LSGo5S3IwckIxaUJrcmxta3lFZGZrOGNOczRUbld4VENNUmZsdUk5c25LSUNBUFhYZTlqUw?oc=5"
+          },
+          {
+            "t": "K배터리 수익성 높은 ESS로",
+            "s": "중소기업신문",
+            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XYkFRRkJSNS1YNHVOazkxck9RMVc4anRGdmd4MS1pc1cwcnhka2NocC1Tak9YZVQwM0lVQjJweW42aWlaZDE2WEhCaF9JVlEwVU5xaS01ZVY5QmdjWGJKb1lOYS1idU9OR1UyWA?oc=5"
+          },
+          {
+            "t": "[워싱턴 인사이트] “한국 기업, 2035년 미국 ESS 시장 최대 85% 차지 전망…중간 공정·피지컬 AI도 주목”",
+            "s": "VOA 한국어 홈페이지",
+            "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5jUV9WVkU2aXNXMjNoMHQzZ2xoNzRwQW5VU0JMbk9rVm9fYmFxXzJEempMUE5xU1g2d3BVMXJPcVgwVDVqUW1wbWxEdWxKaW53MnhZ0gFTQVVfeXFMTmNRX1ZWRTZpc1cyM2gwdDNnbGg3NHBBblVTQkxuT2tWb19iYXFfMkR6akxQTnFTWDZ3cFUxck9xWDBUNWpRbXBtbER1bEppbncyeFk?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "기후부 내년 예산 확정",
+        "easy": "기후에너지환경부의 내년 예산이 25조1,986억 원으로 확정되었습니다. 전력망 확충과 전기차 43만대 지원 등 전력 및 용수 인프라를 확대하는 데 쓰일 예정이라는 겁니다.",
+        "score": 0.5,
+        "macro": [],
+        "n": 3,
+        "arts": [
+          {
+            "t": "기후부, 2027년도 예산 25조1,986억원 확정",
+            "s": "인사이트에너지뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5OZ1J0R0hJazhDWDdCS1NRSkpfNHpMeks5SGk0YWdWTUQwdWVpbTNxd0E1YUxKYVNhU2ZvUnE4N2FfQ1E3dFZfdkExa3h0ZmRxVzZEeFo0R0p1VVZLaEdtYWwwYUF3SW_SAWtBVV95cUxPUXltYTJHQTd5TGdQay1SZFNMaEFvQnduVXM4LS00aUZjSkh5aUR1Z1ZZQVd2cEkzNUE4WUxMdE56TnNFY1IzQUl2N1VrN2pQWDd6eE9NOHFwdktWaE01TFRIbmk0aHZlUTUzYw?oc=5"
           },
           {
             "t": "내년 기후부 예산 25.2조…전력망 확충·전기차 43만대 지원",
             "s": "전자신문",
             "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1KT0RnUXpxMHZDTDhxdFRiRWxRZF9iSmdRTTRhckFZbXNjbjZ5N1ZGT0hOcXhmUlZsQUFoUHhFTUhHRnY5NWFYTmtLNGR2QQ?oc=5"
+          },
+          {
+            "t": "내년 기후부 예산 25조1986억원 확정…전력·용수 인프라 확대",
+            "s": "머니투데이",
+            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16T2xydTVoZXlqVk9EanJvaW1QRDlBMGdGTHI4cV9DZzdCUG5DMzlfNnZGTWtHRGt3RFdyYUdsOENveU1FTC13ZENORVBZNlp6ck1oeDcxMFVkclgwdzBTcGVpMlBjbWVUQVU1OHhfRVLSAXBBVV95cUxNek9scnU1aGV5alZPRGpyb2ltUEQ5QTBnRkxyOHFfQ2c3QlBuQzM5XzZ2Rk1rR0Rrd0RXcmFHbDhDb3lNRUwtd2RDTkVQWTZaenJNaHg3MTBVZHJYMHcwU3BlaTJQY21lVEFVNTh4X0VS?oc=5"
           }
         ]
       },
       {
         "seat": "거시",
-        "title": "트럼프 연준 의장 압박과 금리 인하 요구",
-        "easy": "도널드 트럼프 미국 대통령이 케빈 워시 연준 의장과 통화를 가졌습니다. 미국 경제가 강하다는 이유를 들어 인플레이션에 짓눌리지 말고 금리를 내려야 한다고 공개적으로 압박하고 나섰는데요, 다음 주 열릴 에프오엠시를 앞두고 연준의 결정에 어떤 영향을 줄지 주목됩니다.",
+        "title": "트럼프 연준 의장 금리 인하 압박",
+        "easy": "도널드 트럼프 대통령이 케빈 워시 연준 의장과 통화를 가졌습니다. 다음 주 FOMC 회의를 앞두고 금리를 인하해야 한다고 공개적으로 촉구하고 나섰는데요, 인플레이션 우려 속에서 연준의 결정에 어떤 영향을 미칠지 주목됩니다.",
         "score": 0.3,
         "macro": [
           "금리",
           "연준"
         ],
-        "n": 8,
+        "n": 5,
         "arts": [
           {
-            "t": "달러, 20개월 만에 최고…고용지표·금리 인상 앞두고 주간 강세 전망",
-            "s": "인베스팅 외환",
-            "u": "https://kr.investing.com/news/forex-news/article-2199206"
-          },
-          {
-            "t": "골드만삭스가 고객 549명에 물었더니…연준 최종금리 4.5% 이하 압도적",
-            "s": "연합인포맥스",
-            "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jeUV1Y2ptMnJGM3g1eXRnVE56ZXM5YWtaWjdHVUhnQ1VOTlZIN3lfZHdKUmJrd0ZPUTlnVVByUkJpcmFZX3pmUkRBMTB0eDB5Qk5HV1hfMjI2d2ludWRTTUEyYjFSSTRGdE5NUDFmVVBmZzBB0gF0QVVfeXFMTmN5RXVjam0yckYzeDV5dGdUTnplczlha1paN0dVSGdDVU5OVkg3eV9kd0pSYmt3Rk9ROWdVUHJSQmlyYVlfemZSREExMHR4MHlCTkdXWF8yMjZ3aW51ZFNNQTJiMVJJNEZ0Tk1QMWZVUGZnMEE?oc=5"
+            "t": "트럼프, 워시 연준의장과 통화…다음주 FOMC 앞두고 금리 인하 촉구",
+            "s": "아주경제",
+            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KREgtbVo3OWJmaXd0Rk83aVdvNmpWUEFCOWVSemlMRWp2SGFWYkJIOVJGbXppejFXV25rSV9MUjR6dzdQZ0FDRExyTDZjRjFrclhYVU9mcUJpd9IBWEFVX3lxTE94RXdTbUVOamdPUzdONHp0ZndVejJKNzFzc0d0d0RpZ1FYMkhqZVRSSHgtdTFyZUVOVXlsQVZzTk9aV3JmYUdpVy1iUzlISlhILVNzc3MxZFQ?oc=5"
           },
           {
             "t": "트럼프 \"연준의장과 통화…'인플레 입스' 말고 금리 내려야\"",
             "s": "연합뉴스",
             "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Pa21XMUJOTmpNdUZhV2cweS1kUjNQZWlJLXg1dFpLZDBLVGkzVl9pd21CYVhfRmR5TFNWNEZKd1I5UzNyUjlZMkRZUFZ2Sl9lN0lkbF9PdHdMcTTSAWBBVV95cUxPUzZZa2RHRVhfTkFlbFNxY2VIZk5zNk9JR3RJbTNCZXIyNTRRTkR4RThGbmhtNDE3X3QxSlBJTE1NazNpNHo5LTNUR1AydkctdjNkdkRVN1NHaTIwYTMyYnQ?oc=5"
+          },
+          {
+            "t": "트럼프 “워시 연준 의장, 금리 결정 앞두고 내게 전화”",
+            "s": "Investing.com 한국어",
+            "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MZTBEeUplZFpQd2UxbmxTSzIyazNfR2lHNHVaVWdUMXZ2WHF5WnA1THVVZ0ZnaGtsOXFnVUpMTF9neDVDLXBrTXl5bzhlb2FkSXdBMjZtb1RBNkZrakZ2RGFSTmxxWnlrOGc?oc=5"
           }
         ]
       },
       {
         "seat": "거시",
-        "title": "누버거 CIO \"연준, 12월·1월 금리 인상한 뒤 3월에 또 할 수도\" |",
-        "easy": "",
-        "score": 0.1,
+        "title": "인도 중앙은행 금리 인상",
+        "easy": "인도 중앙은행이 기준금리를 50bp, 즉 0.5%p 깜짝 인상했습니다. 인플레이션 압력에 대응하기 위한 조치인데요, 4년여 만의 빅스텝이라는 점에서 시장에 적지 않은 부담을 줄 것으로 보입니다.",
+        "score": 0.15,
         "macro": [
-          "금리",
-          "연준"
+          "금리"
         ],
-        "n": 1,
+        "n": 2,
         "arts": [
           {
-            "t": "누버거 CIO \"연준, 12월·1월 금리 인상한 뒤 3월에 또 할 수도\" |",
-            "s": "연합인포맥스",
-            "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1wRzFhTWVrakJLYjRoUVJLSFlDQWlzUDhDc2FCUGRSZXFPR2lsZjlRWF9GRVoyMnp2S1ZMajk1amJsQnE0R0FsTHE0WXZqY3ZJalN0cTFzUVJWS0xSYWMzTGthSVhYSFFCRW10VFJpVy1YR0Vt?oc=5"
+            "t": "인도 중앙은행, 기준금리 50bp 깜짝 인상…인플레 압력",
+            "s": "KB Think",
+            "u": "https://news.google.com/rss/articles/CBMickFVX3lxTFBxNlM0R2lBRTRUaTBIVTlyZENTVEppV2pURnFmYWQwTndXOXd1RzJaZXV6RERxYVUwaVItNmVaUk9KZGtCVjlRMjlyS2JWZmc0V3g0V0N2RHdBVHdJTTM4QS1heEh4RXlxSVdYcnZDdGpMQQ?oc=5"
+          },
+          {
+            "t": "인도 중앙은행, 기준금리 0.5%p 인상…4년여 만의 ‘빅스텝’",
+            "s": "서울경제",
+            "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1lTF9LdjVuZDdhazJrUHBCbzhsX3RqTHhXTlc3enVPUUkzQ3NnYlNwclJEYWJYdmpXelVLdTVHRzd1NlBxcVQ5N3VjUXdlSUNvN2fSAVNBVV95cUxOWkpRZ3B0eEFQTlpIb19UeEZJeGw4MWxuVF9oYXFLWW5xMmdyNjF0ekhGRUQ4aGI1dWV3Q21oN0QyUmtIZFVNQ3Z5NVY3YXFmbDBURQ?oc=5"
           }
         ]
       }
     ],
-    "source": "v2_secretary/결과/갱신/2026-12-04_1606.json"
+    "source": "v2_secretary/결과/갱신/2026-12-04_2108.json"
   },
   "flows": {
     "day": "2026-12-04",
@@ -1778,14 +1785,16 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-04",
-      "start": "2026-12-04 20:30:27",
+      "start": "2026-12-04 21:08:42",
       "by": "github",
       "where": "GitHub",
-      "mode": "indicators",
-      "end": "2026-12-04 20:30:44",
-      "secs": 17,
+      "mode": "refresh",
+      "flows_retry_exit": 0,
       "indicators_refresh_exit": 0,
-      "calls": 0,
+      "end": "2026-12-04 21:10:50",
+      "secs": 127,
+      "exit": 0,
+      "calls": 3,
       "result": "ok"
     },
     "last_auto_run_source": "v2_secretary/data/auto/runs.jsonl",
@@ -26286,12 +26295,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 8번 · 장부 새 줄 22개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 18.3초",
+        "line_out": "내보냄: 오늘 받기 9번 · 장부 새 줄 22개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 18.3초",
         "metrics": {
-          "in": 8,
+          "in": 9,
           "out": 22,
           "calls": 0,
-          "secs": 161.4,
+          "secs": 173.0,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -26766,9 +26775,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1467초 · AI 89콜 · ok · 그 뒤 낮 갱신·지표만 7번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1467초 · AI 89콜 · ok · 그 뒤 낮 갱신·지표만 8번",
         "metrics": {
-          "in": 8,
+          "in": 9,
           "out": 1,
           "calls": 89,
           "secs": 1467.0,
