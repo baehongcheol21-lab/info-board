@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-05",
-  "generated_at": "2026-12-05 11:53:01",
-  "made_iso": "2026-12-05T11:53:01+09:00",
+  "generated_at": "2026-12-05 12:08:48",
+  "made_iso": "2026-12-05T12:08:48+09:00",
   "freshness": {
     "lines": [
       "실패 단계 1개",
@@ -12,7 +12,195 @@ window.PANEL_DATA = {
     "pc_locked": "",
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
-  "refresh": {},
+  "refresh": {
+    "tag": "1206",
+    "made_iso": "2026-12-05T12:06:51+09:00",
+    "new": 187,
+    "news_new": 168,
+    "calls": 2,
+    "error": "",
+    "times": [
+      "1206"
+    ],
+    "picks": [
+      {
+        "seat": "뉴스",
+        "title": "SK하이닉스 뉴욕 공장 철회",
+        "easy": "SK하이닉스가 미국 뉴욕주에 짓기로 했던 450억 달러에서 60조 원 규모의 낸드 공장 건설 계획을 철회했습니다. 트럼프의 대중국 규제와 중국 허가 문제 등이 겹쳤기 때문인데요. 쉽게 말하면 대규모 해외 투자 계획이 규제 벽에 부딪혀 백지화된 셈이에요.",
+        "score": 0.7,
+        "macro": [],
+        "n": 8,
+        "arts": [
+          {
+            "t": "SK하이닉스, 뉴욕 공장 철회설에 \"확정된 바 없어\"…ADR 5%대 급락",
+            "s": "연합인포맥스",
+            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5eWlObmNoX0hPUmVGYXpwZnFaaFk1SmZwcjhRUllXaHE4ZVlUNEZFMXZzOHVjU1laUEtrdXNXTmtSU0JPcTk2TUZrcFNMaEVFM3lsaWZNNGhGRU96VWRVVjMxSHFWTGhvWkhzWEdsZ2g?oc=5"
+          },
+          {
+            "t": "\"SK하이닉스, 60조 미국 공장 계획 철회\"",
+            "s": "JTBC",
+            "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Fa3NETUp4NXlkZW5QU1RyTG16OTJkdUNrYWNNWDd4V0trb0Zicm44V0NZZVQ1ZFU5LXptalhOVWdtS2FuSFc0dndvVzBvWHJqVmIyRQ?oc=5"
+          },
+          {
+            "t": "\"SK하이닉스, 美뉴욕주 450억달러 낸드 공장 계획 철회\"",
+            "s": "연합뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1OTnduZ1RtTlJ4OGdFeS0yRG9haWJqS05wa1NtR0RGNDFRZDdwN0lSNTN0OHZkaC1HOGNieWI0SmZwdkFZQ19LcXdKeWVfY2tELXRKYzFRakpKWUk?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "뉴욕증시 AI 악재 급락",
+        "easy": "엔비디아의 분기보고서 제출 지연 전망과 오픈AI의 매출 부진 보도 등 인공지능 관련 겹악재가 터졌습니다. 이로 인해 뉴욕증시가 하락하고 나스닥이 2.4% 내리는 등 크게 출렁였는데요. 쉽게 말하면 AI 대표 기업들의 악재가 증시 전체를 끌어내렸다는 셈이에요.",
+        "score": 0.7,
+        "macro": [],
+        "n": 7,
+        "arts": [
+          {
+            "t": "뉴욕증시, 엔비디아·오픈AI 겹악재에 하락…나스닥 2.4%↓(종합)",
+            "s": "연합뉴스 마켓+",
+            "u": "https://www.yna.co.kr/view/AKR20261205008951072"
+          },
+          {
+            "t": "엔비디아·오픈AI 겹악재에 뉴욕증시 급락…나스닥 2.4%↓",
+            "s": "조선일보",
+            "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMXVGbzRzSGRWdDlTb1BhUmVJWHFTeEVLTm9vckJfZDNzMU9SMlpNZTlLeHRfck5mWWxYLXdHazdVdVN6U25ESUpvMU02UEE3bnVlNnc1YUM0bVJGdG5QWnVNVjBvY25WZEJIcVBnR3hTUXBYZ3Q2RlRab2R6THlqU3VUblBua2d3MTFZSVFn?oc=5"
+          },
+          {
+            "t": "엔비디아·오픈AI 잇단 악재…나스닥 2.37% 급락",
+            "s": "JTBC",
+            "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Va0lyWF9pOUR3T25tNEtMYW03SmQ1MlJnV2F1OEQwd2xuT3loWGtRWVZNN3owdW5sSl8xSUJDLU1sUnJvN3p2UXdLdTQ4Mmh2eFhnbg?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "TSMC 미국 공장 투자",
+        "easy": "도널드 트럼프 미국 대통령이 참석한 기공식 등에서 TSMC가 미국 반도체 생산에 1000억 달러를 추가 투자하기로 했습니다. 총투자 규모가 3650억 달러에 달한다는 발표가 나왔는데요. 쉽게 말하면 미국 내 반도체 생산 체제를 강화하기 위해 막대한 자금이 투입된다는 겁니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 5,
+        "arts": [
+          {
+            "t": "트럼프 “반도체 지배하는 자가 미래 지배”…TSMC 美 공장 기공식서 연설",
+            "s": "이투데이",
+            "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9UUWI4NVdOYWZuRnJGVEwwUEM2cDZPZnVjZDQzY2tiRG0xTW03WGhlRnV2REY1NVVPT2pjZFN0c2NLSlRvaE1nT1UzUncxaFp1YUllSw?oc=5"
+          },
+          {
+            "t": "TSMC, 美 반도체 생산에 1000억달러 추가 투입…총투자 3650억달러",
+            "s": "블루밍비트",
+            "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE00TTZsalVpVmhkYlQyc0xXWW9sNERONGxtemZnSnhyQ1BiV1Rsa3pXWmd3SGNqa0tkZWU0NE9rNlZleE8tNzV1SjhaX3JWdDZi?oc=5"
+          },
+          {
+            "t": "트럼프·TSMC 회장 “美 투자 3650억달러”…회사 공식자료는 2650억달러",
+            "s": "OBC 뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53ZThONlZqRzlaSHR3el93WEpJbXd2N29tNEJnM1V3UGwwR3FiS3lzMk5EdXhjcTFfZHl4YnJWWUgxNjJrb210YXVPRXBQS1k1R2hJUDUtMEZIaGdOSndsSlRTVG1MMl8tbXc?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "고성능 반도체 수출 호조",
+        "easy": "HBM과 SSD 등 고성능 반도체 수출이 11개월 연속 세 자릿수 증가를 기록했습니다. 전체 수출의 하방을 든든하게 받쳐주는 역할을 하고 있는데요. 쉽게 말하면 고성능 반도체가 수출 실적을 크게 견인하고 있다는 겁니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 5,
+        "arts": [
+          {
+            "t": "HBM·SSD 수출 11개월 연속 세 자릿수 증가…고성능 제품 경쟁력 주목",
+            "s": "서울경제TV",
+            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBXM2dJRlNLaXdERG1uNklrVzhMam80UFlnZFNJbE01bXNMdnpwUTFNVmVaVThfVndfWC1PeEI5TDhOLXBwR0I1WGNGTGlabm1WYk1Sc0w5RU81c2J5OTdCUUN2MFk?oc=5"
+          },
+          {
+            "t": "HBM·SSD 수출 11개월 연속 세 자릿수 성장...고성능 반도체가 수출 견인",
+            "s": "M이코노미뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBXT3l4emxvQmRfQW1LQXlsblFpV0xNeVlQSFRuLTctYkx2eVBGaWhYU1BvNlY3V3hQRkYzNHFhc1BXQWhhZkx4VHRTZzgzNUJWYzczSlN6MkFhX0hlUElvTWIwYkQwZEU?oc=5"
+          },
+          {
+            "t": "HBM·SSD 수출 11개월째 세 자릿수 성장…고성능 반도체 경쟁력 입증",
+            "s": "산경투데이",
+            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1CRngzRmhuQlhlczhlUE1yR2JISTRaMlVPUVk0MVZhLU02dXRZYU0zdFZPTGxCYkVsajRiUmdDTnNlUU5zV2FjMzMxZmJkS1A1OVg0bmlWVEF3RzAteERTcGUzc0VNY2tGRTd6OHRfWjDSAXRBVV95cUxQLVcwdGQwTnprZE1pQ0RIS2tHbDkxQ0FlRHVnblJvX1RwakxUMmFXekhOYlZWaXFEVm5FQTdrYmZodEhJQjRQN19od2h3b2RSWFIzM1pLSUU1Z19DVC1CMlRscmJzVzIwOHlMOE9aOWRJams2VQ?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "엔비디아 보고서 연기",
+        "easy": "최고경영자 위기를 겪고 있는 엔비디아가 내부 통제 결함으로 인해 분기 보고서 제출 마감 시한을 넘길 것으로 보입니다. 이 소식이 전해지면서 주가가 7퍼센트대 급락을 맞았거든요. 쉽게 말하면 재무 통제 문제 때문에 주가가 크게 흔들렸다는 겁니다.",
+        "score": 0.55,
+        "macro": [],
+        "n": 3,
+        "arts": [
+          {
+            "t": "엔비디아, 분기보고서 제출 마감시한 넘길듯…주가 7%대 급락",
+            "s": "연합뉴스 마켓+",
+            "u": "https://www.yna.co.kr/view/AKR20261205005600091"
+          },
+          {
+            "t": "내부 통제 결함 드러난 엔비디아, 분기 보고서 제출 연기",
+            "s": "머니투데이",
+            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pZjlQQ3ZORlVwZi1IYzJRamU0bW90c3FibDYxUGJVbFN2UXpPUXhuUlNsSjBXY2tzVXNnUkxqV1NPcXphWE9UVk9EUThiOXdiVkhTSFNvNW1Cbk1vaTlsY21INTl4bTBr0gFuQVVfeXFMUENXb3JIUUk3MWllQk5EZ2VmVGR5XzVPTEZPcVRBMnJNQnEyRDFxcmRrTDgwR1dNcnhOWWljS3B4bldOZlJ1dUp5MVZMZkQ2ZndibkpjMldqWHc5SFVSVmNHUHZEUzhmTU9DNU4tOEE?oc=5"
+          },
+          {
+            "t": "엔비디아, 젠슨황 파장에 분기보고서 제출연기…\"재무통제 중대결함\"(종합)",
+            "s": "연합뉴스 마켓+",
+            "u": "https://www.yna.co.kr/view/AKR20261205005651091"
+          }
+        ]
+      },
+      {
+        "seat": "거시",
+        "title": "트럼프 연준 금리 인하 압박",
+        "easy": "도널드 트럼프 미국 대통령이 연방준비제도의 기준금리 결정을 앞두고 금리를 낮춰야 한다고 압박했습니다. 연준의 사고방식이 잘못됐으며 경제성장률이 20%에 달할 수도 있다는 주장인데요. 쉽게 말하면 트럼프가 금리를 내려야 한다고 강하게 요구하고 나선 셈이에요.",
+        "score": 0.3,
+        "macro": [
+          "금리",
+          "연준"
+        ],
+        "n": 9,
+        "arts": [
+          {
+            "t": "트럼프, 연준 금리결정 앞두고 인하 압박…\"사고방식 잘못돼“",
+            "s": "월요신문",
+            "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1icl9JUUZmXzc1NWVMdWpSTHhxMU9sR01RZnk0NUtZMlhaRlAzUXpBVWZNMDk0aFIxVU8tZW1mb09xQXFtOXpvZ2dKLTIzajNJT0JiR190QnJ1cEdoc0J0R214d0htM01OZGc?oc=5"
+          },
+          {
+            "t": "트럼프, 연준 금리결정 앞두고 \"금리 낮춰야…사고방식 잘못돼\"",
+            "s": "연합뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3S0dxckVkbkZQRnMtU0NOcklfYm1vRk1JSVJwcUNzT1dWYUkzaWxtSEVWVnJHSkFSRnAyaEJnSnd6cnlHTmNZNnd6SHdVek5NQzlHTHQ0ajA4dVHSAWBBVV95cUxQa3BFYzEwYzkxM2hReWUtRkI5ZkZHekVtLVZBN2QwTFNuMWdyN2tLdXFsdjNvSklaSlBpRUdrdDdreWR3ZUFBRnByWEw2RTN1UXk3YVdDNFV3ZlNicVl5a3k?oc=5"
+          },
+          {
+            "t": "트럼프 \"연준, 금리 내려야…경제성장률 20%도 가능\"",
+            "s": "연합뉴스TV",
+            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15dDk5eVBDMFlTcVBCdWVCRjNvaEVYZkM2NGlMR2djYmtWR1J6ZC1xM0NJUUQ3WnJVbGZDUkRqOEFMNkJkbXVhaEFnbmxWOWV0U2ZwTVRkWUxXWVlGbmh0VnpPYU1NUTg?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "거시",
+        "title": "미국 증시 야간거래 도입",
+        "easy": "미국 주요 증권거래소들이 야간거래를 도입하면서 주식시장 거래 시간이 하루 23시간으로 확대되었습니다. 서학개미들이 밤낮으로 매매할 수 있는 길이 열린 건데요. 쉽게 말하면 미국 주식을 거래할 수 있는 시간이 훨씬 늘어났다는 말이에요.",
+        "score": 0.25,
+        "macro": [
+          "증시"
+        ],
+        "n": 2,
+        "arts": [
+          {
+            "t": "美증시, 6일부터 야간거래 도입…하루 23시간 거래",
+            "s": "연합뉴스 마켓+",
+            "u": "https://www.yna.co.kr/view/AKR20261205027400009"
+          },
+          {
+            "t": "“밤잠 설치던 서학개미 희소식”…한국서도 美증시 낮 11시 매매 가능",
+            "s": "매일경제 증권",
+            "u": "https://www.mk.co.kr/news/stock/12226831"
+          }
+        ]
+      }
+    ],
+    "source": "v2_secretary/결과/갱신/2026-12-05_1206.json"
+  },
   "flows": {
     "day": "2026-12-05",
     "same_day": true,
@@ -1627,14 +1815,16 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-05",
-      "start": "2026-12-05 11:52:49",
+      "start": "2026-12-05 12:06:51",
       "by": "github",
       "where": "GitHub",
-      "mode": "indicators",
-      "end": "2026-12-05 11:53:01",
-      "secs": 12,
+      "mode": "refresh",
+      "flows_retry_exit": 0,
       "indicators_refresh_exit": 0,
-      "calls": 0,
+      "end": "2026-12-05 12:08:48",
+      "secs": 117,
+      "exit": 0,
+      "calls": 3,
       "result": "ok"
     },
     "last_auto_run_source": "v2_secretary/data/auto/runs.jsonl",
@@ -22411,12 +22601,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 3번 · 장부 새 줄 11개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 15.1초",
+        "line_out": "내보냄: 오늘 받기 4번 · 장부 새 줄 11개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 15.1초",
         "metrics": {
-          "in": 3,
+          "in": 4,
           "out": 11,
           "calls": 0,
-          "secs": 39.3,
+          "secs": 51.2,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -22891,9 +23081,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1317초 · AI 100콜 · partial · 그 뒤 낮 갱신·지표만 2번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1317초 · AI 100콜 · partial · 그 뒤 낮 갱신·지표만 3번",
         "metrics": {
-          "in": 3,
+          "in": 4,
           "out": 1,
           "calls": 100,
           "secs": 1317.0,
