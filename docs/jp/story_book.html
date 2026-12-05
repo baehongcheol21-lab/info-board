@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>東京の小さな一年 · 일본어 1146단어·표현 · 699한자 전수 연재 리더</title>
+<title>東京の小さな一年 · 일본어 1390단어·표현 · 699한자 전수 연재 리더</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
@@ -398,11 +398,14 @@ body.hide-ko .block-ko { display: none; }
 .w-hit:hover .w-inline-read, .w-hit.active .w-inline-read { color: #e2effc; }
 body.hide-ruby .w-inline-read,
 body.hide-mark .w-inline-read,
-body.hide-known .w-hit.is-known .w-inline-read { display: none; }
+body.hide-known .w-hit.is-known .w-inline-read,
+body.hide-n45 .w-hit.is-n45 .w-inline-read { display: none; }
 body.hide-mark .w-hit,
 body.hide-mark .w-hit.active,
 body.hide-known .w-hit.is-known,
-body.hide-known .w-hit.is-known.active {
+body.hide-known .w-hit.is-known.active,
+body.hide-n45 .w-hit.is-n45,
+body.hide-n45 .w-hit.is-n45.active {
   display: inline;
   padding: 0;
   margin: 0;
@@ -412,7 +415,8 @@ body.hide-known .w-hit.is-known.active {
   font-weight: inherit;
 }
 body.hide-mark .w-hit:hover,
-body.hide-known .w-hit.is-known:hover {
+body.hide-known .w-hit.is-known:hover,
+body.hide-n45 .w-hit.is-n45:hover {
   background: var(--accent-soft);
   color: var(--accent);
 }
@@ -512,20 +516,21 @@ body.hide-known .w-hit.is-known:hover {
         <button type="button" class="btn" id="btnKo" aria-pressed="true">한국어 번역 (ㄷ) ON</button>
         <button type="button" class="btn" id="btnMark" aria-pressed="true">단어 강조 (ㄱ) ON</button>
         <button type="button" class="btn" id="btnHideKnown" aria-pressed="false" title="알아요 체크한 단어는 강조를 끕니다 (단축키 ㅂ)">아는 단어 숨김 (ㅂ) OFF</button>
+        <button type="button" class="btn" id="btnN45" aria-pressed="true" title="N4·N5 기초 한자어 강조를 켜거나 끕니다 (단축키 ㅔ)">N4·N5 강조 (ㅔ) ON</button>
       </div>
     </div>
 
     <div class="sb-sec">
       <div class="sb-label">단어·한자·페이지 바로가기 검색</div>
       <div class="search-wrap">
-        <input type="text" id="searchInput" class="search-input" placeholder="🔍 1146단어·한자·뜻·번호 (예: 郵便局, 12)">
+        <input type="text" id="searchInput" class="search-input" placeholder="🔍 1390단어·한자·뜻·번호 (예: 郵便局, 12)">
         <button type="button" id="searchClear" class="search-clear" aria-label="검색 지우기">✕</button>
         <div id="searchResults" class="search-results"></div>
       </div>
     </div>
 
     <div class="sb-sec">
-      <div class="sb-label">화별 목차 (전 22화 · 487단어 + N2 표현 659개 전수)</div>
+      <div class="sb-label">화별 목차 (전 22화 · 487단어 + N2 표현 903개 전수)</div>
       <div class="ch-toc-wrap" id="chTocBar" aria-label="화별 목차"></div>
     </div>
 
@@ -641,7 +646,8 @@ body.hide-known .w-hit.is-known:hover {
       if (typeof s === 'string') return esc(s);
       var activeCls = (state.activeWord === s.k) ? ' active' : '';
       var knownCls = (knowMap[s.k] === 'know') ? ' is-known' : '';
-      return '<span class="w-hit' + activeCls + knownCls + '" data-wkey="' + esc(s.k) + '" data-note="' + esc(s.note || '') + '">' +
+      var n45Cls = (BOOK && BOOK.words[s.k] && BOOK.words[s.k].tier === 'n45') ? ' is-n45' : '';
+      return '<span class="w-hit' + activeCls + knownCls + n45Cls + '" data-wkey="' + esc(s.k) + '" data-note="' + esc(s.note || '') + '">' +
         esc(s.text) + '<span class="w-inline-read">' + esc(s.ruby || '') + '</span></span>';
     }).join('');
   }
@@ -946,6 +952,9 @@ body.hide-known .w-hit.is-known:hover {
     var tag = ev.target && ev.target.tagName ? ev.target.tagName.toLowerCase() : '';
     if (tag === 'input' || tag === 'textarea') return;
     var code = ev.code || '', key = ev.key || '';
+    if (code === 'KeyP' || key === 'ㅔ' || key === 'p' || key === 'P') {
+      ev.preventDefault(); document.getElementById('btnN45').click(); return;
+    }
     if (code === 'KeyQ' || key === 'ㅂ' || key === 'q' || key === 'Q') {
       ev.preventDefault(); document.getElementById('btnHideKnown').click(); return;
     }
@@ -1099,6 +1108,21 @@ body.hide-known .w-hit.is-known:hover {
     } catch (_e) {}
     b.addEventListener('click', function () {
       applyHideKnown(b.getAttribute('aria-pressed') !== 'true');
+    });
+  })();
+  (function () {
+    var b = document.getElementById('btnN45');
+    function applyN45(on) {
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      b.textContent = on ? 'N4·N5 강조 (ㅔ) ON' : 'N4·N5 강조 (ㅔ) OFF';
+      document.body.classList.toggle('hide-n45', !on);
+      try { localStorage.setItem('jp_story_n45_v1', on ? '1' : '0'); } catch (_e) {}
+    }
+    try {
+      if (localStorage.getItem('jp_story_n45_v1') === '0') applyN45(false);
+    } catch (_e) {}
+    b.addEventListener('click', function () {
+      applyN45(b.getAttribute('aria-pressed') !== 'true');
     });
   })();
 
