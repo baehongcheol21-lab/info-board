@@ -1,6 +1,6 @@
 {
   "today": "2026-12-06",
-  "total_events": 942,
+  "total_events": 946,
   "history_file": "scratch/jp_module/jp_history.jsonl",
   "cards": {
     "jp-07": {
@@ -9388,6 +9388,58 @@
       "last_ok": true,
       "next_due": "2026-12-06",
       "level": "learning"
+    },
+    "jp-b45-0070": {
+      "seen": 0,
+      "correct": 0,
+      "wrong": 0,
+      "streak": 0,
+      "wrong_streak": 0,
+      "status": "confirm",
+      "last_seen": "",
+      "last_choice": "",
+      "last_ok": null,
+      "next_due": "",
+      "level": "mastered"
+    },
+    "jp-b45-0057": {
+      "seen": 0,
+      "correct": 0,
+      "wrong": 0,
+      "streak": 0,
+      "wrong_streak": 0,
+      "status": "confirm",
+      "last_seen": "",
+      "last_choice": "",
+      "last_ok": null,
+      "next_due": "",
+      "level": "mastered"
+    },
+    "jp-k0002": {
+      "seen": 0,
+      "correct": 0,
+      "wrong": 0,
+      "streak": 0,
+      "wrong_streak": 0,
+      "status": "confirm",
+      "last_seen": "",
+      "last_choice": "",
+      "last_ok": null,
+      "next_due": "",
+      "level": "mastered"
+    },
+    "jp-b45-0167": {
+      "seen": 0,
+      "correct": 0,
+      "wrong": 0,
+      "streak": 0,
+      "wrong_streak": 0,
+      "status": "confirm",
+      "last_seen": "",
+      "last_choice": "",
+      "last_ok": null,
+      "next_due": "",
+      "level": "mastered"
     }
   },
   "daily": {
@@ -9430,9 +9482,14 @@
       "total": 67,
       "ok": 50,
       "wrong": 17
+    },
+    "2026-12-06": {
+      "total": 0,
+      "ok": 0,
+      "wrong": 0
     }
   },
-  "last_ts": "2026-12-05 14:48:29",
+  "last_ts": "2026-12-06 04:28:35",
   "web_keys": [
     "2026-11-29 23:38:31|quiz_answer|kanji-散|ety_fill|OOOO|true",
     "2026-11-29 23:39:05|quiz_answer|kanji-著|ety_fill|OOOX|false",
