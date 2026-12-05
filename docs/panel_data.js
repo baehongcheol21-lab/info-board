@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-05",
-  "generated_at": "2026-12-05 16:08:25",
-  "made_iso": "2026-12-05T16:08:25+09:00",
+  "generated_at": "2026-12-05 21:10:42",
+  "made_iso": "2026-12-05T21:10:42+09:00",
   "freshness": {
     "lines": [
       "실패 단계 1개",
@@ -13,79 +13,105 @@ window.PANEL_DATA = {
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
   "refresh": {
-    "tag": "1606",
-    "made_iso": "2026-12-05T16:06:21+09:00",
-    "new": 212,
-    "news_new": 191,
+    "tag": "2108",
+    "made_iso": "2026-12-05T21:08:54+09:00",
+    "new": 257,
+    "news_new": 219,
     "calls": 2,
     "error": "",
     "times": [
       "1206",
-      "1606"
+      "1606",
+      "2108"
     ],
     "picks": [
       {
         "seat": "뉴스",
-        "title": "엔비디아 오픈AI 악재",
-        "easy": "엔비디아의 분기보고서 제출 지연 전망과 오픈AI의 매출 목표 달성 난항 소식이 겹쳤습니다. 이로 인해 인공지능 관련 악재가 터져 나오면서 뉴욕증시가 급락하고 나스닥이 2.4% 내렸는데요. 쉽게 말하면 인프라 기업들의 주가가 큰 타격을 입었다는 셈이에요.",
+        "title": "엔비디아 젠슨 황 리스크와 실적 악재",
+        "easy": "최고경영자 위기를 겪고 있는 엔비디아가 분기 보고서 제출 마감 시한을 넘길 것으로 보입니다. 보고 체계에 중대한 결함이 있다는 이유인데요, 오픈AI의 매출 성장 정체 소식까지 겹치면서 관련 주가가 크게 내렸습니다. 쉽게 말하면 AI 관련 겹악재로 인해 뉴욕증시와 엔비디아 주가가 큰 폭으로 하락했다는 겁니다.",
         "score": 0.7,
         "macro": [],
-        "n": 10,
+        "n": 14,
         "arts": [
+          {
+            "t": "엔비디아, 분기 보고서 제출 연기…\"보고 체계 중대한 결함\" |",
+            "s": "연합인포맥스",
+            "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9hanZsaTlFcjlJYmJURElFX0Z2M1llXzl1QlQxUFhhSmdEMUZlT3p5d05vcWhYdjlFQkN0OTF2THdUMW5tdUdwd2pvT0g0Q3RlREhXQy1FanlCblZXUHdDTEZ2N1FoSGVhSFp4S2J1RFcxRFVn?oc=5"
+          },
+          {
+            "t": "엔비디아·오픈AI 겹악재에 뉴욕증시 급락…나스닥 2.4%↓",
+            "s": "조선일보",
+            "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMXVGbzRzSGRWdDlTb1BhUmVJWHFTeEVLTm9vckJfZDNzMU9SMlpNZTlLeHRfck5mWWxYLXdHazdVdVN6U25ESUpvMU02UEE3bnVlNnc1YUM0bVJGdG5QWnVNVjBvY25WZEJIcVBnR3hTUXBYZ3Q2RlRab2R6THlqU3VUblBua2d3MTFZSVFn?oc=5"
+          },
           {
             "t": "뉴욕증시 일제히 하락…엔비디아·오픈AI에 무슨 일이",
             "s": "JTBC",
             "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9yWDM0UVZpb0dxaTZDVndLbWRPSXk3MEFnQkNabFNHa3VqZ2RPT1R6UmtYNGRFYUU4eDF1cVY3UUpvdGdtRkJJU3RmdV90V28xWGttZA?oc=5"
-          },
-          {
-            "t": "[뉴욕증시] AI 대표주 악재에 뉴욕증시 급락…나스닥 2.4%↓",
-            "s": "인베스팅 주식",
-            "u": "https://kr.investing.com/news/stock-market-news/article-2200202"
-          },
-          {
-            "t": "뉴욕증시, 엔비디아·오픈AI 겹악재에 하락…나스닥 2.4%↓(종합)",
-            "s": "연합뉴스 마켓+",
-            "u": "https://www.yna.co.kr/view/AKR20261205008951072"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "SK하이닉스 미국 공장 철회",
-        "easy": "SK하이닉스가 미국 뉴욕주에서 추진하던 450억달러에서 59조원 규모의 낸드 공장 건설 계획을 철회했습니다. 중국 규제와 관련된 상황이 겹치면서 투자가 백지화된 건데요. 쉽게 말하면 SK하이닉스의 미국 대규모 투자 계획이 무산된 셈이에요.",
+        "title": "SK하이닉스 미국 뉴욕 공장 철회설",
+        "easy": "외신 등에서 SK하이닉스의 60조 원 규모 미국 뉴욕 공장 건설 계획이 철회되었다는 보도가 나왔습니다. 그게 뭔 소리냐면 미국 공장을 지으려다 허가 등에 부딪혀 계획을 접었다는 말인데요, 당사자인 SK하이닉스는 확정된 바가 없다고 밝혔습니다. 쉽게 말하면 투자 철회 보도에 대해 회사는 아직 정해진 게 없다고 선을 그은 셈이에요.",
+        "score": 0.7,
+        "macro": [],
+        "n": 7,
+        "arts": [
+          {
+            "t": "SK하이닉스, 뉴욕 공장 철회설에 \"확정된 바 없어\"…ADR 5%대 급락",
+            "s": "연합인포맥스",
+            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5eWlObmNoX0hPUmVGYXpwZnFaaFk1SmZwcjhRUllXaHE4ZVlUNEZFMXZzOHVjU1laUEtrdXNXTmtSU0JPcTk2TUZrcFNMaEVFM3lsaWZNNGhGRU96VWRVVjMxSHFWTGhvWkhzWEdsZ2g?oc=5"
+          },
+          {
+            "t": "美 언론 “SK하이닉스, 뉴욕주 60조 낸드공장 건설 계획 철회”",
+            "s": "중앙일보",
+            "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hTWkyLXZJSVNqdXpabVcwZ3BwVG5vMWhrdC13SkRfRnZzWHFoV0dwWkNaQ3ZhNTUyRnRBYUwxaWZuQWpzdTduVVkzNTE5NUpPUV9iSURn?oc=5"
+          },
+          {
+            "t": "로이터 \"SK하이닉스, '60조원 규모' 美 뉴욕 공장 계획 철회\"",
+            "s": "이코노미스트",
+            "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0yYkFPVC1nb0pOb1pCWWRBR3kzVl9kQzdtbWVEV2E0Y29oU1BRckhfSnhPYWRIeVN2bW9POUYyQmd5TzJRaEpWN0xkS2JtXzZic1I4ZFQwYnREZmlEYkxJV2h3?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "AI 해킹 우려와 비트코인 급락",
+        "easy": "인공지능 기술로 인해 기존 가상화폐 암호 체계가 무력해질 수 있다는 우려가 커졌습니다. 그로 인해 비트코인 가격이 급락하면서 전체 유통량의 58%가 손실권에 진입했다는 분석이 나왔는데요, 단기적인 보안 공포가 자산 시장을 흔들었다는 말이에요. 쉽게 말하면 AI발 암호 위협 우려로 비트코인이 큰 타격을 입었다는 셈입니다.",
+        "score": 0.7,
+        "macro": [],
+        "n": 5,
+        "arts": [
+          {
+            "t": "엔비디아·오픈AI 겹악재‥비트코인 '3분의 1 토막'",
+            "s": "MBC 뉴스",
+            "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9rQkhhQi0yQ000eVFHWTZmaWpDVDBjLTFQRkQtTWpieGQxTE9aYVRTRDJYdUhnbTRmN0ZUV3g5NUFUbHpEYk85T1FKV0RyVXhpVEpEVzJ5SEstaGZOZkExNGdqcVdLNjIzOVJteUN5blBMVVdXZFNJddIBeEFVX3lxTE5LeW94d1dMZmw4VGZUZUFoUURBVjhuY1dnR1pFLXJKdWdYTFVqLW91WXlmVTNLZWhnQ3RaeWJzR1Y3ODVRUTM0WmVCTktFM1Vhdk1DTS1JbmUtZldWWkQtd1BLc0M3RGVEekRLQUJfX2ttXzRhaWRVRw?oc=5"
+          },
+          {
+            "t": "AI ‘보안 공포’에 엑스게이트 일주일 새 134% 폭등 [이주의 Bull기둥]",
+            "s": "매일경제 증권",
+            "u": "https://www.mk.co.kr/news/stock/12226879"
+          },
+          {
+            "t": "비트코인 급락에 유통량 58% 손실권…보유 지갑 43%도 손실",
+            "s": "연합뉴스 경제",
+            "u": "https://www.yna.co.kr/view/AKR20261204162200002"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "삼성전자 수출 2000억달러 돌파",
+        "easy": "삼성전자가 AI 메모리의 활약에 힘입어 국내 기업 최초로 수출 2000억 달러를 돌파했습니다. 고대역폭메모리와 고성능 반도체가 수출 전선을 든든하게 받쳐 준 덕분인데요, 그게 뭔 소리냐면 한국 고성능 반도체 경쟁력이 실제로 입증되었다는 말이에요. 쉽게 말하면 AI 메모리 중심의 수출 성장이 신기록을 썼다는 겁니다.",
         "score": 0.6,
         "macro": [],
         "n": 7,
         "arts": [
           {
-            "t": "\"SK하이닉스, 美뉴욕주 450억달러 낸드 공장 계획 철회\"",
-            "s": "연합뉴스",
-            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1OTnduZ1RtTlJ4OGdFeS0yRG9haWJqS05wa1NtR0RGNDFRZDdwN0lSNTN0OHZkaC1HOGNieWI0SmZwdkFZQ19LcXdKeWVfY2tELXRKYzFRakpKWUk?oc=5"
-          },
-          {
-            "t": "SK하이닉스, 59조 규모 미국 낸드 공장 건설 계획 철회",
-            "s": "AI타임스",
-            "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lUG9KTUdtbHJEMmp3UGl0Sm5Ka1ZyVTJYNXRVR1UyTXZjdExEbHIzdDJSWGlRMkgwUlROMm5xRXNMY3NNQVA3VTBoSlU5dzhSeEpBRDBGQlNuZGl2WGtGT1N2WTRHZXdNSGc?oc=5"
-          },
-          {
-            "t": "SK하이닉스 솔리다임, 美뉴욕 59조 낸드 공장 건설계획 철회",
-            "s": "지디넷코리아",
-            "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE52NG5qV0ViSnppQ1JXbzE4a0tYdG1tdzl0ck1md3E2SE1qZlNwaldSZnZobU1aaXBUaUpoQjI2bE1NclFPSkVmc3dQeXV5VUlYX3dkajJ3?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "HBM·SSD 수출 호조",
-        "easy": "고대역폭메모리와 솔리드 스테이트 드라이브 등 고성능 반도체 수출이 11개월 연속 세 자릿수 증가를 기록했습니다. 수출 하방을 든든하게 받치는 복합구조칩 덕분인데요. 쉽게 말하면 고성능 반도체가 전체 수출을 이끌고 있다는 말이에요.",
-        "score": 0.6,
-        "macro": [],
-        "n": 5,
-        "arts": [
-          {
-            "t": "HBM·SSD 수출 11개월 연속 세 자릿수 증가…고성능 제품 경쟁력 주목",
-            "s": "서울경제TV",
-            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBXM2dJRlNLaXdERG1uNklrVzhMam80UFlnZFNJbE01bXNMdnpwUTFNVmVaVThfVndfWC1PeEI5TDhOLXBwR0I1WGNGTGlabm1WYk1Sc0w5RU81c2J5OTdCUUN2MFk?oc=5"
+            "t": "中공세 뚫은 'AI 반도체 초격차'…HBM·SSD가 한국 체질 바꿨다",
+            "s": "www.ebn.co.kr",
+            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1UM2l2Yy1ubUZfdkdVLTN0d0x3YVBLSkRZQW9HMWwwMWR2cWUyd0hkS2hrUTFWbFJ1YUlZendGeWVYVVdXLUhqOHY2WVU5Z2laZWVpU3N3WnBsOXl1enBEalllS2lJOXY4?oc=5"
           },
           {
             "t": "HBM·SSD 수출 11개월째 세 자릿수 성장…고성능 반도체 경쟁력 입증",
@@ -93,89 +119,36 @@ window.PANEL_DATA = {
             "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1CRngzRmhuQlhlczhlUE1yR2JISTRaMlVPUVk0MVZhLU02dXRZYU0zdFZPTGxCYkVsajRiUmdDTnNlUU5zV2FjMzMxZmJkS1A1OVg0bmlWVEF3RzAteERTcGUzc0VNY2tGRTd6OHRfWjDSAXRBVV95cUxQLVcwdGQwTnprZE1pQ0RIS2tHbDkxQ0FlRHVnblJvX1RwakxUMmFXekhOYlZWaXFEVm5FQTdrYmZodEhJQjRQN19od2h3b2RSWFIzM1pLSUU1Z19DVC1CMlRscmJzVzIwOHlMOE9aOWRJams2VQ?oc=5"
           },
           {
-            "t": "수출 하방 받치는 HBM 등 복합구조칩·SSD…11개월째 세자릿수↑",
-            "s": "연합뉴스",
-            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FbjFGdklvd1VCeXBkU3piaVMzVGlGcmFSY3pJWnF1MnZ5d3J1b0FxQUtYOW5vbXJYcWZDa3ZiaHJYQ2ZZX1ZnWTFZaEVIcHpnbWRWUmRmejdMazDSAWBBVV95cUxPLWtzTmp3anl4LTlsXzE2SElsYlJ5aHF4RGtLbGxmNER3Qk44Rkt2NHlsTWJZNXEtcHJZWEhUNUY4WU5SSjhHOHJYTGk2T3NoWmhLWEtuc2MyWlVuRXlwZ2I?oc=5"
+            "t": "HBM·SSD 수출 11개월 연속 세 자릿수 성장...고성능 반도체가 수출 견인",
+            "s": "M이코노미뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBXT3l4emxvQmRfQW1LQXlsblFpV0xNeVlQSFRuLTctYkx2eVBGaWhYU1BvNlY3V3hQRkYzNHFhc1BXQWhhZkx4VHRTZzgzNUJWYzczSlN6MkFhX0hlUElvTWIwYkQwZEU?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "트럼프 관세 경고",
-        "easy": "도널드 트럼프 미국 대통령이 미국에 공장을 짓지 않으면 최대 300%의 관세를 부과하겠다고 경고했습니다. 한국을 포함한 전 세계가 관세로 미국을 괴롭히고 있다고 지적했는데요. 쉽게 말하면 미국 내 생산을 강제하려는 압박이라는 겁니다.",
-        "score": 0.55,
+        "title": "트럼프 관세 경고와 미국 공장 압박",
+        "easy": "도널드 트럼프 미국 대통령이 미국에 공장을 짓지 않는 기업에 최대 300%의 관세를 부과하겠다고 경고했습니다. 미국 중심의 생산 체제를 강조하면서 한국을 콕 집어 거론하기도 했는데요, 그게 뭔 소리냐면 해외 기업들에게 미국 내 투자를 강하게 압박하고 있다는 말이에요. 쉽게 말하면 관세 카드를 무기로 미국에 공장을 지으라고 거듭 압박한 셈입니다.",
+        "score": 0.6,
         "macro": [
           "관세"
         ],
-        "n": 4,
+        "n": 7,
         "arts": [
           {
-            "t": "트럼프 \"美에 공장 안지으면 300% 관세\"... SK 하이닉스 겨냥했나",
+            "t": "트럼프 \"美에 공장 안 지으면 300% 관세\"... 한국도 콕 집어 거론",
             "s": "조선일보",
             "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMEZkUWNVbDJWbFE5WHUxa1RBZm04QXoyMElXYXR5cGtyVmZDN0wxakNGT3ZmZHVoSjAyclVXbU0zM18yeTZWOGxGQURPZzVYWVJFRzhqcjFlMUwwVHdqVGlNMk1RNXRsNE1pd2FORWN5elhsa1hvcjFWRzg5X1Z2Yk1QOU9JZVR4NXI0UmR6RTRJY1N5M2NZODgxVExvUQ?oc=5"
           },
           {
-            "t": "트럼프 \"공장 안 지으면 300% 관세\"…\"한국도 관세로 미국 괴롭혀\"",
-            "s": "공감신문",
-            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJaFNpQXZ5N3VlazAtNE85cmlfUHVxYkVrR2RyUHJOeEhlY3N5bFlVTTFqUDhIUVNaSDJhM3VLWXdTV01aUER0M0hyMjZOZmNJTmk0VjBLMk1vMHluU0lscGdwaW5BaUdH?oc=5"
-          },
-          {
-            "t": "트럼프 “미국에 공장 안 지으면 300% 관세…전 세계가 우릴 관세로 괴롭혀”",
+            "t": "“미국에 공장 지어라” 트럼프, 300% 관세 또 경고…한국 콕 짚기도",
             "s": "한겨레",
             "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9MQm1tbktJVDZLVnIwOW5QcGhOWEljX3FqRWxfWjJ1X3h6Y3h0bC0yb0EzcnV6aHlsTi0zUnlQTjh2QTJOS3M4eGZiVGhoU3JjS2c1ZWNWNndFcTJaS0dXRkRnWVRCRFRYSDJLbnFFOA?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "나주시 국비 확보",
-        "easy": "전남 나주시가 2027년도 국비 5552억원을 확보하며 5년 연속 증가세를 기록했습니다. 인공태양과 반도체 등 미래산업 육성에 탄력이 붙을 것으로 보이는데요. 쉽게 말하면 나주시가 미래 먹거리를 위한 재정을 든든하게 챙겼다는 셈이에요.",
-        "score": 0.55,
-        "macro": [],
-        "n": 4,
-        "arts": [
-          {
-            "t": "나주시, 2027년 국비 5552억원 확보…5년 연속 증가세",
-            "s": "뉴스파이어",
-            "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB6S3Q3OERST3FRZ05ORFNiRVM3aFMtOHJyOC1vWXllU1B0SGltQzFxN1AtREtaYUk3SU53Z25FRjJDQTlXZjZfb1M5enVBSm5OZDFEdHZYMlpQM3M0OGVFb2FONWo0OW01VDZ3OXg1cw?oc=5"
           },
           {
-            "t": "나주시, 국비 5552억 확보 ′5년 연속 증가′…인공태양·반도체 미래산업 육성 탄력",
-            "s": "메가경제",
-            "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE8zSmtSYUxNVUxaNDJEaTlGd1FGMHdtZ1dhZ291aVFSZXFaZWNqSHI2R1pVMnRUUzBFdGRNenhNd0kwMjZVWE95eTJlZ1Z6VEQzYThQbGt4T2F3LXJqZHVDZHRHVWhUQmxxXzdXOUFMMEdod9IBckFVX3lxTE8zSmtSYUxNVUxaNDJEaTlGd1FGMHdtZ1dhZ291aVFSZXFaZWNqSHI2R1pVMnRUUzBFdGRNenhNd0kwMjZVWE95eTJlZ1Z6VEQzYThQbGt4T2F3LXJqZHVDZHRHVWhUQmxxXzdXOUFMMEdodw?oc=5"
-          },
-          {
-            "t": "나주시, 2027년 국비 5552억 원 확보",
-            "s": "https://www.theleader.co.kr/",
-            "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUa0M0NFFORmhPa1pxRVpJWjZZM1BFbHJvUkNBdmc1LXEyX2hFckg0TDlDaTB4WjFwNmJ1TUpsMXhRcW9wMm9idndBTnRCNEpuVWJoQzNpLTZDUFhuU0Etdm9nVG9xQ1lfRmlpLXJR?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "거시",
-        "title": "트럼프 연준 금리 압박",
-        "easy": "도널드 트럼프 미국 대통령이 연방준비제도에 금리를 내려야 한다며 노골적인 압박을 가했습니다. 연준의 잘못된 사고방식을 바꿔야 한다면서 경제성장률이 20%에 달할 수도 있다고 주장했는데요. 쉽게 말하면 트럼프가 금리 인하를 강력하게 요구하고 나선 겁니다.",
-        "score": 0.3,
-        "macro": [
-          "금리",
-          "연준"
-        ],
-        "n": 8,
-        "arts": [
-          {
-            "t": "트럼프 \"연준, 잘못된 사고방식 바꿔야…금리 올려선 안 돼\" |",
-            "s": "연합인포맥스",
-            "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1jYktYS2Y2UXF3SUNDUGYtMGUzaFVhNkVUcTFEMzEzSHBmYkpBU0F5Yk1NSjkwWXM5OTNzbG5hZlRwR2VBNTdpNE5WN3ozYjRpek1wRlN5V1FmTUVEWnVaRzdpenRYRE5lQjBVSi1OMFItQ29I?oc=5"
-          },
-          {
-            "t": "트럼프 \"연준, 금리 내려야…경제성장률 20%도 가능\"",
-            "s": "연합뉴스TV",
-            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15dDk5eVBDMFlTcVBCdWVCRjNvaEVYZkM2NGlMR2djYmtWR1J6ZC1xM0NJUUQ3WnJVbGZDUkRqOEFMNkJkbXVhaEFnbmxWOWV0U2ZwTVRkWUxXWVlGbmh0VnpPYU1NUTg?oc=5"
-          },
-          {
-            "t": "[속보] 트럼프 “연준 사고방식 바꿔야”...금리인하 노골적 압박",
-            "s": "문화일보",
-            "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1HVk1Jc3R4OExDWFlUT1k3RnB0bmhzaUFrTW5PN3FnQmo1dFFmWUdGd2FWYjVvbmxqTE4tcFFRNHBYRGpZbEhTa3FsMjBQbjFQ?oc=5"
+            "t": "트럼프 \"반도체 지배해야 미래 지배\"...젠슨 황 초대받지 못해",
+            "s": "YTN",
+            "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE82SU5ETXVtbzdXbjFsb0dZTjhPd3lkMU03YllIaGVsTFp4Q0lIblBDcTQwbElDMkVRa0xwZGVtTmVkdUlINlF3MFlxYUlGTkQwRDdwSXhGRGt6cEMwWTFtTEdwd05PUVNJclBEMEdXeUpsYll6VkE?oc=5"
           }
         ]
       },
@@ -196,9 +169,27 @@ window.PANEL_DATA = {
             "u": "https://www.hankyung.com/article/202612040847i"
           }
         ]
+      },
+      {
+        "seat": "거시",
+        "title": "트럼프, 연준 금리결정 앞두고 \"금리 낮춰야…사고방식 잘못돼\"",
+        "easy": "",
+        "score": 0.1,
+        "macro": [
+          "금리",
+          "연준"
+        ],
+        "n": 1,
+        "arts": [
+          {
+            "t": "트럼프, 연준 금리결정 앞두고 \"금리 낮춰야…사고방식 잘못돼\"",
+            "s": "연합뉴스 경제",
+            "u": "https://www.yna.co.kr/view/AKR20261205007500071"
+          }
+        ]
       }
     ],
-    "source": "v2_secretary/결과/갱신/2026-12-05_1606.json"
+    "source": "v2_secretary/결과/갱신/2026-12-05_2108.json"
   },
   "flows": {
     "day": "2026-12-05",
@@ -1817,14 +1808,14 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-05",
-      "start": "2026-12-05 16:06:20",
+      "start": "2026-12-05 21:08:54",
       "by": "github",
       "where": "GitHub",
       "mode": "refresh",
       "flows_retry_exit": 0,
       "indicators_refresh_exit": 0,
-      "end": "2026-12-05 16:08:25",
-      "secs": 125,
+      "end": "2026-12-05 21:10:41",
+      "secs": 107,
       "exit": 0,
       "calls": 2,
       "result": "ok"
@@ -26119,12 +26110,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 6번 · 장부 새 줄 16개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 15.1초",
+        "line_out": "내보냄: 오늘 받기 7번 · 장부 새 줄 16개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 15.1초",
         "metrics": {
-          "in": 6,
+          "in": 7,
           "out": 16,
           "calls": 0,
-          "secs": 75.6,
+          "secs": 86.1,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -26599,9 +26590,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1317초 · AI 100콜 · partial · 그 뒤 낮 갱신·지표만 5번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1317초 · AI 100콜 · partial · 그 뒤 낮 갱신·지표만 6번",
         "metrics": {
-          "in": 6,
+          "in": 7,
           "out": 1,
           "calls": 100,
           "secs": 1317.0,
