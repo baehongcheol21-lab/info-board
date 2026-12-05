@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>東京の小さな一年 · 일본어 398단어·423한자 전수 연재 리더</title>
+<title>東京の小さな一年 · 일본어 534단어·표현 · 486한자 전수 연재 리더</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
@@ -471,7 +471,7 @@ body.hide-mark .w-hit:hover {
     </div>
 
     <div class="sb-sec">
-      <div class="sb-label">보기 모드 (이전 ㅇ·ㅓ / 다음 ㄹ·ㅏ)</div>
+      <div class="sb-label">보기 모드 (이전 ㅁ·ㅇ·ㅓ / 다음 ㄹ·ㅏ / 단어 ㅅ)</div>
       <div class="seg-grp" role="group" aria-label="보기 단위 선택">
         <button type="button" class="btn" data-vmode="line" aria-pressed="true">1줄 카드</button>
         <button type="button" class="btn" data-vmode="card" aria-pressed="false">문단 카드</button>
@@ -497,14 +497,14 @@ body.hide-mark .w-hit:hover {
     <div class="sb-sec">
       <div class="sb-label">단어·한자·페이지 바로가기 검색</div>
       <div class="search-wrap">
-        <input type="text" id="searchInput" class="search-input" placeholder="🔍 399단어·한자·뜻·번호 (예: 郵便局, 12)">
+        <input type="text" id="searchInput" class="search-input" placeholder="🔍 534단어·한자·뜻·번호 (예: 郵便局, 12)">
         <button type="button" id="searchClear" class="search-clear" aria-label="검색 지우기">✕</button>
         <div id="searchResults" class="search-results"></div>
       </div>
     </div>
 
     <div class="sb-sec">
-      <div class="sb-label">화별 목차 (전 16화 · 398단어 · 423한자)</div>
+      <div class="sb-label">화별 목차 (전 20화 · 487단어 + N2 표현 47개 전수)</div>
       <div class="ch-toc-wrap" id="chTocBar" aria-label="화별 목차"></div>
     </div>
 
@@ -528,11 +528,11 @@ body.hide-mark .w-hit:hover {
         <span class="page-badge" id="pageBadge">- / -</span>
       </section>
 
-      <main class="deck-stage" id="deckStage"><div class="loading">전 16화 데이터를 불러오는 중입니다...</div></main>
+      <main class="deck-stage" id="deckStage"><div class="loading">전 20화 데이터를 불러오는 중입니다...</div></main>
 
       <section class="card-nav-box" id="cardNavBox">
         <div class="nav-btns">
-          <button type="button" class="nav-big-btn" id="prevCardBtn"><span class="keycap">ㅇ·ㅓ</span> 저번 카드</button>
+          <button type="button" class="nav-big-btn" id="prevCardBtn"><span class="keycap">ㅁ·ㅇ·ㅓ</span> 저번 카드</button>
           <div class="nav-status" id="navStatus"></div>
           <button type="button" class="nav-big-btn" id="nextCardBtn">다음 카드 <span class="keycap">ㄹ·ㅏ</span></button>
         </div>
@@ -847,6 +847,27 @@ body.hide-mark .w-hit:hover {
   prevCardBtn.addEventListener('click', function () { stepNav(-1); });
   nextCardBtn.addEventListener('click', function () { stepNav(1); });
 
+  function cycleCardWord() {
+    var hits = deckStage.querySelectorAll('.w-hit[data-wkey]');
+    if (!hits.length) return;
+    var list = [];
+    var seen = {};
+    hits.forEach(function (el) {
+      var k = el.getAttribute('data-wkey');
+      if (k && !seen[k]) {
+        seen[k] = true;
+        list.push({ k: k, note: el.getAttribute('data-note') || '' });
+      }
+    });
+    if (!list.length) return;
+    var curIdx = -1;
+    for (var i = 0; i < list.length; i++) {
+      if (list[i].k === state.activeWord) { curIdx = i; break; }
+    }
+    var next = list[(curIdx + 1) % list.length];
+    updateInspector(next.k, next.note);
+  }
+
   document.addEventListener('keydown', function (ev) {
     if (!BOOK || ev.ctrlKey || ev.metaKey || ev.altKey) return;
     var tag = ev.target && ev.target.tagName ? ev.target.tagName.toLowerCase() : '';
@@ -861,8 +882,12 @@ body.hide-mark .w-hit:hover {
     if (code === 'KeyR' || key === 'ㄱ' || key === 'r' || key === 'R') {
       ev.preventDefault(); document.getElementById('btnMark').click(); return;
     }
+    if (code === 'KeyT' || key === 'ㅅ' || key === 't' || key === 'T') {
+      ev.preventDefault(); cycleCardWord(); return;
+    }
     if (state.viewMode === 'all') return;
-    if (code === 'KeyD' || key === 'ㅇ' || key === 'd' || key === 'D' ||
+    if (code === 'KeyA' || key === 'ㅁ' || key === 'a' || key === 'A' ||
+        code === 'KeyD' || key === 'ㅇ' || key === 'd' || key === 'D' ||
         code === 'KeyJ' || key === 'ㅓ' || key === 'j' || key === 'J' ||
         code === 'ArrowLeft') {
       ev.preventDefault(); stepNav(-1);
