@@ -530,6 +530,13 @@ body.hide-extra .w-hit.is-extra:hover {
       <button type="button" class="sb-close-btn" id="sidebarCloseBtn" title="왼쪽 패널 닫기">◀ 닫기</button>
     </div>
 
+    <div class="sb-sec" id="syncBox">
+      <div class="sb-label" id="syncStatusLbl">학습카드 연동 확인 중...</div>
+      <div class="controls">
+        <button type="button" class="btn" id="btnPublishPhone" style="display:none;background:var(--accent);border-color:var(--accent);color:#fff" title="PC에서 체크한 알아요·몰라요와 최신 스토리를 깃허브 폰 주소에 바로 올립니다">☁ 폰 주소에 올리기</button>
+      </div>
+    </div>
+
     <div class="sb-sec">
       <div class="sb-label">보기 모드 (이전 ㅁ·ㅇ·ㅓ / 다음 ㄹ·ㅏ / 단어 ㅅ)</div>
       <div class="seg-grp" role="group" aria-label="보기 단위 선택">
@@ -751,14 +758,174 @@ body.hide-extra .w-hit.is-extra:hover {
   }
 
   var knowMap = {};
+  var serverAlive = false;
+  var LS_EVENTS_KEY = 'jp_study_events_v1';
+  var LEGACY_CUTOFF_TS = '2026-12-03 03:01:45';
   try {
     var savedKnow = JSON.parse(localStorage.getItem('jp_story_know_v1') || '{}');
     if (savedKnow && typeof savedKnow === 'object') knowMap = savedKnow;
   } catch (_e) {}
 
+  function pad2(n) { return (n < 10 ? '0' : '') + n; }
+  function dayOf(d) { return d.getFullYear() + '-' + pad2(d.getMonth() + 1) + '-' + pad2(d.getDate()); }
+  function tsOf(d) { return dayOf(d) + ' ' + pad2(d.getHours()) + ':' + pad2(d.getMinutes()) + ':' + pad2(d.getSeconds()); }
+  function syncIdOf(wKey) {
+    var w = BOOK && BOOK.words && BOOK.words[wKey];
+    return (w && w.deckId) ? w.deckId : wKey;
+  }
+
   function saveKnowMap() {
     try { localStorage.setItem('jp_story_know_v1', JSON.stringify(knowMap)); } catch (_e) {}
   }
+
+  function applyMasteryCardsToKnowMap(cardsObj) {
+    if (!BOOK || !BOOK.words || !cardsObj) return;
+    Object.keys(BOOK.words).forEach(function (wk) {
+      var sid = syncIdOf(wk);
+      var st = cardsObj[sid] || cardsObj[wk];
+      if (!st) return;
+      if (st.status === 'confirm') knowMap[wk] = 'know';
+      else if (st.status === 'review') knowMap[wk] = 'dont';
+      else if (st.status === '') {
+        // 명시적으로 해제된 상태면 스토리 캐시도 맞춤
+        if (knowMap[wk]) delete knowMap[wk];
+      }
+    });
+    saveKnowMap();
+    refreshKnowUI();
+  }
+
+  function pushKnowEvent(syncId, evType) {
+    if (serverAlive) {
+      fetch('/api/event', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ kind: 'jp', type: evType, id: syncId })
+      }).catch(function () {});
+    } else {
+      try {
+        var raw = localStorage.getItem(LS_EVENTS_KEY);
+        var arr = raw ? JSON.parse(raw) : [];
+        if (!Array.isArray(arr)) arr = [];
+        var now = new Date();
+        arr.push({
+          ts: tsOf(now), day: dayOf(now), kind: 'jp',
+          type: evType, id: syncId, qmode: '', choice: '', ok: null, src: 'web'
+        });
+        localStorage.setItem(LS_EVENTS_KEY, JSON.stringify(arr));
+      } catch (_e) {}
+    }
+  }
+
+  function syncKnowForWord(wKey, targetVal) {
+    if (!wKey) return;
+    var sid = syncIdOf(wKey);
+    var cur = knowMap[wKey] || '';
+    var next = (cur === targetVal) ? '' : targetVal;
+    var evType = (targetVal === 'know') ? 'confirm' : 'review';
+    // 같은 syncId(예: 같은 학습카드 ID)를 공유하는 모든 스토리 단어를 함께 갱신
+    if (BOOK && BOOK.words) {
+      Object.keys(BOOK.words).forEach(function (k) {
+        if (syncIdOf(k) === sid) {
+          if (next) knowMap[k] = next;
+          else delete knowMap[k];
+        }
+      });
+    } else {
+      if (next) knowMap[wKey] = next;
+      else delete knowMap[wKey];
+    }
+    saveKnowMap();
+    refreshKnowUI();
+    pushKnowEvent(sid, evType);
+  }
+
+  function loadSyncedMastery() {
+    var syncLbl = document.getElementById('syncStatusLbl');
+    var pubBtn = document.getElementById('btnPublishPhone');
+    fetch('/api/state', { cache: 'no-store' })
+      .then(function (r) { if (!r.ok) throw new Error('no-api'); return r.json(); })
+      .then(function (st) {
+        serverAlive = true;
+        if (pubBtn) pubBtn.style.display = '';
+        if (syncLbl) syncLbl.textContent = 'PC 학습카드와 양방향 자동 연동 중';
+        if (st && st.mastery && st.mastery.cards) {
+          applyMasteryCardsToKnowMap(st.mastery.cards);
+        }
+      })
+      .catch(function () {
+        serverAlive = false;
+        if (pubBtn) pubBtn.style.display = 'none';
+        if (syncLbl) syncLbl.textContent = '폰 학습카드와 양방향 자동 연동 중';
+        fetch('./jp_mastery_seed.json?v=' + Date.now(), { cache: 'no-store' })
+          .then(function (r) { return r.ok ? r.json() : null; })
+          .catch(function () { return null; })
+          .then(function (seed) {
+            var cards = {};
+            if (seed && seed.cards) {
+              Object.keys(seed.cards).forEach(function (k) {
+                cards[k] = { status: seed.cards[k].status || '' };
+              });
+            }
+            var cutoff = seed ? String(seed.last_ts || LEGACY_CUTOFF_TS) : '';
+            var webKeySet = {};
+            if (seed && Array.isArray(seed.web_keys)) {
+              seed.web_keys.forEach(function (k) { webKeySet[k] = 1; });
+            }
+            var rows = [];
+            try {
+              var raw = localStorage.getItem(LS_EVENTS_KEY);
+              var arr = raw ? JSON.parse(raw) : [];
+              if (Array.isArray(arr)) rows = arr;
+            } catch (_e) {}
+            rows.slice().sort(function (a, b) {
+              var x = String((a && a.ts) || ''), y = String((b && b.ts) || '');
+              return x < y ? -1 : (x > y ? 1 : 0);
+            }).forEach(function (r) {
+              if (!r || (r.type !== 'confirm' && r.type !== 'review') || !r.id) return;
+              if (seed) {
+                var ts = String(r.ts || '');
+                if (r.src === 'web') {
+                  var ek = [ts, r.type || '', r.id || '', r.qmode || '', r.choice || '', r.ok === true ? '1' : (r.ok === false ? '0' : '')].join('|');
+                  if (webKeySet[ek]) return;
+                } else if (r.src === 'pc') {
+                  if (ts <= cutoff) return;
+                } else {
+                  if (ts <= LEGACY_CUTOFF_TS) return;
+                }
+              }
+              if (!cards[r.id]) cards[r.id] = { status: '' };
+              cards[r.id].status = (cards[r.id].status === r.type) ? '' : r.type;
+            });
+            applyMasteryCardsToKnowMap(cards);
+          });
+      });
+  }
+
+  (function () {
+    var pb = document.getElementById('btnPublishPhone');
+    if (!pb) return;
+    pb.addEventListener('click', function () {
+      if (!serverAlive) { alert('PC 학습기 서버(5351)에서 열었을 때만 올릴 수 있어요.'); return; }
+      var label = pb.textContent;
+      pb.disabled = true;
+      pb.textContent = '☁ 올리는 중… (1분쯤)';
+      fetch('/api/publish', { method: 'POST' })
+        .then(function (r) { return r.json().catch(function () { return { ok: false, error: 'HTTP ' + r.status }; }); })
+        .then(function (res) {
+          var lines = (res.steps || []).map(function (s) { return '· ' + s; });
+          if (res.ok) {
+            var head = res.dry ? '시험 실행이라 깃허브에는 안 올렸어요.'
+              : (!res.commit ? '폰 주소와 똑같아서 올릴 게 없었어요.' : '올렸어요! 알아요·몰라요 기록까지 1~2분 안에 폰에 반영돼요.');
+            alert(head + '\n' + (res.url || '') + '\n\n' + lines.join('\n'));
+          } else {
+            alert('올리기 실패: ' + (res.error || '알 수 없음') + '\n\n' + lines.join('\n'));
+          }
+        })
+        .catch(function (e) { alert('서버와 통신 실패: ' + e); })
+        .then(function () { pb.disabled = false; pb.textContent = label; });
+    });
+  })();
 
   function refreshKnowUI() {
     var cur = knowMap[state.activeWord] || '';
@@ -779,18 +946,10 @@ body.hide-extra .w-hit.is-extra:hover {
   }
 
   document.getElementById('btnKnowYes').addEventListener('click', function () {
-    if (!state.activeWord) return;
-    knowMap[state.activeWord] = (knowMap[state.activeWord] === 'know') ? '' : 'know';
-    if (!knowMap[state.activeWord]) delete knowMap[state.activeWord];
-    saveKnowMap();
-    refreshKnowUI();
+    syncKnowForWord(state.activeWord, 'know');
   });
   document.getElementById('btnKnowNo').addEventListener('click', function () {
-    if (!state.activeWord) return;
-    knowMap[state.activeWord] = (knowMap[state.activeWord] === 'dont') ? '' : 'dont';
-    if (!knowMap[state.activeWord]) delete knowMap[state.activeWord];
-    saveKnowMap();
-    refreshKnowUI();
+    syncKnowForWord(state.activeWord, 'dont');
   });
 
   function updateInspector(key, note) {
@@ -1252,6 +1411,10 @@ body.hide-extra .w-hit.is-extra:hover {
         });
       });
       render();
+      loadSyncedMastery();
+      document.addEventListener('visibilitychange', function () {
+        if (document.visibilityState === 'visible') loadSyncedMastery();
+      });
     })
     .catch(function (err) {
       deckStage.innerHTML = '<div class="loading">story_data.json 로드 실패: ' + esc(err) + '</div>';
