@@ -15958,6 +15958,525 @@
       ],
       "margin_note": "스토리 제22화 수록 어휘",
       "vgroup": "2"
+    },
+    {
+      "id": "jp-565",
+      "tier": "intermediate",
+      "type": "verb",
+      "tags": [
+        "web-import",
+        "vgroup-2"
+      ],
+      "head": "訪れる",
+      "meaning": "방문하다, (계절·기회가) 찾아오다",
+      "reading_ko": "오토즈레루",
+      "reading_kana": "おとずれる",
+      "rule_tag": "2류(하1단) 동사",
+      "kanji": [
+        {
+          "char": "訪",
+          "kr_hun": "찾을·방문할",
+          "kr_eum": "방",
+          "jp_kun": "おとずれる・たずねる",
+          "jp_on": "ホウ"
+        }
+      ],
+      "margin_note": "예문: 静かな夜が訪れた(조용한 밤이 찾아왔다)",
+      "vgroup": "2"
+    },
+    {
+      "id": "jp-566",
+      "tier": "intermediate",
+      "type": "verb",
+      "tags": [
+        "web-import",
+        "vgroup-1"
+      ],
+      "head": "揺らす",
+      "meaning": "흔들다(타동사)",
+      "reading_ko": "유라스",
+      "reading_kana": "ゆらす",
+      "rule_tag": "1류(5단) 동사",
+      "kanji": [
+        {
+          "char": "揺",
+          "kr_hun": "흔들",
+          "kr_eum": "요",
+          "jp_kun": "ゆれる・ゆらす・ゆる",
+          "jp_on": "ヨウ"
+        }
+      ],
+      "margin_note": "자동사: 揺れる(ゆれる, 흔들리다)",
+      "vgroup": "1"
+    },
+    {
+      "id": "jp-567",
+      "tier": "intermediate",
+      "type": "adj",
+      "tags": [
+        "web-import"
+      ],
+      "head": "照れくさい",
+      "meaning": "쑥스럽다, 멋쩍다",
+      "reading_ko": "테레쿠사이",
+      "reading_kana": "てれくさい",
+      "rule_tag": "い형용사",
+      "kanji": [
+        {
+          "char": "照",
+          "kr_hun": "비출",
+          "kr_eum": "조",
+          "jp_kun": "てる・てらす・てれる",
+          "jp_on": "ショウ"
+        }
+      ],
+      "margin_note": "예문: 照れくさそうに笑う(쑥스러운 듯 웃다)"
+    },
+    {
+      "id": "jp-568",
+      "tier": "intermediate",
+      "type": "adj",
+      "tags": [
+        "web-import"
+      ],
+      "head": "硬い",
+      "meaning": "딱딱하다, (표정·태도가) 굳다",
+      "reading_ko": "카타이",
+      "reading_kana": "かたい",
+      "rule_tag": "い형용사",
+      "kanji": [
+        {
+          "char": "硬",
+          "kr_hun": "굳을 / 단단할",
+          "kr_eum": "경",
+          "jp_kun": "かたい",
+          "jp_on": "コウ"
+        }
+      ],
+      "margin_note": "硬い(딱딱하다) / 固い(견고하다) / 堅い(믿음직하다)"
+    },
+    {
+      "id": "jp-569",
+      "tier": "intermediate",
+      "type": "jukugo",
+      "tags": [
+        "web-import"
+      ],
+      "head": "紙袋",
+      "meaning": "종이봉투",
+      "reading_ko": "카미부쿠로",
+      "reading_kana": "かみぶくろ",
+      "rule_tag": "연탁",
+      "kanji": [
+        {
+          "char": "紙",
+          "kr_hun": "종이",
+          "kr_eum": "지",
+          "jp_kun": "かみ",
+          "jp_on": "シ"
+        },
+        {
+          "char": "袋",
+          "kr_hun": "자루·봉투",
+          "kr_eum": "대",
+          "jp_kun": "ふくろ",
+          "jp_on": "タイ"
+        }
+      ],
+      "margin_note": "紙(かみ, 종이) + 袋(ふくろ→ぶくろ, 봉투)"
+    },
+    {
+      "id": "jp-570",
+      "tier": "intermediate",
+      "type": "jukugo",
+      "tags": [
+        "web-import"
+      ],
+      "head": "拍子",
+      "meaning": "박자, (동작의) 순간·김에",
+      "reading_ko": "효우시",
+      "reading_kana": "ひょうし",
+      "rule_tag": "장음",
+      "kanji": [
+        {
+          "char": "拍",
+          "kr_hun": "칠·박자",
+          "kr_eum": "박",
+          "jp_kun": "",
+          "jp_on": "ハク・ヒョウ"
+        },
+        {
+          "char": "子",
+          "kr_hun": "아들·아이",
+          "kr_eum": "자",
+          "jp_kun": "こ",
+          "jp_on": "シ・ス"
+        }
+      ],
+      "margin_note": "예문: 立ち上がった拍子に(일어서는 김에/순간에)"
+    },
+    {
+      "id": "jp-571",
+      "tier": "intermediate",
+      "type": "noun",
+      "tags": [
+        "web-import"
+      ],
+      "head": "端",
+      "meaning": "끝, 가장자리",
+      "reading_ko": "하시",
+      "reading_kana": "はし",
+      "rule_tag": "훈독 명사",
+      "kanji": [
+        {
+          "char": "端",
+          "kr_hun": "끝",
+          "kr_eum": "단",
+          "jp_kun": "はし・はた",
+          "jp_on": "タン"
+        }
+      ],
+      "margin_note": "橋(다리)·箸(젓가락)와 동음이의어"
+    },
+    {
+      "id": "jp-572",
+      "tier": "intermediate",
+      "type": "jukugo",
+      "tags": [
+        "web-import"
+      ],
+      "head": "中頃",
+      "meaning": "중순, 한가운데쯤",
+      "reading_ko": "나카고로",
+      "reading_kana": "なかごろ",
+      "rule_tag": "연탁",
+      "kanji": [
+        {
+          "char": "中",
+          "kr_hun": "가운데",
+          "kr_eum": "중",
+          "jp_kun": "なか",
+          "jp_on": "チュウ"
+        },
+        {
+          "char": "頃",
+          "kr_hun": "무렵·잠시",
+          "kr_eum": "경",
+          "jp_kun": "ころ",
+          "jp_on": "ケイ"
+        }
+      ],
+      "margin_note": "中(なか) + 頃(ころ→ごろ, 무렵)"
+    },
+    {
+      "id": "jp-573",
+      "tier": "intermediate",
+      "type": "adj",
+      "tags": [
+        "web-import"
+      ],
+      "head": "心地よい",
+      "meaning": "기분 좋다, 쾌적하다",
+      "reading_ko": "코코치요이",
+      "reading_kana": "ここちよい",
+      "rule_tag": "い형용사",
+      "kanji": [
+        {
+          "char": "心",
+          "kr_hun": "마음",
+          "kr_eum": "심",
+          "jp_kun": "こころ",
+          "jp_on": "シン"
+        },
+        {
+          "char": "地",
+          "kr_hun": "땅",
+          "kr_eum": "지",
+          "jp_kun": "",
+          "jp_on": "チ・ジ"
+        }
+      ],
+      "margin_note": "心地(ここち, 기분) + よい(좋다)"
+    },
+    {
+      "id": "jp-574",
+      "tier": "intermediate",
+      "type": "verb",
+      "tags": [
+        "web-import",
+        "vgroup-1"
+      ],
+      "head": "差し込む",
+      "meaning": "(빛이) 비쳐 들다, 꽂아 넣다",
+      "reading_ko": "사시코무",
+      "reading_kana": "さしこむ",
+      "rule_tag": "1류(5단) 복합동사",
+      "kanji": [
+        {
+          "char": "差",
+          "kr_hun": "비칠·내밀·차이",
+          "kr_eum": "차",
+          "jp_kun": "さす",
+          "jp_on": "サ・シャ"
+        },
+        {
+          "char": "込",
+          "kr_hun": "담을 / 들어갈",
+          "kr_eum": "입",
+          "jp_kun": "こむ・こめる",
+          "jp_on": ""
+        }
+      ],
+      "margin_note": "예문: 窓から朝日が差し込んだ(창문으로 아침 햇살이 비쳐 들었다)",
+      "vgroup": "1"
+    },
+    {
+      "id": "jp-575",
+      "tier": "intermediate",
+      "type": "jukugo",
+      "tags": [
+        "web-import"
+      ],
+      "head": "荷物棚",
+      "meaning": "짐 선반",
+      "reading_ko": "니모츠다나",
+      "reading_kana": "にもつだな",
+      "rule_tag": "연탁",
+      "kanji": [
+        {
+          "char": "荷",
+          "kr_hun": "짐·연꽃",
+          "kr_eum": "하",
+          "jp_kun": "に",
+          "jp_on": "カ"
+        },
+        {
+          "char": "物",
+          "kr_hun": "물건",
+          "kr_eum": "물",
+          "jp_kun": "もの",
+          "jp_on": "ブツ・モツ"
+        },
+        {
+          "char": "棚",
+          "kr_hun": "선반",
+          "kr_eum": "붕",
+          "jp_kun": "たな",
+          "jp_on": "ホウ"
+        }
+      ],
+      "margin_note": "荷物(にもつ, 짐) + 棚(たな→だな, 선반)"
+    },
+    {
+      "id": "jp-576",
+      "tier": "intermediate",
+      "type": "verb",
+      "tags": [
+        "web-import",
+        "vgroup-2"
+      ],
+      "head": "慌てる",
+      "meaning": "당황하다, 허둥대다",
+      "reading_ko": "아와테루",
+      "reading_kana": "あわてる",
+      "rule_tag": "2류(하1단) 동사",
+      "kanji": [
+        {
+          "char": "慌",
+          "kr_hun": "당황할",
+          "kr_eum": "황",
+          "jp_kun": "あわてる・あわただしい",
+          "jp_on": "コウ"
+        }
+      ],
+      "margin_note": "예문: 慌てて駅へ走る(허둥지둥 역으로 달리다)",
+      "vgroup": "2"
+    },
+    {
+      "id": "jp-577",
+      "tier": "intermediate",
+      "type": "verb",
+      "tags": [
+        "web-import",
+        "vgroup-1"
+      ],
+      "head": "駆け込む",
+      "meaning": "뛰어 들어가다",
+      "reading_ko": "카케코무",
+      "reading_kana": "かけこむ",
+      "rule_tag": "1류(5단) 복합동사",
+      "kanji": [
+        {
+          "char": "駆",
+          "kr_hun": "달릴·몰",
+          "kr_eum": "구",
+          "jp_kun": "かける・かる",
+          "jp_on": "ク"
+        },
+        {
+          "char": "込",
+          "kr_hun": "담을 / 들어갈",
+          "kr_eum": "입",
+          "jp_kun": "こむ・こめる",
+          "jp_on": ""
+        }
+      ],
+      "margin_note": "駆ける(달리다) + 込む(안으로 들다)",
+      "vgroup": "1"
+    },
+    {
+      "id": "jp-578",
+      "tier": "intermediate",
+      "type": "noun",
+      "tags": [
+        "web-import"
+      ],
+      "head": "匂い",
+      "meaning": "냄새, 향기",
+      "reading_ko": "니오이",
+      "reading_kana": "におい",
+      "rule_tag": "훈독 명사",
+      "kanji": [
+        {
+          "char": "匂",
+          "kr_hun": "냄새",
+          "kr_eum": "내",
+          "jp_kun": "におう",
+          "jp_on": ""
+        }
+      ],
+      "margin_note": "동사: 匂う(におう, 냄새가 나다)"
+    },
+    {
+      "id": "jp-579",
+      "tier": "intermediate",
+      "type": "noun",
+      "tags": [
+        "web-import"
+      ],
+      "head": "胸",
+      "meaning": "가슴, 마음속",
+      "reading_ko": "무네",
+      "reading_kana": "むね",
+      "rule_tag": "훈독 명사",
+      "kanji": [
+        {
+          "char": "胸",
+          "kr_hun": "가슴",
+          "kr_eum": "흉",
+          "jp_kun": "むね・むな",
+          "jp_on": "キョウ"
+        }
+      ],
+      "margin_note": "예문: 胸の中(가슴속), 胸がいっぱいだ(가슴이 벅차다)"
+    },
+    {
+      "id": "jp-580",
+      "tier": "intermediate",
+      "type": "noun",
+      "tags": [
+        "web-import"
+      ],
+      "head": "姿",
+      "meaning": "모습, 자태",
+      "reading_ko": "스가타",
+      "reading_kana": "すがた",
+      "rule_tag": "훈독 명사",
+      "kanji": [
+        {
+          "char": "姿",
+          "kr_hun": "모습·자태",
+          "kr_eum": "자",
+          "jp_kun": "すがた",
+          "jp_on": "シ"
+        }
+      ],
+      "margin_note": "예문: 後ろ姿(뒷모습)"
+    },
+    {
+      "id": "jp-581",
+      "tier": "intermediate",
+      "type": "verb",
+      "tags": [
+        "web-import",
+        "vgroup-1"
+      ],
+      "head": "差し出す",
+      "meaning": "내밀다, 제출하다",
+      "reading_ko": "사시다스",
+      "reading_kana": "さしだす",
+      "rule_tag": "1류(5단) 복합동사",
+      "kanji": [
+        {
+          "char": "差",
+          "kr_hun": "비칠·내밀·차이",
+          "kr_eum": "차",
+          "jp_kun": "さす",
+          "jp_on": "サ・シャ"
+        },
+        {
+          "char": "出",
+          "kr_hun": "날",
+          "kr_eum": "출",
+          "jp_kun": "でる·だす",
+          "jp_on": "シュツ"
+        }
+      ],
+      "margin_note": "예문: 手を差し出す(손을 내밀다)",
+      "vgroup": "1"
+    },
+    {
+      "id": "jp-582",
+      "tier": "intermediate",
+      "type": "noun",
+      "tags": [
+        "web-import"
+      ],
+      "head": "お札",
+      "meaning": "지폐",
+      "reading_ko": "오사츠",
+      "reading_kana": "おさつ",
+      "rule_tag": "음독 명사",
+      "kanji": [
+        {
+          "char": "札",
+          "kr_hun": "패·표·지폐",
+          "kr_eum": "찰",
+          "jp_kun": "ふだ",
+          "jp_on": "サツ"
+        }
+      ],
+      "margin_note": "お + 札(さつ, 지폐). 주의: おふだ(부적)"
+    },
+    {
+      "id": "jp-583",
+      "tier": "intermediate",
+      "type": "jukugo",
+      "tags": [
+        "web-import"
+      ],
+      "head": "小銭",
+      "meaning": "잔돈, 동전",
+      "reading_ko": "코제니",
+      "reading_kana": "こぜに",
+      "rule_tag": "연탁",
+      "kanji": [
+        {
+          "char": "小",
+          "kr_hun": "작을",
+          "kr_eum": "소",
+          "jp_kun": "ちいさい・こ・お",
+          "jp_on": "ショウ"
+        },
+        {
+          "char": "銭",
+          "kr_hun": "돈·동전",
+          "kr_eum": "전",
+          "jp_kun": "ぜに",
+          "jp_on": "セン"
+        }
+      ],
+      "margin_note": "小(こ, 작다) + 銭(ぜに, 동전)"
     }
   ]
 }

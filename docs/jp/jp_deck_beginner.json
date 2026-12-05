@@ -6686,6 +6686,112 @@
         }
       ],
       "margin_note": "昼(ひる, 낮) + 寝(ね, 잠)"
+    },
+    {
+      "id": "jp-b260",
+      "tier": "beginner",
+      "type": "adj",
+      "tags": [
+        "web-import"
+      ],
+      "head": "丁寧",
+      "meaning": "정중하다, 정성스럽다",
+      "reading_ko": "테이네이",
+      "reading_kana": "ていねい",
+      "rule_tag": "장음·な형용사",
+      "kanji": [
+        {
+          "char": "丁",
+          "kr_hun": "고무래·정중할",
+          "kr_eum": "정",
+          "jp_kun": "",
+          "jp_on": "テイ・チョウ"
+        },
+        {
+          "char": "寧",
+          "kr_hun": "편안할·정성스러울",
+          "kr_eum": "녕",
+          "jp_kun": "",
+          "jp_on": "ネイ"
+        }
+      ],
+      "margin_note": "예문: 丁寧に説明する(정중하게 설명하다)"
+    },
+    {
+      "id": "jp-b261",
+      "tier": "beginner",
+      "type": "noun",
+      "tags": [
+        "web-import"
+      ],
+      "head": "線",
+      "meaning": "선, (전철) 노선",
+      "reading_ko": "센",
+      "reading_kana": "せん",
+      "rule_tag": "음독 명사",
+      "kanji": [
+        {
+          "char": "線",
+          "kr_hun": "줄·선",
+          "kr_eum": "선",
+          "jp_kun": "",
+          "jp_on": "セン"
+        }
+      ],
+      "margin_note": "예문: 山手線(야마노테선), 線を引く(선을 긋다)"
+    },
+    {
+      "id": "jp-b262",
+      "tier": "beginner",
+      "type": "adj",
+      "tags": [
+        "web-import"
+      ],
+      "head": "暑い",
+      "meaning": "(날씨가) 덥다",
+      "reading_ko": "아츠이",
+      "reading_kana": "あつい",
+      "rule_tag": "い형용사",
+      "kanji": [
+        {
+          "char": "暑",
+          "kr_hun": "더울",
+          "kr_eum": "서",
+          "jp_kun": "あつい",
+          "jp_on": "ショ"
+        }
+      ],
+      "margin_note": "暑い(날씨 덥다) vs 熱い(물건 뜨겁다) vs 厚い(두껍다)"
+    },
+    {
+      "id": "jp-b263",
+      "tier": "beginner",
+      "type": "jukugo",
+      "tags": [
+        "web-import"
+      ],
+      "head": "一枚",
+      "meaning": "한 장",
+      "reading_ko": "이치마이",
+      "reading_kana": "いちまい",
+      "rule_tag": "조수사",
+      "kanji": [
+        {
+          "char": "一",
+          "kr_hun": "하나·같을",
+          "kr_eum": "일",
+          "jp_kun": "ひと・ひとつ",
+          "jp_on": "イチ・イツ"
+        },
+        {
+          "char": "枚",
+          "kr_hun": "장·낱",
+          "kr_eum": "매",
+          "jp_kun": "",
+          "jp_on": "マイ"
+        }
+      ],
+      "margin_note": "얇고 납작한 물건(종이·지폐·접시 등)을 세는 단위 枚(まい)"
     }
   ]
 }
