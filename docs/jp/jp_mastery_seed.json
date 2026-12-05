@@ -1,6 +1,6 @@
 {
   "today": "2026-12-05",
-  "total_events": 889,
+  "total_events": 899,
   "history_file": "scratch/jp_module/jp_history.jsonl",
   "cards": {
     "jp-07": {
@@ -3319,17 +3319,17 @@
       "level": "weak"
     },
     "part-彐": {
-      "seen": 3,
-      "correct": 1,
+      "seen": 4,
+      "correct": 2,
       "wrong": 2,
-      "streak": 1,
+      "streak": 2,
       "wrong_streak": 0,
       "status": "",
       "last_seen": "2026-12-05",
-      "last_choice": "손",
+      "last_choice": "빗자루",
       "last_ok": true,
-      "next_due": "2026-12-06",
-      "level": "weak"
+      "next_due": "2026-12-08",
+      "level": "learning"
     },
     "part-心": {
       "seen": 0,
@@ -4273,7 +4273,7 @@
       "wrong": 1,
       "streak": 1,
       "wrong_streak": 0,
-      "status": "",
+      "status": "confirm",
       "last_seen": "2026-12-04",
       "last_choice": "이불",
       "last_ok": true,
@@ -8649,17 +8649,17 @@
       "level": "learning"
     },
     "part-止": {
-      "seen": 1,
+      "seen": 2,
       "correct": 1,
-      "wrong": 0,
-      "streak": 1,
-      "wrong_streak": 0,
+      "wrong": 1,
+      "streak": 0,
+      "wrong_streak": 1,
       "status": "",
-      "last_seen": "2026-12-04",
-      "last_choice": "발",
-      "last_ok": true,
+      "last_seen": "2026-12-05",
+      "last_choice": "손",
+      "last_ok": false,
       "next_due": "2026-12-05",
-      "level": "learning"
+      "level": "weak"
     },
     "kanji-足": {
       "seen": 1,
@@ -8805,17 +8805,17 @@
       "level": "weak"
     },
     "part-卜": {
-      "seen": 2,
-      "correct": 2,
+      "seen": 3,
+      "correct": 3,
       "wrong": 0,
-      "streak": 2,
+      "streak": 3,
       "wrong_streak": 0,
       "status": "",
       "last_seen": "2026-12-05",
-      "last_choice": "아래쪽 표시",
+      "last_choice": "발가락",
       "last_ok": true,
-      "next_due": "2026-12-08",
-      "level": "learning"
+      "next_due": "2026-12-12",
+      "level": "familiar"
     },
     "kanji-上": {
       "seen": 1,
@@ -8907,6 +8907,84 @@
       "last_ok": true,
       "next_due": "2026-12-06",
       "level": "learning"
+    },
+    "part-刂": {
+      "seen": 1,
+      "correct": 0,
+      "wrong": 1,
+      "streak": 0,
+      "wrong_streak": 1,
+      "status": "",
+      "last_seen": "2026-12-05",
+      "last_choice": "물",
+      "last_ok": false,
+      "next_due": "2026-12-05",
+      "level": "weak"
+    },
+    "part-巾": {
+      "seen": 1,
+      "correct": 0,
+      "wrong": 1,
+      "streak": 0,
+      "wrong_streak": 1,
+      "status": "",
+      "last_seen": "2026-12-05",
+      "last_choice": "위 손",
+      "last_ok": false,
+      "next_due": "2026-12-05",
+      "level": "weak"
+    },
+    "kanji-帰": {
+      "seen": 1,
+      "correct": 0,
+      "wrong": 1,
+      "streak": 0,
+      "wrong_streak": 1,
+      "status": "",
+      "last_seen": "2026-12-05",
+      "last_choice": "XOOXOO",
+      "last_ok": false,
+      "next_due": "2026-12-05",
+      "level": "weak"
+    },
+    "kanji-止": {
+      "seen": 1,
+      "correct": 0,
+      "wrong": 1,
+      "streak": 0,
+      "wrong_streak": 1,
+      "status": "",
+      "last_seen": "2026-12-05",
+      "last_choice": "OOXO",
+      "last_ok": false,
+      "next_due": "2026-12-05",
+      "level": "weak"
+    },
+    "part-少": {
+      "seen": 1,
+      "correct": 0,
+      "wrong": 1,
+      "streak": 0,
+      "wrong_streak": 1,
+      "status": "",
+      "last_seen": "2026-12-05",
+      "last_choice": "거듭·쌓다",
+      "last_ok": false,
+      "next_due": "2026-12-05",
+      "level": "weak"
+    },
+    "kanji-歩": {
+      "seen": 1,
+      "correct": 0,
+      "wrong": 1,
+      "streak": 0,
+      "wrong_streak": 1,
+      "status": "",
+      "last_seen": "2026-12-05",
+      "last_choice": "XXXO",
+      "last_ok": false,
+      "next_due": "2026-12-05",
+      "level": "weak"
     }
   },
   "daily": {
@@ -8946,12 +9024,12 @@
       "wrong": 111
     },
     "2026-12-05": {
-      "total": 16,
-      "ok": 10,
-      "wrong": 6
+      "total": 25,
+      "ok": 12,
+      "wrong": 13
     }
   },
-  "last_ts": "2026-12-05 02:35:15",
+  "last_ts": "2026-12-05 12:10:18",
   "web_keys": [
     "2026-11-29 23:38:31|quiz_answer|kanji-散|ety_fill|OOOO|true",
     "2026-11-29 23:39:05|quiz_answer|kanji-著|ety_fill|OOOX|false",
@@ -9170,7 +9248,17 @@
     "2026-12-04 13:16:31|quiz_answer|kanji-育|ety_fill|XOOO|false",
     "2026-12-04 13:16:36|quiz_answer|part-⺼|ety_part|몸|true",
     "2026-12-04 13:16:42|quiz_answer|part-兌|ety_part|오른쪽 길|false",
-    "2026-12-04 13:16:58|quiz_answer|kanji-脱|ety_fill|OXOX|false"
+    "2026-12-04 13:16:58|quiz_answer|kanji-脱|ety_fill|OXOX|false",
+    "2026-12-05 12:09:09|quiz_answer|part-刂|ety_part|물|false",
+    "2026-12-05 12:09:14|quiz_answer|part-彐|ety_part|빗자루|true",
+    "2026-12-05 12:09:19|confirm|part-冖|||",
+    "2026-12-05 12:09:22|quiz_answer|part-巾|ety_part|위 손|false",
+    "2026-12-05 12:09:29|quiz_answer|kanji-帰|ety_fill|XOOXOO|false",
+    "2026-12-05 12:09:41|quiz_answer|part-卜|ety_part|발가락|true",
+    "2026-12-05 12:09:51|quiz_answer|kanji-止|ety_fill|OOXO|false",
+    "2026-12-05 12:10:04|quiz_answer|part-止|ety_part|손|false",
+    "2026-12-05 12:10:09|quiz_answer|part-少|ety_part|거듭·쌓다|false",
+    "2026-12-05 12:10:18|quiz_answer|kanji-歩|ety_fill|XXXO|false"
   ],
   "note": "PC jp_history.jsonl 전체를 jp_app_server.compute_mastery로 계산한 스냅샷. last_ts 이전 PC 기록은 이미 포함."
 }
