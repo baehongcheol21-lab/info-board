@@ -6573,6 +6573,119 @@
       ],
       "margin_note": "노트 표기: 料がかかって(비용이 들어서)",
       "vgroup": "1"
+    },
+    {
+      "id": "jp-b255",
+      "tier": "beginner",
+      "type": "noun",
+      "tags": [
+        "web-import"
+      ],
+      "head": "〜ておく",
+      "meaning": "~해 두다",
+      "reading_ko": "테오쿠",
+      "reading_kana": "ておく",
+      "rule_tag": "보조동사 문법",
+      "kanji": [],
+      "margin_note": "구어 축약: 〜とく. 예문: 作成しておいた(작성해 두었다)"
+    },
+    {
+      "id": "jp-b256",
+      "tier": "beginner",
+      "type": "noun",
+      "tags": [
+        "web-import"
+      ],
+      "head": "ほぼ",
+      "meaning": "거의, 대략",
+      "reading_ko": "호보",
+      "reading_kana": "ほぼ",
+      "rule_tag": "",
+      "kanji": [],
+      "margin_note": "예문: ほぼ完成している(거의 완성되어 있다)"
+    },
+    {
+      "id": "jp-b257",
+      "tier": "beginner",
+      "type": "adj",
+      "tags": [
+        "web-import"
+      ],
+      "head": "必要",
+      "meaning": "필요하다, 필요",
+      "reading_ko": "히츠요우",
+      "reading_kana": "ひつよう",
+      "rule_tag": "장음",
+      "kanji": [
+        {
+          "char": "必",
+          "kr_hun": "반드시",
+          "kr_eum": "필",
+          "jp_kun": "かならず",
+          "jp_on": "ヒツ"
+        },
+        {
+          "char": "要",
+          "kr_hun": "필요할·요긴할",
+          "kr_eum": "요",
+          "jp_kun": "いる",
+          "jp_on": "ヨウ"
+        }
+      ],
+      "margin_note": "나형용사: 必要だ. 반댓말: 不要(ふよう, 불필요)"
+    },
+    {
+      "id": "jp-b258",
+      "tier": "beginner",
+      "type": "adj",
+      "tags": [
+        "web-import"
+      ],
+      "head": "辛い",
+      "meaning": "괴롭다, 힘들다 / 맵다(からい)",
+      "reading_ko": "츠라이",
+      "reading_kana": "つらい",
+      "rule_tag": "い형용사",
+      "kanji": [
+        {
+          "char": "辛",
+          "kr_hun": "괴로울·매울",
+          "kr_eum": "신",
+          "jp_kun": "つらい・からい",
+          "jp_on": "シン"
+        }
+      ],
+      "margin_note": "つらい(괴롭다) vs からい(맵다) 두 읽기 구분"
+    },
+    {
+      "id": "jp-b259",
+      "tier": "beginner",
+      "type": "jukugo",
+      "tags": [
+        "web-import"
+      ],
+      "head": "昼寝",
+      "meaning": "낮잠",
+      "reading_ko": "히루네",
+      "reading_kana": "ひるね",
+      "rule_tag": "훈독 결합",
+      "kanji": [
+        {
+          "char": "昼",
+          "kr_hun": "낮",
+          "kr_eum": "주",
+          "jp_kun": "ひる",
+          "jp_on": "チュウ"
+        },
+        {
+          "char": "寝",
+          "kr_hun": "잘",
+          "kr_eum": "침",
+          "jp_kun": "ねる",
+          "jp_on": "シン"
+        }
+      ],
+      "margin_note": "昼(ひる, 낮) + 寝(ね, 잠)"
     }
   ]
 }

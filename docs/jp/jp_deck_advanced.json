@@ -32,6 +32,29 @@
         }
       ],
       "margin_note": "泥(どろ, 진흙) + まみれ(범벅·투성이)"
+    },
+    {
+      "id": "jp-a002",
+      "tier": "advanced",
+      "type": "noun",
+      "tags": [
+        "web-import"
+      ],
+      "head": "〜せざるを得ない",
+      "meaning": "~하지 않을 수 없다",
+      "reading_ko": "세자루오에나이",
+      "reading_kana": "せざるをえない",
+      "rule_tag": "특수 접속",
+      "kanji": [
+        {
+          "char": "得",
+          "kr_hun": "얻을",
+          "kr_eum": "득",
+          "jp_kun": "える・うる",
+          "jp_on": "トク"
+        }
+      ],
+      "margin_note": "する + ざるを得ない → せざるを得ない (부득이한 선택)"
     }
   ]
 }
