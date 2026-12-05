@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>東京の小さな一年 · 일본어 873단어·표현 · 486한자 전수 연재 리더</title>
+<title>東京の小さな一年 · 일본어 1146단어·표현 · 699한자 전수 연재 리더</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
@@ -397,9 +397,12 @@ body.hide-ko .block-ko { display: none; }
 .is-line-card .w-inline-read { font-size: calc(14px * var(--qscale)); }
 .w-hit:hover .w-inline-read, .w-hit.active .w-inline-read { color: #e2effc; }
 body.hide-ruby .w-inline-read,
-body.hide-mark .w-inline-read { display: none; }
+body.hide-mark .w-inline-read,
+body.hide-known .w-hit.is-known .w-inline-read { display: none; }
 body.hide-mark .w-hit,
-body.hide-mark .w-hit.active {
+body.hide-mark .w-hit.active,
+body.hide-known .w-hit.is-known,
+body.hide-known .w-hit.is-known.active {
   display: inline;
   padding: 0;
   margin: 0;
@@ -408,7 +411,8 @@ body.hide-mark .w-hit.active {
   color: var(--ink);
   font-weight: inherit;
 }
-body.hide-mark .w-hit:hover {
+body.hide-mark .w-hit:hover,
+body.hide-known .w-hit.is-known:hover {
   background: var(--accent-soft);
   color: var(--accent);
 }
@@ -459,6 +463,22 @@ body.hide-mark .w-hit:hover {
 .ins-form { font-size: 12px; color: var(--muted); background: var(--bg); padding: 3px 9px; border-radius: 999px; }
 .ins-kanji { display: flex; flex-wrap: wrap; gap: 6px; }
 .k-pill { font-size: 12px; padding: 3px 9px; border-radius: 8px; border: 1px solid var(--rule); background: var(--bg); color: var(--ink2); }
+.ins-actions {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 8px; padding-top: 6px; border-top: 1px solid var(--rule); margin-top: 2px;
+}
+.ins-know-btns { display: inline-flex; gap: 6px; align-items: center; }
+.know-btn {
+  min-height: 34px; padding: 5px 14px; border-radius: 9px;
+  border: 1.5px solid var(--rule); background: var(--card); color: var(--ink2);
+  font: inherit; font-size: 12.5px; font-weight: 700; cursor: pointer;
+  transition: all .14s ease;
+}
+.know-btn:hover { border-color: var(--accent); color: var(--accent); }
+.know-btn[aria-pressed="true"] {
+  background: var(--accent); border-color: var(--accent); color: #fff;
+}
+.know-stat { font-size: 12px; font-weight: 600; color: var(--muted); }
 .loading { padding: 40px; text-align: center; color: var(--muted); font-weight: 700; }
 </style>
 </head>
@@ -491,20 +511,21 @@ body.hide-mark .w-hit:hover {
         <button type="button" class="btn" id="btnRuby" aria-pressed="true">한글 발음 (ㅈ) ON</button>
         <button type="button" class="btn" id="btnKo" aria-pressed="true">한국어 번역 (ㄷ) ON</button>
         <button type="button" class="btn" id="btnMark" aria-pressed="true">단어 강조 (ㄱ) ON</button>
+        <button type="button" class="btn" id="btnHideKnown" aria-pressed="false" title="알아요 체크한 단어는 강조를 끕니다 (단축키 ㅂ)">아는 단어 숨김 (ㅂ) OFF</button>
       </div>
     </div>
 
     <div class="sb-sec">
       <div class="sb-label">단어·한자·페이지 바로가기 검색</div>
       <div class="search-wrap">
-        <input type="text" id="searchInput" class="search-input" placeholder="🔍 873단어·한자·뜻·번호 (예: 郵便局, 12)">
+        <input type="text" id="searchInput" class="search-input" placeholder="🔍 1146단어·한자·뜻·번호 (예: 郵便局, 12)">
         <button type="button" id="searchClear" class="search-clear" aria-label="검색 지우기">✕</button>
         <div id="searchResults" class="search-results"></div>
       </div>
     </div>
 
     <div class="sb-sec">
-      <div class="sb-label">화별 목차 (전 22화 · 487단어 + N2 표현 386개 전수)</div>
+      <div class="sb-label">화별 목차 (전 22화 · 487단어 + N2 표현 659개 전수)</div>
       <div class="ch-toc-wrap" id="chTocBar" aria-label="화별 목차"></div>
     </div>
 
@@ -558,6 +579,13 @@ body.hide-mark .w-hit:hover {
         </div>
         <div class="ins-mean" id="insMean"></div>
         <div class="ins-kanji" id="insKanji"></div>
+        <div class="ins-actions">
+          <div class="ins-know-btns" role="group" aria-label="단어 숙지 표시">
+            <button type="button" class="know-btn" id="btnKnowYes" aria-pressed="false">알아요 (ㅜ)</button>
+            <button type="button" class="know-btn" id="btnKnowNo" aria-pressed="false">몰라요 (ㅡ)</button>
+          </div>
+          <span class="know-stat" id="knowStat">기록: 알아요 0 · 몰라요 0</span>
+        </div>
       </section>
     </div>
   </div>
@@ -612,7 +640,8 @@ body.hide-mark .w-hit:hover {
     return segs.map(function (s) {
       if (typeof s === 'string') return esc(s);
       var activeCls = (state.activeWord === s.k) ? ' active' : '';
-      return '<span class="w-hit' + activeCls + '" data-wkey="' + esc(s.k) + '" data-note="' + esc(s.note || '') + '">' +
+      var knownCls = (knowMap[s.k] === 'know') ? ' is-known' : '';
+      return '<span class="w-hit' + activeCls + knownCls + '" data-wkey="' + esc(s.k) + '" data-note="' + esc(s.note || '') + '">' +
         esc(s.text) + '<span class="w-inline-read">' + esc(s.ruby || '') + '</span></span>';
     }).join('');
   }
@@ -674,6 +703,49 @@ body.hide-mark .w-hit:hover {
     '</article>';
   }
 
+  var knowMap = {};
+  try {
+    var savedKnow = JSON.parse(localStorage.getItem('jp_story_know_v1') || '{}');
+    if (savedKnow && typeof savedKnow === 'object') knowMap = savedKnow;
+  } catch (_e) {}
+
+  function saveKnowMap() {
+    try { localStorage.setItem('jp_story_know_v1', JSON.stringify(knowMap)); } catch (_e) {}
+  }
+
+  function refreshKnowUI() {
+    var cur = knowMap[state.activeWord] || '';
+    var bYes = document.getElementById('btnKnowYes');
+    var bNo = document.getElementById('btnKnowNo');
+    if (bYes) bYes.setAttribute('aria-pressed', cur === 'know' ? 'true' : 'false');
+    if (bNo) bNo.setAttribute('aria-pressed', cur === 'dont' ? 'true' : 'false');
+    var yCnt = 0, nCnt = 0;
+    Object.keys(knowMap).forEach(function (k) {
+      if (knowMap[k] === 'know') yCnt += 1;
+      else if (knowMap[k] === 'dont') nCnt += 1;
+    });
+    var stEl = document.getElementById('knowStat');
+    if (stEl) stEl.textContent = '기록: 알아요 ' + yCnt + ' · 몰라요 ' + nCnt;
+    document.querySelectorAll('.w-hit[data-wkey]').forEach(function (el) {
+      el.classList.toggle('is-known', knowMap[el.getAttribute('data-wkey')] === 'know');
+    });
+  }
+
+  document.getElementById('btnKnowYes').addEventListener('click', function () {
+    if (!state.activeWord) return;
+    knowMap[state.activeWord] = (knowMap[state.activeWord] === 'know') ? '' : 'know';
+    if (!knowMap[state.activeWord]) delete knowMap[state.activeWord];
+    saveKnowMap();
+    refreshKnowUI();
+  });
+  document.getElementById('btnKnowNo').addEventListener('click', function () {
+    if (!state.activeWord) return;
+    knowMap[state.activeWord] = (knowMap[state.activeWord] === 'dont') ? '' : 'dont';
+    if (!knowMap[state.activeWord]) delete knowMap[state.activeWord];
+    saveKnowMap();
+    refreshKnowUI();
+  });
+
   function updateInspector(key, note) {
     var w = BOOK && BOOK.words[key];
     if (!w) return;
@@ -688,6 +760,7 @@ body.hide-mark .w-hit:hover {
     document.querySelectorAll('.w-hit').forEach(function (el) {
       el.classList.toggle('active', el.getAttribute('data-wkey') === key);
     });
+    refreshKnowUI();
   }
 
   function firstLineOfCard(cIdx) {
@@ -873,6 +946,15 @@ body.hide-mark .w-hit:hover {
     var tag = ev.target && ev.target.tagName ? ev.target.tagName.toLowerCase() : '';
     if (tag === 'input' || tag === 'textarea') return;
     var code = ev.code || '', key = ev.key || '';
+    if (code === 'KeyQ' || key === 'ㅂ' || key === 'q' || key === 'Q') {
+      ev.preventDefault(); document.getElementById('btnHideKnown').click(); return;
+    }
+    if (code === 'KeyN' || key === 'ㅜ' || key === 'n' || key === 'N') {
+      ev.preventDefault(); document.getElementById('btnKnowYes').click(); return;
+    }
+    if (code === 'KeyM' || key === 'ㅡ' || key === 'm' || key === 'M') {
+      ev.preventDefault(); document.getElementById('btnKnowNo').click(); return;
+    }
     if (code === 'KeyW' || key === 'ㅈ' || key === 'w' || key === 'W') {
       ev.preventDefault(); document.getElementById('btnRuby').click(); return;
     }
@@ -1004,6 +1086,21 @@ body.hide-mark .w-hit:hover {
   bindBodyToggle('btnRuby', 'hide-ruby', '한글 발음 (ㅈ) ON', '한글 발음 (ㅈ) OFF');
   bindBodyToggle('btnKo', 'hide-ko', '한국어 번역 (ㄷ) ON', '한국어 번역 (ㄷ) OFF');
   bindBodyToggle('btnMark', 'hide-mark', '단어 강조 (ㄱ) ON', '단어 강조 (ㄱ) OFF');
+  (function () {
+    var b = document.getElementById('btnHideKnown');
+    function applyHideKnown(on) {
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      b.textContent = on ? '아는 단어 숨김 (ㅂ) ON' : '아는 단어 숨김 (ㅂ) OFF';
+      document.body.classList.toggle('hide-known', on);
+      try { localStorage.setItem('jp_story_hideknown_v1', on ? '1' : '0'); } catch (_e) {}
+    }
+    try {
+      if (localStorage.getItem('jp_story_hideknown_v1') === '1') applyHideKnown(true);
+    } catch (_e) {}
+    b.addEventListener('click', function () {
+      applyHideKnown(b.getAttribute('aria-pressed') !== 'true');
+    });
+  })();
 
   var scales = [0.85, 1, 1.15, 1.3, 1.45, 1.6, 1.8];
   var sIdx = 1;
