@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-05",
-  "generated_at": "2026-12-05 12:08:48",
-  "made_iso": "2026-12-05T12:08:48+09:00",
+  "generated_at": "2026-12-05 13:14:27",
+  "made_iso": "2026-12-05T13:14:27+09:00",
   "freshness": {
     "lines": [
       "실패 단계 1개",
@@ -1815,16 +1815,14 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-05",
-      "start": "2026-12-05 12:06:51",
+      "start": "2026-12-05 13:14:14",
       "by": "github",
       "where": "GitHub",
-      "mode": "refresh",
-      "flows_retry_exit": 0,
+      "mode": "indicators",
+      "end": "2026-12-05 13:14:27",
+      "secs": 12,
       "indicators_refresh_exit": 0,
-      "end": "2026-12-05 12:08:48",
-      "secs": 117,
-      "exit": 0,
-      "calls": 3,
+      "calls": 0,
       "result": "ok"
     },
     "last_auto_run_source": "v2_secretary/data/auto/runs.jsonl",
@@ -22601,12 +22599,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 4번 · 장부 새 줄 11개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 15.1초",
+        "line_out": "내보냄: 오늘 받기 5번 · 장부 새 줄 11개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 15.1초",
         "metrics": {
-          "in": 4,
+          "in": 5,
           "out": 11,
           "calls": 0,
-          "secs": 51.2,
+          "secs": 61.9,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -23081,9 +23079,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1317초 · AI 100콜 · partial · 그 뒤 낮 갱신·지표만 3번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1317초 · AI 100콜 · partial · 그 뒤 낮 갱신·지표만 4번",
         "metrics": {
-          "in": 4,
+          "in": 5,
           "out": 1,
           "calls": 100,
           "secs": 1317.0,
