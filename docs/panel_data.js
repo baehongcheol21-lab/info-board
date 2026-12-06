@@ -2,37 +2,38 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-06",
-  "generated_at": "2026-12-06 16:08:03",
-  "made_iso": "2026-12-06T16:08:03+09:00",
+  "generated_at": "2026-12-06 21:10:39",
+  "made_iso": "2026-12-06T21:10:39+09:00",
   "freshness": {
     "lines": [],
     "pc_locked": "",
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
   "refresh": {
-    "tag": "1606",
-    "made_iso": "2026-12-06T16:06:20+09:00",
-    "new": 242,
-    "news_new": 236,
+    "tag": "2108",
+    "made_iso": "2026-12-06T21:08:53+09:00",
+    "new": 246,
+    "news_new": 242,
     "calls": 2,
     "error": "",
     "times": [
       "1206",
-      "1606"
+      "1606",
+      "2108"
     ],
     "picks": [
       {
         "seat": "뉴스",
-        "title": "엔비디아 분기보고서 연기 및 소송",
-        "easy": "엔비디아가 회계 보고에 중대한 결함이 발견되면서 분기보고서 제출을 연기했습니다. 이 여파로 시가총액이 2600조 원 증발하고 집단소송이 잇따르고 있다는 셈이에요.",
+        "title": "엔비디아 분기보고서 제출 연기",
+        "easy": "엔비디아가 재무보고서 제출 기한을 연기하면서 중대한 결함이 있다고 시인했는데요. 그게 뭔 소리냐면 최근 젠슨 황 스캔들과 맞물려 회계 투명성에 대한 우려가 커졌다는 말이에요. 이로 인해 시총이 급감하고 줄소송이 이어지는 상황입니다.",
         "score": 0.7,
         "macro": [],
         "n": 5,
         "arts": [
           {
-            "t": "엔비디아, 젠슨 황 논란에 분기보고서 제출 연기…“내부통제 중대 결함”",
-            "s": "Chosunbiz",
-            "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQM2ZoSFVWWU13OVdhX0lRSHl4d1NTOVcxN2RiRmROM2tEcHBXV0ltb2xpTEp6dlhlVUZBMXU5MW5JR3RpTWNiekVWVWdiWDlScm1oNi1LeHF4dkxFWURXSldjRGhmcGJUN21zRV9FRFY5ZDZaaHEwVEVfRkFuNzdoUi130gGWAUFVX3lxTE5wa3RGamtjN2ZxNUhEV0lKaFV4dXpUWElWY0xqZXMwV1RORVJVdE5tUFVSRi14bERRME5zUTd4R05CbnZuR2xkLVJEU0lpNEVQY2tXVXFUVWpBTmhIMjZWRVFsenVPaUhqMk1YY19famUtbmtFMS02Mlh6b0x5Y0NWXy1NZFh"
+            "t": "엔비디아, 분기보고서 제출 연기…“재무보고에 중대한 결함”",
+            "s": "한겨레",
+            "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xUW1oWnBpaDZSdEtzbGNlMzZrSFpkX3A3bm5hcGlRLV96cjU4S3NPUTZRME0zcm1JSWcwTHI4dTc4ZFQwa055TVcxS0E3dUhaWXJEelZDZm9wUWtCcHdrblhrV19rWUltMU5WU3I5SQ?oc=5"
           },
           {
             "t": "엔비디아 시총 2600조원 증발에 줄소송…美 변호인단 “젠슨 황 청문회는 노다지”",
@@ -40,137 +41,170 @@ window.PANEL_DATA = {
             "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DYzZXcDNnLS02VERWV0FjTlo5ZFVjQk1ORTNJUWpVYlZGTmpqTDJyeU5abFNVajlFV3JHSXBKVjVNbkRXNUhnb3VBQ1FBV0JOb1JYZ1d3?oc=5"
           },
           {
-            "t": "젠슨 황 청문회 뒤 “이건 금광”…엔비디아 집단 소송 더 몰린다",
-            "s": "서울경제",
-            "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKakYwQVBHdHVscUhoWDJ6ZnBrOHZoZV9tTWd3X1l6WFBGVEFIaHJQaUVkc2NjUzFtM0xPdUlrZE1GR0haamd3b2RKQlZ3ZkVva2fSAVNBVV95cUxNWVNwOVFWNVJZdEpXdTdhMzd3YURzUEgxSFlZdWkxQ3M1djhCM0oxeVlZRlc5WmV2ajdSYTFydlctaDJhRW9zNHZON1oyb09hRjdFdw?oc=5"
+            "t": "실적보고서 제출 기한 넘긴 엔비디아…\"젠슨황과 회계 불일치 우려\"",
+            "s": "한국경제",
+            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zQUdKSGNSdVluYXZVOVRQNHdVOGpPRjFHQ3lVdDhHQU9VZXVvbWN3aFZ4TExfbkRBVE91M3E1XzQ2TS11ejNGY012MzlQbDNReUlFdDJDMWpsZw?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "삼성전자 성과급 갈등 노조 분열",
-        "easy": "전국삼성전자노동조합이 반도체 특별성과급 합의를 거부하고 DX 위주로 노선 전환에 나섰습니다. 이 때문에 부문별 갈등이 심해지고 법적 대응까지 벌어지는 등 노조 내분이 커졌다는 말이에요.",
+        "title": "삼성전자 노조 성과급 갈등",
+        "easy": "삼성전자 노동조합이 반도체 특별성과급 재협상을 요구하며 추인을 거부했는데요. 그게 뭔 소리냐면 DS 부문과 DX 부문 간의 입장 차이로 내부 갈등이 커졌다는 말이에요. 결국 법적 대응까지 예고되면서 향후 임단협 과정이 험난할 것으로 보입니다.",
         "score": 0.6,
         "macro": [],
         "n": 8,
         "arts": [
           {
-            "t": "삼성전자 전삼노, 반도체 특별성과급 합의 거부…DX 위주로 전환",
-            "s": "조선일보",
-            "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMUFScGFyTTJQVl8yV3BqcWVUVUJKaFFMc08tbDI5eXdGLURDMlQ2SHpQR2JJUXV2T0RLdVFrNVZ3Z0haVW14TVhiTmpWZXBsVkNCTFNlY3dxUWtWeFVhQVEtR211MDQxRWMwaGtiWWNPa0Q0RFdkSVIyMk9pUElCbjY0SQ?oc=5"
+            "t": "삼성전자, 반도체 성과급 놓고 노조 내분…법적 공방으로 확산",
+            "s": "산경투데이",
+            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IbUVXbFVVQVZodFJaZklqcjNhUnFybXNCT1dpZDJQTDlpd3FFVFRuZUdGdzg2Rml6OVVfR0dGeWpDSTdFY1lvbXhuT3FzQXFuNHdYTU9TOEowUUhNWXBWdXJub3RIaGRrNmlVQVRRclTSAXRBVV95cUxNYVg0M0tyb2NRVzh5bERYNWIyVXhtSkhXS0htSFhYUHNWT0RsdTVva3Rtdzd1MUpodEJzM3NyODVoRGhCOER2VDlsZjJOXzVGTTRwUHJKcTVudFY5dnNuY2RvTm9EMVp3UnpEWXIzV202eHowNQ?oc=5"
           },
           {
-            "t": "삼성전자 성과급 갈등에 노조 분열",
-            "s": "매일일보",
-            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9OOF9YdHVmcWN3NWhaMVNVYTZubVBXaGxMcXBpZkpsVUZaWW1PaDd3VGxfZWhCdS1JZEtWR2Z2dTU4X01ObUliR3ZfbGxnWHFJV1ZGMjdjMEI5bTRrSHE5YWxrd3Q?oc=5"
+            "t": "삼성전자 전삼노 노조, 반도체 성과급 지급 제동…DX 위주 전환",
+            "s": "연합뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrM2N6bnFfeEhFZ3FvOW5nLWEwdmE2RmJSeTgwRDBWaEpMaEYxSGd0ZmZyZ2RsVnFiNDFFeHQtU3FnRkl1OWhWUnpHdXpXSjdWNzlYNkpfQjRiWTTSAWBBVV95cUxOUkxHR0FXaXhDWl96bGVTWGNFWERjdjdNcy1MMXdwbHVVbHNLMVJjX21wS2p4OGJKUHhWZEhhaHUzU0MtRzQwc2I5Q2RRZkttNXYyTG8wUzdsRHg1bFJnUEc?oc=5"
           },
           {
-            "t": "전국삼성전자노조 반도체 성과급 내홍에 DX 중심으로 재편, 부문별 갈등 심화",
-            "s": "비즈니스포스트",
-            "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1zaHQyY0VlaU9XVWhyVWxEN1Q3M25LN202SVdoZWs4ZmNaM1VLMFh3S0cyMjZ1ZlhZWXBoSjctYlhKNm5ZWVAwX2pGSk5ZZjV4Tl9OVGFMNV9WYUdGMEx5SnoxNzhOVlpnR1RQNlFZRUNHUUk?oc=5"
+            "t": "전삼노, 반도체 성과급 ‘추인 거절’…삼성전자 노조 DS-DX 갈등 심화",
+            "s": "대한경제",
+            "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE53aWt1UzBYNW1qMzg2YVkwbHhzOHRUWl80Wlk3UF9HUXdQWGVEd0VsNkRmUnhWRFhtalQ3cjVpYkR3LU94WnNaVFFjdjBYYTdXVUZQRUVtVGZyNGMtaW5RMVhESGkzckxtSkNzNWlOY3JpRlE?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "젠슨 황 백악관 지침 이메일 파장",
-        "easy": "백악관이 젠슨 황 엔비디아 최고경영자의 의회 출석을 앞두고 발언을 신중히 하라는 사전 지침 이메일을 보낸 것으로 나타났습니다. 이로 인해 미 의회의 대중 강경론이 확산하는 등 파장이 일고 있다는 겁니다.",
+        "title": "미국 전력망·AI 특수와 전력기기",
+        "easy": "AI 데이터센터 확대로 전력 인프라 수요가 급증하면서 LS일렉트릭 등 관련 기업들이 대규모 계약을 따냈는데요. 그게 뭔 소리냐면 전력기기 수출이 11개월 만에 연간 최고치를 기록하는 등 호조를 보이고 있다는 말이에요. 다만 전력 비용 부담과 규제라는 단점도 있는데, 장점은 관련 기업들의 실적 성장이 뚜렷하다는 거거든요.",
         "score": 0.6,
         "macro": [],
         "n": 7,
         "arts": [
           {
-            "t": "“백악관 지시 없었다”던 젠슨 황…백악관 이메일엔 “발언 신중히”",
-            "s": "경향신문",
-            "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbnZlOTU4cjVTVnEtcGd4eFJoNjZoMjl0YVktZHI2cEx6dkR4dDcyN0hLdFBoZTF5REFMYXdKRHRhMjhUOW41SUVIeFQ2dVk5S2ZhUVRtb1cydENVNWFNYW95SDV5enFCODM1YkFQbnBiVHNwQnFiUHVvX2VXU0t0M3pNendMcXBxTjNiUnRucmpFbGdxSEJoQ0ZKdktOcTdiZTlhQVlsaldSd9IBX0FVX3lxTE1zZzVSVlBTOXRyUXBKNDhSeGhLU0U3cHJRc1ZHenQzb21rNGVnN2QxcFk1aWNWblk3WEx5S2F3Wk9QWG1iMl9ydEYxN3hjRzRQcEpJWUdiQjQ2YmNKNEh"
+            "t": "美 전력망·AI 특수로 질주… 전기기기 수출, 11개월 만에 연간 최고치",
+            "s": "파이낸셜포스트",
+            "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0tcl9UMnN0Y2FRa2N0ZzZuTnlDYUVRLXlOSVAwNVBmZWNtNW0xc1V2eWlWTE1WaWREWjI5T3lFc1M0ZlZHaWMzZV9BcnRKeVZpY1VvSElPSGpRYjFlM2FQdG92Q2ZxQlQ4NWYtS0YzUHItWmhf?oc=5"
           },
           {
-            "t": "백악관, 젠슨황 의회 출석 전 \"발언 신중히\" 사전 조율",
-            "s": "머니투데이",
-            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56WklJeGk3N2d4dnhkZWQ1cmd4OUl5amZZNmRicHJ6OTFMaE1mb3FiVE9uOHgtTDNSVHdIRkZFTVBJYlJ6ZlQxdlc2MzFjOGRzem9XbVdsLXJzSVROcFB5Z2Y3b3prOHRn0gFuQVVfeXFMTUdKcl81Rm9PM2w5QmRqTWpkMHo2Ql9FY3JMNWZzSlY2TVF5UWw5X3FHd2JDZGRLQklscmkyeGMyTW5Ud3J1ZmdvcnVzaE0yOXVXaUNFN3VDSnVsZEFfRUtGTXZTU3EzeU93ZzFsaXc?oc=5"
+            "t": "LS일렉트릭, 美 데이터센터 전력망 호재…빅테크와 줄줄이 장기계약",
+            "s": "매일경제",
+            "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwVURWUnk1Mjl3TElYbmdiLWhPNHNTVWJudTBmVUNCWUUxRGVKSE51NC1iZ09uNno0clZEVEJQbzVBU3R2N3dsdFg0WXhXRFNtYWlLNVBIdmw4N2xmSDRn?oc=5"
           },
           {
-            "t": "백악관, 젠슨 황에 '신중 발언' 주문...미 의회 '대중 강경론' 확산",
-            "s": "YTN",
-            "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mb0k0Vy10U0JueXZqUXR5TGFSTE5mZXV3ZXFHTmVNcjdJY2VlZlVicTgxcDBvTk0wR253TXdQVkJ0Nl9ZU0V1SGNEb1BFNVdLQnh5MThFMFRiZkZhUGc?oc=5"
+            "t": "[전력 비용 형평성] 美, 데이터센터가 전력망 구축 비용 직접 부담한다",
+            "s": "SDG뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBOLTlacWVaRXZ5OGlWS09RWEc5UzhZcEEwRE41bTVRaGRRUnBJZUQ4bllnOEYwSjdRWG53MGtneG41SG9yYk9CelpzWEd1b2lidmluZ1owS1V5UzlQSXJWZFdwOHFaaU9T0gFrQVVfeXFMTXFNX3lfT3BCTjRqTUhmdzFEWjRtdFRhX29Va3BRTjBOeUNseElSRDgtcFNtSkJLUGxxbVJmbUZPbThXYlFHM2VLRUVaU2pydW1PWjU5ZGIyamo2WmlOVWM4LWJKb25pNU9ySnc?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "어질리티 로보틱스, 휴머노이드 로봇 3억 달러 수주…엔비디아와 산업 자동화 시장 공략",
-        "easy": "",
-        "score": 0.5,
+        "title": "백악관 젠슨 황 지침 이메일",
+        "easy": "백악관이 의회 청문회를 앞둔 젠슨 황 엔비디아 최고경영자에게 발언에 신중을 기하라는 이메일 지침을 보냈는데요. 그게 뭔 소리냐면 대중 강경론이 확산되는 상황에서 민감한 발언을 경계하라는 의미라는 말이에요. 트럼프와의 대화 내용 공개는 허용되면서도 방어적인 태도를 요구한 셈이에요.",
+        "score": 0.6,
         "macro": [],
-        "n": 1,
+        "n": 7,
         "arts": [
           {
-            "t": "어질리티 로보틱스, 휴머노이드 로봇 3억 달러 수주…엔비디아와 산업 자동화 시장 공략",
-            "s": "제민일보",
-            "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1GTEpBazBCNXVNdW1OZ0ZZTUtyOFd5UlB1a0loMk82aU9LeU1lQ3JfNkRYbi1xRnZVQ0ZCeGg4UlhNZlFrbldDN1Rxb0FOQnluRzZidXExQjdJbENuSTJNVHRKR1NRZw?oc=5"
+            "t": "백악관, 젠슨 황에 “발언 신중히” 청문회 출석 전에 이메일 보냈다",
+            "s": "경향신문",
+            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qSlVfeXhmbE5PNTB3bXhDaHhIYWxQWno1SWt6b2JPamd4QmVWMGpGdzRoSWdOQWpQZkg0M3JjNUp0Nm1IU1k4NjItS0M0cW9EQzNxQTFlTmc4UdIBX0FVX3lxTE80Wm9yek10UDdDbkhZaUphQjZFUWZ4RHpSWDhiWmRJdzdNcmgtTTV6YVYwRVNYdk1RdFVnbGZMU21iRWZFRjExYl9RVTNIb1g0MmNMTGd5NGFRSi1xcXVF?oc=5"
+          },
+          {
+            "t": "백악관, 젠슨 황 의회 출석 전 '지침' 제공‥\"발언 신중히\"",
+            "s": "MBC 뉴스",
+            "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBmUU45Ty1mUU9uQ05hQmFVZUZGVENCRHFLNDB2OGZ2N2wzTllDTkZLaDIyckdrbFlKZFdkNjBkVDgyaHQyTnBRTkl4M2NEbjVjT0JEZ2NfZlB2Z0RNSFRwdWpCSVRMRWROaW0zWXhBaV9CbktX0gF0QVVfeXFMTmc4Q01ianVLQkx0Njd2TGxyd1V0SmxzX0NXZDhaWkdPVU5IV1RSbnhGU2lKMDBVZDN3TUVmTXFoTF9qN196OXRQTTctY1lsLWg3dmtXakU5TXRIRW9Nb1FnQ2ZMVFJ5d1ZwQVlRS2F2Vm5LZHE?oc=5"
+          },
+          {
+            "t": "백악관, 젠슨 황 의회 출석 전 '발언 지침' 이메일 파장",
+            "s": "전자신문",
+            "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ZY2pwRm9wVGZlS2NHaUJ1V0c0YkM3Z0IyS0V1SDV1MDRLeGpQRUZvbXp2SHJENGtGbUhZUEF3azNzaFpadlMwTXBfQ09iQQ?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "중국 군용 휴머노이드와 97% 점유율 - 중국 로봇 굴기의 명암 > 두뇌 한계 드러낸 로봇병사와 증시 압박 = 중국 리스크 팩트체크 |",
-        "easy": "",
-        "score": 0.5,
-        "macro": [
-          "증시"
-        ],
-        "n": 1,
+        "title": "내년 한국 수출 1조4천억달러 전망",
+        "easy": "한국무역협회가 내년 전체 수출액이 1조4천억달러에 이를 것이라는 전망을 내놓았는데요. 그게 뭔 소리냐면 반도체와 컴퓨터 등 주요 품목이 전체 수출의 큰 비중을 차지하며 증가세를 이끌 거라는 말이에요. 다만 관세와 반도체 통제 같은 불확실성도 함께 존재한다는 겁니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 6,
         "arts": [
           {
-            "t": "중국 군용 휴머노이드와 97% 점유율 - 중국 로봇 굴기의 명암 > 두뇌 한계 드러낸 로봇병사와 증시 압박 = 중국 리스크 팩트체크 |",
-            "s": "데일리머니",
-            "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqUElReWJmZEhGcmQ2OTV2Rkh6bG0xdjd0V3l0dmwtc0V6N2hRN0RkZEtoSWUyaWxjLTZnVTVaaFJTUmJXRWZqUXNWZ0NId0tBZDRGc3VnTEtSa19vS1VTczZNR3o2M25lT2FVejZPcVVmLVhwZnc?oc=5"
+            "t": "삼전닉스 반도체 7천억달러 시대 열린다…내년 수출 1.4조달러 질주",
+            "s": "인베스팅 주식",
+            "u": "https://kr.investing.com/news/stock-market-news/article-2200597"
+          },
+          {
+            "t": "무협 \"내년 수출 1조4천억달러…반도체·컴퓨터 30%대 증가\"",
+            "s": "연합뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1UZmhGeGU2c291Y1BBaV9kUzR1MGhyQjJNMTQ4YzJCZS12OU93cWFfZE80NXJXb09qbUFoVHU1MzRKVmZOMkdjZFg2ZWJORmt4c2pTaE5JdHlweUV2NHR5QtIBYEFVX3lxTE1UZmhGeGU2c291Y1BBaV9kUzR1MGhyQjJNMTQ4YzJCZS12OU93cWFfZE80NXJXb09qbUFoVHU1MzRKVmZOMkdjZFg2ZWJORmt4c2pTaE5JdHlweUV2NHR5Qg?oc=5"
+          },
+          {
+            "t": "무협 “내년 한국 수출 1조4000억달러… 절반은 반도체”",
+            "s": "Chosunbiz",
+            "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQb3ZWTEx1Q0JZOGZOTDJhY0tCYnNERGhSU2FVdDQ5T1lWM3ljTG5lVFFRMlJBbDJBZEpUbndXUTI0TDJ0d3IxSEdUa2FaU3BGY1lJZGVyREpUMTlPdHZrTnpwWllQcFk5S3BZckxqM3hUN1hRV0FzTExYTFNtSk5LelVIY1rSAZgBQVVfeXFMTVk1WHYwd3NRSXh3VGVUMElzX1VRMXBDZnp0SXBGeUh6YUF4YzZOWEdrM0R4aFhWR2FGZGZfNjBBZkxDVTVOX2Y2em5lNHpfM21RNVBkWTJVUmhqUHNlU0owcmF3RTAwVUxpbmhnUm1SWFJRa0ZfM1kwbkFJd1VGRUNDVld"
           }
         ]
       },
       {
         "seat": "거시",
-        "title": "은행 정기예금 금리 4%대 인상",
-        "easy": "한국은행 기준금리 인상과 시장금리 상승 영향으로 은행들이 정기예금 금리를 높이고 있습니다. 연 4%대 상품이 속속 등장하고 있다는 소식이에요.",
-        "score": 0.15,
+        "title": "금리 인상 전망과 연준 FOMC",
+        "easy": "미국 연방준비제도 등 주요국들이 금리를 올릴 것이라는 관측이 나오고 있는데요. 그게 뭔 소리냐면 물가 안정과 고용 상황을 고려해 긴축 기조를 이어간다는 말이에요. 그래서 시장에서는 연말 마지막 정례회의를 앞두고 추가 인상 가능성에 촉각을 곤두세우는 셈이에요.",
+        "score": 0.3,
+        "macro": [
+          "fomc",
+          "금리",
+          "연준"
+        ],
+        "n": 8,
+        "arts": [
+          {
+            "t": "일본은행, 기준금리 1.5% 인상 계획 정부에 전달 - 교도통신",
+            "s": "인베스팅 주식",
+            "u": "https://kr.investing.com/news/stock-market-news/article-2200638"
+          },
+          {
+            "t": "미 연준 추가 긴축 전망…내년 3월까지 3차례 금리 인상 관측도",
+            "s": "KBS 뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oQ3h3Mll6dFhyODhrdjI5UnBUOVRZU3Z5QXJQeXA1RU1XYjM1Y2Z2c2hVVUNzM25ReFdLNzhZeWpLV1ZlSDdxREo5MDd1V2Jqd01YU2hGWUFYLUtwejFsam5ncE4yQQ?oc=5"
+          },
+          {
+            "t": "미, 금리 인상 유력…올해 마지막 정례회의에 눈길",
+            "s": "한겨레",
+            "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1QT2x6bXFReFNyTlFNWUcyaU9INi1Mdk1abXRnaUxPMUtKTVFWQ2xpSEliMDl5bkx5cWhJYUVTT3dKcmJkejM4alpNb1p2aG5EekNOcE1XZU1kZmk3ZS1HRFZFWWJVZERxSVlDTERFWUd2UQ?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "거시",
+        "title": "은행 정기예금 금리 4%대 재진입",
+        "easy": "기준금리 인상과 시장금리 상승 영향으로 시중은행들이 정기예금 금리를 잇따라 높이고 있는데요. 그게 뭔 소리냐면 연 4%대 상품들이 다시 속속 등장하고 있다는 말이에요. 연말 목돈을 운용하려는 예테크 수요가 몰리는 셈이에요.",
+        "score": 0.25,
         "macro": [
           "금리"
         ],
-        "n": 2,
+        "n": 4,
         "arts": [
           {
-            "t": "은행 정기예금 금리 줄줄이 인상…연 4%대 상품 속속 등장",
-            "s": "연합뉴스 경제",
-            "u": "https://www.yna.co.kr/view/AKR20261205042600002"
+            "t": "연 금리 4%대 은행 정기예금 줄줄이 등장",
+            "s": "Chosunbiz",
+            "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWllENFZBX1hCY0h4UmFTem9GSEU5NnpweU9CMVZuaTZXYlB6Qy0wWl9HWG1fajFQcFBOS08tMWJZdGIzOE44TS0xdUJmZUptdE9sU29LSDFlTDBRblRXWm9iZjlWMUQ5SkVWbEp2VDN6STNVZF9yOFdwV3E1eHZjM9IBlAFBVV95cUxQZEpnSlo0U1VlR09pOXFVOHRDVERBVzV1OFo5N0djT2xGSE45MGM5dUgwd3dBU19mV1J5anREZmdVNkgwSmMxOFFTMTl2bkwwVE5tRkhpS2s1MmFzb29qLWlJYVVadmlTbzJ0ckdNVFFwbUU2UGo3OUxmVXNwTFFEUkRIU1hua1Q"
           },
           {
             "t": "은행 정기예금 금리 줄줄이 인상…연 4%대 상품 속속 등장",
-            "s": "연합뉴스",
-            "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85R3FOZFZWY0tBdFlUckU0TkR3ZUtOLTdVMFRsaFNhODl1OU9KOWJ4RVpGclg0WXNZbkc5b2FuSks5cUFwa0M5aXljamVKVkRpeU12Qms2MDNHS1RYdnJpatIBYEFVX3lxTE85R3FOZFZWY0tBdFlUckU0TkR3ZUtOLTdVMFRsaFNhODl1OU9KOWJ4RVpGclg0WXNZbkc5b2FuSks5cUFwa0M5aXljamVKVkRpeU12Qms2MDNHS1RYdnJpag?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "거시",
-        "title": "미 연준 '빅스텝'?…한은 긴축 시계 빨라질까",
-        "easy": "",
-        "score": 0.1,
-        "macro": [
-          "빅스텝",
-          "연준",
-          "한은"
-        ],
-        "n": 1,
-        "arts": [
+            "s": "매일경제 마켓",
+            "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1CUTQ4V3cxY2p6dWoxNFpXYWlMUzdxV1ZGdmJNVGw2VDFvczVUTEFwTGl5OXZfdTZTYUZwTVc2cklTYk9NMlR5cHhPZEN1c1NIRHc?oc=5"
+          },
           {
-            "t": "미 연준 '빅스텝'?…한은 긴축 시계 빨라질까",
-            "s": "비즈워치",
-            "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBUUGhrYnJIMXI5ZUJjamtyLXBieWVLTmZfZjdWN2dZMVZGYnM4cHNSYzNOOXc3YUtLQ2ZaT3hDRFJSZG9hUGRKOHhibUFBbXQ1Tlk5bi1YUU1ySXF5NXhWdkRqR2hwWlp5aHFj?oc=5"
+            "t": "다시 늘어난 4%대 정기예금…최고 연 4.15% 어디?",
+            "s": "동아일보",
+            "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tRWMtSUIybFZkYTNheFJoM1ZXcnQyNEJaYWhqQzYyUTV0M1pVQTlrR2pzOVR6cnF2VWNkb1pBYkZjVElBYjZLTV9kQmZwcnJ4WU1BOUl4ZFoxLUlicTBMOGFia2pMN25DTDgxQmhETlJSb3VnUUHSAWZBVV95cUxPWktKNGU4S1BZb25LcmpsVFpTTnRhTXNZdHNSM1FnWEdTWXZjeFNxb0xUN1B1TUpQMWdYR0RrTWctem9nVDl6X3BTV1R3amdFT3doYUdVOV96V0NPRnBseGlmUk4xcHc?oc=5"
           }
         ]
       }
     ],
-    "source": "v2_secretary/결과/갱신/2026-12-06_1606.json"
+    "source": "v2_secretary/결과/갱신/2026-12-06_2108.json"
   },
   "flows": {
     "day": "2026-12-06",
@@ -1788,14 +1822,14 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-06",
-      "start": "2026-12-06 16:06:20",
+      "start": "2026-12-06 21:08:52",
       "by": "github",
       "where": "GitHub",
       "mode": "refresh",
       "flows_retry_exit": 0,
       "indicators_refresh_exit": 0,
-      "end": "2026-12-06 16:08:03",
-      "secs": 103,
+      "end": "2026-12-06 21:10:38",
+      "secs": 106,
       "exit": 0,
       "calls": 2,
       "result": "ok"
@@ -22403,12 +22437,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 6번 · 장부 새 줄 5개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 12.2초",
+        "line_out": "내보냄: 오늘 받기 7번 · 장부 새 줄 5개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 12.2초",
         "metrics": {
-          "in": 6,
+          "in": 7,
           "out": 5,
           "calls": 0,
-          "secs": 83.7,
+          "secs": 95.1,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -22883,9 +22917,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 312초 · AI 19콜 · ok · 그 뒤 낮 갱신·지표만 5번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 312초 · AI 19콜 · ok · 그 뒤 낮 갱신·지표만 6번",
         "metrics": {
-          "in": 6,
+          "in": 7,
           "out": 1,
           "calls": 19,
           "secs": 312.0,
