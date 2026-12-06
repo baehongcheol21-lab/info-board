@@ -2,14 +2,201 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-06",
-  "generated_at": "2026-12-06 11:16:24",
-  "made_iso": "2026-12-06T11:16:24+09:00",
+  "generated_at": "2026-12-06 12:08:37",
+  "made_iso": "2026-12-06T12:08:37+09:00",
   "freshness": {
     "lines": [],
     "pc_locked": "",
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
-  "refresh": {},
+  "refresh": {
+    "tag": "1206",
+    "made_iso": "2026-12-06T12:06:54+09:00",
+    "new": 194,
+    "news_new": 192,
+    "calls": 2,
+    "error": "",
+    "times": [
+      "1206"
+    ],
+    "picks": [
+      {
+        "seat": "뉴스",
+        "title": "백악관 젠슨 황 지침 파장",
+        "easy": "미 의회의 대중 강경론이 부상하면서 백악관이 젠슨 황에게 발언 지침을 제공했습니다. 청문회 전 국가안보와 관련된 발언을 신중히 하도록 사전 조율에 나선 건데요, 결국 의회 증언을 앞두고 미국 정부가 개입한 셈입니다. 쉽게 말하면 빅테크 수장이 미·중 갈등의 중심에서 발언 압박을 받게 됐다는 말이에요.",
+        "score": 0.7,
+        "macro": [],
+        "n": 10,
+        "arts": [
+          {
+            "t": "엔비디아 사태에 美의회 '대중 강경론' 부상…트럼프 입장 변화 주목",
+            "s": "매일일보",
+            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1uVWhVOVd1OU90c0VVRFJ4dVhKSE9ENnhpMzJOS0s0V3k0Y3pRbU9lS0N0V01FTkotQkMwU3c5SDFrMWpZVTNiYjNKb0Z4SVRHbzdWSG9UWjhVbk12LXZkb0V1NTM?oc=5"
+          },
+          {
+            "t": "미 의회 대중 강경론 확산...백악관, 젠슨 황에 발언 지침",
+            "s": "YTN",
+            "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JRl9BVXdxY1pHamV3OHNIc0JGbnVtWVJSWnRsbnZMaWlaYnp6QkZSNDBLbkYyRXRIdTgxMTZCRmJjX290eWFkb3BqNzNkMFNudUI5NlBsSnYyRFJIa3c?oc=5"
+          },
+          {
+            "t": "백악관, 젠슨 황 의회 출석 전 '지침' 제공‥\"발언 신중히\"",
+            "s": "MBC 뉴스",
+            "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBmUU45Ty1mUU9uQ05hQmFVZUZGVENCRHFLNDB2OGZ2N2wzTllDTkZLaDIyckdrbFlKZFdkNjBkVDgyaHQyTnBRTkl4M2NEbjVjT0JEZ2NfZlB2Z0RNSFRwdWpCSVRMRWROaW0zWXhBaV9CbktX0gF0QVVfeXFMTmc4Q01ianVLQkx0Njd2TGxyd1V0SmxzX0NXZDhaWkdPVU5IV1RSbnhGU2lKMDBVZDN3TUVmTXFoTF9qN196OXRQTTctY1lsLWg3dmtXakU5TXRIRW9Nb1FnQ2ZMVFJ5d1ZwQVlRS2F2Vm5LZHE?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "삼성전자 전삼노 성과급 내홍",
+        "easy": "전국삼성전자노조인 전삼노가 반도체 특별성과급 재협상을 요구하며 노조 간 갈등이 심화됐습니다. 그 과정에서 DS 대의원 전원이 사퇴하고 DX 위주로 노조가 재편됐는데요, 결국 반도체 성과급 지급을 전면 부정하며 법적 공방으로 확산됐습니다. 쉽게 말하면 성과급 문제를 두고 내부 의견이 갈리면서 조직 전반이 크게 흔들리고 있다는 겁니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 8,
+        "arts": [
+          {
+            "t": "삼성전자 전삼노, 반도체 특별성과급 재협상 요구…노조 간 갈등 심화",
+            "s": "글로벌이코노믹",
+            "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZllyWGpYd1JxeWpsOV9wNHMxNWt4TUhLbFk3NEtCTFFrVTRLMTNfTVRXSkdhQ3J2TFIwSy1lSDNHSDVTS2Y1aGtoaXc5XzhKUEE0U1o2SHR4S2Y1NjdCbmZTZGR2WUx2VXJUMm5DdDNISS1jVkdpd0tVNFVjYzFpcmxEMWQ?oc=5"
+          },
+          {
+            "t": "삼성전자 전삼노, 반도체 특별성과급 재협상 추진…DS 대의원 전원 사퇴",
+            "s": "아주경제",
+            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xMGl4RHBkMzdCdVJnZkpQaGFFcTdGVG15dzNWSVNTU3VYam1jNHUzdFZvXzZuRDlGTlE2bWVVXzRZMVlLY2R5SjJTMmhkZkotZXk1ZUNZV2dfUdIBWEFVX3lxTE1GZXJTVmZxM1B5R1B5ajN0dzlCNUhTaWp3dXJFQ2N0Vy1xdnhweXdhMWd4NWVGNWxHT2hDbGFWZUEwNDFlTDJUUjlVTk9xVVNUdEFvclhxMTc?oc=5"
+          },
+          {
+            "t": "전삼노, 반도체 성과급 전면 부정···삼성전자 노조, 사업부문 따라 갈라섰다",
+            "s": "서울파이낸스",
+            "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1FOTVTeGJsZ3BCWUJ1OWM2TnNlY2k3M2V4M1hSdWtSUjBpZU1udmVsM3dBRDhHQ08xRkVPWkw1TVAta0JyOXByLVpzbkluVmhJMnFrSnpVQmM1eTlVM1hSdVN1XzA0SXIxdFE?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "호남 반도체산단 전력망 구축",
+        "easy": "호남 반도체 산단 전력망 구축에 속도가 붙으면서 내년 초 선로 공사 착수가 진행됐습니다. 설계와 공사 입찰이 잇따라 개시됐는데요, 결국 본격적인 전력 인프라 정비로 이어지고 있습니다. 쉽게 말하면 대규모 산단에 전기를 공급하기 위한 첫 단추가 본격적으로 채워지고 있다는 셈이에요.",
+        "score": 0.55,
+        "macro": [],
+        "n": 4,
+        "arts": [
+          {
+            "t": "호남 반도체 산단 전력망 구축 속도…내년 초 선로 공사 착수",
+            "s": "한스경제",
+            "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5VTHgwSTNtMWljZ2VUNE5jUEd2ZHhuMUY4aFRacTZCbFNaaUFjOFluUjExVS01NVFZM1FqWkV6R3QwNVBhWUNqMnhVY1dtTWc4bWs0U0Q2RWpvLThHUXFRa0l4cHZrdWIxaVFKUG9Ta9IBb0FVX3lxTE5VTHgwSTNtMWljZ2VUNE5jUEd2ZHhuMUY4aFRacTZCbFNaaUFjOFluUjExVS01NVFZM1FqWkV6R3QwNVBhWUNqMnhVY1dtTWc4bWs0U0Q2RWpvLThHUXFRa0l4cHZrdWIxaVFKUG9Taw?oc=5"
+          },
+          {
+            "t": "호남 반도체산단 전력망 구축 본격화…설계·공사 입찰 잇따라",
+            "s": "연합뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1pX2l3Sm5HRVBwX0hoMkFjNlZlWFFOTEtRbTFiV25QeFkwajZaUzRyVThMek0zQk04R3pCbE5lRlhXS2NkcDdFVnQ2LVFTLWlsTGRiUC1aOGlTVm1KR29pRdIBYEFVX3lxTE1pX2l3Sm5HRVBwX0hoMkFjNlZlWFFOTEtRbTFiV25QeFkwajZaUzRyVThMek0zQk04R3pCbE5lRlhXS2NkcDdFVnQ2LVFTLWlsTGRiUC1aOGlTVm1KR29pRQ?oc=5"
+          },
+          {
+            "t": "호남 반도체산단 전력망 설계·공사 입찰 개시",
+            "s": "데일리바이트(DAILY BYTE)",
+            "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNXzZza28ySmZhS2wzbkd1dGhHRGUyT1hrTzlGdVlCQjlYZGVua1ZCU0s5d19tUGJabEU0UkE5SnRqVnRvOWZXaTBJWmcySUtUYzF4MFowblBBdktSQUR0cEZCQWRkellqMlhDeWp0M1NXWXotTHYyVXhTbkZqS1dVTW5HWm9aLTJQUE5STDZaM0VaQQ?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "엔비디아·오픈AI 악재",
+        "easy": "엔비디아 회계쇼크와 오픈AI 매출부진이라는 더블 악재가 겹쳤습니다. 그로 인해 국내 증시가 블랙 먼데이 공포에 휩싸였다고 봤는데요, 결국 뉴욕증시도 일제히 하락하는 모습으로 이어졌습니다. 쉽게 말하면 AI 관련 대형 악재들이 터지면서 글로벌 증시 전체에 큰 충격을 줬다는 셈이에요.",
+        "score": 0.55,
+        "macro": [],
+        "n": 2,
+        "arts": [
+          {
+            "t": "엔비디아 회계쇼크+오픈AI 매출부진' 더블 악재 … 韓 증시, 또 '블랙 먼데이' 공포",
+            "s": "뉴데일리 경제",
+            "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBFVWhXR3hCUENfRU5rc2tJb2JWYkc3V1p3OVRzczY3SzA5RDhyd3d4dXRCRTJBck43SE1OYmZKN1NRbExuQzJnMVNiRUh4OUVWc0lRRUlzTkJRTDZ1VTBiaHVQYTRpS3lULU9BbW5GckRFTmdOM19OQ1FvSdIBgAFBVV95cUxOSDBaaWdFckZFbFZld3V2M3IwcDVNbXlYaDZkaFBSNTdGN1JCc25BNFBWVGRQSEVOZGVkbV9BTGtKSFV1bEVjMjRNSUJaQ29TYkhsQklwVm43ZURxOGFyN0xLRzJycnA2VmdOT1RvYU80aGx0Z1oyTnFVbjh1ek9BXw?oc=5"
+          },
+          {
+            "t": "뉴욕증시 일제히 하락…엔비디아·오픈AI에 무슨 일이",
+            "s": "JTBC",
+            "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Sc3dRMGF2SjJrWEFpZENTQllNZnFmSXdId0VRS1VLZXNWaDlzcTdnZHU5UWs5QVVYMDlUZm84WGw3OVNaVkJ3Yklya0U4NU5Td2c?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "SK하이닉스 일본 조직 격상",
+        "easy": "SK하이닉스가 일본 조직을 격상시키며 AI 메모리 협력을 확대했습니다. 메모리 개발부터 현지 밀착형으로 강화했다고 하는데요, 결국 일본 현지에서 AI 관련 협업이 더 긴밀해지는 효과로 이어집니다. 쉽게 말하면 일본 시장에서 AI 메모리 경쟁력을 높이려고 조직을 더 키웠다는 겁니다.",
+        "score": 0.5,
+        "macro": [],
+        "n": 3,
+        "arts": [
+          {
+            "t": "SK하이닉스, 일본 조직 격상…AI 메모리 협력 확대",
+            "s": "경북매일",
+            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1ZXVaVkR5UWlULXpwQWNpTTFRR2MxdmVQVERkNHUyMHJQdHotZzdHYXhvbUU3d3ZTREQtSmFVVkVwRTk3SUdnTWdFZkM2OV9OQ2laZEpiYXNHQQ?oc=5"
+          },
+          {
+            "t": "SK하이닉스, 美 이어 일본 조직도 격상…AI 메모리 현지 협력 강화",
+            "s": "서울경제TV",
+            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyWUFXb3pwcExtSEV2Q3NGVEt1dW82d08wM2oyVFVLMGk4NXBOMWJBcjU3U245aUVqWXBFRFE0MUVxdXFCeXRNbk5LMTIyNHJ3aVNiVVl2ZndURUktdzA4MEVOcFE?oc=5"
+          },
+          {
+            "t": "SK하이닉스, 일본 조직도 격상…메모리 개발부터 현지 밀착",
+            "s": "연합뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GYXpuQ1BUNGF4M0l5Y2VXVEh0bWJMNzZnbDNUZmZwTVhaa3JZTTRQTkxfYVVZbzRFRkpoMm5QYm9xTms2T3J4T1RNUFA3ZUItNVBHSVpnQWVaZ0tkOXpld9IBYEFVX3lxTE1GYXpuQ1BUNGF4M0l5Y2VXVEh0bWJMNzZnbDNUZmZwTVhaa3JZTTRQTkxfYVVZbzRFRkpoMm5QYm9xTms2T3J4T1RNUFA3ZUItNVBHSVpnQWVaZ0tkOXpldw?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "거시",
+        "title": "은행 정기예금 금리 줄인상",
+        "easy": "한국은행의 기준금리 인상과 시장금리 상승 영향으로 은행들이 정기예금 금리를 높였습니다. 연 4%대 상품이 속속 등장하고 있는데요, 대출과 예금 금리 전반에 영향을 미치고 있습니다. 쉽게 말하면 시중 은행들이 예금 금리를 올려 자금을 끌어모으고 있다는 셈이에요.",
+        "score": 0.3,
+        "macro": [
+          "금리"
+        ],
+        "n": 6,
+        "arts": [
+          {
+            "t": "은행 정기예금 금리 줄줄이 인상…연 4%대 상품 속속 등장",
+            "s": "연합뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNTTNMaUVSeVpjMmZoSUE0d0F5R3BjOGhlUndSUnN2YU9Sa0VLZjJBX0l6RE95SzFhMHZOdC1iQUI1NGlnbVY4RmdkY1RqTDNITTNFRVg1eHlRaEnSAWBBVV95cUxPOUdxTmRWVmNLQXRZVHJFNE5Ed2VLTi03VTBUbGhTYTg5dTlPSjlieEVaRnJYNFlzWW5HOW9hbkpLOXFBcGtDOWl5Y2plSlZEaXlNdkJrNjAzR0tUWHZyaWo?oc=5"
+          },
+          {
+            "t": "은행 예금 금리 줄줄이 인상…연 4%대 상품 속속",
+            "s": "공감신문",
+            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4tMVE0S2dkU1B3WG8tT3RoRmVnYjdiWVZ2VlVycUp4TTB4TEw4UktVOXJIVjY1MEI5MGRRSDhVVWhDcS1HbXp5bWMxZ3c0eWx4MG5pWVU3VjBORlhpTVBoc2g0WHdCTF9i?oc=5"
+          },
+          {
+            "t": "은행권 예금금리 줄줄이 인상...연 4%대 상품 잇따라 등장",
+            "s": "M이코노미뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqc2tWTkRlODZUeVJHRHhWVzhXNFZBbGEwUjRzZ2duZjBzZXJrZUdXY2lfcERlYTRlcWFGRWt6bjlSbFBKck1iVUxtQTB1NWVTQTdMS1BCWlg5aHVkNUxlTGFZdlFRcmM?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "거시",
+        "title": "미 연준 추가 긴축 전망",
+        "easy": "미 연준의 추가 긴축 전망이 나오면서 내년 3월까지 3차례 금리 인상 관측이 제기됐습니다. 트럼프의 금리 인하 압박에도 불구하고 시장에서는 긴축 기조에 무게를 두고 있는데요, 결국 고용 충격 등으로 내년 경로가 안갯속이라는 평가입니다. 쉽게 말하면 금리가 더 오를 수도 있다는 불안감이 시장을 감싸고 있다는 말이에요.",
+        "score": 0.25,
+        "macro": [
+          "연준"
+        ],
+        "n": 4,
+        "arts": [
+          {
+            "t": "미 연준 추가 긴축 전망…내년 3월까지 3차례 금리 인상 관측도",
+            "s": "KBS 뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51SGhLRkctWV9FdjJ0elJPc1VwbUxvTDV6MHZXTG9PS0s5bjV3V3A3ampnM0ZqYW1peGY0YndGOHh3cy1KdUdXbTdoeFBiMGNDXzRFWGxNR3JKMGM?oc=5"
+          },
+          {
+            "t": "\"금리 내리면 성장률 20%\" 트럼프 압박에도…내년 3월까지 줄인상 무게",
+            "s": "머니투데이",
+            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91V1loN09OdUpJX3M5OGo4MldoZTZvZTJuM2lTRTNoT0M1a0ZwNUxSSkJwZXJUdXd5eWp5Q2pRYVhkRXZ0RVBkeHZGWVZCcG1CMjlaU1R5UFY1cVVzSGJyQ1BpdWRfZ3ky0gFuQVVfeXFMT0pDTC1uSjZoT2x0bndfbFFnRmotZnBUTGh1SU5vZV9SMTdHamlnd3FlRGM5MHBYcTNXVm1zWlZEMGNiXzZuTVdfM3RLSGpLRTBBMFpURktQTXFXYld0aHJ4TzhPNTVfWk95eHV1ZUE?oc=5"
+          },
+          {
+            "t": "기준금리 인하 압박하는 트럼프…시장은 금리인상 확신해",
+            "s": "세상을 바꾸는 시민언론 민들레",
+            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKSHhjWjh6bDQ0ZTduX1VJdFh1XzhFSjROTEl4VXV1Z0d0dDdpUnNiWWpJazU4b3p2UjdiRGpNZDBNX19YYzEyTTJyNnNfYzY5Rmd0azZnUDFtWE9XQk9hVVVRWUdmOERWM1VkRQ?oc=5"
+          }
+        ]
+      }
+    ],
+    "source": "v2_secretary/결과/갱신/2026-12-06_1206.json"
+  },
   "flows": {
     "day": "2026-12-06",
     "same_day": true,
@@ -1623,14 +1810,16 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-06",
-      "start": "2026-12-06 11:16:11",
+      "start": "2026-12-06 12:06:54",
       "by": "github",
       "where": "GitHub",
-      "mode": "indicators",
-      "end": "2026-12-06 11:16:24",
-      "secs": 13,
+      "mode": "refresh",
+      "flows_retry_exit": 0,
       "indicators_refresh_exit": 0,
-      "calls": 0,
+      "end": "2026-12-06 12:08:37",
+      "secs": 103,
+      "exit": 0,
+      "calls": 2,
       "result": "ok"
     },
     "last_auto_run_source": "v2_secretary/data/auto/runs.jsonl",
@@ -17841,12 +18030,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 3번 · 장부 새 줄 5개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 12.2초",
+        "line_out": "내보냄: 오늘 받기 4번 · 장부 새 줄 5개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 12.2초",
         "metrics": {
-          "in": 3,
+          "in": 4,
           "out": 5,
           "calls": 0,
-          "secs": 39.7,
+          "secs": 53.3,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -18321,9 +18510,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 312초 · AI 19콜 · ok · 그 뒤 낮 갱신·지표만 2번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 312초 · AI 19콜 · ok · 그 뒤 낮 갱신·지표만 3번",
         "metrics": {
-          "in": 3,
+          "in": 4,
           "out": 1,
           "calls": 19,
           "secs": 312.0,
