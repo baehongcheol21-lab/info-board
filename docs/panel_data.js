@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-07",
-  "generated_at": "2026-12-07 21:10:53",
-  "made_iso": "2026-12-07T21:10:53+09:00",
+  "generated_at": "2026-12-08 01:53:09",
+  "made_iso": "2026-12-08T01:53:09+09:00",
   "freshness": {
     "lines": [
       "모델 감시: ⚠ 우리 모델(gemini-3.5-flash-lite) 줄 4개 바뀜/있음 · 새 모델 이름 gemini-4-live, gemini-4-live-translate, gemini-4-models · 단종·전환 말 든 줄 21개 (2026-12-07 확인 — 결과지 아래쪽)"
