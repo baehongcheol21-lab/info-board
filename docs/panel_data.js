@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-07",
-  "generated_at": "2026-12-07 16:07:47",
-  "made_iso": "2026-12-07T16:07:47+09:00",
+  "generated_at": "2026-12-07 21:10:53",
+  "made_iso": "2026-12-07T21:10:53+09:00",
   "freshness": {
     "lines": [
       "모델 감시: ⚠ 우리 모델(gemini-3.5-flash-lite) 줄 4개 바뀜/있음 · 새 모델 이름 gemini-4-live, gemini-4-live-translate, gemini-4-models · 단종·전환 말 든 줄 21개 (2026-12-07 확인 — 결과지 아래쪽)"
@@ -12,175 +12,203 @@ window.PANEL_DATA = {
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
   "refresh": {
-    "tag": "1606",
-    "made_iso": "2026-12-07T16:06:16+09:00",
-    "new": 458,
-    "news_new": 322,
+    "tag": "2108",
+    "made_iso": "2026-12-07T21:08:54+09:00",
+    "new": 517,
+    "news_new": 368,
     "calls": 2,
     "error": "",
     "times": [
       "1206",
-      "1606"
+      "1606",
+      "2108"
     ],
     "picks": [
       {
         "seat": "뉴스",
-        "title": "엔비디아 AI서버 밀수출",
-        "easy": "엔비디아 대만 법인 직원 등이 AI 서버 74대를 중국으로 밀수출하다가 적발됐습니다. 일부 물량은 일본을 경유했다고 하는데요, 부당 이익이 279억 원에 달한다는 말이에요.",
+        "title": "한전 스마트가전 캐시백",
+        "easy": "한국전력이 ‘스마트가전 캐시백’ 첫 시범 사업을 진행해 11만 가구가 가입했다고 밝혔는데요. 낮 시간에 세탁기나 건조기 같은 가전을 사용하면 전기요금 부담을 줄여주는 제도예요. 쉽게 말하면 참여 가구가 11만 가구에 달한다는 겁니다.",
         "score": 0.7,
         "macro": [],
-        "n": 5,
+        "n": 10,
         "arts": [
           {
-            "t": "엔비디아 또 뚫렸다…대만 직원, AI서버 74대 中 밀수출 적발",
-            "s": "중앙일보",
-            "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLVnBTR2pVeHRDOWJ4dnEwZDdhdjdIT3pONFk3SVRiNjNuVzc2X0Jwbko2cWpzWFlvdU1WekpuY3dvZm5GOXN1TUQwVWRsMllyYndYZGRB?oc=5"
+            "t": "국민 10명 중 9명 “주택용 전기요금 유지 또는 인하해야”",
+            "s": "에너지경제신문",
+            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wNnN0dUhuU1JTNThfaHhMVzJMd0N6MmpsSXh0VHZXdUMyazhrSldINTRBMkI3NUJIc0xzSTR5S3BGN0hyeExrSmhfU2cxd2ltTVB2WlJOeG1iV28?oc=5"
           },
           {
-            "t": "\"대만 엔비디아 직원, AI서버 74대 中 밀수출…일부 日 경유\"",
-            "s": "연합뉴스TV",
-            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1BLWtHNjU4Q0x5WWR3T2JjQVZYYURGeWlGWG40d2VHeVpHNlhPdTk3eXQ4SGJOaXR5UHBJazF1cDZNaEJKY24wMzM2YjE4V0QwLUNGanlWNmZ0Z0xUWHZvaGRqREZ0WWM?oc=5"
+            "t": "\"낮에 빨래하면 전기요금 깎아준대\"…11만 가구 참여한 '캐시백'",
+            "s": "아시아경제",
+            "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vMnRPRGFnMG92LWxXTmRfRW5WZW9UdHM0QVlCSl9mRTFHdW9Ga1lzWmh0d2pLZW9hRmRac0dBQjdYM1BBMW01TE9yTG1qdHRWNDFKS2RqNVNuUEdzWWZyOQ?oc=5"
           },
           {
-            "t": "엔비디아 대만 직원 연루된 AI서버 74대 中 밀수출…美·대만 공동수사",
-            "s": "뉴스1",
-            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBlSTNULWtyZVJWQ2R2bm4tQlJUYjA0RjFaekZQYmRSUGI2NHFqWWFOSzcyWHFiODUtR3R0cWdhZWE4S0NvWkpqZmpyUk5MTC1QNWR3VjUtZ0JId0RZUTloM3prTWFRT0k?oc=5"
+            "t": "[공사 Pick] 한전KDN·한국전력·수자원공사, 직접고용 확대·스마트가전 캐시백·물복지 현장경영",
+            "s": "라이센스뉴스",
+            "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1FOU5CWnA1NERjbmN3UGQ2Y0VnSWM0VF9RTjVRaDdqM3hiSUE5Q3h3bWdPc29KNUxscDVVbk11NWkzd1pUcTFvTDBFS09QeVRDY3Nxb2FxLUdOSmVXYkM2Sy1MUHdzTk50Z0xZ?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "한전 스마트가전 캐시백",
-        "easy": "한국전력의 스마트가전 캐시백 시범사업에 11만 가구가 가입했다고 합니다. 낮 시간에 세탁기나 건조기 같은 가전을 쓰면 전기요금 부담을 줄여준다는 건데요, 쉽게 말하면 참여 가구 수가 11만 가구에 달한다는 겁니다.",
+        "title": "삼성전자·SK하이닉스 주가 하락",
+        "easy": "인공지능 산업의 성장 불확실성과 악재가 겹치면서 삼성전자와 SK하이닉스가 이틀 연속 하락 마감했는데요. 외국인과 기관의 매도세에 밀려 반등하지 못했다는 소식이에요. 쉽게 말하면 반도체 대장주들이 투자 심리 위축으로 약세를 보인 겁니다.",
         "score": 0.65,
         "macro": [],
         "n": 4,
         "arts": [
           {
-            "t": "한국전력 '스마트가전 캐시백' 11만 가구 가입···내년 봄철로 확대 추진",
-            "s": "팍스경제TV",
-            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FZlhTS2w4cXVPWjF3NGR3QkxyZWY5WGt1QllscUp5VTNaNVAwMVRVOUtVWUgyR1F3U0hzbF93c3RyOFpCc3VBekdBeElXeHJrYnhnYWpxYnYzM1R1dlQ1NWczR1pKdDA?oc=5"
+            "t": "코스피, 외국인·기관 매도에 5300 회복 실패…삼전닉스 1%대 하락",
+            "s": "매일경제 증권",
+            "u": "https://www.mk.co.kr/news/stock/12227880"
           },
           {
-            "t": "한전, ‘스마트가전 캐시백’ 첫 시범사업에 11만 가구 가입했다",
-            "s": "에너지데일리",
-            "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ER09PSmRtRFVBaXQ5cXJFVVNCMkFmWVAwR3lFNC13WlFRN3UwcU9MSEdQSnAtNmE3S3c0b3JOZFRLSmctNEFKMURaNTFoYUFUSW9STkJGX1BRcW5tODhSZ2Y5VFRvSHBfc05IRlFTT05rQQ?oc=5"
+            "t": "[e마켓클로징] 엔비디아 악재에 반도체↓···코스피 이틀째 하락",
+            "s": "시사저널e",
+            "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tZWVCeUZKdmJ6cGNiQUhyUHUtaEhsT2JUMjZXb0xkRWoxbjk0N216YXpGb2tRU0djNXhMbEFZemdoc0I0UzRabWhCZ2lNYnA2ZTU2aUp3TFV3czV3MnNXcEZhVFM0Vm1wTnNZMGRHbno5dw?oc=5"
           },
           {
-            "t": "“낮에 쓰면 전기료 할인”…한전, 캐시백 시범사업 11만 가구 가입",
-            "s": "서울경제TV",
-            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CYXZsWDY5NEhnSEhqZ3RjVFNHUThKYzhYQ3dHVE5MOGY2eU1TRl8zMU9Fck5wSjItTHhHWVJIN3R1SlptU1lGX2ZWU2VNYzVFYjNndWZHMXBzZjJIYW1ZT2xzV2c?oc=5"
+            "t": "삼성전자·SK하이닉스 이틀째 하락…AI 성장 우려에 반등 실패",
+            "s": "산경투데이",
+            "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqQ3dCbHBTY2lCQzlrQWJ5ejlRM19BOHFDYW5sR0xzRWUwRHFCaG1GNl92OEd3b0Z5ekRMVXpPN0VjQi1HN0VsamRad2JMbXVsbG1XSnN6NTF6U1ZmSERiWjRWVTFUMWZBNkNTcTJJYmNJNDBk0gF0QVVfeXFMUGpDd0JscFNjaUJDOWtBYnl6OVEzX0E4cUNhbmxHTHNFZTBEcUJobUY2X3Y4R3dvRnl6RExVek83RWNCLUc3RWxqZFp3YkxtdWxsbVdKc3o1MXpTVmZIRGJaNFZVMVQxZkE2Q1NxMkliY0k0MGQ?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "ETRI 6G 핵심기술 공개",
-        "easy": "한국전자통신연구원(ETRI)이 송도에서 '6G 비전 페스트'를 열고 차세대 통신 핵심기술 9종을 공개했습니다. 인공지능과 로봇, 위성 통신을 하나로 연결하는 기술이라는 건데요, 미래 통신의 청사진을 보여줬다는 평이에요.",
+        "title": "ETRI 6G 차세대 통신 기술 공개",
+        "easy": "한국전자통신연구원(ETRI)이 송도에서 '6G 비전 페스트'를 열고 차세대 통신 및 인공지능 핵심기술 9종을 공개했는데요. 위성통신부터 AI 로봇 안내견까지 다양한 미래 기술을 선보였다는 말이에요. 쉽게 말하면 우리나라의 차세대 통신 역량을 입증한 셈이에요.",
         "score": 0.6,
         "macro": [],
-        "n": 7,
+        "n": 8,
         "arts": [
-          {
-            "t": "ETRI, ‘6G 비전 페스트’서 차세대 통신 핵심기술 공개",
-            "s": "테크월드",
-            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TM1JpeDNhUnVLU2MzeEJKdUlQRlhJY1lfRlNPS05aTHJpSEVpMEU5XzRDcGRERjJVZ2R1QjZhWmgwTUZXOGpWYXlmTG9Ca3V4Q0ctd0dLbGs5dGxEQkRMRUE0V21XS2l5?oc=5"
-          },
-          {
-            "t": "위성통신부터 AI 로봇까지…ETRI, 6G 핵심기술 9종 공개",
-            "s": "뉴스1",
-            "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9UNzJZV3dzSE1HQVI3S0dMeWpsclBBVVlUU3ZjN2thWE1oUVl4QlY4YVBqUUszcjVveG5jUzJRU2hQLVY2REhNYnFVMUhTYTZaNDlkZTV4dFFFb05BcTdBbQ?oc=5"
-          },
           {
             "t": "송도 '6G 비전 페스트'서 ETRI 차세대 통신 핵심기술 공개",
             "s": "전자신문",
             "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE12dS1xUEdsQnh1bGdOMHR4b2tGNlp0aFRaU2dudUh2d281VHJGczFzaTJsQUtSbG9tb0Z0V3h5UnA5WXF5MmdFT1NLRnA3UQ?oc=5"
+          },
+          {
+            "t": "위성통신부터 AI 로봇 안내견까지…ETRI, 첨단기술 9종 공개",
+            "s": "데일리안",
+            "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOQTFwcHB2YWxaX1BROTFNYzNSMVFYQjRQZXpoV3EwYm5wY3h2NWFDUi1yTlpjc3R6TWdRcVhCYXNWOUxZTlBlZm5UVWlLcjl1eG5Mdm1MLWtrSnZSRTI5S0tiQ0F1clVkMUVUYTZJWmljcXRkNTQzZTNsWDdzR0ZEWmp3NDNQSlF4MktMZk9XZnNxWW1KSzNsel9BZXA1U01tZHo3dzJvcjAxTDAxeV82cFFDUzZ4eWZzcURfeW1IdnFqWktPVUdxcEhtaG5tcjN5Q3FRbjVPR2Y4UHNyTG5NVE15aFVjWF9YTGVnZDFn?oc=5"
+          },
+          {
+            "t": "ETRI, ‘6G 비전 페스트’서 9대 차세대 통신·AI 핵심기술 공개",
+            "s": "충청뉴스",
+            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YOGl1Y09EOWpmQUtzS0Nubm8xVG5CQUMyczU0OTVaRGppZVJrZW4wZ0ZxNURmOENJSmRsTFlUTUtCdzk1TEszZ1pMQ3BhbGY2ZDFaallxZEI3aHZkWlAyVVk2em84dDNVVl8tTg?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "트럼프 반도체 관세 압박",
-        "easy": "도널드 트럼프 미국 대통령이 반도체 분야에서 미국 공장이 없으면 최대 300% 관세를 부과하겠다고 압박했습니다. 사실상 한국 반도체 기업들을 겨냥한 협박이라는 건데요, 이에 따라 삼성전자와 SK하이닉스가 미국 추가 투자를 고심하고 있다는 말이에요.",
+        "title": "트럼프 300% 관세 압박",
+        "easy": "도널드 트럼프 미국 대통령이 최대 300%의 관세 가능성을 거론하며 삼성과 SK 등 반도체 기업을 압박하고 나섰는데요. 미국 내 추가 투자를 요구하는 압박 성격이 짙다는 분석이에요. 쉽게 말하면 국내 반도체 기업들이 대미 투자 기조를 고심하고 있는 겁니다.",
         "score": 0.6,
         "macro": [
           "관세"
         ],
-        "n": 6,
+        "n": 7,
         "arts": [
+          {
+            "t": "트럼프 300% 관세 압박에 삼성·SK 미국에 추가 투자 고민 중",
+            "s": "금융소비자뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pVVIxcGhRTGpZX1FNMHdOMWY4ZzItclFzOGJFb0dVYWVxOGZPMF9Ta0ljQ19VQnE0MGFpQjJEdmFVX0UtWWxxSW5ObzVEaXVTSXBoNDJhWU03MkdWNnAxNm9mem54RUlVS3c?oc=5"
+          },
+          {
+            "t": "트럼프 '최대 300% 관세' 압박…삼성·SK, 미국 추가투자 저울질",
+            "s": "M이코노미뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5mbGQxdDg1OHYxcG43empWUnZOTzNkOHdUREozNm9QcVZzZDdsQ2dGM1p1b0VzWGVNSGZVVHpudGtoZ1V4MVpUNTItVkF3X0pDeTZ4Wjl5d19Pb2h4TFdIMUhFX3ZfVGM?oc=5"
+          },
           {
             "t": "호남 반도체는 '과잉생산', 미국 투자 안 하면 300% 관세",
             "s": "현장언론 민플러스",
             "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NR0luS0NTRVNXX3dwSVFMeGdyNHUyQnNFWWpKVVc0d2p0dmFwb190LVB6U0hNS0dfSUswTVpXb3gzRGdDaDREM2VXMTZYQ2RnNm9kUXRaWDlVdHcyaWFTRWQxQVJmTHZXaU5wRjZ3?oc=5"
-          },
-          {
-            "t": "트럼프 “美 공장 없으면 300% 관세”…사실상 한국 반도체 겨냥 협박",
-            "s": "자주시보",
-            "u": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1MdWp3SjJXWDdYUnl0TG04enNjWWEwNXY1U2FYNFhmVXBYTm1sbG9FalJqTDJlOVh3NWhsTllVSE9OLTQ?oc=5"
-          },
-          {
-            "t": "트럼프 “반도체 관세 최대 300%”…삼성전자·SK하이닉스 투자 압박",
-            "s": "한국미디어일보",
-            "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1WMjR6Q3EyWU5DRUJXSGJlZUxSa2RRakNNaERsQzcxRXpBcDgwdkc1azRVbFBwdlJUZFNGVmc3ZjVtelNjVDhzOUh1R2tWTDAxQWd2ekFXSE42TDBXRWZkQUZ1XzFJLTRpU3FRNE0yc2F3NUVCbURZc3lqcDVnUQ?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "블룸에너지·버티브, AI 데이터센터 전력시장 선점 경쟁 가속",
-        "easy": "",
+        "title": "LG에너지솔루션 사이버 공격 셧다운",
+        "easy": "LG에너지솔루션이 사이버 공격을 받아 국내외 모든 생산시설의 가동이 중단되는 초유의 사태를 맞았는데요. 하루 만에 15곳 중 7곳의 생산을 순차적으로 재개하며 복구 수순을 밟고 있다는 소식이에요. 쉽게 말하면 랜섬웨어 공격 여파로 생산 차질을 빚었다가 재개 중인 셈이에요.",
         "score": 0.6,
         "macro": [],
-        "n": 1,
+        "n": 6,
         "arts": [
           {
-            "t": "블룸에너지·버티브, AI 데이터센터 전력시장 선점 경쟁 가속",
-            "s": "제민일보",
-            "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1LWk10WFNaZFFNSWxRU3pSNFdnd3JleWdpMm8zb294ZjdpV3JvSm5nbkhxcEJWRXVJZFhFZzJSV0RHNlJqNkNDLVJmYTRjcDdiOXNyMEViZWpBZXY0WXlMQ0drbmw4Zw?oc=5"
+            "t": "LG엔솔, 사이버 공격에 전 세계 생산시설 ‘셧다운’…재개 시점 미정",
+            "s": "매일경제 증권",
+            "u": "https://www.mk.co.kr/news/it/12227521"
+          },
+          {
+            "t": "LG엔솔 글로벌 셧다운…대신證 \"길어지면 대형 ESS 매출 차질 우려\" |",
+            "s": "연합인포맥스",
+            "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5UQ212Ymt1c21yQXdkNzZQR2NOTUphY3A1RllpVk9pdnVMaGtJVTBfalQ2bzloMmY2MFpPVTNDQ21KSU5uVFZfSmxsYWNzQmM1ZXhFRGZMYVl6cnJaVC1YSFRxSUhocWlvNkFVTGZFeUJ6endE?oc=5"
+          },
+          {
+            "t": "LG엔솔, 사이버공격에 초유의 공장 셧다운 후 재가동 수순(종합2보)",
+            "s": "연합뉴스 경제",
+            "u": "https://www.yna.co.kr/view/AKR20261207138700003"
           }
         ]
       },
       {
         "seat": "거시",
-        "title": "\"미국 금리 올려도 환율 안정…연말 코스피 5,500 전망\"",
-        "easy": "",
-        "score": 0.2,
+        "title": "미 연준 금리 인상 전망",
+        "easy": "미국 연방준비제도가 월가의 변동성과 도널드 트럼프 대통령의 인하 압박에도 연속 금리 인상 전망이 제기되었는데요. 트럼프는 금리가 너무 높다고 압박하고 있지만 연준의 행보가 주목된다는 말이에요. 쉽게 말하면 압박 속에서도 긴장감이 이어지고 있는 겁니다.",
+        "score": 0.4,
         "macro": [
           "금리",
-          "코스피",
-          "환율"
+          "연준"
         ],
-        "n": 1,
+        "n": 6,
         "arts": [
           {
-            "t": "\"미국 금리 올려도 환율 안정…연말 코스피 5,500 전망\"",
-            "s": "연합뉴스",
-            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLaThReGc5bHBPWXZiWUVmc0VtSS03ZGhBTVkwTzc1WXl6U3dMYkdXU1lDYkhnNTl1YmpNQ3E3NjRucVZnSGhXNmFYbXVYbHYyQ0dhMHBYa05kaU3SAWBBVV95cUxQZ0dkM0tzZ2g1VW9hMTR6by1Mckk0UGV1NVlXQjNvZkppZUE1cnF6RW0xT29UTVJybTc0eG5vUUliaUljd1VNa2t4UVplYnVtOVhySF8wRzlCTUw1YWpRTzM?oc=5"
+            "t": "트럼프 압박·증시 불안에도…\"연준 연속 금리인상\" 전망 제기",
+            "s": "연합뉴스 마켓+",
+            "u": "https://www.yna.co.kr/view/AKR20261207143300009"
+          },
+          {
+            "t": "이번 주 연준 금리 결정, 트럼프 재차 압박 “대폭 인하 필요”",
+            "s": "KBS 뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hWVFMTEVzR1lvd2hWMHhhOW5HUHMtSUlhaHl0REx4TmwxVklvcTY0MkFSVl9FSFNhLVRMdmlpU3hGcDVaSmtWcmJodVJvbHIxcHh3eUlyaU1NS1k?oc=5"
+          },
+          {
+            "t": "트럼프 \"금리 너무 높은 건 연준 잘못…인하해야\"",
+            "s": "연합뉴스TV",
+            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1qeTBkZmJKLWlpUEpSRGVKQlVJZDEwMlY4aDdkeVphZzB1bEtzczFFVFUwbTdRUGJhTHZnT25BSzdEMU9EVExKZFktelFoQ19YWl9NbVBqblhsd29YZjA3WmliZjltQVE?oc=5"
           }
         ]
       },
       {
         "seat": "거시",
-        "title": "美 연준 금리결정 횟수 줄인다지만… 한은 \"금통위 회의 축소 불필요\"",
-        "easy": "",
-        "score": 0.1,
+        "title": "한은 금통위원 점도표 개선 검토",
+        "easy": "한국은행 금융통화위원회에서 기준금리 전망치를 담은 점도표 제도의 개선 필요성을 검토하고 있는데요. 불확실성이 큰 상황에서 점도표가 양날의 검이 될 수 있어 소통을 강화해야 한다는 목소리가 나왔어요. 쉽게 말하면 경제 변동성이 클 때 정책 신뢰도를 높이기 위한 검토인 셈이에요.",
+        "score": 0.3,
         "macro": [
-          "금리",
           "금통위",
-          "연준",
           "한은"
         ],
-        "n": 1,
+        "n": 5,
         "arts": [
           {
-            "t": "美 연준 금리결정 횟수 줄인다지만… 한은 \"금통위 회의 축소 불필요\"",
-            "s": "글로벌이코노믹",
-            "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUE1Ec08tdFg0UDQ2SzktdWl6VmdmRXZCbnFRdnlWOUtNRzF0RHdreE5XQUZQVmhVUDlBVFpkTUxnSjJsR3ZfeGtCUHVEOWJ2SXFvbUxqOF9nMldkSlRtTUNPQnpjeFB6S21JbTEwNTNzVE5iaUx4TjdiZktFZWlmTm1BOXE?oc=5"
+            "t": "\"예상하기 힘든 불확실성 시대…강한 성장률 전망, 금통위 내부서도 이견\"",
+            "s": "조선일보",
+            "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeXNqQk9fTy1yU2ZyTG9vaWJaMnNNZW50aGI1RkNaNGlTZllQRExpLXF4RGkxWU1qa1hIZ0dmT3RnS0hKcWZDUGp2UFFSNUpDZXIyMF9uZ2d1Y2FRYl9Wdk1WaHZWSTdZbTR0a0duOWVhQzZ0TktkN1c2STFQLXVLLVV6YzVHOGtpUDdIT3VR?oc=5"
+          },
+          {
+            "t": "김진일 금통위원 “점도표는 양날의 검…장단점 고려해 개선해야”",
+            "s": "매일일보",
+            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CTEc0cXdSOUdLREtwMHJEX3VUcGJMcm5DZFNfNG9XOEFUc19VVXhXa0lweTdsNkRoaVcxWEpiNi1Iei0xVk5TaGZwWlNKWVlETDlYZzB1TWxuTkFXOE53RWJWSjY?oc=5"
+          },
+          {
+            "t": "한은 금통위원 “높은 불확실성 아래 양날의 검”…점도표 개선 필요성 검토",
+            "s": "매일경제 마켓",
+            "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04aTc3TnA5WVdYZ3JUaTRZMWRwV09UWFVTZXpvVjZOTlF1ZUd1S1ZVelFHVW81TU9VbVRtOWJQWFpMUkYxcW8weU1HTFBlQ0NHMEE?oc=5"
           }
         ]
       }
     ],
-    "source": "v2_secretary/결과/갱신/2026-12-07_1606.json"
+    "source": "v2_secretary/결과/갱신/2026-12-07_2108.json"
   },
   "flows": {
     "day": "2026-12-07",
@@ -2033,16 +2061,16 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-07",
-      "start": "2026-12-07 16:06:16",
+      "start": "2026-12-07 21:08:54",
       "by": "github",
       "where": "GitHub",
       "mode": "refresh",
       "flows_retry_exit": 0,
       "indicators_refresh_exit": 0,
-      "end": "2026-12-07 16:07:47",
-      "secs": 91,
+      "end": "2026-12-07 21:10:53",
+      "secs": 119,
       "exit": 0,
-      "calls": 2,
+      "calls": 3,
       "result": "ok"
     },
     "last_auto_run_source": "v2_secretary/data/auto/runs.jsonl",
@@ -12358,12 +12386,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 6번 · 장부 새 줄 9개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 10.7초",
+        "line_out": "내보냄: 오늘 받기 7번 · 장부 새 줄 10개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 10.7초",
         "metrics": {
-          "in": 6,
-          "out": 9,
+          "in": 7,
+          "out": 10,
           "calls": 0,
-          "secs": 94.0,
+          "secs": 107.3,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -12838,9 +12866,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 509초 · AI 19콜 · ok · 그 뒤 낮 갱신·지표만 5번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 509초 · AI 19콜 · ok · 그 뒤 낮 갱신·지표만 6번",
         "metrics": {
-          "in": 6,
+          "in": 7,
           "out": 1,
           "calls": 19,
           "secs": 509.0,
