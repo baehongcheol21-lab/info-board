@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-07",
-  "generated_at": "2026-12-07 11:28:31",
-  "made_iso": "2026-12-07T11:28:31+09:00",
+  "generated_at": "2026-12-07 12:08:41",
+  "made_iso": "2026-12-07T12:08:41+09:00",
   "freshness": {
     "lines": [
       "모델 감시: ⚠ 우리 모델(gemini-3.5-flash-lite) 줄 4개 바뀜/있음 · 새 모델 이름 gemini-4-live, gemini-4-live-translate, gemini-4-models · 단종·전환 말 든 줄 21개 (2026-12-07 확인 — 결과지 아래쪽)"
@@ -11,7 +11,168 @@ window.PANEL_DATA = {
     "pc_locked": "",
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
-  "refresh": {},
+  "refresh": {
+    "tag": "1206",
+    "made_iso": "2026-12-07T12:06:52+09:00",
+    "new": 346,
+    "news_new": 288,
+    "calls": 2,
+    "error": "",
+    "times": [
+      "1206"
+    ],
+    "picks": [
+      {
+        "seat": "뉴스",
+        "title": "삼성전자·SK하이닉스 약세",
+        "easy": "미국 인공지능 관련 주가와 엔비디아의 악재 여파로 국내 증시에서 삼성전자와 SK하이닉스가 이틀째 약세를 보였습니다. 외국인 투자자들의 매도세가 이어졌기 때문인데요. 시장의 경계감이 커지면서 투자자들의 초조함이 깊어지고 있다는 말이에요.",
+        "score": 0.6,
+        "macro": [],
+        "n": 3,
+        "arts": [
+          {
+            "t": "[특징주] 삼성전자·SK하이닉스, 美 반도체주 급락 여파.. '혼조세'",
+            "s": "글로벌이코노믹",
+            "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdjVnb2k5aUFlVmNvajdlRXVzc2ZKN3FzUXhLenZzM2ItQk9Dakd6TVVOUXQ2VkFxUU1tbU15cHpFNzVHMEhTTU8wOEFFdmxUZ3BOMVVsaXgwWGNMQ2dXR0hydU9lVUMwMWpnYzBrY01XTHpjNy1oZDFWWFJRZGNXcHEyczg?oc=5"
+          },
+          {
+            "t": "삼성전자·SK하이닉스, 이틀째 약세…美 AI주 불확실성 여파",
+            "s": "블루밍비트",
+            "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB5d0VJS1YxeVV3amVIc3BRMVhrTmN3eGRRQThrUzFicWFGVVcwOHF3Z0haVXhfSVhtV2JmUng4UkI0eldlTkdTQ2NMVEVtYkVj?oc=5"
+          },
+          {
+            "t": "[특징주] 삼성전자·SK하이닉스, AI 투자심리 위축에 동반 약세",
+            "s": "센머니",
+            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KbGN2cDNyaUJvR1c2SGhxVldONWwzcHRPakZyb0FGOVBZbGxiUFQ4QVNqal9BczQwUDJEaTVsV0lwSUZaZXpkanpjX0Iza2RTOEFFeTFsZ2NHd3dBSDhSTjBjdzc2bUdsX1FJeQ?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "블룸에너지·버티브, AI 데이터센터 전력시장 선점 경쟁 가속",
+        "easy": "",
+        "score": 0.6,
+        "macro": [],
+        "n": 1,
+        "arts": [
+          {
+            "t": "블룸에너지·버티브, AI 데이터센터 전력시장 선점 경쟁 가속",
+            "s": "제민일보",
+            "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1LWk10WFNaZFFNSWxRU3pSNFdnd3JleWdpMm8zb294ZjdpV3JvSm5nbkhxcEJWRXVJZFhFZzJSV0RHNlJqNkNDLVJmYTRjcDdiOXNyMEViZWpBZXY0WXlMQ0drbmw4Zw?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "미국 300% 관세 압박",
+        "easy": "도널드 트럼프 미국 대통령이 최대 300%의 고율 관세를 거론하며 미국 현지에 반도체 생산시설을 구축하라고 압박을 가했습니다. 이에 따라 삼성전자와 SK하이닉스 등 국내 기업들이 미국 추가 투자 여부를 두고 고심하고 있다는 건데요. 뭔 소리냐면, 현지 공장을 짓지 않으면 막대한 관세 폭탄을 맞을 수도 있다는 말이에요.",
+        "score": 0.55,
+        "macro": [
+          "관세"
+        ],
+        "n": 4,
+        "arts": [
+          {
+            "t": "트럼프 300% 관세압박에 삼성·SK 고심…미국 추가투자 나서나",
+            "s": "연합뉴스 경제",
+            "u": "https://www.yna.co.kr/view/AKR20261207065300003"
+          },
+          {
+            "t": "트럼프 “美에 공장 안 지으면 300% 관세” 한중일 거론 으름장",
+            "s": "동아일보",
+            "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKaWlSci1LcWROb0xJSWRvYngxUkFLdWx4TWVrWUdVVlRfdF9fcnVCSThPaWNTRE85Q2RWRmg0UlZ3NGhqeExQc1JBNHJ3aHNuc1AwaG44Q1Z4enYtejQzNllSd2xfd9IBZkFVX3lxTFBKaWlSci1LcWROb0xJSWRvYngxUkFLdWx4TWVrWUdVVlRfdF9fcnVCSThPaWNTRE85Q2RWRmg0UlZ3NGhqeExQc1JBNHJ3aHNuc1AwaG44Q1Z4enYtejQzNllSd2xfdw?oc=5"
+          },
+          {
+            "t": "미 USTR 과잉생산 지적에 300% 관세 경고, K-반도체 대미투자 딜레마",
+            "s": "한국AI부동산신문",
+            "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5nUDFzc2g0VmMtYXBxVExoS05CeGxfX3FLMDFZMFJRWE5zZW1RV2gyWVJ5TFpaUm9GeVE1dGh4VU9ZRW8xemFTQlNEM3c?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "현대바이오 전립선암 신약",
+        "easy": "현대바이오가 '페니트리움'의 전립선암 치료 목적 사용 승인을 추가로 신청했습니다. 임상시험에 참여하지 못한 환자들을 위해 임상의가 직접 요청했다는 건데요. 치료 기회를 얻지 못한 환자들에게 도움이 될 것이라는 전망이 나왔습니다.",
+        "score": 0.55,
+        "macro": [],
+        "n": 4,
+        "arts": [
+          {
+            "t": "현대바이오 '페니트리움', 전립선암 치료목적 사용승인 추가 신청",
+            "s": "머니투데이",
+            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44SURsdDNZZE8yRWdaMm9vTV9WelFkVVQyT3ZBbTYyOHY1NW05bHdVZjJqVVhxdWZrRm5zdEl1MUpkZlRrQ3pFU1ZWVnJlWEN5V0RadDJ4QjdYanpiUXdJVVVrOGZVV2Fn0gFuQVVfeXFMTnp4QWVmWnItV3VESzhMTnJMMld1SFhfZXZQaXRVOEZMMUtIR1phRTk0ZGpxNGxDd3ZpMG5wRmc0N2FCejluMjlCVDlKeU9yYTE2Y0Q4SnV0UHY4SWVqOFBaWnRZc3QzbzdJVzVCNWc?oc=5"
+          },
+          {
+            "t": "현대바이오 '페니트리움', 임상 참여 못 한 전립선암 환자 위해 임상의가 치료목적 사용승인 신청",
+            "s": "전남인터넷신문",
+            "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1LQ2x0SG5naUZ0aUFxZUtnaHRUc1U3aThVTF84dEF1LWhCRlY1VnJueWpTQnUzOFpZVEl0cVd0T3Q1TVNkQ1dJUXJKcTc5UHFnVlFTbmRWaw?oc=5"
+          },
+          {
+            "t": "현대바이오 “전립선암 임상 미참여 환자에 페니트리움 사용승인 신청”",
+            "s": "메디포뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GN1dhOHJXRG8wR0xNaFJOd3pmT0RNZHV0TDU3MmRHem9scFlWT2V0N1MwaEs0YmVFREVoRFo2WjdCTmNicUxOWkxac0VPR1I0Mjl2bW9qZVJZdEFQclkyWkFHTXU?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "엔비디아 맞춤형 HBM",
+        "easy": "엔비디아의 자체 맞춤형 HBM이 퀄 단계에 진입해 2028년에 생산될 것이라는 전망이 나왔습니다. 인공지능 반도체 생태계에 큰 변화를 줄 수 있는 사안인데요. K메모리 아성에 어떤 영향을 미칠지 주목된다는 겁니다.",
+        "score": 0.55,
+        "macro": [],
+        "n": 2,
+        "arts": [
+          {
+            "t": "엔비디아, 자체 맞춤형 HBM, 퀄 단계 진입…\"2028년 생산할 것\"",
+            "s": "한국경제 경제",
+            "u": "https://www.hankyung.com/article/202611184271i"
+          },
+          {
+            "t": "엔비디아, 자체 맞춤형 HBM, 퀄 단계 진입…\"2028년 생산할 것\"",
+            "s": "한국경제",
+            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mQndfWGpTTVJHamlzZGd0bjhpd1Q4Sk81d29raHZXRElfVVBYZHFCSVBmbE5jLTdFRlRjMHFWWG9yeXRfQ2hoNUYyT2V3OTdvc2Y4M1gwamdnZw?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "거시",
+        "title": "미국 지수 선물, Nvidia 수사 우려 완화에 상승…연준 금리 인상 주목",
+        "easy": "",
+        "score": 0.5,
+        "macro": [
+          "금리",
+          "연준"
+        ],
+        "n": 1,
+        "arts": [
+          {
+            "t": "미국 지수 선물, Nvidia 수사 우려 완화에 상승…연준 금리 인상 주목",
+            "s": "Investing.com 한국어",
+            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1mcVhldVpHQmxsU3l2MGhZZkk4SWlBQU9mb25mZFp0LW81RTJrOXluQjR1Mk5vekJ5MldMYk1iRjFlVDFQNFJMdDhmU2l5NGFJSURZdTM5b1huLTBBU0ZIQjZ0NC16b01uazBMQ3BFaDI?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "거시",
+        "title": "이번 주 연준 금리 결정, 트럼프 재차 압박 “대폭 인하 필요”",
+        "easy": "",
+        "score": 0.1,
+        "macro": [
+          "금리",
+          "연준"
+        ],
+        "n": 1,
+        "arts": [
+          {
+            "t": "이번 주 연준 금리 결정, 트럼프 재차 압박 “대폭 인하 필요”",
+            "s": "KBS 뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hWVFMTEVzR1lvd2hWMHhhOW5HUHMtSUlhaHl0REx4TmwxVklvcTY0MkFSVl9FSFNhLVRMdmlpU3hGcDVaSmtWcmJodVJvbHIxcHh3eUlyaU1NS1k?oc=5"
+          }
+        ]
+      }
+    ],
+    "source": "v2_secretary/결과/갱신/2026-12-07_1206.json"
+  },
   "flows": {
     "day": "2026-12-07",
     "same_day": true,
@@ -1860,14 +2021,16 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-07",
-      "start": "2026-12-07 11:28:13",
+      "start": "2026-12-07 12:06:52",
       "by": "github",
       "where": "GitHub",
-      "mode": "indicators",
-      "end": "2026-12-07 11:28:31",
-      "secs": 18,
+      "mode": "refresh",
+      "flows_retry_exit": 0,
       "indicators_refresh_exit": 0,
-      "calls": 0,
+      "end": "2026-12-07 12:08:41",
+      "secs": 109,
+      "exit": 0,
+      "calls": 2,
       "result": "ok"
     },
     "last_auto_run_source": "v2_secretary/data/auto/runs.jsonl",
@@ -12183,12 +12346,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 3번 · 장부 새 줄 5개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 10.7초",
+        "line_out": "내보냄: 오늘 받기 4번 · 장부 새 줄 5개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 10.7초",
         "metrics": {
-          "in": 3,
+          "in": 4,
           "out": 5,
           "calls": 0,
-          "secs": 42.8,
+          "secs": 66.5,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -12663,9 +12826,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 509초 · AI 19콜 · ok · 그 뒤 낮 갱신·지표만 2번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 509초 · AI 19콜 · ok · 그 뒤 낮 갱신·지표만 3번",
         "metrics": {
-          "in": 3,
+          "in": 4,
           "out": 1,
           "calls": 19,
           "secs": 509.0,
