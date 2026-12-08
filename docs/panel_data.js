@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-08",
-  "generated_at": "2026-12-08 17:08:30",
-  "made_iso": "2026-12-08T17:08:30+09:00",
+  "generated_at": "2026-12-08 21:11:17",
+  "made_iso": "2026-12-08T21:11:17+09:00",
   "freshness": {
     "lines": [
       "모델 감시: ⚠ 우리 모델(gemini-3.5-flash-lite) 줄 4개 바뀜/있음 · 새 모델 이름 gemini-4-live, gemini-4-live-translate, gemini-4-models · 단종·전환 말 든 줄 21개 (2026-12-07 확인 — 결과지 아래쪽)"
@@ -12,199 +12,186 @@ window.PANEL_DATA = {
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
   "refresh": {
-    "tag": "1606",
-    "made_iso": "2026-12-08T16:06:26+09:00",
-    "new": 381,
-    "news_new": 292,
+    "tag": "2108",
+    "made_iso": "2026-12-08T21:08:58+09:00",
+    "new": 543,
+    "news_new": 367,
     "calls": 2,
     "error": "",
     "times": [
       "1206",
-      "1606"
+      "1606",
+      "2108"
     ],
     "picks": [
       {
         "seat": "뉴스",
-        "title": "엔비디아 중국 비밀 협정",
-        "easy": "엔비디아가 과거 중국과 맺은 비밀 협정이 딥시크 인공지능 개발에도 영향을 미쳤다는 분석이 나왔습니다. 핵심 기술의 이전과 관련해 여러 뒷얘기가 흘러나오고 있는데요. 뭔 소리냐면 미국의 규제 속에서도 복잡한 우회로와 과거 합의가 기술 생태계에 변수로 작용했다는 말이에요.",
-        "score": 0.65,
-        "macro": [],
-        "n": 4,
-        "arts": [
-          {
-            "t": "\"엔비디아, 2020년 中과 비밀 합의…핵심 기술 미국 이전 금지\"",
-            "s": "연합인포맥스",
-            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ySThIazVKSVA2TS1qaklFbTJRTEo5Zi1EQ3VkckxJNGdWcGhNOGM3Z3lEbzBjenlKVjdVd1U3Tm1jZ19WRVczRWNnbVBDc09GbDRRVWxLWENud1Y4MkJuY2VyQVppR2FDYXVrbTI1ZWQ?oc=5"
-          },
-          {
-            "t": "엔비디아, 중국과 맺은 '비밀 협정'…딥시크 AI 개발에도 영향",
-            "s": "AI타임스",
-            "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IdDdUX1NDWEVxOHN4V0NpajFxV2pqVFNpN0xkUzdzWktpVUZWbmxSbTVuR01aQ19hRXFtalE4X1dWWTZQaUtmMHBpOEdfZ2NqOUg3MXlDZ0kzVEtnR19pZDFxeFZyLW1pT3c?oc=5"
-          },
-          {
-            "t": "\"中, 엔비디아칩 동남아 밀수 막히자 유럽 우회해 반입\"",
-            "s": "연합뉴스",
-            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPLWU2ME5XN2NQbndrTDBtTHBtYzNkb2VRajVvOXFJVG1ZQzlCUjVHWHdLTlBWdFM5NWhQZnRTMHFBTEFjMnlMNHpyMnlBZUhpMEdZZ2xGSFlUMDjSAWBBVV95cUxNdjJHdTJDY1FFUnYwQ0lxN3Y5OGVkTEZ6SlRYcGtHTWRHUnI1NFFaQjhGSXAtbl9SYVhnSHNiUzdoUXNyajI1NXlQdzlaVkNNandySWdEb1ZFNFR4d2xRRE0?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "HBM 시장 수주 경쟁",
-        "easy": "빅테크 기업들이 고대역폭 메모리의 큰손으로 떠오르면서 삼성전자와 에스케이하이닉스의 미소가 깊어지고 있습니다. 에이아이 칩 다변화에 맞춰 수주 판도가 요동치는데요. 뭔 소리냐면 차세대 메모리 반도체를 선점하려는 공급업체들과 고객사들의 셈법이 아주 바빠졌다는 말이에요.",
-        "score": 0.65,
-        "macro": [],
-        "n": 4,
-        "arts": [
-          {
-            "t": "빅테크도 'HBM 큰손'… 삼전닉스 미소",
-            "s": "머니투데이",
-            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kaURkNjliV3VMeXFTNzU5MWdsWG44akdHVlFSaE02VjBCbTVCcVBXTmh2Rmc5bkFsbTZUeGg1Y3hmajNhNGlMRnFoME9DWTV0UjFvOEtGWmJRSTNzRmxTVHB2YUpkb0NsQUVIdtIBckFVX3lxTE4tSERudlQ2bjVfekJvOTBsNnZjQ0c4ZzI5dWtrckFyblFMSEVKemsyUkcxdWN6UVFzS1VzUzVLcmdZREJOZDV3dlZBTmJjZGhTRHN6RFlrY0dicDJXb1hRcjdIYjBGRF9QVEQ0STNZeTQ4Zw?oc=5"
-          },
-          {
-            "t": "SK하이닉스, 아마존 차세대 AI 칩 HBM 공급 협상…엔비디아 넘어 고객사 다변화 시동",
-            "s": "제민일보",
-            "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02dmJ6Z1J3dWxmRjVHaFlqbkhVQkwxVm43VDVoREVjNmUyLWxKMjRnYThiVkQ3UWN4SnhfTG5SOU9iNlZuc1V4Nk4xZ3B1Q3VsQ0dCY1h3OVprc3pWOEdvNEFxeHh0Zw?oc=5"
-          },
-          {
-            "t": "CXMT, HBM3E 양산 추격⋯삼성전자•SK하이닉스, ‘HBM4E’ 초격차 시험대",
-            "s": "브릿지경제",
-            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PeW9kTTgtNWx1S2FBTjhjdjY0dmFCLU11WFlIZUV3UFZZRENZU09DbVBsUjYzd0lfSE5YMWl3MUkwdVAzNEt2TzhhV1FFeWVQVS0zbjNoTVYtZw?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "AI 전력기기 ETF 자금 유입",
-        "easy": "인공지능 데이터센터 구축 열기에 힘입어 전력 인프라 관련 상장지수펀드에 개인 자금이 대거 유입되었습니다. 북미 지역 변압기 수출 호조가 호재로 작용했는데요. 뭔 소리냐면 전력기기 산업의 호황을 믿고 투자하는 개미들의 발길이 끊이지 않고 있다는 말이에요.",
+        "title": "6G 비전 페스트 개최",
+        "easy": "피지컬 AI와 위성통신, 로보틱스 등 차세대 통신 기술을 한자리에서 볼 수 있는 6G 비전 페스트가 열렸습니다. 국내외 기업들이 참여해 관련 기술을 선보였습니다.",
         "score": 0.6,
         "macro": [],
-        "n": 5,
+        "n": 8,
         "arts": [
           {
-            "t": "AI 데이터센터발 전력 인프라 투자 열기… TIGER 전력기기 ETF 개인자금 7000억 유입",
-            "s": "Korea IT Times",
-            "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBhdGk4alRSYS14ajkwNHR3bExaQjFONnFGYjZUZFFBNUlZOHNQOHAzemU2RkFoV0ZOUWVLV3hZc1NrenowTi1DZW56S2JTQzd1LVpNNUR1aUNPRkRNWkk2QTVFNHhmZTFNLUtuS3prSQ?oc=5"
+            "t": "피지컬 AI·위성통신·로보틱스까지…'6G 비전 페스트' 개막",
+            "s": "아시아경제",
+            "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE04djVBcmxETHBvSk5uOVhFRnV6Z2owSlF1eFAyWnA5U0dUdDFBQ0JSWWZZcjU0SFpUTlRrcTFBQWxMeVpoOThQNmhSaFhTd0diMEhVMjNqNnpfV3psVWlxYQ?oc=5"
           },
           {
-            "t": "북미 변압기 수출 급증과 탄탄한 실적에 개인 자금 쏠렸다…미래에셋 ‘TIGER 코리아AI전력기기TOP3플러스 ETF’, 누적 개인 순매수 7000억원 돌파",
-            "s": "더페어",
-            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QWmNlRjZEMTlmT29BQnB4UjlqTFNCM2RXYndXa1liVDctNGJmVmZ4WEZYaXE2RERjTTlFQUl3TktRZm43cV9yUWF6cHo0QWdod2QxZUtVaVdRUVNYdUdtZXFLLUUxdWNDRnRWLVN0dFLSAXRBVV95cUxNVVBiNG1Nel93Wm1UZVlLRnJqSUpCcGUyLVZ6UmI2c2M2V3B5RU1GU01Qdm9yM3JkU1RfUWxiZExoZDRHbmtUeGEzeEw2a04zdGFzYl9ia3FGYllzQTIzVFlEZDM3RHFkM1dYeXM2U29mT01HVA?oc=5"
+            "t": "위성통신부터 피지컬AI까지 움직이는 6G 한자리서 본다",
+            "s": "파이낸셜뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fbklmYW1BM2JwY05wdnRLR1RaWWpYSGRjWE5wdGpFWVFVb0twbTgzZnIta0pFRm5Hek1ydC1ra0lpazRWdWVIcVh1TVFhTjVsczdtYjdPNzlJUQ?oc=5"
           },
           {
-            "t": "미래에셋, 'TIGER 코리아AI전력기기TOP3플러스' 누적 개인 순매수 7000억원 돌파",
-            "s": "인포스탁데일리",
-            "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jYkNlQ0RSdDZOY21fU2NNZm5kRGJ4RTIyZW9oVGxJTzBHc2IzbXp0LVZPVFVCSzQ0SkxxRTlCZnMyMXlHdHFyWTRvTVhPR1dTVUtTVEloaGY5Q3ROZGZpejd1ekdSaF9WeW5nNEtSbF9hM2FEdlE?oc=5"
+            "t": "피지컬 AI부터 위성통신까지…국내외 기업 6G 기술 한자리에",
+            "s": "뉴스1",
+            "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95MXBtZDB5ckIxdGlWVlkwS0xDbnR5aVo5Nm5rVlBGYzBzQlJCNDR4eW9LYTRpRGFuOE0zTWFOVzZMWFRfX0VzNnZZT3IzSkE2a3ZFaGtRenRpS0kxTGRMcQ?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "KT·엔비디아 6G 협력",
-        "easy": "케이티가 엔비디아와 손을 잡고 에이아이를 기반으로 한 6세대 이동통신 핵심 기술을 공동으로 개발하기로 했습니다. 통신국사에 그래픽처리장치를 넣어서 피지컬 에이아이 시대에 대비하겠다는 건데요. 쉽게 말하면 엔비디아의 기술력을 바탕으로 통신과 인공지능을 결합하는 셈이에요.",
+        "title": "삼성 휴머노이드 로봇 협력",
+        "easy": "삼성전자가 휴머노이드 로봇 사업에 본격적으로 뛰어들면서 관련 협력사를 확보하기 위한 경쟁이 치열해지고 있습니다. 로봇 소재 공급 영역을 확대하려는 기업들의 움직임도 활발합니다.",
         "score": 0.6,
         "macro": [],
-        "n": 3,
+        "n": 7,
         "arts": [
           {
-            "t": "KT, 엔비디아와 '6G 동맹'…통신국사에 GPU 넣는다",
+            "t": "[단독] 삼성 휴머노이드 참전에...로봇 협력사 쟁탈전 가열",
             "s": "한국경제",
-            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrbDBoeXpFZ3BvaDhDRHF1TjF2MlFIdGdtOWtqUVBBdk4xcnQ2SW5fWXNLenlseU9PMExCb3VLdVZaY2ZKNnA2T0hJQm5sVE02OUhXY2E2anc4QQ?oc=5"
+            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BWXFxN0pmaDlzVWlwYjRuYkhpcklsdkFGVDBhLWNMTy1uZGpYdFB2eHNzVjg5bXAzZDl2TmE5R0d5Mi1LN0JGblhPZVhJOGRhMDd1SDhDNEI0Zw?oc=5"
           },
           {
-            "t": "KT, 엔비디아와 6G 기술 공동 개발…피지컬 AI 시대 대비",
-            "s": "뉴스핌",
-            "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE15Z3NGczE1SnQ0U3pkaEtoQ0pFeDRoSEZNUU81ajczNUFfX2kzeXZmTzFJNzhpNWtQZ19ONVBuSENyS0UzWjBlcHp5THdzMExxVjYyRWVUWFhxTk1k?oc=5"
+            "t": "사람 대신 로봇이라더니…자동차 공장서 드러난 휴머노이드의 한계",
+            "s": "더드라이브",
+            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5xdzh6aHVTcWVtc1Y2c2NtMEdHcGZZX0daZWxnaFVSeHRycS1vNHZvQWJTaWlNZjdCRTloVUR5bnFhVnZqR0NiNF9JMFVRbDRrWjhVMjNHX0pyZHNTbV9KMEotNXhKa3E3QXZnTkc5eDHSAWtBVV95cUxNQ1UzNElJa0JHaUZuZFlBR3UzblJ2NkZTWVFOdVJrcEJSVkh1M3ZLMUJYeUxyM3FiZWtRb2h6NEdmRGF4dFdZdEJ3VFVTQzBjNzdKWUhudWxTa0VNc21zcTQtR09NUDNXMm83dw?oc=5"
           },
           {
-            "t": "KT, 엔비디아와 AI 기반 6G 핵심 기술 공동 개발",
-            "s": "지디넷코리아",
-            "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5GWTlfbzAyX0pDdTZxY1BXZENRQ2Y1SmJjZDcyOTdMbjRjMU9DZ1RpdG1WS0Z2QVFGZG9XWDYyZnM3Rk5qVUltTUN2NG5lbVJnS2ZlQ1dn?oc=5"
+            "t": "[단독] 삼성 휴머노이드 참전에…로봇 협력사 쟁탈전 가열",
+            "s": "한국경제 경제",
+            "u": "https://www.hankyung.com/article/2026120874641"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "젠슨 황 스캔들 논란",
-        "easy": "젠슨 황 엔비디아 최고경영자의 스캔들과 복귀를 둘러싼 논란이 계속되는 가운데 증시 반응도 엇갈리고 있습니다. 백악관 지침 의식 발언부터 거품론까지 다양한 이야기가 나오는데요. 쉽게 말하면 최고경영자를 둘러싼 구설수와 리스크가 기업을 향한 시선에 영향을 주고 있다는 셈이에요.",
-        "score": 0.55,
-        "macro": [],
-        "n": 4,
-        "arts": [
-          {
-            "t": "AI 미래 장담했는데…‘모르쇠’ 일관하는 젠슨 황, 거품론 키우나",
-            "s": "시사저널",
-            "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA5Rkdid05HY2UycUxWOXJpTkVJUU13SkxvN2xRaHJwLVFXaGQwWDFwUEViRHVUajZOX3BsZUEwczJmWEU0Ymgxd0V2NjIzVkVZbFdoeE5BVkktT1UyTmFRMURqaXU3VXFxTlBlOEVYb9IBc0FVX3lxTE1CbUdUVXlRQ2J4UFZSNzVJbFBSVktONTIzUWpTLUR2RUZXbnI0SXcwRzJoLTc1aUFKNWlBak9Rc0tCcjRPbjRNSkhDTWdpZXlhN3hSVVg0dGt6LUozRlF4d2hTNThYZm0wQ0ZlRWlZTFV5OEk?oc=5"
-          },
-          {
-            "t": "'젠슨 황의 그녀' 中 스파이 맞나…美 CIA 국장 입 열었다",
-            "s": "한국경제",
-            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12bVA4aGZJdzJYdUtDZXg0ZTZQN1lKMnJNLUt5ckViVS10WVA1WFJ6eGFLRm1FN1Y5R19zR2RfU0puNk8yNFR5OVN0MXU2Ym81cUc1akxTeXZmUQ?oc=5"
-          },
-          {
-            "t": "젠슨 황 \"트럼프 아닌 미국인 위한 기부\"‥백악관 '지침' 의식?",
-            "s": "MBC 뉴스",
-            "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5LNmJGMFZlR1RLSVZIVzZhQlRZX0FORXBOMVEyMm9pWU9LX3J1M1BSZzdsUjloRUg2WXlvMXQybjZKbC0tZTNHWlZxMnppcVducTRHdWdBVTNsdGxlbEZUbjVuUkVXdjFNY0t2MS1vZDNXRzhLQ1RhMdIBeEFVX3lxTFBvMXdCdGxjZFJ4TnVYMEt5VGl1bF9rSnVMaVdXS3dlZGRDWnhHMGVFWVYyNjg3dlZhTUtSaHJTU2RyWDlWY3F5eWFSdjJ2cmNqT0NkNnlVaWZYdE9vLTQ5cVVlcjNLQy1PT0xoZWswSHF5aUVpZEVKaA?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "거시",
-        "title": "미국 반도체 관세 300% 압박",
-        "easy": "도널드 트럼프 미국 대통령이 반도체 관세를 최대 300%까지 부과하겠다고 압박하면서 삼성전자와 에스케이하이닉스의 대미 추가 투자 셈법이 복잡해졌습니다. 미 행정부의 거센 투자 압박 때문인데요. 뭔 소리냐면 관세 폭탄을 피하기 위해 국내 반도체 기업들이 미국에 공장을 더 지어야 할지 기로에 놓였다는 셈이에요.",
-        "score": 0.55,
+        "title": "미국 대미 투자 압박과 관세",
+        "easy": "트럼프 미국 행정부가 한국 기업의 대미 투자 프로젝트에 대해 추가 송금을 요구하고 최대 300%의 관세를 언급하며 압박하고 있습니다. 이에 삼성과 SK 등 국내 기업들의 고민이 깊어지고 있습니다.",
+        "score": 0.6,
         "macro": [
           "관세"
         ],
-        "n": 4,
+        "n": 7,
         "arts": [
           {
-            "t": "美 “최대 300% 관세” 압박에 K-반도체 딜레마…삼성·SK, 대미 추가 투자 셈법 복잡",
-            "s": "더퍼블릭",
-            "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBieks5UGZ5WnItTFVpVEpidkIyRl9ROVhKeE1RNzRvUVZWVUNtZUhzWHNPVlhLcFJRWW5pQmNsdFZqYnlZU1lxNlVud1hkX1NTTTltY0tsNVQ1bjZaU3FCODZESGl6M193cUJsRlh3WdIBb0FVX3lxTFBieks5UGZ5WnItTFVpVEpidkIyRl9ROVhKeE1RNzRvUVZWVUNtZUhzWHNPVlhLcFJRWW5pQmNsdFZqYnlZU1lxNlVud1hkX1NTTTltY0tsNVQ1bjZaU3FCODZESGl6M193cUJsRlh3WQ?oc=5"
+            "t": "美 \"76억달러 추가 송금하라\"… G20 앞두고 대미투자 압박",
+            "s": "매일경제 경제",
+            "u": "https://www.mk.co.kr/news/economy/12229156"
+          },
+          {
+            "t": "“용인·호남에 1800조 쏟아 붓는데”…삼성·SK, 트럼프 ‘관세 300%’ 엄포에 대미 투자 부담↑",
+            "s": "CEO스코어데일리",
+            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE15cmZXSnNyTVpRWWVjNE5IMEpxc0pMRjAyRnIweVVBeUdTdzRmQnhNVGhXeEF2V1c0ZGgtN05Ob3ZVYlM3TldMdmttNmZZeG5icERNMUlMT0w3Xzg2N1V5aFZpMHBxYkli?oc=5"
           },
           {
             "t": "트럼프 “반도체 관세 최대 300%”…삼성전자·SK하이닉스 투자 압박",
             "s": "한국미디어일보",
             "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1WMjR6Q3EyWU5DRUJXSGJlZUxSa2RRakNNaERsQzcxRXpBcDgwdkc1azRVbFBwdlJUZFNGVmc3ZjVtelNjVDhzOUh1R2tWTDAxQWd2ekFXSE42TDBXRWZkQUZ1XzFJLTRpU3FRNE0yc2F3NUVCbURZc3lqcDVnUQ?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "전력망 갈등과 주민 수용성",
+        "easy": "전국 곳곳에서 에너지 시설 관련 갈등이 발생하고 있으며, 특히 전력망 확충과 관련한 갈등이 절반 이상을 차지합니다. 주민 동의를 얻지 못해 사업이 지연되는 사례가 많습니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 7,
+        "arts": [
+          {
+            "t": "동서울변환소 증설 협의안 부결…용인 반도체 전력 공급 지연 위기",
+            "s": "기후에너지데이터뱅크",
+            "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jVG5MQVdhQmk4aUpJWGtuZk9LSDNOaXdJdkJaNkJVUWpVM1hTc0IzeC1JTWpuTVVrek1VWmFfMnB0cmRRVllYSl9PcG4zQ1UtOVJmZzlLSGlRUWpqZnc?oc=5"
           },
           {
-            "t": "TSMC·마이크론 美 투자 확대…삼성전자 관세 압박에 고심",
-            "s": "자본시장뉴스",
-            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1qUnAzb1FHdkg1NGYyeDJocEk0ZlpieG5hU1V2MkktQUJRMnVOOGw1X2doUDBqOXNLT0FkYzRFaHZIWFBTZkJfcWl1bC1TSE1ZT2xnRnRKdGNJMVlpLTRleG95ck1WQm8?oc=5"
+            "t": "에너지 시설 갈등 전국 93곳…55%는 전력망서 발생",
+            "s": "파이낸셜뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9fbjZ3ckpFNTdzRjd6NG56SVpOdjhTSFVSN3phSzY3bzl3WEhNMmlYVmNUOHpRNWtYYVRSMHRXYkxEVUJnUjd0WUhYeFhSSlktaE4tRzk5aGFMZw?oc=5"
+          },
+          {
+            "t": "영동 송전선로 38㎞, 철탑 100개 추산…군, 기설선로·지중화 요구",
+            "s": "뉴시스",
+            "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBKazhUYTQ1al80dy0xWW9jcWtGSW1YdVB3SS13UVFLLWtyWFh2YnN6dkt3VUdBdXlralRicC1PU2hVQmtLQzF6RndkYWtkMFlZajN4NldTSGZaYzNlaHQtLXc0dnRudzBLQWJyb3VCYl96Yl91SWI0Z9IBeEFVX3lxTFBKazhUYTQ1al80dy0xWW9jcWtGSW1YdVB3SS13UVFLLWtyWFh2YnN6dkt3VUdBdXlralRicC1PU2hVQmtLQzF6RndkYWtkMFlZajN4NldTSGZaYzNlaHQtLXc0dnRudzBLQWJyb3VCYl96Yl91SWI0Zw?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "배터리 소재 인센티브 요구",
+        "easy": "배터리 소재 업계가 국내에서 생산한 핵심 소재를 사용할 경우 추가 보조금이나 세액공제 등 직접적인 지원이 필요하다고 정부에 요청했습니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 5,
+        "arts": [
+          {
+            "t": "배터리 소재업계 \"생산세액공제, 직접 환급 필요…수출에도 적용해야\"",
+            "s": "한국경제",
+            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yb2s5bFd1Y2hxcktDWVMxRmJtbTU4RjU4a2xEd2hqVXl3RXBFLUQydzJ0OHZzd1VaWEdkbE4xUE1tbGFvS0F1MDR2bnJxSXU4cmg5cXBkWVAtZw?oc=5"
+          },
+          {
+            "t": "배터리 소부장 \"국내서 생산한 배터리 핵심소재 사용시 인센티브 부여해야\"",
+            "s": "MTN 머니투데이방송",
+            "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0TFpkRkY4ZFV2YnRtVGpzNjhpODFTaWNHdTRuUVZVcnhYVTRjNmc1NXhnUXBkMWpZTWUyV2w1ajBLc1ItamJ1UEVqUnpxTHlkOWV0NUttbF9HT3IzNUVn?oc=5"
+          },
+          {
+            "t": "엄기천 배터리협회장 \"국산 소재 인센티브·직접 지원 절실\"… 여야 \"후속 입법으로 화답\"",
+            "s": "디지털데일리",
+            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ZZzNaakJjc3J0ZEZ3NjhlZFZhNzRmSTl2NXhheVJtOWVEcFk4ckpaSXl6ai15X1dTRHV3MVZBMFh5cnpZX25iWDlIUGZpbW9DYU9zazZ6XzRjZE5PVzJSWDVTMlQ?oc=5"
           }
         ]
       },
       {
         "seat": "거시",
-        "title": "한은 금리 정책 전망",
-        "easy": "미국의 금리 인상 움직임이 가시화되면서 한국은행이 독자적인 긴축 기조를 이어갈지를 두고 시장의 관심이 쏠리고 있습니다. 금리 인상 가능성과 경제적 타격을 우려하는 목소리가 나오는데요. 뭔 소리냐면 물가와 환율 압박 속에서 중앙은행이 어떤 선택을 내릴지 촉각을 곤두세우고 있다는 말이에요.",
-        "score": 0.25,
+        "title": "트럼프, FOMC 사흘 앞두고 연준에 ‘대폭 금리 인하’ 압박… 물가 지표와 정면 배치",
+        "easy": "",
+        "score": 0.1,
         "macro": [
+          "fomc",
           "금리",
-          "한은"
+          "물가",
+          "연준"
         ],
-        "n": 4,
+        "n": 1,
         "arts": [
           {
-            "t": "美 금리 인상 초읽기…한은 독자적 긴축 이어가나",
-            "s": "아주경제",
-            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PMjFiSzVVRVVLaXFWMlNjLTVnc2VPWXMydWRvbXhiX09WaVE3QlE5SEJKdkEyajljVHZTUmZ0dWlGNlVzUjBSUFByRHVXYml5M3JOeHZLRTJvUdIBWEFVX3lxTE9xc0c3djB4d05neHdWUzV4aHB2Z1hFUTZBekxDVHpyRlhaeXlvcGpTTjVrSnEzT3BJYnM2V3M4eWR6UmwxcDVxc0ZKdlZYSXVnYzFzZnNjNWQ?oc=5"
-          },
+            "t": "트럼프, FOMC 사흘 앞두고 연준에 ‘대폭 금리 인하’ 압박… 물가 지표와 정면 배치",
+            "s": "이로운넷",
+            "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40SDUwRkJid3FsWGI4VFI3ZWRRRVpZdTBtQWJoalB6dVRMTzZXX3ZCc1ZCSVd1NWlRWFZWTHVnNzJjODMtb2NISlRJREx4SHV0LTcyazRiNkx5QmRPcFhsQm92cmdadw?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "거시",
+        "title": "연준 금리 결정 앞두고 인도·미국 국채 금리 차 주목",
+        "easy": "",
+        "score": 0.1,
+        "macro": [
+          "국채",
+          "금리",
+          "연준"
+        ],
+        "n": 1,
+        "arts": [
           {
-            "t": "한경연 \"한은, 한두차례 더 금리 인상할 듯…소비에는 제약\"",
-            "s": "연합인포맥스",
-            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14NXdIVVNrT3dndy1HLV8ybWlKYndobzF5S0RCVG5zdnYyYy0tOHVwWGFYTWl2OTVKRVI1VEJ4QzRnMWVpRkVxQmV4ejdBRGY3eWI0YnczUU1wdmcxQU5uMlhzZEY4LUdwTHp6MUdMQlg?oc=5"
-          },
-          {
-            "t": "김진일 금통위원 \"금리 결정 회의 축소 필요성 낮아…점도표 유지에 긍정적\"",
-            "s": "폴리뉴스 Polinews",
-            "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBKdVVzQURrVkxDMWhJQk5FZU9URTJwcTNhZ0xjZFo0RGR3RDZYelNTMmlWb1lySXAxWmZWWWFzU0VvenMtOE9WTllsbGNwNmFUTmFQQXRTNDBuRmtnb19HVHNWRkxiZDJvNTh6ejRn?oc=5"
+            "t": "연준 금리 결정 앞두고 인도·미국 국채 금리 차 주목",
+            "s": "Investing.com 한국어",
+            "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBDVkZxN19Gc0Q3Zl91ckt1eGVENmxNal9oSEo1di1Jam82cFdmdUtENzBTWHlQRXJLRy1hNkpJZ25TdkpSdlRib0dZQ0ZLZkhNVEZWT19zOC1qYUdPMElHVXNtS3NWZ00yOGRVMS1NSDl0TzFCWXI0?oc=5"
           }
         ]
       }
     ],
-    "source": "v2_secretary/결과/갱신/2026-12-08_1606.json"
+    "source": "v2_secretary/결과/갱신/2026-12-08_2108.json"
   },
   "flows": {
     "day": "2026-12-08",
@@ -1863,14 +1850,16 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-08",
-      "start": "2026-12-08 17:08:16",
+      "start": "2026-12-08 21:08:57",
       "by": "github",
       "where": "GitHub",
-      "mode": "indicators",
-      "end": "2026-12-08 17:08:29",
-      "secs": 12,
+      "mode": "refresh",
+      "flows_retry_exit": 0,
       "indicators_refresh_exit": 0,
-      "calls": 0,
+      "end": "2026-12-08 21:11:17",
+      "secs": 140,
+      "exit": 0,
+      "calls": 4,
       "result": "ok"
     },
     "last_auto_run_source": "v2_secretary/data/auto/runs.jsonl",
@@ -18168,12 +18157,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 6번 · 장부 새 줄 20개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 9.2초",
+        "line_out": "내보냄: 오늘 받기 7번 · 장부 새 줄 21개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 9.2초",
         "metrics": {
-          "in": 6,
-          "out": 20,
+          "in": 7,
+          "out": 21,
           "calls": 0,
-          "secs": 68.8,
+          "secs": 84.1,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -18648,9 +18637,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1464초 · AI 74콜 · ok · 그 뒤 낮 갱신·지표만 5번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1464초 · AI 74콜 · ok · 그 뒤 낮 갱신·지표만 6번",
         "metrics": {
-          "in": 6,
+          "in": 7,
           "out": 1,
           "calls": 74,
           "secs": 1464.0,
