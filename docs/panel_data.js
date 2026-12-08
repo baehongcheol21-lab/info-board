@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-08",
-  "generated_at": "2026-12-08 05:02:46",
-  "made_iso": "2026-12-08T05:02:46+09:00",
+  "generated_at": "2026-12-08 12:12:37",
+  "made_iso": "2026-12-08T12:12:37+09:00",
   "freshness": {
     "lines": [
       "모델 감시: ⚠ 우리 모델(gemini-3.5-flash-lite) 줄 4개 바뀜/있음 · 새 모델 이름 gemini-4-live, gemini-4-live-translate, gemini-4-models · 단종·전환 말 든 줄 21개 (2026-12-07 확인 — 결과지 아래쪽)"
@@ -11,7 +11,184 @@ window.PANEL_DATA = {
     "pc_locked": "",
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
-  "refresh": {},
+  "refresh": {
+    "tag": "1206",
+    "made_iso": "2026-12-08T12:06:59+09:00",
+    "new": 353,
+    "news_new": 292,
+    "calls": 2,
+    "error": "",
+    "times": [
+      "1206"
+    ],
+    "picks": [
+      {
+        "seat": "뉴스",
+        "title": "엔비디아 대중국 수출 허가 논란",
+        "easy": "엔비디아가 트럼프에게 기부금을 5배 늘린 뒤 중국 수출 허가를 받아 미국 상원에서 대가성 의혹이 제기됐습니다. 알고 봤더니 2020년에 중국과 비밀 합의를 맺어 핵심 기술의 미국 이전이 금지되어 있었다는 건데요. 쉽게 말하면 우회로 역할 논란이 커지면서 미·중 기술 통제 갈등이 복잡해진 모습이에요.",
+        "score": 0.65,
+        "macro": [],
+        "n": 4,
+        "arts": [
+          {
+            "t": "엔비디아, 트럼프에 기부금 5배 늘린 뒤 中 수출 허가…美 상원 “대가성 의혹”",
+            "s": "문화일보",
+            "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9XUExXU3VlMEFKemozT2xtVi1YMnhsNmFLbGxadzdKVGFDd1hqWWg1ZVNHOHdtZnpZWXpYTEd0SjA3eXRwcE8zamJyWm0wVkdx?oc=5"
+          },
+          {
+            "t": "\"엔비디아, 중국과 비밀 협약...사실상 '우회로' 역할\"",
+            "s": "YTN",
+            "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5OU0NtLWMxckFUbTltVHVvTjVNa043d09McUxfcmlIa2JvcE90WjFMeGhxUURDNldGbUtxU00zSHBGYUtHMGZqOVpVbTdLMVBuUGJaZjN4aUhMSzJzZVROZF93X194WkY5V004WldIMk10aXk0b1E?oc=5"
+          },
+          {
+            "t": "\"엔비디아, 2020년 中과 비밀 합의…핵심 기술 미국 이전 금지\"",
+            "s": "연합인포맥스",
+            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ySThIazVKSVA2TS1qaklFbTJRTEo5Zi1EQ3VkckxJNGdWcGhNOGM3Z3lEbzBjenlKVjdVd1U3Tm1jZ19WRVczRWNnbVBDc09GbDRRVWxLWENud1Y4MkJuY2VyQVppR2FDYXVrbTI1ZWQ?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "미래에셋 AI전력기기 ETF 7000억",
+        "easy": "미래에셋의 'TIGER 코리아AI전력기기TOP3플러스'가 누적 개인 순매수 7000억원을 돌파했습니다. 북미 변압기 수출이 급증하고 탄탄한 실적을 낸 덕분인데요. 쉽게 말하면 AI 전력 인프라 투자 열기에 개인 자금이 대거 몰렸다는 말이에요.",
+        "score": 0.6,
+        "macro": [],
+        "n": 5,
+        "arts": [
+          {
+            "t": "미래에셋, 'TIGER 코리아AI전력기기TOP3플러스' 누적 개인 순매수 7000억원 돌파",
+            "s": "인포스탁데일리",
+            "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jYkNlQ0RSdDZOY21fU2NNZm5kRGJ4RTIyZW9oVGxJTzBHc2IzbXp0LVZPVFVCSzQ0SkxxRTlCZnMyMXlHdHFyWTRvTVhPR1dTVUtTVEloaGY5Q3ROZGZpejd1ekdSaF9WeW5nNEtSbF9hM2FEdlE?oc=5"
+          },
+          {
+            "t": "북미 변압기 수출 급증과 탄탄한 실적에 개인 자금 쏠렸다…미래에셋 ‘TIGER 코리아AI전력기기TOP3플러스 ETF’, 누적 개인 순매수 7000억원 돌파",
+            "s": "더페어",
+            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QWmNlRjZEMTlmT29BQnB4UjlqTFNCM2RXYndXa1liVDctNGJmVmZ4WEZYaXE2RERjTTlFQUl3TktRZm43cV9yUWF6cHo0QWdod2QxZUtVaVdRUVNYdUdtZXFLLUUxdWNDRnRWLVN0dFLSAXRBVV95cUxNVVBiNG1Nel93Wm1UZVlLRnJqSUpCcGUyLVZ6UmI2c2M2V3B5RU1GU01Qdm9yM3JkU1RfUWxiZExoZDRHbmtUeGEzeEw2a04zdGFzYl9ia3FGYllzQTIzVFlEZDM3RHFkM1dYeXM2U29mT01HVA?oc=5"
+          },
+          {
+            "t": "미래에셋 ‘TIGER 코리아AI전력기기TOP3플러스', 개인 누적 순매수 7000억 돌파",
+            "s": "팝콘뉴스",
+            "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5sUnNFVkJPTVdLdy1ER2ZmMURyMjdOQzR4aW5WNl9wbFVUVWxTLXdMZExhSzNPN2xBTjh2ZHRzMVpqUG9OaS1vRVBpNTVUVTB6WEZTb0M1MDNpaXV4SHh0UGFES2lHa1g3RXhVZ05MVdIBckFVX3lxTE51cmRuUDVteW5idzkyWExMRDB5VjlRcEFTYWZKWXo4OXFjbzBfdWt4UnNRbXFNU2RPdTlwWnpySUlGTkhKZzhRcG9kWVF3SUVLdU94NC01SmdjUVh3RnYtYXR0YktQTlFITl9VeHM5bHd3UQ?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "AI 에이전트 데이터 표준 연합",
+        "easy": "오픈AI와 마이크로소프트, 엔비디아가 AI 에이전트 간 데이터 호환을 위한 연합을 결성했습니다. 관련 논의가 본격화되면서 관련주들이 무더기로 상한가를 기록했는데요. 쉽게 말하면 AI 생태계 확장을 위해 주요 빅테크들이 손을 잡았다는 셈이에요.",
+        "score": 0.6,
+        "macro": [],
+        "n": 3,
+        "arts": [
+          {
+            "t": "오픈AI·MS·엔비디아, AI에이전트간 데이터 호환 연합",
+            "s": "연합뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYZWNYTjhLeDZOa2VoQ25zU2VjRmx0SnhMUW1Nd3dka2kwWkNxb2R1M0l2ZGpuRDhHV09tbXotbDZlN0QzdWVCMkhJa2hSN2RKLThzZS1pMnYwdEnSAWBBVV95cUxNVm9xNl9qX291QzRxRUkxajBoRXkxdjlTTG0xQkFKejVSZjJmSHI3a1pDSjd2VURpdjhieEdad2tHdGtySTRkZWN0anROUXFEM0x1NFpMc1R4d01ZMk5PNi0?oc=5"
+          },
+          {
+            "t": "엔비디아·오픈AI·MS, AI 에이전트 데이터 표준화 연합 결성",
+            "s": "AI타임스",
+            "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHVk5uQzhEaGFVbS12aHoyWHppQ0RsYmJtdVE0T2dlbkxmX2M3elloV2JEZDhiZGpVSXNwRmludm1GRXRnVDVnTlR2NVI0UlZyWkUwRU5DaVJPa2dOWkdMRmg3NUJQV0dhb0E?oc=5"
+          },
+          {
+            "t": "AI 에이전트 표준 논의에…관련주 무더기 상한가",
+            "s": "한국경제 증권",
+            "u": "https://www.hankyung.com/article/2026120857416"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "SK하이닉스 협력사 금융지원",
+        "easy": "SK하이닉스가 소부장 협력사의 자금난 해소를 위해 저리 대출부터 2조 보증까지 금융지원을 확대합니다. AI 메모리 공급망의 내실을 강화하기 위한 조치인데요. 쉽게 말하면 협력사들이 안정적으로 기술 개발을 할 수 있도록 자금 숨통을 틔워준다는 셈이에요.",
+        "score": 0.55,
+        "macro": [],
+        "n": 4,
+        "arts": [
+          {
+            "t": "SK하이닉스, 협력사 '자금 숨통' 틔운다…저리 대출부터 2조 보증까지",
+            "s": "글로벌이코노믹",
+            "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWE5aTEZHY0dnVTVGNXR3aHFSaWNuVGhBSHV2TkdKWEZ1R0hxQTZsTDdNbVdDeEhqRE5ZNmNYeWZOZ0ExdkY5QkpqLTc0WmpjT3FZYTlTT1R1T3RoX2Jsd01ZbW9TTmdwQ1EwRUJmTlVXdm0yWjdFTUU2dFZaYzZqU2poRFg?oc=5"
+          },
+          {
+            "t": "SK하이닉스, 소부장 협력사 자금난 해소 나서…AI 메모리 공급망 내실 강화",
+            "s": "녹색경제신문",
+            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pUmd4M3RVc3dEemg2eGNrMDVNakc0OFFfeTNIc2lPODZoR1RJcFQxdEhvSG1YMHowZTE0MVZ5dWxJUG43eXhBczhGMDhFTk8tTWVzSWVpLXFFS3pJaFZocl9ra0tFMVRC?oc=5"
+          },
+          {
+            "t": "[We Do Together] 좋은 기술이 세상에 나올 수 있도록… SK하이닉스가 협력사의 ‘자금 숨통’을 틔우는 법",
+            "s": "SK hynix",
+            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Gb0V5cnZQWFNnSF9vOVRBOUlHZmkzc3lyckFqRV9sUC0xbzJYTkN5X1hodko5T25mVE8xblgybHJuWThDNlJqQXFGRGdRSU5jdmx4aWFDU1kzZw?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "번스타인 메모리 5사 목표가 하향",
+        "easy": "번스타인이 'D램 가격이 1년 내 정점'에 이를 것이라며 삼성전자와 SK하이닉스를 포함한 메모리 5사의 목표가를 대폭 낮췄습니다. 메모리 시장 고점론과 공급 부족론이 엇갈리는 가운데 나온 조치인데요. 쉽게 말하면 향후 시황에 대한 경계감이 커졌다는 말이에요.",
+        "score": 0.55,
+        "macro": [],
+        "n": 4,
+        "arts": [
+          {
+            "t": "“D램 가격 1년 내 정점”…번스타인, 메모리 5社 목표가 줄하향",
+            "s": "한국경제",
+            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vNGFZUkowQURFZno3dEpXbWl4SkVyRWxBRlU1SmJWc3NRSXJDMVA4Q2o1b0t5ZndMN2Y2WHR4aUI3QU5Oa0lpbEVSNVhwLUg4RDRjc1hORGtXQQ?oc=5"
+          },
+          {
+            "t": "번스타인 \"메모리값, 6~12개월 안에 정점\"…삼전·닉스 목표가 반토막인데 ’매수’ 유지한 이유",
+            "s": "인베스팅 주식",
+            "u": "https://kr.investing.com/news/stock-market-news/article-2202239"
+          },
+          {
+            "t": "“D램 가격 1년 내 정점”…번스타인, 메모리 5社 목표가 줄하향",
+            "s": "한국경제 증권",
+            "u": "https://www.hankyung.com/article/202612086070i"
+          }
+        ]
+      },
+      {
+        "seat": "거시",
+        "title": "트럼프, FOMC 사흘 앞두고 연준에 ‘대폭 금리 인하’ 압박… 물가 지표와 정면 배치",
+        "easy": "",
+        "score": 0.1,
+        "macro": [
+          "fomc",
+          "금리",
+          "물가",
+          "연준"
+        ],
+        "n": 1,
+        "arts": [
+          {
+            "t": "트럼프, FOMC 사흘 앞두고 연준에 ‘대폭 금리 인하’ 압박… 물가 지표와 정면 배치",
+            "s": "이로운넷",
+            "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40SDUwRkJid3FsWGI4VFI3ZWRRRVpZdTBtQWJoalB6dVRMTzZXX3ZCc1ZCSVd1NWlRWFZWTHVnNzJjODMtb2NISlRJREx4SHV0LTcyazRiNkx5QmRPcFhsQm92cmdadw?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "거시",
+        "title": "경제학자 84% \"美연준 이번주 금리 인상\"…증시 불안 가중",
+        "easy": "",
+        "score": 0.1,
+        "macro": [
+          "금리",
+          "연준",
+          "증시"
+        ],
+        "n": 1,
+        "arts": [
+          {
+            "t": "경제학자 84% \"美연준 이번주 금리 인상\"…증시 불안 가중",
+            "s": "한국경제",
+            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKQlM1ZjQzT1VpY0JOdFI3bnhIRlp1bU5nbG84dUlYWjRhUDZ4ZDdhMlBvSjdCQkp3RlJXMlViSmxJa1duTlhpd1pydTAtQmVKc3g0dUVUM3JVZw?oc=5"
+          }
+        ]
+      }
+    ],
+    "source": "v2_secretary/결과/갱신/2026-12-08_1206.json"
+  },
   "flows": {
     "day": "2026-12-08",
     "same_day": true,
@@ -1666,16 +1843,16 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-08",
-      "start": "2026-12-08 04:13:44",
+      "start": "2026-12-08 12:06:59",
       "by": "github",
       "where": "GitHub",
-      "mode": "run",
-      "end": "2026-12-08 04:38:08",
-      "secs": 1464,
+      "mode": "refresh",
+      "flows_retry_exit": 0,
+      "indicators_refresh_exit": 0,
+      "end": "2026-12-08 12:12:36",
+      "secs": 337,
       "exit": 0,
-      "result_md": true,
-      "failed_stages": 0,
-      "calls": 74,
+      "calls": 9,
       "result": "ok"
     },
     "last_auto_run_source": "v2_secretary/data/auto/runs.jsonl",
@@ -15024,12 +15201,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 1번 · 장부 새 줄 5개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 9.2초",
+        "line_out": "내보냄: 오늘 받기 2번 · 장부 새 줄 16개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 9.2초",
         "metrics": {
-          "in": 1,
-          "out": 5,
+          "in": 2,
+          "out": 16,
           "calls": 0,
-          "secs": 9.2,
+          "secs": 27.099999999999998,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -15504,9 +15681,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1464초 · AI 74콜 · ok",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1464초 · AI 74콜 · ok · 그 뒤 낮 갱신·지표만 1번",
         "metrics": {
-          "in": 1,
+          "in": 2,
           "out": 1,
           "calls": 74,
           "secs": 1464.0,
