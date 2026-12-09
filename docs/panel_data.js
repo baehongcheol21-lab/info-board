@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-09",
-  "generated_at": "2026-12-09 15:41:36",
-  "made_iso": "2026-12-09T15:41:36+09:00",
+  "generated_at": "2026-12-09 16:08:34",
+  "made_iso": "2026-12-09T16:08:34+09:00",
   "freshness": {
     "lines": [
       "실패 단계 1개",
@@ -14,179 +14,191 @@ window.PANEL_DATA = {
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
   "refresh": {
-    "tag": "1207",
-    "made_iso": "2026-12-09T12:07:00+09:00",
-    "new": 356,
-    "news_new": 288,
+    "tag": "1606",
+    "made_iso": "2026-12-09T16:06:22+09:00",
+    "new": 478,
+    "news_new": 335,
     "calls": 2,
     "error": "",
     "times": [
-      "1207"
+      "1207",
+      "1606"
     ],
     "picks": [
       {
         "seat": "뉴스",
-        "title": "한화오션 3.2조원 LNG선 수주",
-        "easy": "한화오션이 3조2천억원 규모의 액화천연가스 운반선 10척을 수주했습니다. 창사 이래 상선 단일 계약으로는 최대 규모라는 겁니다.",
-        "score": 0.6,
+        "title": "한전 안전문화 확산 표창",
+        "easy": "한국전력이 행정안전부 주관 '2026년 안전문화 확산 유공' 포상에서 장관 표창을 받았습니다. 현장 중심의 안전관리 체계를 구축하고 안전 최우선 경영을 실천한 성과를 인정받은 것인데요. 한전은 앞으로도 안전 문화를 확산하는 데 힘쓰겠다고 밝혔습니다.",
+        "score": 0.7,
         "macro": [],
-        "n": 7,
+        "n": 6,
         "arts": [
           {
-            "t": "한화오션, LNG선 10척 3.2조 수주 쾌거… 창사 이래 최대 규모",
-            "s": "조선일보",
-            "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUDVfeWF1eWIxNm02aXBEOG9SOEM2Wm1CRzRHZEVVQjVKalhDeXY4VDVtOEhhM0dEN292VE9MWnBVRWNYcF9waWVpQWZaRkg0ajZXajVBQ3ZiM0FOUEpQeFJ2VjB6UjVaVm02VU52bW1KNFpGRENDQjhXM283VVdqOEd2VEtpRkhXU3VuYlVlOA?oc=5"
+            "t": "한국전력, 안전문화 확산 유공 행안장관 표창 수상",
+            "s": "연합뉴스 한민족센터",
+            "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBQamFTaFh1dENYRFEtd3RUZDBna283enppZlZmSXVvRURUUUpQbC1CZUtMWGdPR1Y5eU9jTGdpZkpvR0pBLV9idWt3Y3l4SnV1ODBxQ05lRFVBVHQ0SHg5ZzZhRjZ3TzluSVBINFE2MnNzOFVS?oc=5"
           },
           {
-            "t": "한화오션, 창사 최대 상선 수주…3.2조 단일 계약 쾌거",
-            "s": "블로터",
-            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5TTEthN29oRVplSzNKOFRwQks1NUNVbVE4YWNPemJFbkNhZ2E0aEdRSm94TU8xSlNGNW9tM0xvRUFodjJLTnQ5eE5WVFFEUUFpUmFQY3FhSFYwWmZJSHgtdU9ZTlZKYTlx0gFsQVVfeXFMTXp4SG14VlVlNU4xZ1NPLTBmYmhMUnh5cWxyXy1fU2k0NnpMRjVBc21BU3JfM3ZFNmZLdld0X1dSNTVlb3lMdjZhNmZpRmswV2VPSnlwaXJIZXdNTFFzM0hMWkFQMUhtMWFKMGQ3?oc=5"
+            "t": "한국전력, '안전문화 확산 유공' 행안부 장관 표창 수상",
+            "s": "머니투데이",
+            "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGazJTYk9JaUxlVE5VQ0xkd3VZN2MxNWZIZVYxVjc0QURGWGl1bHJ1NUZEaUhnQ00zSmFNTE1oNlZ6NGg5U1V4YUdMNUZoWEtzQmYzY0JpTGQyTWRVaVR4R1A4MzE3ZUlsOXfSAW9BVV95cUxNcXpKazJlSzhaSHZfT1lub1E4YkZjeDh3aEEtNDFNanlPemFJM29mM3ZOOUJOMEhmUHY3UlpyRW9IZ29VV2FQTzk2WTVvWXVfVWs1WnlCWHJZbDduUnlMSmhHSi1RNmJ2bzhPYUJUT0E?oc=5"
           },
           {
-            "t": "한화오션, LNG선 10척 3.2조에 수주...2년 연속 수주액 100억달러 돌파",
-            "s": "생생비즈플러스",
-            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JcjdWMmF2VGtQNWJiQ2h2TG8zNzQyQ3lIeVJhc1JMQUprWWxPQkFVZTlrUkNUVW04cDJpbGZEUldoS09MLU1FS0YxSWxIRGNXNUNfS3BkM3RBdmVEMlBtU1llczItcVZFd3d2Yg?oc=5"
+            "t": "한국전력, 행안부 장관 표창…\"위험하면 멈출 수 있게\" 현장 안전 강화",
+            "s": "팍스경제TV",
+            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nZHgyRVRHWnF6dUhqT2F6QzFXVnBkY2tfVDFUbXlvSXNDbkNxaFdPNm9tVXNfdmNmVjRVYXloZnRKNVVGYnRTb3Q2YWoxNERPalpHcjRMUFBMbG1Td0J5WE02cUpQSEk?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "한국전력기술 청렴윤리 대상 수상",
-        "easy": "한국전력기술이 한국감사협회 청렴윤리 부문에서 기관대상을 수상했습니다. 투명하고 공정한 경영문화를 조성한 공로를 인정받았다는 겁니다.",
+        "title": "삼성전자 19조 모덱서스 인수",
+        "easy": "삼성전자가 미국 데이터센터 냉각 기업인 모덱서스를 19조 원에 인수하기로 했습니다. 반도체를 넘어 AI 데이터센터 인프라 시장까지 사업 영역을 넓히려는 전략인데요. 시장에서는 이번 빅딜이 삼성전자의 AI 밸류체인 경쟁력을 높일 것으로 보고 있습니다.",
         "score": 0.6,
         "macro": [],
-        "n": 3,
+        "n": 7,
         "arts": [
           {
-            "t": "한국전력기술, 청렴윤리 부문 기관대상 수상",
-            "s": "에너지안전신문",
-            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5yTUtJRzJOdk1JUk5mWU5LTEdrYUhRbU5aLWlDNTVhREIxWkZpVUgtT2RCelhTV2llbm1WeHdXT0VnZ1FvUVlOTWdjMWVlZFFrSFprbS1qSFR6dTdaUmJEdW0tem4?oc=5"
+            "t": "삼성전자, 美 모덱서스 19조에 인수…프리마켓서 하락 출발",
+            "s": "한국경제 증권",
+            "u": "https://www.hankyung.com/article/2026120980516"
           },
           {
-            "t": "한국전력기술, 한국감사협회 청렴윤리 부문 기관대상 수상",
-            "s": "파이낸셜신문",
-            "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xakEtb3lOUVctUGY1a2VQQ3czWEpiaFdKeTZ4a3cydGVrUWVsaXdUOTVXUnNIUk8yamszR0NYb0taUlBCSVRBamlTb2YtV0pabTNUSUYwaHhXbjFNb0VlMVA2NEtmRXZ0YmNr?oc=5"
+            "t": "하만 인수 때보다 통 크게 질렀다…삼성전자 '현금 19조 빅딜'",
+            "s": "한국경제 경제",
+            "u": "https://www.hankyung.com/article/202612098345i"
           },
           {
-            "t": "한국전력기술, 우수한 감사활동 기반 투명·공정한 경영문화 조성 공로 인정받아",
-            "s": "에너지플랫폼뉴스",
-            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qNS13OEx3N1ZGYi1RcldPSUtHSHVqWFFDQjBMcjRwX1R2eDlrWmttcE9oTkxTTGR1OWRERW5uaXcxY3R4TE9TOVF3a2NxUm56SEFEdXJFRDJ6WC1HLTdhajdUbHU5djI4U2NEaNIBcEFVX3lxTFBfdWd2RjN5OFVUMl9vZGE2OWd2MWpCanZ4Q2s2Rk5GZ3lqZ0N3X0ZfeFhGUE1qT2E4UG1jVlNkZHo1eUJmMm9FM185NHpiUzlqSE9YVjF3U2RrblJqcEpZVzJnMlFnNVk3T3d0M3lTNE8?oc=5"
+            "t": "삼성전자, 19조원 승부수…AI 반도체 이어 데이터센터 냉각까지 품었다",
+            "s": "센트럴경제",
+            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9oOGhhT19UcGhWTjhjcndJcHBRcTZYUjFQQ015NjFjZzNuTnlWR0lGSEJSM0cwY1d3YjlVRHkyNkE0UzRfbmEyTVNxR1JEUnNCeWJoUXRNSHozUWp6MHBRMUxYUmtuYzjSAWpBVV95cUxOU2tVQVV5YVYyeVJVYmlrc3I0VFdoX2szenA1ZTMyM1BpTmJZaDF3VTIxYlhQLXlxRS1SMGFyU2thTWt6el9tMDFpeHNBNm1PQVE1S1FoX2F2ei02WWJCLXdYWjQyMFM1TzFR?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
         "title": "구미 이차전지 소재공정지원센터 개소",
-        "easy": "구미 국가산단에 이차전지 소재공정지원센터가 문을 열었습니다. 기업들의 기술 개발과 시제품 제작부터 성능 검증까지 지원을 확대한다는 말이에요.",
-        "score": 0.55,
+        "easy": "구미 국가산단에 309억 원 규모의 이차전지 소재공정지원센터가 문을 열었습니다. 앞으로 배터리 소재 개발부터 시제품 제작, 성능 검증까지 기업들을 위한 기술 지원이 확대될 예정입니다.",
+        "score": 0.6,
         "macro": [],
-        "n": 4,
+        "n": 7,
         "arts": [
-          {
-            "t": "배터리 소재부터 시제품까지…구미시, 기업 기술지원 확대",
-            "s": "오늘경제",
-            "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5wLWNZZTFSTnRoZ2pvOUtYLTZma1h6ZlpfV2lDRmNzX2NwSC1vb2g4M3FUNnNETHZFVE5yaVlSWURmeUtuTnBoX0F0V0VRZ2M3LTh6REtSSFpSZ0lTbWtHb3dfOUg0ZHFZWExFYzhDMGVuZTA?oc=5"
-          },
           {
             "t": "구미에 309억 규모 이차전지 연구거점 구축…소재 개발부터 성능 검증까지",
             "s": "에너지경제신문",
             "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wdU83ODIzOVE5cjJEODVCY3JqN0t6U3JmLUtjSE1oeER4dTFIYXdINnFrRGpmWThORU9Zdk5fLUR4Z3ZqeC1ueFFLby0waVBwVFpYTk1KcTJOSWc?oc=5"
           },
           {
-            "t": "구미 국가산단에 이차전지 소재공정지원센터 개소",
-            "s": "Tbc.co.kr",
-            "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWUVaU2NzeUJJU240SFNGRFRFZzFDSjVfdnhMUWFUeURLT2dEU3ZGVk1qMkNBdEdoWTQxZ1FxWV81d0lDTnBYS19Ga3lJdXpVZXJiSDJWel9wTG9WN2psLUF4U1ZGanpmTWk4SU5PZmhGRWFxY1hiZFRnNEl4NlN3Y0U1aktldw?oc=5"
+            "t": "구미시, 배터리 산업 지원 영역 확대...이차전지 소재공정 지원센터 개소",
+            "s": "아이뉴스24",
+            "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5nbVlEOEFBUkRWNDNRbXRxTWkta3FKVDZNbFFsUWJIWnlWWlZYbHp4czA1VWlqRGpUMDd1d3dINVQ3clJ5b1YzVThsYw?oc=5"
+          },
+          {
+            "t": "구미시, 309억원 규모 이차전지 소재공정지원센터 개소",
+            "s": "신아일보",
+            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0RE12QmxtQ0hWa2FqX0dVcWFCbEZJNUVwdm5KMlFzSUlMZ2dLRmFIaTdmd0NuYXA2R18xdXdhV2hiVDR0Z09rTGNCUTFUT2VNQlo0SHI0VklwQ2hGUk1aSXlzbFMya2E5OWUySE0tb2w?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "SKT 6G 차세대 기술 공개",
-        "easy": "SK텔레콤이 '6G 비전 페스트 2026'에 참가해 인공지능 기반의 차세대 네트워크 기술을 선보였습니다. 공장 순찰로봇과 위성통신을 연결하는 기술을 공개했다는 말이에요.",
-        "score": 0.55,
+        "title": "한미글로벌 SMR 전담팀 신설",
+        "easy": "한미글로벌이 소형모듈원전(SMR) 사업을 전담할 정식 조직을 신설했습니다. 기존 TF 형태에서 팀으로 격상하며 원전 PM을 넘어 개발까지 사업을 확대하려는 움직임인데요. 이번 인사와 조직 개편을 통해 원전 시장 공략에 속도를 낼 전망입니다.",
+        "score": 0.6,
         "macro": [],
-        "n": 4,
+        "n": 6,
         "arts": [
           {
-            "t": "SK텔레콤, ‘6G 비전 페스트’서 차세대 AI 통신 기술 공개…로봇부터 위성통신까지",
-            "s": "서울타임즈뉴스",
-            "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE13VWZ5NWdPRXhBanlXSzNHaXdjN3Y1RWZiT3BKMmkwcmtiMWpNNEUteXowampaZ1Y1VGloS2xLSHIzc1ByRUY5c0xfNHh1SkpBZDlVNl9SUGN1MGZ5TERoMDVLVkFjRmkwRFJV?oc=5"
+            "t": "한미글로벌, TF 떼고 SMR 정식팀으로...원전 PM 넘어 개발까지",
+            "s": "뉴스웨이",
+            "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pUno0STBvckFDM1pmVlctdllHNGZTaG5ycWg0TzhoeVhxV09idGdVaTRZZEJZeHhYVm1DYm5KeXRkbzdJOXJ0T21NbXJkb0V0MWlSdUhDQVAyUW9reDlta29WZDRzckszU1E?oc=5"
           },
           {
-            "t": "SKT, '6G 비전 페스트 2026'서 AI-RAN 기반 피지컬 AI 기술 공개",
-            "s": "파이낸셜신문",
-            "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VNGs1V2N2R25iNWU1Q1doQUh3NkZBcVNGaFJnV3FrY09HT0VJQnFvNEVXUXJBbXN6X0dHbldrMG0yUC1DQmdRUFV4TlNSOXdTWnRvVHU1QURWQWlHLW5wNmJ2T3NCRTdxODZz?oc=5"
+            "t": "한미글로벌, 부사장 2명 승진…SMR 사업 조직 신설",
+            "s": "한국경제",
+            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BYk1vMlFwa2JBWHFHX19LbjFFdGtkZUVKSzFBUFRRWk9Ebnp1dkNBREhuU3RZSnIxTUNNcjhXbHNjSkE2SWxrMnBSTmxzbXotTk1PWnJPWk5uUQ?oc=5"
           },
           {
-            "t": "SKT, 6G 비전 페스트서 AI 기반 차세대 네트워크 기술 공개",
-            "s": "시사캐스트",
-            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jYmpNSmZ4SVRKRWRFZDFBbDdBTTVwQlBKZWJZVjlNU0V2RTM3WVVLbGl0bjJyamRJOVVybzQzVExHcGpPcjl0dFNpckxGRFlsazVpd21maWc1cDl2d2s2UzFXcTZfYkt2?oc=5"
+            "t": "한미글로벌, 정기 임원인사 단행…'SMR사업추진팀' 신설로 원전 확대",
+            "s": "뉴스핌",
+            "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBhZ0t3Q2l3UnVGeUtCdVU5STV0T2kwVXllbUltRWNNRmpBS3p6bmJPa1dGWEhvQjhTVlNpdTY5ZU1LUFFGRHlPck1qNWtyRlJpWlVUQ21fS3F0enNm?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "엔비디아 젠슨 황 소송 제기",
-        "easy": "엔비디아의 한 주주가 젠슨 황 최고경영자를 복귀시킨 이사회와 젠슨 황을 상대로 소송을 제기했습니다. 최근 여러 논란 속에 이사회의 결정에 반발했기 때문이라는 말이에요.",
-        "score": 0.5,
+        "title": "통신 3사 6G 기술 공개",
+        "easy": "SK텔레콤, KT, LG유플러스 등 통신 3사가 '6G 비전 페스트'에서 AI 기반의 차세대 통신 기술을 선보였습니다. AI 기지국부터 로봇, 위성통신까지 6G 시대를 주도하기 위한 기술 경쟁이 본격화되는 모습입니다.",
+        "score": 0.6,
         "macro": [],
+        "n": 6,
+        "arts": [
+          {
+            "t": "통신 3사, AI 결합한 '6G 통신' 청사진 띄웠다",
+            "s": "지디넷코리아",
+            "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlb3VRYVJteTJJTXNGbjNaNUMwa21QWU1ET3BiWGUxZ1FJdGN0MS1td1pJeTEtYXlWV01TMjlKZGtrQjVHSzNGYmNPcnViRG1PRlpsclp3?oc=5"
+          },
+          {
+            "t": "[현장] 2030년 6G 시대 미리 본다…이통 3사, AI 결합 차세대 네트워크 공개",
+            "s": "인베스팅 주식",
+            "u": "https://kr.investing.com/news/stock-market-news/article-2204041"
+          },
+          {
+            "t": "SKT·KT·LGU+, 6G 주도권 경쟁… AI 기지국부터 로봇·위성통신까지 총력전",
+            "s": "Chosunbiz",
+            "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObWtmbmtWLUhEQ3BxdUV3emlFNWJEUWVZNl9xcTFvaWVwTUZwdDNTZ2pLd3pWZElwREEyX2ZTdlZEaVFwVk5MYkluYTcyaF9GSjM2ejJJYlRUNE4xYXY2YUg4a3NIclBPU3cyRWhJZkUxd1FoMk9vZTcyU0FlZU9KdV9R0gGWAUFVX3lxTFAtUFBSajE1UmxZaWphYXg0T25SRFJpazFnblQ5ODdxNW1SUmk1X0gta3BUb252cGpwdnBCVHdTZlNqek8tOTJCY09Fa2lOVklFWFhpQm9YWWp3X3RhV2hGTUNmOHkyd1ZLbU80ZE9RU3VZZ0Z3emRTd21tRVcyaERsRnRFSHd"
+          }
+        ]
+      },
+      {
+        "seat": "거시",
+        "title": "트럼프 연준 금리 인하 압박",
+        "easy": "트럼프가 연준 이사들에게 이메일을 보내 금리 인하를 압박했습니다. 미국 금리가 세계 최저 수준이어야 한다고 주장하는 것인데요. 연준의 금리 결정에 대한 정치적 압박이 거세지고 있습니다.",
+        "score": 0.2,
+        "macro": [
+          "금리",
+          "연준"
+        ],
         "n": 3,
         "arts": [
           {
-            "t": "엔비디아, 젠슨 황 스캔들에 신용등급마저 강등되나 |",
-            "s": "연합인포맥스",
-            "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5wQ1BYVzZiR0pRV1FmNXZQRnl3ZjR0UWJ5UHFlM203X25wSEFQUzEyOTRtTGxNN0ZpM0RUcWpyek92cDF5clg1dWd6YjVCdXM3X1B0OWdyQ3FmWEFEOGJ2eTFyNU1PLUdUVG51UDE3cnVIaDNx?oc=5"
+            "t": "트럼프, 금리 인상 앞둔 연준 겨냥…\"미국, 세계 최저 금리 돼야\"",
+            "s": "머니투데이",
+            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1UUXFpaC1DZEVULVZwb01rTnBRbFVmd09fd1JLMEh2bnJUZjFpWWdLUTJmYWVtZHE3MGo1ZVhXV2p3LVdaSjhIZVhtUzJUV2Zxa1hGMU1WQVpBMDNjUnJNNmFUQkdtQUd60gFuQVVfeXFMT1AxejlqNEFzMVB6OV8zVy1hamxQUUNlZ0lnWmI4TVZYZUxIZjZ1aTFhcXdQcnc0U1c0Z0N4OXIxSEN3MHB2eUF5QThuM2QyMGZKQmZIQlo0cjJFcVYxREc0VTVRM2QzM2Z5Z1B2aEE?oc=5"
           },
           {
-            "t": "엔비디아 주주, 젠슨황 복귀시킨 이사회 제소",
+            "t": "트럼프, 연준 이사들에게 직접 이메일 보내 금리 인하 압박",
+            "s": "뉴스핌",
+            "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB1RHByOFNDSUxXNnlZR3FhZ0VmcnFrdTZoZEtiUDNLTG1xcVVKaVNlQTNFVk9lUGlIR2RSZHE4RW5pdno5LWFVcnZYUlhTRW52RmU2SERoa2lKVWV2?oc=5"
+          },
+          {
+            "t": "트럼프, 연준 또 압박…\"美 금리, 세계 최저여야\"",
             "s": "연합뉴스TV",
-            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ISFVUMlRMSVJMYS1lYmN3QjZLSXAyMEV4bWtySnBsdFBmVlQ0NmVlMWxEb0tBZjhlSFdsUmhoaExEVnd4bWV2VmFwZmY1TEc5OEw0VHpjVU5lNHNmTDJSQTEtYnRuYjg?oc=5"
-          },
-          {
-            "t": "엔비디아 투자자, '추문 진행형' 젠슨황 복귀시킨 이사회 제소",
-            "s": "연합뉴스 마켓+",
-            "u": "https://www.yna.co.kr/view/AKR20261209066300009"
+            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9xazlBaVhOX2Q3ekdJWTdWV1VnZkFTMmgzWEdlYW10RVFhQXRsblZlNElWSU9HTHNNbmhzOW1pczZjd1g4eV9YcHU0RF92RVpRM2RuV2xnaE1BUjh6aUJOWWo1dm9wWmM?oc=5"
           }
         ]
       },
       {
         "seat": "거시",
-        "title": "美 연준 금리 인상 유력…한·미 '이중 긴축'에 대출 이자 부담 커진다",
+        "title": "[인터뷰] S&P \"한은 추가 금리 인상 없을 것…초과 세수 활용이 중요\"",
         "easy": "",
         "score": 0.1,
         "macro": [
+          "s&p",
           "금리",
-          "연준"
+          "한은"
         ],
         "n": 1,
         "arts": [
           {
-            "t": "美 연준 금리 인상 유력…한·미 '이중 긴축'에 대출 이자 부담 커진다",
-            "s": "전자신문",
-            "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1hZzdwdWRWV2hYX1lMVEhyOWw3OUVySUtNREs4R2xOUE40ZUY2MDVyUkw5REhfaHhnUEw5NjJ1WjQydkFiVEUzUWVINDNzUQ?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "거시",
-        "title": "\"연준 금리 인상에도 美 채권 랠리 가능성…5% 수익률 매력적\"",
-        "easy": "",
-        "score": 0.1,
-        "macro": [
-          "금리",
-          "연준"
-        ],
-        "n": 1,
-        "arts": [
-          {
-            "t": "\"연준 금리 인상에도 美 채권 랠리 가능성…5% 수익률 매력적\"",
+            "t": "[인터뷰] S&P \"한은 추가 금리 인상 없을 것…초과 세수 활용이 중요\"",
             "s": "연합인포맥스",
-            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JVml4ZGIxdUQ3QUZ6SEt3clhlWmw1YTltVVlBeDE3RjJkcFkwVE9uU1h2YW43ZVRqdmdCWWFoeEdienNGV19IRS1EeWVmOS12LUJwYU5BNVpmMktTN3U0UXRRYkM5WldIbUh2U1YwU2M?oc=5"
+            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YUnRudXIwb3FZRzQtOG5JV2dqbVVRR25GX2F2QkhObmQ4Z1h5QnpuTm5PNFJMc0dSMnJuUnp0OGdQMWFGUFdUUnRBTmk0bzN2WElQTDRrdVdWdGNFbnRUSFg4bDNiV1VQaVR1NVZQT2k?oc=5"
           }
         ]
       }
     ],
-    "source": "v2_secretary/결과/갱신/2026-12-09_1207.json"
+    "source": "v2_secretary/결과/갱신/2026-12-09_1606.json"
   },
   "flows": {
     "day": "2026-12-09",
@@ -1838,14 +1850,16 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-09",
-      "start": "2026-12-09 14:36:38",
+      "start": "2026-12-09 16:06:22",
       "by": "github",
       "where": "GitHub",
-      "mode": "indicators",
-      "end": "2026-12-09 14:36:50",
-      "secs": 12,
+      "mode": "refresh",
+      "flows_retry_exit": 0,
       "indicators_refresh_exit": 0,
-      "calls": 0,
+      "end": "2026-12-09 16:08:33",
+      "secs": 131,
+      "exit": 0,
+      "calls": 3,
       "result": "ok"
     },
     "last_auto_run_source": "v2_secretary/data/auto/runs.jsonl",
@@ -26795,12 +26809,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 4번 · 장부 새 줄 16개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 19.2초",
+        "line_out": "내보냄: 오늘 받기 5번 · 장부 새 줄 20개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 19.2초",
         "metrics": {
-          "in": 4,
-          "out": 16,
+          "in": 5,
+          "out": 20,
           "calls": 0,
-          "secs": 56.7,
+          "secs": 73.9,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -27275,9 +27289,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 971초 · AI 77콜 · partial · 그 뒤 낮 갱신·지표만 3번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 971초 · AI 77콜 · partial · 그 뒤 낮 갱신·지표만 4번",
         "metrics": {
-          "in": 4,
+          "in": 5,
           "out": 1,
           "calls": 77,
           "secs": 971.0,
