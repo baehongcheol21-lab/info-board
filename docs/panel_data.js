@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-09",
-  "generated_at": "2026-12-09 04:29:51",
-  "made_iso": "2026-12-09T04:29:51+09:00",
+  "generated_at": "2026-12-09 12:08:31",
+  "made_iso": "2026-12-09T12:08:31+09:00",
   "freshness": {
     "lines": [
       "실패 단계 1개",
@@ -13,7 +13,181 @@ window.PANEL_DATA = {
     "pc_locked": "",
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
-  "refresh": {},
+  "refresh": {
+    "tag": "1207",
+    "made_iso": "2026-12-09T12:07:00+09:00",
+    "new": 356,
+    "news_new": 288,
+    "calls": 2,
+    "error": "",
+    "times": [
+      "1207"
+    ],
+    "picks": [
+      {
+        "seat": "뉴스",
+        "title": "한화오션 3.2조원 LNG선 수주",
+        "easy": "한화오션이 3조2천억원 규모의 액화천연가스 운반선 10척을 수주했습니다. 창사 이래 상선 단일 계약으로는 최대 규모라는 겁니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 7,
+        "arts": [
+          {
+            "t": "한화오션, LNG선 10척 3.2조 수주 쾌거… 창사 이래 최대 규모",
+            "s": "조선일보",
+            "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUDVfeWF1eWIxNm02aXBEOG9SOEM2Wm1CRzRHZEVVQjVKalhDeXY4VDVtOEhhM0dEN292VE9MWnBVRWNYcF9waWVpQWZaRkg0ajZXajVBQ3ZiM0FOUEpQeFJ2VjB6UjVaVm02VU52bW1KNFpGRENDQjhXM283VVdqOEd2VEtpRkhXU3VuYlVlOA?oc=5"
+          },
+          {
+            "t": "한화오션, 창사 최대 상선 수주…3.2조 단일 계약 쾌거",
+            "s": "블로터",
+            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5TTEthN29oRVplSzNKOFRwQks1NUNVbVE4YWNPemJFbkNhZ2E0aEdRSm94TU8xSlNGNW9tM0xvRUFodjJLTnQ5eE5WVFFEUUFpUmFQY3FhSFYwWmZJSHgtdU9ZTlZKYTlx0gFsQVVfeXFMTXp4SG14VlVlNU4xZ1NPLTBmYmhMUnh5cWxyXy1fU2k0NnpMRjVBc21BU3JfM3ZFNmZLdld0X1dSNTVlb3lMdjZhNmZpRmswV2VPSnlwaXJIZXdNTFFzM0hMWkFQMUhtMWFKMGQ3?oc=5"
+          },
+          {
+            "t": "한화오션, LNG선 10척 3.2조에 수주...2년 연속 수주액 100억달러 돌파",
+            "s": "생생비즈플러스",
+            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JcjdWMmF2VGtQNWJiQ2h2TG8zNzQyQ3lIeVJhc1JMQUprWWxPQkFVZTlrUkNUVW04cDJpbGZEUldoS09MLU1FS0YxSWxIRGNXNUNfS3BkM3RBdmVEMlBtU1llczItcVZFd3d2Yg?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "한국전력기술 청렴윤리 대상 수상",
+        "easy": "한국전력기술이 한국감사협회 청렴윤리 부문에서 기관대상을 수상했습니다. 투명하고 공정한 경영문화를 조성한 공로를 인정받았다는 겁니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 3,
+        "arts": [
+          {
+            "t": "한국전력기술, 청렴윤리 부문 기관대상 수상",
+            "s": "에너지안전신문",
+            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5yTUtJRzJOdk1JUk5mWU5LTEdrYUhRbU5aLWlDNTVhREIxWkZpVUgtT2RCelhTV2llbm1WeHdXT0VnZ1FvUVlOTWdjMWVlZFFrSFprbS1qSFR6dTdaUmJEdW0tem4?oc=5"
+          },
+          {
+            "t": "한국전력기술, 한국감사협회 청렴윤리 부문 기관대상 수상",
+            "s": "파이낸셜신문",
+            "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xakEtb3lOUVctUGY1a2VQQ3czWEpiaFdKeTZ4a3cydGVrUWVsaXdUOTVXUnNIUk8yamszR0NYb0taUlBCSVRBamlTb2YtV0pabTNUSUYwaHhXbjFNb0VlMVA2NEtmRXZ0YmNr?oc=5"
+          },
+          {
+            "t": "한국전력기술, 우수한 감사활동 기반 투명·공정한 경영문화 조성 공로 인정받아",
+            "s": "에너지플랫폼뉴스",
+            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qNS13OEx3N1ZGYi1RcldPSUtHSHVqWFFDQjBMcjRwX1R2eDlrWmttcE9oTkxTTGR1OWRERW5uaXcxY3R4TE9TOVF3a2NxUm56SEFEdXJFRDJ6WC1HLTdhajdUbHU5djI4U2NEaNIBcEFVX3lxTFBfdWd2RjN5OFVUMl9vZGE2OWd2MWpCanZ4Q2s2Rk5GZ3lqZ0N3X0ZfeFhGUE1qT2E4UG1jVlNkZHo1eUJmMm9FM185NHpiUzlqSE9YVjF3U2RrblJqcEpZVzJnMlFnNVk3T3d0M3lTNE8?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "구미 이차전지 소재공정지원센터 개소",
+        "easy": "구미 국가산단에 이차전지 소재공정지원센터가 문을 열었습니다. 기업들의 기술 개발과 시제품 제작부터 성능 검증까지 지원을 확대한다는 말이에요.",
+        "score": 0.55,
+        "macro": [],
+        "n": 4,
+        "arts": [
+          {
+            "t": "배터리 소재부터 시제품까지…구미시, 기업 기술지원 확대",
+            "s": "오늘경제",
+            "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5wLWNZZTFSTnRoZ2pvOUtYLTZma1h6ZlpfV2lDRmNzX2NwSC1vb2g4M3FUNnNETHZFVE5yaVlSWURmeUtuTnBoX0F0V0VRZ2M3LTh6REtSSFpSZ0lTbWtHb3dfOUg0ZHFZWExFYzhDMGVuZTA?oc=5"
+          },
+          {
+            "t": "구미에 309억 규모 이차전지 연구거점 구축…소재 개발부터 성능 검증까지",
+            "s": "에너지경제신문",
+            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wdU83ODIzOVE5cjJEODVCY3JqN0t6U3JmLUtjSE1oeER4dTFIYXdINnFrRGpmWThORU9Zdk5fLUR4Z3ZqeC1ueFFLby0waVBwVFpYTk1KcTJOSWc?oc=5"
+          },
+          {
+            "t": "구미 국가산단에 이차전지 소재공정지원센터 개소",
+            "s": "Tbc.co.kr",
+            "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWUVaU2NzeUJJU240SFNGRFRFZzFDSjVfdnhMUWFUeURLT2dEU3ZGVk1qMkNBdEdoWTQxZ1FxWV81d0lDTnBYS19Ga3lJdXpVZXJiSDJWel9wTG9WN2psLUF4U1ZGanpmTWk4SU5PZmhGRWFxY1hiZFRnNEl4NlN3Y0U1aktldw?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "SKT 6G 차세대 기술 공개",
+        "easy": "SK텔레콤이 '6G 비전 페스트 2026'에 참가해 인공지능 기반의 차세대 네트워크 기술을 선보였습니다. 공장 순찰로봇과 위성통신을 연결하는 기술을 공개했다는 말이에요.",
+        "score": 0.55,
+        "macro": [],
+        "n": 4,
+        "arts": [
+          {
+            "t": "SK텔레콤, ‘6G 비전 페스트’서 차세대 AI 통신 기술 공개…로봇부터 위성통신까지",
+            "s": "서울타임즈뉴스",
+            "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE13VWZ5NWdPRXhBanlXSzNHaXdjN3Y1RWZiT3BKMmkwcmtiMWpNNEUteXowampaZ1Y1VGloS2xLSHIzc1ByRUY5c0xfNHh1SkpBZDlVNl9SUGN1MGZ5TERoMDVLVkFjRmkwRFJV?oc=5"
+          },
+          {
+            "t": "SKT, '6G 비전 페스트 2026'서 AI-RAN 기반 피지컬 AI 기술 공개",
+            "s": "파이낸셜신문",
+            "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VNGs1V2N2R25iNWU1Q1doQUh3NkZBcVNGaFJnV3FrY09HT0VJQnFvNEVXUXJBbXN6X0dHbldrMG0yUC1DQmdRUFV4TlNSOXdTWnRvVHU1QURWQWlHLW5wNmJ2T3NCRTdxODZz?oc=5"
+          },
+          {
+            "t": "SKT, 6G 비전 페스트서 AI 기반 차세대 네트워크 기술 공개",
+            "s": "시사캐스트",
+            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jYmpNSmZ4SVRKRWRFZDFBbDdBTTVwQlBKZWJZVjlNU0V2RTM3WVVLbGl0bjJyamRJOVVybzQzVExHcGpPcjl0dFNpckxGRFlsazVpd21maWc1cDl2d2s2UzFXcTZfYkt2?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "엔비디아 젠슨 황 소송 제기",
+        "easy": "엔비디아의 한 주주가 젠슨 황 최고경영자를 복귀시킨 이사회와 젠슨 황을 상대로 소송을 제기했습니다. 최근 여러 논란 속에 이사회의 결정에 반발했기 때문이라는 말이에요.",
+        "score": 0.5,
+        "macro": [],
+        "n": 3,
+        "arts": [
+          {
+            "t": "엔비디아, 젠슨 황 스캔들에 신용등급마저 강등되나 |",
+            "s": "연합인포맥스",
+            "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5wQ1BYVzZiR0pRV1FmNXZQRnl3ZjR0UWJ5UHFlM203X25wSEFQUzEyOTRtTGxNN0ZpM0RUcWpyek92cDF5clg1dWd6YjVCdXM3X1B0OWdyQ3FmWEFEOGJ2eTFyNU1PLUdUVG51UDE3cnVIaDNx?oc=5"
+          },
+          {
+            "t": "엔비디아 주주, 젠슨황 복귀시킨 이사회 제소",
+            "s": "연합뉴스TV",
+            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ISFVUMlRMSVJMYS1lYmN3QjZLSXAyMEV4bWtySnBsdFBmVlQ0NmVlMWxEb0tBZjhlSFdsUmhoaExEVnd4bWV2VmFwZmY1TEc5OEw0VHpjVU5lNHNmTDJSQTEtYnRuYjg?oc=5"
+          },
+          {
+            "t": "엔비디아 투자자, '추문 진행형' 젠슨황 복귀시킨 이사회 제소",
+            "s": "연합뉴스 마켓+",
+            "u": "https://www.yna.co.kr/view/AKR20261209066300009"
+          }
+        ]
+      },
+      {
+        "seat": "거시",
+        "title": "美 연준 금리 인상 유력…한·미 '이중 긴축'에 대출 이자 부담 커진다",
+        "easy": "",
+        "score": 0.1,
+        "macro": [
+          "금리",
+          "연준"
+        ],
+        "n": 1,
+        "arts": [
+          {
+            "t": "美 연준 금리 인상 유력…한·미 '이중 긴축'에 대출 이자 부담 커진다",
+            "s": "전자신문",
+            "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1hZzdwdWRWV2hYX1lMVEhyOWw3OUVySUtNREs4R2xOUE40ZUY2MDVyUkw5REhfaHhnUEw5NjJ1WjQydkFiVEUzUWVINDNzUQ?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "거시",
+        "title": "\"연준 금리 인상에도 美 채권 랠리 가능성…5% 수익률 매력적\"",
+        "easy": "",
+        "score": 0.1,
+        "macro": [
+          "금리",
+          "연준"
+        ],
+        "n": 1,
+        "arts": [
+          {
+            "t": "\"연준 금리 인상에도 美 채권 랠리 가능성…5% 수익률 매력적\"",
+            "s": "연합인포맥스",
+            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JVml4ZGIxdUQ3QUZ6SEt3clhlWmw1YTltVVlBeDE3RjJkcFkwVE9uU1h2YW43ZVRqdmdCWWFoeEdienNGV19IRS1EeWVmOS12LUJwYU5BNVpmMktTN3U0UXRRYkM5WldIbUh2U1YwU2M?oc=5"
+          }
+        ]
+      }
+    ],
+    "source": "v2_secretary/결과/갱신/2026-12-09_1207.json"
+  },
   "flows": {
     "day": "2026-12-09",
     "same_day": true,
@@ -1661,17 +1835,17 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-09",
-      "start": "2026-12-09 04:13:40",
+      "start": "2026-12-09 12:07:00",
       "by": "github",
       "where": "GitHub",
-      "mode": "run",
-      "end": "2026-12-09 04:29:51",
-      "secs": 971,
+      "mode": "refresh",
+      "flows_retry_exit": 0,
+      "indicators_refresh_exit": 0,
+      "end": "2026-12-09 12:08:30",
+      "secs": 90,
       "exit": 0,
-      "result_md": true,
-      "failed_stages": 1,
-      "calls": 77,
-      "result": "partial"
+      "calls": 2,
+      "result": "ok"
     },
     "last_auto_run_source": "v2_secretary/data/auto/runs.jsonl",
     "papers": {
@@ -23724,12 +23898,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 1번 · 장부 새 줄 5개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 19.2초",
+        "line_out": "내보냄: 오늘 받기 2번 · 장부 새 줄 16개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 19.2초",
         "metrics": {
-          "in": 1,
-          "out": 5,
+          "in": 2,
+          "out": 16,
           "calls": 0,
-          "secs": 19.2,
+          "secs": 33.8,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -24204,9 +24378,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 971초 · AI 77콜 · partial",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 971초 · AI 77콜 · partial · 그 뒤 낮 갱신·지표만 1번",
         "metrics": {
-          "in": 1,
+          "in": 2,
           "out": 1,
           "calls": 77,
           "secs": 971.0,
