@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-09",
-  "generated_at": "2026-12-09 16:38:07",
-  "made_iso": "2026-12-09T16:38:07+09:00",
+  "generated_at": "2026-12-09 21:10:51",
+  "made_iso": "2026-12-09T21:10:51+09:00",
   "freshness": {
     "lines": [
       "실패 단계 1개",
@@ -14,29 +14,30 @@ window.PANEL_DATA = {
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
   "refresh": {
-    "tag": "1606",
-    "made_iso": "2026-12-09T16:06:22+09:00",
-    "new": 478,
-    "news_new": 335,
+    "tag": "2109",
+    "made_iso": "2026-12-09T21:09:05+09:00",
+    "new": 536,
+    "news_new": 373,
     "calls": 2,
     "error": "",
     "times": [
       "1207",
-      "1606"
+      "1606",
+      "2109"
     ],
     "picks": [
       {
         "seat": "뉴스",
-        "title": "한전 안전문화 확산 표창",
-        "easy": "한국전력이 행정안전부 주관 '2026년 안전문화 확산 유공' 포상에서 장관 표창을 받았습니다. 현장 중심의 안전관리 체계를 구축하고 안전 최우선 경영을 실천한 성과를 인정받은 것인데요. 한전은 앞으로도 안전 문화를 확산하는 데 힘쓰겠다고 밝혔습니다.",
-        "score": 0.7,
+        "title": "한전 안전문화 확산 유공 표창",
+        "easy": "한국전력이 행정안전부 주관 '2026년 안전문화 확산 유공' 포상에서 장관 표창을 수상했습니다. 현장 안전을 강화하고 위험하면 멈출 수 있는 문화를 확산시킨 공로를 인정받은 건데요, 앞으로도 안전한 현장 만들기에 주력한다는 방침입니다.",
+        "score": 0.65,
         "macro": [],
-        "n": 6,
+        "n": 5,
         "arts": [
           {
-            "t": "한국전력, 안전문화 확산 유공 행안장관 표창 수상",
-            "s": "연합뉴스 한민족센터",
-            "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBQamFTaFh1dENYRFEtd3RUZDBna283enppZlZmSXVvRURUUUpQbC1CZUtMWGdPR1Y5eU9jTGdpZkpvR0pBLV9idWt3Y3l4SnV1ODBxQ05lRFVBVHQ0SHg5ZzZhRjZ3TzluSVBINFE2MnNzOFVS?oc=5"
+            "t": "한전, ‘2026년 안전문화 확산 유공’ 행안부장관 표창 선정",
+            "s": "전기신문",
+            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Rc3NCNU95UUhyMEduVTEtbEJGeVJ3X1hPUW5FU3VnOV9oeUFRVGxKbENLSmlZNEpuM0tCY0VqMHhvY2ZrMUJYX2x5ei1vME9raHlTb0FENkRWOVduaTRhQWZJbFBtZEw3MTRictIBcEFVX3lxTE1PbWNReWI4b29HQTBhUXIzY3ZsZEM0dlRWb2V2dzBoSVdDUzQyNnVYX1FEeE1RRFBFUDEzdjhBdXllZ3FWSFB0N0Ywd3g4cnBhRTdKVjc2OVY3M0NnVXBWQ3k4TjZSUlBwR2xiY2Zqdmk?oc=5"
           },
           {
             "t": "한국전력, '안전문화 확산 유공' 행안부 장관 표창 수상",
@@ -44,161 +45,156 @@ window.PANEL_DATA = {
             "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGazJTYk9JaUxlVE5VQ0xkd3VZN2MxNWZIZVYxVjc0QURGWGl1bHJ1NUZEaUhnQ00zSmFNTE1oNlZ6NGg5U1V4YUdMNUZoWEtzQmYzY0JpTGQyTWRVaVR4R1A4MzE3ZUlsOXfSAW9BVV95cUxNcXpKazJlSzhaSHZfT1lub1E4YkZjeDh3aEEtNDFNanlPemFJM29mM3ZOOUJOMEhmUHY3UlpyRW9IZ29VV2FQTzk2WTVvWXVfVWs1WnlCWHJZbDduUnlMSmhHSi1RNmJ2bzhPYUJUT0E?oc=5"
           },
           {
-            "t": "한국전력, 행안부 장관 표창…\"위험하면 멈출 수 있게\" 현장 안전 강화",
-            "s": "팍스경제TV",
-            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nZHgyRVRHWnF6dUhqT2F6QzFXVnBkY2tfVDFUbXlvSXNDbkNxaFdPNm9tVXNfdmNmVjRVYXloZnRKNVVGYnRTb3Q2YWoxNERPalpHcjRMUFBMbG1Td0J5WE02cUpQSEk?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "삼성전자 19조 모덱서스 인수",
-        "easy": "삼성전자가 미국 데이터센터 냉각 기업인 모덱서스를 19조 원에 인수하기로 했습니다. 반도체를 넘어 AI 데이터센터 인프라 시장까지 사업 영역을 넓히려는 전략인데요. 시장에서는 이번 빅딜이 삼성전자의 AI 밸류체인 경쟁력을 높일 것으로 보고 있습니다.",
-        "score": 0.6,
-        "macro": [],
-        "n": 7,
-        "arts": [
-          {
-            "t": "삼성전자, 美 모덱서스 19조에 인수…프리마켓서 하락 출발",
-            "s": "한국경제 증권",
-            "u": "https://www.hankyung.com/article/2026120980516"
-          },
-          {
-            "t": "하만 인수 때보다 통 크게 질렀다…삼성전자 '현금 19조 빅딜'",
-            "s": "한국경제 경제",
-            "u": "https://www.hankyung.com/article/202612098345i"
-          },
-          {
-            "t": "삼성전자, 19조원 승부수…AI 반도체 이어 데이터센터 냉각까지 품었다",
-            "s": "센트럴경제",
-            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9oOGhhT19UcGhWTjhjcndJcHBRcTZYUjFQQ015NjFjZzNuTnlWR0lGSEJSM0cwY1d3YjlVRHkyNkE0UzRfbmEyTVNxR1JEUnNCeWJoUXRNSHozUWp6MHBRMUxYUmtuYzjSAWpBVV95cUxOU2tVQVV5YVYyeVJVYmlrc3I0VFdoX2szenA1ZTMyM1BpTmJZaDF3VTIxYlhQLXlxRS1SMGFyU2thTWt6el9tMDFpeHNBNm1PQVE1S1FoX2F2ei02WWJCLXdYWjQyMFM1TzFR?oc=5"
+            "t": "한국전력, 안전문화 확산 유공 행안부 장관 표창",
+            "s": "매일일보",
+            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RanN3dVlQRFZadDIzb3dMV19GXzhhN2xGTWdjcHN6QmlXZ3N6aEN4VldqZGk2c0hhRFZvc2dwVHFDU0dMbWQtNS02MjhyeGZHQnFSWThMeTBPSnV1TGl0bERkSm0?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
         "title": "구미 이차전지 소재공정지원센터 개소",
-        "easy": "구미 국가산단에 309억 원 규모의 이차전지 소재공정지원센터가 문을 열었습니다. 앞으로 배터리 소재 개발부터 시제품 제작, 성능 검증까지 기업들을 위한 기술 지원이 확대될 예정입니다.",
+        "easy": "경북 구미시가 309억 원을 투입해 이차전지 소재공정지원센터를 개소했습니다. 배터리 소재 개발부터 시제품 제작과 성능 검증까지 지원하는 연구 거점이 마련된 건데요, 지역 배터리 산업 경쟁력이 한층 높아질 셈이에요.",
         "score": 0.6,
         "macro": [],
-        "n": 7,
+        "n": 8,
         "arts": [
+          {
+            "t": "구미시, 309억원 규모 이차전지 소재공정지원센터 개소",
+            "s": "신아일보",
+            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0RE12QmxtQ0hWa2FqX0dVcWFCbEZJNUVwdm5KMlFzSUlMZ2dLRmFIaTdmd0NuYXA2R18xdXdhV2hiVDR0Z09rTGNCUTFUT2VNQlo0SHI0VklwQ2hGUk1aSXlzbFMya2E5OWUySE0tb2w?oc=5"
+          },
           {
             "t": "구미에 309억 규모 이차전지 연구거점 구축…소재 개발부터 성능 검증까지",
             "s": "에너지경제신문",
             "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wdU83ODIzOVE5cjJEODVCY3JqN0t6U3JmLUtjSE1oeER4dTFIYXdINnFrRGpmWThORU9Zdk5fLUR4Z3ZqeC1ueFFLby0waVBwVFpYTk1KcTJOSWc?oc=5"
           },
           {
-            "t": "구미시, 배터리 산업 지원 영역 확대...이차전지 소재공정 지원센터 개소",
-            "s": "아이뉴스24",
-            "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5nbVlEOEFBUkRWNDNRbXRxTWkta3FKVDZNbFFsUWJIWnlWWlZYbHp4czA1VWlqRGpUMDd1d3dINVQ3clJ5b1YzVThsYw?oc=5"
-          },
-          {
-            "t": "구미시, 309억원 규모 이차전지 소재공정지원센터 개소",
-            "s": "신아일보",
-            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0RE12QmxtQ0hWa2FqX0dVcWFCbEZJNUVwdm5KMlFzSUlMZ2dLRmFIaTdmd0NuYXA2R18xdXdhV2hiVDR0Z09rTGNCUTFUT2VNQlo0SHI0VklwQ2hGUk1aSXlzbFMya2E5OWUySE0tb2w?oc=5"
+            "t": "구미시, 이차전지 소재공정지원센터 개소",
+            "s": "경북IT뉴스",
+            "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA2NGhaUXBLc2ZUN2ZYXzA0Si1iQjRsYzdjem9PZ3R0RzlZNGRWNEZma05zQU9aQVhKUkRiVkN4V2xBdnUwN2xpN2p0U19aQTRzZUY2X3pZQVpjYzNhQ2QtclZWNGp4dUs2bmZuQkRaRk1NakVWelJuYUVycw?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "한미글로벌 SMR 전담팀 신설",
-        "easy": "한미글로벌이 소형모듈원전(SMR) 사업을 전담할 정식 조직을 신설했습니다. 기존 TF 형태에서 팀으로 격상하며 원전 PM을 넘어 개발까지 사업을 확대하려는 움직임인데요. 이번 인사와 조직 개편을 통해 원전 시장 공략에 속도를 낼 전망입니다.",
+        "title": "한미글로벌 SMR 사업 조직 신설",
+        "easy": "한미글로벌이 정기 임원인사를 통해 기존의 SMR 태스크포스(TF)를 정식 'SMR사업추진팀'으로 격상했습니다. 부사장 2명과 전무 5명을 승진시키며 원전 사업 공략에 속도를 내고 있는데요, 단순 관리를 넘어 개발까지 영역을 넓히는 모습입니다.",
         "score": 0.6,
         "macro": [],
         "n": 6,
         "arts": [
+          {
+            "t": "한미글로벌, 정기 임원인사 단행…'SMR사업추진팀' 신설로 원전 확대",
+            "s": "뉴스핌",
+            "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBhZ0t3Q2l3UnVGeUtCdVU5STV0T2kwVXllbUltRWNNRmpBS3p6bmJPa1dGWEhvQjhTVlNpdTY5ZU1LUFFGRHlPck1qNWtyRlJpWlVUQ21fS3F0enNm?oc=5"
+          },
           {
             "t": "한미글로벌, TF 떼고 SMR 정식팀으로...원전 PM 넘어 개발까지",
             "s": "뉴스웨이",
             "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pUno0STBvckFDM1pmVlctdllHNGZTaG5ycWg0TzhoeVhxV09idGdVaTRZZEJZeHhYVm1DYm5KeXRkbzdJOXJ0T21NbXJkb0V0MWlSdUhDQVAyUW9reDlta29WZDRzckszU1E?oc=5"
           },
           {
-            "t": "한미글로벌, 부사장 2명 승진…SMR 사업 조직 신설",
-            "s": "한국경제",
-            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BYk1vMlFwa2JBWHFHX19LbjFFdGtkZUVKSzFBUFRRWk9Ebnp1dkNBREhuU3RZSnIxTUNNcjhXbHNjSkE2SWxrMnBSTmxzbXotTk1PWnJPWk5uUQ?oc=5"
-          },
-          {
-            "t": "한미글로벌, 정기 임원인사 단행…'SMR사업추진팀' 신설로 원전 확대",
-            "s": "뉴스핌",
-            "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBhZ0t3Q2l3UnVGeUtCdVU5STV0T2kwVXllbUltRWNNRmpBS3p6bmJPa1dGWEhvQjhTVlNpdTY5ZU1LUFFGRHlPck1qNWtyRlJpWlVUQ21fS3F0enNm?oc=5"
+            "t": "[건설 레이더] 한미글로벌, SMR사업추진팀 신설…부사장 2명·전무 5명 승진",
+            "s": "매일일보",
+            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE53Q2w5dzhiR194bkVDV0pXWi1sNmlLd3BfY0xubnBXR2Z4UnFXdk5BMG1ZakhYSHFZX3AyOFlUT2xhTUMta1RPNFZvME5RdVB6Sm5kWWZubDh4MW9MMzM5azNNVUI?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "통신 3사 6G 기술 공개",
-        "easy": "SK텔레콤, KT, LG유플러스 등 통신 3사가 '6G 비전 페스트'에서 AI 기반의 차세대 통신 기술을 선보였습니다. AI 기지국부터 로봇, 위성통신까지 6G 시대를 주도하기 위한 기술 경쟁이 본격화되는 모습입니다.",
-        "score": 0.6,
+        "title": "SKT 6G AI 통신 기술 공개",
+        "easy": "SK텔레콤이 '6G 비전 페스트' 행사를 열고 AI와 통신이 융합된 차세대 기술을 대거 공개했습니다. 피지컬 AI와 로봇, 차량 등을 원격 제어할 수 있는 핵심 기술인데요, 산업 현장의 패러다임을 바꿀 것으로 기대됩니다.",
+        "score": 0.55,
         "macro": [],
-        "n": 6,
+        "n": 4,
         "arts": [
           {
-            "t": "통신 3사, AI 결합한 '6G 통신' 청사진 띄웠다",
-            "s": "지디넷코리아",
-            "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlb3VRYVJteTJJTXNGbjNaNUMwa21QWU1ET3BiWGUxZ1FJdGN0MS1td1pJeTEtYXlWV01TMjlKZGtrQjVHSzNGYmNPcnViRG1PRlpsclp3?oc=5"
+            "t": "SK텔레콤, AI·통신 융합 6G 핵심 기술 공개…피지컬 AI 산업현장 적용",
+            "s": "웹이코노미",
+            "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LMWxmZHlVNHpZdHV5Z0hhYlUyRDVkWlgtZzEtQnVWSDZWcjBpYVNpZXhIVVJ2dlEweGozSGhxR2cycVFqbUZMTEFOaXNCNlhpY2RKeDdRYXlSRVFDXzdWNDFjUU5OeVdUVmRXUnVMR3Judw?oc=5"
           },
           {
-            "t": "[현장] 2030년 6G 시대 미리 본다…이통 3사, AI 결합 차세대 네트워크 공개",
-            "s": "인베스팅 주식",
-            "u": "https://kr.investing.com/news/stock-market-news/article-2204041"
+            "t": "SKT, 6G로 로봇·차량 원격 제어…AI 융합 통신 기술 공개",
+            "s": "매일일보",
+            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBEQ0hGUkY3c01VT1pEcG4yMmh1RWdRMFUzb3huV3ZsS2hGX25kU09zYm90OTE4V1l6NFlyb0lZQU0wOEF3TE1pZm96LTZPcDl3alpUaE5HTlEzbVVqTDBHLThac1A?oc=5"
           },
           {
-            "t": "SKT·KT·LGU+, 6G 주도권 경쟁… AI 기지국부터 로봇·위성통신까지 총력전",
-            "s": "Chosunbiz",
-            "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObWtmbmtWLUhEQ3BxdUV3emlFNWJEUWVZNl9xcTFvaWVwTUZwdDNTZ2pLd3pWZElwREEyX2ZTdlZEaVFwVk5MYkluYTcyaF9GSjM2ejJJYlRUNE4xYXY2YUg4a3NIclBPU3cyRWhJZkUxd1FoMk9vZTcyU0FlZU9KdV9R0gGWAUFVX3lxTFAtUFBSajE1UmxZaWphYXg0T25SRFJpazFnblQ5ODdxNW1SUmk1X0gta3BUb252cGpwdnBCVHdTZlNqek8tOTJCY09Fa2lOVklFWFhpQm9YWWp3X3RhV2hGTUNmOHkyd1ZLbU80ZE9RU3VZZ0Z3emRTd21tRVcyaERsRnRFSHd"
+            "t": "SK텔레콤, ‘6G 비전 페스트’서 차세대 AI 통신 기술 공개…로봇부터 위성통신까지",
+            "s": "서울타임즈뉴스",
+            "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE13VWZ5NWdPRXhBanlXSzNHaXdjN3Y1RWZiT3BKMmkwcmtiMWpNNEUteXowampaZ1Y1VGloS2xLSHIzc1ByRUY5c0xfNHh1SkpBZDlVNl9SUGN1MGZ5TERoMDVLVkFjRmkwRFJV?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "원자력연구원-한국전력기술 SFR 개발 협력",
+        "easy": "한국원자력연구원과 한국전력기술이 민간 기업들과 손잡고 소듐냉각고속로(SFR) 개발에 속도를 내고 있습니다. 원전 기술 고도화를 위한 민관 협업 체계를 강화한 건데요, 미래 원자력 기술 경쟁력을 선점하겠다는 전략입니다.",
+        "score": 0.55,
+        "macro": [],
+        "n": 2,
+        "arts": [
+          {
+            "t": "원자력연구원·현대건설·한전기술, 삼각편대 해외 SMR 시장 공략",
+            "s": "한국원자력신문",
+            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9fUkJUTHUyZFNXMDZCdkMyQzVtbjUzY21ZdkdOU0RvTkpIRzdUb2lrMF9hTUJNZHdTRGs4QlM5QjhEMVc3SjZld3phbkQzX185SE5JWkJ1Qll5TmRnR2w0cUM3czFSVknSAWtBVV95cUxQNWlVMzJpV3BicjVXU3pYd2piUHpIZmdYV014ZUZVVEpKbXByeTJzblhTeXpnTjhDWXpoQXF3WmtSVXRmSVFwUU9fS2xhTnhmeTFVNGllbUpoN2lEdXVzOTRuS0FTQVE0X1BJSQ?oc=5"
+          },
+          {
+            "t": "원자력연구원·한국전력기술, 민간과 협업 통해 SFR 개발 ‘가속화’",
+            "s": "에너지플랫폼뉴스",
+            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nQlh6NGZXVXFOMXFsVGE0UHI0VUlWV18zNm1xak5hTTZUY3JIa3FnZ1A2ZFhqTE9wdmdqcnAzOG93UG1SZnhiSHdMQTBMLTBsM2FPXzhLSElzbDViSnEwNWYxYWdtdWVpdl9ueNIBcEFVX3lxTFBjSllIRXJ1NW1qNWVjTy0yZ1FDZlFvUUxQTndWTF9tMGFJZWQyZkZWbjNrSHJsek9xdUhGZndDMllBZHRxZTdFWjhhc0lrb2JlaFhTdGxRWFI1aGRjQVBDMnBFcVctb1lvQ0I5b1dPYko?oc=5"
           }
         ]
       },
       {
         "seat": "거시",
-        "title": "트럼프 연준 금리 인하 압박",
-        "easy": "트럼프가 연준 이사들에게 이메일을 보내 금리 인하를 압박했습니다. 미국 금리가 세계 최저 수준이어야 한다고 주장하는 것인데요. 연준의 금리 결정에 대한 정치적 압박이 거세지고 있습니다.",
-        "score": 0.2,
+        "title": "코스피 FOMC 경계감에 하락",
+        "easy": "9일 코스피가 미 연방공개시장위원회 금리 결정을 앞둔 경계감에 1%대 하락 마감했습니다. 외국인과 기관의 매도세가 쏟아졌기 때문인데요, 삼성전자와 SK하이닉스 등 대형 반도체주도 동반 약세를 보였습니다.",
+        "score": 0.5,
         "macro": [
-          "금리",
-          "연준"
+          "fomc",
+          "코스피"
         ],
-        "n": 3,
+        "n": 5,
         "arts": [
           {
-            "t": "트럼프, 금리 인상 앞둔 연준 겨냥…\"미국, 세계 최저 금리 돼야\"",
-            "s": "머니투데이",
-            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1UUXFpaC1DZEVULVZwb01rTnBRbFVmd09fd1JLMEh2bnJUZjFpWWdLUTJmYWVtZHE3MGo1ZVhXV2p3LVdaSjhIZVhtUzJUV2Zxa1hGMU1WQVpBMDNjUnJNNmFUQkdtQUd60gFuQVVfeXFMT1AxejlqNEFzMVB6OV8zVy1hamxQUUNlZ0lnWmI4TVZYZUxIZjZ1aTFhcXdQcnc0U1c0Z0N4OXIxSEN3MHB2eUF5QThuM2QyMGZKQmZIQlo0cjJFcVYxREc0VTVRM2QzM2Z5Z1B2aEE?oc=5"
+            "t": "코스피, 1%대 하락하며 5,260 마감…코스닥은 약보합",
+            "s": "연합뉴스 마켓+",
+            "u": "https://www.yna.co.kr/view/AKR20261209134300008"
           },
           {
-            "t": "트럼프, 연준 이사들에게 직접 이메일 보내 금리 인하 압박",
-            "s": "뉴스핌",
-            "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB1RHByOFNDSUxXNnlZR3FhZ0VmcnFrdTZoZEtiUDNLTG1xcVVKaVNlQTNFVk9lUGlIR2RSZHE4RW5pdno5LWFVcnZYUlhTRW52RmU2SERoa2lKVWV2?oc=5"
+            "t": "코스피, FOMC 경계감에 1.6% 내린 5200선 출발…삼전·닉스 동반 약세",
+            "s": "매일경제 증권",
+            "u": "https://www.mk.co.kr/news/stock/12229596"
           },
           {
-            "t": "트럼프, 연준 또 압박…\"美 금리, 세계 최저여야\"",
-            "s": "연합뉴스TV",
-            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9xazlBaVhOX2Q3ekdJWTdWV1VnZkFTMmgzWEdlYW10RVFhQXRsblZlNElWSU9HTHNNbmhzOW1pczZjd1g4eV9YcHU0RF92RVpRM2RuV2xnaE1BUjh6aUJOWWo1dm9wWmM?oc=5"
+            "t": "[마켓뷰] FOMC·엔비디아 보고서 앞둔 경계감… 코스피 1.27% 하락 마감",
+            "s": "Chosunbiz",
+            "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcEZKVXNSbmRMQTM1dHZFeERTbFB0Qi1ta2xfaFFabGFEcEJacWtBV0xyOVZJNy00NE51cU81djg3VllXSzRtTXVuWDVJZFBmWkQ4WFpHb0RrYnRrZEQ5WVNvOEhaOXBlWnQwck1CcS1LOF8zb3FJV3lVM0ZldUk1UDl0YWVtNDFO0gGcAUFVX3lxTE80MTVLMUZfYVZqdTZTVm5lRTZmeGhROTVFUXJKUU5rU0ZzWmhDLU5xWGUyZS1LejZSY3pwcGYzRFc1elpIelpPSXd6XzAzVVNWc09fS1BrNGc4WVctTkk0WDhRSGc5bFI4T3NVOGVDTk4wT1M1QlN3LUR5Z0VVX09"
           }
         ]
       },
       {
         "seat": "거시",
-        "title": "[인터뷰] S&P \"한은 추가 금리 인상 없을 것…초과 세수 활용이 중요\"",
+        "title": "코스피, 미 연준 금리 인상 경계감 속 1%대 하락 마감",
         "easy": "",
         "score": 0.1,
         "macro": [
-          "s&p",
           "금리",
-          "한은"
+          "연준",
+          "코스피"
         ],
         "n": 1,
         "arts": [
           {
-            "t": "[인터뷰] S&P \"한은 추가 금리 인상 없을 것…초과 세수 활용이 중요\"",
-            "s": "연합인포맥스",
-            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YUnRudXIwb3FZRzQtOG5JV2dqbVVRR25GX2F2QkhObmQ4Z1h5QnpuTm5PNFJMc0dSMnJuUnp0OGdQMWFGUFdUUnRBTmk0bzN2WElQTDRrdVdWdGNFbnRUSFg4bDNiV1VQaVR1NVZQT2k?oc=5"
+            "t": "코스피, 미 연준 금리 인상 경계감 속 1%대 하락 마감",
+            "s": "MBC 뉴스",
+            "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Eb19KMjFMRW1CZnRpT0ZRY0ttV2tSenRzSkxTWDRSZy1FcWdfaHZEZHd3bWt3WFdObUw0dDNjU3pkN3JQTlc2a3MzSmhoZy1pZGdTcWgzQ20yV1haV2dsTFdmdDNJRXlXNEZUUm5NdE1YYmcy0gF0QVVfeXFMTnlZTm9jeEMzSWlOdzBDVVpXWG1IUGV0LTRfbUcwUEppcl80Y2pST0JMNmdLdGYtei15YVYwSm9OY2hWR1YzM2J1QTY2R0dJYndZbWRQNEFmMU1tdlVEQUNVSm1sTTlqWkh4ZU1MQy1xMFMtUU4?oc=5"
           }
         ]
       }
     ],
-    "source": "v2_secretary/결과/갱신/2026-12-09_1606.json"
+    "source": "v2_secretary/결과/갱신/2026-12-09_2109.json"
   },
   "flows": {
     "day": "2026-12-09",
@@ -1850,14 +1846,16 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-09",
-      "start": "2026-12-09 16:37:53",
+      "start": "2026-12-09 21:09:04",
       "by": "github",
       "where": "GitHub",
-      "mode": "indicators",
-      "end": "2026-12-09 16:38:07",
-      "secs": 14,
+      "mode": "refresh",
+      "flows_retry_exit": 0,
       "indicators_refresh_exit": 0,
-      "calls": 0,
+      "end": "2026-12-09 21:10:50",
+      "secs": 106,
+      "exit": 0,
+      "calls": 2,
       "result": "ok"
     },
     "last_auto_run_source": "v2_secretary/data/auto/runs.jsonl",
@@ -26807,12 +26805,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 6번 · 장부 새 줄 20개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 19.2초",
+        "line_out": "내보냄: 오늘 받기 7번 · 장부 새 줄 21개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 19.2초",
         "metrics": {
-          "in": 6,
-          "out": 20,
+          "in": 7,
+          "out": 21,
           "calls": 0,
-          "secs": 86.8,
+          "secs": 98.6,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -27287,9 +27285,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 971초 · AI 77콜 · partial · 그 뒤 낮 갱신·지표만 5번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 971초 · AI 77콜 · partial · 그 뒤 낮 갱신·지표만 6번",
         "metrics": {
-          "in": 6,
+          "in": 7,
           "out": 1,
           "calls": 77,
           "secs": 971.0,
