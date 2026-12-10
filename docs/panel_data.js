@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-10",
-  "generated_at": "2026-12-10 15:41:11",
-  "made_iso": "2026-12-10T15:41:11+09:00",
+  "generated_at": "2026-12-10 16:07:55",
+  "made_iso": "2026-12-10T16:07:55+09:00",
   "freshness": {
     "lines": [
       "실패 단계 1개",
@@ -14,104 +14,50 @@ window.PANEL_DATA = {
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
   "refresh": {
-    "tag": "1206",
-    "made_iso": "2026-12-10T12:06:52+09:00",
-    "new": 344,
-    "news_new": 281,
+    "tag": "1606",
+    "made_iso": "2026-12-10T16:06:18+09:00",
+    "new": 502,
+    "news_new": 320,
     "calls": 2,
     "error": "",
     "times": [
-      "1206"
+      "1206",
+      "1606"
     ],
     "picks": [
       {
         "seat": "뉴스",
-        "title": "브로드컴 호실적과 반도체 랠리",
-        "easy": "미국 반도체 설계업체 브로드컴이 AI 반도체 매출이 245% 늘어나는 등 깜짝 실적을 거뒀습니다. 2027∼2028회계연도 반도체 사업에 필요한 메모리 선급금을 풀면서 AI 인프라 정점론을 흔들었는데요. 이 훈풍이 국내 증시로 이어져 삼성전자와 SK하이닉스 등 관련 종목이 강세를 보였다는 말이에요.",
-        "score": 0.6,
-        "macro": [],
-        "n": 10,
-        "arts": [
-          {
-            "t": "[특징주] 삼성전자·SK하이닉스, 브로드컴 호실적.. '강세'",
-            "s": "글로벌이코노믹",
-            "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbllXUkJqUzlhX3VfYVByY2xIZXdNbjJGQWVVVnVtVHlMdkVUQVFJR244NkoxUTduWnZSSDlqZ0luQzNQN0lRUEloMWFjX1htSE5uMzljT2h6cHZGWHRqeTZSSHMwYS0tMS1QMTNZNU12eDNFdlB5YlRzT3NOQ00xOUh6QV8?oc=5"
-          },
-          {
-            "t": "브로드컴 실적, AI 전망 260억 달러로 기준선 통과… 맞춤 칩 주문이 하이닉스·삼성 HBM으로 가는 계산",
-            "s": "네이버 프리미엄콘텐츠",
-            "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNX25lRHRKRlk3YThTbDFXdEoyM1hKRmRCTjdRLWRBcnUzN3doV2g0TFBydXdsQ2ptYnQyZ1JkUG55dkxKSWpUeDlFMlBHMm1ROEd5YVk3NE5CN3Y1T0V2M2FRSkwzNTFpOHNyZjFONGNValNUTl9YUjJlYkVQd0pzdG44WnRTSjNjZUdKMGRmYUtfZmpi?oc=5"
-          },
-          {
-            "t": "브로드컴 AI 매출 245%↑…웨이퍼·메모리 선급금 지급",
-            "s": "연합뉴스 마켓+",
-            "u": "https://www.yna.co.kr/view/AKR20261210065500009"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "K전력기기 수출 호황과 인프라 확충",
-        "easy": "산업 전기화와 데이터센터 확산에 힘입어 K-전력기기 수출이 5년 새 2배로 불어났습니다. 한국전기기기수출입시험원(KTC) 등에서는 수출 호황에 맞춰 시험과 인증 인프라도 더 늘려야 한다고 강조했는데요. 해외 시장에서의 점유율을 높일 수 있는 기회인 반면, 급증하는 수요에 맞춰 신속하게 인증 기반을 갖추지 못하면 수출에 제동이 걸릴 수 있다는 단점도 있거든요.",
+        "title": "제이케이시냅스 HBM 소재 양산",
+        "easy": "제이케이시냅스가 차세대 고대역폭메모리(HBM) 공정용 특수 세정 소재의 양산 체제를 구축했습니다. 이게 무슨 소리냐면, 반도체 제조 과정에 필요한 핵심 소재를 본격적으로 대량 생산할 수 있는 기반을 마련했다는 말이에요. 이를 통해 회사의 반도체 소재 매출이 커질 것이라는 전망이 나왔습니다.",
         "score": 0.55,
         "macro": [],
         "n": 4,
         "arts": [
           {
-            "t": "미, 변압기 관세 특례 종료 예고…K전력기기 현지화 속도",
-            "s": "뉴스토마토",
-            "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XZ3dKdXRpempPR04yNzNwMG1GSmpZWUZxUVlJUWgwRFgzV05LMTZUSl9rd3k0c3JwVXY4NGY3QVVQaFpZQlFEZ0FQLXNqM3h6aC10RERxMU01bHFTQkNQTw?oc=5"
+            "t": "제이케이시냅스, 차세대 HBM 공정용 특수 세정 소재 양산 체제 구축",
+            "s": "이투데이",
+            "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5oNUk5UGFIQ09HNURuUVhKR3VHT0FmVWtzemlwQy00Q3NnN1F1TWN5Ul9fNXpKemE3b18yVzdnMHEwQXFBcmJYVUdVUENvTDFGTldDWQ?oc=5"
           },
           {
-            "t": "양병내 KTC 원장 \"K전력기기 수출 호황…시험·인증 인프라도 늘려야\"",
-            "s": "한국경제 경제",
-            "u": "https://www.hankyung.com/article/202612101046i"
+            "t": "제이케이시냅스, HBM 공정용 특수 세정 소재 양산 체제 구축 완료",
+            "s": "뉴스핌",
+            "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1tOG9UX05USjFpX1lSQlRIRlM3eVFOU0ZQMjdBXy03ZjFxRDRCQldOZnU4cm5UQkhja0NFdVRxbjAyNmhrajVJbVlNNnZUdG8yemJxc01iMEo2bWt4?oc=5"
           },
           {
-            "t": "양병내 KTC 원장 \"K전력기기 수출 호황…시험·인증 인프라도 늘려야\"",
-            "s": "한국경제",
-            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vYlp1WEZ0OUY2S1htRmVVZExXUG80bkU4YzhEc0wzLVVZQ1ZmY0dPRWdjRzlKMVpwSHdhUWszVzM5SU5lQnZ3QllJOXh1SG1mQTB0OTNJSVM5QQ?oc=5"
+            "t": "제이케이시냅스, HBM 공정용 세정 소재 양산 체제 구축",
+            "s": "Chosunbiz",
+            "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdVZMdk91WTY1VERUNmpCOWhKTVJycFdvMDhrVF9mRHdlMWRUbmtoX3VQTmVGdUJfUU1jZWNWMWRvN2hxWWZkRE1KaGV0RFFXMjYxRzJ2b184TW9qQVJ0dENyTUVUSkpIczZsLUZab1hXM0k2Y2ZxZ1VkMnk4dXQ4cUY0Y0xxZmFE0gGcAUFVX3lxTE13cktqWks1cVJjNnBXdGxzZ3Q1YS04QmV0dEZ5WG5SM0JRNGJVZWFtaHAtamx3YmZEcU1KYm80MW1Bbm40YS1PTmxrbHlrdXJ2V3dLd3dseFVLY3g0S2NHb0NMS1J3QklZOTdLMkYxMzlILTBuLWRuU1FDNjJIRWh"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "엔비디아 젠슨 황 연봉 삭감",
-        "easy": "미국 엔비디아가 젠슨 황 최고경영자(CEO)의 연봉을 1달러로 삭감하고 2550억 원 규모의 주식 보상도 포기하기로 했습니다. 인공지능(AI) 거품 우려와 20년 만의 감사 의견 신뢰 철회 등 논란 속에서 나온 조치인데요. 경영진의 책임 경영을 강화하겠다는 장점이 있는 반면, 핵심 리더의 이탈 우려나 보상 축소에 따른 동기 저하라는 단점도 함께 지적된다는 말이에요.",
-        "score": 0.55,
-        "macro": [],
-        "n": 4,
-        "arts": [
-          {
-            "t": "`AI 거품 우려`…20년 만에 마감 어긴 엔비디아, 감사 의견 신뢰 철회",
-            "s": "디지털데일리",
-            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CMVAzcGFZb01sU1JjY2JKTkRqYjQ4WkdSNkFoQlFvSzFFOXJmajFMd1YzNmU2Z2NMQ3RTOGoxYnp3QjRhbUhIU3VHaE1DekZvQXRNV3BSS2Z3a1RUUlZsME1iY1I?oc=5"
-          },
-          {
-            "t": "엔비디아 \"젠슨 황 연봉 1달러로 삭감\"",
-            "s": "연합뉴스TV",
-            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wdzhsZnpsQWh5a3hTcTdreDY1cmJfWjdhMXU5UnFwd0hLRGlCX0h4eS1jQWhVcksxd2hSd0I5SkExdWhLTUxUOXJJeG43QmVLUF9CLTNrazRfc3J5NTlQNThFcUVsUUE?oc=5"
-          },
-          {
-            "t": "[김대호 인물] 엔비디아 젠슨황 \"사랑없는 불륜\"",
-            "s": "글로벌이코노믹",
-            "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWndlSVZ6dmN4NmdCTUY3QVdCZDVOUHBmU0tCSnFTLWgwbFpfNDZ2RXZyMkFHY1FmTjVlbVh6Q21ZUmtRdjVsZ3IyT1BrT0lfM3NiRU8wWVBFVUJmZUJRQWFZNHg2d3JYTWpnTVVUb3pmVzYwR0ctYzZ0MGlMWFgtLVRZNXJmYWFl?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "에너지공기업 기술나눔 확대",
-        "easy": "한국전력공사 등 에너지공기업 10곳이 태양광 발전량 추정 및 전력관리 등 미활용 기술 123건을 발굴해 70개 중소·중견기업에 무상으로 이전했습니다. 기술 123건을 무상 이전하면서 관련 기업들의 기술 지원을 돕는 셈인데요. 다만 이 기술들이 실제 현장에서 얼마나 큰 폭의 원가 절감이나 효율성 개선으로 이어질지는 지켜봐야 한다는 겁니다.",
+        "title": "에너지공기업 기술 무상 이전",
+        "easy": "한국전력공사 등 에너지공기업 10곳이 태양광 발전량 추정이나 전력관리 기술 등 미활용 기술 123건을 70개 중소·중견기업에 무상으로 이전해 줬습니다. 뭔 소리냐면, 중소기업들이 비용 부담 없이 우수한 기술을 받아 사업에 활용할 수 있게 지원한다는 말이에요. 그래서 중소기업들의 기술 경쟁력이 높아질 것으로 보입니다.",
         "score": 0.5,
         "macro": [],
-        "n": 3,
+        "n": 4,
         "arts": [
-          {
-            "t": "태양광 발전량 추정부터 전기요금 절감까지⋯에너지공기업, 기술 123건 무상 이전",
-            "s": "이투데이",
-            "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBhVDdyb2ZvNlBBUUdCQUVFUndDMkRmWHVHUHNCUHFvcWNlNnRMVlJfaUszRDlWaUxHRnhyQUlrd2tmbjN2ODNMVzV0eDdidmtNeW1CcA?oc=5"
-          },
           {
             "t": "태양광·전력관리 기술 중소기업에 개방…에너지공기업 기술나눔",
             "s": "전기신문",
@@ -121,31 +67,76 @@ window.PANEL_DATA = {
             "t": "한전 등 에너지공기업, 70개 기업에 기술 123건 무상 나눔",
             "s": "연합뉴스 한민족센터",
             "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9fbFEzUUg0eGdockdiVjVGUDFUX3cwS21Nc0MxRm5qdU8tbklaUE0zWmxEM1E0S0pobWQxSXQ0Tk14UzdtTjZ5X3RqcEhVUDJWX1E1Wm9GZ2thNGMtYmZHS2VVNW9ZUHIwdm8wMmFJOXd6RmFV?oc=5"
+          },
+          {
+            "t": "태양광 발전량 추정부터 전기요금 절감까지⋯에너지공기업, 기술 123건 무상 이전",
+            "s": "이투데이",
+            "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBhVDdyb2ZvNlBBUUdCQUVFUndDMkRmWHVHUHNCUHFvcWNlNnRMVlJfaUszRDlWaUxHRnhyQUlrd2tmbjN2ODNMVzV0eDdidmtNeW1CcA?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "경북대 폐배터리 재활용 기술 개발",
-        "easy": "경북대 연구팀이 폐배터리에 사용된 은과 탄소 보호층을 녹이지 않고 이산화탄소 전환 전극으로 곧바로 재활용하는 업사이클링 신기술을 개발했습니다. 이 기술을 적용했더니 일산화탄소 전류 효율이 97%에 달하는 결과를 보였는데요. 폐배터리 소재 재활용 과정의 효율을 크게 높일 수 있다는 장점이 있는 반면, 상용화까지는 추가적인 공정 검증이 필요하다는 겁니다.",
+        "title": "엔비디아 지연 보고서 제출",
+        "easy": "엔비디아가 분기 보고서를 뒤늦게 당국에 제출하면서 내부통제 미비와 대만 배송 관련 거액 벌금 가능성을 인정했습니다. 뭔 소리냐면, 서류 제출이 늦어지면서 회사의 내부 관리 문제에 대한 우려가 커졌다는 말이에요. 이로 인해 주가 반응과 증시 향방에 어떤 영향을 줄지 관심이 쏠리고 있습니다.",
         "score": 0.5,
         "macro": [],
         "n": 3,
         "arts": [
           {
-            "t": "경북대, 폐배터리 은·탄소 소재 재활용 기술 개발",
-            "s": "경북신문",
-            "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBFMHBFd2xyQUxsVnJuTk1OcXpFMFFNR2pKUGlNcEZxREREUDMzckVVMHFjYlJMNFZEWlFLRVFIR2c3dGVIbUhfb0xHOS1hN2RvNTBwOHFVaE0?oc=5"
+            "t": "엔비디아, 분기보고서 지각 제출…\"대만 배송 거액벌금 가능성\"(종합)",
+            "s": "연합뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qay1lenZuWTJaQmh4bUdOTGg5Mkk1M1R5VERXeHpLVXlDTmdkOWpNTGx2dUtVWTZyQ2JzWWZLalhhNkI5aGJsazVxOXYwQjdkc1V0c2FZYk9MeTjSAWBBVV95cUxPRktmWXBleFFlVjlSV1oxWXRnY3pnS21oT1pPQXZNRXR4YmpMWWszd0lWdkJQRzBiVGRaVUVMd3lfMkVHUkhRTGZ1NVg1dGdFMTgyWEtqeGg0UGZJVnNBSlo?oc=5"
           },
           {
-            "t": "“녹이지 않고 바로 쓴다”…경북대, 폐배터리 소재 '업사이클링' 신기술 개발",
-            "s": "전자신문",
-            "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA3WE5Dc2c3V2NTb2JqV0pZeHZWVWc3S1ZlTmdSalY4SnlBLWpMYXBVTGt6Nk9LcXItLU5lRDRwSjFzbHowSERuZzBTZDg2Zw?oc=5"
+            "t": "엔비디아, 당국에 분기 보고서 뒤늦게 제출",
+            "s": "연합뉴스TV",
+            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tUmJLN1ZQZ2lMOEpyVTBqM3p0R0dWUEtESVZvYTUtaGxWWHF1TXdDWXlCUnZUR05paEF4cWJ0TVIxcmFYYkczUkR0aDZlaEl6YzgzMG5hSDMyVFNvS01kRFFBcFl5U2M?oc=5"
           },
           {
-            "t": "경북대 이지훈 교수팀 배터리 사용한 은/탄소 보호층 이산화탄소 전환 전극으로 재활용.. '일산화탄소 전류효율 97%'",
-            "s": "베리타스알파",
-            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFByOEF1X3BMdnRBY29XWUhoM3REdGhVcVNTQW9fZ1BId1ZDY0pmRFpnbVpnVVE0ejlIZnJrSjd5eWZXZzRDeTIwcF9JV1ZNT3ZPRmUtUmdVcGR6eXhKc2Z1UGNLUjJKS0g4UGdsRA?oc=5"
+            "t": "엔비디아, 지연된 분기 보고서 제출…내부통제 미비 인정(상보)",
+            "s": "연합인포맥스",
+            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1RQU1FUTh3ZDEtZERyZzFOWGJseERVTk43VEZibUZaV3pPTnVZTUlBOFFhY2tLaEthNURkZWp2M25PaWFrTmhRUHI2UHUyaWdCN05feXM0UkZMdjdrUXFxREtQLVhwLVJhSkViVzZLdmE?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "한전 동서울변환소 증설 추진",
+        "easy": "한국전력이 주민투표가 부결됐음에도 불구하고 동서울변환소 증설을 위한 법적 절차를 연내에 추진하기로 했습니다. 이게 무슨 소리냐면, 주민들과의 협의가 원활하지 않았지만 전력망 확충을 위해 사업을 계속 진행하겠다는 말이에요. 단점은 지역 주민들과의 갈등이 커질 수 있다는 점이고, 장점은 전력 공급 안정성을 높일 수 있다는 겁니다.",
+        "score": 0.5,
+        "macro": [],
+        "n": 3,
+        "arts": [
+          {
+            "t": "한전 주민투표 결과 존중…동서울변환소 증설 특별법 절차 연내 추진",
+            "s": "아주경제",
+            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qMWk3ekdLblF4cEhYSE55REpZbGdmdjRfTzFYWTEyQmZ1d2M2UW05NklYaGl6MmdUalgzaHBEYl9FSmk4X01uQ3daUHVKdEM0MURYMFRnMHZnZ9IBWEFVX3lxTE9JUEhkSDJrQXE1QUQ0SnVaX0pka1FoU1pTQ2ZIeTF0LVZoMVgydGNuMkZVTlJkNWUxRTNCUFBXVlRKQnRGdVlBdWkzeXozQmowbnRvRmMwOVQ?oc=5"
+          },
+          {
+            "t": "한전, 동서울변환소 주민협의 불발에 \"법적 절차 연내 추진\"",
+            "s": "이투데이",
+            "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBuanFIODYwSXZkZ1B4LXVIUlRSUHlUY1RPMEpiSjllSWhoZktHdzlPMzJ5T1cyUGZYek1Od2hCVTRrb1ZRRXFzSTQya0drTDZPYzZqQg?oc=5"
+          },
+          {
+            "t": "한전, 동서울변환소 증설 절차 밟는다…주민투표 부결에도 \"연내 추진\"",
+            "s": "이데일리",
+            "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTVJTYVozclhvaDZSX09HUlJ1VV9adWVhb2VxY1QtTjRHbGs1SW5ST0U2OVppckF6ZjhiMGtKdDlyUkVsTU0wMDAwMUh6LVRid1FOS3BLQkpEbzRsT2dSNDRKRGx6WmRpQlI4WGpEZVhMc1YxVmZGeFh5Z0hLcXRjVw?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "中 선그로우, 독일 4GWh ESS 수주…유럽 탈석탄 시장 파고드는 중국 기업들",
+        "easy": "",
+        "score": 0.4,
+        "macro": [],
+        "n": 1,
+        "arts": [
+          {
+            "t": "中 선그로우, 독일 4GWh ESS 수주…유럽 탈석탄 시장 파고드는 중국 기업들",
+            "s": "임팩트온",
+            "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90YU1QYW5qS25FSkJtckF1MVJBTVUtdk9TRlZHbVh2VDZ0N2VRWjZjVlgyQVZMMkQzd3hua1d0ZWM3SnRPMUxDdGx5Y2J0clJ0TERyRE5JX0dFeXBIb2J0VURYTmZzR2kzaXc?oc=5"
           }
         ]
       },
@@ -169,34 +160,24 @@ window.PANEL_DATA = {
       },
       {
         "seat": "거시",
-        "title": "미 연준 기준금리 인상",
-        "easy": "미국 연방준비제도(Fed)가 기준금리를 0.25%포인트 올려 4∼4.25%로 조정했습니다. 석 달 만에 다시 금리 인상에 시동을 걸면서 내년에도 두 차례 더 인상할 수 있다는 전망이 나왔는데요. 이런 긴축 기조 속에서 한미 금리 차가 다시 1%포인트로 벌어지면서 한국은행의 추가 금리 인상 압박과 내수 위축 우려가 커지는 셈이에요.",
-        "score": 0.3,
+        "title": "슈퍼위크는 오늘밤부터…FOMC·엔비디아 분기보고서가 가를 증시 향방",
+        "easy": "",
+        "score": 0.4,
         "macro": [
-          "기준금리",
-          "연준"
+          "fomc",
+          "증시"
         ],
-        "n": 12,
+        "n": 1,
         "arts": [
           {
-            "t": "워시 “트럼프 메일 아무도 중요하게 생각안해...난 못받았다”",
-            "s": "매일경제 경제",
-            "u": "https://www.mk.co.kr/news/economy/12230486"
-          },
-          {
-            "t": "[밤 사이 해외 뉴스 영상] Fed, 만장일치로 금리 인상…'내년 추가 인상' 예고",
-            "s": "한국경제 경제",
-            "u": "https://www.hankyung.com/article/202612100709i"
-          },
-          {
-            "t": "미 연준, 기준금리 0.25%p 인상…내년 추가 인상도 시사",
-            "s": "연합뉴스TV",
-            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jbGVoZmpSQUNNcXNCSjBTbkJvdU4ydXF2NFRTcFZrcUxaMFNCbWEtQXBqX29JMEYzZC1QOC16M21zdVdHOEJibVJMbTlpTXRWUFJ4dDdLUS1nR3FSbGdHc2RMSlQ5X1E?oc=5"
+            "t": "슈퍼위크는 오늘밤부터…FOMC·엔비디아 분기보고서가 가를 증시 향방",
+            "s": "머니투데이",
+            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13bHJKWjV3NEhLaDBuS1EzVldfUjVOb0xTdDBFNl9GbmIwRlJlT241cXdRUDlKWjVuQWtjYkZLLXZYbm1iTEt0bVZtblBfT1A1RUhsSkpRWlJhQ2hhZmpCV3dCSDZhOUM10gFuQVVfeXFMUHVVZ0lzTVA4Qm9FZWw4Q1NoY2JxcHhLTVlTbkJmNFRZNlhUYzhZRXdIeWpvelJPWlpLZmVOVGs3bGpBR245Z1M1MXhjTDc3SE9vUzdtM0p4WEVqUnAtY2Y2N1BZb3NKM0xqQV9jNFE?oc=5"
           }
         ]
       }
     ],
-    "source": "v2_secretary/결과/갱신/2026-12-10_1206.json"
+    "source": "v2_secretary/결과/갱신/2026-12-10_1606.json"
   },
   "flows": {
     "day": "2026-12-10",
@@ -1926,14 +1907,14 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-10",
-      "start": "2026-12-10 12:06:52",
+      "start": "2026-12-10 16:06:17",
       "by": "github",
       "where": "GitHub",
       "mode": "refresh",
       "flows_retry_exit": 0,
       "indicators_refresh_exit": 0,
-      "end": "2026-12-10 12:08:28",
-      "secs": 96,
+      "end": "2026-12-10 16:07:55",
+      "secs": 98,
       "exit": 0,
       "calls": 2,
       "result": "ok"
@@ -29673,12 +29654,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 2번 · 장부 새 줄 16개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 11.8초",
+        "line_out": "내보냄: 오늘 받기 3번 · 장부 새 줄 20개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 11.8초",
         "metrics": {
-          "in": 2,
-          "out": 16,
+          "in": 3,
+          "out": 20,
           "calls": 0,
-          "secs": 24.8,
+          "secs": 40.1,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -30153,9 +30134,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1189초 · AI 60콜 · partial · 그 뒤 낮 갱신·지표만 1번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1189초 · AI 60콜 · partial · 그 뒤 낮 갱신·지표만 2번",
         "metrics": {
-          "in": 2,
+          "in": 3,
           "out": 1,
           "calls": 60,
           "secs": 1189.0,
