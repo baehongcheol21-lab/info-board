@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-10",
-  "generated_at": "2026-12-10 20:14:49",
-  "made_iso": "2026-12-10T20:14:49+09:00",
+  "generated_at": "2026-12-10 21:12:42",
+  "made_iso": "2026-12-10T21:12:42+09:00",
   "freshness": {
     "lines": [
       "실패 단계 1개",
@@ -14,34 +14,137 @@ window.PANEL_DATA = {
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
   "refresh": {
-    "tag": "1606",
-    "made_iso": "2026-12-10T16:06:18+09:00",
-    "new": 502,
-    "news_new": 320,
+    "tag": "2108",
+    "made_iso": "2026-12-10T21:08:53+09:00",
+    "new": 538,
+    "news_new": 350,
     "calls": 2,
     "error": "",
     "times": [
       "1206",
-      "1606"
+      "1606",
+      "2108"
     ],
     "picks": [
       {
         "seat": "뉴스",
+        "title": "젠슨 황 연봉 삭감 및 엔비디아 악재",
+        "easy": "엔비디아가 복귀한 젠슨 황 최고경영자의 연봉을 1달러로 삭감하고 2500억원 상당의 주식 보상을 박탈했는데요, 이는 분기보고서 지각 제출과 대만 배송 관련 거액 벌금 가능성 등 여러 악재가 겹친 결과입니다. 뭔 소리냐면 최고경영자의 스캔들과 규제 리스크 속에서 회사가 강도 높은 조치에 나섰다는 말이에요.",
+        "score": 0.6,
+        "macro": [],
+        "n": 10,
+        "arts": [
+          {
+            "t": "엔비디아, 지연된 분기 보고서 제출…내부통제 미비 인정(상보)",
+            "s": "연합인포맥스",
+            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1RQU1FUTh3ZDEtZERyZzFOWGJseERVTk43VEZibUZaV3pPTnVZTUlBOFFhY2tLaEthNURkZWp2M25PaWFrTmhRUHI2UHUyaWdCN05feXM0UkZMdjdrUXFxREtQLVhwLVJhSkViVzZLdmE?oc=5"
+          },
+          {
+            "t": "\"기억 안 난다\"는 젠슨 황…엔비디아 주가 하락 어디까지",
+            "s": "뉴시스",
+            "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qeHlCM0lMVENhT1dSTW01RDB5eVRZb3hINjhvOHpBcWlKTlpKRTNrbnIzMFBFSFcxa1JfMlkyR0FvZFphejVlRVNkNERhQWpmQnpJLTUwR0VZUjFKdWxOTdIBeEFVX3lxTE1zZmdHc3JBNDVGTGlIbU04X1BDYlhMWExYTVhxbUc4dWF1eE9yUnFqd3duV09aYzNoVkU3WmRNTEJBbDlwSVNWUVVfR3hnaU01Y3NjTDhMR1hkRTJQZFFNU3ZDZl9MTkpvQWJNbm4xVjZCMXZyVVRkVw?oc=5"
+          },
+          {
+            "t": "Nvidia, 거액 벌금 가능성 경고…워시 발언·미국 CPI 주목",
+            "s": "Investing.com 한국어",
+            "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtcFdPRzB4cWR3U2lCUHFiWWt1QWM0ckpMamw5ZVhudG5lVnJ5M3h3TkxBemRUdW5SemJDeEZjeG01ZVRjeG5ib0taOW1LU0Y1V3A1eThDcEw5dnYwMzJPQkcydjlwN2oyX2c?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "한전 동서울변환소 증설",
+        "easy": "경기 하남시 동서울변환소 증설사업이 주민 동의를 얻지 못해 주민투표가 부결됐는데요, 정부와 한국전력공사는 전력망특별법 등의 절차를 활용해 연내에 사업을 계속 추진하겠다는 방침을 밝혔습니다. 뭔 소리냐면 주민들의 반발과 협의 난항에도 불구하고 전력망 확충을 위해 사업을 강행하겠다는 말이에요.",
+        "score": 0.6,
+        "macro": [],
+        "n": 6,
+        "arts": [
+          {
+            "t": "동서울변환소, 특별법으로 연내 재추진",
+            "s": "서울경제",
+            "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWS05TTUhEX2dHamVTUVNtX1BiYmxuZUotRVBwa3htaF9kX0I1bFFTaUotSm84bzhnclRsaTNlaDFXQkRpa3hocE9QaG5vZ0dpRFHSAVNBVV95cUxQUTRSTHRfbE5feDRtYXVxZi1lem5Ja0lUT0N1N25ZVUdZX3lnRjRZaFlvd0kwZ1RPX0ZxNUZQeTBvX01URGFVYjBsM1JjUjl5eWRrUQ?oc=5"
+          },
+          {
+            "t": "한전 “동서울변환소, 연내 전력망특별법 절차 추진”",
+            "s": "대한경제",
+            "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE50UnNTSDJ6ZzZLbndjUi1SdkxWY2N0T1FOM3pFSFJXU1lpWktBcVdSWXU4M1JUYVZPZHlnOGt4MHR4VXNtSENJRFg1UnFlNUJiVkxoS19RSDhUU1VHUHB3YXRCTG5QLWRHcDJPLTBOeTVRUkNa?oc=5"
+          },
+          {
+            "t": "동서울변환소 증설 ‘강행’ 수순…주민 반발에 사업 난항 예고",
+            "s": "전기신문",
+            "u": "https://www.electimes.com/news/articleView.html?idxno=375851"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "수은 가스공사 2조 지원",
+        "easy": "액화천연가스 가격이 두 배로 뛰면서 한국수출입은행이 한국가스공사에 15억달러, 우리 돈으로 약 2조원을 금융 지원하는데요, 이는 LNG의 원활한 확보를 돕기 위한 조치입니다. 쉽게 말하면 에너지 수급 비용이 급등하자 정부 산하 기관이 거액의 자금을 투입해 지원에 나선 셈이에요.",
+        "score": 0.6,
+        "macro": [],
+        "n": 6,
+        "arts": [
+          {
+            "t": "[단독] LNG 가격 두배로 뛰자…수은, 가스공사에 15억불 금융지원",
+            "s": "매일경제 경제",
+            "u": "https://www.mk.co.kr/news/economy/12231193"
+          },
+          {
+            "t": "[단독] LNG 가격 두배로 뛰자…수은, 가스공사에 15억불 금융지원",
+            "s": "매일경제",
+            "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1SYzBYMFNDWHZhOWhqcm4wcklyUktqdFl2Y0loLTVXVnYtOE80WVJFbkdRZFV6OWRBZ1ljUlRjS1R1OWpVZ2lCNTd1ZGlaY2o0Q2daVQ?oc=5"
+          },
+          {
+            "t": "LNG 도입 여건 변화… 가스공사 평균요금제 경쟁력 높아지나",
+            "s": "에너지플랫폼뉴스",
+            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kTXI5NzkxMGg5WFNWWlN3cU5SbmNaRFFSZklwMFBfQjMzeDljcnVtWG5GSG5zaHVpLW9MOFAxcHI4dlhEdGtYMEVvclBRc0dya3dybFZERzRFTktMczVEUWJXamo5MHRqeENtRtIBcEFVX3lxTFAtdnpraFF1YVFZS3BiNU43Q20ycDJyN196RWRvemktVUxUSWJHM2VKR2FZZU5iWlhpNjhRWjl1VDRiTmRsdHA4cVVyT3BUWmZFd0UwZkp0RU1PWGFKOXJuUHVrdXZVejdtZ2xwYU8tWVk?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "코스피 미국 반도체 훈풍 상승",
+        "easy": "미국 반도체주가 강세를 보인 영향에 힘입어 코스피가 1%대에서 2% 가까이 상승하며 5,300선과 5,350선을 회복한 채 장을 마감했습니다. 뭔 소리냐면 해외발 훈풍을 받아 국내 증시의 주요 지수들이 동반 상승 흐름을 타며 불확실성을 일부 털어냈다는 말이에요.",
+        "score": 0.55,
+        "macro": [
+          "코스피"
+        ],
+        "n": 5,
+        "arts": [
+          {
+            "t": "코스피, 美반도체 강세에 1.7% 상승 5,351 마감…코스닥 1%대↑(종합)",
+            "s": "연합뉴스 경제",
+            "u": "https://www.yna.co.kr/view/AKR20261210149451008"
+          },
+          {
+            "t": "삼성전자·SK하이닉스, 美 반도체 강세에 2~3%대 상승",
+            "s": "산경투데이",
+            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5iM2tfODRoQkFReGtDYmVBSVMtQ2UtWS1KWXB4NFBuamI1WTl6ZXFpRDZYTzdyTlYxTUxjU0VGaXhTcnNRdGxwTndXa2J6dDhRN05NeU14RDhhb2dTd3dTcXBaUVFtRWtWVWl3eVV1ZWbSAXRBVV95cUxOcXAtdWhWT2VhRFhBVFBjOE9VaXU3bkV0MjVvaEdqaEFqMWtweGJVZWlCWldBU20yWklsMkxhZUcwZE1rVklvdnQyMWNDZTNoODdURjBQNmg5X216cjVOTGRnNURUTUo3WnVQSDRGMk83aFVGdw?oc=5"
+          },
+          {
+            "t": "코스피, 미 반도체 훈풍·FOMC 불확실성 해소에 5400선 개장",
+            "s": "매일경제 증권",
+            "u": "https://www.mk.co.kr/news/stock/12230721"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
         "title": "제이케이시냅스 HBM 소재 양산",
-        "easy": "제이케이시냅스가 차세대 고대역폭메모리(HBM) 공정용 특수 세정 소재의 양산 체제를 구축했습니다. 이게 무슨 소리냐면, 반도체 제조 과정에 필요한 핵심 소재를 본격적으로 대량 생산할 수 있는 기반을 마련했다는 말이에요. 이를 통해 회사의 반도체 소재 매출이 커질 것이라는 전망이 나왔습니다.",
+        "easy": "제이케이시냅스가 차세대 HBM 공정에 쓰이는 특수 세정 소재와 핵심 소재의 양산 체제를 본격적으로 구축하고 매출 성장을 노리고 있습니다. 쉽게 말하면 고대역폭메모리 수요 증가에 맞춰 관련 부품 및 소재 공급 능력을 확충했다는 셈이에요.",
         "score": 0.55,
         "macro": [],
         "n": 4,
         "arts": [
           {
-            "t": "제이케이시냅스, 차세대 HBM 공정용 특수 세정 소재 양산 체제 구축",
-            "s": "이투데이",
-            "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5oNUk5UGFIQ09HNURuUVhKR3VHT0FmVWtzemlwQy00Q3NnN1F1TWN5Ul9fNXpKemE3b18yVzdnMHEwQXFBcmJYVUdVUENvTDFGTldDWQ?oc=5"
+            "t": "제이케이시냅스, 반도체 소재 매출 성장세…차세대 HBM까지 노린다",
+            "s": "파이낸셜뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6TExSR3Nrd3Nyd3l5eHZmYVFuTFZyNC1LWW5wUm1Ha1JPNE5Zc2czSDA4OGg1b1ZsRFFlVVA2XzdvYWhaenh3RUxrZzhSTFBZX1V6Z2dxUUVkZw?oc=5"
           },
           {
-            "t": "제이케이시냅스, HBM 공정용 특수 세정 소재 양산 체제 구축 완료",
-            "s": "뉴스핌",
-            "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1tOG9UX05USjFpX1lSQlRIRlM3eVFOU0ZQMjdBXy03ZjFxRDRCQldOZnU4cm5UQkhja0NFdVRxbjAyNmhrajVJbVlNNnZUdG8yemJxc01iMEo2bWt4?oc=5"
+            "t": "제이케이시냅스, 차세대 HBM 공정용 핵심 소재 양산 본격화",
+            "s": "톱데일리",
+            "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBzUVoyOTEybGsyd0x0UkJyZTY5WDY1ZklmalRZNUxTRnF2emR4UnBfSjgzZkNPNC16UXZuU09NeXRPNTgxLU9hbFpoa0hzTTdo?oc=5"
           },
           {
             "t": "제이케이시냅스, HBM 공정용 세정 소재 양산 체제 구축",
@@ -51,133 +154,53 @@ window.PANEL_DATA = {
         ]
       },
       {
-        "seat": "뉴스",
-        "title": "에너지공기업 기술 무상 이전",
-        "easy": "한국전력공사 등 에너지공기업 10곳이 태양광 발전량 추정이나 전력관리 기술 등 미활용 기술 123건을 70개 중소·중견기업에 무상으로 이전해 줬습니다. 뭔 소리냐면, 중소기업들이 비용 부담 없이 우수한 기술을 받아 사업에 활용할 수 있게 지원한다는 말이에요. 그래서 중소기업들의 기술 경쟁력이 높아질 것으로 보입니다.",
-        "score": 0.5,
-        "macro": [],
-        "n": 4,
+        "seat": "거시",
+        "title": "미국 금리 인상과 한미 금리차",
+        "easy": "미국 연방준비제도(Fed)가 기준금리를 인상하면서 한국과 미국의 기준금리 차이가 다시 1%포인트로 벌어졌는데요, 이로 인해 한국은행의 추가 금리 인상 압박과 고민이 깊어지고 있습니다. 뭔 소리냐면 미 연준의 긴축 행보에 발맞춰 국내 고금리 충격과 이자 부담 우려가 커졌다는 말이에요.",
+        "score": 0.3,
+        "macro": [
+          "금리"
+        ],
+        "n": 7,
         "arts": [
           {
-            "t": "태양광·전력관리 기술 중소기업에 개방…에너지공기업 기술나눔",
-            "s": "전기신문",
-            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5iUnQwa1ZkR2Z4MlZWVmk1TkQteGZWVWRLcUlLMzF6dXptbXY3LTh1QVdjX1ozLUxKYUd2Mkx4UnJiT0Vfd1NoRFBzZUkwQ2Jsc1R0N0o4cHJqdWRndHBSV3dycTQxZkxZUWt0a9IBcEFVX3lxTE1IRFBhcEU3S1hXMWRYSnljSzloak9FYkZ2ZlJXUE8tMEx1aXQwV3N0NlpTWENkdXB4VDJxbWctU25kTGpyNm43VkZnb2VGRVpLUUhRdzlpclZoYkpWdFlYNFNnMWV3SzlOczVKTnBBNi0?oc=5"
+            "t": "한미 금리차 다시 1%p로 확대...미국 추가 금리 인상 예고에 고민 깊어진 한은",
+            "s": "JTBC",
+            "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Ra1h3d3FPaGNDaV9KSjFGcVd0aVpMM3FkRWNsQjAwYS1kQ3JiYzdEYmo5dUhxWTZUZkdkU2piSjNqM1gwT2dZZ01fTXJBVUk3UVJNTw?oc=5"
           },
           {
-            "t": "한전 등 에너지공기업, 70개 기업에 기술 123건 무상 나눔",
-            "s": "연합뉴스 한민족센터",
-            "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9fbFEzUUg0eGdockdiVjVGUDFUX3cwS21Nc0MxRm5qdU8tbklaUE0zWmxEM1E0S0pobWQxSXQ0Tk14UzdtTjZ5X3RqcEhVUDJWX1E1Wm9GZ2thNGMtYmZHS2VVNW9ZUHIwdm8wMmFJOXd6RmFV?oc=5"
+            "t": "美 추가 긴축에 한은도 인상 압력…내년 기준금리 어디까지 오르나",
+            "s": "오피니언뉴스",
+            "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1haGdlSTV4QWpzSEF6akhWT1QwQ3JjRV8taHpYTHNJMjhFQkYtbDFPTHRMaHdidGYzbDkyQUt3SUpWakphVm9UU054Q25wbmp1X2hNVmIyWmdKRkJJZ2JHRDJXWlJycEJhMjhWZ1lXX05lUQ?oc=5"
           },
           {
-            "t": "태양광 발전량 추정부터 전기요금 절감까지⋯에너지공기업, 기술 123건 무상 이전",
-            "s": "이투데이",
-            "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBhVDdyb2ZvNlBBUUdCQUVFUndDMkRmWHVHUHNCUHFvcWNlNnRMVlJfaUszRDlWaUxHRnhyQUlrd2tmbjN2ODNMVzV0eDdidmtNeW1CcA?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "엔비디아 지연 보고서 제출",
-        "easy": "엔비디아가 분기 보고서를 뒤늦게 당국에 제출하면서 내부통제 미비와 대만 배송 관련 거액 벌금 가능성을 인정했습니다. 뭔 소리냐면, 서류 제출이 늦어지면서 회사의 내부 관리 문제에 대한 우려가 커졌다는 말이에요. 이로 인해 주가 반응과 증시 향방에 어떤 영향을 줄지 관심이 쏠리고 있습니다.",
-        "score": 0.5,
-        "macro": [],
-        "n": 3,
-        "arts": [
-          {
-            "t": "엔비디아, 분기보고서 지각 제출…\"대만 배송 거액벌금 가능성\"(종합)",
-            "s": "연합뉴스",
-            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qay1lenZuWTJaQmh4bUdOTGg5Mkk1M1R5VERXeHpLVXlDTmdkOWpNTGx2dUtVWTZyQ2JzWWZLalhhNkI5aGJsazVxOXYwQjdkc1V0c2FZYk9MeTjSAWBBVV95cUxPRktmWXBleFFlVjlSV1oxWXRnY3pnS21oT1pPQXZNRXR4YmpMWWszd0lWdkJQRzBiVGRaVUVMd3lfMkVHUkhRTGZ1NVg1dGdFMTgyWEtqeGg0UGZJVnNBSlo?oc=5"
-          },
-          {
-            "t": "엔비디아, 당국에 분기 보고서 뒤늦게 제출",
-            "s": "연합뉴스TV",
-            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tUmJLN1ZQZ2lMOEpyVTBqM3p0R0dWUEtESVZvYTUtaGxWWHF1TXdDWXlCUnZUR05paEF4cWJ0TVIxcmFYYkczUkR0aDZlaEl6YzgzMG5hSDMyVFNvS01kRFFBcFl5U2M?oc=5"
-          },
-          {
-            "t": "엔비디아, 지연된 분기 보고서 제출…내부통제 미비 인정(상보)",
-            "s": "연합인포맥스",
-            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1RQU1FUTh3ZDEtZERyZzFOWGJseERVTk43VEZibUZaV3pPTnVZTUlBOFFhY2tLaEthNURkZWp2M25PaWFrTmhRUHI2UHUyaWdCN05feXM0UkZMdjdrUXFxREtQLVhwLVJhSkViVzZLdmE?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "한전 동서울변환소 증설 추진",
-        "easy": "한국전력이 주민투표가 부결됐음에도 불구하고 동서울변환소 증설을 위한 법적 절차를 연내에 추진하기로 했습니다. 이게 무슨 소리냐면, 주민들과의 협의가 원활하지 않았지만 전력망 확충을 위해 사업을 계속 진행하겠다는 말이에요. 단점은 지역 주민들과의 갈등이 커질 수 있다는 점이고, 장점은 전력 공급 안정성을 높일 수 있다는 겁니다.",
-        "score": 0.5,
-        "macro": [],
-        "n": 3,
-        "arts": [
-          {
-            "t": "한전 주민투표 결과 존중…동서울변환소 증설 특별법 절차 연내 추진",
-            "s": "아주경제",
-            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qMWk3ekdLblF4cEhYSE55REpZbGdmdjRfTzFYWTEyQmZ1d2M2UW05NklYaGl6MmdUalgzaHBEYl9FSmk4X01uQ3daUHVKdEM0MURYMFRnMHZnZ9IBWEFVX3lxTE9JUEhkSDJrQXE1QUQ0SnVaX0pka1FoU1pTQ2ZIeTF0LVZoMVgydGNuMkZVTlJkNWUxRTNCUFBXVlRKQnRGdVlBdWkzeXozQmowbnRvRmMwOVQ?oc=5"
-          },
-          {
-            "t": "한전, 동서울변환소 주민협의 불발에 \"법적 절차 연내 추진\"",
-            "s": "이투데이",
-            "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBuanFIODYwSXZkZ1B4LXVIUlRSUHlUY1RPMEpiSjllSWhoZktHdzlPMzJ5T1cyUGZYek1Od2hCVTRrb1ZRRXFzSTQya0drTDZPYzZqQg?oc=5"
-          },
-          {
-            "t": "한전, 동서울변환소 증설 절차 밟는다…주민투표 부결에도 \"연내 추진\"",
-            "s": "이데일리",
-            "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTVJTYVozclhvaDZSX09HUlJ1VV9adWVhb2VxY1QtTjRHbGs1SW5ST0U2OVppckF6ZjhiMGtKdDlyUkVsTU0wMDAwMUh6LVRid1FOS3BLQkpEbzRsT2dSNDRKRGx6WmRpQlI4WGpEZVhMc1YxVmZGeFh5Z0hLcXRjVw?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "中 선그로우, 독일 4GWh ESS 수주…유럽 탈석탄 시장 파고드는 중국 기업들",
-        "easy": "",
-        "score": 0.4,
-        "macro": [],
-        "n": 1,
-        "arts": [
-          {
-            "t": "中 선그로우, 독일 4GWh ESS 수주…유럽 탈석탄 시장 파고드는 중국 기업들",
-            "s": "임팩트온",
-            "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90YU1QYW5qS25FSkJtckF1MVJBTVUtdk9TRlZHbVh2VDZ0N2VRWjZjVlgyQVZMMkQzd3hua1d0ZWM3SnRPMUxDdGx5Y2J0clJ0TERyRE5JX0dFeXBIb2J0VURYTmZzR2kzaXc?oc=5"
+            "t": "美 추가 긴축 예고에 한은도 금리 인상 압박…고금리 충격 커진다",
+            "s": "한국일보",
+            "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9EXzYydWRfMV90alpqb0JtVzFOSEZlRWx2S002WXp4XzA0NmZkRGpIdkdMWE9iempPUGh6TnJ0SlJwcHJhMERPbzNCT3RZamM1OVNiZTdwMmpEWHNJZkFIUnpPQXM4OGdyUWdFNmxJTkdCWTDSAXNBVV95cUxPRF82MnVkXzFfdGpaam9CbVcxTkhGZUVsdktNNll6eF8wNDZmZERqSHZHTFhPYnpqT1Boek5ydEpScHByYTBET28zQk90WWpjNTlTYmU3cDJqRFhzSWZBSFJ6T0FzODhnclFnRTZsSU5HQlkw?oc=5"
           }
         ]
       },
       {
         "seat": "거시",
-        "title": "코스피, 미 반도체 훈풍·FOMC 불확실성 해소에 5400선 개장",
+        "title": "국고채 금리 대체로 상승…FOMC 결과·코스피 상승 소화(종합)",
         "easy": "",
-        "score": 0.4,
+        "score": 0.1,
         "macro": [
           "fomc",
+          "금리",
           "코스피"
         ],
         "n": 1,
         "arts": [
           {
-            "t": "코스피, 미 반도체 훈풍·FOMC 불확실성 해소에 5400선 개장",
-            "s": "매일경제 증권",
-            "u": "https://www.mk.co.kr/news/stock/12230721"
-          }
-        ]
-      },
-      {
-        "seat": "거시",
-        "title": "슈퍼위크는 오늘밤부터…FOMC·엔비디아 분기보고서가 가를 증시 향방",
-        "easy": "",
-        "score": 0.4,
-        "macro": [
-          "fomc",
-          "증시"
-        ],
-        "n": 1,
-        "arts": [
-          {
-            "t": "슈퍼위크는 오늘밤부터…FOMC·엔비디아 분기보고서가 가를 증시 향방",
-            "s": "머니투데이",
-            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13bHJKWjV3NEhLaDBuS1EzVldfUjVOb0xTdDBFNl9GbmIwRlJlT241cXdRUDlKWjVuQWtjYkZLLXZYbm1iTEt0bVZtblBfT1A1RUhsSkpRWlJhQ2hhZmpCV3dCSDZhOUM10gFuQVVfeXFMUHVVZ0lzTVA4Qm9FZWw4Q1NoY2JxcHhLTVlTbkJmNFRZNlhUYzhZRXdIeWpvelJPWlpLZmVOVGs3bGpBR245Z1M1MXhjTDc3SE9vUzdtM0p4WEVqUnAtY2Y2N1BZb3NKM0xqQV9jNFE?oc=5"
+            "t": "국고채 금리 대체로 상승…FOMC 결과·코스피 상승 소화(종합)",
+            "s": "연합뉴스 경제",
+            "u": "https://www.yna.co.kr/view/AKR20261210165651008"
           }
         ]
       }
     ],
-    "source": "v2_secretary/결과/갱신/2026-12-10_1606.json"
+    "source": "v2_secretary/결과/갱신/2026-12-10_2108.json"
   },
   "flows": {
     "day": "2026-12-10",
@@ -1907,14 +1930,16 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-10",
-      "start": "2026-12-10 20:14:33",
+      "start": "2026-12-10 21:08:53",
       "by": "github",
       "where": "GitHub",
-      "mode": "indicators",
-      "end": "2026-12-10 20:14:48",
-      "secs": 15,
+      "mode": "refresh",
+      "flows_retry_exit": 0,
       "indicators_refresh_exit": 0,
-      "calls": 0,
+      "end": "2026-12-10 21:12:42",
+      "secs": 229,
+      "exit": 0,
+      "calls": 2,
       "result": "ok"
     },
     "last_auto_run_source": "v2_secretary/data/auto/runs.jsonl",
@@ -29652,12 +29677,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 6번 · 장부 새 줄 21개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 11.8초",
+        "line_out": "내보냄: 오늘 받기 7번 · 장부 새 줄 21개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 11.8초",
         "metrics": {
-          "in": 6,
+          "in": 7,
           "out": 21,
           "calls": 0,
-          "secs": 82.3,
+          "secs": 91.10000000000001,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -30132,9 +30157,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1189초 · AI 60콜 · partial · 그 뒤 낮 갱신·지표만 5번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1189초 · AI 60콜 · partial · 그 뒤 낮 갱신·지표만 6번",
         "metrics": {
-          "in": 6,
+          "in": 7,
           "out": 1,
           "calls": 60,
           "secs": 1189.0,
