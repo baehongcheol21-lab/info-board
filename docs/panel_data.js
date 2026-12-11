@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-11",
-  "generated_at": "2026-12-11 15:42:14",
-  "made_iso": "2026-12-11T15:42:14+09:00",
+  "generated_at": "2026-12-11 16:08:15",
+  "made_iso": "2026-12-11T16:08:15+09:00",
   "freshness": {
     "lines": [
       "실패 단계 1개",
@@ -14,75 +14,74 @@ window.PANEL_DATA = {
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
   "refresh": {
-    "tag": "1206",
-    "made_iso": "2026-12-11T12:06:49+09:00",
-    "new": 361,
-    "news_new": 296,
+    "tag": "1606",
+    "made_iso": "2026-12-11T16:06:18+09:00",
+    "new": 482,
+    "news_new": 338,
     "calls": 2,
     "error": "",
     "times": [
-      "1206"
+      "1206",
+      "1606"
     ],
     "picks": [
       {
         "seat": "뉴스",
-        "title": "코스피 4%대 급락",
-        "easy": "미국 뉴욕증시가 인공지능 투자 불안과 추가 긴축 우려에 급락하면서 국내 코스피 지수도 장 초반 4%대 급락세를 보였습니다. 이로 인해 프로그램 매도호가 일시효력정지인 사이드카가 발동됐다는 말이에요. 증시가 큰 폭으로 흔들리면서 투자자들의 불안이 커진 셈입니다.",
+        "title": "삼성 반도체 기술 유출 기소",
+        "easy": "삼성 반도체 기술을 빼돌려 SK하이닉스에 납품하고 중국 진출까지 구상했던 대형 로펌 전 대표가 구속기소됐습니다. 하이닉스 납품을 위해 가짜 명함까지 파서 접근했던 건데요, 뭔 소리냐면 핵심 기술을 유출하려던 시도가 대외적으로 적발되어 법적 처벌을 받게 되었다는 말이에요.",
         "score": 0.6,
-        "macro": [
-          "코스피"
-        ],
-        "n": 10,
+        "macro": [],
+        "n": 9,
         "arts": [
           {
-            "t": "코스피 4% 급락해 개장 7분만에 매도 사이드카…SK하이닉스 6.7% 하락",
-            "s": "전자신문",
-            "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9LbGhtMVVCbUhILXNYVGh1Um42WDZTT0VoVDB1VHRxUW9CVnMxQm1IQTcwM2tOTENyVnRwUm1qNTZtM1FHTUxCLTRHa2tKQQ?oc=5"
+            "t": "삼성 반도체 기술 유출 혐의 변호사 구속 기소",
+            "s": "법률신문",
+            "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8wcnhlb2hOT2N5c3JaODUxeGdhTW9EMjNDZ2NMVER4UEFtZTBRMDRUdUdLQWNnZWx2QmxXOVR2SXBSX0JMNTVENW1rOGtWYkJsbENHRmFQZ1FlR3pYUG1VZ2JLNVdZZ2NrNXZsbWx30gFyQVVfeXFMTTgwWlhmOFBLTXdfblV4NUtPRHJYeWZiVHVNUWVYQlZyMEV6NmZaN1dmOG1WSi1lUDRrN2pVaEd1OXZiTHpsSVNCS0xUaDZHWlJORzdOcmhndzF0c3lFTzk3dGdISDF0RURZUzlBeGdqTFlB?oc=5"
           },
           {
-            "t": "[속보] 코스피 급락에 매도 사이드카 발동",
-            "s": "한국경제 증권",
-            "u": "https://www.hankyung.com/article/2026121136266"
+            "t": "삼성 반도체 기술 빼돌린 前 대표변호사 구속기소...中시장 진출 계획도",
+            "s": "조세일보",
+            "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qbkM1RlNybmlZMkpyRlUwbVRSUjkwNFZORXM5ZFJxTkZCQ0VuOGNibThWNGM0MFdnc3YwenBxdkJBRDlDSEVVVDdrVFFHOG50V2RNZlpRS3pJbllBTDl1ck93ZldOV3huMEMtaHVJQQ?oc=5"
           },
           {
-            "t": "[속보] 코스피, 美 증시 급락에 3.95% 하락 출발",
-            "s": "한국경제 증권",
-            "u": "https://www.hankyung.com/article/2026121135756"
+            "t": "삼성 반도체 기술 빼낸 로펌 대표, 中 진출까지 노렸다",
+            "s": "뉴스핌",
+            "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE85Y1REWkFsQks0OEdrcjNvT3ByYUtGYnhWVldhTUJaSHNYRlc2NGJYMHY5cmtWcEJiLW1nSDB1OGEzNndiaXRZRVJCNFJGVlhaZWJmWk9RNUs0N3NC?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "젠슨 황 의회 청문회",
-        "easy": "젠슨 황 엔비디아 최고경영자가 열흘 새 세 번이나 의회에 불려 나가 의원들의 질타를 받았습니다. 칩 밀반입 의혹과 관련해 안보상 판단착오였다며 고개 숙여 사과했는데요. 엔비디아는 앞으로 해외 AI 시스템 공급 방식을 전면 개편하고 소유권을 유지해 밀수를 차단하겠다고 약속했습니다.",
+        "title": "젠슨 황 미 의회 청문회 출석",
+        "easy": "엔비디아의 젠슨 황이 열흘 사이 세 번이나 미 의회 청문회에 불려 나가 의원들의 질타를 받았습니다. 불륜 문제 등을 두고 안보상 판단 착오였다고 직접 해명하기도 했는데요, 쉽게 말하면 빅테크 수장이 거센 정치적 압박과 추궁을 한꺼번에 마주한 셈이에요.",
         "score": 0.6,
         "macro": [],
-        "n": 10,
+        "n": 7,
         "arts": [
-          {
-            "t": "中 밀수 막으려…엔비디아, AI 서버 소유권 끝까지 쥔다",
-            "s": "매일경제",
-            "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBkX21QQnJkcGE3ZFllcUMzczk3eFpSOEVmQWVyaXRjbXlDR25XS1M3dWFOa1ZTSDc0ZExFNk1uRVRobzF5S21tbXF4ZGxiQQ?oc=5"
-          },
-          {
-            "t": "엔비디아, 해외 데이터센터 GPU '소유권 유지'…“최종 사용자 검증 체계 도입”",
-            "s": "전자신문",
-            "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE41b3FTX2JvTVdNai1nQ3QxbG9JQjdWMWc0LXFpbmxOWDVaYi1LcmdzQVE5OGlRNmhDWUZFdjNOYUhyRGtQZXFPejd5Tzhqdw?oc=5"
-          },
           {
             "t": "열흘 새 세 번 의회 불려 나온 젠슨 황‥여야 의원들 질타",
             "s": "MBC 뉴스",
             "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52U195a2NWQXBCc3ZSTnZBeTlRN1RHTVBpTU8zTVdhODBYZ3lWRjRncEpRTWhxS3NUNHhPN0VOUExyc2hGVDBPNUljcVFrUkkwaVl4TVQ1dUR5bjhJM29aZDZPZGlzOU9nVzFnN2QzTmRNRnZ50gF0QVVfeXFMTXF1YnczMHhESDA5T3JmV3loUHlic21td3paUUc4ejFwcmhLdEZTNWljYWNON2pzN1pWOWpSek41d2V4Q3hiRWU2X3Vuc1Y5a2hma0FkRzZTWjZaNVQtS1QxSWE4ZTZFdnprNUI5NUV5b3hwcko?oc=5"
+          },
+          {
+            "t": "열흘 새 3번 출석한 젠슨황…“메스꺼워진다” 질타",
+            "s": "채널A",
+            "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBQTmxuNllvem04UVZPNHowcWNUWnAzWENNS2JUTXNSbW8xQnZoNW13Yi1WUDhnQTYxOV9TeXl2WmRwOHJSenZONTFKWUZYTzJ3SVpNTWZtYTl1bzFCcHhvWWwyRdIBY0FVX3lxTFBQTmxuNllvem04UVZPNHowcWNUWnAzWENNS2JUTXNSbW8xQnZoNW13Yi1WUDhnQTYxOV9TeXl2WmRwOHJSenZONTFKWUZYTzJ3SVpNTWZtYTl1bzFCcHhvWWwyRQ?oc=5"
+          },
+          {
+            "t": "열흘새 벌써 3번 의회로…젠슨 황 \"불륜은 안보상 판단착오\"",
+            "s": "연합뉴스TV",
+            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5cTgyeE9sb25jOWl3V3lhWlNEZG5Ndmxlb0hudHRZWDZtUFFEWjgtQW1IREpGdGplZ0EzRHczMXJSMEU4R195aDV0S0ExU2JZV1hucEViMjYxaXRxeVJoa1p6MnY1bUk?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "전력망 상생사업 추진",
-        "easy": "전북 고창과 전남 장성에서 전력망 건설에 따른 혜택을 지역주민의 실질적인 소득으로 연결하는 상생형 사업이 추진됩니다. 국민권익위원회의 중재로 송전선로 관련 집단 갈등을 풀고 국가기간 전력망 확충에 속도를 내게 됐는데요. 주민들이 변전소 주변에 태양광을 건설해 연간 소득을 얻는 구조라는 말이에요.",
+        "title": "전력망 갈등 해소 및 상생 사업",
+        "easy": "국민권익위원회의 중재로 전남 장성군 등에서 송전선로를 둘러싼 3년여 간의 집단 갈등이 합의로 풀렸습니다. 전력망 건설에 따른 혜택을 지역 주민의 소득 창출로 연결하는 상생형 사업도 함께 추진되거든요. 쉽게 말하면 주민과 한전이 갈등을 끝내고 협력 모델을 만들었다는 셈이에요.",
         "score": 0.6,
         "macro": [],
-        "n": 8,
+        "n": 6,
         "arts": [
           {
             "t": "전력망 건설 혜택, 지역주민 소득으로…고창·장성 상생모델 시동",
@@ -95,109 +94,100 @@ window.PANEL_DATA = {
             "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9NYlZyclN4bGNkRXVXdTNXVkptbV92bmoxM3l2bG9ybXVBcHhWeHBpb005aXd4Ym4xVzZXblFSQ2lyTkVnQkNqQ3dlbVpJbXh0c1ZPUFhUOGh4eEl5RDlxONIBeEFVX3lxTE4zWFZMclE4cURvMVNnb0loNnBjZ2pWTlZYQWxWSmRIRDZqUFkxTmJwbmJlWDVUSXpOdmw4YnNfYWNDclVmQ1pOa2U0WGJ2bWRBbDM5a0J6RGFSUzdsUjk4cVp1WEgtbHdkeDYzMm9rZzJnV2hxNnItdw?oc=5"
           },
           {
-            "t": "권익위 \"전남 장성 송전선로 주민-한전 간 합의 중재\"",
-            "s": "연합뉴스",
-            "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kRUszVFVlUVdBVktETU1mSmJmclp1OGY1WmQ2YkQza0R3eGVpUzIyZjlHR1VjeFJLUTYwMFlqODZfSzlHTDV0aE43NzF3cEdyOTdFeFZzUXBxTC1SVFRPUNIBYEFVX3lxTE1kRUszVFVlUVdBVktETU1mSmJmclp1OGY1WmQ2YkQza0R3eGVpUzIyZjlHR1VjeFJLUTYwMFlqODZfSzlHTDV0aE43NzF3cEdyOTdFeFZzUXBxTC1SVFRPUA?oc=5"
+            "t": "'국가기간 전력망 확충' 갈등 장성군 3년여만에 풀었다",
+            "s": "넷제로뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE84SlNBRUprVjRzV0tWSzlrSERQbXpjeXhOUm1KXzJzcDJTNFcyOVhfNXJmbDFURzZrOEJsTnVUV0g3UGU1b204SFFzZENKTG4tTkoySGpSSGRTaGUwbjEwVDZVQUdUcF9tOXfSAW5BVV95cUxOaUYyQ2RYZFdlZEd1Y2p6S1A5SVBJNkFGNm9zZDhESHpuNzJWdFR0Mm0zOU00TXBjMTIzN1pjd1NMUGRtNWFRbzYtX1BuWDVtLV91MXVBRDBwb0E0eEs4OVhpY1FMREl1OFlYVDU3QQ?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "미중 무역휴전 연장",
-        "easy": "도널드 트럼프 미국 대통령이 시진핑 중국 국가주석과의 회담을 앞두고 내년 1월로 만료되는 미중 무역 휴전을 연장하겠다고 밝혔습니다. 관세 압박 속에서도 유화책을 꺼내든 건데요. 다만 반도체 분야의 갈등은 여전히 이어지고 있다는 말이에요.",
+        "title": "트럼프 미중 무역 휴전 연장",
+        "easy": "도널드 트럼프 미국 대통령이 내년 1월 만료를 앞둔 미중 무역 휴전을 연장하겠다고 공식 밝혔습니다. 구체적인 기간과 조건은 당장 밝히지 않았지만 시진핑 회담을 앞두고 관세 휴전 의지를 내비친 건데요, 뭔 소리냐면 미중 갈등 속에서도 일단 무역 마찰을 잠시 멈추는 조치가 이어질 거라는 말이에요.",
         "score": 0.6,
         "macro": [],
-        "n": 5,
+        "n": 6,
         "arts": [
           {
             "t": "미중 정상회담 앞두고 트럼프, 관세 휴전 연장 예고…반도체 갈등은 여전",
             "s": "뉴스워커",
-            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0ybzhURkhtMDJxbzVqUE9udGlDUUk3VjFVMjR2MUxnRGxPR3ZJLVBpVHBFSFo1TDhDNHJORklta0U1ZXFfNlZXY0QtcXExVURsb2VYaFlYSG1pUFV5Q1RaQXpWZnp6ekNiNDRnMHBSeV_SAXRBVV95cUxPTkFUbXY1aXNvRWNtUzBORF9VUlV5S192UkVjRWxaNVdUczdSLUMwRjB0RHFwMGh4M283V0RYSHZvRGVWX0phV2l3S2FzM1BYelF3NkZqWkowZDY1ekIyRWQzcnhpc3B1QnYwUHQtUlBzazZIcw?oc=5"
+            "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OQVRtdjVpc29FY21TME5EX1VSVXlLX3ZSRWNFbFo1V1RzN1ItQzBGMHREcXAwaHgzbzdXRFhIdm9EZVZfSmFXaXdLYXMzUFh6UXc2RmpaSjBkNjV6QjJFZDNyeGlzcHVCdjBQdC1SUHNrNkhz0gF0QVVfeXFMT05BVG12NWlzb0VjbVMwTkRfVVJVeUtfdlJFY0VsWjVXVHM3Ui1DMEYwdERxcDBoeDNvN1dEWEh2b0RlVl9KYVdpd0thczNQWHpRdzZGalpKMGQ2NXpCMkVkM3J4aXNwdUJ2MFB0LVJQc2s2SHM?oc=5"
           },
           {
-            "t": "트럼프, 내년 1월 만료되는 미·중 무역 휴전 “연장할 것”",
-            "s": "Chosunbiz",
-            "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMEJrLTZIM05hT3hZUzlpS0tCbkpEUG9jMUYwMDA1NmFxSTRiamlvcG1DZmRvQUtzREZfU0lZMU9LNjRnUE9tMWtfMzA4NElvQ2E5enlCdk1Ob3JpcjBFTEphWmFXdzVOeXhwcVBvYkJLSUtXeUhJZTk3ekFud2FqeXBiTnpFUGUza1YwMWstLXdLMnhfN3AwN1l3Uk9ad9IBsgFBVV95cUxPVHV2M1VBTHBwNWFRNzlyS3Q3UDRzeWhDYVVybi1kSTJ4YWRvODZzRnhPQlk1eXQ3ekxGWHJZYl9lb3BXM0dyNjFVRHhKNkpwWkMtNVhjSXNfaXhhTUJaS1IxN2JLclZfbU1"
+            "t": "트럼프, 美·中 무역 휴전 연장 선언…희토류·대두 협상 변수",
+            "s": "더구루",
+            "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5PYnBtMXY2SnlGb2FiWHJhS2N2SnFBZEtkd05lbk1kY2dzT0RzNnljZVZvZEZVdGh2X19MZ1RMcTBLaG5Zb09NSU9kQlFlREhhMFZ5Y1ZNejlrclRUeG1xQzdrYw?oc=5"
           },
           {
-            "t": "트럼프, 시진핑 회담 앞두고 “미ㆍ중 무역휴전 연장할 것”",
-            "s": "이투데이",
-            "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5BSFdTTVR0WU5teFNBRW1ReVQ3QlhKU1FNMGxZNE5kQlZQb29LV055dkJ4dHBSVTN2OGJzS1Zjc1ZpWXVMU05oREQtY3o4MXJMaEM0Mw?oc=5"
+            "t": "트럼프, 내년 1월 만료 미중 무역휴전 “연장할 것”…기간·조건은 밝히지 않았다",
+            "s": "위키트리",
+            "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YZkxOSXFqZl9aeWhXOVRIaTloa1lRb1dwaktwQlktLUVsV20tV0VjeXFWLWthc1dXak00aW1ONnBrT3ctV0Y0UHZCSVdfNmI4Ry14M1ZB?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "엔비디아 주가 하락",
-        "easy": "엔비디아 주가가 젠슨 황 최고경영자의 복귀 이후 얻었던 상승분을 사실상 거의 모두 반납했습니다. 인공지능 투자 불안과 자금경색 우려가 겹치면서 나스닥 등 뉴욕증시와 함께 급락세를 보였는데요. 연중 최저가에 근접하며 투자심리를 위축시키고 있다는 말이에요.",
-        "score": 0.6,
+        "title": "한국피아이엠 로봇 공급업체 선정",
+        "easy": "한국피아이엠이 미국 휴머노이드 로봇 기업의 양산 공급업체로 최종 선정되었습니다. 이 소식에 힘입어 주가가 장중 20%대 상승세를 기록하기도 했는데요, 쉽게 말하면 국내 부품사가 글로벌 로봇 시장 진출의 발판을 확실히 다졌다는 겁니다.",
+        "score": 0.55,
         "macro": [],
-        "n": 5,
-        "arts": [
-          {
-            "t": "엔비디아 주가, 젠슨 황 복귀 후 상승분 사실상 모두 반납",
-            "s": "MBC 뉴스",
-            "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Eb0t2YkY3dno4R3REV1lzeUpVMzBUZEJmbFdsUU10NVZfN2JLelRvckVkVzJfQkFjMllWdXJlTnoteUZIUkpBaU1KQnB0cTZWTC1TZEZvc2JVNVFrWjBEZVNvLXpmdkR6eW1xb2h5bUdRcDZh0gF0QVVfeXFMTnRiSEc1bXlyX2RXWkh3clk0THJCUERQSXZjdktUZlk4bnozT25rQTdnRl82cncxSkZzZmZwN0tTTjhab181elZfalplLTJVUUFhUUNZd0tnSmR6RzdhZXJpMldlMFdVMHdPeUdERllROHZVZnU?oc=5"
-          },
-          {
-            "t": "엔비디아 주가, 오늘 하락하는 이유는?",
-            "s": "Investing.com 한국어",
-            "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE53aDRhaHQxWjdZUzY1WXhDd1BIaVZvQzZidXZTSzhrNUl2ZFFBR092VXZVblhjSm56ZTkwb3NfYUpuZXc1dWNjelVjT3haNHBpYXZRcU81ZWRxaG13V2FnLWs1d292OEtLS25qN3dJTGgyUEdfOGVn?oc=5"
-          },
-          {
-            "t": "'엔스케일 쇼크' 나스닥 3%↓, 엔비디아 5%대 급락[뉴욕마감]",
-            "s": "머니투데이",
-            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vLXNpVzFaa2lJVWQ2V3RnWElwU2F1WEhxc1VxRUxNb2ZXdGxkUzNubEtaZjRqU2M3alltUTNqdzZHNTV6bFhPbGdMQ1pQZ2RPSlh0TTJqUkZWeXVHMFU4NnNLYTNET3Ny0gFuQVVfeXFMTVBmQ1QySzRiZDVoZjhDTDJYN0hKSXhXLWFpTkZTcGhJM0xUckxCd0FyT2UzdUdHa1JNdjJuY2ltNV9PeHJWSE56Sk5ucUE4ZDlNZTlYQTc0WlRoY0V3dVdWblozRXZlLXNxS2I1eHc?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "거시",
-        "title": "트럼프 연준 의장 비판",
-        "easy": "도널드 트럼프 미국 대통령이 케빈 워시 연방준비제도 의장을 직접적으로 비판하며 실망했다고 언급했습니다. 연준의 금리 인상 정책에 대해 제정신이 아니라고 강하게 불만을 드러냈는데요. 미국의 고물가 속에서도 금리 인상이 이어지면서 증시 하락과 맞물려 마찰이 빚어지고 있다는 말이에요.",
-        "score": 0.25,
-        "macro": [
-          "연준"
-        ],
         "n": 4,
         "arts": [
           {
-            "t": "트럼프 \"실망…용기 안낸다\"…워시 직접적 비판",
-            "s": "연합뉴스 마켓+",
-            "u": "https://www.yna.co.kr/view/AKR20261211035700009"
+            "t": "한국피아이엠, 美 휴머노이드 로봇 양산 공급업체 선정",
+            "s": "뉴스핌",
+            "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5FT3JzNjV4MndVb3lZNHhsaHM4Z2szaHl1WnV4eWhHVVFoU1FRcTRkR05VaXNocWthV2NXajNyZzZ3bFVtdnNmWVU1YjVJcGJ4cVRKWkRQYnJhS0hn?oc=5"
           },
           {
-            "t": "트럼프, ‘기준금리 인상’ 연준 의장에 “실망했다”",
-            "s": "KBS 뉴스",
-            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtdlVJd00tTnBGNlV4OE16WnY0N201RUdfU25vT1l0bVUzcm96dzEtVE0tNTRYS0Izc2dBWmVWZGNrZy11Zzk4ZGdBNmVvUno4TEpkZTVLR2JkWkE?oc=5"
+            "t": "한국피아이엠, 美 휴머노이드 로봇 기업 양산 공급업체로 선정",
+            "s": "팍스경제TV",
+            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBwMTR4eS11NGNVRGZnMlRoc2hSS0E1Y0N3LWpmblQ2eWRVNVdESHBOZDA3Z1Y2WlZacTQ2aU8tZ2xsbU40Z3lBMXdlckdvbTE0YldyNnVRajdHNEdTT3R6VG4wNWFqOWc?oc=5"
           },
           {
-            "t": "트럼프, 연준 금리인상 후 증시 하락에 “금리 정책 제정신 아냐”",
-            "s": "동아일보",
-            "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB0WTNNcWZWTFQ2VTQ0bER3cVpNWkFpWjNlc21BUWJJXzRLdnROM3lEMnpzbDk2Q0RBRVZiT3UtRHZfamkzZ1VYZ1VJaVVMUlV6N05BTWpKZkJyc05sVDBta1lWbjFWYmlKOW40SjlUdlhOTUHSAWZBVV95cUxONDhuNHpnVkN6c01wMWNtWWdhX1NadW15ZzY3eTBtaUZYUExoeFoxTGVYdVZMOFVLdnRGMnRVZUo2T0kwU0hwV2U5bFNsWTlhTFpjd0lrNVlZUzJCZUJkZU5PbkVGcGc?oc=5"
+            "t": "한국피아이엠 주가 장중 20%대 상승, 미국 휴머노이드 로봇 기업 양산 공급사 선정",
+            "s": "비즈니스포스트",
+            "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE41bk9pYmp4akpvSk9vMWpJa25Cd0o0Qk9XVWFTNDU4Z0VISXVCQ3puT0x6dV9ud1ViT1B5TkkxcGJvd2lGX1N3Ri1OMm5RbjFGajhuRnFVVTVadlhPeFEtTDgzbEM0LWxjZ2FZUmtHVkdOME0?oc=5"
           }
         ]
       },
       {
         "seat": "거시",
-        "title": "FOMC 후유증→3% 폭락, 불안한 CPI→1월도 인상? [김현석의 월스트리트나우]",
+        "title": "불안한 美증시에 코스피 속수무책…업종 불문 하락에 4%대 급락",
         "easy": "",
         "score": 0.1,
         "macro": [
-          "cpi",
-          "fomc"
+          "증시",
+          "코스피"
         ],
         "n": 1,
         "arts": [
           {
-            "t": "FOMC 후유증→3% 폭락, 불안한 CPI→1월도 인상? [김현석의 월스트리트나우]",
-            "s": "한국경제 증권",
-            "u": "https://www.hankyung.com/article/202612113265i"
+            "t": "불안한 美증시에 코스피 속수무책…업종 불문 하락에 4%대 급락",
+            "s": "연합뉴스 마켓+",
+            "u": "https://www.yna.co.kr/view/AKR20261211077100008"
+          }
+        ]
+      },
+      {
+        "seat": "거시",
+        "title": "월가 전문가 \"美 실질금리 지나치게 높아…연준 금리 인상은 정책 실수\" |",
+        "easy": "",
+        "score": 0.1,
+        "macro": [
+          "금리",
+          "연준"
+        ],
+        "n": 1,
+        "arts": [
+          {
+            "t": "월가 전문가 \"美 실질금리 지나치게 높아…연준 금리 인상은 정책 실수\" |",
+            "s": "연합인포맥스",
+            "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ITm1NV2pPNUlUUXpnZHY3dDl1aUR3TDRDV3hYdTlFbmtOZG1TSWRjZEF6dzVESEphTFEtUHo2aDlqeXNLc01KUVo3dF9rT2FMdDZuS0lrdE02VmtwUUIyeF92ZlBrQkN1RU1QVlU1elh4YmND?oc=5"
           }
         ]
       }
     ],
-    "source": "v2_secretary/결과/갱신/2026-12-11_1206.json"
+    "source": "v2_secretary/결과/갱신/2026-12-11_1606.json"
   },
   "flows": {
     "day": "2026-12-11",
@@ -1863,14 +1853,14 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-11",
-      "start": "2026-12-11 12:06:49",
+      "start": "2026-12-11 16:06:17",
       "by": "github",
       "where": "GitHub",
       "mode": "refresh",
       "flows_retry_exit": 0,
       "indicators_refresh_exit": 0,
-      "end": "2026-12-11 12:09:01",
-      "secs": 132,
+      "end": "2026-12-11 16:08:15",
+      "secs": 118,
       "exit": 0,
       "calls": 2,
       "result": "ok"
@@ -28055,12 +28045,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 2번 · 장부 새 줄 16개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 17.2초",
+        "line_out": "내보냄: 오늘 받기 3번 · 장부 새 줄 20개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 17.2초",
         "metrics": {
-          "in": 2,
-          "out": 16,
+          "in": 3,
+          "out": 20,
           "calls": 0,
-          "secs": 39.3,
+          "secs": 50.5,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -28535,9 +28525,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1311초 · AI 84콜 · partial · 그 뒤 낮 갱신·지표만 1번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1311초 · AI 84콜 · partial · 그 뒤 낮 갱신·지표만 2번",
         "metrics": {
-          "in": 2,
+          "in": 3,
           "out": 1,
           "calls": 84,
           "secs": 1311.0,
