@@ -1,9 +1,9 @@
 // 자동 생성 파일 (v2_secretary/export_panel.py) — 직접 수정하지 마세요.
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
-  "day": "2026-12-11",
-  "generated_at": "2026-12-11 21:11:06",
-  "made_iso": "2026-12-11T21:11:06+09:00",
+  "day": "2026-12-12",
+  "generated_at": "2026-12-12 04:35:55",
+  "made_iso": "2026-12-12T04:35:55+09:00",
   "freshness": {
     "lines": [
       "실패 단계 1개",
@@ -13,289 +13,82 @@ window.PANEL_DATA = {
     "pc_locked": "",
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
-  "refresh": {
-    "tag": "2108",
-    "made_iso": "2026-12-11T21:08:57+09:00",
-    "new": 544,
-    "news_new": 358,
-    "calls": 2,
-    "error": "",
-    "times": [
-      "1206",
-      "1606",
-      "2108"
-    ],
-    "picks": [
-      {
-        "seat": "뉴스",
-        "title": "젠슨 황 의회 출석",
-        "easy": "젠슨 황 엔비디아 최고경영자가 열흘 동안 세 번 의회에 불려 나가 질타를 받았습니다. 뭔 소리냐면 앨리스 황 관련 불륜을 안보상 판단 착오라고 해명했다는 말이에요. 장점은 의회 질의에 적극적으로 대응한다는 건데, 단점은 의회의 반응이 무척 싸늘했다는 거거든요. 쉽게 말하면 젠슨 황이 연달아 의회에 출석해 곤욕을 치른 셈이에요.",
-        "score": 0.6,
-        "macro": [],
-        "n": 7,
-        "arts": [
-          {
-            "t": "또 청문회 선 젠슨 황...“불륜은 안보상 판단 착오”",
-            "s": "서울경제",
-            "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9HckNCbmQ4UnA4VE5EV05oWG9Ra0gzTVJxUHFRLWZGT0IzVldyWFU2d0Y4VWxpQzNJUEhMVWRHbDJRUzE1LXJKWU5aNmdoWDBMbXfSAVNBVV95cUxPeWNFSHNKek9wbVE4eGpNc3hhclp3RWFRLW0teUVyU09pRGlQX29fWGFtellSdHFHbm5obmdDUGROalZ3Y19UTXVjWk9hVlhocllNMA?oc=5"
-          },
-          {
-            "t": "열흘새 세번 의회 불려나온 젠슨 황…\"불륜은 안보상 판단착오\"",
-            "s": "연합뉴스",
-            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16ejJUN3FmWjJNS2NnYm9uTlF2dmUzY0o1ZzB5eTZwcGxTcjU0aWZxT2pCbERQNU0wb19Icmw0ZTZxS0hFaEh6OXhaMWdObk04Q29GbTBLdGRjZUXSAWBBVV95cUxOOFB6QlRVSFYzeDNjc243Um03T3ZKRG0zd2hxSTlCSG15U0FvYldPU0xkX3BXcVdoM3RsajZaa1NWWjllR1RoZDR4UGZwSGoybm1JcU13MFBuRV9hMnpKMWw?oc=5"
-          },
-          {
-            "t": "열흘 새 세 번 의회 불려 나온 젠슨 황‥여야 의원들 질타",
-            "s": "MBC 뉴스",
-            "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52U195a2NWQXBCc3ZSTnZBeTlRN1RHTVBpTU8zTVdhODBYZ3lWRjRncEpRTWhxS3NUNHhPN0VOUExyc2hGVDBPNUljcVFrUkkwaVl4TVQ1dUR5bjhJM29aZDZPZGlzOU9nVzFnN2QzTmRNRnZ50gF0QVVfeXFMTXF1YnczMHhESDA5T3JmV3loUHlic21td3paUUc4ejFwcmhLdEZTNWljYWNON2pzN1pWOWpSek41d2V4Q3hiRWU2X3Vuc1Y5a2hma0FkRzZTWjZaNVQtS1QxSWE4ZTZFdnprNUI5NUV5b3hwcko?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "삼성 반도체 기술 유출 기소",
-        "easy": "대형로펌 전 대표 변호사가 3900억원이 투입된 삼성전자 반도체 기술을 빼돌려 중국에 납품하려다 공소청에 의해 구속 기소되었습니다. 뭔 소리냐면 첨단 기술이 해외로 넘어가기 직전에 덜미를 잡혔다는 말이에요. 장점은 신속한 수사로 기술 유출을 막았다는 건데, 단점은 핵심 기술 보호망에 구멍이 뚫렸다는 거거든요. 쉽게 말하면 삼성 반도체 기술을 빼돌린 전직 변호사가 재판에 넘겨진 셈이에요.",
-        "score": 0.6,
-        "macro": [],
-        "n": 7,
-        "arts": [
-          {
-            "t": "공소청, '삼성 반도체 기술 유출 혐의' 전 대형로펌 대표 구속기소",
-            "s": "매일일보",
-            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1PWDAyY29RYjFKTF9iWGUtV0V4dTdLU2VDd0Zsc19IMzZKcTltTlptcThRYTAxUFhNQ0l6aGdvdHZoT0hTTUNkV1pBSlhCeE5Id3pqblR5YU45aUNXNTJlSmJPdmI?oc=5"
-          },
-          {
-            "t": "삼성 반도체 기술 유출 혐의 변호사 구속 기소",
-            "s": "법률신문",
-            "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8wcnhlb2hOT2N5c3JaODUxeGdhTW9EMjNDZ2NMVER4UEFtZTBRMDRUdUdLQWNnZWx2QmxXOVR2SXBSX0JMNTVENW1rOGtWYkJsbENHRmFQZ1FlR3pYUG1VZ2JLNVdZZ2NrNXZsbWx30gFyQVVfeXFMTTgwWlhmOFBLTXdfblV4NUtPRHJYeWZiVHVNUWVYQlZyMEV6NmZaN1dmOG1WSi1lUDRrN2pVaEd1OXZiTHpsSVNCS0xUaDZHWlJORzdOcmhndzF0c3lFTzk3dGdISDF0RURZUzlBeGdqTFlB?oc=5"
-          },
-          {
-            "t": "삼성전자·반도체 기술 빼돌려 SK하이닉스 납품 시도…대륙아주 전 대표 구속기소",
-            "s": "대한경제",
-            "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5EZDM0bjlnTElIRy1nd0RWWFBGQ2NaNk9EVnNHLVBxd29ZUDl6VElNMkYtckpucTA2UE42cTNwVzdsUzllY1JPMHdfd29sRk5NSWdVUFRZWVliS3RuYkRnQ2ZubjZKUjJ0VEFDR3FKbkplWWpR?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "미중 무역 휴전 연장",
-        "easy": "도널드 트럼프 미국 대통령이 중국과의 무역 휴전을 연장하겠다고 밝혔습니다. 뭔 소리냐면 내년 1월 만료되는 관세 충돌을 방지하겠다는 말이에요. 장점은 무역 불확실성이 줄어든다는 건데, 단점은 희토류나 대두 협상 같은 변수가 여전히 남아있다는 거거든요. 쉽게 말하면 미중 갈등 속에서도 무역 휴전이 이어질 전망이라는 겁니다.",
-        "score": 0.6,
-        "macro": [],
-        "n": 6,
-        "arts": [
-          {
-            "t": "미중 정상회담 앞두고 트럼프, 관세 휴전 연장 예고…반도체 갈등은 여전",
-            "s": "뉴스워커",
-            "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OQVRtdjVpc29FY21TME5EX1VSVXlLX3ZSRWNFbFo1V1RzN1ItQzBGMHREcXAwaHgzbzdXRFhIdm9EZVZfSmFXaXdLYXMzUFh6UXc2RmpaSjBkNjV6QjJFZDNyeGlzcHVCdjBQdC1SUHNrNkhz0gF0QVVfeXFMT05BVG12NWlzb0VjbVMwTkRfVVJVeUtfdlJFY0VsWjVXVHM3Ui1DMEYwdERxcDBoeDNvN1dEWEh2b0RlVl9KYVdpd0thczNQWHpRdzZGalpKMGQ2NXpCMkVkM3J4aXNwdUJ2MFB0LVJQc2s2SHM?oc=5"
-          },
-          {
-            "t": "도널드 트럼프 미국 대통령은 중국과의 무역 휴전을 연장하겠다고 밝혔습니다.",
-            "s": "Vietnam.vn",
-            "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZVNjdjRURE5tRzlnRXQ4MUw3N0J2WFBQQjBWTHp1QTZIcEUtWTR3WExMbFEyMmUzUVVXQ1B6OVI0MkFGMVROaW9fMkhYdW56d2R1TndtQXU1YlhlRWwwVExEbnAySk9qY3M3bHJtZWJSUkJOSXlUeHI3WHNzandXMEtVQUZmVXp0ZUw0Zm44RVEyZmtwOHJLajExd0RTS2oybTlnTkVObw?oc=5"
-          },
-          {
-            "t": "트럼프, 시진핑 회담 앞두고 “미ㆍ중 무역휴전 연장할 것”",
-            "s": "이투데이",
-            "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5BSFdTTVR0WU5teFNBRW1ReVQ3QlhKU1FNMGxZNE5kQlZQb29LV055dkJ4dHBSVTN2OGJzS1Zjc1ZpWXVMU05oREQtY3o4MXJMaEM0Mw?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "장성 송전선로 갈등 합의",
-        "easy": "국민권익위원회의 중재로 전남 장성군의 345kV 송전선로 주민과 한전 간의 집단 갈등이 3년 만에 해결되었습니다. 뭔 소리냐면 주민 제안 노선이 확정되고 지중화 구간이 확대되었다는 말이에요. 장점은 오랜 지역 갈등이 원만히 해소되었다는 건데, 단점은 지중화 등으로 인해 비용 부담이 늘어난다는 거거든요. 쉽게 말하면 권익위 중재로 장성 송전선로 갈등이 3년 만에 풀린 셈이에요.",
-        "score": 0.55,
-        "macro": [],
-        "n": 4,
-        "arts": [
-          {
-            "t": "'국가기간 전력망 확충' 갈등 장성군 3년여만에 풀었다",
-            "s": "넷제로뉴스",
-            "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE84SlNBRUprVjRzV0tWSzlrSERQbXpjeXhOUm1KXzJzcDJTNFcyOVhfNXJmbDFURzZrOEJsTnVUV0g3UGU1b204SFFzZENKTG4tTkoySGpSSGRTaGUwbjEwVDZVQUdUcF9tOXfSAW5BVV95cUxOaUYyQ2RYZFdlZEd1Y2p6S1A5SVBJNkFGNm9zZDhESHpuNzJWdFR0Mm0zOU00TXBjMTIzN1pjd1NMUGRtNWFRbzYtX1BuWDVtLV91MXVBRDBwb0E0eEs4OVhpY1FMREl1OFlYVDU3QQ?oc=5"
-          },
-          {
-            "t": "장성 345kV 송전선로, 주민 제안 노선 확정···지중화 구간 확대",
-            "s": "대한전문건설신문",
-            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0U0ZJVHY1Y3BxdENYQmQtUUhyREVCeG9fcHE3Xzlyc1oxcjhmZHhiZUQ0dTZ3LWx4VF9BeWVMQzVaUnBZWXBmem5BWm1fVFdxM1MwLWZQd3E4bjloNkFxTUNzOWQ5UUtBRFNQatIBbEFVX3lxTFA0U0ZJVHY1Y3BxdENYQmQtUUhyREVCeG9fcHE3Xzlyc1oxcjhmZHhiZUQ0dTZ3LWx4VF9BeWVMQzVaUnBZWXBmem5BWm1fVFdxM1MwLWZQd3E4bjloNkFxTUNzOWQ5UUtBRFNQag?oc=5"
-          },
-          {
-            "t": "권익위 \"장성군 송전선로 집단 갈등 중재…국가기간 전력망 확충 속도\"",
-            "s": "뉴시스",
-            "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9NYlZyclN4bGNkRXVXdTNXVkptbV92bmoxM3l2bG9ybXVBcHhWeHBpb005aXd4Ym4xVzZXblFSQ2lyTkVnQkNqQ3dlbVpJbXh0c1ZPUFhUOGh4eEl5RDlxONIBeEFVX3lxTE4zWFZMclE4cURvMVNnb0loNnBjZ2pWTlZYQWxWSmRIRDZqUFkxTmJwbmJlWDVUSXpOdmw4YnNfYWNDclVmQ1pOa2U0WGJ2bWRBbDM5a0J6RGFSUzdsUjk4cVp1WEgtbHdkeDYzMm9rZzJnV2hxNnItdw?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "엔비디아 AI칩 판매 대신 임대",
-        "easy": "엔비디아가 AI 반도체 판매 대신 임대하는 방식을 추진하며 공급망 변화에 나섰습니다. 뭔 소리냐면 네오클라우드의 자금난을 완화하고 밀수를 막으려는 목적이라는 말이에요. 장점은 고객사의 초기 자금 부담을 줄여준다는 건데, 단점은 매출 구조가 렌탈 중심으로 바뀌어 단기 실적에 영향을 줄 수 있다는 거거든요. 쉽게 말하면 젠슨 황의 구상에 따라 엔비디아가 칩 임대 방식으로 선회한 셈이에요.",
-        "score": 0.55,
-        "macro": [],
-        "n": 4,
-        "arts": [
-          {
-            "t": "엔비디아, AI 반도체 판매 대신 임대 추진…네오클라우드 자금난 완화하나 |",
-            "s": "연합인포맥스",
-            "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fMjkyXzRRN1B6aGFyN1dYNTkxMlJZX3ctMGxZRVJEN2ZpalJ6d01JVVJRcGtVNk9admJ5b0VZNWhFczI1Rm1fTUVRNzRtc2hHdERGaktkOWFmenVGdzZobUgxeS1JRmt1M2poczhrZ0Z4bDVn?oc=5"
-          },
-          {
-            "t": "젠슨 황 ‘바람’이 불러온 AI 반도체 변화의 바람... 엔비디아, AI칩 판매 대신 임대",
-            "s": "조선일보",
-            "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOLXZreUdKSHNYVUhWYkZtTVVVUUFYVm1HcHVhNXdfdnFsUXY5Q1hPSVkxakZ4ckszcFZSRWZnU0JBVTdTeGl2ejd5bWNpYzYxUFh0M1I1VWxBV2VhOHRGXzVVUDdwVnVQZzctTUxZQW1lU1dNMnNWLXRQbDNqSWZQeFk5SQ?oc=5"
-          },
-          {
-            "t": "中 밀수 막으려…엔비디아, AI 서버 소유권 끝까지 쥔다",
-            "s": "매일경제",
-            "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBkX21QQnJkcGE3ZFllcUMzczk3eFpSOEVmQWVyaXRjbXlDR25XS1M3dWFOa1ZTSDc0ZExFNk1uRVRobzF5S21tbXF4ZGxiQQ?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "거시",
-        "title": "연준 기준금리 0.25%p 인상",
-        "easy": "미국 연방준비제도가 만장일치로 기준금리를 0.25%p 인상하며 내년에도 두 차례 추가 인상을 시사했습니다. 뭔 소리냐면 물가가 쉽게 잡히지 않아 긴축 기조를 유지하겠다는 말이에요. 장점은 인플레이션을 억제할 수 있다는 건데, 단점은 실질금리가 높아져 서민 경제와 증시에 부담을 준다는 거거든요. 쉽게 말하면 연준이 금리를 또 올리고 내년 추가 인상까지 예고한 셈이에요.",
-        "score": 0.2,
-        "macro": [
-          "기준금리",
-          "연준"
-        ],
-        "n": 3,
-        "arts": [
-          {
-            "t": "연준 3개월만에 또 0.25%p 금리 인상",
-            "s": "VOA 한국어 홈페이지",
-            "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBsdXI0akJOOV9nOWpmdnBoa0RvMEdtLWJ4azQtZzVFWjdIbEwtcVNSNGNZamp3SVZhMXpYeUUwU0Vwemw4TGxuYXNZNjlpWW1WSVpGV29td1FJY29vUUNQQ0Fn0gFkQVVfeXFMUF84SlFvN2Jid2JSOVdDTEpNN1Z6Q2lEeGF4VUY5SFVmM0hiVE9fXzlqZFpGTjRsR2F6TzY3ckxKNEJGb2dtVXpsLUdZamdKWVFObzFTanJiaU92ZlFTS3hrTTgwNA?oc=5"
-          },
-          {
-            "t": "美 연준, 만장일치로 금리 0.25%p 인상… 내년에도 두 차례 추가 인상 시사",
-            "s": "조선일보",
-            "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUDd0OXdTYl9lNFFONXYtOUZFaFRGVlNfaHhjdjJQRDl6SkdqaFluQ0Z6UkpUXzZPVlllUEJxZ29zT1lxdEVDV1BPd1FQaTViWFZFdXNOQ3VoNnBZNHVfckNDYUNadXplTFZ6bHFHeXRpS0dRLWlib0pSU0hkaC16YzNNUFpqMldy?oc=5"
-          },
-          {
-            "t": "미국 연준, 기준금리 0.25%p 인상‥내년 2차례 추가 인상 시사",
-            "s": "MBC 뉴스",
-            "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBkWDdwcGpHQ0lMWmhyWnc0S0VPQVctZkJVendrMk02Qkk5RFBUUjJuZXNnZFZrQW5FZzRBbkphbUpHYkZrTnNuSnVrLTFPd3dveXQxMUF6WmVReFdPbnVHa014clJoMkRveWNSS2ltM0prVnpu0gF0QVVfeXFMUHl1TEZVWUxuTWRkMFl3ajVaTWpXUDdrVlVpR0wtaGdtY0hNbC10MUVDakxFUXlZaGYwdFRVV2lUbmhwanBMakRkQURHeExCUlEyWmljUDJndFpUVkhJUElMZnRoSHJVWjlIamhoU3BBRW9ZMUw?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "거시",
-        "title": "미 증시, 연준의 추가 금리 인상 두 차례 견딜까…UBS 분석",
-        "easy": "",
-        "score": 0.1,
-        "macro": [
-          "금리",
-          "연준",
-          "증시"
-        ],
-        "n": 1,
-        "arts": [
-          {
-            "t": "미 증시, 연준의 추가 금리 인상 두 차례 견딜까…UBS 분석",
-            "s": "Investing.com 한국어",
-            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1lMk9Ec29KSUpHMF9fQ25LVFEyc1I3VTlVWXhvYXI2Z0ZoWE4xN29TbnV2bV91b0Q2cngtYzBtN0dtb0ZMVEFReTFDUHZmYlZtSXVxWWpnMTZuU0llakI4T0VKSzVZMEV3ZUxwbWRoaEg?oc=5"
-          }
-        ]
-      }
-    ],
-    "source": "v2_secretary/결과/갱신/2026-12-11_2108.json"
-  },
+  "refresh": {},
   "flows": {
-    "day": "2026-12-11",
+    "day": "2026-12-12",
     "same_day": true,
-    "model": "gemini-3.6-flash",
-    "secs": 386.3,
-    "problems": [
-      "흐름1 팩트 검사: 인과 '에 힘입어': 근거에 없는 인과(지어냄) — 한국은행 발표에 따르면 실질 GDP 성장률이 지속되는 가운데, 인베스팅 "
-    ],
-    "n_cards": 291,
+    "model": "gemini-3.8-flash",
+    "secs": 114.7,
+    "problems": [],
+    "n_cards": 306,
     "flows": [
       {
-        "title": "미 연준 금리 인상 불확실성 해소와 AI 반도체 수출 강세의 거시 흐름",
+        "title": "미 연준 기준금리 인상 단행과 안전자산 선호에 따른 국채 및 증시 변동성",
         "steps": [
           {
             "kind": "팩트",
-            "text": "연준이 석 달 만에 다시 기준금리를 0.25%p 인상하여 연 4.00~4.25%가 되었으며, 점도표를 통해 내년 금리 정책 불확실성이 상두분 해소되었다.",
+            "text": "미 연준이 기준금리를 0.25%p 인상하여 기준금리 상단이 4.25%로 결정되었다.",
             "refs": [
+              {
+                "day": "2026-12-10",
+                "kind": "뉴스 사건",
+                "grade": "복수 보도",
+                "fact": "미 연준이 기준금리를 0.25%p 인상하여 4.00~4.25%가 되었다."
+              },
               {
                 "day": "2026-12-10",
                 "kind": "뉴스 사건",
                 "grade": "복수 보도",
                 "fact": "연준이 석 달 만에 다시 금리를 인상하여 기준금리가 0.25%p 오른 연 4.00~4.25%가 됐다."
-              },
-              {
-                "day": "2026-12-10",
-                "kind": "뉴스 사건",
-                "grade": "한 매체 보도",
-                "fact": "美 기준금리가 오늘 새벽 결정되며 인상이 유력하다."
-              },
-              {
-                "day": "2026-12-10",
-                "kind": "뉴스 사건",
-                "grade": "한 매체 보도",
-                "fact": "오늘밤 美 금리 인상보다 중요한 숫자인 점도표로 내년 금리를 읽는 것에 대한 내용이다."
               }
             ]
           },
           {
             "kind": "팩트",
-            "text": "한국은행 발표에 따르면 실질 GDP 성장률이 지속되는 가운데, 인베스팅 경제 보도에 따르면 한국의 3분기 GDP 성장률이 AI 반도체 수출 강세에 힘입어 상향 수정되었으나 한국은행 총재는 긴축 기조 유지를 밝혔다.",
+            "text": "연합뉴스 경제 보도에 따르면 국고채 금리가 위험회피 심리 속에 하락하고 증시가 급락했다.",
             "refs": [
               {
-                "day": "2026-12-09",
-                "kind": "보도자료",
-                "grade": "공식",
-                "fact": "2026년 3/4분기 실질 국내총생산은 전기 대비 1.1% 성장했고 전년 동기 대비 3.5% 성장했다."
-              },
-              {
-                "day": "2026-12-10",
+                "day": "2026-12-11",
                 "kind": "뉴스 사건",
                 "grade": "한 매체 보도",
-                "fact": "한국 3분기 GDP 성장률이 AI 반도체 수출 강세로 상향 수정됐다."
-              },
-              {
-                "day": "2026-12-08",
-                "kind": "뉴스 사건",
-                "grade": "복수 보도",
-                "fact": "한은총재가 반도체 호황에도 K자형 경제가 뚜렷하며 긴축을 유지한다고 밝혔다."
+                "fact": "국고채 금리 위험회피 속 하락…AI 투자 불안에 증시 급락"
               }
             ]
           },
           {
             "kind": "팩트",
-            "text": "매일경제 증권 보도에 따르면 미 연준 금리 인상 결정 불확실성 해소와 미국 반도체주 강세에 힘입어 코스피가 반도체 대형주 중심으로 상승세를 나타냈다.",
+            "text": "복수 보도에 따르면 인공지능 자금 우려로 SK하이닉스가 8%대 폭락하고 코스피가 5%대 급락 마감했다.",
             "refs": [
               {
-                "day": "2026-12-10",
-                "kind": "뉴스 사건",
-                "grade": "한 매체 보도",
-                "fact": "미국 금리 인상이 예상 수준대로 결정되었으며 마이크론발 반도체 랠리가 나타났습니다."
-              },
-              {
-                "day": "2026-12-10",
+                "day": "2026-12-11",
                 "kind": "뉴스 사건",
                 "grade": "복수 보도",
-                "fact": "미국 반도체주 강세에 힘입어 삼성전자가 2.4%, SK하이닉스가 3.1% 상승하며 마감했습니다."
-              },
+                "fact": "인공지능 돈가뭄 공포로 SK하이닉스가 8%대 폭락하고 코스피가 5%대 급락 마감했다."
+              }
+            ]
+          },
+          {
+            "kind": "팩트",
+            "text": "미국 연준 쿡(Cook) 이사의 연설에 따르면 연준은 가상의 충격을 가정한 시나리오 분석을 심화하고 있다.",
+            "refs": [
               {
-                "day": "2026-12-10",
-                "kind": "뉴스 사건",
-                "grade": "한 매체 보도",
-                "fact": "코스피가 미국 반도체 훈풍과 FOMC 불확실성 해소에 힘입어 5400선에서 개장했습니다."
-              },
-              {
-                "day": "2026-12-10",
-                "kind": "뉴스 사건",
-                "grade": "복수 보도",
-                "fact": "코스피는 반도체 강세에 1.7% 상승해 5,351선에 마감했다 (1%)"
+                "day": "2026-12-11",
+                "kind": "연준 연설",
+                "grade": "기관 의견",
+                "fact": "또한 연준은 전통적인 전망 방식에 머무르지 않고 가상의 충격을 가정해 살펴보는 시나리오 분석을 깊게 파고들고 있습니다."
               }
             ]
           },
           {
             "kind": "추정·연결",
-            "text": "미 연준의 기준금리 인상이 시장의 예상 범위 내에서 결정되어 정책 불확실성이 제거됨에 따라, AI 반도체 수출이 견인하는 국내 거시경제 성장세를 기반으로 국내 증시의 반등 동력이 유지되는 것으로 판단된다.",
+            "text": "미 연준의 기준금리 인상 발표와 금융 불확실성 시나리오 점검이 복합적으로 작용하여 채권 시장 내 안전자산 쏠림과 주식 시장 위험자산 회피를 촉발했다.",
             "refs": [
+              {
+                "day": "2026-12-10",
+                "kind": "뉴스 사건",
+                "grade": "복수 보도",
+                "fact": "미 연준이 기준금리를 0.25%p 인상하여 4.00~4.25%가 되었다."
+              },
               {
                 "day": "2026-12-10",
                 "kind": "뉴스 사건",
@@ -303,50 +96,61 @@ window.PANEL_DATA = {
                 "fact": "연준이 석 달 만에 다시 금리를 인상하여 기준금리가 0.25%p 오른 연 4.00~4.25%가 됐다."
               },
               {
-                "day": "2026-12-10",
+                "day": "2026-12-11",
                 "kind": "뉴스 사건",
-                "grade": "한 매체 보도",
-                "fact": "한국 3분기 GDP 성장률이 AI 반도체 수출 강세로 상향 수정됐다."
+                "grade": "복수 보도",
+                "fact": "인공지능 돈가뭄 공포로 SK하이닉스가 8%대 폭락하고 코스피가 5%대 급락 마감했다."
               },
               {
-                "day": "2026-12-10",
+                "day": "2026-12-11",
                 "kind": "뉴스 사건",
                 "grade": "한 매체 보도",
-                "fact": "코스피가 미국 반도체 훈풍과 FOMC 불확실성 해소에 힘입어 5400선에서 개장했습니다."
+                "fact": "국고채 금리 위험회피 속 하락…AI 투자 불안에 증시 급락"
+              },
+              {
+                "day": "2026-12-11",
+                "kind": "연준 연설",
+                "grade": "기관 의견",
+                "fact": "또한 연준은 전통적인 전망 방식에 머무르지 않고 가상의 충격을 가정해 살펴보는 시나리오 분석을 깊게 파고들고 있습니다."
               }
             ]
           }
         ],
-        "counter": "일부 증권사 리포트 및 보도에서는 FOMC의 매파적 점도표 확인이나 엔비디아 관련 불확실성이 증시 상방을 제약할 수 있다는 우려도 제기되었다.",
+        "counter": "뉴시스 보도에 따르면 미 연준이 금리를 올렸으나 향후 인하로 전환할 것이라는 김영익 교수의 전망도 제기되었다.",
         "same_dart": [
-          "코닉오토메이션 단일판매ㆍ공급계약체결: 반도체 클린 물류 자동화 시스템 공급 계약 (매출 대비 36.5%)",
           "에스티아이 단일판매ㆍ공급계약체결: 반도체 제조장비 공급 삼성전자 (매출 대비 29.4%)",
           "테스 단일판매ㆍ공급계약체결(자율공시): 반도체 제조장비 SK하이닉스 (매출 대비 5.24%)"
         ],
         "claims": [
           {
-            "claim": "미 연준 금리 결정 불확실성 해소 및 AI 반도체 수출 호조로 코스피 지수가 14일 후 +1.5% 이상 상승할 것이다.",
-            "measure": "코스피",
+            "claim": "미 연준의 금리 인상 후폭풍과 안전자산 선호 심리로 국고채 3년 금리가 추가 하락할 것이다.",
+            "measure": "국고채 3년 금리",
             "baseline": "없음",
-            "win_if": "+1.5% 이상 상승",
+            "win_if": "-0.10%p 이상 하락",
             "after_days": 14,
             "reader": "읽음"
           }
         ]
       },
       {
-        "title": "HBM 및 AI 반도체 수주 공시 확대와 2027년 장기 호황 전망",
+        "title": "반도체 제조장비 대규모 공급계약 체결 및 후공정 패키징 설비 확충",
         "steps": [
           {
             "kind": "팩트",
-            "text": "에스티아이는 12월 7일 삼성전자와 매출액 대비 29.4% 규모의 반도체 제조장비 공급계약을 체결하였고, 테스는 SK하이닉스와 매출액 대비 5.24% 규모의 공급계약을 체결했다고 공시했다.",
+            "text": "에스티아이는 12월 7일 삼성전자와 최근 매출액 대비 29.4%에 해당하는 반도체 제조장비 공급계약을 체결했다고 공시했다.",
             "refs": [
               {
                 "day": "2026-12-07",
                 "kind": "공시",
                 "grade": "공식",
                 "fact": "에스티아이 단일판매ㆍ공급계약체결: 반도체 제조장비 공급 삼성전자 (매출 대비 29.4%)"
-              },
+              }
+            ]
+          },
+          {
+            "kind": "팩트",
+            "text": "테스는 12월 7일 SK하이닉스와 최근 매출액 대비 5.24%에 해당하는 반도체 제조장비 공급계약을 체결했다고 공시했다.",
+            "refs": [
               {
                 "day": "2026-12-07",
                 "kind": "공시",
@@ -357,49 +161,49 @@ window.PANEL_DATA = {
           },
           {
             "kind": "팩트",
-            "text": "메리츠증권은 AI 시대의 강력한 메모리 수요와 공급 부족을 바탕으로 2027년 반도체 시장 및 소재·장비 산업이 신규 공장 가동에 힘입어 역대 최대 호황기를 맞이할 것으로 전망했다.",
+            "text": "FA저널 보도에 따르면 디아이티가 SK하이닉스로부터 478억 8,000만 원 규모의 반도체 제조장비를 수주했다.",
             "refs": [
               {
-                "day": "2026-12-09",
-                "kind": "리포트",
-                "grade": "기관 의견",
-                "fact": "메리츠증권은 AI 시대의 강력한 수요와 메모리 부족 현상을 바탕으로 2027년 반도체 시장의 장기 호황과 주요 기업들의 실적 성장을 전망했다."
-              },
-              {
-                "day": "2026-12-09",
-                "kind": "리포트",
-                "grade": "기관 의견",
-                "fact": "메리츠증권은 2027년 반도체 소재와 장비 산업이 신규 공장 가동과 물량 증가에 힘입어 역대 최대 호황기를 맞이할 것으로 전망했다."
-              },
-              {
-                "day": "2026-12-09",
-                "kind": "리포트",
-                "grade": "기관 의견",
-                "fact": "메리츠증권은 AI 인프라 투자 확대에 따른 전기전자 및 IT 부품 시장의 수요 집중과 공급 부족, 그리고 관련 하드웨어 업체의 실적 성장세를 분석했다고 밝혔다."
+                "day": "2026-12-11",
+                "kind": "뉴스 사건",
+                "grade": "한 매체 보도",
+                "fact": "디아이티가 SK하이닉스에서 478억8,000만원 규모의 반도체 제조장비를 수주했다."
               }
             ]
           },
           {
             "kind": "팩트",
-            "text": "미국 반도체주 강세에 힘입어 삼성전자와 SK하이닉스 주가가 상승했으나, 데일리25 보도에 따르면 양사의 목표주가 전망치가 크게 갈리는 등 시장의 시각차도 존재한다.",
+            "text": "복수 보도에 따르면 SK하이닉스는 말레이시아에 범용 메모리 패키징 및 후공정 공장을 건설한다.",
             "refs": [
-              {
-                "day": "2026-12-09",
-                "kind": "뉴스 사건",
-                "grade": "한 매체 보도",
-                "fact": "삼성전자와 SK하이닉스의 목표주가 전망치가 각각 23만 대 59만원, 160만 대 380만원으로 크게 갈렸다."
-              },
               {
                 "day": "2026-12-10",
                 "kind": "뉴스 사건",
                 "grade": "복수 보도",
-                "fact": "미국 반도체주 강세에 힘입어 삼성전자가 2.4%, SK하이닉스가 3.1% 상승하며 마감했습니다."
+                "fact": "SK하이닉스가 말레이시아에 범용 메모리 패키징 및 후공정 공장을 건설합니다."
+              },
+              {
+                "day": "2026-12-11",
+                "kind": "뉴스 사건",
+                "grade": "복수 보도",
+                "fact": "SK하이닉스가 범용 메모리 공장을 말레이시아에 건설한다."
+              }
+            ]
+          },
+          {
+            "kind": "팩트",
+            "text": "하나증권은 반도체 테스트 소켓 판가 인상 협의가 완료되어 20~30% 수준의 인상이 이루어졌다고 밝혔다.",
+            "refs": [
+              {
+                "day": "2026-12-12",
+                "kind": "리포트",
+                "grade": "기관 의견",
+                "fact": "하나증권은 테스트 소켓 또한 판가 인상 협의가 끝났다고 밝혔는데 제품별로 차이는 있지만 2~30% 수준의 유의미한 인상이 이루어졌다는 파악입니다."
               }
             ]
           },
           {
             "kind": "추정·연결",
-            "text": "메모리 주요 기업향 실질 반도체 장비 공급계약 공시는 증권가가 제시한 2027년 반도체·HBM 장기 호황 전망을 뒷받침하는 직접적인 실적 근거로 작동하고 있다.",
+            "text": "에스티아이와 테스의 장비 공급 공시 및 디아이티의 추가 수주, SK하이닉스의 해외 후공정 팹 투자가 겹치며 반도체 소부장 밸류체인의 실질 수주 모멘텀이 강화되고 있다.",
             "refs": [
               {
                 "day": "2026-12-07",
@@ -414,153 +218,78 @@ window.PANEL_DATA = {
                 "fact": "테스 단일판매ㆍ공급계약체결(자율공시): 반도체 제조장비 SK하이닉스 (매출 대비 5.24%)"
               },
               {
-                "day": "2026-12-09",
-                "kind": "리포트",
-                "grade": "기관 의견",
-                "fact": "메리츠증권은 AI 시대의 강력한 수요와 메모리 부족 현상을 바탕으로 2027년 반도체 시장의 장기 호황과 주요 기업들의 실적 성장을 전망했다."
+                "day": "2026-12-10",
+                "kind": "뉴스 사건",
+                "grade": "복수 보도",
+                "fact": "SK하이닉스가 말레이시아에 범용 메모리 패키징 및 후공정 공장을 건설합니다."
               },
               {
-                "day": "2026-12-09",
+                "day": "2026-12-11",
+                "kind": "뉴스 사건",
+                "grade": "복수 보도",
+                "fact": "SK하이닉스가 범용 메모리 공장을 말레이시아에 건설한다."
+              },
+              {
+                "day": "2026-12-11",
+                "kind": "뉴스 사건",
+                "grade": "한 매체 보도",
+                "fact": "디아이티가 SK하이닉스에서 478억8,000만원 규모의 반도체 제조장비를 수주했다."
+              },
+              {
+                "day": "2026-12-12",
                 "kind": "리포트",
                 "grade": "기관 의견",
-                "fact": "메리츠증권은 2027년 반도체 소재와 장비 산업이 신규 공장 가동과 물량 증가에 힘입어 역대 최대 호황기를 맞이할 것으로 전망했다."
+                "fact": "하나증권은 테스트 소켓 또한 판가 인상 협의가 끝났다고 밝혔는데 제품별로 차이는 있지만 2~30% 수준의 유의미한 인상이 이루어졌다는 파악입니다."
               }
             ]
           }
         ],
-        "counter": "복수 보도 및 조선일보 보도에 따르면 반도체 고점론과 함께 SK하이닉스의 자사주 매입 종료에 따른 수급 공백 우려도 존재한다.",
+        "counter": "한국경제 증권 보도에 따르면 증권가가 반도체 고점론을 반영하여 삼성전자와 SK하이닉스의 실적 전망치를 하향 조정했다.",
         "same_dart": [
           "코닉오토메이션 단일판매ㆍ공급계약체결: 반도체 클린 물류 자동화 시스템 공급 계약 (매출 대비 36.5%)"
         ],
         "claims": [
           {
-            "claim": "삼성전자와 SK하이닉스향 장비 공급계약을 공시한 에스티아이와 테스의 평균 수익률이 30일 후 코스피 대비 +3%p 이상 상회할 것이다.",
+            "claim": "삼성전자 및 SK하이닉스와의 대규모 장비 공급 계약을 체결한 에스티아이와 테스는 코스닥 시장 대비 초과 수익을 기록할 것이다.",
             "measure": "에스티아이, 테스",
-            "baseline": "코스피",
-            "win_if": "measure 평균 수익률이 baseline보다 +3%p 이상",
+            "baseline": "코스닥",
+            "win_if": "measure 평균 수익률이 baseline보다 +3.0%p 이상",
             "after_days": 30,
             "reader": "읽음"
           }
         ]
       },
       {
-        "title": "전력망 병목 갈등 속 AI 데이터센터발 전력기기·전선 수요 본격화",
+        "title": "휴머노이드 로봇 규제 완화와 대기업 생산라인 도입 가시화에 따른 부품 수혜",
         "steps": [
           {
             "kind": "팩트",
-            "text": "정부와 한국전력이 3.9GW 송전 난항을 해결하기 위해 전력망특별법 절차를 추진하며 동서울변환소 증설을 강행하고 있으나 주민투표 부결 등 지역 갈등으로 착공이 지연되고 있다.",
-            "refs": [
-              {
-                "day": "2026-12-08",
-                "kind": "뉴스 사건",
-                "grade": "복수 보도",
-                "fact": "동서울변환소 증설 사업이 주민투표 부결로 인해 착공이 지연되고 있다."
-              },
-              {
-                "day": "2026-12-10",
-                "kind": "뉴스 사건",
-                "grade": "복수 보도",
-                "fact": "정부와 한전이 3.9GW 송전 난항을 해결하기 위해 전력망특별법 절차를 추진하며 동서울변환소 증설을 강행합니다."
-              }
-            ]
-          },
-          {
-            "kind": "팩트",
-            "text": "폴리뉴스 보도에 따르면 가온전선이 미국 AI 데이터센터에 1340억원 규모의 전력설비를 공급하기로 계약했으며, 중기이코노미 보도에 따르면 K-전력기기 수출은 데이터센터 확산으로 5년 새 2배 급증했다.",
-            "refs": [
-              {
-                "day": "2026-12-10",
-                "kind": "뉴스 사건",
-                "grade": "한 매체 보도",
-                "fact": "가온전선이 미국 AI 데이터센터에 1340억원 규모의 전력설비를 공급합니다."
-              },
-              {
-                "day": "2026-12-10",
-                "kind": "뉴스 사건",
-                "grade": "한 매체 보도",
-                "fact": "산업 전기화와 데이터센터 확산으로 인해 K-전력기기 수출이 5년 새 2배 껑충 뛰었습니다."
-              }
-            ]
-          },
-          {
-            "kind": "팩트",
-            "text": "유안타증권은 AI 데이터센터 투자 확대에 따라 해저케이블 사업 가치가 부각되는 케이티의 현황을 분석했고, 녹색경제신문 보도에 따르면 GS는 동해 AI 데이터센터 착공을 시작했다.",
-            "refs": [
-              {
-                "day": "2026-12-10",
-                "kind": "리포트",
-                "grade": "기관 의견",
-                "fact": "유안타증권은 인공지능 데이터 센터 투자 확대에 따라 해저케이블 사업 가치가 부각되고 있는 케이티의 현황과 향후 계획을 분석했다."
-              },
-              {
-                "day": "2026-12-11",
-                "kind": "뉴스 사건",
-                "grade": "한 매체 보도",
-                "fact": "GS가 동해 AI 데이터센터 착공을 시작했으며 전력 공급이 남은 변수로 지목되었습니다."
-              }
-            ]
-          },
-          {
-            "kind": "추정·연결",
-            "text": "국내 송전망 증설 갈등에도 불구하고, 글로벌 AI 데이터센터 건설 가속화에 따른 전력 및 전선 설비 수주가 국내 전력기기·통신 인프라 기업들의 실질적인 공급 계약으로 구체화되고 있다.",
-            "refs": [
-              {
-                "day": "2026-12-10",
-                "kind": "뉴스 사건",
-                "grade": "복수 보도",
-                "fact": "정부와 한전이 3.9GW 송전 난항을 해결하기 위해 전력망특별법 절차를 추진하며 동서울변환소 증설을 강행합니다."
-              },
-              {
-                "day": "2026-12-10",
-                "kind": "뉴스 사건",
-                "grade": "한 매체 보도",
-                "fact": "가온전선이 미국 AI 데이터센터에 1340억원 규모의 전력설비를 공급합니다."
-              },
-              {
-                "day": "2026-12-10",
-                "kind": "뉴스 사건",
-                "grade": "한 매체 보도",
-                "fact": "산업 전기화와 데이터센터 확산으로 인해 K-전력기기 수출이 5년 새 2배 껑충 뛰었습니다."
-              },
-              {
-                "day": "2026-12-10",
-                "kind": "리포트",
-                "grade": "기관 의견",
-                "fact": "유안타증권은 인공지능 데이터 센터 투자 확대에 따라 해저케이블 사업 가치가 부각되고 있는 케이티의 현황과 향후 계획을 분석했다."
-              }
-            ]
-          }
-        ],
-        "counter": "녹색경제신문 보도에 따르면 데이터센터 착공에도 불구하고 전력 공급 확보 여부가 향후 사업 운영의 남은 변수로 지목되었다.",
-        "same_dart": [
-          "코닉오토메이션 단일판매ㆍ공급계약체결: 반도체 클린 물류 자동화 시스템 공급 계약 (매출 대비 36.5%)",
-          "에스티아이 단일판매ㆍ공급계약체결: 반도체 제조장비 공급 삼성전자 (매출 대비 29.4%)",
-          "테스 단일판매ㆍ공급계약체결(자율공시): 반도체 제조장비 SK하이닉스 (매출 대비 5.24%)"
-        ],
-        "claims": [
-          {
-            "claim": "미국 AI 데이터센터 공급 및 해저케이블 가치가 부각된 가온전선과 케이티의 평균 수익률이 30일 후 코스피 대비 +3%p 이상 상회할 것이다.",
-            "measure": "가온전선, 케이티",
-            "baseline": "코스피",
-            "win_if": "measure 평균 수익률이 baseline보다 +3%p 이상",
-            "after_days": 30,
-            "reader": "읽음"
-          }
-        ]
-      },
-      {
-        "title": "휴머노이드 로봇 참전과 피지컬 AI 상용화 및 양산 기반 구축",
-        "steps": [
-          {
-            "kind": "팩트",
-            "text": "뉴시스 보도에 따르면 삼성전자의 휴머노이드 로봇 사업 참전 예고로 로봇주가 상승세를 보인 가운데, iM증권에 따르면 레인보우로보틱스의 2026년 3분기 매출 중 삼성전자향 비중이 44%까지 상승했다.",
+            "text": "산업통상부는 올해 산업현장 휴머노이드 로봇 투입과 환경 및 입지규제 개선 등 규제혁신 성과를 결산하여 발표했다.",
             "refs": [
               {
                 "day": "2026-12-11",
-                "kind": "뉴스 사건",
-                "grade": "한 매체 보도",
-                "fact": "삼성의 휴머노이드 로봇 예고에 로봇 관련주가 들썩이고 있습니다."
-              },
+                "kind": "보도자료",
+                "grade": "공식",
+                "fact": "산업통상부가 올해 산업현장의 휴머노이드 로봇 투입, 합성데이터 자율주행, 환경 및 입지규제 혁파 등 규제혁신 성과를 결산했다."
+              }
+            ]
+          },
+          {
+            "kind": "팩트",
+            "text": "한화투자증권은 현대모비스가 보스턴다이내믹스향 부품 공급으로 로봇 부문에서 연간 200억 원 이상의 매출이 발생하기 시작했다고 밝혔다.",
+            "refs": [
+              {
+                "day": "2026-12-12",
+                "kind": "리포트",
+                "grade": "기관 의견",
+                "fact": "현대모비스의 보스턴다이내믹스 향 부품 공급으로 로봇 부문에서 연간 200억원 이상의 매출이 발생하기 시작했다."
+              }
+            ]
+          },
+          {
+            "kind": "팩트",
+            "text": "iM증권에 따르면 레인보우로보틱스는 2026년 3분기 매출 139.1억 원을 기록했으며 삼성전자향 매출 비중이 44%까지 상승했다.",
+            "refs": [
               {
                 "day": "2026-12-11",
                 "kind": "리포트",
@@ -571,14 +300,8 @@ window.PANEL_DATA = {
           },
           {
             "kind": "팩트",
-            "text": "iM증권 리포트에 따르면 씨메스로보틱스는 26년 3분기 말 수주잔고 190억 원을 기록 중이며, 로보티즈는 2027년 우즈베키스탄 공장 가동을 통해 최소 100만 개 이상의 공급 능력을 확보할 계획이다.",
+            "text": "iM증권에 따르면 로보티즈는 2026년 3분기 매출액 134.7억 원을 기록했고 2027년 우즈베키스탄 공장 가동을 통해 100만 개 이상의 공급 능력을 확보할 계획이다.",
             "refs": [
-              {
-                "day": "2026-12-11",
-                "kind": "리포트",
-                "grade": "기관 의견",
-                "fact": "씨메스로보틱스는 26년 3분기 말 기준 수주잔고 190억 원을 기록 중이며 흑자 전환을 위해 200억 원의 자금을 조달했습니다."
-              },
               {
                 "day": "2026-12-11",
                 "kind": "리포트",
@@ -589,25 +312,25 @@ window.PANEL_DATA = {
           },
           {
             "kind": "팩트",
-            "text": "iM증권 리포트에 따르면 삼성전자는 CES 2027에서 연구용 HE 모델과 제조용 HR 모델을 공개하고 HR 모델을 2027년 하반기 가전 및 반도체 생산라인에 시범 투입할 예정이다.",
+            "text": "뉴스핌 보도에 따르면 한국피아이엠이 미국 휴머노이드 로봇 양산 공급업체로 선정되었다.",
             "refs": [
               {
                 "day": "2026-12-11",
-                "kind": "리포트",
-                "grade": "기관 의견",
-                "fact": "삼성전자는 CES 2027에서 연구용 HE 모델과 제조용 HR 모델을 공개할 예정이며, HR은 27.2H에 가전과 반도체 생산라인에 시범 투입될 것이라고 밝혔습니다."
+                "kind": "뉴스 사건",
+                "grade": "한 매체 보도",
+                "fact": "한국피아이엠, 美 휴머노이드 로봇 양산 공급업체 선정"
               }
             ]
           },
           {
             "kind": "추정·연결",
-            "text": "대기업의 로봇 현장 투입 일정 상용화 계획과 주요 로봇 부품·제조 기업들의 공장 증설 및 수주 잔고 확보는 휴머노이드 로봇 산업이 단순 시범 구상을 넘어 실질 생산 단계로 이행하고 있음을 보여준다.",
+            "text": "정부의 현장 투입 규제 완화와 완성품 대기업의 제조라인 로봇 도입 로드맵이 맞물려 액추에이터와 구동 부품 제조사들의 수주와 공급 능력이 동시에 확장되고 있다.",
             "refs": [
               {
                 "day": "2026-12-11",
-                "kind": "리포트",
-                "grade": "기관 의견",
-                "fact": "레인보우로보틱스는 26년 3분기 매출 139.1억 원을 기록했으며 삼성전자향 매출 비중이 44%까지 상승했습니다."
+                "kind": "뉴스 사건",
+                "grade": "한 매체 보도",
+                "fact": "한국피아이엠, 美 휴머노이드 로봇 양산 공급업체 선정"
               },
               {
                 "day": "2026-12-11",
@@ -619,143 +342,272 @@ window.PANEL_DATA = {
                 "day": "2026-12-11",
                 "kind": "리포트",
                 "grade": "기관 의견",
-                "fact": "삼성전자는 CES 2027에서 연구용 HE 모델과 제조용 HR 모델을 공개할 예정이며, HR은 27.2H에 가전과 반도체 생산라인에 시범 투입될 것이라고 밝혔습니다."
+                "fact": "레인보우로보틱스는 26년 3분기 매출 139.1억 원을 기록했으며 삼성전자향 매출 비중이 44%까지 상승했습니다."
+              },
+              {
+                "day": "2026-12-11",
+                "kind": "보도자료",
+                "grade": "공식",
+                "fact": "산업통상부가 올해 산업현장의 휴머노이드 로봇 투입, 합성데이터 자율주행, 환경 및 입지규제 혁파 등 규제혁신 성과를 결산했다."
+              },
+              {
+                "day": "2026-12-12",
+                "kind": "리포트",
+                "grade": "기관 의견",
+                "fact": "현대모비스의 보스턴다이내믹스 향 부품 공급으로 로봇 부문에서 연간 200억원 이상의 매출이 발생하기 시작했다."
               }
             ]
           }
         ],
-        "counter": "",
+        "counter": "국회미래연구원 보도자료에 따르면 시설원예 스마트농업의 AI·로봇 고도화 단계는 5% 수준에 머무르고 있다.",
         "same_dart": [
-          "코닉오토메이션 단일판매ㆍ공급계약체결: 반도체 클린 물류 자동화 시스템 공급 계약 (매출 대비 36.5%)",
-          "에스티아이 단일판매ㆍ공급계약체결: 반도체 제조장비 공급 삼성전자 (매출 대비 29.4%)",
-          "테스 단일판매ㆍ공급계약체결(자율공시): 반도체 제조장비 SK하이닉스 (매출 대비 5.24%)"
+          "에스티아이 단일판매ㆍ공급계약체결: 반도체 제조장비 공급 삼성전자 (매출 대비 29.4%)"
         ],
         "claims": [
           {
-            "claim": "삼성전자 생산라인 시범 투입 및 공장 증설 계획이 확인된 레인보우로보틱스와 로보티즈의 평균 수익률이 14일 후 코스닥 대비 +3%p 이상 상회할 것이다.",
+            "claim": "삼성전자 제조라인 납품 비중을 확대한 레인보우로보틱스와 대규모 양산 체제를 구축하는 로보티즈가 코스닥 지수를 상회할 것이다.",
             "measure": "레인보우로보틱스, 로보티즈",
             "baseline": "코스닥",
-            "win_if": "measure 평균 수익률이 baseline보다 +3%p 이상",
-            "after_days": 14,
+            "win_if": "measure 평균 수익률이 baseline보다 +3.0%p 이상",
+            "after_days": 30,
             "reader": "읽음"
           }
         ]
       },
       {
-        "title": "지정학적 에너지 불안과 북미 LNG 프로젝트 확대에 따른 조선업 대형 수주",
+        "title": "AI 데이터센터발 전력 부하 해소를 위한 송전망 증설 및 초고압 전선 수주",
         "steps": [
           {
             "kind": "팩트",
-            "text": "한화오션은 3.2조원 규모의 LNG운반선 수주와 4700억원 규모의 부유식 LNG 설비를 수주했으며, 유진투자증권에 따르면 미국 벤처글로벌로부터 3조 2,200억원 규모의 LNG 운반선 10척 수주 계약을 체결했다.",
+            "text": "폴리뉴스 보도에 따르면 가온전선이 미국 AI 데이터센터에 1,340억 원 규모의 전력설비를 공급하기로 계약했다.",
+            "refs": [
+              {
+                "day": "2026-12-10",
+                "kind": "뉴스 사건",
+                "grade": "한 매체 보도",
+                "fact": "가온전선이 미국 AI 데이터센터에 1340억원 규모의 전력설비를 공급합니다."
+              }
+            ]
+          },
+          {
+            "kind": "팩트",
+            "text": "S저널 보도에 따르면 LS일렉트릭은 수출이 4.5배 증가한 변압기 자회사에 592억 원을 추가 출자했다.",
             "refs": [
               {
                 "day": "2026-12-09",
                 "kind": "뉴스 사건",
-                "grade": "복수 보도",
-                "fact": "한화오션이 3.2조원 규모의 LNG운반선을 수주하여 상선 단일 계약 최대 금액을 기록했다."
-              },
+                "grade": "한 매체 보도",
+                "fact": "LS일렉트릭이 수출 4.5배 뛴 변압기 자회사에 592억을 추가 베팅했다."
+              }
+            ]
+          },
+          {
+            "kind": "팩트",
+            "text": "복수 보도에 따르면 정부와 한국전력공사는 3.9GW 송전 난항을 해소하기 위해 전력망특별법 절차를 밟고 동서울변환소 증설을 추진한다.",
+            "refs": [
               {
                 "day": "2026-12-10",
                 "kind": "뉴스 사건",
                 "grade": "복수 보도",
-                "fact": "한화오션이 4700억 규모의 부유식 LNG 설비를 수주했으며, 2년 연속 100억달러 수주를 돌파했습니다."
-              },
-              {
-                "day": "2026-12-11",
-                "kind": "리포트",
-                "grade": "기관 의견",
-                "fact": "한화오션은 미국 벤처글로벌로부터 3조 2,200억 원 규모의 LNG 운반선 10척을 수주했으며 계약 기간은 2026년 12월 8일부터 2031년 5월 30일까지입니다."
+                "fact": "정부와 한전이 3.9GW 송전 난항을 해결하기 위해 전력망특별법 절차를 추진하며 동서울변환소 증설을 강행합니다."
               }
             ]
           },
           {
             "kind": "팩트",
-            "text": "메리츠증권은 북미발 액화천연가스선 수요 확대와 신조선가 상승을 근거로 한국 조선업의 상승 국면이 이어질 것으로 전망했다.",
+            "text": "IBK투자증권은 LS에코에너지의 4분기 영업이익이 210억 원으로 시장 예상을 상회할 것으로 추정했다.",
             "refs": [
               {
-                "day": "2026-12-09",
+                "day": "2026-12-12",
                 "kind": "리포트",
                 "grade": "기관 의견",
-                "fact": "메리츠증권은 북미발 액화천연가스선 수요 확대와 신조선가 상승을 근거로 한국 조선업의 상승 국면이 이어진다고 보았다."
+                "fact": "LS에코에너지의 4분기 영업이익이 210억원으로 예상을 넘어설 것으로 추정됐다."
               }
             ]
           },
           {
             "kind": "팩트",
-            "text": "Investing.com 보도 및 에너지데일리 보도에 따르면 호르무즈 해협 LNG 운반선 피격 등으로 유럽 가스값이 급등하고 국제유가가 반등하는 등 글로벌 천연가스 공급망 불안이 확대되었다.",
+            "text": "신한투자증권은 글로벌 데이터센터와 전력 인프라 부문 구리 수요가 2026년 143.6만 톤에서 2027년 192.8만 톤으로 34.3% 증가할 것으로 추산했다.",
             "refs": [
               {
-                "day": "2026-12-08",
-                "kind": "뉴스 사건",
-                "grade": "한 매체 보도",
-                "fact": "호르무즈 해협 기뢰 충돌 및 LNG 운반선 피격에 유럽 가스값이 급등한다."
-              },
-              {
-                "day": "2026-12-09",
-                "kind": "뉴스 사건",
-                "grade": "한 매체 보도",
-                "fact": "호르무즈 LNG 운반선·유조선이 피격되어 국제유가 반등 및 천연가스 공급 불안이 확대되었다."
+                "day": "2026-12-12",
+                "kind": "리포트",
+                "grade": "기관 의견",
+                "fact": "데이터센터와 전력 인프라 쪽 구리 수요는 2026년 143.6만톤에서 2027년 192.8만톤으로 34.3% 늘어날 것으로 봤습니다."
               }
             ]
           },
           {
             "kind": "추정·연결",
-            "text": "지정학적 리스크로 인한 에너지고급망 불안과 북미발 LNG 수출 프로젝트 본격화가 맞물리면서 한국 대형 조선사들의 대규모 LNG 운반선 및 관련 설비 수주 모멘텀이 강화되고 있다.",
+            "text": "국내외 데이터센터의 막대한 전력 소비에 대응하기 위한 변환소 증설과 북미향 초고압 케이블 공급 계약이 국내 전선·변압기 업계의 실적 개선을 견인하고 있다.",
             "refs": [
               {
                 "day": "2026-12-09",
                 "kind": "뉴스 사건",
+                "grade": "한 매체 보도",
+                "fact": "LS일렉트릭이 수출 4.5배 뛴 변압기 자회사에 592억을 추가 베팅했다."
+              },
+              {
+                "day": "2026-12-10",
+                "kind": "뉴스 사건",
                 "grade": "복수 보도",
-                "fact": "한화오션이 3.2조원 규모의 LNG운반선을 수주하여 상선 단일 계약 최대 금액을 기록했다."
+                "fact": "정부와 한전이 3.9GW 송전 난항을 해결하기 위해 전력망특별법 절차를 추진하며 동서울변환소 증설을 강행합니다."
+              },
+              {
+                "day": "2026-12-10",
+                "kind": "뉴스 사건",
+                "grade": "한 매체 보도",
+                "fact": "가온전선이 미국 AI 데이터센터에 1340억원 규모의 전력설비를 공급합니다."
+              },
+              {
+                "day": "2026-12-12",
+                "kind": "리포트",
+                "grade": "기관 의견",
+                "fact": "LS에코에너지의 4분기 영업이익이 210억원으로 예상을 넘어설 것으로 추정됐다."
+              },
+              {
+                "day": "2026-12-12",
+                "kind": "리포트",
+                "grade": "기관 의견",
+                "fact": "데이터센터와 전력 인프라 쪽 구리 수요는 2026년 143.6만톤에서 2027년 192.8만톤으로 34.3% 늘어날 것으로 봤습니다."
+              }
+            ]
+          }
+        ],
+        "counter": "한겨레 보도에 따르면 엔비디아와 앤트로픽이 연계된 엔스케일의 60조 원 규모 데이터센터 건립 프로젝트가 중단되었다.",
+        "same_dart": [
+          "코닉오토메이션 단일판매ㆍ공급계약체결: 반도체 클린 물류 자동화 시스템 공급 계약 (매출 대비 36.5%)",
+          "에스티아이 단일판매ㆍ공급계약체결: 반도체 제조장비 공급 삼성전자 (매출 대비 29.4%)",
+          "테스 단일판매ㆍ공급계약체결(자율공시): 반도체 제조장비 SK하이닉스 (매출 대비 5.24%)"
+        ],
+        "claims": [
+          {
+            "claim": "미국 데이터센터 전력설비 수주를 달성한 가온전선과 실적 서프라이즈가 예상된 LS에코에너지가 코스피 지수를 초과 달성할 것이다.",
+            "measure": "가온전선, LS에코에너지",
+            "baseline": "코스피",
+            "win_if": "measure 평균 수익률이 baseline보다 +3.0%p 이상",
+            "after_days": 30,
+            "reader": "읽음"
+          }
+        ]
+      },
+      {
+        "title": "글로벌 에너지저장장치(ESS) 수주 급증 및 북미 중심 공급망 재편",
+        "steps": [
+          {
+            "kind": "팩트",
+            "text": "산업통상부는 에스토니아와 배터리 및 에너지저장장치 분야의 공급망 안정을 위한 협력을 확대하기로 결정했다.",
+            "refs": [
+              {
+                "day": "2026-12-10",
+                "kind": "보도자료",
+                "grade": "공식",
+                "fact": "산업통상부가 에스토니아와 배터리 및 에너지저장장치 분야의 공급망 안정화를 위한 협력을 강화하기로 했습니다."
+              }
+            ]
+          },
+          {
+            "kind": "팩트",
+            "text": "한국IR협의회는 필에너지가 북미 에너지저장장치 공급계약 1,573억 원을 체결하여 3분기 흑자 전환했으며 2027년 영업이익 44억 원을 달성할 것으로 분석했다.",
+            "refs": [
+              {
+                "day": "2026-12-11",
+                "kind": "리포트",
+                "grade": "기관 의견",
+                "fact": "필에너지는 북미 에너지저장장치 공급계약 1573억원을 체결하며 3분기 흑자 전환했고 2027년 영업이익 44억원 달성을 전망했습니다."
+              }
+            ]
+          },
+          {
+            "kind": "팩트",
+            "text": "하나증권에 따르면 플루언스 에너지는 신규 수주액이 35억 달러를 기록해 분기 최고치의 약 2.5배를 달성했다.",
+            "refs": [
+              {
+                "day": "2026-12-12",
+                "kind": "리포트",
+                "grade": "기관 의견",
+                "fact": "플루언스 에너지는 신규 수주가 35억 달러를 기록해 분기 최고치의 약 2.5배를 찍었습니다."
+              }
+            ]
+          },
+          {
+            "kind": "팩트",
+            "text": "전기신문 보도에 따르면 3차 ESS 중앙계약시장 전력변환장치(PCS) 수주에서 HD현대플라스포를 포함한 국내 3개 기업이 전량을 차지했다.",
+            "refs": [
+              {
+                "day": "2026-12-11",
+                "kind": "뉴스 사건",
+                "grade": "한 매체 보도",
+                "fact": "3차 ESS 중앙계약시장 PCS 수주에서 HD현대플라스포를 포함한 국내 3사가 수주를 석권했습니다."
+              }
+            ]
+          },
+          {
+            "kind": "팩트",
+            "text": "폴리뉴스 보도에 따르면 포스코퓨처엠이 배터리 소재 공급망을 재편하여 대중국 의존도를 낮추고 북미 시장 공략을 전개하고 있다.",
+            "refs": [
+              {
+                "day": "2026-12-10",
+                "kind": "뉴스 사건",
+                "grade": "한 매체 보도",
+                "fact": "포스코퓨처엠이 배터리 소재 공급망을 재편하며 중국 의존을 낮추고 북미를 공략한다."
+              }
+            ]
+          },
+          {
+            "kind": "추정·연결",
+            "text": "글로벌 전력 인프라 확장으로 북미 및 유럽의 ESS 신규 발주가 크게 늘면서 북미 공급망을 선제 구축한 국내 소재·장비 제조사들의 실질 수주 전환이 현실화되고 있다.",
+            "refs": [
+              {
+                "day": "2026-12-10",
+                "kind": "뉴스 사건",
+                "grade": "한 매체 보도",
+                "fact": "포스코퓨처엠이 배터리 소재 공급망을 재편하며 중국 의존을 낮추고 북미를 공략한다."
+              },
+              {
+                "day": "2026-12-10",
+                "kind": "보도자료",
+                "grade": "공식",
+                "fact": "산업통상부가 에스토니아와 배터리 및 에너지저장장치 분야의 공급망 안정화를 위한 협력을 강화하기로 했습니다."
+              },
+              {
+                "day": "2026-12-11",
+                "kind": "뉴스 사건",
+                "grade": "한 매체 보도",
+                "fact": "3차 ESS 중앙계약시장 PCS 수주에서 HD현대플라스포를 포함한 국내 3사가 수주를 석권했습니다."
               },
               {
                 "day": "2026-12-11",
                 "kind": "리포트",
                 "grade": "기관 의견",
-                "fact": "한화오션은 미국 벤처글로벌로부터 3조 2,200억 원 규모의 LNG 운반선 10척을 수주했으며 계약 기간은 2026년 12월 8일부터 2031년 5월 30일까지입니다."
+                "fact": "필에너지는 북미 에너지저장장치 공급계약 1573억원을 체결하며 3분기 흑자 전환했고 2027년 영업이익 44억원 달성을 전망했습니다."
               },
               {
-                "day": "2026-12-09",
+                "day": "2026-12-12",
                 "kind": "리포트",
                 "grade": "기관 의견",
-                "fact": "메리츠증권은 북미발 액화천연가스선 수요 확대와 신조선가 상승을 근거로 한국 조선업의 상승 국면이 이어진다고 보았다."
-              },
-              {
-                "day": "2026-12-09",
-                "kind": "뉴스 사건",
-                "grade": "한 매체 보도",
-                "fact": "호르무즈 LNG 운반선·유조선이 피격되어 국제유가 반등 및 천연가스 공급 불안이 확대되었다."
+                "fact": "플루언스 에너지는 신규 수주가 35억 달러를 기록해 분기 최고치의 약 2.5배를 찍었습니다."
               }
             ]
           }
         ],
-        "counter": "한국경제 보도에 따르면 낸드플래시와 함께 LNG선 분야에서도 중국 기업들의 추격에 따른 경쟁 격화 우려가 제기되었다.",
+        "counter": "디지털데일리 보도에 따르면 EU가 유럽산 비율 요건을 강화하며 국내 배터리 소재 공급망에 긴장을 초래하고 있다.",
         "same_dart": [],
         "claims": [
           {
-            "claim": "대규모 LNG 운반선 및 부유식 LNG 설비를 연속 수주한 한화오션의 수익률이 30일 후 코스피 대비 +3%p 이상 상회할 것이다.",
-            "measure": "한화오션",
-            "baseline": "코스피",
-            "win_if": "measure 평균 수익률이 baseline보다 +3%p 이상",
+            "claim": "북미 ESS 공급 계약을 확보한 필에너지와 북미 중심 소재 재편을 진행하는 포스코퓨처엠이 코스닥 지수 대비 초과 상승할 것이다.",
+            "measure": "필에너지, 포스코퓨처엠",
+            "baseline": "코스닥",
+            "win_if": "measure 평균 수익률이 baseline보다 +3.0%p 이상",
             "after_days": 30,
             "reader": "읽음"
           }
         ]
       }
     ],
-    "source": "v2_secretary/data/flows/2026-12-11.json",
+    "source": "v2_secretary/data/flows/2026-12-12.json",
     "ledger": {
       "pending": [
-        {
-          "made": "2026-11-27",
-          "due": "2026-12-11",
-          "measure": "국고채 3년 금리",
-          "baseline": "없음",
-          "win_if": "+0.05%p 이상 상승",
-          "base_rate": 0.372,
-          "status": "대기",
-          "reason": ""
-        },
         {
           "made": "2026-11-28",
           "due": "2026-12-12",
@@ -993,6 +845,16 @@ window.PANEL_DATA = {
           "baseline": "코스피",
           "win_if": "measure 평균 수익률이 baseline보다 +3%p 이상",
           "base_rate": 0.264,
+          "status": "대기",
+          "reason": ""
+        },
+        {
+          "made": "2026-12-12",
+          "due": "2026-12-26",
+          "measure": "국고채 3년 금리",
+          "baseline": "없음",
+          "win_if": "-0.10%p 이상 하락",
+          "base_rate": 0.109,
           "status": "대기",
           "reason": ""
         },
@@ -1347,8 +1209,20 @@ window.PANEL_DATA = {
           "reason": ""
         }
       ],
-      "n_pending": 86,
+      "n_pending": 90,
       "graded": [
+        {
+          "made": "2026-11-27",
+          "due": "2026-12-11",
+          "measure": "국고채 3년 금리",
+          "baseline": "없음",
+          "win_if": "+0.05%p 이상 상승",
+          "status": "틀림",
+          "result": -0.13,
+          "unit": "%p",
+          "base_rate": 0.372,
+          "reason": ""
+        },
         {
           "made": "2026-11-26",
           "due": "2026-12-10",
@@ -1362,41 +1236,177 @@ window.PANEL_DATA = {
           "reason": ""
         }
       ],
-      "n_graded": 1,
+      "n_graded": 2,
       "n_hit": 0,
-      "expected_hit": 0.3,
-      "n_with_base": 1,
-      "next_due": "2026-12-11",
+      "expected_hit": 0.6,
+      "n_with_base": 2,
+      "next_due": "2026-12-12",
       "source": "v2_secretary/data/claims.jsonl · v2_secretary/data/claims_graded.jsonl"
     }
   },
   "distress": {
-    "day": "2026-12-11",
+    "day": "2026-12-12",
     "days": 7,
-    "total_7d": 74,
-    "today": 11,
-    "prior_week_avg": 15.0,
-    "days_logged": 9,
+    "total_7d": 75,
+    "today": 15,
+    "prior_week_avg": 19.7,
+    "days_logged": 10,
     "warn": false,
     "ready": false,
-    "warn_why": "기준 쌓는 중 (9/22일) — 그 전엔 경보 안 띄움",
+    "warn_why": "기준 쌓는 중 (10/22일) — 그 전엔 경보 안 띄움",
     "by_market": {
       "코스닥": 55,
-      "유가": 11,
-      "뉴스": 7,
-      "코넥스": 1
+      "유가": 12,
+      "뉴스": 6,
+      "코넥스": 1,
+      "기타": 1
     },
     "by_kind": {
-      "상장폐지·정리매매": 19,
-      "관리종목": 15,
-      "거래정지": 13,
-      "기타": 10,
-      "회생·파산": 6,
+      "상장폐지·정리매매": 22,
+      "관리종목": 13,
+      "거래정지": 12,
+      "회생·파산": 9,
+      "기타": 8,
       "중대재해": 6,
       "영업중단": 4,
       "자본잠식·부도": 1
     },
     "items": [
+      {
+        "day": "2026-12-12",
+        "market": "코스닥",
+        "company": "에스아이리소스",
+        "kind": "기타",
+        "title": "(코스닥)에스아이리소스 - 불성실공시법인지정예고 (공시번복)",
+        "link": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211901387",
+        "lane": "거푸집1"
+      },
+      {
+        "day": "2026-12-12",
+        "market": "코스닥",
+        "company": "세화피앤씨",
+        "kind": "관리종목",
+        "title": "(코스닥)세화피앤씨 - 기타시장안내(관리종목지정우려종목) (시가총액 200억원 미달)",
+        "link": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211901315",
+        "lane": "거푸집1"
+      },
+      {
+        "day": "2026-12-12",
+        "market": "코스닥",
+        "company": "캐리",
+        "kind": "상장폐지·정리매매",
+        "title": "(코스닥)캐리 - 기타시장안내 (상장폐지 관련 이의신청서 접수)",
+        "link": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211901312",
+        "lane": "거푸집1"
+      },
+      {
+        "day": "2026-12-12",
+        "market": "코스닥",
+        "company": "루멘스바이오스",
+        "kind": "거래정지",
+        "title": "(코스닥)루멘스바이오스 - 주권매매거래정지해제 (감자 주권 변경상장)",
+        "link": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211901261",
+        "lane": "거푸집1"
+      },
+      {
+        "day": "2026-12-12",
+        "market": "코스닥",
+        "company": "애드바이오텍",
+        "kind": "관리종목",
+        "title": "(코스닥)애드바이오텍 - 기타시장안내(관리종목지정우려종목) (주가 1,000원 미달)",
+        "link": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211901241",
+        "lane": "거푸집1"
+      },
+      {
+        "day": "2026-12-12",
+        "market": "코스닥",
+        "company": "한국제15호스팩",
+        "kind": "관리종목",
+        "title": "(코스닥)한국제15호스팩 - 기타시장안내(관리종목지정우려종목)",
+        "link": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211901029",
+        "lane": "거푸집1"
+      },
+      {
+        "day": "2026-12-12",
+        "market": "유가",
+        "company": "HDC",
+        "kind": "회생·파산",
+        "title": "(유가)HDC - [기재정정]회생절차개시결정",
+        "link": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211801030",
+        "lane": "거푸집1"
+      },
+      {
+        "day": "2026-12-12",
+        "market": "유가",
+        "company": "제이알글로벌리츠",
+        "kind": "회생·파산",
+        "title": "(유가)제이알글로벌리츠 - [기재정정]주요사항보고서(회생절차개시신청)",
+        "link": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211000568",
+        "lane": "거푸집1"
+      },
+      {
+        "day": "2026-12-12",
+        "market": "기타",
+        "company": "아이파크영창",
+        "kind": "회생·파산",
+        "title": "(기타)아이파크영창 - [기재정정]회생절차개시결정",
+        "link": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211000586",
+        "lane": "제외 보관함"
+      },
+      {
+        "day": "2026-12-12",
+        "market": "코스닥",
+        "company": "비츠로시스",
+        "kind": "거래정지",
+        "title": "(코스닥)비츠로시스 - 주권매매거래정지 (주식의 병합, 분할 등 전자등록 변경, 말소)",
+        "link": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211901035",
+        "lane": "거푸집1"
+      },
+      {
+        "day": "2026-12-12",
+        "market": "코스닥",
+        "company": "IBKS제25호스팩",
+        "kind": "거래정지",
+        "title": "(코스닥)IBKS제25호스팩 - 주권매매거래정지 (SPAC 소멸합병)",
+        "link": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211900987",
+        "lane": "거푸집1"
+      },
+      {
+        "day": "2026-12-12",
+        "market": "코스닥",
+        "company": "오리엔트정공",
+        "kind": "거래정지",
+        "title": "(코스닥)오리엔트정공 - 주권매매거래정지해제 (액면병합 주권 변경상장)",
+        "link": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211900759",
+        "lane": "거푸집1"
+      },
+      {
+        "day": "2026-12-12",
+        "market": "코스닥",
+        "company": "캠시스",
+        "kind": "상장폐지·정리매매",
+        "title": "(코스닥)캠시스 - 기타시장안내 (상장적격성 실질심사 대상결정 기한 안내)",
+        "link": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211900620",
+        "lane": "거푸집1"
+      },
+      {
+        "day": "2026-12-12",
+        "market": "코스닥",
+        "company": "유아이디",
+        "kind": "거래정지",
+        "title": "(코스닥)유아이디 - 주권매매거래정지 (중요한 영업정지)",
+        "link": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211900551",
+        "lane": "거푸집1"
+      },
+      {
+        "day": "2026-12-12",
+        "market": "코스닥",
+        "company": "크라우드웍스",
+        "kind": "상장폐지·정리매매",
+        "title": "(코스닥)크라우드웍스 - 기타시장안내 (상장적격성 실질심사 대상결정 기한 안내)",
+        "link": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211900151",
+        "lane": "거푸집1"
+      },
       {
         "day": "2026-12-11",
         "market": "코스닥",
@@ -1441,163 +1451,20 @@ window.PANEL_DATA = {
         "title": "(코스닥)크라우드웍스 - 기타시장안내 (상장적격성 실질심사관련안내)",
         "link": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210900893",
         "lane": "거푸집1"
-      },
-      {
-        "day": "2026-12-11",
-        "market": "코스닥",
-        "company": "크라우드웍스",
-        "kind": "기타",
-        "title": "(코스닥)크라우드웍스 - 불성실공시법인지정 (공시불이행)",
-        "link": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210900888",
-        "lane": "거푸집1"
-      },
-      {
-        "day": "2026-12-11",
-        "market": "코스닥",
-        "company": "크라우드웍스",
-        "kind": "상장폐지·정리매매",
-        "title": "(코스닥)크라우드웍스 - 주권매매거래정지 (상장적격성 실질심사 대상 (사유발생))",
-        "link": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210900887",
-        "lane": "거푸집1"
-      },
-      {
-        "day": "2026-12-11",
-        "market": "코스닥",
-        "company": "미래에셋비전스팩6호",
-        "kind": "관리종목",
-        "title": "(코스닥)미래에셋비전스팩6호 - 기타시장안내(관리종목지정우려종목)",
-        "link": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210900851",
-        "lane": "거푸집1"
-      },
-      {
-        "day": "2026-12-11",
-        "market": "코스닥",
-        "company": "앱튼",
-        "kind": "거래정지",
-        "title": "(코스닥)앱튼 - 주권매매거래정지 (주식의 병합, 분할 등 전자등록 변경, 말소)",
-        "link": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210900604",
-        "lane": "거푸집1"
-      },
-      {
-        "day": "2026-12-11",
-        "market": "코스닥",
-        "company": "CNT85",
-        "kind": "관리종목",
-        "title": "(코스닥)CNT85 - 기타시장안내 (관리종목 지정사유 추가우려(주가 1,000원 미달))",
-        "link": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210900791",
-        "lane": "거푸집1"
-      },
-      {
-        "day": "2026-12-11",
-        "market": "뉴스",
-        "company": "",
-        "kind": "상장폐지·정리매매",
-        "title": "'대주주·일반주주' 동일가 공개매수 올해 4건 … 모두 상장폐지",
-        "link": "https://www.mk.co.kr/news/stock/12231223",
-        "lane": "뉴스"
-      },
-      {
-        "day": "2026-12-10",
-        "market": "코스닥",
-        "company": "스코넥",
-        "kind": "회생·파산",
-        "title": "(코스닥)스코넥 - 주권매매거래정지기간변경 (회생절차 개시결정)",
-        "link": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209900779",
-        "lane": "거푸집1"
-      },
-      {
-        "day": "2026-12-10",
-        "market": "코스닥",
-        "company": "스코넥",
-        "kind": "회생·파산",
-        "title": "(코스닥)스코넥 - 회생절차개시결정",
-        "link": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209900776",
-        "lane": "거푸집1"
-      },
-      {
-        "day": "2026-12-10",
-        "market": "유가",
-        "company": "일진디스플",
-        "kind": "상장폐지·정리매매",
-        "title": "(유가)일진디스플 - 기타시장안내 (상장적격성 실질심사 결과 안내 )",
-        "link": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209800727",
-        "lane": "거푸집1"
-      },
-      {
-        "day": "2026-12-10",
-        "market": "코스닥",
-        "company": "이노진",
-        "kind": "관리종목",
-        "title": "(코스닥)이노진 - 기타시장안내(관리종목지정우려종목) (시가총액 200억원 미달)",
-        "link": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209900715",
-        "lane": "거푸집1"
-      },
-      {
-        "day": "2026-12-10",
-        "market": "코스닥",
-        "company": "우리넷",
-        "kind": "기타",
-        "title": "(코스닥)우리넷 - 불성실공시법인지정예고 (공시불이행)",
-        "link": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209900713",
-        "lane": "거푸집1"
-      },
-      {
-        "day": "2026-12-10",
-        "market": "코스닥",
-        "company": "퀀텀레일",
-        "kind": "기타",
-        "title": "(코스닥)퀀텀레일 - 불성실공시법인지정예고 (공시번복)",
-        "link": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209900712",
-        "lane": "거푸집1"
-      },
-      {
-        "day": "2026-12-10",
-        "market": "유가",
-        "company": "씨티알모빌리티",
-        "kind": "관리종목",
-        "title": "(유가)씨티알모빌리티 - 투자유의안내 (관리종목지정 우려 예고)",
-        "link": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209800679",
-        "lane": "거푸집1"
-      },
-      {
-        "day": "2026-12-10",
-        "market": "코스닥",
-        "company": "엔켐",
-        "kind": "회생·파산",
-        "title": "(코스닥)엔켐 - 주요사항보고서(회생절차개시신청)",
-        "link": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209000483",
-        "lane": "거푸집1"
-      },
-      {
-        "day": "2026-12-10",
-        "market": "코스닥",
-        "company": "엔켐",
-        "kind": "회생·파산",
-        "title": "(코스닥)엔켐 - 주권매매거래정지 (회생절차개시신청)",
-        "link": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209900703",
-        "lane": "거푸집1"
       }
     ],
     "note": "부실 징후 공시·기사는 하나씩 화면에 올리지 않고 몰릴 때만 경보(ADD-27 2번). 업종 칸은 아직 없음",
     "source": "v2_secretary/data/distress_events.jsonl"
   },
   "power_geo": {
-    "day": "2026-12-11",
-    "total_tagged": 8,
-    "active_regions": 5,
+    "day": "2026-12-12",
+    "total_tagged": 2,
+    "active_regions": 2,
     "regions": [
       {
         "region": "강원",
-        "count": 1,
-        "items": [
-          {
-            "id": "i7cac8bd7b1",
-            "title": "한전, ‘동해안-수도권 송전선로 관문’ 증설 주민투표 부결에도 “연내 추진” - 헤럴드경제",
-            "source": "구글뉴스 '전력망 송전선'",
-            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9KWDBleVliaHNpcEE1STVBYU5JSzdxNjFJdkJ4STg0U1NzWTFFZzI3UFExWnNFM3VfS1pvUk1uWVdRMGEyTDFOd0d1RDVhTVpra05ERklyZw?oc=5",
-            "lane": "뉴스"
-          }
-        ]
+        "count": 0,
+        "items": []
       },
       {
         "region": "제주",
@@ -1609,10 +1476,10 @@ window.PANEL_DATA = {
         "count": 1,
         "items": [
           {
-            "id": "i5a4179319d",
-            "title": "부산 원전기업, 부품 개발부터 시범납품까지...내년 9곳 맞춤 지원",
-            "source": "전기신문",
-            "link": "https://www.electimes.com/news/articleView.html?idxno=375888",
+            "id": "if63933e0c6",
+            "title": "AI 데이터센터 러시…전력·용수 걱정 - 부산경남대표방송 KNN 뉴스",
+            "source": "구글뉴스 '데이터센터 전력'",
+            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE45OEV2QTNSZzVwNEtiRFptOU1LUWl1S01FSUhDZmFJYzF2cHozOGlENEltdWFmVUgydlVyMzJZeUJTaG1ubWktUk9TWHJRX0hiUHBrQw?oc=5",
             "lane": "뉴스"
           }
         ]
@@ -1622,26 +1489,18 @@ window.PANEL_DATA = {
         "count": 1,
         "items": [
           {
-            "id": "i8d30a63e3c",
-            "title": "한국전력기술 등 경북혁신도시 3개 기관, ‘인권경영’ 확산 위해 뭉쳤다 - 에너지플랫폼뉴스",
+            "id": "ibaf8c72482",
+            "title": "한국전력기술 등 경북혁신도시 3개 기관, 인권존중 한목소리··· 인권경영 공동선언 - 일렉트릭파워",
             "source": "구글뉴스 '한국전력'",
-            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB1a25vcTVoU1F6TWttZmdkVktPZEpsNkJ3b3l0NWJTSmNmYk9GZDNxZjhaN3MxRWlkV0VxZ0FhbDVqWlB1ZVBXNTBma0FRZ2p0eENSOEVDYWxLa1o5NlVock5GLWFPOGFZM3ZoMmlB0gFwQVVfeXFMTnVsU3Q4R0lTelBmYTc0MGRZdEhGdXlxUWRVRmdEOHVOM0JqbkRPNnhNMXVQQnhGUGlSc1kwVHNBNnl4VE9oZFhDbnN1Z3ZGVW9pdTNYblNMMk9UdkdqS0tRQzkwakhhVHdsYWZHTHJZZA?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1PdUc2QU5NYlAwcmxlc2FoUV9ZNm1HVVdPZGFQekF3emlBcjFkdkpTMkdwWmtDMGgtV0d4LTdfaUp3STlqeWR1T1pqNklOZG9VME5uS1puSjREUlRKeTJWdVFudXJ3dw?oc=5",
             "lane": "뉴스"
           }
         ]
       },
       {
         "region": "호남",
-        "count": 1,
-        "items": [
-          {
-            "id": "ib44d2cb569",
-            "title": "\"디지털 정보격차 해소\"…한국전력·초록우산, 취약계층에 PC 전달 - 전남일보|진일보",
-            "source": "구글뉴스 '한국전력'",
-            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tdm1xSFBiOUNFOWI0emx6VXF2TndjT2xoM2llcUhZQU10Nk03WlRZYmhQSTA3SzNuMHp4dWFtX0l4UnNkOFhVTWl1dHFCWGFCQnhTc0JSSFdfZFczNXNzbGlHaWxsMEZxTTVoNUhsVQ?oc=5",
-            "lane": "뉴스"
-          }
-        ]
+        "count": 0,
+        "items": []
       },
       {
         "region": "충청",
@@ -1650,49 +1509,17 @@ window.PANEL_DATA = {
       },
       {
         "region": "수도권·송도",
-        "count": 4,
-        "items": [
-          {
-            "id": "i9311a97789",
-            "title": "한전 “동서울변환소, 연내 전력망특별법 절차 추진” - 대한경제",
-            "source": "구글뉴스 '전력망 송전선'",
-            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE50UnNTSDJ6ZzZLbndjUi1SdkxWY2N0T1FOM3pFSFJXU1lpWktBcVdSWXU4M1JUYVZPZHlnOGt4MHR4VXNtSENJRFg1UnFlNUJiVkxoS19RSDhUU1VHUHB3YXRCTG5QLWRHcDJPLTBOeTVRUkNa?oc=5",
-            "lane": "뉴스"
-          },
-          {
-            "id": "i3f1978b447",
-            "title": "한전 동서울변환소 증설 사업 주민투표 부결, '전력망 특별법'으로 강행 추진 - 비즈니스포스트",
-            "source": "구글뉴스 '전력망 송전선'",
-            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9oSDN1OGVkUkpMVEJaMzcwU0dDWjlzSE16LVBjMU1ZNHRyVzg0bUJSa3RYVjBVeFJNU0JBVlgtU0lzejFwSXZoQXl0WW9icmZLVFA0d2o3aHo3ZGF4OTJsSnNDallVdmg4REVjWFE3eGpNT2M?oc=5",
-            "lane": "뉴스"
-          },
-          {
-            "id": "i7cac8bd7b1",
-            "title": "한전, ‘동해안-수도권 송전선로 관문’ 증설 주민투표 부결에도 “연내 추진” - 헤럴드경제",
-            "source": "구글뉴스 '전력망 송전선'",
-            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9KWDBleVliaHNpcEE1STVBYU5JSzdxNjFJdkJ4STg0U1NzWTFFZzI3UFExWnNFM3VfS1pvUk1uWVdRMGEyTDFOd0d1RDVhTVpra05ERklyZw?oc=5",
-            "lane": "뉴스"
-          },
-          {
-            "id": "i172c8e92c4",
-            "title": "[이슈&스토리] 지역 차등 산업용 전기요금제에 수도권 뿌리기업 ‘생존 벼랑’ - 경인일보",
-            "source": "구글뉴스 '전기요금'",
-            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81RFhxYjNuVGVlMWE4VF9Ua05wXzgta2s3Y0dNbmZVQ0pfZ25oWDhHVWFxVzh5NDAxWXRaRG80YUVwX0lGM0Y5VEloVS1fZHQwWEE?oc=5",
-            "lane": "뉴스"
-          }
-        ]
+        "count": 0,
+        "items": []
       }
     ],
     "note": "지역 꼬리표 = 제목에 전력·원전·ESS·데이터센터 등 낱말이 있고 지역 이름이 있을 때(gate_v5.GEO_PATTERNS, 0콜)",
-    "source": "v2_secretary/결과/문앞/2026-12-11_문앞교통정리_길별.json"
+    "source": "v2_secretary/결과/문앞/2026-12-12_문앞교통정리_길별.json"
   },
   "cherry": {
-    "day": "2026-12-11",
-    "made": "2026-12-11T15:42:14",
-    "calls": 0,
-    "stop": "",
+    "day": "2026-12-12",
     "rows": [],
-    "source": "v2_secretary/결과/체리피킹/2026-12-11.json"
+    "source": "v2_secretary/결과/체리피킹/2026-12-12.json"
   },
   "wardrobes": [
     {
@@ -1721,7 +1548,7 @@ window.PANEL_DATA = {
       "name": "13 Dose · 아침 햇빛"
     }
   ],
-  "default_wardrobe": "squeeze",
+  "default_wardrobe": "pasteup",
   "marks": {
     "repo": "",
     "got": [],
@@ -1810,80 +1637,80 @@ window.PANEL_DATA = {
   },
   "overview": {
     "in_total": {
-      "val": 1474,
-      "source": "v2_secretary/결과/문앞/2026-12-11_문앞교통정리_길별.json"
+      "val": 1522,
+      "source": "v2_secretary/결과/문앞/2026-12-12_문앞교통정리_길별.json"
     },
     "new_total": {
-      "val": 1227,
-      "source": "v2_secretary/결과/문앞/2026-12-11_문앞교통정리_길별.json"
+      "val": 1266,
+      "source": "v2_secretary/결과/문앞/2026-12-12_문앞교통정리_길별.json"
     },
     "old_seen": {
-      "val": 247,
-      "source": "v2_secretary/결과/문앞/2026-12-11_문앞교통정리_길별.json"
+      "val": 256,
+      "source": "v2_secretary/결과/문앞/2026-12-12_문앞교통정리_길별.json"
     },
     "seen_ledger_lines": {
-      "val": 30863,
+      "val": 32129,
       "source": "v2_secretary/data/seen.jsonl"
     },
     "ai_calls_day": {
-      "val": 84,
-      "source": "v2_secretary/결과/2026-12-11_하루_전체.md"
+      "val": 80,
+      "source": "v2_secretary/결과/2026-12-12_하루_전체.md"
     },
     "ai_fails_day": {
-      "val": 26,
-      "source": "v2_secretary/결과/2026-12-11_하루_전체.md"
+      "val": 11,
+      "source": "v2_secretary/결과/2026-12-12_하루_전체.md"
     },
     "run_secs": {
-      "val": 1310,
-      "source": "v2_secretary/결과/2026-12-11_하루_전체.md"
+      "val": 1334,
+      "source": "v2_secretary/결과/2026-12-12_하루_전체.md"
     },
     "lanes": {
       "거푸집1": {
-        "val": 100,
-        "source": "v2_secretary/결과/문앞/2026-12-11_문앞교통정리_길별.json"
+        "val": 114,
+        "source": "v2_secretary/결과/문앞/2026-12-12_문앞교통정리_길별.json"
       },
       "거푸집2": {
-        "val": 40,
-        "source": "v2_secretary/결과/문앞/2026-12-11_문앞교통정리_길별.json"
+        "val": 46,
+        "source": "v2_secretary/결과/문앞/2026-12-12_문앞교통정리_길별.json"
       },
       "뉴스": {
-        "val": 337,
-        "source": "v2_secretary/결과/문앞/2026-12-11_문앞교통정리_길별.json"
+        "val": 275,
+        "source": "v2_secretary/결과/문앞/2026-12-12_문앞교통정리_길별.json"
       },
       "제외 보관함": {
-        "val": 629,
-        "source": "v2_secretary/결과/문앞/2026-12-11_문앞교통정리_길별.json"
+        "val": 714,
+        "source": "v2_secretary/결과/문앞/2026-12-12_문앞교통정리_길별.json"
       },
       "논문T": {
-        "val": 76,
-        "source": "v2_secretary/결과/문앞/2026-12-11_문앞교통정리_길별.json"
+        "val": 83,
+        "source": "v2_secretary/결과/문앞/2026-12-12_문앞교통정리_길별.json"
       },
       "모름": {
-        "val": 45,
-        "source": "v2_secretary/결과/문앞/2026-12-11_문앞교통정리_길별.json"
+        "val": 34,
+        "source": "v2_secretary/결과/문앞/2026-12-12_문앞교통정리_길별.json"
       }
     },
     "last_auto_run": {
-      "day": "2026-12-11",
-      "start": "2026-12-11 21:08:57",
+      "day": "2026-12-12",
+      "start": "2026-12-12 04:13:40",
       "by": "github",
       "where": "GitHub",
-      "mode": "refresh",
-      "flows_retry_exit": 0,
-      "indicators_refresh_exit": 0,
-      "end": "2026-12-11 21:11:06",
-      "secs": 129,
+      "mode": "run",
+      "end": "2026-12-12 04:35:54",
+      "secs": 1334,
       "exit": 0,
-      "calls": 2,
-      "result": "ok"
+      "result_md": true,
+      "failed_stages": 1,
+      "calls": 80,
+      "result": "partial"
     },
     "last_auto_run_source": "v2_secretary/data/auto/runs.jsonl",
     "papers": {
       "day": "2026-12-11",
-      "day_label": "12월 11일(오늘)",
+      "day_label": "12월 11일(어제)",
       "made": "2026-12-11T15:42:14",
       "calls": 197,
-      "same_day": true,
+      "same_day": false,
       "source": "v2_secretary/결과/논문/2026-12-11_논문.json"
     }
   },
@@ -1896,348 +1723,66 @@ window.PANEL_DATA = {
       "source": "구간_주소표.md",
       "top_by_article_count": [
         {
-          "id": "e261211-01",
+          "id": "e261212-01",
           "rank_by_count": 1,
-          "name": "엔비디아 젠슨 황 연봉 삭감 및 보고서 지연",
-          "easy": "엔비디아가 젠슨 황 최고경영자의 연봉을 1달러로 삭감하고 주식 보상 권리도 박탈했습니다. 최근 분기 보고서 제출이 지연되면서 내부 통제 미비 문제를 인정한 데 따른 조치로 보입니다. 일각에서는 이번 사태가 엔비디아 주가에 악재로 작용할 수 있다는 우려도 나오고 있습니다.",
-          "quote": "연봉 1달러로 돌아온 젠슨황…엔비디아는 그래도 건재했다",
-          "member_count": 15,
+          "name": "삼성 반도체 기술 유출 기소",
+          "easy": "삼성전자가 3900억 원을 투자한 핵심 반도체 기술을 빼돌려 SK하이닉스 납품을 시도한 대형로펌 전 대표변호사가 구속기소되었습니다. 중국 시장 진출 계획까지 세우며 기술을 유출하려다 덜미를 잡힌 건데요, 그게 뭔 소리냐면 국내 반도체업계의 핵심 기술이 해외로 넘어갈 뻔한 위기를 겪었다는 말이에요. 쉽게 말하면 대형로펌 전 대표가 개입한 대규모 기술 유출 시도가 재판에 넘겨졌다는 겁니다.",
+          "quote": "삼성 반도체 기술 빼돌린 前 대표변호사 구속기소...중국시장 진출 계획도",
+          "member_count": 9,
           "sample_articles": [
             {
-              "n": 106,
-              "title": "연봉 1달러로 돌아온 젠슨황…엔비디아는 그래도 건재했다 - 한국경제",
-              "source_name": "'엔비디아'",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53RlB1cTdjZzlXVTFqZkVvZzRHWm0tM1FrNTRSUENNRmF6d1hoOFlBa3ZnYVVlZ0dzSmVOVUdJVVFYUEdIdnl4YXhBdE5EMEtPazVSUm9NQ0kzdw?oc=5"
-            },
-            {
-              "n": 108,
-              "title": "엔비디아, 젠슨 황 연봉 1달러로 삭감... 2500억원 주식 보상도 박탈 - 조선일보",
-              "source_name": "'엔비디아'",
-              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbWdobkZnM3RtSm1wNmV5NnJpTGdPZXh2T1RuWTFjallkeGE4TFVwU0tkWncxNDN5MHhYMmNFWVhKdF9xeWNoYTlYMlRUTHdESTdPUkpHdFE4LVJlYTRDWGVrYWNxd1R2enlDRzJTSGpwbE1RMlZyM0RyLVRlTlVFQ29mVQ?oc=5"
-            },
-            {
-              "n": 109,
-              "title": "엔비디아, 분기보고서 지각 제출…\"대만 배송 거액벌금 가능성\"(종합) - 연합뉴스",
-              "source_name": "'엔비디아'",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qay1lenZuWTJaQmh4bUdOTGg5Mkk1M1R5VERXeHpLVXlDTmdkOWpNTGx2dUtVWTZyQ2JzWWZLalhhNkI5aGJsazVxOXYwQjdkc1V0c2FZYk9MeTjSAWBBVV95cUxPRktmWXBleFFlVjlSV1oxWXRnY3pnS21oT1pPQXZNRXR4YmpMWWszd0lWdkJQRzBiVGRaVUVMd3lfMkVHUkhRTGZ1NVg1dGdFMTgyWEtqeGg0UGZJVnNBSlo?oc=5"
-            },
-            {
-              "n": 110,
-              "title": "엔비디아, 지연된 분기 보고서 제출…내부통제 미비 인정(상보) - 연합인포맥스",
-              "source_name": "'엔비디아'",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1RQU1FUTh3ZDEtZERyZzFOWGJseERVTk43VEZibUZaV3pPTnVZTUlBOFFhY2tLaEthNURkZWp2M25PaWFrTmhRUHI2UHUyaWdCN05feXM0UkZMdjdrUXFxREtQLVhwLVJhSkViVzZLdmE?oc=5"
-            },
-            {
-              "n": 111,
-              "title": "젠슨 황 연봉 1달러로 삭감…2500억원 주식 보상 권리도 몰수 - 한겨레",
-              "source_name": "'엔비디아'",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBVU0JaMmZ3aXNtbUNFd2tUTkliMGZhaThLTXRlR1BUQk5JWlpnbjdDTEhHTXF1eHVtcFFiVC1kdGdvZmtmLUNyd3JzbnVEbnZwUU1jNElMM3hRUWNmb2VWVE56bjBCUEswQ1dYUEs0Yw?oc=5"
-            },
-            {
-              "n": 205,
-              "title": "엔비디아, 젠슨 황의 연봉 1달러로 삭감 및 '벌금도 물 수 있다' 인정 - BBC",
-              "source_name": "'젠슨황 발언'",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XOGFLWFlEMGkzSU82emljOXB6eW5QNlBkNU1JZHV6NWYzNlFGRnBNbjF2THNjWWViRWpYakZWdVRrUDhRQXQ0VGpMd0lYTzJJRVg1Ml9mSkhaVXhPV0HSAWNBVV95cUxQM3BfVjl5cXJ4bUR0VkQybU40QlA0Qlczc2Nucms3ZWFveklXV2J6VjFEQlgzWHM3djBmT1NEYmZ2VnN2dzA3RG5ia2RrUG93YlE0MnYwNW1TVHd6dVhvZ0pTZnc?oc=5"
-            },
-            {
-              "n": 206,
-              "title": "[김대호 인물] 엔비디아 젠슨황 \"사랑없는 불륜\" - 글로벌이코노믹",
-              "source_name": "'젠슨황 발언'",
-              "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWndlSVZ6dmN4NmdCTUY3QVdCZDVOUHBmU0tCSnFTLWgwbFpfNDZ2RXZyMkFHY1FmTjVlbVh6Q21ZUmtRdjVsZ3IyT1BrT0lfM3NiRU8wWVBFVUJmZUJRQWFZNHg2d3JYTWpnTVVUb3pmVzYwR0ctYzZ0MGlMWFgtLVRZNXJmYWFl?oc=5"
-            },
-            {
-              "n": 207,
-              "title": "루비오 “엔비디아 밀반출 의혹, 철저히 조사…젠슨 황 첩보, 국무부는 책임 다한 것” - 경향신문",
-              "source_name": "'젠슨황 발언'",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGeXZla00yUGJEOTdsTnhySU5qRjItdDM5RllPaE8wTnpHcEZRN1ZQRHBhN3B0MlN0OVpJS1RlbzFRR3BGZ0R1RXNuRVVGSDdtaGZaR0Z1Y0RsZw?oc=5"
-            },
-            {
-              "n": 208,
-              "title": "젠슨 황 연봉 1달러로 삭감…2550억원 주식 보상도 포기 - 동아일보",
-              "source_name": "'젠슨황 발언'",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5NWnp5ejNfVjlPMms2RFpya3JjTzB4VjFMZWVneXVIRmFtaG1FLXNVbzZuazZiNC1ieWIxVkRlel9BbjRhZGhPaFVPZGJjY29EWmlTRVZybEtnZS02aHhkQ1g1QWNXTkNiOWtZaEM4WU1PVEnSAWZBVV95cUxPeUgxbldSSkpJSG12SFB2RWR3TnlBYTFRTFc1aGkyS0lEb0xfVmVyWEtsTmpKMXBGT1NyQVFHUGpVSGVjWDJxbXZIYmVzTFh3S3RreFdhbENhX21YaE1hMC1hSENmREE?oc=5"
-            },
-            {
-              "n": 209,
-              "title": "'젠슨황 해임위기'가 악재로?…코스피, 오락가락 등락하다 0.6%↓(종합) - 매일경제 마켓",
-              "source_name": "'젠슨황 발언'",
-              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5aaUM3QjVxLW5HemtsZG53NlpTMzJWYlR3TUs4STNLYlhNdFhRa2tYanhtdzR6ZW8zaF9NLTFDWDBrM0Y4NmpnX2ZDc1g1Q3FpTGc?oc=5"
-            }
-          ],
-          "flags": [
-            "분야로 묶였을 수 있음(제목끼리 거의 안 겹침)"
-          ],
-          "unlumped_from": "",
-          "is_single": false,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-02",
-          "rank_by_count": 2,
-          "name": "동서울변환소 증설 사업 강행",
-          "easy": "한국전력이 동서울변환소 증설 사업을 주민투표 부결에도 불구하고 연내 추진하겠다고 밝혔습니다. 주민들의 반발이 거세지만 전력망 특별법을 활용해 사업을 강행하겠다는 입장입니다. 전력 공급 차질을 막기 위한 조치라지만 지역 주민과의 갈등은 계속될 것으로 보입니다.",
-          "quote": "한전, ‘동해안-수도권 송전선로 관문’ 증설 주민투표 부결에도 “연내 추진”",
-          "member_count": 7,
-          "sample_articles": [
-            {
-              "n": 10,
-              "title": "동서울변환소 증설 ‘강행’ 수순…주민 반발에 사업 난항 예고",
-              "source_name": "전기신문",
-              "link": "https://www.electimes.com/news/articleView.html?idxno=375851"
-            },
-            {
-              "n": 64,
-              "title": "정부·한전 '3.9GW 송전' 난항에 전력망특별법 꺼냈다 : 반도체 클러스터 전력 공급 차질 우려 - 허프포스트코리아",
-              "source_name": "'전력망 송전선'",
-              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE02RzVvN2RrZG5UQWFaRjhJTnhoMVVXUFIzYXNSMl82UEctN1dpdldRdUp4Zi15OGpIVnN1RGZ4SjRRdWd0RDhzMkgyTWtqNjZRaEpFa1plNA?oc=5"
-            },
-            {
-              "n": 65,
-              "title": "한전 “동서울변환소, 연내 전력망특별법 절차 추진” - 대한경제",
-              "source_name": "'전력망 송전선'",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE50UnNTSDJ6ZzZLbndjUi1SdkxWY2N0T1FOM3pFSFJXU1lpWktBcVdSWXU4M1JUYVZPZHlnOGt4MHR4VXNtSENJRFg1UnFlNUJiVkxoS19RSDhUU1VHUHB3YXRCTG5QLWRHcDJPLTBOeTVRUkNa?oc=5"
-            },
-            {
-              "n": 66,
-              "title": "한전 동서울변환소 증설 사업 주민투표 부결, '전력망 특별법'으로 강행 추진 - 비즈니스포스트",
-              "source_name": "'전력망 송전선'",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9oSDN1OGVkUkpMVEJaMzcwU0dDWjlzSE16LVBjMU1ZNHRyVzg0bUJSa3RYVjBVeFJNU0JBVlgtU0lzejFwSXZoQXl0WW9icmZLVFA0d2o3aHo3ZGF4OTJsSnNDallVdmg4REVjWFE3eGpNT2M?oc=5"
-            },
-            {
-              "n": 67,
-              "title": "한전, ‘동해안-수도권 송전선로 관문’ 증설 주민투표 부결에도 “연내 추진” - 헤럴드경제",
-              "source_name": "'전력망 송전선'",
-              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9KWDBleVliaHNpcEE1STVBYU5JSzdxNjFJdkJ4STg0U1NzWTFFZzI3UFExWnNFM3VfS1pvUk1uWVdRMGEyTDFOd0d1RDVhTVpra05ERklyZw?oc=5"
-            },
-            {
-              "n": 69,
-              "title": "한전, 동서울변환소 증설 주민투표 부결에도… \"연내 사업 절차 추진\" - 비즈트리뷴",
-              "source_name": "'전력망 송전선'",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5vZnVTU0hCZU5JcmdkMEk2cEFnXy1lU1hkMVVkQVZFd1NnN0ZhbGJhUmlBX3dUWW94a3ZDX2V0UFo0TlFXSzFFbW9SaUt2Q21HU3lZZVk0NS0yeUhCOWVLdTVXLXdheG5nQ05WWENKeFQ?oc=5"
-            },
-            {
-              "n": 71,
-              "title": "동서울변환소, 특별법으로 연내 재추진 - 서울경제",
-              "source_name": "'전력망 송전선'",
-              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWS05TTUhEX2dHamVTUVNtX1BiYmxuZUotRVBwa3htaF9kX0I1bFFTaUotSm84bzhnclRsaTNlaDFXQkRpa3hocE9QaG5vZ0dpRFHSAVNBVV95cUxQUTRSTHRfbE5feDRtYXVxZi1lem5Ja0lUT0N1N25ZVUdZX3lnRjRZaFlvd0kwZ1RPX0ZxNUZQeTBvX01URGFVYjBsM1JjUjl5eWRrUQ?oc=5"
-            }
-          ],
-          "flags": [
-            "예측 의심: 전력 공급 차질을 막기 위한 조치라지만 지역 주민과의 갈등은 계속될 것으로 보입니다."
-          ],
-          "unlumped_from": "",
-          "is_single": false,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-03",
-          "rank_by_count": 3,
-          "name": "수출입은행 한국가스공사 금융 지원",
-          "easy": "한국수출입은행이 액화천연가스 확보를 위해 한국가스공사에 15억 달러, 약 2조 원 규모의 금융 지원을 결정했습니다. 최근 LNG 가격이 급등하면서 가스공사의 자금 부담이 커진 상황을 고려한 조치입니다.",
-          "quote": "LNG값 뛰자 … 수은, 가스公에 2조 금융지원",
-          "member_count": 5,
-          "sample_articles": [
-            {
-              "n": 118,
-              "title": "삼일PwC “원전 시장 확대…사업성 검증과 공급망 선점 병행해야” - 아시아투데이",
-              "source_name": "'원전 수주 SMR'",
-              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fWFZnZ24tcW81UlZXTXNqUzFMX21uckxfRUlJUm0yQzRWNGFadk5aZDkzZVVSZmhtNm9OWFNmUFFBOUFXbGw2cmE5RFh5SE5hWUZHa2xlNkd2cFpBUnk1RkdhMnFKaEk0TWJVVg?oc=5"
-            },
-            {
-              "n": 135,
-              "title": "5000억 출자도 모자랐나 … 한전에 또 3500억 지원 - 세이프타임즈",
-              "source_name": "'전기요금'",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9OT01pVTJIaGVSSWczRkhIbGlkSVZuVFk1LTh0WmhhOGQxamw2dmFrMTdjdncwOEY4Sm9zMmFWaHliQ28zTjhVUDJsM1EyVzNaMjRyM3JZR091SnlWcDBDbF9nRVRxVy1yWkJEaE5BaHF4ekXSAXNBVV95cUxPTk9NaVUySGhlUklnM0ZISGxpZElWblRZNS04dFpoYThkMWpsNnZhazE3Y3Z3MDhGOEpvczJhVmh5YkNvM044VVAybDNRMlczWjI0cjNyWUdPdUp5VnAwQ2xfZ0VUcVctclpCRGhOQWhxeHpF?oc=5"
-            },
-            {
-              "n": 144,
-              "title": "[단독] LNG 가격 두배로 뛰자…수은, 가스공사에 15억불 금융지원 - 매일경제",
-              "source_name": "'LNG 가격'",
-              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1SYzBYMFNDWHZhOWhqcm4wcklyUktqdFl2Y0loLTVXVnYtOE80WVJFbkdRZFV6OWRBZ1ljUlRjS1R1OWpVZ2lCNTd1ZGlaY2o0Q2daVQ?oc=5"
-            },
-            {
-              "n": 1186,
-              "title": "LNG값 뛰자 … 수은, 가스公에 2조 금융지원",
-              "source_name": "매일경제 경제",
-              "link": "https://www.mk.co.kr/news/economy/12231286"
-            },
-            {
-              "n": 1198,
-              "title": "[단독] LNG 가격 두배로 뛰자…수은, 가스공사에 15억불 금융지원",
-              "source_name": "매일경제 경제",
-              "link": "https://www.mk.co.kr/news/economy/12231193"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": false,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-04",
-          "rank_by_count": 4,
-          "name": "제12차 전력수급기본계획 지연 및 토론회",
-          "easy": "제12차 전력수급기본계획 수립이 첨단산업 전력 수요 급증 등으로 늦어지고 있습니다. 이에 따라 국회에서 관련 토론회가 열릴 예정입니다. 원전 비중과 전력망 확충 등 미래 전력 믹스에 대한 논의가 본격화될 것으로 보입니다.",
-          "quote": "제12차 전력수급기본계획, 왜 늦어지나…16일 국회 토론회",
-          "member_count": 5,
-          "sample_articles": [
-            {
-              "n": 1458,
-              "title": "[전력안보 재점검]전력수급기본계획 왜 늦어지나…정부 에너지정책 도마 - 전국뉴스",
-              "source_name": "'전력수급기본계획 에너지 정책'",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EN3NWWHhSWGdmVzFXcnJwNE1lTjd2N0x3SWZBTk5iNmw1VEF4LVEyNXlEazBBR1JXSXQ1Ukh3bUlNelRGZ1pLT0RSNWl4Z2xkcjZxa0RVOWJ0aXZZclB2Y2N1ZUdHY3I5VVJCbGdDTVI?oc=5"
-            },
-            {
-              "n": 1459,
-              "title": "제12차 전력수급기본계획, 왜 늦어지나…16일 국회 토론회 - 에너지안전신문",
-              "source_name": "'전력수급기본계획 에너지 정책'",
-              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBOSURyZUhZWDRJa3c5Nkd6N05semRpMW9wVlNuaXJlNUtoRUo5NlhqaFRRaTNxVlpYbFZyYl80bzZmeUVrb0hWWVI0Z0hEbDF5bUVtTk1PSVRIQzR6dG41LXdKblQ?oc=5"
-            },
-            {
-              "n": 1460,
-              "title": "첨단산업 전력수요 급증에 탄소중립·녹색성장 기본계획 수립 지연 - 기후에너지데이터뱅크",
-              "source_name": "'전력수급기본계획 에너지 정책'",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9zVTk1SkRpSDVmN1hWQlJkTWx1TW53QVljN2V1ZVQ2ejdfRXZmWmdpVmpYUTJtOGJfTFl4UlliXzFYd0ppUUtxWXR6VFZveUh2ckpXdW5WcDJveDZzaUE?oc=5"
-            },
-            {
-              "n": 1461,
-              "title": "원전 공론화 ‘운명의 3일’...미래 전력믹스 향방은? - 에너지신문",
-              "source_name": "'전력수급기본계획 에너지 정책'",
-              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5tVjdGY2tWRGJHa01qdzJhWFZHVHp1TVFjbXNfZXN4YkpYYlpOZjBfSnpjUWtPd2MtUWoyaEwyUjdlcWZyb3ROcW1ZUGx3T2d0OWZGZkdGQy1lbzNVS3Q4NDBSWnJDVnlmNFROSHJGaTQ3dw?oc=5"
-            },
-            {
-              "n": 1462,
-              "title": "임이자 의원, 16일 제12차 전력수급기본계획 지연 진단 토론회 - 핀포인트뉴스",
-              "source_name": "'전력수급기본계획 에너지 정책'",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ncl8xSlhCbTZtdHZoUXUzNTdJc3B2dmRyQVIwTmVXRllac0xMcTFKT19rbVlQTTVTVXpVMnBEeEo0a2tkRUh4T1FxeEE2Vm1zZmdYeU1IRXE5V3BpRmhrdEQ5UzdjWWMzSGlDZW5KUlZOQzTSAXdBVV95cUxNLUdZSnVYbmhNN2tkTkN4T1pEM29vVVExNUtFSnBCTkRvZk1rZWRWOWczLVF6aGNzTHZhYllyZTQ5TElqcDBpWWpmM0szSTFzejluVVlxN3pyaEh1cE1MS0QxM3N2RU8xU0xLbWU0eElFaUFfVk9zdw?oc=5"
-            }
-          ],
-          "flags": [
-            "예측 의심: 원전 비중과 전력망 확충 등 미래 전력 믹스에 대한 논의가 본격화될 것으로 보입니다."
-          ],
-          "unlumped_from": "",
-          "is_single": false,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-05",
-          "rank_by_count": 5,
-          "name": "중국 HBM 추격 및 양산 전망",
-          "easy": "중국 기업들이 HBM 시장 진출을 서두르고 있지만, 본격적인 양산은 2028년 이후에나 가능할 것이라는 관측이 나옵니다. 삼성전자와 SK하이닉스 등 국내 기업들이 기술 격차를 유지할 수 있을지가 관건입니다.",
-          "quote": "中 HBM 추격 속도 내지만… “본격 양산은 2028년 이후”",
-          "member_count": 5,
-          "sample_articles": [
-            {
-              "n": 80,
-              "title": "中 HBM 추격 속도 내지만… “본격 양산은 2028년 이후” - Chosunbiz",
-              "source_name": "'HBM 반도체'",
-              "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSzFmaUpJeUJpYndNRl85N2N5LUlJdDNaMW9XOFdqUmFnTTlHMWJXWUNiQ1cyNzRFZ0kxZXppLTg4djNsaEVnNVlOdjF5V2NzUVpITEtwdTdFY3Q3NkpOSnh5Z0JHYkhzeS1wRFljNzlpSFFZQWxtMmhydjM5aV9hczlwamN0emJDZU84OFlxbVNOZVpjdUHSAZYBQVVfeXFMT0sxZmlKSXlCaWJ3TUZfOTdjeS1JSXQzWjFvVzhXalJhZ005RzFiV1lDYkNXMjc0RWdJMWV6aS04OHYzbGhFZzVZTnYxeVdjc1FaSExLcHU3RWN0NzZKTkp4eWdCR2JIc3ktcERZYzc5aUh"
-            },
-            {
-              "n": 81,
-              "title": "중국 HBM 추격전에도…\"의미있는 양산은 2028년 이후 가능\" 관측 - 연합뉴스",
-              "source_name": "'HBM 반도체'",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45R2tVSmJrbTFBal81NVpZTDRUeTRoNldiQ3BpOFE5VkJVNUd1SlFIUmoyZ2E5QWlKeGVETzJkb09OVGRZZXpwY1dUd0hoZHRQNjRIb3JwZ1dQZVnSAWBBVV95cUxOdDBkaXZxTlhYZlN3TVNxZnEyZmEyWC1xb0k0QU9TNmpQQ0Z1akVHTmpfWTNRM25RLTNGckR2c3lWTDJhWnloTHFoRjhxb3VfcUZqVUQ2MUlXOUlycVNZa2Q?oc=5"
-            },
-            {
-              "n": 82,
-              "title": "'이제 한국 비켜?'…中 HBM 뚜껑 열자 삼전닉스 개미들 '깜짝' [차이나 워치] - 한국경제",
-              "source_name": "'HBM 반도체'",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6VEFVVktGZXRsZnhDSEZDTlVnNjNXQWNKNGZUdkVUVjNoRUE5LUcyOGVPZjF1OEtEakhVc0RWZWVVeWFlSGkzQy1QN0duUHZobEFaOVkwRlNLdw?oc=5"
-            },
-            {
-              "n": 85,
-              "title": "'이제 한국 비켜?'…中 HBM 뚜껑 열자 삼전닉스 개미들 '깜짝' [차이나 워치] - 블루밍비트",
-              "source_name": "'HBM 반도체'",
-              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBibFdGbjNjMEt5ZXp5cWVubGlqU0ZBeVZiRnF6Ymw2cGpnNEYtalQ5eDcxVHBoekdDakJGZl9EZEpnRTJoUExWbHlvQXdCYk5u?oc=5"
-            },
-            {
-              "n": 87,
-              "title": "삼전닉스 추월 어려워. 中 HBM 자급 계획 휘청 - 아시아투데이",
-              "source_name": "'HBM 반도체'",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBtOGd6eVBKS24zVTFXbU8zS3dHMGZsWjVpTVNRNU5UQjQwVDk0ZS1vd2wzT0hnakJsRHdLY0dFaTZMeU1lUDA2UW9yOHRySTlTX0Q1NWdNTUQ2MGJVdlQzQWRyUUthb1dVcnJzSjVR?oc=5"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": false,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-06",
-          "rank_by_count": 6,
-          "name": "SK하이닉스 말레이시아 후공정 공장 건설",
-          "easy": "SK하이닉스가 말레이시아에 범용 메모리 반도체 후공정 거점을 구축하기로 했습니다. 글로벌 생산 기지를 다변화해 반도체 공급망을 강화하려는 전략으로 보입니다. 이번 투자로 후공정 분야의 경쟁력을 높일 수 있을지 주목됩니다.",
-          "quote": "SK하이닉스, 말레이시아에 범용 메모리 패키징 거점 구축한다",
-          "member_count": 4,
-          "sample_articles": [
-            {
-              "n": 91,
-              "title": "SK하이닉스, 말레이시아에 범용 메모리 패키징 거점 구축한다 - 연합뉴스",
-              "source_name": "'SK하이닉스'",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IM2F0Y0NaVFU2bTBOcUs4QXltQWZzY2xaR3ozZDVTS2ZNby1vTGk2NW44dlVvaXpJemJ3VVQ0Zkx2VlY1UnA4aV8yS3g2bnhBaF9EbjQ5cnRQbzDSAWBBVV95cUxPRHlPand2MVRQcm9CeWNUaVhKbEg5cXRaWVFXNnBvaWR4XzlOUnJZbFAtWXNXUXBuc2xBYnl5ajM1Tmt6a2FQNDM5dXgtZU52Q0UtZmVWWldtangxUlZRaW8?oc=5"
-            },
-            {
-              "n": 92,
-              "title": "SK하이닉스, 말레이시아에 범용 메모리 후공정 공장 짓는다 - 글로벌이코노믹",
-              "source_name": "'SK하이닉스'",
-              "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVXNqMzNzeThIVTdvUGZaeGM2QzBmNGN5NkxyZFFDU1VCNi1WVUszdmY2SjNqc3RMVkgxMW42Q0doLXdYeVNKbjl1enhhaWNvLW9PRzR6dVpEYzVQV1NGSzBlRWVLSDVjQkxtV3VlemxpbUowTWtzaml3UzYwUWcwUnI2RzY?oc=5"
+              "n": 96,
+              "title": "삼성 반도체 기술 빼돌린 前 대표변호사 구속기소...中시장 진출 계획도 - 조세일보",
+              "source_name": "'삼성전자 반도체'",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qbkM1RlNybmlZMkpyRlUwbVRSUjkwNFZORXM5ZFJxTkZCQ0VuOGNibThWNGM0MFdnc3YwenBxdkJBRDlDSEVVVDdrVFFHOG50V2RNZlpRS3pJbllBTDl1ck93ZldOV3huMEMtaHVJQQ?oc=5"
             },
             {
               "n": 94,
-              "title": "SK하이닉스, 말레이시아에 반도체 후공정 팹 조성 - 경향신문",
+              "title": "대형로펌 대표가 판 짠 '3900억 삼성전자 반도체 기술유출'…中 진출 직전 덜미 - 인더스트리뉴스",
+              "source_name": "'삼성전자 반도체'",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9lVzRjc05qVGFCeEtkaGN0VUlMWDZJNW5UZ3ptQ3c0bmZWMmFGc1ZFMWtOc2U2ekdlQnE5VUZ3blFDcGZnNTBxeUw2cG83Qm1YcEVFRDZ1bnhvYks3Mzh4SExDN21raDU1ZDN5T0RDOFpQZw?oc=5"
+            },
+            {
+              "n": 87,
+              "title": "삼성 3900억 투자한 기술 빼돌려 SK하이닉스 납품 시도…반도체업계 '술렁' - 아이뉴스24",
               "source_name": "'SK하이닉스'",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5oajh2NFdLN2xWSFpadk81NnRnNENHX1VFOWdiU2U4cnZac2t1UFpFVnM2OFRSTUxZRzZVaVo2SktueE1pN0tRTHBlVjVjcnpJSTFHbzlpUlJ4Zw?oc=5"
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Tbm9WVEFOWUdYckFjVUE5TjMzaVl1WGgzaktDRlRmd2VDMUxwdjZvaVhiOEZiWkV5b2w4YVNOTFVVU1JpTTVFcDlKYw?oc=5"
+            },
+            {
+              "n": 99,
+              "title": "‘삼성 반도체 기술 유출’ 대형 로펌 前 대표변호사 구속기소 - 아시아투데이",
+              "source_name": "'삼성전자 반도체'",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1acjliYTNaaDZjVTE4ckZmVkFVVnQyQ1B1U0hsZ2RLOHRmUEN0TkhOWFhuWEN3b1JJR242a1dQbW4xS3lmVXAwcnpyeTZGUXJmd3RuekRzeDhUNFlJQ0ZTYXBqU3M1am1Xa3FsalNR?oc=5"
+            },
+            {
+              "n": 93,
+              "title": "삼성전자·반도체 기술 빼돌려 SK하이닉스 납품 시도…대륙아주 전 대표 구속기소 - 대한경제",
+              "source_name": "'삼성전자 반도체'",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5EZDM0bjlnTElIRy1nd0RWWFBGQ2NaNk9EVnNHLVBxd29ZUDl6VElNMkYtckpucTA2UE42cTNwVzdsUzllY1JPMHdfd29sRk5NSWdVUFRZWVliS3RuYkRnQ2ZubjZKUjJ0VEFDR3FKbkplWWpR?oc=5"
             },
             {
               "n": 95,
-              "title": "SK하이닉스, 말레이시아에 범용 메모리 후공정 기지 짓는다 - 서울경제TV",
-              "source_name": "'SK하이닉스'",
-              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xRnFuaEpnczJucVZPZHd4TGppbk93Y3JBSUZ4MEZUVjRVTEgzZV9rbjdhMnZPbjVvWEt0bkF4Q05JelZqV1FXODZFTXU5WEFiaVFOLXdudDFuNmd2eUpIekhKSTk?oc=5"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": false,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-07",
-          "rank_by_count": 7,
-          "name": "한국전력 '대한민국 존경받는 기업 대상' 수상",
-          "easy": "한국전력이 '2026 대한민국 존경받는 기업 대상'에서 공기업 중 유일하게 수상했습니다. ESG 경영 성과를 인정받은 결과로 보입니다. 앞으로도 지속 가능한 경영을 이어가겠다는 계획입니다.",
-          "quote": "한전, '2026 대한민국 존경받는 기업 대상' 공기업 유일 수상",
-          "member_count": 4,
-          "sample_articles": [
-            {
-              "n": 59,
-              "title": "한국전력, '2026 대한민국 존경받는 기업 대상' 공기업 유일 수상 - 머니투데이",
-              "source_name": "'한국전력'",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Pd2RZMHlWR0ZMeHBrT2VfSW5weTRYSGs3U1ppalowX1pQMjVmdWlWTE9WZGdPOEJKVF9TaEFyb2JKWEpwS243VVFfWU94SjkwX21pTmVYN05QeDFrTC1RV0dxN2JPV1pkSkHSAW9BVV95cUxNZXk5cjdLZGluUTlsM01qeDRnMHd2dXh0YU9EWTQzekpQWWt0d1BleVNGNEJnbDJ3dzM4S1lGWVMyODlPakN4VGF2ZTc3MUhyWTIySXpZM2lST1p0d2w5bnRIeFdWYlhqejVoSktITVk?oc=5"
+              "title": "삼성 반도체 기술 유출 혐의 변호사 구속 기소 - 법률신문",
+              "source_name": "'삼성전자 반도체'",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8wcnhlb2hOT2N5c3JaODUxeGdhTW9EMjNDZ2NMVER4UEFtZTBRMDRUdUdLQWNnZWx2QmxXOVR2SXBSX0JMNTVENW1rOGtWYkJsbENHRmFQZ1FlR3pYUG1VZ2JLNVdZZ2NrNXZsbWx30gFyQVVfeXFMTTgwWlhmOFBLTXdfblV4NUtPRHJYeWZiVHVNUWVYQlZyMEV6NmZaN1dmOG1WSi1lUDRrN2pVaEd1OXZiTHpsSVNCS0xUaDZHWlJORzdOcmhndzF0c3lFTzk3dGdISDF0RURZUzlBeGdqTFlB?oc=5"
             },
             {
-              "n": 60,
-              "title": "한전, '대한민국 존경받는 기업 대상' 공기업 유일 수상했다 - 에너지데일리",
-              "source_name": "'한국전력'",
-              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1pcnhDemE4M1dYR0JNMHBndzJJN3hMcmFfSW0xZXhqMHRfczdJNGhhU3M1b1g2bGVKNHZqLXpPMmkxRzNpTWVvWnIxSnk5SUFUcW5CR18wZFBEQmQybUZLZDNjTl9yOWQtOE9PSG5XMWFEZw?oc=5"
+              "n": 100,
+              "title": "삼성 반도체 기술 유출…대형 로펌 前대표 구속기소 - IT조선",
+              "source_name": "'삼성전자 반도체'",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTcW5jUmFPTkZDM3ZZR2VOVHR2Z05Gbmc3NUwzUUxTZ1hpc3UtZGxiTTF0Ry10OURmQW4tODZzVFNia2lvU3JXODBFUm8xM1dsMEwyTXFTUHdpeTA3M0JNWFhObmlxZFlQb3VtM0taS3ZOWVIt0gF0QVVfeXFMUFNxbmNSYU9ORkMzdllHZU5UdHZnTkZuZzc1TDNRTFNnWGlzdS1kbGJNMXRHLXQ5RGZBbi04NnNUU2JraW9Tclc4MEVSbzEzV2wwTDJNcVNQd2l5MDczQk1YWE5uaXFkWVBvdW0zS1pLdk5ZUi0?oc=5"
             },
             {
-              "n": 61,
-              "title": "한국전력, 존경받는 기업 대상 'ESG 최우수'…공기업 중 유일 - 팍스경제TV",
-              "source_name": "'한국전력'",
-              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pbFBKLWQ0dkdYRmtCSXktYUJWZ1dFdjhCV1JhX3l2MG9CYl90MzVkb0N4NmhlODdyVVREd2MxaDVHazktMTJtcHFkUklCaDB1VDAxaDZic0dSeEk1ZG1PeFB5UThCTlZX?oc=5"
+              "n": 98,
+              "title": "삼성 반도체 기술, SK하이닉스 유출 시도...대륙아주 전 대표 구속기소 - 테크M",
+              "source_name": "'삼성전자 반도체'",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJelR2NWtWaGxVWkFGOXhCYkkydnh6am1zNzFoVS00QzVXTHZzVXRWZjViWjA4NmQ3d2Z6VVZhdGt6UEFLZXItN1F1R296X25sY2Fzd0VOMzdoeDNoTWxuLThOSGdNd9IBakFVX3lxTE9qY2JLakczZUpKTlJYVVRGcGFKRi1HcHB2UjRJRENYRXdpN2xKaVFFMjBSYVlRX2lzdVo3YUpHZjNRRGplT2VyUHhZeVBLQkRVTmlHMVljV3pZelhWbkNSMGQybl9JT2JaYUE?oc=5"
             },
             {
-              "n": 63,
-              "title": "한전, '2026 대한민국 존경받는 기업 대상' 최우수상 받아…공기업 유일 | - 연합인포맥스",
-              "source_name": "'한국전력'",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE44aDhxS2w0ZVo2T3lScDFYbEV4OFdCaDlqbnJ2TEVCT2l5T25aSGptTWdjakhZdXRka19hMTFoUjA4dlJTUzhJN2dsZzg4ZUJQU0hER0w3QlRHMmVCWTlRc2NuV08tSWVvVi0yQzVVelZlekdV?oc=5"
+              "n": 97,
+              "title": "훔친 '삼성 반도체 기술' 중국에 넘어갈 뻔… 대형로펌 전 대표 구속기소 - 한국일보",
+              "source_name": "'삼성전자 반도체'",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1LWHlxMExnX3pOQ1UwN0xHS3NBeVR1TVRQenExLVhHWlhNZWxnbkVmc0ktMTN2QjBzRnV4b0ZiMzlKeG1qUjdIM195a2Uxal9LWjF4Yy1VYl9Cbm11S3hnVXY1LUQzamYzcDVzcUpjMEtUX2fSAXNBVV95cUxNS1h5cTBMZ196TkNVMDdMR0tzQXlUdU1UUHpxMS1YR1pYTWVsZ25FZnNJLTEzdkIwc0Z1eG9GYjM5SnhtalI3SDNfeWtlMWpfS1oxeGMtVWJfQm5tdUt4Z1V2NS1EM2pmM3A1c3FKYzBLVF9n?oc=5"
             }
           ],
           "flags": [
@@ -2246,96 +1791,233 @@ window.PANEL_DATA = {
           "unlumped_from": "",
           "is_single": false,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-08",
-          "rank_by_count": 8,
-          "name": "제이케이시냅스 HBM 소재 양산",
-          "easy": "제이케이시냅스가 HBM 공정에 필요한 특수 세정 소재 양산 체제를 구축했습니다. 차세대 HBM 시장을 겨냥해 소재 매출을 확대하겠다는 전략입니다. 반도체 소재 국산화에 기여할 수 있을지 기대됩니다.",
-          "quote": "제이케이시냅스, HBM 공정용 특수 세정 소재 양산 체제 구축 완료",
-          "member_count": 3,
+          "id": "e261212-02",
+          "rank_by_count": 2,
+          "name": "장성군 송전선로 갈등 해결",
+          "easy": "전남 장성군에서 3년여 동안 이어져 온 국가기간 전력망 확충 관련 송전선로 집단 갈등이 원만히 해결되었습니다. 권익위의 중재와 주민 제안 노선 확정을 통해 지중화 구간이 확대되었다는 건데요, 그게 뭔 소리냐면 지역 사회와의 갈등을 풀고 국가기간 전력망 확충에 속도를 낼 수 있게 되었다는 말이에요. 쉽게 말하면 주민들이 제안한 노선으로 확정되면서 상생형 에너지 전환의 모델이 마련되었다는 겁니다.",
+          "quote": "권익위 '장성군 송전선로 집단 갈등 중재…국가기간 전력망 확충 속도'",
+          "member_count": 5,
           "sample_articles": [
             {
-              "n": 83,
-              "title": "제이케이시냅스, 반도체 소재 매출 성장세…차세대 HBM까지 노린다 - 파이낸셜뉴스",
-              "source_name": "'HBM 반도체'",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6TExSR3Nrd3Nyd3l5eHZmYVFuTFZyNC1LWW5wUm1Ha1JPNE5Zc2czSDA4OGg1b1ZsRFFlVVA2XzdvYWhaenh3RUxrZzhSTFBZX1V6Z2dxUUVkZw?oc=5"
+              "n": 66,
+              "title": "권익위 \"장성군 송전선로 집단 갈등 중재…국가기간 전력망 확충 속도\" - 뉴시스",
+              "source_name": "'전력망 송전선'",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9NYlZyclN4bGNkRXVXdTNXVkptbV92bmoxM3l2bG9ybXVBcHhWeHBpb005aXd4Ym4xVzZXblFSQ2lyTkVnQkNqQ3dlbVpJbXh0c1ZPUFhUOGh4eEl5RDlxONIBeEFVX3lxTE4zWFZMclE4cURvMVNnb0loNnBjZ2pWTlZYQWxWSmRIRDZqUFkxTmJwbmJlWDVUSXpOdmw4YnNfYWNDclVmQ1pOa2U0WGJ2bWRBbDM5a0J6RGFSUzdsUjk4cVp1WEgtbHdkeDYzMm9rZzJnV2hxNnItdw?oc=5"
             },
             {
-              "n": 84,
-              "title": "제이케이시냅스, 차세대 HBM 공정용 핵심 소재 양산 본격화 - 톱데일리",
-              "source_name": "'HBM 반도체'",
-              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBzUVoyOTEybGsyd0x0UkJyZTY5WDY1ZklmalRZNUxTRnF2emR4UnBfSjgzZkNPNC16UXZuU09NeXRPNTgxLU9hbFpoa0hzTTdo?oc=5"
+              "n": 69,
+              "title": "'국가기간 전력망 확충' 갈등 장성군 3년여만에 풀었다 - 넷제로뉴스",
+              "source_name": "'전력망 송전선'",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE84SlNBRUprVjRzV0tWSzlrSERQbXpjeXhOUm1KXzJzcDJTNFcyOVhfNXJmbDFURzZrOEJsTnVUV0g3UGU1b204SFFzZENKTG4tTkoySGpSSGRTaGUwbjEwVDZVQUdUcF9tOXfSAW5BVV95cUxOaUYyQ2RYZFdlZEd1Y2p6S1A5SVBJNkFGNm9zZDhESHpuNzJWdFR0Mm0zOU00TXBjMTIzN1pjd1NMUGRtNWFRbzYtX1BuWDVtLV91MXVBRDBwb0E0eEs4OVhpY1FMREl1OFlYVDU3QQ?oc=5"
             },
             {
-              "n": 86,
-              "title": "제이케이시냅스, HBM 공정용 특수 세정 소재 양산 체제 구축 완료 - 뉴스핌",
-              "source_name": "'HBM 반도체'",
-              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1tOG9UX05USjFpX1lSQlRIRlM3eVFOU0ZQMjdBXy03ZjFxRDRCQldOZnU4cm5UQkhja0NFdVRxbjAyNmhrajVJbVlNNnZUdG8yemJxc01iMEo2bWt4?oc=5"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": false,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-09",
-          "rank_by_count": 9,
-          "name": "논산시 전기요금 절감",
-          "easy": "논산시가 전기요금 개선을 통해 연간 1억 2천만 원의 예산을 절감했습니다. 이 성과로 최우수 지방자치단체 대상을 수상했습니다. 에너지 효율을 높여 예산을 아낀 모범 사례로 꼽힙니다.",
-          "quote": "논산시, 전기요금 개선으로 연간 1억 2000만 원 절감",
-          "member_count": 2,
-          "sample_articles": [
-            {
-              "n": 132,
-              "title": "논산시, 전기요금 개선으로 연간 1억 2000만 원 절감 - 놀뫼신문",
-              "source_name": "'전기요금'",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8yN1BCZlRqQ0ctTlh0ellJeld0M0Z4c2dFNjJkSEdxMjhSVDlPdVAzTzhXVjNNU19objlVNlduR3RTcTBjSFRNOURndFdoVTY4VUxJMGlMemxpSDdjM2c?oc=5"
+              "n": 71,
+              "title": "“국가기간 전력망 확충, 속도 붙는다” 송전선로 관련, 장성군 지역 ‘집단 갈등’ 풀어내 - 일간대한뉴스",
+              "source_name": "'전력망 송전선'",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5aNTVzYXgwU2xyTG1WV3AxZ1A0MXdHbW5wSG9JZ0ZJVnBnVW1RQTRrWEF2UzkyYlZvckZiT2wwbzNqVkszU1hNbHRDcWVvYnJ1Q3BRUVQwMW5WM2VhalQyeXlPNEkzaFE?oc=5"
             },
             {
-              "n": 133,
-              "title": "논산시 ‘최우수 지방자치단체 대상’ 수상… 전기요금 연 1억 2천만원 절감 - 뉴스프리존",
-              "source_name": "'전기요금'",
-              "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE96dW5DaFVLbVhWNUU2eDBNOHplSUI4WTB4aVNxbnJUbVg5blRibmVXTllGTjNHNk1ZdVNuVDJGei1qOUxpS0s0Q1VlS0k3dDFiMzJhMUU1TGJwLVlYeW1RSkltNnEzVWR1dzd0U29zOGpRODNyRVlz0gF3QVVfeXFMT3p1bkNoVUttWFY1RTZ4ME04emVJQjhZMHhpU3FuclRtWDluVGJuZVdOWUZOM0c2TVl1U25UMkZ6LWo5TGlLSzRDVWVLSTd0MWIzMmExRTVMYnAtWVh5bVFKSW02cTNVZHV3N3RTb3M4alE4M3JFWXM?oc=5"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": false,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-10",
-          "rank_by_count": 10,
-          "name": "미·중 무역 휴전 연장",
-          "easy": "트럼프 대통령이 내년 1월 만료되는 미·중 무역 휴전을 연장하겠다고 밝혔습니다. 양국 간의 무역 갈등이 일시적으로 봉합되는 모양새입니다. 시장에서는 이번 결정이 글로벌 경제 불확실성을 줄여줄 것으로 기대하고 있습니다.",
-          "quote": "트럼프, 내년 1월 만료되는 미·중 무역 휴전 “연장할 것”",
-          "member_count": 2,
-          "sample_articles": [
-            {
-              "n": 203,
-              "title": "트럼프, 내년 1월 만료되는 미·중 무역 휴전 “연장할 것” - Chosunbiz",
-              "source_name": "'희토류 수출통제'",
-              "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVHV2M1VBTHBwNWFRNzlyS3Q3UDRzeWhDYVVybi1kSTJ4YWRvODZzRnhPQlk1eXQ3ekxGWHJZYl9lb3BXM0dyNjFVRHhKNkpwWkMtNVhjSXNfaXhhTUJaS1IxN2JLclZfbU10UmRSejhFTEktMEdZU3hpQmR3WEJWY2loRGVpbHJWOGcwVWVqVDBDanMzZ3FSa2RmeGNJb0lOdlV5bjBFNFJYNm1mU2w4UThn0gGyAUFVX3lxTE9UdXYzVUFMcHA1YVE3OXJLdDdQNHN5aENhVXJuLWRJMnhhZG84NnNGeE9CWTV5dDd6TEZYclliX2VvcFczR3I2MVVEeEo2SnBaQy01WGN"
+              "n": 22,
+              "title": "전력망 건설 혜택, 지역주민 소득으로…고창·장성 상생모델 시동",
+              "source_name": "전기신문",
+              "link": "https://www.electimes.com/news/articleView.html?idxno=375968"
             },
             {
-              "n": 204,
-              "title": "트럼프, '내년 1월 만료' 미중 무역휴전에 \"연장할 것\" - 연합뉴스",
-              "source_name": "'희토류 수출통제'",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlR1kxSUQ0OWhPekdqdld5b2lPSnUyVC1mcWFjNXRkRnpEYmI2ZC1YZzV1VHoxdF9fZzJxRjlVYzlJemhBWE1KcnVJOTZWaVlBbV9lUU5NNkNjaVXSAWBBVV95cUxOY014WHZwdzJUa2tQZFVldzRUNThsbXN1bFFyUkdNZ0NwVHhDSXd6Y003aVJYYkVTXzMtdm9RYl92S1B3V1YtcXc0cXJBTjJkMWNrTmlwcGY0M3FLeGJtd1Y?oc=5"
+              "n": 68,
+              "title": "장성 345kV 송전선로, 주민 제안 노선 확정···지중화 구간 확대 - 대한전문건설신문",
+              "source_name": "'전력망 송전선'",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0U0ZJVHY1Y3BxdENYQmQtUUhyREVCeG9fcHE3Xzlyc1oxcjhmZHhiZUQ0dTZ3LWx4VF9BeWVMQzVaUnBZWXBmem5BWm1fVFdxM1MwLWZQd3E4bjloNkFxTUNzOWQ5UUtBRFNQatIBbEFVX3lxTFA0U0ZJVHY1Y3BxdENYQmQtUUhyREVCeG9fcHE3Xzlyc1oxcjhmZHhiZUQ0dTZ3LWx4VF9BeWVMQzVaUnBZWXBmem5BWm1fVFdxM1MwLWZQd3E4bjloNkFxTUNzOWQ5UUtBRFNQag?oc=5"
             }
           ],
           "flags": [
-            "예측 의심: 시장에서는 이번 결정이 글로벌 경제 불확실성을 줄여줄 것으로 기대하고 있습니다."
+            "대표 제목 인용이 원문과 다름"
           ],
           "unlumped_from": "",
           "is_single": false,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-03",
+          "rank_by_count": 3,
+          "name": "미 연준 기준금리 인상",
+          "easy": "미국 연방준비제도(Fed)가 기준금리를 0.25%p 인상하여 4.00~4.25%로 조정했습니다. 3개월 만에 다시 단행된 매파적 금리 인상인데요, 내년에도 두 차례 추가 인상을 시사하면서 글로벌 금융시장에 긴장감이 돌고 있다는 말이에요. 쉽게 말하면 연준의 금리 인상 후폭풍으로 인해 국내 시장을 비롯한 안전자산 선호 심리가 강해졌다는 겁니다.",
+          "quote": "연준 3개월만에 또 0.25%p 금리 인상",
+          "member_count": 5,
+          "sample_articles": [
+            {
+              "n": 156,
+              "title": "연준 3개월만에 또 0.25%p 금리 인상 - VOA 한국어 홈페이지",
+              "source_name": "'연준 금리'",
+              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBsdXI0akJOOV9nOWpmdnBoa0RvMEdtLWJ4azQtZzVFWjdIbEwtcVNSNGNZamp3SVZhMXpYeUUwU0Vwemw4TGxuYXNZNjlpWW1WSVpGV29td1FJY29vUUNQQ0Fn0gFkQVVfeXFMUF84SlFvN2Jid2JSOVdDTEpNN1Z6Q2lEeGF4VUY5SFVmM0hiVE9fXzlqZFpGTjRsR2F6TzY3ckxKNEJGb2dtVXpsLUdZamdKWVFObzFTanJiaU92ZlFTS3hrTTgwNA?oc=5"
+            },
+            {
+              "n": 160,
+              "title": "美 연준, 만장일치로 금리 0.25%p 인상… 내년에도 두 차례 추가 인상 시사 - 조선일보",
+              "source_name": "'연준 금리'",
+              "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUDd0OXdTYl9lNFFONXYtOUZFaFRGVlNfaHhjdjJQRDl6SkdqaFluQ0Z6UkpUXzZPVlllUEJxZ29zT1lxdEVDV1BPd1FQaTViWFZFdXNOQ3VoNnBZNHVfckNDYUNadXplTFZ6bHFHeXRpS0dRLWlib0pSU0hkaC16YzNNUFpqMldy?oc=5"
+            },
+            {
+              "n": 170,
+              "title": "미 연준 기준금리 4.00~4.25%로 인상…한국 경제에 미칠 파장은 - 얼리어답터뉴스",
+              "source_name": "'한국은행 기준금리'",
+              "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9ST0liVUg2VUFLbGpkR0Vnd3MzSzhMVUNweFRVYXBOQUtqQk9tRk1QMVVFUjhBVGpEekVpZkJGOHZXYzdaalhfSUpn?oc=5"
+            },
+            {
+              "n": 157,
+              "title": "연준, 석달만에 다시 금리 인상…내년 '두번 인상' 시사(상보) - 연합인포맥스",
+              "source_name": "'연준 금리'",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04RzJHcUlERHdCNGd1RFQtZkJhdFVrV2FjWkphcVMxdTdWbkNNQlE1ZnBnUjZWU0paRHJBSDVndEg0X3dWS3l1amM5dVF1Zmp0M0k3cXJpSnNuRmhCWDBmV3FxaFNOa2JRRUg1Q1dLVHE?oc=5"
+            },
+            {
+              "n": 159,
+              "title": "미 연준, 기준금리 0.25%p 인상…내년 추가 인상도 시사 - 연합뉴스TV",
+              "source_name": "'연준 금리'",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jbGVoZmpSQUNNcXNCSjBTbkJvdU4ydXF2NFRTcFZrcUxaMFNCbWEtQXBqX29JMEYzZC1QOC16M21zdVdHOEJibVJMbTlpTXRWUFJ4dDdLUS1nR3FSbGdHc2RMSlQ5X1E?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": false,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-04",
+          "rank_by_count": 4,
+          "name": "미·중 무역 휴전 연장",
+          "easy": "도널드 트럼프 미국 대통령이 중국과의 무역 휴전을 연장하겠다고 밝혔습니다. 관세 충돌을 방지하고 농산물 구매를 확대하도록 압박하기 위한 조치인데요, 구체적인 기간이나 조건은 밝히지 않았다는 말이에요. 쉽게 말하면 내년 1월 만료 예정이었던 미·중 무역 휴전이 연장될 것으로 보입니다.",
+          "quote": "도널드 트럼프 미국 대통령은 중국과의 무역 휴전을 연장하겠다고 밝혔습니다.",
+          "member_count": 4,
+          "sample_articles": [
+            {
+              "n": 193,
+              "title": "도널드 트럼프 미국 대통령은 중국과의 무역 휴전을 연장하겠다고 밝혔습니다. - Vietnam.vn",
+              "source_name": "'희토류 수출통제'",
+              "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZVNjdjRURE5tRzlnRXQ4MUw3N0J2WFBQQjBWTHp1QTZIcEUtWTR3WExMbFEyMmUzUVVXQ1B6OVI0MkFGMVROaW9fMkhYdW56d2R1TndtQXU1YlhlRWwwVExEbnAySk9qY3M3bHJtZWJSUkJOSXlUeHI3WHNzandXMEtVQUZmVXp0ZUw0Zm44RVEyZmtwOHJLajExd0RTS2oybTlnTkVObw?oc=5"
+            },
+            {
+              "n": 150,
+              "title": "트럼프, 미·중 무역휴전 연장 시사… 관세 충돌 방지·농산물 구매 확대 압박 - 테크데일리",
+              "source_name": "'미국 관세 반도체'",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1UlRURWdGOGxBNHVRR0pzODJWQklLOFdsYWd4TkxBMGVna096MzIwb3cydTA2dFE2OVdsYWsxblNuRG5oNi0zR3R1YlJHOGNESl9ZemU3VTY2UGxEV200NHl5d0JxbS0tQ0lTd09Sek5RUdIBckFVX3lxTFB1UlRURWdGOGxBNHVRR0pzODJWQklLOFdsYWd4TkxBMGVna096MzIwb3cydTA2dFE2OVdsYWsxblNuRG5oNi0zR3R1YlJHOGNESl9ZemU3VTY2UGxEV200NHl5d0JxbS0tQ0lTd09Sek5RUQ?oc=5"
+            },
+            {
+              "n": 192,
+              "title": "트럼프, 내년 1월 만료 미중 무역휴전 “연장할 것”…기간·조건은 밝히지 않았다 - 위키트리",
+              "source_name": "'희토류 수출통제'",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YZkxOSXFqZl9aeWhXOVRIaTloa1lRb1dwaktwQlktLUVsV20tV0VjeXFWLWthc1dXak00aW1ONnBrT3ctV0Y0UHZCSVdfNmI4Ry14M1ZB?oc=5"
+            },
+            {
+              "n": 191,
+              "title": "트럼프, 美·中 무역 휴전 연장 선언…희토류·대두 협상 변수 - 더구루",
+              "source_name": "'희토류 수출통제'",
+              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5PYnBtMXY2SnlGb2FiWHJhS2N2SnFBZEtkd05lbk1kY2dzT0RzNnljZVZvZEZVdGh2X19MZ1RMcTBLaG5Zb09NSU9kQlFlREhhMFZ5Y1ZNejlrclRUeG1xQzdrYw?oc=5"
+            }
+          ],
+          "flags": [
+            "예측 의심: 쉽게 말하면 내년 1월 만료 예정이었던 미·중 무역 휴전이 연장될 것으로 보입니다."
+          ],
+          "unlumped_from": "",
+          "is_single": false,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-05",
+          "rank_by_count": 5,
+          "name": "전력망 확충 및 송전공사 제도 개선",
+          "easy": "전력망 확대에 맞춰 정부와 관련 업계가 송전공사 수주 문턱을 낮추고 성장 기반을 넓히는 제도 개선에 나섰습니다. 고가의 필수장비 구매 부담을 덜고 전문성을 갖춘 중소업체의 독립적인 입찰 참여를 돕겠다는 건데요, 그게 뭔 소리냐면 현장에서 이를 수용할 수 있는 여건을 함께 마련해 실질적인 경영 지원으로 이어지게 한다는 말이에요. 쉽게 말하면 제도의 변화를 통해 가공송전공사의 전문성과 시공품질을 높이겠다는 겁니다.",
+          "quote": "전력망 확대 맞춰 제도 개선, 송전공사 수주 문턱 낮추고 성장 기반 넓힌다",
+          "member_count": 3,
+          "sample_articles": [
+            {
+              "n": 20,
+              "title": "전력망 확대 맞춰 제도 개선, 송전공사 수주 문턱 낮추고 성장 기반 넓힌다",
+              "source_name": "전기신문",
+              "link": "https://www.electimes.com/news/articleView.html?idxno=375896"
+            },
+            {
+              "n": 18,
+              "title": "이재훈 가공송전협의회 사무총장 “제도 개선 넘어 실질적인 경영 지원으로…가공송전업계 성장 기반 다질 것”",
+              "source_name": "전기신문",
+              "link": "https://www.electimes.com/news/articleView.html?idxno=375897"
+            },
+            {
+              "n": 65,
+              "title": "전력망 확대 맞춰 제도 개선, 송전공사 수주 문턱 낮추고 성장 기반 넓힌다 - 전기신문",
+              "source_name": "'전력망 송전선'",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTcFBIS2pjcUF4WkhvcExLb0h4RWJfRkpSdkNWSlgxdWdnQVlXcHh3VFlSaUZPWVY5MW9NVzhhczVYc0VPOWdGaExEYWh0U0xLSjR1a2V5Z1p4Q0RUbngyTTNhZ2ZUX2RYWGx1UNIBcEFVX3lxTE85aWdaa2wzVkE4Rm1lcF83OVhCMGE0RHhPZkNVcWEzNE9USmQ0eVQxNTBRakNySXVHS2hHZ3VlZklHdDkyczZ6dGhNbEtoWFJGYkJOZ2lQNlk0NEZjNjhKak5ySlEyajAzZVlqNFVaS1Y?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": false,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-06",
+          "rank_by_count": 6,
+          "name": "석유 최고가격 인하",
+          "easy": "정부가 최근의 국제유가 하락세와 환율 안정 흐름을 반영해 13차 석유제품 최고가격을 ℓ당 60원 인하하기로 했습니다. 반년 만에 최고가격을 낮추어 국민의 유류비 부담을 덜어주겠다는 건데요, 2주 후에 추가 조정을 검토한다는 계획입니다. 쉽게 말하면 휘발유는 1724원, 경유는 1713원 수준으로 가격 상한이 조정된다는 겁니다.",
+          "quote": "석유 최고가, 6개월만에 60원 인하…2주후 추가 조정 검토",
+          "member_count": 3,
+          "sample_articles": [
+            {
+              "n": 1292,
+              "title": "석유 최고가, 6개월만에 60원 인하…2주후 추가 조정 검토",
+              "source_name": "연합뉴스 경제",
+              "link": "https://www.yna.co.kr/view/AKR20261211137100003"
+            },
+            {
+              "n": 3,
+              "title": "13차 석유 최고가격 60원 인하…출구전략 논의도 본격화",
+              "source_name": "전기신문",
+              "link": "https://www.electimes.com/news/articleView.html?idxno=375975"
+            },
+            {
+              "n": 1228,
+              "title": "5개월만에 석유최고가격 인하… 휘발유 1724원·경유 1713원",
+              "source_name": "매일경제 경제",
+              "link": "https://www.mk.co.kr/news/economy/12232282"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": false,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-07",
+          "rank_by_count": 7,
+          "name": "한국투자금융지주 카디프생명 인수",
+          "easy": "한국투자금융지주가 BNP파리바카디프생명보험의 지분 100%를 인수하기로 계약을 맺었습니다. 증권사 중심의 금융투자업이 주력인 한국투자금융지주가 숙원이었던 생명보험업 진출을 이뤄낸 건데요, 그게 뭔 소리냐면 종합금융 포트폴리오를 한층 더 강화하게 되었다는 말이에요. 쉽게 말하면 카디프생명 인수를 통해 생보험 시장에 본격적으로 발을 들인 셈이에요.",
+          "quote": "한투금융, 카디프생명 인수 계약…숙원 ‘생명보험업’ 진출",
+          "member_count": 2,
+          "sample_articles": [
+            {
+              "n": 1268,
+              "title": "한투금융, 카디프생명 인수 계약…숙원 ‘생명보험업’ 진출",
+              "source_name": "매일경제 증권",
+              "link": "https://www.mk.co.kr/news/stock/12231956"
+            },
+            {
+              "n": 1259,
+              "title": "한투금융, 카디프생명 산다 … 숙원이던 보험업 진출",
+              "source_name": "매일경제 증권",
+              "link": "https://www.mk.co.kr/news/stock/12232229"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": false,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         }
       ]
     },
@@ -2345,8 +2027,8 @@ window.PANEL_DATA = {
       "status": "돎 (AI 0콜 · 정규식 추출 + 공식 API 대조)",
       "counts": {
         "gate_in": {
-          "val": 100,
-          "source": "v2_secretary/결과/문앞/2026-12-11_문앞교통정리_길별.json"
+          "val": 114,
+          "source": "v2_secretary/결과/문앞/2026-12-12_문앞교통정리_길별.json"
         },
         "dart_day_total": {
           "val": 0,
@@ -3229,851 +2911,1081 @@ window.PANEL_DATA = {
       "status": "돎 (글당 AI 1콜 + 파이썬 원문·숫자 대조)",
       "counts": {
         "gate_in": {
-          "val": 40,
-          "source": "v2_secretary/결과/문앞/2026-12-11_문앞교통정리_길별.json"
+          "val": 46,
+          "source": "v2_secretary/결과/문앞/2026-12-12_문앞교통정리_길별.json"
         },
         "summarized_today": {
-          "val": 34,
+          "val": 44,
           "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
         },
         "bad_numbers_today": {
-          "val": 2,
+          "val": 5,
           "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
         },
         "fed_speeches_total": {
-          "val": 31,
+          "val": 32,
           "source": "v2_secretary/결과/연준연설/"
         }
       },
       "items": [
         {
-          "id": "id618f54738",
-          "source_name": "국회 보도자료 RSS",
-          "kind": "국회 보도자료",
-          "writer": "국회",
-          "title": "국회예산정책처, 한국인구학회 학술대회 공동주최",
-          "easy1_title": "국회예산정책처가 인구학회와 함께 지역인구 미래를 다룬다고 해요",
-          "easy1_desc": "국회예산정책처가 12월 11일 서울대학교 보건대학원에서 열리는 2026 한국인구학회 후기학술대회에서 기획세션을 연다고 해요. 지역인구의 미래를 주제로 발표와 토론을 진행하면서 17개 시도의 인구 변화를 살펴본다는 건데요. 쉽게 말하면, 학계 전문가들과 함께 인구 감소와 고령화 문제를 논의하는 자리인 셈이에요.",
-          "easy2_title": "2045년까지 인구는 줄고 고령화는 빨라진다고 봤어요",
-          "easy2_desc": "국회예산정책처가 발간한 지역 단위 인구전망을 살펴보았는데요. 전국 총인구는 2045년 4,884만명으로 2025년보다 5.6% 줄어들고, 고령인구 비중은 37.8%까지 높아진다고 해요. 인구 감소의 주된 요인도 국내이동에서 자연감소로 바뀌어 2030년대 중반부터는 대부분의 지역에서 자연감소가 더 커진다는 말이에요.",
-          "topic": "국회예산정책처가 한국인구학회 학술대회에서 지역인구 전망 결과를 발표하고 학계 전문가들과 정책 과제를 논의하겠다는 내용이에요.",
+          "id": "ibb960fda69",
+          "source_name": "한국은행 보도자료 RSS",
+          "kind": "한국은행 보도자료",
+          "writer": "한국은행",
+          "title": "2026년 11월 이후 국제금융·외환시장 동향",
+          "easy1_title": "국제금융시장은 AI 경계감과 미 연준 긴축 기대에 위험회피가 높습니다",
+          "easy1_desc": "국제금융시장을 살펴봤더니, AI 투자에 대한 경계감이 계속 이어지고 있거든요. 여기에 미국 연방준비제도(Fed)의 긴축 기대까지 커지면서 위험회피심리가 높은 수준을 유지하고 있다는 말이에요. 쉽게 말하면, 시장 전체가 불안해서 위험한 자산을 피하는 분위기인 셈입니다.",
+          "easy2_title": "국내 외환시장은 달러화 강세에도 원/달러 환율이 떨어졌습니다",
+          "easy2_desc": "국내 외환부문을 들여다봤는데요, 미 달러화가 강세를 보였음에도 불구하고 원/달러 환율은 오히려 하락했다는 겁니다. 왜 그런가 했더니, 견조한 경제성장 전망과 경상수지 흑자 확대 덕분에 수출업체들이 달러화를 팔았기 때문이라는 말이에요. 쉽게 말하면, 달러가 세졌지만 국내 벌이가 좋아 원화 가치가 방어된 셈입니다.",
+          "topic": "2026년 11월 이후 국제금융시장과 국내 외환시장의 동향을 살펴본 내용이에요.",
           "points": [
-            "기획세션 개최: 국회예산정책처가 인구학회 학술대회에서 지역인구의 미래를 주제로 세션을 열었는데요. 세 편의 발표를 통해 인구 감소 시점과 재정대응 방향, 청년 국내이동의 변화를 논의한다고 해요. 뭔 소리냐면, 지역별 인구변화에 맞춰 정책과 통계를 어떻게 개선할지 다룬다는 말이에요.",
-            "지역인구전망 발표: 국회예산정책처가 처음 발간한 지역 단위 인구전망에 따르면 2045년 전국 총인구는 4,884만명으로 2025년 대비 5.6% 감소한다고 해요. 고령인구 비중도 37.8%로 높아지고 17개 시도 중 13곳에서 인구가 줄어든다는 건데요. 쉽게 말하면, 대부분의 지역에서 인구 감소와 고령화가 뚜렷해진다는 셈이에요.",
-            "향후 계획과 소통: 정지은 국회예산정책처 경제분석국장은 인구가 경제와 재정의 기초라고 밝혔는데요. 이번 세션을 통해 학계와 전망 결과를 공유하고 지속적으로 협력할 예정이라고 해요. 앞으로도 지역별 인구변동요인을 계속 점검해서 관련 기반정보를 제공하겠다는 계획이라는 겁니다."
+            "주요 선진국 국채금리: 선진국 국채금리 10년물을 살펴봤더니, 미국은 소폭 오른 반면 독일과 영국은 내렸거든요. 미국은 물가지표가 예상을 웃돌고 연준 인사의 매파적(통화 긴축 선호) 발언이 나온 영향이라는 말이에요. 쉽게 말하면, 미국 금리는 올라가고 유럽 쪽은 내려가는 식으로 갈라졌다는 겁니다.",
+            "주요국 주가 변동: 선진국 주가지수를 봤더니, 미국은 엔비디아 관련 불확실성과 금리 상승 부담 때문에 떨어졌다고 해요. 반면에 영국은 글로벌 기술주가 약세를 보인 와중에도 헬스케어 같은 가치주 비중이 높다는 점이 부각되면서 올랐다는 겁니다. 장점은 방어적인 종목이 버텨 준 것인데, 단점은 대형 기술주들이 흔들렸다는 셈이에요.",
+            "외국인 증권투자자금: 11월 중 외국인의 국내 증권투자자금을 확인해 봤더니, 전체적으로 순유출이 계속 이어지고 있거든요. 주식자금은 글로벌 AI 투자 수익성에 대한 우려와 국내 반도체 산업의 이익 지속 가능성에 대한 의구심 때문에 빠져나갔다는 말이에요. 채권자금 역시 일부 공공부문 매도를 중심으로 소폭 순유출로 돌아섰다는 겁니다."
+          ],
+          "evidence_ok": "6/6",
+          "bad_numbers": "",
+          "check_flags": "",
+          "body_chars": "10554",
+          "link": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?nttId=11067682&menuNo=200690",
+          "addr": "처리-2",
+          "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
+        },
+        {
+          "id": "i5b66f04335",
+          "source_name": "한국은행 보도자료 RSS",
+          "kind": "한국은행 보도자료",
+          "writer": "한국은행",
+          "title": "2027년중 경제통계1·2국 작성 통계 공표 일정",
+          "easy1_title": "2027년 경제통계 공표 일정을 미리 확인해 보시길 바랍니다",
+          "easy1_desc": "한국은행 경제통계1·2국이 2027년 동안 작성할 각종 통계의 공표 일정을 정리해 줬는데요, 날짜별로 언제 어떤 데이터가 나오는지를 미리 살펴봤더니 통화금융이나 물가, 국민계정 같은 주요 지표들이 빠짐없이 담겨 있다는 말이에요. 일정이 사정에 따라 바뀔 수도 있다고 하니, 변동이 생기면 미리 공지하겠다는 계획이라는 겁니다. 쉽게 말하면, 내년 경제 지표들이 언제 발표되는지 미리 달력에 적어 둘 수 있는 셈이에요.",
+          "easy2_title": "인구와 산업 변화를 반영해 통계 기준을 새롭게 고치겠다는 계획입니다",
+          "easy2_desc": "소비자동향조사나 분기 기업경영분석, 물가통계 같은 지표들의 기준을 현실에 맞게 손보겠다고 밝혔는데요, 인구구조나 산업구조가 달라진 부분을 반영하려고 조사 대상이나 모집단을 새로 정비한다는 거예요. 이렇게 하면 지표가 더 정확해진다는 장점이 있는데, 대신 새로운 기준을 맞추는 과정에서 준비 작업이 필요하다는 점도 같이 따라온다는 겁니다.",
+          "topic": "한국은행이 2027년 경제통계 작성 통계의 공표 일정과 함께 소비자동향조사 및 기업경영분석 등의 통계공표 개선 사항을 안내한 내용이에요.",
+          "points": [
+            "2027년 통계 공표 일정: 한국은행이 2027년 한 해 동안 통화금융통계와 국제수지통계, 물가통계 등을 언제 발표할지 월별과 날짜별로 자세히 안내해 줬는데요, 일정이 바뀔 수도 있어서 수정되면 미리 공지하겠다는 계획이라는 말이에요. 뭔 소리냐면, 필요한 경제 지표가 나오는 시점을 미리 파악하고 대비할 수 있다는 말이에요.",
+            "소비자동향조사 표본 개편: 인구구조 변화를 반영하려고 소비자동향조사(CSI)의 표본을 바꾸기로 했는데요, 2024년 인구주택총조사를 새로운 조사 모집단으로 삼아서 2027년 하반기부터 개편된 결과를 적용한다는 거예요. 쉽게 말하면, 사람들의 소비 움직임을 더 정확하게 보려고 기준을 새로 닦는 셈이에요.",
+            "기업경영분석 및 물가통계 개선: 분기 기업경영분석은 매년 모집단 변화를 반영하려고 2027년 2/4분기 통계부터 2026년 기준 신규 표본을 쓰기로 했고, 물가통계는 산업구조 변화에 맞춰 2027년 1월 통계부터 바뀐 가중치를 이용한다고 밝혔는데요, 변화하는 경제 상황을 지표에 빠르게 담아내겠다는 계획이에요."
           ],
           "evidence_ok": "5/6",
           "bad_numbers": "",
-          "check_flags": "point1 근거 원문에 없음",
-          "body_chars": "1708",
-          "link": "https://www.assembly.go.kr/portal/bbs/B0000051/view.do?menuNo=600091&pageIndex=1&pageUnit=20&nttId=5363679",
+          "check_flags": "point3 근거 원문에 없음",
+          "body_chars": "10035",
+          "link": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11067672&menuNo=200690",
           "addr": "처리-2",
           "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
         },
         {
-          "id": "i4e44f86559",
-          "source_name": "국회 보도자료 RSS",
-          "kind": "국회 보도자료",
-          "writer": "국회",
-          "title": "시군구 30곳, 5년 내내 방문간호기관 없어… 통합돌봄, 간호인력과 운영 기반 함께 확보해야 - 국회미래연구원, 「장기요양 방문간호의 지역별 공급？이용 격차와 통합돌봄의 과제」 브리프 발간 -",
-          "easy1_title": "일손 부족에 기후 재난까지 겹쳐 농업이 무너지고 있다",
-          "easy1_desc": "2025년에 농가인구의 절반 이상(51.3%)이 65세 이상일 정도로 일할 사람이 부족하다고 해요. 일손이 모자라 제때 일하지 못하면 소득이 줄고, 소득이 줄어 새 기계나 기후 대비 시설에 투자하지 못하면 다시 재해에 취약해지는 악순환에 빠졌다는 말이에요. 실제로 2024년 농사로 번 소득은 전년보다 14.1% 줄었다고 하거든요. 쉽게 말하면, 고령화와 기후 위기가 서로를 키우며 농업 기반 자체를 흔들고 있는 셈이라는 겁니다.",
-          "easy2_title": "AI가 판단하고 로봇이 일하는 농업으로 전 과정을 다시 설계하자",
-          "easy2_desc": "그래서 그동안 센서나 트랙터 같은 개별 장비만 보급하던 정책에서 벗어나야 한다고 봤는데요, 해법은 AI 에이전트(두뇌 역할)와 피지컬 AI(손발 역할)를 함께 움직이는 방식이에요. AI가 판단하고 로봇이 일하되 사람은 목표를 정하고 최종 결정권자로 남는다는 계획이에요. 기술을 도입하면 작업을 자동화할 수 있는 장점이 있는데, 대신 로봇 사고 책임이나 외국 플랫폼에 데이터를 빼앗길 수 있다는 단점도 같이 따라온다는 겁니다.",
-          "topic": "한국 농업이 마주한 복합 위기를 극복하기 위해 AI와 로봇을 중심으로 농업 전 과정을 재설계해야 한다는 국회미래연구원의 생각이에요.",
-          "points": [
-            "복합 위기와 기존 정책의 한계: 고령화와 기후 재난으로 농업 위기가 커졌지만 기존의 장비 보급 중심 정책은 대농 위주로 퍼졌다고 해요. 날씨나 병해충 정보는 접할 수 있어도 실제 작업은 여전히 고령 농민의 몫으로 남는 한계가 있었다는 말이에요. 쉽게 말하면, 기존 방식으로는 일손 부족 문제를 풀지 못했다는 겁니다.",
-            "두뇌와 손발을 잇는 피지컬 AI: 정보 제공을 넘어 현장 작업을 자동화하기 위해 AI와 로봇을 함께 움직여야 한다고 강조했어요. 시설원예 스마트농업 가운데 AI와 로봇을 쓰는 고도화 단계는 약 5%(2024년)에 그치고, 밭농업은 수확 기계화율이 42.9%에 머문다는 거예요. 뭔 소리냐면, 판단과 실행을 잇는 기술 도입이 아직 멀었다는 말이에요.",
-            "기반 정비와 제도 확충 8대 과제: 국가 농업 데이터 공간을 만들고 로봇 대여와 작업 대행 이용료 지원을 늘려야 한다고 제안했어요. 성과도 장비 대수가 아니라 실제 가동률과 농가 소득으로 평가해야 한다는 계획이에요. 지원이 넓어지면 소외됐던 중소 농가에 도움이 되는 장점이 있는데, 대신 로봇 사고가 났을 때의 책임 기준을 분명히 해야 한다는 과제도 함께 남는다는 겁니다."
-          ],
-          "evidence_ok": "5/6",
-          "bad_numbers": "",
-          "check_flags": "easy2 근거 원문에 없음",
-          "body_chars": "5027",
-          "link": "https://www.assembly.go.kr/portal/bbs/B0000051/view.do?menuNo=600091&pageIndex=1&pageUnit=20&nttId=5363666",
-          "addr": "처리-2",
-          "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
-        },
-        {
-          "id": "i359c8e5a4e",
+          "id": "i8e8b999f94",
           "source_name": "산업부 보도 RSS(POST)",
           "kind": "산업통상부 보도자료",
           "writer": "산업통상부",
-          "title": "K-신기술로 산업 이끈 주역들 포상",
-          "easy1_title": "국내 신기술로 산업을 이끈 주역들에게 상을 주었습니다",
-          "easy1_desc": "산업통상부 국가기술표준원이 신기술 실용화 촉진대회를 열고 유공자 및 유공단체에 정부포상 47점을 수여했다고 하는데요, 혁신적인 신기술 개발과 판로 개척을 지원해 기술 사업화에 기여한 이들을 격려하기 위해서라는 겁니다. 은탑산업훈장과 산업포장 등이 수여되면서 기술 경쟁력을 높인 성과를 인정받았다는 장점이 있는 반면, 급변하는 글로벌 무역환경 속에서 지속적인 성과를 내야 하는 과제도 함께 남겨진 셈이에요. 쉽게 말하면, 우수한 기술을 개발한 기업들을 포상하여 도전 의지를 북돋워 준 자리라는 말이에요.",
-          "easy2_title": "앞으로 공공판로와 세계 시장 수출 지원을 더 강화하겠다고 합니다",
-          "easy2_desc": "행사에 참석한 조웅환 국가기술표준원 적합성정책국장이 축사를 통해 정부의 향후 계획을 밝혔는데요, 엄정한 사후관리를 통해 제도의 공신력을 공고히 하고 공공판로를 확대하겠다는 계획이에요. 우리 혁신기업들이 세계 시장에서 당당히 경쟁할 수 있도록 수출 지원 사업을 더욱 강화하겠다는 의지를 강조했다는 겁니다. 공공부문 구매를 넘어 해외 진출까지 넓힐 수 있다는 장점이 있지만, 철저한 사후관리와 운영체계 개선이 뒷받침되어야 한다는 점도 함께 따라온다는 겁니다. 쉽게 말하면, 정부가 판로 개척과 수출을 전폭적으로 밀어주겠다는 말이에요.",
-          "topic": "산업통상부가 신기술 실용화 촉진대회를 개최하여 우수 기술 개발 유공자를 포상하고 향후 판로 확대 및 수출 지원 의지를 밝힌 내용이에요.",
+          "title": "(참고자료)산업부, AI 해킹부터 AI 안경까지... 기술유출 신종 위협에 민·관 공동 대응",
+          "easy1_title": "AI 해킹 같은 새로운 기술 유출 위협을 막으려고 민관이 힘을 합쳤습니다",
+          "easy1_desc": "최근 AI 해킹이나 AI 안경처럼 기술을 빼가는 수법이 교묘해지면서 기업들의 보안 걱정이 커졌는데요. 그래서 산업통상부가 과학기술정보통신부와 주요 기업들을 불러 모아 어떻게 대응할지 머리를 맞댔다는 겁니다. 뭔 소리냐면, 기술 유출이 공공기관부터 민간까지 전방위로 퍼지고 있어 정부와 기업이 함께 방어막을 치겠다는 말이에요. 쉽게 말하면, 날로 고도화되는 신종 위협에 맞서 예방부터 사후 관리까지 체계적으로 대응하겠다는 계획입니다.",
+          "easy2_title": "예방부터 사후 관리까지 촘촘하게 보안망을 짜겠다고 밝혔습니다",
+          "easy2_desc": "정부는 기술 유출을 막기 위해 예방과 대응, 그리고 사후 관리라는 세 가지 단계를 제시했는데요. 먼저 보안 가이드를 배포하고 모의 훈련을 지원해 미리 대비하고, 사고가 나면 즉시 현장 조사를 나가 원인을 밝히겠다는 겁니다. 사고를 겪은 기업에는 보안 컨설팅이나 클라우드 기반 보안 서비스를 지원할 예정인데요. 보안에 투자하는 건 비용이 아니라 미래 성장을 위한 핵심 투자라는 게 정부의 입장입니다.",
+          "topic": "산업통상부가 AI 기술을 활용한 신종 기술 유출 위협에 대응하기 위해 민관 합동 간담회를 열고 구체적인 보안 강화 방안을 논의했습니다.",
           "points": [
-            "신기술 유공자 포상: 스위칭 마그네틱 기술 기반 로봇 자동 툴체인저를 개발한 (주)유엔디로보틱스 이철수 대표이사가 은탑산업훈장을 받았는데요, 에너지 효율과 생산성을 극대화한 공로를 인정받았다는 겁니다. 이외에도 산업포장과 대통령표창 등 총 47점의 정부포상이 수여되었다는 말이에요.",
-            "하반기 NET 및 NEP 지정: 기술 및 경제적 파급효과가 높은 하반기 신기술 NET 27개와 신제품 NEP 10건에 대한 지정서 수여식도 함께 진행됐는데요, 자율주행용 이미징 레이다 기술과 고속 광변조 레이저 제어기술 등이 주목을 받았다는 겁니다. 첨단 기술의 우수성을 공인받아 시장 진출의 발판을 마련하게 된 셈이에요.",
-            "공공판로 및 수출 지원: 조웅환 적합성정책국장이 축사를 통해 제도의 공신력을 높이겠다고 강조했는데요, 공공판로 확대를 넘어 혁신기업들이 세계 시장에서 경쟁할 수 있도록 지원하겠다는 계획이에요. 국내를 넘어 해외 수출까지 이어지도록 정책적 뒷받침을 강화하겠다는 말이에요."
+            "기술유출 위협 고도화: AI 해킹이나 초소형 카메라를 이용한 정보 수집 등 기술 유출 수법이 갈수록 정교해지고 있는데요. 이런 위협이 커지면서 공공기관과 민간기업 모두 사이버 보안과 물리적 보안에 큰 리스크를 안게 된 상황입니다.",
+            "정부의 3단계 대응 체계: 정부는 기술 유출을 막기 위해 예방과 대응, 사후 관리로 이어지는 체계를 마련했습니다. 예방 차원에서는 보안 가이드를 배포하고, 사고 발생 시에는 합동 조사를 통해 즉각 대응하며, 사고 후에는 보안 컨설팅 등을 지원하겠다는 계획입니다.",
+            "보안 투자와 협력 강화: 기업들은 공급망 전체의 보안을 위해 중소 협력사의 역량도 함께 높여야 한다고 입을 모았는데요. 정부는 보안을 미래 성장을 위한 핵심 투자로 보고, 기업들이 내부 보호 조치를 강화하고 계열사 간 데이터 연결 구간의 취약점도 선제적으로 점검해 달라고 당부했습니다."
           ],
           "evidence_ok": "6/6",
           "bad_numbers": "",
           "check_flags": "",
-          "body_chars": "6597",
-          "link": "https://www.motir.go.kr/kor/article/ATCLe0854704d/172526/view",
+          "body_chars": "1992",
+          "link": "https://www.motir.go.kr/kor/article/ATCLe0854704d/172534/view",
           "addr": "처리-2",
           "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
         },
         {
-          "id": "i4f41defa6e",
+          "id": "i9e61b4690b",
           "source_name": "산업부 보도 RSS(POST)",
           "kind": "산업통상부 보도자료",
           "writer": "산업통상부",
-          "title": "‘세미콘 재팬 2026’ 계기 한-일 반도체 투자협력 기회 모색",
-          "easy1_title": "일본에서 한국 투자 설명회를 열어 협력을 찾았다",
-          "easy1_desc": "산업통상부는 2026년 12월 10일에 일본 콘래드 도쿄 호텔에서 대한무역투자진흥공사와 함께 한-일 반도체 투자 포럼을 열어 한국에 대한 투자설명회를 진행했는데요, 최근 AI 대전환 시대에 맞춰 양국 간 반도체 투자 협력 기회를 함께 모색하기 위해서였다는 겁니다. 일본의 반도체 소재·부품·장비 기업 관계자를 비롯해 총 150여 명이 참석해 한국의 산업 동향과 투자 환경을 나눴다는 말이에요. 쉽게 말하면, 일본 기업들에게 한국 투자의 매력을 알리고 온 셈이라는 말이에요.",
-          "easy2_title": "지방정부와 기업들도 함께 나서서 지원을 약속했다",
-          "easy2_desc": "전남광주통특별시, 경상북도, 충청북도 등 지방정부도 함께 참여해 각 지역의 투자 환경을 직접 소개했고, 일본의 화학 소재 분야 글로벌 기업인 JSR의 호리 테츠로 대표이사는 한국 투자 경험을 공유했다는 건데요, 한국의 투자 환경이 계속해서 개선되고 있다고 평가하면서 앞으로도 투자를 확대하겠다고 강조했다는 겁니다. 기업과의 개별 상담도 진행해 실질적인 투자로 이어질 수 있다는 장점이 있는 반면, 실제 성과가 얼마나 날지는 지켜봐야 한다는 점도 함께 남는다는 겁니다.",
-          "topic": "세미콘 재팬 2026을 계기로 열린 한-일 반도체 투자 포럼에서 양국 간 투자 협력 방안을 모색했다는 내용이에요.",
+          "title": "(참고자료)산업부 장관, 한국자원경제학회 ‘에너지산업대상’ 수상",
+          "easy1_title": "에너지 안보를 지키고 수출을 늘린 공로를 인정받았어요",
+          "easy1_desc": "김정관 산업통상부 장관이 2026년 한국자원경제학회에서 에너지산업대상을 받았는데요. 중동전쟁으로 에너지 수급이 불안해진 상황에서 민생 안정을 챙기고, 에너지 안보를 강화하려 노력한 점을 학계에서 높게 평가한 겁니다. 현직 중앙부처 장관이 이 상을 받은 건 이번이 처음이라는 사실이에요.",
+          "easy2_title": "에너지 안보를 위한 조직과 계획을 새로 만들었어요",
+          "easy2_desc": "산업부는 올해를 에너지안보의 원년으로 삼고 여러 기반을 다졌는데요. 산업자원안보실을 만들어 정책을 총괄하게 했고, 자원안보 기본계획을 세워 중장기 방향도 정했습니다. 또한 자원안보기금을 새로 만들어 정책을 뒷받침할 재원까지 확보한 셈이에요.",
+          "topic": "김정관 산업통상부 장관이 에너지 안보 강화와 산업 수출 확대에 기여한 공로로 한국자원경제학회 에너지산업대상을 수상했습니다.",
           "points": [
-            "한-일 반도체 투자 포럼 개최: 산업통상부와 대한무역투자진흥공사가 일본 콘래드 도쿄 호텔에서 포럼을 열었는데요, 세미콘 재팬 2026과 연계해 마련된 자리였다는 겁니다. 총 150여 명이 참석해 한국의 산업 동향과 인센티브에 대해 의견을 나눴다는 말이에요.",
-            "지방정부와 기업의 참여: 전남광주통특별시, 경상북도, 충청북도 등 지방정부도 함께 참여해 각 지역의 환경을 소개했는데요, JSR의 호리 테츠로 대표이사는 한국 투자 경험을 공유하며 공급망 구축에 기여하겠다고 강조했다는 거예요. 뭔 소리냐면, 중앙정부뿐만 아니라 지자체까지 나서서 일본 기업을 끌어들이고 있다는 말이에요.",
-            "투자정책관의 강조 사항: 이한철 투자정책관은 개회사를 통해 신뢰할 수 있는 협력 파트너가 필수라고 강조했는데요, 한국의 첨단 제조 역량과 일본의 소부장 기술 간의 시너지가 매우 클 것이라고 봤다는 겁니다. 쉽게 말하면, 양국이 힘을 합치면 경쟁력이 훨씬 커진다고 판단한 셈이에요."
-          ],
-          "evidence_ok": "5/6",
-          "bad_numbers": "",
-          "check_flags": "easy2 근거 원문에 없음",
-          "body_chars": "2078",
-          "link": "https://www.motir.go.kr/kor/article/ATCLe0854704d/172525/view",
-          "addr": "처리-2",
-          "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
-        },
-        {
-          "id": "if29d6291f8",
-          "source_name": "산업부 보도 RSS(POST)",
-          "kind": "산업통상부 보도자료",
-          "writer": "산업통상부",
-          "title": "한-에스토니아, 연구개발(R&D)･에너지 등 전략분야 협력 방안 모색",
-          "easy1_title": "한국과 에스토니아가 에너지와 기술 분야에서 손을 잡기로 했습니다",
-          "easy1_desc": "산업통상부 박정성 통상교섭본부장이 에스토니아 리나 바흐트라스 장관을 만나 에너지와 연구개발 분야의 협력을 넓히기로 했는데요. 최근 우리 기업이 에스토니아의 에너지저장장치 사업에 참여하는 등 배터리 분야에서 성과가 나오고 있거든요. 이를 바탕으로 두 나라가 에너지 안보와 공급망을 함께 챙기겠다는 겁니다. 쉽게 말하면, 서로 부족한 점을 채워주며 첨단 기술을 같이 키우자는 이야기예요.",
-          "easy2_title": "유럽의 새로운 산업 정책에 우리 기업이 차별받지 않게 힘써달라고 했습니다",
-          "easy2_desc": "유럽연합에서 논의 중인 산업가속화법(IAA)에 우리 기업이 불이익을 받지 않도록 에스토니아 측에 도움을 요청했는데요. 한국은 유럽의 산업 혁신을 돕는 신뢰할 수 있는 파트너라는 점을 강조한 겁니다. 법이 만들어질 때 한국산 부품과 완성품도 지원 대상에 포함해 달라는 뜻이에요. 우리 입장을 유럽에 잘 전달해 달라고 부탁한 셈입니다.",
-          "topic": "한국과 에스토니아의 전략적 경제 협력 강화와 유럽 산업가속화법(IAA) 대응에 관한 내용입니다.",
-          "points": [
-            "에너지 및 R&D 협력: 배터리와 에너지저장장치 분야에서 우리 기업의 진출이 활발해지면서 양국이 공급망 안정화를 위해 협력하기로 했는데요. 유럽연합의 다자 연구개발 프로그램을 활용해 공동 연구도 계속 늘려갈 계획입니다. 에너지 안보를 튼튼히 하겠다는 의지로 보입니다.",
-            "산업가속화법(IAA) 대응: 유럽에서 논의 중인 산업가속화법에 우리 기업이 소외되지 않도록 에스토니아 정부의 역할을 요청했습니다. 한국산 제품이 지원 대상에서 빠지지 않게 해달라는 건데요. 개방과 혁신을 통해 함께 어려움을 극복하자는 메시지를 전달한 겁니다.",
-            "향후 협력 계획: 산업통상부는 앞으로도 에스토니아와 전략적 핵심 분야에서 성과를 내기 위해 협력을 이어갈 예정인데요. 유럽의 주요 입법 과정에 우리 목소리가 반영되도록 계속해서 아웃리치(대외 협력 활동)를 펼치겠다는 계획입니다."
-          ],
-          "evidence_ok": "6/6",
-          "bad_numbers": "",
-          "check_flags": "",
-          "body_chars": "1114",
-          "link": "https://www.motir.go.kr/kor/article/ATCLe0854704d/172524/view",
-          "addr": "처리-2",
-          "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
-        },
-        {
-          "id": "i23f73636fa",
-          "source_name": "산업부 보도 RSS(POST)",
-          "kind": "산업통상부 보도자료",
-          "writer": "산업통상부",
-          "title": "자동차 분야 상생 무역금융 확대",
-          "easy1_title": "자동차 부품 협력사들을 도우려고 3,000억 원 규모의 보증을 만든다",
-          "easy1_desc": "산업통상부가 현대모비스와 하나은행, 한국무역보험공사와 함께 3,000억 원 규모의 수출공급망보증 협약을 맺었는데요, 협력사들이 더 쉽게 자금을 빌리게 하려고 현대모비스는 40억 원을, 하나은행은 110억 원을 특별출연하기로 한 거예요. 뭔 소리냐면, 대기업과 은행이 힘을 합쳐 중소 협력 부품사의 자금 숨통을 틔워 준다는 말입니다. 쉽게 말하면, 협력사들이 돈을 빌릴 때 금리를 낮추고 보증료도 덜 내게 도와주겠다는 겁니다.",
-          "easy2_title": "지금까지 모은 상생 무역금융 재원이 5.5조 원으로 늘어났다",
-          "easy2_desc": "박정성 산업부 통상교섭본부장이 여러 대표 기업과 은행들의 참여로 상생무역금융 재원이 늘었다고 밝혔는데요, 이번에 현대모비스까지 합류하면서 전체 규모가 5.5조 원에 달하게 되었다는 거예요. 앞으로 이 재원을 10조 원까지 늘리겠다고 강조하기도 했는데, 공급망을 튼튼하게 만드는 장점이 있는 반면 꾸준히 참여 기업을 넓혀야 한다는 부담도 같이 따른다는 겁니다. 쉽게 말하면, 자동차를 비롯한 여러 산업에서 중소기업을 밀어주는 판이 점점 커지고 있다는 셈이에요.",
-          "topic": "산업통상부가 현대모비스, 하나은행, 한국무역보험공사와 손잡고 자동차 분야 협력사를 위한 상생 무역금융 지원 규모를 키웠다는 내용이다.",
-          "points": [
-            "현대모비스의 상생 협약 참여: 모빌리티 분야의 수출공급망 보증에 현대모비스가 세 번째로 이름을 올렸는데요, 핵심 모듈과 전장 전동화 부품을 만드는 기업으로서 협력사와 함께 수출 경쟁력을 키우겠다는 거예요. 뭔 소리냐면, 현대차와 HL만도에 이어 현대모비스까지 협력사 지원 대열에 합류했다는 말입니다.",
-            "구체적인 지원 내용: 하나은행이 마련한 보증료 지원 재원 등을 바탕으로 최대 2.5%p의 우대 금리와 최대 3년간 보증료 전액 지원이 제공되는데요, 협력사들이 실제로 부담하는 금융 비용을 크게 줄여 준다는 겁니다. 쉽게 말하면, 자금 조달이 급한 중소 부품사에 실질적인 혜택이 돌아간다는 말이에요.",
-            "상생 무역금융의 기대 효과: 이 프로그램을 통해 출연 기업은 공급망을 안정시키고 법인세를 아낄 수 있으며, 협력사는 저금리로 자금을 쓸 수 있는 장점이 있는데요, 다만 협력사의 원활한 추천과 대출 실행이 계속 이어져야 한다는 조건이 붙는다는 겁니다. 쉽게 말하면, 참여하는 대기업과 은행, 그리고 중소기업 모두에게 이득이 되는 구조라는 셈이에요."
-          ],
-          "evidence_ok": "6/6",
-          "bad_numbers": "",
-          "check_flags": "",
-          "body_chars": "2071",
-          "link": "https://www.motir.go.kr/kor/article/ATCLe0854704d/172523/view",
-          "addr": "처리-2",
-          "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
-        },
-        {
-          "id": "icf3d91251e",
-          "source_name": "산업부 보도 RSS(POST)",
-          "kind": "산업통상부 보도자료",
-          "writer": "산업통상부",
-          "title": "M.AX 규제혁신, 현장에서 답 찾는다. 「찾아가는 M.AX 현장 규제발굴단」 가동!",
-          "easy1_title": "기업이 말하기 전에 우리가 먼저 현장으로 찾아갑니다",
-          "easy1_desc": "산업통상부가 제조 현장의 인공지능 전환인 M.AX 확산에 발맞춰 직접 기업을 찾아가는 규제발굴단을 가동하기로 했습니다. 이게 무슨 말이냐면, 기업이 겪는 어려움을 기다리지 않고 정부가 현장에 나가서 미리 찾아내겠다는 거예요. 현장에서 직접 소통하면 규제를 더 빠르게 고칠 수 있다는 장점이 있는데, 대신 기업마다 다른 다양한 요구를 얼마나 꼼꼼히 챙길 수 있느냐가 관건인 셈입니다.",
-          "easy2_title": "5대 분야의 병목 지점을 뚫어 혁신을 돕겠습니다",
-          "easy2_desc": "산업부는 R&D와 시험인증, M.AX 얼라이언스, 지역산단, 제조 AI 기업 등 5대 분야를 중심으로 규제와 제도의 병목 지점을 발굴할 계획입니다. 병목 지점이란 쉽게 말해 일이 원활하게 흐르지 못하게 막는 장애물을 뜻하는데요, 이런 걸림돌을 치워야 산업 현장에 AI 혁신이 빠르게 퍼질 수 있다는 겁니다. 현장에서 나온 의견을 바탕으로 법령을 고치거나 규제샌드박스를 활용해 맞춤형 해법을 내놓겠다는 계획이에요.",
-          "topic": "산업통상부가 제조 현장의 인공지능 전환을 가로막는 규제를 선제적으로 발굴하고 개선하기 위해 현장 규제발굴단을 운영한다는 내용입니다.",
-          "points": [
-            "현장 중심의 규제 발굴: 산업부는 5대 분야 유관기관과 함께 현장을 직접 방문해 데이터 수집이나 모델 유지·보수 등 기업들이 겪는 애로사항을 듣고 있습니다. 뭔 소리냐면, 탁상공론에서 벗어나 실제 제조 현장에서 발생하는 문제점을 직접 확인하겠다는 말이에요.",
-            "맞춤형 해법 마련: 발굴된 과제에 대해서는 법령이나 제도를 합리적으로 바꾸고 규제샌드박스를 적용하는 등 기업 상황에 맞는 해법을 내놓겠다는 계획입니다. 속도감 있게 조치하겠다는 게 핵심인데, 기업이 혁신을 이어갈 수 있도록 정부가 뒷받침하겠다는 겁니다.",
-            "온라인 소통 창구 운영: 현장 방문뿐만 아니라 블로그나 유튜브 같은 온라인 창구를 통해서도 기업들의 의견을 상시 접수할 예정입니다. 현장에 직접 오지 못하는 기업들도 쉽게 애로사항을 전달할 수 있게 하려는 조치로 보입니다."
-          ],
-          "evidence_ok": "6/6",
-          "bad_numbers": "",
-          "check_flags": "",
-          "body_chars": "1861",
-          "link": "https://www.motir.go.kr/kor/article/ATCLe0854704d/172522/view",
-          "addr": "처리-2",
-          "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
-        },
-        {
-          "id": "i62e3c5eb98",
-          "source_name": "산업부 보도 RSS(POST)",
-          "kind": "산업통상부 보도자료",
-          "writer": "산업통상부",
-          "title": "에너지공기업, 70개 기업에 기술 123건을 무상으로 나눈다",
-          "easy1_title": "에너지공기업이 중소·중견기업에 기술 123건을 공짜로 나눠준다",
-          "easy1_desc": "산업통상부가 한국전력 같은 에너지공기업 10곳과 함께 기술나눔 행사를 열었는데요, 2018년부터 올해까지 매년 빠짐없이 참여해 총 2,938건의 기술을 제공해 왔다고 해요. 그중에서 올해는 에너지와 환경(ESG) 및 융복합 분야의 우수기술 638건을 나눔기술로 제공해서 123건의 기술이 70개 기업에 이전되었다는 겁니다. 쉽게 말하면, 공공기관이 가진 좋은 기술을 중소·중견기업에 그냥 넘겨서 새로운 성장의 발판으로 쓰게 돕는 셈이라는 말이에요.",
-          "easy2_title": "태양광 발전량 추정 기술에 가장 많은 관심이 쏠렸다",
-          "easy2_desc": "탄소중립에 대한 인식이 높아지면서 태양광발전 분야 기술이 많은 기업에 이전됐다고 하는데요, 가장 많은 관심을 모은 기술이 바로 '태양광 발전량 추정 시스템 및 방법'이라는 겁니다. 이게 뭔 소리냐면 다수의 태양광 발전 설비의 총합 발전량을 추정하는 기술인데, 다수의 태양광 발전소 및 연결된 부하로부터 발전량 자료 정보를 취합하여 총합 발전량을 파악한다는 말이에요. 태양광 같은 친환경 에너지 설비가 늘어나는 장점이 있는데, 대신 발전량이 날씨에 따라 흔들릴 수 있다는 점도 같이 고려해야 한다는 겁니다.",
-          "topic": "산업통상부가 에너지공기업과 함께 중소·중견기업에 우수 미활용 기술을 무상으로 이전하여 사업화를 지원하는 행사와 그 성과에 대한 내용이에요.",
-          "points": [
-            "에너지공기업 기술나눔 실적: 한국전력 등 10개 에너지공기업은 2018년부터 올해까지 매년 빠짐없이 기술나눔에 참여해 총 2,938건의 기술을 제공해 왔다고 하는데요, 이 중에서 911건의 기술을 676개 중소·중견기업에 무상으로 이전했다고 해요. 올해만 보면 638건의 제공기술 중 123건이 70개 기업에 이전되었다는 겁니다.",
-            "태양광 및 기타 나눔기술 분야: 올해는 특히 태양광 발전량 추정 시스템과 이상 데이터 대응 능력 검사 장치 및 전력 스케줄 생성 장치 같은 기술들이 주목을 받았다고 해요. 뭔 소리냐면 전자기기의 선호 동작시기나 실시간 전기요금을 바탕으로 사용자 불편도와 요금을 최소화하는 스케줄을 만든다는 말이에요. 이런 기술을 통해 중소·중견기업이 새로운 성장동력을 얻을 수 있도록 지원하겠다는 계획입니다.",
-            "기술나눔 사업의 목적: 산업부는 대기업과 공공기관이 가진 미활용 우수 기술을 중소·중견기업에 무상으로 이전하고 관련 기술의 사업화를 지원해 오고 있다고 밝혔는데요. 쉽게 말하면, 혼자 쓰지 않고 잠들어 있던 공공 기술을 중소기업의 역량과 합쳐서 새로운 성장동력으로 삼게 만들겠다는 겁니다."
-          ],
-          "evidence_ok": "6/6",
-          "bad_numbers": "",
-          "check_flags": "",
-          "body_chars": "2727",
-          "link": "https://www.motir.go.kr/kor/article/ATCLe0854704d/172521/view",
-          "addr": "처리-2",
-          "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
-        },
-        {
-          "id": "i8df547b089",
-          "source_name": "산업부 보도 RSS(POST)",
-          "kind": "산업통상부 보도자료",
-          "writer": "산업통상부",
-          "title": "공공기관, 국산 반도체 ‘퍼스트 펭귄’된다",
-          "easy1_title": "공공기관이 앞장서서 국산 반도체를 먼저 써보기로 했습니다",
-          "easy1_desc": "우리나라 팹리스(반도체 설계 전문 기업)들이 기술은 좋은데 실적이 없어서 시장 진출에 어려움을 겪고 있거든요. 그래서 산업부 소관 공공기관 19곳과 전문생산기술연구소 17곳이 먼저 국산 반도체를 써서 초기 시장을 만들어 주기로 한 겁니다. 쉽게 말하면, 공공기관이 남들보다 먼저 도전하는 퍼스트 펭귄이 되어 국산 반도체의 든든한 첫 고객이 되겠다는 말이에요.",
-          "easy2_title": "앞으로는 국산 반도체를 더 쉽게 사고 쓸 수 있게 바꿀 겁니다",
-          "easy2_desc": "정부는 2030년까지 국산 반도체를 쓰는 공공기관을 100곳으로 늘리겠다는 계획을 세웠는데요. 반도체특별법을 고쳐서 국가 핵심 인프라를 만들 때 국산 반도체를 우선 사도록 하고, 수의계약 같은 혜택도 주기로 했습니다. 이렇게 하면 공공기관은 믿고 쓸 수 있는 제품을 얻고, 기업은 안정적인 판로를 확보하는 장점이 생긴다는 겁니다.",
-          "topic": "산업통상자원부가 공공부문의 선도 수요를 통해 국산 AI반도체 산업의 초기 시장을 창출하고 생태계를 강화하려는 계획입니다.",
-          "points": [
-            "공공기관의 선도적 역할: 산업부 소관 19개 공공기관과 17개 전문생산기술연구소가 국산 반도체를 활용한 업무 혁신을 추진하기로 했습니다. AI 데이터센터나 휴머노이드 같은 국책사업에 국산 반도체를 적극적으로 쓰겠다는 건데요. 이게 바로 공공부문이 퍼스트 펭귄이 되어 시장을 열어주겠다는 뜻입니다.",
-            "범부처 지원 체계 구축: 정부는 2030년까지 국산 반도체 도입 기관을 100개로 늘리기 위해 범부처 협력 방안을 마련했습니다. 혁신조달 제품을 늘리고 기업과 기관을 연결해 주며, 소프트웨어 호환성까지 챙겨주는 전주기 지원을 하겠다는 계획이에요. 공공기관이 겪는 어려움을 정부가 제도적으로 풀어주겠다는 겁니다.",
-            "성능 검증과 실증 사업: 과기정통부는 국산 AI반도체의 성능을 객관적으로 검증하는 성능지표를 도입하고, 내년부터는 서버나 랙 단위의 시스템 실증 사업도 본격적으로 추진합니다. 실제 서비스 환경에서 국산 반도체가 잘 작동하는지 확인해서 공공기관이 안심하고 도입할 수 있게 돕겠다는 거예요."
-          ],
-          "evidence_ok": "6/6",
-          "bad_numbers": "",
-          "check_flags": "",
-          "body_chars": "4292",
-          "link": "https://www.motir.go.kr/kor/article/ATCLe0854704d/172520/view",
-          "addr": "처리-2",
-          "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
-        },
-        {
-          "id": "i9c89d01ce1",
-          "source_name": "산업부 보도 RSS(POST)",
-          "kind": "산업통상부 보도자료",
-          "writer": "산업통상부",
-          "title": "한국과 체코, 굳건한 신뢰를 기반으로 원전 및 첨단산업 파트너십 강화",
-          "easy1_title": "체코와 원전 사업을 차질 없이 진행하기로 약속했습니다",
-          "easy1_desc": "산업통상부 김정관 장관과 체코 하블리첵 제1부총리가 만나 두코바니 원전 사업을 계획대로 완수하겠다는 의지를 다시 확인했는데요. 최근 시공사 관련 상황도 한국 정부의 철저한 감독과 팀코리아의 협업으로 잘 해결될 것이라고 봤거든요. 쉽게 말하면, 양국이 서로를 믿고 원전 사업을 흔들림 없이 추진하겠다는 겁니다.",
-          "easy2_title": "원전뿐만 아니라 첨단산업까지 협력 범위를 넓힙니다",
-          "easy2_desc": "이번 방한을 계기로 원전 협력을 넘어 미래차나 배터리 같은 첨단산업 분야에서도 공동 기술개발을 하기로 했는데요. 반도체나 우주항공 분야까지 교류를 늘려 양국 기업이 함께 성장하겠다는 계획이에요. 협력할 분야가 많아지는 장점이 있는데, 대신 그만큼 양국이 서로의 산업 환경을 더 깊이 이해해야 한다는 숙제도 같이 있는 셈입니다.",
-          "topic": "한국과 체코가 원전 사업을 성공적으로 완수하고 첨단산업 분야까지 파트너십을 강화하기로 했습니다.",
-          "points": [
-            "두코바니 원전 사업 협력: 양국은 두코바니 원전 사업의 성공을 위해 정부와 기업이 긴밀히 소통하기로 했는데요. 특히 분기별로 열던 이행점검 협의체를 앞으로는 수시로 개최해서 의사소통을 더 강화하겠다는 계획입니다.",
-            "기업 간 대규모 협약 체결: 한-체코 원전산업 기업 협약 체결식을 통해 총 13건의 협약이 이루어졌는데요. 이 중 5건의 예상 협력 규모만 약 1조 1,500억원에 달한다고 밝혔습니다.",
-            "첨단산업 및 제3시장 진출: 원자력발전이 양국 첨단산업의 성장을 뒷받침할 핵심 기반이 될 것이라고 봤는데요. 앞으로 테믈린 원전 프로젝트를 비롯해 제3시장까지 함께 진출하며 협력을 이어가겠다는 방침입니다."
-          ],
-          "evidence_ok": "6/6",
-          "bad_numbers": "",
-          "check_flags": "",
-          "body_chars": "8809",
-          "link": "https://www.motir.go.kr/kor/article/ATCLe0854704d/172519/view",
-          "addr": "처리-2",
-          "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
-        },
-        {
-          "id": "i635ea3991c",
-          "source_name": "미국 연방관보(무역·에너지·원자력 기관)",
-          "kind": "미국 연방관보 공고",
-          "writer": "미국 연방관보",
-          "title": "Natural Gas Pipeline Company of America, LLC; Notice of Schedule for the Preparation of an Environmental Assessment for the Proposed Amarillo Expansion Project",
-          "easy1_title": "텍사스에 천연가스 파이프라인을 새로 짓는 계획을 검토 중입니다",
-          "easy1_desc": "내추럴 가스 파이프라인 컴퍼니 오브 아메리카가 텍사스주에 천연가스 파이프라인을 건설하겠다고 신청했는데요, 이게 뭔 소리냐면 하루에 550,000 데카섬의 천연가스를 옮겨서 데이터 센터에 전력을 공급하겠다는 계획이에요. 연방에너지규제위원회(FERC)는 이 시설이 주변 환경에 어떤 영향을 줄지 확인하기 위해 환경 평가를 진행하기로 했습니다. 쉽게 말하면, 공사를 시작하기 전에 환경 문제를 꼼꼼히 따져보겠다는 겁니다.",
-          "easy2_title": "환경 평가 일정과 최종 결정 기한을 정해 두었습니다",
-          "easy2_desc": "위원회는 환경 평가 보고서를 2027년 4월 9일에 내놓겠다고 밝혔는데요, 이 보고서가 나오면 30일 동안 의견을 듣는 기간을 가질 예정이에요. 보고서가 발행된 뒤 90일 안에는 다른 기관들도 인허가 여부를 결정해야 한다는 규칙이 있거든요. 그래서 최종 결정 기한을 2027년 7월 8일로 잡아둔 셈이에요. 일정이 바뀌면 관련 기관에 바로 알리겠다는 계획입니다.",
-          "topic": "연방에너지규제위원회가 아마릴로 확장 프로젝트의 환경 영향을 평가하고 인허가 일정을 확정했습니다.",
-          "points": [
-            "프로젝트의 목적과 내용: 이 프로젝트는 텍사스주 무어 카운티에 압축기 정거장을 새로 짓고, 디프 스미스 카운티에 가스 공급 지점을 만드는 일이에요. 뭔 소리냐면 천연가스를 발전 시설로 보내서 데이터 센터에 전기를 공급하려는 목적이라는 말이에요. 압축기 정거장에는 5,500 ISO 마력의 압축기 4대가 들어갈 예정입니다.",
-            "환경 평가와 의견 수렴: 위원회는 이미 환경 문제에 대해 의견을 받는 기간을 거쳤는데요, 토지 소유주와 환경보호청(EPA) 등이 의견을 냈다고 해요. 토지 소유주는 환경과 건강에 미칠 영향을 투명하게 밝혀달라고 요청했고, EPA는 공기질과 수질 관리 방안을 제시했거든요. 위원회는 이런 중요한 의견들을 환경 평가 보고서에 모두 담겠다고 밝혔습니다.",
-            "정보 확인과 참여 방법: 관심 있는 사람들은 위원회 홈페이지에서 전자 구독 서비스를 통해 프로젝트 진행 상황을 바로 받아볼 수 있는데요, 이 서비스는 관련 서류가 올라올 때마다 자동으로 알려주는 기능이에요. 서류를 직접 찾아보고 싶다면 전자 도서관(eLibrary) 메뉴에서 사건 번호를 입력하면 된다고 안내하고 있습니다. 궁금한 점은 공공 참여 사무국에 전화나 이메일로 물어볼 수 있어요."
-          ],
-          "evidence_ok": "6/6",
-          "bad_numbers": "",
-          "check_flags": "",
-          "body_chars": "6052",
-          "link": "https://www.federalregister.gov/documents/2026/12/10/2026-25085/natural-gas-pipeline-company-of-america-llc-notice-of-schedule-for-the-preparation-of-an",
-          "addr": "처리-2",
-          "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
-        },
-        {
-          "id": "i4de57cb7d9",
-          "source_name": "미국 연방관보(무역·에너지·원자력 기관)",
-          "kind": "미국 연방관보 공고",
-          "writer": "미국 연방관보",
-          "title": "Double E Pipeline, LLC; Notice of Schedule for the Preparation of an Environmental Assessment for the Texas Mainline Compressor Station Project",
-          "easy1_title": "텍사스 천연가스 압축기 시설 건설을 위한 환경 평가를 시작합니다",
-          "easy1_desc": "더블 E 파이프라인이 텍사스 러빙 카운티에 천연가스 압축기 시설을 짓겠다고 신청했는데요, 연방에너지규제위원회(FERC)가 이 시설이 환경에 어떤 영향을 줄지 평가하는 문서를 만들기로 했습니다. 이게 무슨 말이냐면, 공사를 시작하기 전에 주변 환경에 문제가 없는지 꼼꼼히 따져보겠다는 뜻이에요. 평가서가 나오면 30일 동안 의견을 듣는 기간도 가질 계획입니다.",
-          "easy2_title": "환경 평가 일정과 최종 결정 기한을 미리 정해 두었습니다",
-          "easy2_desc": "위원회는 환경 평가서 발행일을 2027년 5월 14일로 잡았는데요, 관련 기관들이 최종 결정을 내려야 하는 기한은 그로부터 90일 뒤인 2027년 8월 12일로 정해 뒀습니다. 왜 이렇게 정했냐면, 연방 허가가 필요한 다른 기관들도 정해진 시간 안에 결정을 내리도록 유도하기 위해서예요. 일정이 바뀌면 관련 기관들에 바로 알리겠다는 계획입니다.",
-          "topic": "연방에너지규제위원회가 텍사스 메인라인 압축기 시설 프로젝트의 환경 평가 절차와 일정을 공고했습니다.",
-          "points": [
-            "프로젝트 개요: 더블 E 파이프라인은 텍사스 러빙 카운티에 54,000마력 규모의 압축기 시설을 건설하려고 합니다. 이 시설이 완공되면 하루에 약 800,000데카섬의 천연가스를 추가로 운송할 수 있게 된다고 밝혔습니다.",
-            "환경 평가 준비: 위원회는 이미 환경 문제에 대한 의견을 수렴하는 기간을 거쳤는데요, 환경보호청과 개인들로부터 대기질, 수질, 폐기물 관리, 야생동물 보호와 같은 우려 사항을 전달받았습니다. 접수된 모든 실질적인 의견은 이번 환경 평가서에 반영될 예정입니다.",
-            "정보 확인 방법: 관심 있는 사람들은 위원회의 전자 구독 서비스를 통해 프로젝트 진행 상황을 자동으로 받아볼 수 있습니다. 또한 위원회 웹사이트의 전자 도서관을 이용하면 관련 문서나 공고문을 직접 찾아볼 수도 있습니다."
-          ],
-          "evidence_ok": "5/6",
-          "bad_numbers": "",
-          "check_flags": "point2 근거 원문에 없음",
-          "body_chars": "5811",
-          "link": "https://www.federalregister.gov/documents/2026/12/10/2026-25076/double-e-pipeline-llc-notice-of-schedule-for-the-preparation-of-an-environmental-assessment-for-the",
-          "addr": "처리-2",
-          "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
-        },
-        {
-          "id": "i2d504d6202",
-          "source_name": "미국 연방관보(대통령·재무·환경·통신)",
-          "kind": "미국 연방관보 공고",
-          "writer": "미국 연방관보",
-          "title": "Satellite Spectrum Abundance; Spectrum Abundance for Weird Space Stuff",
-          "easy1_title": "위성이 쓸 수 있는 주파수 대역을 더 넓혀 주려고 합니다",
-          "easy1_desc": "미국 연방통신위원회(FCC)는 Ku대역과 Ka대역, 그리고 100기가헤르츠 이상의 새로운 D대역에서 1,450메가헤르츠와 138.25기가헤르츠에 이르는 주파수를 더 활발하게 쓰도록 하겠다고 밝혔는데요. 우주 통신 수요가 늘어나면서 기존의 제한을 풀거나 새로운 할당을 검토해 위성 통신을 더 많이 지원하겠다는 계획이에요. 쉽게 말하면, 위성들이 서로 연락하거나 교신할 수 있는 고속도로를 더 넓게 깔아주겠다는 셈이라는 말이에요.",
-          "easy2_title": "정해진 기간 안에 의견을 모아 달라고 요청했습니다",
-          "easy2_desc": "이번 공고에 대해 관심이 있는 사람들은 2027년 1월 11일까지 의견을 내야 하고, 이에 대한 반박 의견은 2027년 2월 8일까지 제출할 수 있다고 했는데요. 온라인 전자 의견 제출 시스템이나 지정된 우편 주소를 통해 직접 서류를 보내 참여할 수 있다는 계획이에요. 의견을 모으는 과정에서 중소기업에 미치는 영향이나 서류 부담을 줄일 방안도 함께 검토하겠다는 겁니다.",
-          "topic": "미국 연방통신위원회(FCC)가 위성 통신과 우주 작전을 활성화하기 위해 Ku대역, Ka대역 및 D대역 등 여러 주파수 대역의 규제를 완화하고 새로운 할당 방안을 검토하며 대중의 의견을 묻는 공고예요.",
-          "points": [
-            "Ku대역 및 확장 대역 규제 완화 검토: 미국 연방통신위원회는 13.75~14.0기가헤르츠 범위에서 기존에 미국항공우주국(NASA)의 추적 및 데이터 중계 위성 시스템(TDRSS) 보호를 위해 걸어두었던 까다로운 조율 조건과 최소 안테나 크기 제한을 완화하거나 없애는 방안을 검토하겠다고 밝혔는데요. 뭔 소리냐면, 오래된 간섭 방지 규칙을 손봐서 소형 안테나를 쓴 위성 지구국들도 이 대역을 더 편하게 쓰게 만들겠다는 말이에요.",
-            "14.5~15.35기가헤르츠 대역의 고정위성서비스 할당: 그래서 14.5~15.35기가헤르츠 대역에 지구국에서 위성으로 향하는 고정위성서비스(FSS) 상향 링크 할당을 추가해 850메가헤르츠의 연속적인 용량을 더 확보하겠다는 계획인데요. 전파 간섭을 막기 위해 인접 대역의 전파천문학 시설이나 국제이동통신(IMT) 운용을 보호할 지리적 제한이나 기술적 기준이 필요한지도 함께 묻고 있다는 겁니다.",
-            "Ka대역의 비정지궤도(NGSO) 네트워크 허용: 또한 18.6~18.8기가헤르츠 대역에서 기존에 정지궤도(GSO) 네트워크에만 한정했던 고정위성서비스(FSS)의 일차 분배 제한을 풀고, 비정지궤도(NGSO) 네트워크도 함께 쓸 수 있게 허용하는 방안을 제안했는데요. 단점은 여러 비정지궤도 사업자가 늘어나면 지구환경위성 서비스(수동) 같은 다른 주파수 이용자들에게 간섭이 생길 위험이 커진다는 점인데, 장점은 위성 통신 자원을 훨씬 효율적으로 쓴다는 거거든요."
-          ],
-          "evidence_ok": "6/6",
-          "bad_numbers": "",
-          "check_flags": "긴 원문 — 앞 30000자만 읽음(전체 101579자)",
-          "body_chars": "101579",
-          "link": "https://www.federalregister.gov/documents/2026/12/10/2026-25064/satellite-spectrum-abundance-spectrum-abundance-for-weird-space-stuff",
-          "addr": "처리-2",
-          "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
-        },
-        {
-          "id": "if64950a912",
-          "source_name": "네이버 리서치 종목",
-          "kind": "증권사 리포트",
-          "writer": "대신증권",
-          "title": "[대신증권] LG씨엔에스 증가하는 AI 해킹, 외양간 고쳐드립니다",
-          "easy1_title": "AI 공격이 심해져서 보안 투자가 늘어날 수밖에 없어요",
-          "easy1_desc": "인공지능(AI) 기술이 발전하면서 사이버 공격 수단으로 쓰이기 시작해 올해 금융권과 온라인 인프라에서 해킹이 급증했는데요. 최근에는 LG에너지솔루션 같은 계열사까지 위협을 받으면서 수백억 원대 생산 차질 우려로 커졌다는 말이에요. 계열사뿐 아니라 산업 전반에서 시스템을 업그레이드해야 할 필요성이 커지면서 시스템 통합 사업인 에스아이(SI) 수혜가 기대된다는 겁니다. 쉽게 말하면, 해킹 위험이 커질수록 보안 인프라를 찾는 발길이 바빠진다는 셈이에요.",
-          "easy2_title": "목표주가를 올리고 앞으로 수주 기회가 넓어질 거라고 봤어요",
-          "easy2_desc": "대신증권은 2027년 예상 주당순이익(EPS) 5,522원에 목표 배수 19.2배를 적용해 목표주가를 110,000원으로 상향 조정했는데요. 보안 투자가 이제는 선택이 아니라 생존을 위한 필수 지출이 되면서 금융과 국방 등 기간산업 전반으로 확산될 전망이기 때문이라는 거예요. 단기적으로는 가상 데스크톱 환경(VDI) 접근 통제 고도화와 백업 구축 수요가 늘고, 장기적으로는 양자내성암호(PQC) 전환과 맞물려 수요가 단계적으로 확대될 것으로 판단했다는 겁니다. 서류나 절차가 줄어드는 장점이 있는 반면, 개별 기업의 보안 유지 비용이 커진다는 단점도 함께 따라온다는 거예요.",
-          "topic": "인공지능 기반 해킹과 보안 사고 급증에 따라 엘지씨엔에스(LG CNS)의 보안 인프라 투자 유인과 시스템 통합 사업 확대 가능성을 분석했어요.",
-          "points": [
-            "목표주가 상향: 대신증권은 2027년 예상 주당순이익(EPS) 5,522원에 목표 배수 19.2배를 적용해 목표주가를 110,000원으로 올렸는데요. 이는 시스템 통합과 시스템 운영 등의 수혜 기대를 반영한 결과라는 말이에요. 쉽게 말하면, 실적 추정치를 바탕으로 주가 기준을 높여 잡았다는 겁니다.",
-            "해킹 사고 현실화: 올해 국내 사이버 보안 환경이 구조적 변곡점에 진입하면서 중국 오픈소스 인공지능 자율 침투 도구인 아르텍스(ARTEX)가 사용된 것으로 추정되는 등 인공지능 공격이 실제가 되었다는 거예요. 상반기 국내 랜섬웨어 신고 건수가 지난해 같은 기간보다 76.8% 급증했고 금융회사 연쇄 침해사고와 계열사 가동 일시 중단으로 이어졌다는 말이에요.",
-            "보안 투자 확대: 개인정보 보호법 개정으로 과징금 상한이 전체 매출액의 3퍼센트에서 최대 10퍼센트로 올라 단 한 번의 사고도 치명적 리스크가 되었다고 하는데요. 기업 입장에서 보안 투자가 생존을 위한 필수 지출이 되면서 가상 데스크톱 환경(VDI) 접근 통제와 양자내성암호(PQC) 전환 등 관련 수요가 단계적으로 확대될 것으로 봤다는 겁니다."
-          ],
-          "evidence_ok": "6/6",
-          "bad_numbers": "",
-          "check_flags": "",
-          "body_chars": "11149",
-          "link": "https://m.stock.naver.com/research/company/98715",
-          "addr": "처리-2",
-          "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
-        },
-        {
-          "id": "ie62d03d4c5",
-          "source_name": "네이버 리서치 종목",
-          "kind": "증권사 리포트",
-          "writer": "유진투자증권",
-          "title": "[유진투자증권] 씨피시스템 Post-IPO: 수익성, 성장성을 보유한 27년 기대주",
-          "easy1_title": "지난 3분기에 매출과 이익이 엄청나게 뛰었더라",
-          "easy1_desc": "유진투자증권은 씨피시스템의 지난 3분기 실적을 뜯어봤는데요, 매출액이 63억원으로 전년 동기 대비 37.2% 늘었고 영업이익은 21억원으로 278.9%나 급증했다고 해요. 이게 무슨 소리냐면, 단순히 매출만 늘어난 게 아니라 영업이익률까지 33.2%로 훌쩍 뛰면서 수익성까지 단단히 챙겼다는 말이에요. 쉽게 말하면, 장사가 잘된 것은 물론이고 남는 장사를 했다는 셈이에요.",
-          "easy2_title": "내년에는 첨단산업 투자 덕분에 더 좋아질 거로 본다",
-          "easy2_desc": "그래서 유진투자증권은 내년 연간 실적을 매출액 320억원에 영업이익 122억원으로 잡고 본격적인 성장을 기대하고 있는데요, 이유는 반도체나 2차전지 같은 글로벌 첨단산업의 설비 투자가 늘면서 수출이 불어날 거로 보기 때문이에요. 해외 매출 비중이 커지고 고부가가치 제품 위주로 팔린다는 장점이 있는데, 대신 대외 환경 변화에 영향을 받는다는 점도 같이 따라온다는 겁니다.",
-          "topic": "씨피시스템의 3분기 실적 성과와 앞으로의 실적 전망 및 밸류에이션 매력에 대한 유진투자증권의 분석이에요.",
-          "points": [
-            "3분기 실적 성장: 유진투자증권은 씨피시스템이 지난 3분기에 매출액 63억원과 영업이익 21억원을 내며 전년 동기 대비 큰 폭의 성장을 이뤘다고 밝혔는데요, 특히 중국과 아시아 시장에서 매출이 크게 늘어난 것이 주요 원인으로 꼽혔어요. 뭔 소리냐면, 해외 시장에서의 판매량이 전체 성장을 단단히 떠받쳤다는 말이에요.",
-            "2027년 실적 전망: 그래서 유진투자증권은 내년 연간 매출액을 320억원, 영업이익을 122억원으로 추정하며 첨단산업 투자 확대에 따른 수혜를 기대했는데요, 수익성이 좋은 고부가가치 특수 제품과 해외 매출 비중이 동시에 늘어날 것으로 내다봤어요. 쉽게 말하면, 돈이 더 잘 되는 제품과 지역 위주로 체질이 바뀐다는 거예요.",
-            "밸류에이션 매력: 유진투자증권은 씨피시스템의 주가가 실적 성장에 비해 동종업체 평균보다 할인되어 거래되고 있다고 설명했는데요, 특히 내년 예상 실적 기준 PER이 11.0배 수준이라 밸류에이션 매력을 가지고 있다고 분석했어요. 뭔 소리냐면, 앞으로 벌어질 이익에 비해 현재 주가가 낮게 평가되어 있다는 말이에요."
+            "공급망 위기 대응: 중동전쟁으로 인한 공급망 위기를 넘기기 위해 주요 산유국과 협력해 대체 물량을 확보했는데요. 가용한 모든 정책 수단을 써서 국민 생활과 산업 활동에 미치는 영향을 줄이는 데 집중했다는 겁니다.",
+            "에너지 산업 해외 진출: 원전 분야에서는 미국과 협력해 미국 내 대형 원전 8기 건설을 추진하기로 합의했는데요. 체코 원전 사업 이행을 돕는 것은 물론, 원전 관련 중소·중견기업의 수출과 전력기기 산업의 해외 판로 개척까지 지원하고 있습니다.",
+            "통상과 에너지의 연계: 김정관 장관은 에너지 안보와 산업 경쟁력, 수출이 서로 긴밀히 연결되어 있다고 강조했는데요. 앞으로 통상과 산업, 에너지 정책을 유기적으로 묶어서 안정적인 공급망을 만들고 기업의 해외 진출 성과를 뒷받침하겠다는 계획입니다."
           ],
           "evidence_ok": "4/6",
           "bad_numbers": "",
-          "check_flags": "easy2 근거 원문에 없음; point2 근거 원문에 없음",
-          "body_chars": "16771",
-          "link": "https://m.stock.naver.com/research/company/98712",
+          "check_flags": "point1 근거 원문에 없음; point2 근거 원문에 없음",
+          "body_chars": "2150",
+          "link": "https://www.motir.go.kr/kor/article/ATCLe0854704d/172533/view",
           "addr": "처리-2",
           "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
         },
         {
-          "id": "id37c19d7a6",
-          "source_name": "네이버 리서치 종목",
-          "kind": "증권사 리포트",
-          "writer": "한국IR협의회",
-          "title": "[한국IR협의회] 필에너지 북미 ESS로 반등 시작, 전고체 시계도 돌아간다",
-          "easy1_title": "북미 에너지저장장치 장비 덕분에 실적이 반등하기 시작했어요",
-          "easy1_desc": "필에너지는 전기차 수요가 줄면서 2025년에 실적이 크게 나빠졌는데요, 다행히 북미 에너지저장장치(ESS)용 조립설비 공급계약을 1573억원어치 확보하면서 3분기에 6개 분기 만에 영업이익 흑자를 냈거든요. 쉽게 말하면, 전기차 대신 에너지저장장치 쪽으로 눈을 돌려 숨통이 트인 셈이에요.",
-          "easy2_title": "전고체 배터리 장비까지 더해져서 앞으로의 기대감이 커지고 있어요",
-          "easy2_desc": "미국 팩토리얼과의 협력을 통해 전고체 배터리 파일럿 장비를 수주했고, 주 고객사인 S사의 양산 라인에도 장비가 들어갈 기회가 열려 있다는 건데요, 증권사는 이런 신규 장비가 앞으로 회사의 중심을 더 단단하게 만들어 줄 거라고 보고 있어요. 전고체 쪽에서 성과가 나면 장기적인 성장 동력이 생기는 장점이 있는데, 대신 실제 양산 라인에 채택되는지를 계속 지켜봐야 한다는 점도 같이 따라온다는 겁니다.",
-          "topic": "필에너지가 북미 에너지저장장치(ESS)와 전고체 배터리 장비를 통해 실적을 회복하고 신사업을 넓혀가고 있다는 한국IR협의회의 분석이에요.",
+          "id": "i88f2bcaf63",
+          "source_name": "산업부 보도 RSS(POST)",
+          "kind": "산업통상부 보도자료",
+          "writer": "산업통상부",
+          "title": "(참고자료)13차 최고가격, 리터당 60원 인하",
+          "easy1_title": "기름값 걱정 덜어주려고 리터당 60원씩 내린다",
+          "easy1_desc": "산업통상부가 12월 12일 토요일 00시부터 13차 석유 최고가격을 12차보다 리터당 60원씩 낮추기로 발표했는데요, 이게 휘발유와 경유 그리고 등유 모두에 똑같이 적용된다는 말이에요. 정유사 공급가격 상한을 보면 휘발유 1,724원, 경유 1,713원, 등유 1,320원으로 설정되는데, 이게 1차 석유 최고 가격과 같은 수준이라는 겁니다. 민생 안정을 최우선으로 생각해서 화물차 운전자나 택배기사 같은 생계형 수요자와 취약계층의 부담을 덜어주겠다는 취지예요. 쉽게 말하면, 기름값이 부담되는 사람들을 위해 가격 상한선을 아래로 꾹 눌러준 셈이라는 말입니다.",
+          "easy2_title": "기름 수출 문도 넓히고 기간도 짧게 잡았다",
+          "easy2_desc": "정부가 국내외 석유 수급 여건을 보면서 휘발유와 경유의 수출제한 조치를 일부 완화하기로 결정했는데요, 휘발유 수출 허용한도를 기존 100%에서 110%로 늘리고 경유는 110%에서 120%로 각각 확대한다는 겁니다. 원래 4주마다 최고가격을 정해왔지만 이번 13차는 향후 2주간만 적용할 계획인데, 중동 상황이랑 국제 석유시장이 너무 빠르게 바뀌니까 더 탄력적으로 대응하겠다는 거예요. 수출을 늘리면 석유 업계에는 숨통이 트이는 장점이 있지만, 국내 공급이 흔들리지 않게 계속 점검해야 한다는 부담도 같이 따라온다는 겁니다.",
+          "topic": "산업통상부가 민생 안정을 위해 13차 석유 최고가격을 인하하고 석유제품 수출제한 조치를 완화하기로 한 결정에 대한 내용이에요.",
           "points": [
-            "북미 ESS 수주로 실적 반등: 주 고객사의 전기차 라인을 에너지저장장치용으로 바꾸는 과정에서 1573억원의 공급계약을 따냈거든요. 이 장비들이 매출로 이어지면서 3분기에 영업이익 흑자 전환에 성공했다는 말이에요.",
-            "전고체 배터리 장비 확장: 미국 팩토리얼의 국내 파일럿 장비를 수주했고 전고체 개발용 라인에도 스태킹 장비를 공급한 이력이 있거든요. 증권사는 나중에 이 장비들이 양산 라인에 채택되면 추가 수주로 이어질 수 있다고 보고 있어요.",
-            "2027년 영업이익 흑자 전망: 2026년에는 손익분기점에 가깝고, 2027년에는 제조고정비 부담이 줄어들면서 영업이익이 44억원으로 흑자 전환할 것으로 추정되는데요, 다만 신규 수주가 제대로 반영되는지를 계속 확인해야 한다는 겁니다."
-          ],
-          "evidence_ok": "6/6",
-          "bad_numbers": "",
-          "check_flags": "긴 원문 — 앞 30000자만 읽음(전체 31609자)",
-          "body_chars": "31609",
-          "link": "https://m.stock.naver.com/research/company/98711",
-          "addr": "처리-2",
-          "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
-        },
-        {
-          "id": "i5bcfef4030",
-          "source_name": "네이버 리서치 종목",
-          "kind": "증권사 리포트",
-          "writer": "유진투자증권",
-          "title": "[유진투자증권] 현대오토에버 콥데이 후기: GPUaaS 사업 본격화",
-          "easy1_title": "새로운 GPU 사업을 본격적으로 시작합니다",
-          "easy1_desc": "현대오토에버가 GPUaaS(고객사에 AI 컴퓨팅 자원을 임대 제공하는 서비스) 사업을 위해 특수목적법인으로 설립된 HMG AI 팩토리에 가장 많은 금액을 출자해 지분 약 26%를 확보할 예정이라고 밝혔는데요, 동사는 HMG AI 팩토리에 약 3,600억원 규모의 GPU 서버 3천장을 공급할 예정이라는 거예요. 초기 물량 전체를 공급하는 것은 아니며 새만금 IDC(인터넷데이터센터)가 완공되기 전 임차 IDC에 우선 인프라와 플랫폼을 구축해 27년부터 서비스를 시작할 계획이라는 말이에요. 쉽게 말하면, 초기 인프라 투자를 바탕으로 새로운 인공지능 임대 사업에 본격적으로 뛰어드는 셈이라는 겁니다.",
-          "easy2_title": "소프트웨어와 로봇 사업도 꾸준히 키워 나가겠습니다",
-          "easy2_desc": "내비게이션 사업의 정체로 부진도 있었지만 제어 영역과 전장 소프트웨어는 견조한 성장세를 유지 중이라고 하는데요, 모빌진 및 전장 소프트웨어는 3분기 누적 전년비 15~18% 성장했고 27년에도 성장세를 유지할 것으로 보인다는 거예요. 로봇 SI(System Integration) 분야에서도 로봇 오케스트레이션 플랫폼(ROP)을 통해 다양한 로봇을 통합 운영하는 역량을 확보하는 데 주력하고 있다는 겁니다. 비용 절감 효과가 27년 중순에 나타날 것으로 기대된다는 장점이 있는데, 대신 완성차의 의사 결정에 따라 SDV 전환 시기가 달라질 수 있다는 점도 같이 따라온다는 겁니다.",
-          "topic": "현대오토에버의 GPUaaS 사업 본격화와 로봇 및 소프트웨어 사업 전략에 대한 유진투자증권의 분석이에요.",
-          "points": [
-            "GPUaaS 사업 추진: 현대오토에버가 HMG AI 팩토리에 지분 약 26%를 확보하고 약 3,600억원 규모의 GPU 서버 3천장을 공급할 계획이라고 밝혔는데요, 임차 IDC에 먼저 인프라를 구축해 27년부터 서비스를 시작하고 29년 새만금 IDC 완공 후 이전할 구상이라는 거예요. 뭔 소리냐면, 그룹 내부 수요가 95% 이상으로 확정된 상태에서 순차적으로 사업을 확장한다는 말이에요.",
-            "로봇 SI 사업 영역: 현대오토에버는 로봇 SI 전문사로서 로봇 동선 설계와 로봇 친화적 환경 구축 등의 역할을 수행하고 있다고 하는데요, 로봇 관제 플랫폼을 로봇 오케스트레이션 플랫폼(ROP)이라고 부르며 다양한 종류의 로봇을 통합 운영하는 역량을 확보하는 데 주력하고 있다는 거예요. 쉽게 말하면, 휴머노이드뿐만 아니라 스팟, AMR, 패킹 로봇까지 연결하는 통합 운영 시장을 지향한다는 겁니다.",
-            "전장 SW와 보안 사업: 제어 영역과 전장 소프트웨어는 견조한 성장세를 유지 중이며 3분기 누적 전년비 15~18% 성장했다고 하는데요, IT 보안과 차량 보안 영역에서 서비스와 운영 업무를 실행하며 AI 기반 해킹 대응에 더 큰 역량을 투입 중이라는 거예요. 증권사는 4분기 ITO 단가 협상 완료 시 실적 소급 반영 등을 통해 26년 연간 성장성과 수익성을 전년 수준으로 방어할 수 있을 것으로 추정했어요."
-          ],
-          "evidence_ok": "6/6",
-          "bad_numbers": "",
-          "check_flags": "예측 의심: 비용 절감 효과가 27년 중순에 나타날 것으로 기대된다는 장점이 있는데, 대신 완성차의 의사 결정에 따라 S",
-          "body_chars": "4888",
-          "link": "https://m.stock.naver.com/research/company/98710",
-          "addr": "처리-2",
-          "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
-        },
-        {
-          "id": "ic751dea26b",
-          "source_name": "네이버 리서치 종목",
-          "kind": "증권사 리포트",
-          "writer": "iM증권",
-          "title": "[iM증권] 씨메스로보틱스 진짜 소프트웨어를 만드는 업체",
-          "easy1_title": "분기 최대 매출을 찍었지만 영업손실은 여전히 줄이는 중이에요",
-          "easy1_desc": "씨메스로보틱스의 26년 3분기 매출액을 살펴봤더니 105.0억 원으로 창사 이래 분기 최대를 기록했다고 해요. 영업손실은 30.3억 원으로 전분기 대비 줄어들었는데요, 물류 로봇과 제조 로봇 두 부문이 고르게 성장했기 때문이라는 겁니다. 쉽게 말하면, 매출은 크게 늘었지만 아직 적자에서 완전히 벗어나지는 못한 셈이라는 말이에요.",
-          "easy2_title": "대형 고객사 반복 수주로 탄탄한 성장을 이어가고 있어요",
-          "easy2_desc": "글로벌 스포츠 브랜드 제조사 등과의 계약을 뜯어봤더니 대형 고객사의 반복 수주가 실적을 이끌고 있다고 해요. 고객사 공정의 표준으로 자리 잡기 시작하면서 수주잔고도 190억 원으로 25년말 대비 약 2배 수준을 유지하고 있다는 겁니다. 수주가 늘어나는 장점이 있는데, 대신 프로젝트를 표준화하는 속도가 수익성을 좌우한다는 점도 같이 따라온다는 겁니다.",
-          "topic": "씨메스로보틱스의 실적 추이와 대형 고객사 반복 수주 및 휴머노이드 로봇 솔루션 확장 전략에 대한 iM증권의 분석이에요.",
-          "points": [
-            "분기 최대 실적과 수주: 26년 3분기 누적 매출액을 확인해 봤더니 이미 25년 연간 매출액을 넘어섰다고 해요. 26.3Q말 기준 수주잔고는 190억 원으로 25년말 대비 약 2배 수준을 기록 중이라는 겁니다. 쉽게 말하면, 외형 성장이 탄탄하게 이어지고 있다는 말이에요.",
-            "손익분기점과 표준화: 씨메스로보틱스의 손익분기점 가능 매출액을 계산해 봤더니 약 500~600억 원 수준으로 추정된다고 해요. 프로젝트 단위 수주에서 제품 표준화로 넘어가는 속도가 수익성 개선의 핵심이라는 겁니다. 하드웨어 재료비와 커스터마이징 개발 인건비가 부담이라는 단점이 있는데, 표준 제품을 반복 판매하면서 해결해 나간다는 계획이에요.",
-            "휴머노이드와 자금 조달: 휴머노이드 상용화 시점을 29년 전후로 내다보고 싱글암에서 확보한 데이터를 재사용할 계획이라고 해요. 흑자 전환까지의 체력을 확보하기 위해 200억 원의 자금을 조달했다고 밝히기도 했는데요. 조달된 자금은 다크 팩토리 프로젝트 확대와 AI 학습 인프라 확충 등에 투입된다는 겁니다."
+            "13차 석유 최고가격 인하: 산업통상부가 휘발유, 경유, 등유 모두 리터당 60원씩 인하하기로 했는데요, 정유사 공급가격 상한은 휘발유 1,724원, 경유 1,713원, 등유 1,320원으로 설정된다는 겁니다. 경유와 등유 국제가격이 지난 6월보다 높은 편인데도 화물차 운전자와 농·어업인 같은 생계형 수요자의 유류비 부담을 덜어주려고 같은 폭으로 내렸다는 거예요. 쉽게 말하면, 서민들의 난방비와 기름값 걱정을 직접적으로 덜어주려는 조치라는 말입니다.",
+            "석유제품 수출제한 완화: 최근 국내외 석유 수급 여건을 고려해서 휘발유 수출 허용한도는 기존 100%에서 110%로, 경유는 110%에서 120%로 각각 확대하기로 했는데요, 지난 11월에 경유 수출제한을 완화했을 때도 국내 공급에 차질이 없었기 때문이라는 겁니다. 정부는 국내 수급에 지장이 없는 범위에서 제도를 탄력적으로 운영해나갈 계획이에요.",
+            "적용 기간 단축과 점검: 지난 5월 6차 최고가격 지정 이후로 4주마다 적용해왔지만 이번 13차는 향후 2주간 적용할 계획인데요, 급변하는 중동 상황과 국제 석유시장에 더 빠르게 대응하기 위해서라는 거예요. 정부는 이번 인하 효과를 국민들이 주유소에서 바로 느낄 수 있게 판매가격 동향을 면밀히 점검하고 업계의 협조를 요청할 계획이라고 밝혔습니다."
           ],
           "evidence_ok": "6/6",
           "bad_numbers": "",
           "check_flags": "",
-          "body_chars": "11253",
-          "link": "https://m.stock.naver.com/research/company/98709",
+          "body_chars": "2005",
+          "link": "https://www.motir.go.kr/kor/article/ATCLe0854704d/172532/view",
           "addr": "처리-2",
           "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
         },
         {
-          "id": "ic1bc99ccac",
-          "source_name": "네이버 리서치 종목",
-          "kind": "증권사 리포트",
-          "writer": "iM증권",
-          "title": "[iM증권] 한국피아이엠 덱스트러스를 만들기 위해 꼭 필요한 업체",
-          "easy1_title": "손이 작아질수록 우리 기술이 꼭 필요하다는 겁니다",
-          "easy1_desc": "휴머노이드 손의 관절이 늘어나면서 초소형 감속기 수요가 커지고 있는데요, 크기가 일정 수준 이하로 작아지면 절삭 가공으로는 대량 생산이 어렵다는 말이에요. 그래서 증권사는 동사가 개발한 8mm 감속기가 이 영역을 겨냥한 핵심 제품이라고 봤는데요, 절삭 과정의 손실을 줄이는 MIM(금속분말사출성형) 공법으로 티타늄 생산 원가까지 낮춘다는 겁니다. 쉽게 말하면, 작은 부품일수록 경쟁력이 커지는 구조를 가졌다는 셈이에요.",
-          "easy2_title": "아직은 연구비가 많이 들지만 신사업 비중이 커질 거라는 말이에요",
-          "easy2_desc": "26년 영업적자는 초소형 감속기와 티타늄 분말 같은 신사업 연구개발비와 베트남 증설에 따른 감가상각비가 늘어난 영향인데요, 그렇지만 28년 신사업 매출 비중은 34%까지 높아질 거라고 해요. 증권사는 이를 바탕으로 28년 영업이익이 손익분기점에 근접한다고 봤는데요, 비용이 늘어난다는 단점이 있는데 신사업에서 매출이 커진다는 장점도 같이 따라온다는 겁니다. 쉽게 말하면, 선행 비용이 이어지는 투자 단계이지만 미래 성장 동력을 키우는 중이라는 말이에요.",
-          "topic": "증권사는 한국피아이엠에 대해 휴머노이드 로봇 부품 시장에서의 성장성을 바탕으로 목표주가 85,000원으로 커버리지를 개시한다고 밝혔어요.",
+          "id": "i0a38c692a1",
+          "source_name": "산업부 보도 RSS(POST)",
+          "kind": "산업통상부 보도자료",
+          "writer": "산업통상부",
+          "title": "국방과 민간의 기술협력, 미래 성장동력으로",
+          "easy1_title": "군사 기술과 민간 기술을 합쳐 미래 먹거리를 찾고 있습니다",
+          "easy1_desc": "산업통상부와 방위사업청이 함께 민군기술협력사업 성과발표회를 열었는데요. 민간과 군이 서로 기술을 주고받으며 산업 경쟁력과 국방력을 동시에 키우는 게 목적이라는 말이에요. 올해는 100여 개 과제에 총 1,269.81억 원을 투자해서 성과를 냈거든요. 쉽게 말하면, 군사 기술을 민간에 쓰고 민간의 첨단 기술을 국방에 활용해 시너지를 내겠다는 겁니다.",
+          "easy2_title": "내년에는 더 빠르게 민간 기술을 국방에 적용할 계획입니다",
+          "easy2_desc": "이번 발표회에서는 2027년 추진 계획도 함께 공개했는데요. 제4차 민군기술협력사업 기본계획을 세우고, 민간의 첨단 기술을 국방 분야에 더 빨리 적용할 수 있도록 과제를 발굴하겠다는 계획이에요. 이렇게 하면 국방 R&D가 신산업을 만드는 동력이 된다는 장점이 있거든요. 대신 관계 기관끼리 협력 체계를 계속 점검해야 한다는 과제도 함께 안고 있다는 겁니다.",
+          "topic": "민군기술협력사업을 통해 민간과 군의 기술 교류를 활성화하고 미래 성장 동력을 확보하려는 노력에 관한 내용입니다.",
           "points": [
-            "MIM 공법 경쟁력: 한국피아이엠은 절삭 공정에서 소재의 50~80%가 손실되는 것과 달리 사출 기반인 MIM 공법으로 소재 이용률이 95%에 육박한다고 하는데요, 금속 분말과 바인더를 섞어 사출한 뒤 소결하는 공법이라 복잡한 형상의 초소형 부품을 낮은 원가로 대량 생산할 수 있거든요. 뭔 소리냐면, 크기가 작고 복잡한 부품일수록 회사의 경쟁력이 커진다는 말이에요.",
-            "글로벌 세컨드 소스: 중국 로봇 수출통제 이후 글로벌 휴머노이드 업체들의 세컨드 소스 후보로 거론될 가능성이 높아졌다고 하는데요, 테슬라 역시 실적 컨퍼런스 콜에서 MIM 기반 부품 조달의 어려움을 언급한 바 있거든요. 쉽게 말하면, 글로벌 시장에서 대안 공급자로 자리 잡을 기회가 열렸다는 셈이에요.",
-            "목표주가 산출 근거: 증권사는 28년 매출액 519억원에 목표 PSR 10배를 적용해 목표주가를 85,000원으로 산출했다고 밝혔는데요, 로봇 매출 비중과 히스토리컬 밴드를 고려해 적정 밸류에이션을 구했거든요. 뭔 소리냐면, 적자 구간인 점과 CB 오버행을 할인해서 계산했다는 말이에요."
+            "민군기술협력 성과 공유: 대전컨벤션센터에서 열린 성과발표회에서 민군기술협력사업의 우수 성과를 공유하고 시상하는 자리를 가졌습니다. 산업통상부장관상 3건과 방위사업청장 표창 4건 등 총 7건의 우수 성과가 선정되었거든요. 민간과 군의 관계자들이 모여 기술 협력의 새로운 가능성을 모색했다는 점이 핵심이에요.",
+            "투자 규모와 사업 유형: 1999년부터 시작된 이 사업은 15개 중앙행정기관이 참여하고 있는데요. 2026년에는 총 1,269.81억 원을 투자해 100여 개 과제를 진행했습니다. 민군겸용기술개발, 국방기술의 민수적용, 민수기술의 국방적용 등 세 가지 유형으로 나뉘어 운영된다는 말이에요.",
+            "향후 지원 방향: 방위사업청은 혁신적인 R&D 생태계가 안착하도록 추진 체계를 개선하겠다고 밝혔습니다. 산업통상부 또한 민간의 첨단 기술이 국방 분야에 빠르게 접목되도록 투자를 아끼지 않겠다고 했는데요. 세계 방산 시장에서 우위를 선점하기 위해 관계 기관과의 협력을 강화하겠다는 계획이에요."
+          ],
+          "evidence_ok": "6/6",
+          "bad_numbers": "",
+          "check_flags": "",
+          "body_chars": "2283",
+          "link": "https://www.motir.go.kr/kor/article/ATCLe0854704d/172531/view",
+          "addr": "처리-2",
+          "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
+        },
+        {
+          "id": "i357324ead6",
+          "source_name": "산업부 보도 RSS(POST)",
+          "kind": "산업통상부 보도자료",
+          "writer": "산업통상부",
+          "title": "프랜차이즈산업, 혁신과 상생으로 글로벌 도약 추진",
+          "easy1_title": "프랜차이즈 산업 발전에 힘쓴 분들에게 상을 드렸습니다",
+          "easy1_desc": "산업통상부와 한국프랜차이즈산업협회가 12월 11일 서울가든호텔에서 프랜차이즈 산업인의 밤 행사를 열었는데요. 한 해 동안 산업 발전에 기여한 분들에게 대통령 표창을 포함해 총 41점의 포상을 수여하며 그간의 노력을 격려했습니다. 쉽게 말하면, 열심히 일한 기업과 개인을 찾아 그 공로를 인정해 주는 자리였다는 겁니다.",
+          "easy2_title": "가맹본부와 가맹점이 함께 성장하는 문화를 만들기로 했습니다",
+          "easy2_desc": "행사에서는 상생윤리경영 실천 선서식도 함께 진행됐는데요. 그동안 가맹본부와 가맹점 간의 신뢰를 쌓기 위해 교육을 진행해 왔고, 이번에 교육을 마친 관계자들이 모여 윤리적인 경영을 다짐한 겁니다. 업계 스스로 건전한 거래 질서를 만들겠다는 의지인데, 이런 노력이 산업 전체의 신뢰를 높이는 계기가 될 것으로 보입니다.",
+          "topic": "프랜차이즈 산업의 지속 가능한 성장을 위해 유공자를 포상하고 상생과 윤리 경영을 다짐하는 자리를 가졌습니다.",
+          "points": [
+            "프랜차이즈 산업 유공자 포상: 제너시스BBQ 등 총 41곳의 기업과 개인이 대통령 표창 등을 받았습니다. 해외 시장을 개척하거나 디지털 전환을 이끌고, 가맹점의 비용 부담을 줄여준 공로를 인정받은 결과입니다.",
+            "상생윤리경영 실천 선서: 업계 관계자들이 모여 상생협력과 윤리경영을 실천하겠다는 선서를 했습니다. 이는 가맹본부와 가맹점 사이의 신뢰를 바탕으로 건전한 거래 질서를 확립하려는 자율적인 노력입니다.",
+            "정부의 지원 계획: 산업부 남명우 산업정책관은 상생과 신뢰가 산업 성장의 기반이라고 강조했습니다. 정부는 업계의 자율적인 상생 노력과 해외 진출을 적극적으로 도울 계획이라고 밝혔습니다."
+          ],
+          "evidence_ok": "6/6",
+          "bad_numbers": "",
+          "check_flags": "",
+          "body_chars": "3432",
+          "link": "https://www.motir.go.kr/kor/article/ATCLe0854704d/172530/view",
+          "addr": "처리-2",
+          "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
+        },
+        {
+          "id": "i8717b2df63",
+          "source_name": "산업부 보도 RSS(POST)",
+          "kind": "산업통상부 보도자료",
+          "writer": "산업통상부",
+          "title": "산업부·중기부, 현대차그룹과 함께 8.5조원 규모 미래차 전환·협력사 상생협력 추진",
+          "easy1_title": "현대차그룹과 함께 8.5조원 규모 미래차 전환 지원에 나섭니다",
+          "easy1_desc": "산업통상부와 중소벤처기업부가 현대차그룹과 함께 8조 5천억원 규모의 미래차 전환 및 상생협력 방안을 발표해 봤더니, 협력사의 자금난 해소와 기술 개발을 돕겠다는 내용이 담겨 있거든요. 그게 뭔 소리냐면, 완성차 대기업과 정부가 손을 잡고 2·3차 협력사까지 스마트공장 구축과 자금 지원을 넓히겠다는 말이에요. 대규모 자금이 투입되면 협력사의 미래차 전환 속도가 빨라진다는 장점이 있는데, 대신 현장 안착 과정에서 제도가 제대로 작동하는지 꼼꼼히 살펴봐야 한다는 점도 함께 따라온다는 겁니다. 쉽게 말하면, 자동차 생태계 전반의 경쟁력을 키우기 위한 대책인 셈이에요.",
+          "easy2_title": "지역 상권과 소상공인까지 상생 범위를 넓히겠다는 계획입니다",
+          "easy2_desc": "이번 대책에는 부품 협력사뿐만 아니라 지역 중소기업과 소상공인까지 지원 범위를 넓히는 신규 협력사업이 포함되어 있는데요, 구체적으로는 피지컬 인공지능(AI)과 미래차 전환을 돕거나 지역상권 마케팅을 지원하겠다는 계획이에요. 소상공인의 판로가 넓어지는 장점이 있지만, 지역별 여건에 따라 체감 효과가 다를 수도 있다는 한계도 함께 존재한다는 겁니다. 쉽게 말하면, 대기업과 정부의 지원이 지역 경제 구석구석까지 스며들도록 만들겠다는 말이에요.",
+          "topic": "정부와 현대차그룹이 8조 5천억원 규모의 미래차 전환 산업 생태계 상생협력 방안을 추진한다는 내용이에요.",
+          "points": [
+            "상생금융 및 자금 지원: 3조 3천 8백억원 규모의 미래 모빌리티 상생금융을 통해 펀드와 저금리 대출을 지원하고, 납품대금 지급 시점을 최대 15일 앞당겨 유동성을 돕는다고 해요. 뭔 소리냐면, 협력사가 자금을 구하기 힘들 때 숨통을 틔워 주겠다는 말이에요.",
+            "성장 기반과 경쟁력 강화: 1천 7백억원을 투입해 스마트공장 구축과 탄소감축 대응을 돕고, 4천 9백억원으로 신기술 개발과 국산화를 지원한다고 밝혔는데요. 기술 경쟁력을 높여서 미래차 전환 역량을 다지겠다는 계획이에요.",
+            "전문인력 양성과 지역 상생: 2030년까지 미래차 전문인력 5만 1천명을 공급하고 권역별 전환 데스크를 구축해 애로를 밀착 지원할 예정이라고 해요. 쉽게 말하면, 인력부터 현장 컨설팅까지 패키지로 묶어서 지원하겠다는 겁니다."
+          ],
+          "evidence_ok": "6/6",
+          "bad_numbers": "9",
+          "check_flags": "",
+          "body_chars": "3880",
+          "link": "https://www.motir.go.kr/kor/article/ATCLe0854704d/172529/view",
+          "addr": "처리-2",
+          "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
+        },
+        {
+          "id": "i2cfc88ac63",
+          "source_name": "산업부 보도 RSS(POST)",
+          "kind": "산업통상부 보도자료",
+          "writer": "산업통상부",
+          "title": "휴머노이드부터 AI·데이터까지 산업현장 바꾼 올해 최고의 규제혁신은?",
+          "easy1_title": "낡은 규제 싹 고쳐서 투자가 쑥쑥 자라나게 만들었습니다",
+          "easy1_desc": "산업통상부가 올해 기술과 시장 변화에 발맞춰 낡은 규제를 고친 성과를 결산해 봤더니, 신산업 규제특례 72건 승인과 현장 규제 및 투자애로 17건 지원을 이끌어냈다고 해요. 그 덕분에 약 73.2조 원 규모의 민간 투자 프로젝트가 물꼬를 트게 되었고, 약 2,619억 원의 기업 절감 효과라는 실질적인 성과로 이어졌다는 말이에요. 쉽게 말하면, 묵은 규제를 걷어내고 기업 투자를 시원하게 터준 셈이라는 겁니다.",
+          "easy2_title": "앞으로는 산업의 미래를 미리 내다보고 선제적으로 바꾸겠습니다",
+          "easy2_desc": "산업통상부는 지금까지의 노력이 기술과 시장 변화를 뒤따라가는 방식이었다면 앞으로는 완전히 달라질 거라고 밝혔는데요, 방법은 산업의 미래를 먼저 내다보고 제도적 기반을 선제적으로 다지는 퍼스트 무버형 규제혁신을 추진하겠다는 계획이에요. 우리 산업이 한 단계 더 도약할 수 있도록 적극적으로 뒷받침하겠다는 장점이 있는데, 대신 제도 설계부터 훨씬 더 면밀한 준비가 필요하다는 점도 함께 따라온다는 겁니다.",
+          "topic": "산업통상부가 올해 이뤄낸 규제혁신 성과를 결산하고 앞으로의 방향을 밝힌 내용이에요.",
+          "points": [
+            "휴머노이드 로봇 투입: 금속가공 제조현장에 이족보행 휴머노이드를 투입하여 실증을 진행해 봤더니, 고위험 작업에서 작업자의 안전을 지키고 생산성도 높일 수 있었다고 해요. 뭔 소리냐면, 기존의 고정형 산업로봇 규정 때문에 투입이 어려웠는데 규제특례로 새로운 길이 열렸다는 말이에요.",
+            "합성데이터로 자율주행 가속화: 아이브이에이치가 실증특례를 통해 개인정보 침해 우려가 없는 인공지능 학습용 합성데이터를 생산할 수 있었다고 해요. 고품질 학습데이터 부족 문제를 해소하고 자율주행 인공지능의 안전성 검증과 상용화를 앞당기는 기반을 마련했다는 겁니다.",
+            "환경 및 입지규제 혁파: 산업부와 세종시가 농공단지 통합지침을 고쳐서 자체 정화를 통해 공장 증설이 가능하도록 개선했다고 해요. 그 결과 멈춰 있던 지역 내 설비 투자가 정상적으로 추진되면서 양질의 일자리 창출로 이어지게 됐다는 말이에요."
           ],
           "evidence_ok": "5/6",
           "bad_numbers": "",
-          "check_flags": "point1 근거 원문에 없음",
-          "body_chars": "12312",
-          "link": "https://m.stock.naver.com/research/company/98708",
+          "check_flags": "point3 근거 원문에 없음",
+          "body_chars": "6469",
+          "link": "https://www.motir.go.kr/kor/article/ATCLe0854704d/172528/view",
           "addr": "처리-2",
           "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
         },
         {
-          "id": "ia6d1eadde2",
-          "source_name": "네이버 리서치 종목",
-          "kind": "증권사 리포트",
-          "writer": "iM증권",
-          "title": "[iM증권] 로보티즈 2027년 우즈베키스탄 공장 가동을 기다리며",
-          "easy1_title": "우즈베키스탄 공장이 돌아가야 생산 병목이 풀립니다",
-          "easy1_desc": "로보티즈는 현재 액츄에이터 수주잔고가 100만 개를 넘을 정도로 수요가 많은데도, 국내 생산능력의 한계 때문에 출하가 밀리고 있는 상황이에요. 그래서 2027년 2분기부터 우즈베키스탄 신규 공장을 본격적으로 가동해 생산능력을 2배 이상 키우겠다는 계획입니다. 공장이 돌아가면 그동안 못 채웠던 물량을 해소할 수 있다는 장점이 있는데, 대신 공장 가동 시점이 조금씩 늦어지면 실적에도 영향이 간다는 점을 감안해야 합니다.",
-          "easy2_title": "중국 수출 통제는 오히려 우리 기업에 기회입니다",
-          "easy2_desc": "중국 상무부가 고성능 로봇 부품에 대해 수출 허가제를 도입하면서, 해외 휴머노이드 업체들이 중국산 부품을 쓰기 까다로워졌거든요. 이 때문에 중국 외의 공급처를 찾는 기업들이 늘어나고 있는데, 로보티즈는 이미 인증을 확보해 둔 상태라 이런 세컨드 소스 수요를 가져올 수 있다고 봤습니다. 쉽게 말하면, 중국의 규제가 오히려 로보티즈 같은 국내 부품사들이 고객사를 넓힐 수 있는 발판이 된 셈이에요.",
-          "topic": "로보티즈는 2027년 우즈베키스탄 공장 가동과 휴머노이드 시장 확대를 통해 실적 성장을 기대하고 있습니다.",
+          "id": "i801adb7307",
+          "source_name": "산업부 보도 RSS(POST)",
+          "kind": "산업통상부 보도자료",
+          "writer": "산업통상부",
+          "title": "‘27년 문화선도산단 선정 합동 공모 추진",
+          "easy1_title": "노후된 산업단지에 문화를 채워 청년이 찾게 하겠다",
+          "easy1_desc": "산업통상부는 2030년까지 20개의 문화선도산단을 선정해 각 부처의 지원 사업을 연결한다고 밝혔는데요. 낡고 딱딱한 산업단지를 청년들이 일하고 싶어 하는 활력 넘치는 공간으로 바꾸겠다는 계획이에요. 이미지 개선부터 문화시설 확대까지 여러 전략을 추진한다는 말입니다. 쉽게 말하면, 청년들이 떠나지 않는 매력적인 산단으로 탈바꿈시키겠다는 셈이에요.",
+          "easy2_title": "광역과 기초 지방정부 등을 대상으로 공모를 진행한다",
+          "easy2_desc": "2027년도 문화선도산단을 뽑기 위해 2026년 12월 11일부터 2027년 2월 4일까지 56일 동안 공모를 진행한다고 보았는데요. 광역 및 기초 지방정부 등이 산업단지 문화융합협의체를 구성해 신청할 수 있다는 겁니다. 관계부처가 합동으로 공모지침을 수립해 필요한 정보를 제공한다는 계획인데요. 서류를 꼼꼼히 준비해야 한다는 단점도 있는데, 선정되면 다양한 패키지 지원을 받을 수 있다는 장점은 뚜렷하다는 겁니다.",
+          "topic": "산업통상부가 2027년도 문화선도산단 선정 공모를 추진하여 청년이 찾는 활력 있는 산업단지를 조성하겠다는 계획이에요.",
           "points": [
-            "26.3Q 실적과 생산 제약: 로보티즈는 26.3Q에 매출액 134.7억 원을 기록하며 전년 대비 성장했지만, 성과급 지급과 원가 부담으로 영업손실 26.1억 원을 냈습니다. 특히 액츄에이터 출하량이 33만 개를 넘었음에도 국내 생산능력 제약으로 인해 일부 물량이 4분기로 미뤄졌다고 증권사는 분석했습니다.",
-            "27년 생산능력 확대와 매출 구조: 우즈베키스탄 공장과 국내 증설이 완료되면 2027년에는 최소 100만 개 이상의 공급 능력을 갖출 것으로 증권사는 추정했습니다. 또한 기존의 저가 X시리즈 중심에서 벗어나 2027년에는 Q시리즈 등 고가 제품 비중이 늘어나면서 출하량과 평균판매단가(ASP)가 동시에 개선될 것으로 봤습니다.",
-            "고객 다변화와 시장 환경: 유럽과 아시아 지역 매출이 급성장하며 북미 의존도가 낮아지는 등 고객 다변화가 진행되고 있습니다. 증권사는 중국의 로봇 수출 통제가 오히려 로보티즈 같은 국내 부품사들이 글로벌 휴머노이드 업체의 세컨드 소스로 진입할 수 있는 기회로 작용할 것이라고 평가했습니다."
+            "공모 개요 및 일정: 신청 대상은 준공 및 운영 중인 산업단지이며 2026년 12월 11일부터 2027년 2월 4일까지 접수를 받는다고 밝혔는데요. 현장실사와 평가위원회의 심사를 거쳐 최종 4개소를 선정한다는 계획이에요. 절차가 까다로울 수 있지만 체계적인 과정을 거친다는 장점이 있다는 겁니다.",
+            "부처별 지원 사업: 산업부, 문체부, 국토부 등 관계부처가 합동으로 리빙랩, 랜드마크 조성, 노후공장 리뉴얼 등 다양한 사업을 지원한다고 보았는데요. 청년디자인리빙랩 및 브랜딩이나 랜드마크 조성 같은 필수 사업을 계획에 포함해야 한다는 겁니다. 예산 지원을 통해 실질적인 환경 개선이 이루어진다는 셈이에요.",
+            "선정 평가 기준: 평가는 사업 필요성과 계획 적합성 등 5개 분야와 12개 지표를 바탕으로 이루어진다고 밝혔는데요. 준공 후 20년 이상 경과된 노후 산단이나 위기 지역 등에는 우대사항으로 가점을 부여한다는 겁니다. 객관적인 지표로 우수한 산단을 가려내겠다는 말이에요."
+          ],
+          "evidence_ok": "6/6",
+          "bad_numbers": "",
+          "check_flags": "긴 원문 — 앞 30000자만 읽음(전체 33655자)",
+          "body_chars": "33655",
+          "link": "https://www.motir.go.kr/kor/article/ATCLe0854704d/172527/view",
+          "addr": "처리-2",
+          "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
+        },
+        {
+          "id": "i55e18a11a2",
+          "source_name": "미국 연방관보(무역·에너지·원자력 기관)",
+          "kind": "미국 연방관보 공고",
+          "writer": "미국 연방관보",
+          "title": "ANR Pipeline Company; Notice of Application and Establishing Intervention Deadline",
+          "easy1_title": "천연가스 파이프라인을 새로 짓겠다는 신청이 들어왔습니다",
+          "easy1_desc": "ANR 파이프라인 컴퍼니가 위스콘신과 미시간 지역에 천연가스 수송 시설인 노스우즈 프로젝트를 건설하겠다고 신청했는데요. 파이프라인 91.7마일을 깔고 압축기 정거장과 계량기 정거장을 새로 짓거나 고치는 계획이에요. 이게 완공되면 해당 지역에 390,000 Dth/d만큼의 가스를 더 보낼 수 있게 된다는 겁니다. 총비용은 916,753,147달러로 예상하고 있습니다.",
+          "easy2_title": "이 사업에 의견을 내거나 참여하고 싶다면 12월 29일까지 알려주세요",
+          "easy2_desc": "연방에너지규제위원회는 이번 사업에 대해 시민들이 의견을 내거나 반대 의사를 밝히고, 아예 당사자로 참여할 수 있는 기회를 열어뒀는데요. 2026년 12월 29일 오후 5시까지 위원회 홈페이지의 전자 제출 시스템이나 우편을 통해 신청하면 됩니다. 의견만 내는 것과 달리 당사자로 참여하면 나중에 위원회의 결정에 대해 재심사를 요구할 수 있는 권한이 생긴다는 점이 다르거든요. 참여를 원하면 기한을 꼭 지켜야 한다는 겁니다.",
+          "topic": "ANR 파이프라인 컴퍼니의 노스우즈 프로젝트 건설 신청에 따른 위원회의 검토 절차와 시민 참여 방법을 안내하는 공고입니다.",
+          "points": [
+            "노스우즈 프로젝트 개요: 이번 사업은 36인치 지름의 파이프라인을 91.7마일 규모로 설치하고, 4,700마력의 압축기 정거장 등을 건설하는 내용을 담고 있는데요. 위스콘신주 12개 카운티와 미시간주 아이언 카운티에 걸쳐 진행될 예정입니다. 이 시설들이 들어서면 위스콘신과 미시간 어퍼 페닌슐라 지역에 최대 390,000 Dth/d의 가스를 추가로 공급할 수 있게 된다는 거예요.",
+            "환경 검토와 인허가 절차: 위원회는 앞으로 90일 안에 환경 검토를 마치거나 검토 일정을 알리는 공고를 낼 계획인데요. 이 과정에서 환경영향평가서나 환경 평가 보고서가 나오면, 관련 기관들은 그로부터 90일 안에 필요한 연방 인허가를 끝내야 합니다. 또한 ANR은 위스콘신 천연자원부로부터 수질 인증을 받아야 하며, 관련 서류를 위원회에 제출해야 한다는 점도 명시했습니다.",
+            "시민 참여와 당사자 자격: 시민들은 의견 제출, 반대 제기, 당사자 참여 신청이라는 세 가지 방식으로 이번 검토에 관여할 수 있는데요. 특히 당사자로 참여하면 위원회 결정에 대해 재심사를 요청하거나 법원에 이의를 제기할 권리가 생깁니다. 모든 신청은 2026년 12월 29일 오후 5시까지 마쳐야 하며, 위원회는 전자 제출 방식을 권장하고 있습니다."
           ],
           "evidence_ok": "6/6",
           "bad_numbers": "",
           "check_flags": "",
-          "body_chars": "11263",
-          "link": "https://m.stock.naver.com/research/company/98707",
+          "body_chars": "15413",
+          "link": "https://www.federalregister.gov/documents/2026/12/11/2026-25205/anr-pipeline-company-notice-of-application-and-establishing-intervention-deadline",
           "addr": "처리-2",
           "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
         },
         {
-          "id": "i416043df84",
-          "source_name": "네이버 리서치 종목",
-          "kind": "증권사 리포트",
-          "writer": "iM증권",
-          "title": "[iM증권] 에스피지 레인보우로보틱스향 감속기 공급 업체",
-          "easy1_title": "기존 사업은 환율이랑 일회성 요인 때문에 잠시 주춤했습니다",
-          "easy1_desc": "에스피지가 26.3Q 매출액 825.0억원, 영업이익 34.3억원을 기록했는데요, 수출 비중이 60% 중반~70%에 달해 원화 강세 구간에서 외형이 정체되었다고 해요. 기존 사업에서 벌어들인 현금으로 로보틱스에 투자하는 구조는 유지되었지만, 비우호적 환율과 일회성 요인이 겹쳤다는 말이에요. 쉽게 말하면, 본업은 잘 굴러가는데 환율 때문에 잠시 숨 고르기를 한 셈이라는 말입니다.",
-          "easy2_title": "로봇 부품 성장이 본격화되면서 목표주가를 올려 잡았습니다",
-          "easy2_desc": "증권사는 28년 예상 매출액에 목표 PSR(주가매출비율) 9.6배를 적용해 목표주가를 170,000원으로 상향했다고 밝혔는데요, 27년부터 레인보우로보틱스향 매출이 본격적으로 증가할 것이라는 근거에 따른 것이에요. 목표주가가 높아진다는 장점이 있는데, 대신 북미 빅테크향 액츄에이터 샘플 검증 같은 변수들을 계속 확인해야 한다는 점도 같이 따라온다는 겁니다. 쉽게 말하면, 로봇 부품 매출이 앞으로 회사의 성장을 이끌 것으로 기대한다는 말이에요.",
-          "topic": "에스피지의 26.3Q 실적 분석과 로보틱스 부문 성장성에 대한 iM증권의 분석이에요.",
+          "id": "i61ff2611a3",
+          "source_name": "미국 연방관보(무역·에너지·원자력 기관)",
+          "kind": "미국 연방관보 공고",
+          "writer": "미국 연방관보",
+          "title": "Great Lakes Gas Transmission Limited Partnership; Notice of Application and Establishing Intervention Deadline",
+          "easy1_title": "새 시설 짓는 거 없이 북우즈 프로젝트를 진행하려고 합니다",
+          "easy1_desc": "그레이트 레이크스 가스 트랜스미션 유한회사(Great Lakes Gas Transmission Limited Partnership)가 2026년 11월 23일에 노스우즈 프로젝트(Northwoods Project) 허가를 신청했는데요, 내용을 살펴보면 새로운 시설을 따로 짓지 않고 기존에 허가받았던 겨울철 설계 용량과 임대 방식을 활용하겠다는 겁니다. 비용이 전혀 안 든다는 장점이 있는데, 대신 새로운 물리적 시설 공사가 아예 빠진다는 점도 같이 따라온다는 겁니다. 쉽게 말하면, 기존 설비 활용과 임대만으로 수송 능력을 다시 확보하는 셈이라는 말이에요.",
+          "easy2_title": "참여하고 싶다면 2026년 12월 29일 오후 5시까지 의견을 내주세요",
+          "easy2_desc": "그래서 연방에너지규제위원회(FERC)는 이 프로젝트에 대해 의견을 내거나 항의하거나 참가 신청을 할 수 있도록 안내하고 있는데요, 마감 시간은 동부 표준시 기준으로 2026년 12월 29일 오후 5시까지라는 겁니다. 제도가 복잡해 보일 수 있다는 단점도 있는데, 장점은 전자 파일링이나 우편 같은 여러 가지 방법으로 쉽게 참여할 수 있게 열려 있다는 거거든요. 쉽게 말하면, 정해진 기한 안에 정해진 번호로 의견을 보내야 한다는 말이에요.",
+          "topic": "그레이트 레이크스 가스 트랜스미션 유한회사가 신청한 노스우즈 프로젝트의 내용과 이해관계자들이 참여하는 방법에 대한 공고예요.",
           "points": [
-            "기존 사업과 환율 영향: 가전용 팬모터와 자동화용 일반 감속기가 매출의 대부분을 차지하고 있는데, 수출 비중이 높아 원화 강세 구간에서 외형이 정체되었다는 거예요. 환율 하락에 따른 매출채권 평가손실과 환차손이 반영되면서 기타영업외손익은 -37.9억원을 기록했다고 해요. 뭔 소리냐면, 수출 비중이 높은 탓에 환율 때문에 순이익 쪽에서 손실이 커졌지만 외화 매출채권 평가 손익인 만큼 환율 방향에 따라 환입이 가능할 수도 있다는 겁니다.",
-            "로보틱스 부문의 성장 경로: 반도체 장비향 감속기 공급 일정이 조정되고 감속기 교체 수요도 약했지만, 주요 고객향 제품 공급은 재개된 것으로 판단된다고 해요. 당사는 26.4Q부터 로봇 감속기 매출을 별도로 추정해 26.4Q 35억원, 27E 190억원으로 보고 있다는 거예요. 쉽게 말하면, 성장이 조금 늦어졌지만 27년 주요 고객사 외형이 커지면서 수혜를 받을 수 있다는 말입니다.",
-            "밸류에이션 방식 변경과 목표주가: 기존의 이익 기반 방식에서 시장이 이미 매출 기준으로 동사를 재평가하고 있다는 점을 반영해 PSR 방식으로 밸류에이션을 변경했다고 해요. 28년 예상 매출액에 목표 PSR 9.6배를 적용해 목표주가를 170,000원으로 제시했다는 겁니다. 뭔 소리냐면, 현재 영업이익의 대부분이 기존 사업에서 나오고 로봇 부품 사업은 아직 손익분기점을 넘지 못해 이익만으로는 로봇 가치를 다 설명하기 어렵기 때문이라는 말이에요."
-          ],
-          "evidence_ok": "6/6",
-          "bad_numbers": "",
-          "check_flags": "",
-          "body_chars": "12229",
-          "link": "https://m.stock.naver.com/research/company/98706",
-          "addr": "처리-2",
-          "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
-        },
-        {
-          "id": "i5b8d0a7856",
-          "source_name": "네이버 리서치 종목",
-          "kind": "증권사 리포트",
-          "writer": "iM증권",
-          "title": "[iM증권] 레인보우로보틱스 돌아온 왕자, 삼성전자와의 협력은 공고함",
-          "easy1_title": "레인보우로보틱스와 삼성전자의 협력은 여전히 튼튼합니다",
-          "easy1_desc": "레인보우로보틱스가 26.3Q에 매출 139.1억 원을 기록했는데, 이 중 상당 부분이 삼성전자와 함께하는 개발 용역에서 나왔거든요. 삼성전자가 휴머노이드를 직접 만드는 건 레인보우로보틱스를 배제하는 게 아니라, 서로 역할을 나누는 과정이라고 증권사는 봤어요. 쉽게 말하면, 연구와 초기 공급은 레인보우로보틱스가 맡고 상용화와 양산은 삼성전자가 책임지는 구조라는 말이에요.",
-          "easy2_title": "재공품이 크게 늘어난 건 내년 성장을 위한 준비예요",
-          "easy2_desc": "최근 재고자산 중 재공품이 4.2배나 늘어난 걸 확인할 수 있는데요, 이건 27년에 제품 매출이 다시 늘어날 것을 미리 보여주는 신호라고 증권사는 분석했어요. 세종 신공장도 가동되면서 생산 능력을 키우고 있거든요. 당장은 용역 매출 비중이 높지만, 앞으로 제품 매출로 전환되는 속도가 주가에 중요한 영향을 줄 것으로 보입니다.",
-          "topic": "삼성전자의 휴머노이드 전략 속에서 레인보우로보틱스의 역할과 성장 가능성을 분석한 리포트입니다.",
-          "points": [
-            "실적과 삼성전자 협력: 26.3Q 매출은 139.1억 원으로 분기 최대치를 찍었는데요, 삼성전자향 매출 비중이 44%까지 올라왔거든요. 증권사는 삼성전자와 레인보우로보틱스가 R&D와 양산이라는 각자의 영역에서 협력을 이어갈 것으로 봤습니다.",
-            "성장을 위한 선행 지표: 재공품이 4.2배 증가한 것은 27년 제품 매출 반등을 예고하는 신호라고 증권사는 해석했어요. 세종 신공장 가동과 함께 육군 4족보행로봇 사업 선정 가능성도 27년 성장을 뒷받침할 것으로 전망했습니다.",
-            "밸류에이션 방법 변경: 증권사는 이익 변동성이 크고 외형 성장이 중요한 시기라는 점을 고려해 목표주가 산출 방식을 PSR로 바꿨는데요. 28년 이후 영업이익률이 20% 전후로 반등하면 다시 이익 기반의 평가 방식을 사용할 수 있다고 밝혔습니다."
-          ],
-          "evidence_ok": "6/6",
-          "bad_numbers": "",
-          "check_flags": "예측 의심: 당장은 용역 매출 비중이 높지만, 앞으로 제품 매출로 전환되는 속도가 주가에 중요한 영향을 줄 것으로 보입니",
-          "body_chars": "12649",
-          "link": "https://m.stock.naver.com/research/company/98705",
-          "addr": "처리-2",
-          "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
-        },
-        {
-          "id": "i0786c71ad7",
-          "source_name": "네이버 리서치 종목",
-          "kind": "증권사 리포트",
-          "writer": "신한투자증권",
-          "title": "[신한투자증권] 메쥬 우려 속 성장의 실마리",
-          "easy1_title": "업종 걱정 속에서도 메쥬의 성장은 꺾이지 않았다고 봤어요",
-          "easy1_desc": "의료기기 기업 메쥬의 실적을 살펴봤더니, 비우호적인 업황 속에서도 병상 도입이 늘면서 외형이 커졌거든요. 플랫폼 매출도 1Q26 2억원에서 3Q26 29억원으로 커졌다는 말이에요. 쉽게 말하면, 시장 분위기는 어수선해도 제품 경쟁력 덕분에 실적은 오히려 좋아진 셈이라는 겁니다.",
-          "easy2_title": "새 제품과 단가 인상으로 앞으로 더 클 거라고 추정했어요",
-          "easy2_desc": "앞으로의 성장 동력을 짚어봤더니, 신제품 M350 기반의 연속혈압 허가와 산소포화도 수가 확보로 단가 인상이 기대된다고 하거든요. 공급가가 80만원에서 150만원으로 오르면 추가 매출이 생기는 장점이 있는데요, 대신 병원별 계약 규모가 달라서 실적 가시성이 제한적이라는 점도 같이 따라온다는 겁니다. 쉽게 말하면, 가격 인상 효과는 확실하지만 병원마다 속도가 달라서 지켜봐야 한다는 말이에요.",
-          "topic": "증권사는 메쥬가 업종 내 우려에도 불구하고 제품 경쟁력과 단가 인상을 통해 성장을 이어갈 것으로 추정했어요.",
-          "points": [
-            "병상 확대와 플랫폼 성장: 국내 도입 병상이 25년 말 6천개에서 3Q26 1.5만개로 늘어나면서 외형 성장을 이끌었다고 해요. 플랫폼 매출도 커졌고, 동아ST에 납품하는 신규 병상 수주도 목표로 잡혀 있어서 성장세가 이어질 것으로 보인다는 겁니다. 쉽게 말하면, 병상이 늘어난 만큼 플랫폼과 납품 실적도 같이 커졌다는 말이에요.",
-            "신제품 출시와 단가 인상: 멀티파라미터 M350을 바탕으로 연속혈압 허가와 산소포화도 수가 확보를 통해 단가 인상을 기대하고 있거든요. 공급가가 80만원에서 150만원으로 오른다고 가정하면 추가 매출이 생기는데, 원가 부담은 적다는 장점이 있다는 거예요. 쉽게 말하면, 비싼 제품으로 바꾸면서 매출이 늘어날 조건을 갖췄다는 겁니다.",
-            "투자 심리와 차별화 요인: 병상 모니터링 성장 기대가 약해지고 가격 경쟁이 심해진 것은 투자 심리에 부담을 준다고 해요. 그렇지만 회사의 가격 경쟁력과 M350 단가 상승이 이익 개선을 이끌 차별화 요인이라고 봤다는 겁니다. 쉽게 말하면, 경쟁은 치열하지만 회사의 장점으로 이겨낼 수 있다는 말이에요."
-          ],
-          "evidence_ok": "6/6",
-          "bad_numbers": "",
-          "check_flags": "예측 의심: 플랫폼 매출도 커졌고, 동아ST에 납품하는 신규 병상 수주도 목표로 잡혀 있어서 성장세가 이어질 것으로 보인",
-          "body_chars": "10737",
-          "link": "https://m.stock.naver.com/research/company/98704",
-          "addr": "처리-2",
-          "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
-        },
-        {
-          "id": "ifca973b724",
-          "source_name": "네이버 리서치 종목",
-          "kind": "증권사 리포트",
-          "writer": "키움증권",
-          "title": "[키움증권] 디앤디파마텍 화이자 불확실성의 현실화, 이제는 MASH 기술이전이 관건",
-          "easy1_title": "화이자가 개발을 미루니 경구용 계약을 끝내겠다는 겁니다",
-          "easy1_desc": "디앤디파마텍(347850)이 12/9에 멧세라(현, 화이자)의 계약상 개발 의무 불이행을 이유로 경구용 비만치료제 기술이전 계약 해지 청구권 행사 통지를 했다고 해요. 총 계약 규모 586.5mn 달러 중 기수령한 계약금 및 마일스톤 12mn 달러의 반환 의무는 없다고 하는데요, 화이자가 계약 수정을 제안하자 동사는 계약 전체의 해지를 요청한 셈이에요. 쉽게 말하면, 상대가 조건을 바꾸려고 하니 아예 판을 깨기로 했다는 말입니다.",
-          "easy2_title": "주사제 파트너십은 유지하고 자체 기술이전을 찾겠다는 계획이에요",
-          "easy2_desc": "화이자가 주사용 삼중작용제는 기존 계약 조건 변경 없이 개발을 지속하겠다는 입장이어서 파트너십이 전면 종료되는 것은 아니라는 건데요, 경구용 후보물질은 권리를 회수해 자체 개발 및 신규 기술 이전을 추진할 전망이라고 해요. 권리 반환 시점과 후속 개발 일정에 대한 불확실성이 존재한다는 단점도 있는데, 장점은 주사제 파트너십을 지키면서 MASH(대사이상 관련 지방간염) 치료제 같은 자체 파이프라인의 가치 실현에 집중할 수 있게 된다는 겁니다. 쉽게 말하면, 한쪽은 유지하고 다른 쪽은 새 길을 찾겠다는 말이에요.",
-          "topic": "키움증권은 화이자와의 경구용 비만치료제 기술이전 계약 해지 추진 속에서, 향후 주가 반등의 열쇠는 MASH 치료제 자보페그두타이드의 기술이전 여부라고 봤다.",
-          "points": [
-            "경구용 계약 해지 추진: 디앤디파마텍이 화이자의 개발 우선순위 조정과 계약 수정 제안에 대해 경구용 기술이전 계약 전체의 해지를 요청했다고 해요. 총 계약 규모 586.5mn 달러 중 기수령한 계약금 및 마일스톤 12mn 달러의 반환 의무는 없다고 하는데요, 현재 해지 절차가 개시된 단계로 계약 해지가 확정된 것은 아니라는 겁니다. 뭔 소리냐면, 상대방의 개발 중단 움직임에 맞서 회사가 계약을 끝내겠다고 먼저 나섰다는 말이에요.",
-            "주사제 파트너십과 불확실성: 주사용 삼중작용제는 해지 대상에서 제외되어 화이자가 기존 계약 조건 그대로 개발을 지속하기로 했다고 해요. 경구용 후보물질은 권리를 회수해 지난 3년간의 성과를 바탕으로 자체 개발 및 신규 기술 이전을 추진할 전망이라고 하는데요, 신규 파트너 확보와 자체 개발 비용에 대한 불확실성이 존재한다는 아쉬움이 있다는 겁니다. 쉽게 말하면, 주사제 쪽은 든든하지만 경구제 쪽은 새 파트너를 찾아야 하는 숙문이 남았다는 셈이에요.",
-            "자보페그두타이드 기술이전 관건: 키움증권은 향후 주가 반등의 핵심이 MASH 치료제 자보페그두타이드(Zabopegdutide, DD01)의 글로벌 기술이전 여부에 달렸다고 분석했어요. 최근 동일 기전의 경쟁 약물이 대규모 임상 2b상에서 유사한 수준의 개선 효과를 확인해 기전에 대한 임상적 검증이 강화됐다는 장점이 있다는 건데요, 키움증권은 이를 통해 잠재적 도입사의 개발 부담을 일부 낮출 수 있어 기술이전 가능성이 여전히 유효하다고 판단했어요. 쉽게 말하면, 다른 약의 선전 덕분에 우리 약도 기대해 볼 만하다는 말이에요."
-          ],
-          "evidence_ok": "6/6",
-          "bad_numbers": "",
-          "check_flags": "",
-          "body_chars": "2213",
-          "link": "https://m.stock.naver.com/research/company/98703",
-          "addr": "처리-2",
-          "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
-        },
-        {
-          "id": "i51f32eca5b",
-          "source_name": "네이버 리서치 종목",
-          "kind": "증권사 리포트",
-          "writer": "키움증권",
-          "title": "[키움증권] 코셈 신규 장비 성과 대기 중",
-          "easy1_title": "코셈은 실적 정체 구간인데 신규 장비 성과가 중요하다",
-          "easy1_desc": "키움증권은 코셈의 3분기 실적이 매출액 28억원과 영업이익 -6억원을 기록해 적자가 지속됐다고 밝혔는데요, 중국 수출은 선방했지만 국내 수요가 부진했기 때문이라는 겁니다. 신규 장비 개발은 활발한데 아직 양산 성과를 대기 중이라 분기 적자가 이어졌다는 말이에요. 쉽게 말하면, 기존 연구용 시장이 위축된 상태라 새로운 장비에서 성과가 나와야 하는 시점이라는 셈입니다.",
-          "easy2_title": "이온 빔 폴리셔와 에어트론이 성장의 핵심이다",
-          "easy2_desc": "키움증권은 회사의 성장을 이끌 핵심으로 이온 빔 폴리셔와 대기압 SEM 에어트론을 꼽았는데요, 이온 빔 폴리셔는 시료 전처리로 공정 정밀도를 높이고 에어트론은 대기 중에서 비파괴 검사가 가능하다는 장점이 있다는 겁니다. 다만 아직 양산 공급을 계획 중이거나 개발 단계라는 점이 있는데, 장점은 다양한 산업으로 고객사를 넓힐 가능성이 크다는 거든요. 쉽게 말하면, 새로운 두 장비가 앞으로 회사의 성장을 가를 열쇠라는 말이에요.",
-          "topic": "코셈의 3분기 실적 부진 원인과 신규 장비 성과에 대한 키움증권의 분석이에요.",
-          "points": [
-            "실적 정체 구간 지속: 키움증권은 코셈의 3분기 실적이 매출액 28억원과 영업이익 -6억원으로 적자가 이어졌다고 분석했는데요, 중국 등 해외 수출은 선방했지만 국내 수요가 부진했기 때문이라는 겁니다. 신규 장비 양산 성과를 아직 대기 중이라 분기 적자 기조가 유지됐다는 말이에요.",
-            "이온 빔 폴리셔 납품: 이온 빔 폴리셔는 전자현미경 관찰 전에 시료를 전처리해서 공정 정밀도를 높여 주는 장비인데요, 고대역폭 메모리(HBM)의 관찰 필수 부품 연구에 수요가 있어 최근 초도 물량을 납품했다고 해요. 반도체 향 양산 공급도 계획 중이어서 다양한 산업으로 고객사를 넓힐 수 있다는 겁니다.",
-            "대기압 SEM 에어트론 개발: 대기압 SEM 에어트론은 대기 중에서 시료를 관찰할 수 있어 적용 분야를 넓히기 좋다고 보았는데요, 웨이퍼뿐만 아니라 대형 패널과 유리기판 등의 비파괴 검사가 가능하다는 장점이 있다는 겁니다. 현재 주요 기판 업체와 실증 평가를 진행 중이며 27년 본격적인 양산을 목표로 개발하고 있다는 말이에요."
-          ],
-          "evidence_ok": "6/6",
-          "bad_numbers": "",
-          "check_flags": "",
-          "body_chars": "3552",
-          "link": "https://m.stock.naver.com/research/company/98702",
-          "addr": "처리-2",
-          "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
-        },
-        {
-          "id": "ib71b359581",
-          "source_name": "네이버 리서치 종목",
-          "kind": "증권사 리포트",
-          "writer": "한국IR협의회",
-          "title": "[한국IR협의회] 다날 스테이블코인으로 모색하는 성장 기회",
-          "easy1_title": "스테이블코인 제도화와 함께 신규 결제시장에 진출하겠다",
-          "easy1_desc": "금융위원회가 디지털자산 관련 법률 제정안을 공개하면서 국내에서도 원화 스테이블코인 제도화가 본격적으로 움직이고 있거든요. 다날은 페이코인 사업 경험과 글로벌 기업 협력 관계를 바탕으로 금융기관 대상 스테이블코인 솔루션 플랫폼인 이음을 개발하고 기술 검증을 진행 중이라는 말이에요. 쉽게 말하면, 새로운 결제시장이 열릴 때 그에 맞춘 솔루션으로 발을 들이겠다는 셈이라는 겁니다.",
-          "easy2_title": "비핵심 종속회사를 구조조정하고 수익성 중심으로 체질을 바꾸겠다",
-          "easy2_desc": "다날은 비핵심 사업에 대한 구조조정을 진행해 연결 수익성을 개선하고 핀테크 중심으로 사업구조를 재편할 계획인데요. 자회사 비트코퍼레이션은 보유 지분을 단계적으로 매각하고, 다날에프엔비는 고강도 구조조정을 거치며, 다날엔터테인먼트는 수익성을 개선해 기업가치를 높인 뒤에 기업공개(IPO)나 지분 매각을 추진하겠다는 방침이라는 거예요. 비용이 줄어들면 수익성이 좋아진다는 장점이 있지만, 구조조정 과정이 매끄럽게 진행될지는 계속 지켜봐야 한다는 점도 함께 따라온다는 겁니다.",
-          "topic": "다날의 스테이블코인 신사업 진출과 종속회사 구조조정을 통한 성장 전략에 대한 한국IR협의회의 분석이에요.",
-          "points": [
-            "스테이블코인 솔루션 이음: 다날은 스테이블코인의 발행부터 유통, 결제, 정산 과정을 지원하는 모듈형 서비스 플랫폼(SaaS)인 이음을 개발해 국내 금융기관과 기술 검증을 하고 있거든요. 뭔 소리냐면, 블록체인 인프라를 직접 만들지 않는 기업에도 맞춤형 솔루션을 공급해 새로운 수익원을 확보하겠다는 말이에요. 다만 정부의 법률안이 실제로 자리 잡으려면 국회 심의와 하위법령 정비 같은 후속 절차가 필요하다는 거예요.",
-            "외국인 전용 선불 카드: 단기적으로는 방한 관광객과 유학생을 타깃으로 하는 외국인 전용 선불 충전카드인 케이온다(K-ONDA) 카드 서비스를 정식으로 개시할 예정인데요. 명동이나 홍대 같은 주요 거점에 키오스크를 설치해 환전과 결제 수요를 잡겠다는 계획이라는 겁니다. 이렇게 모인 고객 기반은 나중에 스테이블코인 기반 해외송금으로 이어지는 발판이 된다는 말이에요.",
-            "실적 추정과 밸류에이션: 한국IR협의회는 다날의 2026년 매출액을 2262억원, 영업이익을 16억원으로 추정했는데요. 예상 주가매출비율(PSR)은 13배 수준으로 역사적 밸류에이션 중하단에 위치한다고 봤어요. 쉽게 말하면, 비교기업과 비슷한 수준의 높은 기대를 받고 있지만 이를 증명하려면 기존 결제사업의 수익성을 회복하고 신규 사업에서 실제 성과를 보여줘야 한다는 겁니다."
-          ],
-          "evidence_ok": "5/6",
-          "bad_numbers": "",
-          "check_flags": "긴 원문 — 앞 30000자만 읽음(전체 38846자); point3 근거 원문에 없음",
-          "body_chars": "38846",
-          "link": "https://m.stock.naver.com/research/company/98700",
-          "addr": "처리-2",
-          "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
-        },
-        {
-          "id": "i46c5372787",
-          "source_name": "네이버 리서치 종목",
-          "kind": "증권사 리포트",
-          "writer": "IBK투자증권",
-          "title": "[IBK투자증권] 현대지에프홀딩스 지배구조 강화 마무리 단계. 높아지는 주주환원",
-          "easy1_title": "앞으로 배당을 늘려줄 거라고 생각하는 이유가 있습니다",
-          "easy1_desc": "IBK투자증권은 현대지에프홀딩스의 주주환원율이 2027년에도 강화될 것으로 전망했는데요. 그렇게 보는 이유는 현대백화점 실적이 잠시 둔화되기는 했지만 배당정책을 훼손할 수준은 아니며 자회사 지배력을 계속 키워왔기 때문이라는 겁니다. 게다가 현대홈쇼핑 합병이 끝나면 배당을 줄 수 있는 재원도 더 넉넉해진다는 말이에요. 쉽게 말하면, 지배구조 개편이 마무리되면서 주주들에게 돌려줄 여력이 커진다는 셈입니다.",
-          "easy2_title": "자사주를 소각하고 계열사 실적도 좋아지고 있거든요",
-          "easy2_desc": "회사는 1,000억 원에 달하는 자사주를 사들여 소각했고 종속회사 지분도 꾸준히 늘려왔는데요. 이런 과정이 주식교환 때문에 가치가 희석되는 걸 막으면서 주주환원율을 높이는 긍정적인 행동이라고 증권사는 평가했어요. 여기에 주요 종속회사들의 실적까지 안정되면서 배당금이 늘어나는 선순환으로 이어질 거라는 겁니다. 자회사들의 이익이 커지면 결국 본사로 들어오는 배당금도 불어난다는 점이 장점인데, 반대로 자회사 실적이 흔들리면 타격을 입을 수도 있다는 단점도 같이 존재한다는 겁니다.",
-          "topic": "IBK투자증권은 현대지에프홀딩스가 지배구조 개편을 마무리하면서 자사주 소각과 종속회사 실적 개선을 통해 주주환원을 더욱 강화할 것으로 전망했다.",
-          "points": [
-            "주주환원 강화 전망: IBK투자증권은 현대백화점의 실적 둔화 우려에도 불구하고 기존 배당정책이 유지될 것이라고 봤는데요. 주요 종속회사 지배력을 계속 넓혀왔고 현대홈쇼핑 합병 후 배당을 줄 수 있는 재원이 더 늘어날 것이기 때문이라는 겁니다. 쉽게 말하면, 회사의 전체적인 체질이 바뀌면서 주주들에게 돌아갈 몫이 커진다는 말이에요.",
-            "자사주 매입과 소각: 회사는 포괄적 주식교환 이후 약 1,000억 원 규모의 자사주를 사들이기로 했고 실제로 11월 20일에 약 4.0%에 달하는 740만 주를 소각했는데요. 이런 움직임은 주식교환으로 인해 주주가치가 떨어지는 것을 방어하기 위한 목적이라는 겁니다. 주식을 없애서 주당 가치를 지켜준다는 장점이 있지만, 그만큼 대규모 현금이 쓰인다는 점도 함께 기억해야 한다는 말이에요.",
-            "그룹사 펀더멘탈 개선: 그룹 전체의 기초체력도 중장기적으로 나아지고 있다고 평가했는데요. 현대백화점은 신규 점포를 내며 성장할 가능성이 크고 현대그린푸드나 지누스 같은 주요 종속회사들의 실적도 안정되고 있기 때문이라는 겁니다. 자회사들의 실적이 좋아지면 배당금 수취가 늘어나고 결국 본사의 주주환원율 확대로 이어진다는 셈입니다."
-          ],
-          "evidence_ok": "5/6",
-          "bad_numbers": "",
-          "check_flags": "easy2 근거 원문에 없음",
-          "body_chars": "11284",
-          "link": "https://m.stock.naver.com/research/company/98699",
-          "addr": "처리-2",
-          "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
-        },
-        {
-          "id": "i23fe172714",
-          "source_name": "네이버 리서치 산업",
-          "kind": "증권사 리포트",
-          "writer": "하나증권",
-          "title": "[하나증권]  잠들지 않는 미국 증시",
-          "easy1_title": "미국 거래소들이 야간 거래를 시작했거든요",
-          "easy1_desc": "미국 증권거래소 5곳이 주 5일, 일 23시간 거래를 시작했는데요, 기존의 대체거래시스템(ATS)뿐만 아니라 디지털 자산 거래 플랫폼에 대응하기 위한 전략이라는 거예요. 거래시간이 늘어나면서 일주일 기준 휴장시간은 기존 88시간에서 53시간으로 줄어들었다고 해요. 쉽게 말하면, 야간 거래 수요를 잡기 위해 전통 거래소들이 움직였다는 말입니다.",
-          "easy2_title": "전통 금융기관이 직접 온체인 시장으로 들어간다는 겁니다",
-          "easy2_desc": "전통 증권거래소들이 거래시간을 늘리는 데 그치지 않고 토큰증권 거래나 온체인 결제 인프라 구축까지 추진하고 있다고 하는데요, NYSE나 DTCC 같은 기관들이 관련 플랫폼을 개발하거나 서비스를 내놓을 계획이라는 겁니다. 기존 증권시장에서 확보한 유동성과 인프라를 바탕으로 진출하는 거라 전통 금융기관이 성장을 주도할 수 있다는 장점이 있거든요. 쉽게 말하면, 기존 강자들이 블록체인 시장에서도 판을 키우고 있다는 셈이에요.",
-          "topic": "미국 증권거래소의 거래시간 확대와 전통 금융기관의 온체인 시장 진출에 대한 하나증권의 분석이에요.",
-          "points": [
-            "미국 거래소 야간 거래 확대: 미국 주요 증권거래소들이 주 5일, 일 23시간 거래를 시작했는데요, 휴장시간에 발생하던 온체인 거래대금을 잡기 위한 전략이라는 겁니다. 거래시간이 늘어나면서 휴장시간은 53시간으로 줄어들었거든요. 쉽게 말하면, 거래소들이 운영 시간을 늘려 야간 수요에 대응하고 있다는 말이에요.",
-            "전통 시장의 영향력 유지: 24시간 거래가 가능한 온체인 시장에서도 거래대금과 가격 변동이 정규장에 집중되는 모습을 보였다고 하는데요, 무기한선물 시간당 평균 거래대금이 정규장 1.94억달러인데 주말에는 0.24억달러로 나타났다는 거예요. 주말에는 거래대금이 낮아도 미결제약정 증가폭이 가장 컸다는 점을 보면, 휴장 시간 위험관리 용도로 활용된다는 셈입니다. 쉽게 말하면, 제약이 사라져도 전통 시장의 힘이 여전히 크다는 거예요.",
-            "전통 금융기관의 온체인 진출: 전통 금융기관들이 토큰증권 거래와 온체인 결제 인프라를 직접 구축하고 있다고 하는데요, NYSE나 DTCC 등이 관련 플랫폼을 개발 중이거나 서비스를 출시할 계획이라는 겁니다. 시장이 파편화된 상황이지만 전통 금융기관이 기존 고객 기반을 활용해 진출하고 있다는 거예요. 쉽게 말하면, 기존 금융 강자들이 온체인 시장 성장을 이끌 가능성이 크다고 보인다는 말입니다."
-          ],
-          "evidence_ok": "6/6",
-          "bad_numbers": "",
-          "check_flags": "",
-          "body_chars": "5765",
-          "link": "https://m.stock.naver.com/research/industry/47492",
-          "addr": "처리-2",
-          "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
-        },
-        {
-          "id": "idd4e9c994a",
-          "source_name": "네이버 리서치 산업",
-          "kind": "증권사 리포트",
-          "writer": "한화투자증권",
-          "title": "[한화투자증권]  ‘주가 누르기 방지법’ 실제 수혜는 배당을 늘리는 회사",
-          "easy1_title": "주가 누르기 방지법이 통과됐지만 진짜 알짜는 배당을 늘리는 곳입니다",
-          "easy1_desc": "한화투자증권은 이른바 주가 누르기 방지법이 12월 2일에 국회를 통과하면서 시장이 저PBR 지주회사부터 샀다고 분석했는데요. 하지만 급등한 기업 중 상당수는 상속세 예외를 받기 어렵다는 단점이 있는데, 장점은 지난해 배당을 늘린 저PBR 기업이 이듬해에도 다시 늘릴 확률이 높다는 겁니다. 쉽게 말하면, 무작정 오르는 종목을 쫓아가기보다 2027년 2월에서 3월 사이에 배당을 다시 늘리는 곳을 골라야 한다는 말이에요.",
-          "easy2_title": "지주회사는 시행령에 따라 달라지니 섣부른 투자보다는 배당을 확인하세요",
-          "easy2_desc": "한화투자증권은 저PBR 지주회사 37개사 중 32개사는 현재 업종 기준으로는 예외를 받기 어렵다고 봤는데요. 지주회사를 별도 업종으로 묶으면 예외가 가능한 곳이 5개사에서 21개사로 늘어날 수 있다는 장점이 있지만, 아직 시행령 입법예고가 안 되었다는 불확실성이 크다는 겁니다. 쉽게 말하면, 시행령이 어떻게 바뀔지 모르니까 상속세 예외만 믿고 무작정 비중을 늘릴 필요는 없다는 셈이에요.",
-          "topic": "한화투자증권은 주가 누르기 방지법 통과 이후 상속세 예외 요건을 따져보며, 단순 급등주보다는 2027년 2월에서 3월 사이에 배당을 다시 늘리는 저PBR 기업을 주목해야 한다고 분석했다.",
-          "points": [
-            "상속세 예외와 PBR 회복: 한화투자증권은 12월 7일부터 8일까지 10% 이상 오른 시가총액 1,000억원 이상 저PBR 기업 30개사 중 24개사는 상속세 예외를 받기 어렵다고 분석했는데요. 이들이 시가로 평가를 받으려면 주가가 올라 PBR이 0.8배 이상으로 회복되어야 한다는 겁니다. 쉽게 말하면, 투자 판단의 기준은 상속세 예외 자체가 아니라 PBR 회복이라는 말이에요.",
-            "지주회사 예외 판정과 변수: 한화투자증권은 저PBR 지주회사 37개사 중 사업회사와 순위를 겨루는 32개사는 PBR이 낮아 순위가 밀린다고 설명했는데요. 만약 시행령에서 지주회사를 별도 업종으로 묶어주면 예외가 가능한 곳이 5개사에서 21개사로 늘어난다는 장점이 있습니다. 뭔 소리냐면, 지주회사들의 주가 상승은 시행령에 달렸으므로 배당 결의를 먼저 확인해야 한다는 겁니다.",
-            "배당 재증액 기업의 초과수익: 한화투자증권은 지난해 배당을 늘린 저PBR 기업의 62%가 이듬해 2월과 3월에 다시 늘렸다고 밝혔는데요. 다시 늘린 곳은 11월까지 늘리지 않은 곳보다 수익률이 7.7%p 높았다는 겁니다. 쉽게 말하면, 미리 사는 것보다 2027년 2월과 3월의 배당 결의를 확인한 뒤에 비중을 높이는 것이 낫다는 셈이에요."
+            "노스우즈 프로젝트 내용: 그레이트 레이크스 가스 트랜스미션 유한회사는 천연가스법(Natural Gas Act)과 위원회 규정에 따라 노스우즈 프로젝트 허가를 신청했는데요, 겨울철 설계 용량을 인증받고 에이앤알 파이프라인 컴퍼니(ANR Pipeline Company)에 확정 수송 능력을 임대 방식으로 넘기는 내용입니다. 뭔 소리냐면, 이전에 중단되었던 수송 능력을 되살리고 임대 계약을 통해 프로젝트 참여자들에게 공급하겠다는 말이에요.",
+            "참여 방법과 마감 기한: 위원회 검토 과정에 참여하는 방법으로는 의견서 제출, 항의, 그리고 절차 참가 신청이 있는데요, 비용이 전혀 들지 않는다는 장점이 있지만 동부 표준시 기준 2026년 12월 29일 오후 5시라는 마감 기한을 꼭 지켜야 한다는 겁니다. 쉽게 말하면, 누구나 비용 없이 참여할 수 있지만 정해진 시간 안에 서류를 넣어야 한다는 말이에요.",
+            "제출과 서비스 방식: 신청자에게 서류를 보내는 방법으로는 우편 주소나 이메일을 이용할 수 있으며, 이후 제출되는 서류 역시 위원회의 온라인 서비스 목록을 통해 공유된다는 겁니다. 뭔 소리냐면, 나 혼자 의견을 내고 끝나는 게 아니라 관련 당사자들과 정보가 모두 투명하게 공유된다는 말이에요."
           ],
           "evidence_ok": "3/6",
           "bad_numbers": "",
           "check_flags": "point1 근거 원문에 없음; point2 근거 원문에 없음; point3 근거 원문에 없음",
-          "body_chars": "9511",
-          "link": "https://m.stock.naver.com/research/industry/47491",
+          "body_chars": "14311",
+          "link": "https://www.federalregister.gov/documents/2026/12/11/2026-25204/great-lakes-gas-transmission-limited-partnership-notice-of-application-and-establishing-intervention",
           "addr": "처리-2",
           "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
         },
         {
-          "id": "iecdaf9d728",
+          "id": "i9fa824ce30",
+          "source_name": "미국 연방관보(무역·에너지·원자력 기관)",
+          "kind": "미국 연방관보 공고",
+          "writer": "미국 연방관보",
+          "title": "ANR Pipeline Company; Notice of Request Under Blanket Authorization and Establishing Intervention and Protest Deadline",
+          "easy1_title": "오래된 가스 저장 시설의 일부를 없애기로 했습니다",
+          "easy1_desc": "에이앤알 파이프라인 컴퍼니(ANR Pipeline Company)에서 미시간주 오세올라 카운티에 있는 로리드 저장 필드(Loreed Storage Field)의 주입 및 회수용 우물 3개와 관련 배관 시설을 정리하겠다고 밝혔는데요, 이유는 앞으로 들어가는 관리와 유지 보수 비용을 줄이면서도 저장 시설의 기본 기능은 그대로 유지하려는 목적이라는 거예요. 비용은 총 1,840,000달러가 들 것으로 예상된다고 합니다. 쉽게 말하면, 돈과 손이 덜 가도록 시설을 일부 줄인다는 셈이에요.",
+          "easy2_title": "반대하거나 의견을 내고 싶다면 내년 2월까지 내야 합니다",
+          "easy2_desc": "이번 일에 대해 누구나 이의를 제기하거나 참여 신청, 의견을 낼 수 있는 기회가 열려 있는데요, 마감일은 동부 표준시 기준으로 2027년 2월 8일 오후 5시까지라고 해요. 비용은 따로 들지 않지만 정해진 방식에 맞춰서 공식적으로 서류를 제출해야 하는데요, 참여를 해야만 나중에 법원에 이의를 제기할 수 있는 자격이 생긴다는 겁니다. 쉽게 말하면, 마감 시간 안에 제대로 신청을 마쳐야 목소리를 낼 수 있다는 말이에요.",
+          "topic": "에이앤알 파이프라인 컴퍼니가 신청한 가스 저장 시설 정리 계획과 이에 참여하는 방법에 대한 연방에너지규제위원회(FERC)의 공고예요.",
+          "points": [
+            "저장 시설 정리 프로젝트 개요: 에이앤알 파이프라인 컴퍼니가 미시간주 오세올라 카운티의 로리드 저장 필드에서 우물 3개와 연결 배관 등을 폐쇄하는 공사를 신청했는데요, 관리 의무를 줄이면서 시설 능력을 유지하려는 목적이라는 거예요. 예상 비용은 1,840,000달러라고 밝혔습니다. 뭔 소리냐면, 불필요한 관리를 줄이려고 시설 일부를 정리한다는 말이에요.",
+            "참여와 이의 제기 마감: 연방에너지규제위원회(FERC)는 이 프로젝트에 대해 항의나 참여 신청, 의견 접수를 받고 있는데요, 기한은 2027년 2월 8일 오후 5시(동부 표준시 기준)까지라고 해요. 비용은 따로 없지만 제때 접수해야 위원회에서 검토를 거친다는 겁니다. 쉽게 말하면, 기간을 놓치면 의견을 반영할 수 없다는 말이에요.",
+            "참여 방법과 절차: 참여하는 방법은 위원회 웹사이트의 전자 접수 기능을 쓰거나 지정된 주소로 우편을 보내는 두 가지가 있는데요, 서류를 낼 때는 반드시 프로젝트 번호인 'CP27-31-000'을 적어야 한다고 해요. 전자 접수를 하면 빠르고 편하게 처리할 수 있다는 장점이 있습니다. 쉽게 말하면, 정해진 번호를 쓰고 편한 방법을 골라 신청하면 된다는 셈이에요."
+          ],
+          "evidence_ok": "6/6",
+          "bad_numbers": "",
+          "check_flags": "",
+          "body_chars": "11031",
+          "link": "https://www.federalregister.gov/documents/2026/12/11/2026-25203/anr-pipeline-company-notice-of-request-under-blanket-authorization-and-establishing-intervention-and",
+          "addr": "처리-2",
+          "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
+        },
+        {
+          "id": "i64d7fb1877",
+          "source_name": "미국 연방관보(대통령·재무·환경·통신)",
+          "kind": "미국 연방관보 공고",
+          "writer": "미국 연방관보",
+          "title": "Partitioning, Disaggregation, and Leasing of Spectrum; Review of the Commission's Rules Governing the 896-901/935-940 MHz Band; Use of the 5.850-5.925 GHz Band; Transforming the 2.5 GHz Band",
+          "easy1_title": "무선 통신 규정을 손봐서 정보 수집을 새로 시작합니다",
+          "easy1_desc": "미국 연방통신위원회(FCC)가 관리경영국(OMB)으로부터 3060-0798 관리 번호가 붙은 정보 수집 요구 사항을 승인받아 2026년 12월 17일부터 시행에 들어간다고 밝혔는데요, 그동안 바뀐 제도들을 서식에 반영하기 위해서랍니다. 쉽게 말하면, 현장에 맞게 규칙을 고치고 그에 맞춰 서류 양식도 정돈하는 셈이라는 말이에요.",
+          "easy2_title": "기존 주파수와 면허 제도를 항목별로 정비했습니다",
+          "easy2_desc": "구체적으로는 900 MHz 대역 폭넓은 서비스 규칙을 더하고, 쪼개졌던 무선 면허를 하나로 합치는 재집중(Reaggregation) 절차를 손봤다고 하는데요, 5.9 GHz 대역에서 기존 기술 대신 셀룰러 기반 차량·사물 통신(C-V2X) 기술을 넣고 교육용 광대역 서비스(EBS)의 옛 규정도 덜어냈다는 거예요. 서류 절차가 깔끔해지는 장점이 있는데, 대신 관련 사업자들이 새로운 양식에 맞춰 신청을 다시 해야 한다는 점도 같이 따라온다는 겁니다.",
+          "topic": "미국 연방통신위원회(FCC)가 여러 무선 통신 규정 개정에 따라 연방 서식(FCC Form 601)과 정보 수집 방식을 정비하고 이를 시행한다고 알린 공고예요.",
+          "points": [
+            "900 MHz 대역과 면허 재집중: 연방통신위원회는 900 메가허츠(MHz) 대역에서 5 메가허츠 폭의 쌍방향 광대역 서비스를 쓸 수 있는 선택지를 더했고, 쪼개졌던 면허를 다시 묶는 면허 재집중(Reaggregation) 신청 절차를 정비했다고 밝혔는데요, 관련 사업자들이 FCC 601 서식에 맞춰 필요한 첨부 서류를 제출해야 한다는 말이에요. 뭔 소리냐면, 주파수 활용 방식을 넓히면서 그에 맞는 행정 절차를 다듬었다는 뜻이랍니다.",
+            "5.9 GHz 대역과 차량 통신 기술: 5.850-5.925 기가허츠(GHz) 대역에서는 지능형 교통 서비스(ITS)를 위해 위쪽 30 메가허츠를 남겨두고 기존 단거리 전용 통신(DSRC) 대신 셀룰러 기반 차량·사물 통신(C-V2X) 기술을 서식에 새로 들여왔다고 하는데요, 기존 DSRC 국들은 2026년 12월 14일까지 운영을 멈춰야 한다는 계획이에요. 쉽게 말하면, 교통 통신 기술이 더 빠른 방식으로 바뀐다는 겁니다.",
+            "교육용 광대역 서비스(EBS) 개혁: 2.4 GHz 대역의 교육용 광대역 서비스(EBS) 사업자들이 스펙트럼을 교육 목적에만 쓰도록 강제하던 옛 조항을 없앴다고 하는데요, 그에 맞춰 FCC 601 서식에 있던 관련 질문 54번 항목도 함께 뺐다는 거예요. 규정이 줄어들면서 서류 작성 부담은 낮아질 수 있지만, 기존 교육 목적 사용 의무가 사라지는 변화가 생긴 셈이랍니다."
+          ],
+          "evidence_ok": "6/6",
+          "bad_numbers": "2.4",
+          "check_flags": "",
+          "body_chars": "12989",
+          "link": "https://www.federalregister.gov/documents/2026/12/11/2026-25272/partitioning-disaggregation-and-leasing-of-spectrum-review-of-the-commissions-rules-governing-the",
+          "addr": "처리-2",
+          "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
+        },
+        {
+          "id": "i667f49e848",
+          "source_name": "미국 연방관보(대통령·재무·환경·통신)",
+          "kind": "미국 연방관보 공고",
+          "writer": "미국 연방관보",
+          "title": "Notice of OFAC Sanctions Action",
+          "easy1_title": "불법 마약 거래에 연루된 사람들과 기업들의 재산을 묶어버렸습니다",
+          "easy1_desc": "미국 재무부 산하 해외자산통제국(OFAC)에서 법적 기준을 충족한 개인과 기업들의 명단을 공개했는데요, 이 조치로 미국 관할권 안에 있는 이들의 재산과 이익이 모두 동결된다고 해요. 쉽게 말하면, 제재 명단에 오른 대상들이 미국 내 자산을 전혀 건드릴 수 없게 된 셈이라는 말이에요.",
+          "easy2_title": "미국 사람들은 이 명단에 오른 이들과 거래할 수 없습니다",
+          "easy2_desc": "재산이 묶이는 것뿐만 아니라 미국 시민이나 기업들이 제재 대상과 거래하는 것조차 금지된다고 밝혔는데요, 그 이유는 불법 마약 거래와 테러 지원에 연루된 행위들을 차단하겠다는 계획이에요. 거래가 막히면 경제활동이 불가능해지는 단점이 있는데, 대신 불법 자금의 흐름을 강하게 끊어낸다는 장점도 같이 따라온다는 겁니다.",
+          "topic": "미국 재무부 해외자산통제국(OFAC)이 불법 마약 거래 및 테러 지원과 연관된 개인과 기업들을 제재 대상으로 지정하고 자산을 동결했다는 공고예요.",
+          "points": [
+            "제재 대상 지정 배경: 미국 재무부 해외자산통제국(OFAC)은 행정명령 14059호와 13224호에 따라 요건을 충족한 개인과 기업들을 특별지정제재대상(SDN List)에 올렸는데요, 뭔 소리냐면 관련 법적 기준에 부합하여 제재 대상이 되었다는 말이에요.",
+            "개인 및 기업 명단 공개: 공고문에는 멕시코 국적의 개인들과 관련 기업들이 다수 포함되어 있으며, 이들이 특정 카르텔이나 제재 대상 인물과 연계되어 있다는 사실을 밝혔는데요, 쉽게 말하면 불법 조직을 도왔거나 대신해서 행동한 이들이 명단에 올랐다는 거예요.",
+            "자산 동결 및 거래 금지 조치: 이 명단에 오른 대상들의 미국 내 모든 재산과 권익이 차단되었으며, 미국인들은 이들과 거래를 할 수 없게 되었다고 설명했는데요, 뭔 소리냐면 미국 금융망과 경제 시스템에서 완전히 고립시킨다는 말이에요."
+          ],
+          "evidence_ok": "5/6",
+          "bad_numbers": "",
+          "check_flags": "긴 원문 — 앞 30000자만 읽음(전체 35155자); easy2 근거 원문에 없음",
+          "body_chars": "35155",
+          "link": "https://www.federalregister.gov/documents/2026/12/11/2026-25230/notice-of-ofac-sanctions-action",
+          "addr": "처리-2",
+          "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
+        },
+        {
+          "id": "ibf7fafff86",
+          "source_name": "네이버 리서치 종목",
+          "kind": "증권사 리포트",
+          "writer": "한화투자증권",
+          "title": "[한화투자증권] 현대모비스 이제는 전동화 회복과 로보틱스 확장이 부각될 시점",
+          "easy1_title": "전기차 물량이 늘어나면서 전동화 사업도 살아날 겁니다",
+          "easy1_desc": "한화투자증권은 원자재 가격이나 중국의 가격 경쟁 때문에 걱정이 많았지만, 부품사한테는 결국 물량이 가장 중요하다고 분석했는데요. 최근 완성차 고객사들이 경제형 전기차 신차를 늘리면서 그동안 투자한 것에 비해 재미를 못 보던 전동화 부품 실적이 좋아질 국면으로 보인다는 말이에요. 쉽게 말하면, 전기차 생산이 늘어나면서 현대모비스의 전동화 매출 증가세도 더 강해질 셈이라는 겁니다.",
+          "easy2_title": "로봇 손 기술을 선보이면서 새로운 사업 가치도 눈여겨볼 때입니다",
+          "easy2_desc": "한화투자증권은 보스턴다이내믹스에 들어가는 구동 장치 생산이 시작되면서 로봇 사업에서 실제 매출이 나오기 시작했다고 밝혔는데요. 이번에 열리는 전시회에서 핸드그리퍼 같은 기술을 공개하고 새로운 고객을 잡으려고 한다는 계획이에요. 로봇이 손으로 무엇을 잡는지가 중요해진 만큼 이번 시장 반응에 따라 로봇 사업의 가치가 다시 평가받을 수 있다는 겁니다.",
+          "topic": "현대모비스가 전동화 사업의 회복과 로보틱스 사업 확장을 통해 실적 개선을 이뤄낼 시점이라는 한화투자증권의 분석이에요.",
+          "points": [
+            "전동화 실적 회복: 미국과 유럽 등에서 전기차 수요가 바닥을 지나고 있으며, 현대차와 기아의 전기차 생산 물량도 경제형 신차를 중심으로 빠르게 늘고 있다고 분석했는데요. 뭔 소리냐면, 아이오닉3과 EV2 같은 신차 생산이 늘어나면서 현대모비스의 관련 부품 공급 규모도 함께 커지고 있다는 말이에요.",
+            "해외 규제 대응력: 글로벌 완성차 업체들이 지역별 규제에 맞춰 현지 생산을 늘리는 정책에 발맞추고 있다고 보았는데요. 이미 북미와 유럽에 현지 생산 거점을 만들어 둔 덕분에 완성차 고객사들의 규제 조건에 맞는 부품 수주를 따내는 데 유리한 위치에 있다는 겁니다.",
+            "로봇 사업 확대: 보스턴다이내믹스 향 부품 공급으로 로봇 부문에서 연간 200억원 이상의 매출이 실제로 잡히기 시작했다고 밝혔는데요. 이번 전시회에서 손 동작과 관련된 기술을 선보이며 새로운 수주를 노리고 있다는 설명이에요."
+          ],
+          "evidence_ok": "6/6",
+          "bad_numbers": "",
+          "check_flags": "",
+          "body_chars": "7177",
+          "link": "https://m.stock.naver.com/research/company/98743",
+          "addr": "처리-2",
+          "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
+        },
+        {
+          "id": "i2325d2868c",
+          "source_name": "네이버 리서치 종목",
+          "kind": "증권사 리포트",
+          "writer": "하나증권",
+          "title": "[하나증권] 코리아에프티 100억원 받고, 50억원 더",
+          "easy1_title": "자기주식 소각으로 주당 가치가 올라갔습니다",
+          "easy1_desc": "코리아에프티에서 100억원 규모의 자기주식 소각을 결정했다고 하는데요, 그 내용을 뜯어봤더니 발행주식수가 6.4% 줄어들면서 주당순이익(EPS)은 6.8% 상승하는 결과로 이어졌습니다. P/E(주가수익비율)도 하락해서 주가가 저렴해지는 효과가 있다는 말이에요. 쉽게 말하면, 주식 수가 줄어들어 내 몫의 가치가 커진 셈이라는 겁니다.",
+          "easy2_title": "추가 취득까지 더해져 주주환원이 강화될 겁니다",
+          "easy2_desc": "여기에 추가로 50억원 규모의 자기주식 취득까지 공시했는데요, 이 과정을 거치면 발행주식총수는 합산해서 9.5% 감소하고 예상 EPS는 10.5% 상승할 것으로 봤습니다. 주주환원이 일회성으로 끝나지 않고 지속된다는 장점이 있는데, 대신 2차 소각 시기가 아직 미확정이라는 점도 함께 따라온다는 겁니다. 쉽게 말하면, 회사가 주주에게 이익을 더 돌려주려고 적극적으로 나서는 모습이라는 말이에요.",
+          "topic": "하나증권은 코리아에프티가 대규모 자기주식 소각과 추가 취득을 통해 주주환원을 강화하고 있어 긍정적이라고 봤어요.",
+          "points": [
+            "100억원 규모 자기주식 소각: 코리아에프티가 100억원 규모의 자기주식 소각을 결정했다고 하는데요, 11월 25일에 취득을 마친 177만주를 소각한다는 겁니다. 이 소각으로 발행주식총수는 기존 2,784만주에서 2,607만주로 6.4% 줄어들게 된다고 해요.",
+            "50억원 추가 취득 공시: 여기서 멈추지 않고 50억원 규모의 자기주식 취득을 또 공시했는데요, 2026년 12월 21일부터 2027년 6월 20일까지 진행될 예정입니다. 이 물량까지 소각되면 발행주식총수는 총 9.5% 줄어들고 예상 EPS는 10.5% 오를 것으로 추정했어요.",
+            "주주환원 강화와 저평가 매력: 신탁 계약 끝난 지 2주 만에 소각을 결의하고 추가 취득까지 결정한 걸 보면 주주환원을 꾸준히 이어가겠다는 의지가 보인다는 겁니다. 배당도 꾸준히 늘어난 데다 이익 대비 주주환원 규모가 커서 현 주가는 여전히 저평가 상태라는 판단이에요."
+          ],
+          "evidence_ok": "6/6",
+          "bad_numbers": "",
+          "check_flags": "",
+          "body_chars": "10144",
+          "link": "https://m.stock.naver.com/research/company/98742",
+          "addr": "처리-2",
+          "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
+        },
+        {
+          "id": "i16c3a3a5c2",
+          "source_name": "네이버 리서치 종목",
+          "kind": "증권사 리포트",
+          "writer": "신한투자증권",
+          "title": "[신한투자증권] 지아이이노베이션 NDR 후기: 근거 있는 자신감",
+          "easy1_title": "핵심 파이프라인의 성과가 내년에 본격적으로 쏟아질 겁니다",
+          "easy1_desc": "신한투자증권은 지아이이노베이션의 주요 자산인 GI-101A, GI-102, GI-301의 임상 결과가 쌓이면서 기술이전 성과로 이어질 것으로 봤는데요, 구체적으로는 내년 상반기 중간 결과 발표와 하반기 본계약 성사가 기대된다는 겁니다. 기술이전이 성공하면 기업의 펀더멘털이 더 단단해진다는 장점이 있는데, 대신 대형 파트너사의 임상 일정에 결과가 좌우될 수도 있다는 점도 같이 따라온다는 겁니다. 쉽게 말하면, 내년은 회사의 성과를 처음으로 제대로 증명하는 해가 될 셈이라는 말이에요.",
+          "easy2_title": "안전성과 기전적 이점을 바탕으로 글로벌 파트너십을 넓히겠다는 계획입니다",
+          "easy2_desc": "그래서 신한투자증권은 회사가 낮은 독성과 면역세포 증가 효과를 바탕으로 존슨앤드존슨(J&J) 등 글로벌 빅파마와의 협업을 가속화할 계획이라고 밝혔는데요, 방법은 다양한 항암제와 병용 투약을 통해 임상적 근거를 계속 쌓아가겠다는 겁니다. 신약 개발이 빨라진다는 장점이 있는 반면, 대규모 임상 과정에서 비용 부담이 커질 수 있다는 단점도 함께 존재한다는 겁니다. 쉽게 말하면, 다양한 암종에서 뚜렷한 유효성을 보여주며 글로벌 시장에서 가치를 인정받고 있는 셈이라는 말이에요.",
+          "topic": "지아이이노베이션의 주요 파이프라인 임상 진전과 기술이전 기대감에 대한 신한투자증권의 분석이에요.",
+          "points": [
+            "GI-101A 방광암 임상 성과: 신한투자증권은 면역항암제 불응성 방광암 환자를 대상으로 한 임상 2상 중간 결과에서 유효용량 객관적 반응률(ORR) 50%를 기록했다고 분석했는데요, 뭔 소리냐면 림프구 수치가 약 5.1배 늘어나면서 키트루다가 작용할 수 있는 환경이 만들어졌다는 말이에요. 종양 감소율 100%를 달성한 환자도 확인되어 내년 ASCO 구두 발표와 식품의약국(FDA) 혁신치료제 지정(BTD)이 기대된다는 겁니다.",
+            "GI-102와 J&J 협업: 지아이이노베이션은 존슨앤드존슨(J&J)의 전립선암 치료제 파스리타미그와 병용 임상을 진행 중이며, 내년 2분기에 데이터를 확보하면 본계약으로 전환될 것으로 보인다고 전했는데요, 뭔 소리냐면 단독 투여 후 4주 만에 종양이 73% 줄어드는 등 안전성과 효능의 근거를 모두 확보했다는 말이에요. 미승인 신약을 병용 물질로 제공받은 것은 J&J 내부 검증이 완료되었다는 뜻이라는 겁니다.",
+            "GI-301과 후속 파이프라인: 알레르기 치료제 GI-301은 졸레어 대비 단회 투여에서 3배 이상 뛰어난 증상 조절 효과를 보여주며 글로벌 사업화를 추진 중이라고 설명했는데요, 뭔 소리냐면 기존 치료제보다 혈중 IgE 농도를 더 낮게 유지해 아토피와 같은 중증 질환으로 확장할 수 있다는 말이에요. 여기에 폐동맥고혈압 치료제 GI-214와 삼중항체 GI-730 등 후속 파이프라인까지 더해져 차세대 성장동력을 구축하고 있다는 겁니다."
+          ],
+          "evidence_ok": "6/6",
+          "bad_numbers": "",
+          "check_flags": "",
+          "body_chars": "29113",
+          "link": "https://m.stock.naver.com/research/company/98740",
+          "addr": "처리-2",
+          "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
+        },
+        {
+          "id": "i8c93737706",
+          "source_name": "네이버 리서치 종목",
+          "kind": "증권사 리포트",
+          "writer": "키움증권",
+          "title": "[키움증권] 피앤에스로보틱스 쉬어가는 국면, 장기적 관점에서 해외 성장 주목",
+          "easy1_title": "잠시 쉬어가는 시기지만 멕시코 덕에 3분기는 좋았어요",
+          "easy1_desc": "키움증권은 피앤에스로보틱스의 2026년 실적이 매출액 78억원, 영업이익 3억원에 그칠 것으로 전망했는데요. 비용이 늘어난 탓이지만, 3분기에는 멕시코 텔레톤 재단과의 계약이 체결되면서 매출액 23억원과 영업이익 4억원을 기록하며 개선됐거든요. 쉽게 말하면, 올해 전체로는 숨을 고르는 셈이지만 하반기 성수기로 접어들면서 실적이 나아지는 흐름이라는 말이에요.",
+          "easy2_title": "새 제품 힐러봇과 미국 진출로 장기 성장을 노려요",
+          "easy2_desc": "증권사는 상반신 재활 로봇인 힐러봇의 판매가 시작되었고 보행 재활 로봇 시장의 30%를 차지하는 미국 진출을 추진 중이라고 밝혔는데요. 인력 충원과 연구개발비 투자로 비용 부담은 남아 있지만, 장기적으로 해외 매출이 커질 수 있다는 겁니다. 쉽게 말하면, 지금은 투자를 거치는 단계지만 앞으로 새로운 판로가 열리면 더 클 수 있다는 장점과 비용이 든다는 단점이 같이 있다는 말이에요.",
+          "topic": "피앤에스로보틱스의 실적 흐름과 힐러봇 및 미국 시장을 중심으로 한 장기 성장 가능성에 대한 키움증권의 분석이에요.",
+          "points": [
+            "3분기 실적 정상화: 납품이 늦어졌던 멕시코 텔레톤 재단과의 계약으로 교체 물량이 공급되면서 3분기 실적이 크게 좋아졌거든요. 상반기의 부진을 딛고 하반기 성수기 효과로 실적 개선세가 이어질 것으로 증권사는 봤다는 겁니다.",
+            "신제품 힐러봇 가세: 2026년 6월에 국내 병원 3곳에 상반신과 어깨 재활 로봇인 힐러봇을 공급했는데요. 정부 임상 지원 사업으로 시작된 만큼, 효과가 입증되면 본격적인 판매로 이어져 전체 매출 판이 넓어질 것으로 기대된다는 말이에요.",
+            "미국 시장 진출 추진: 보행 재활 로봇 시장의 30%를 차지하는 미국 진출을 위해 병원과 소규모 문의를 주고받으며 27년 공급 가능성이 나오고 있거든요. 전시회 참가 등 영업 활동도 활발해서 장기적인 성장 동력이 될 수 있다는 겁니다."
+          ],
+          "evidence_ok": "6/6",
+          "bad_numbers": "",
+          "check_flags": "예측 의심: 정부 임상 지원 사업으로 시작된 만큼, 효과가 입증되면 본격적인 판매로 이어져 전체 매출 판이 넓어질 것으로",
+          "body_chars": "7798",
+          "link": "https://m.stock.naver.com/research/company/98738",
+          "addr": "처리-2",
+          "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
+        },
+        {
+          "id": "iddadbd3bca",
+          "source_name": "네이버 리서치 종목",
+          "kind": "증권사 리포트",
+          "writer": "IBK투자증권",
+          "title": "[IBK투자증권] LS에코에너지 해마다 더해질 성장 동력",
+          "easy1_title": "4분기 영업이익이 기대치를 넘어설 것으로 보입니다",
+          "easy1_desc": "증권사는 LS에코에너지의 4분기 연결 매출액과 영업이익을 각각 3,283억원과 210억원으로 예상해 매출은 소폭 낮아지지만 영업이익은 컨센서스를 상회할 거라고 봤는데요. 전기동 가격 하락으로 소재 부문 단가가 낮아진 영향인데 변동이 미치는 영향은 제한적이라는 말이에요. 연말 일회성 비용 부담이 적고 베트남 배전 케이블 판매와 인도네시아 및 말레이시아 수출이 호조를 보이고 있거든요. 쉽게 말하면 분기 영업이익이 200억원대를 꾸준히 유지할 셈이라는 겁니다.",
+          "easy2_title": "초고압 케이블과 신사업으로 내년에도 성장이 이어질 셈입니다",
+          "easy2_desc": "덴마크향 초고압 케이블 판매 확대와 울트라캐파시터(UC, 고속 충·방전 에너지 저장장치) 매출 기여로 내년에도 고성장세가 이어질 전망이라고 밝혔는데요. 북미와 아일랜드에서도 신규 공급과 입찰 참여가 가능해졌고 사마륨 금속과 버스덕트 양산도 추진하고 있거든요. 실적이 늘어나는 장점이 있는데 시장 전반의 밸류에이션 하락을 반영해 목표주가는 낮췄다는 점도 같이 따라온다는 겁니다. 쉽게 말하면 주가 목표는 내려갔지만 사업 자체는 단단하다는 말이에요.",
+          "topic": "LS에코에너지의 4분기 실적 전망과 내년도 초고압 케이블 및 신사업 확대를 통한 성장성에 대한 증권사의 분석이에요.",
+          "points": [
+            "4분기 실적 전망: 매출은 시장 기대치보다 소폭 낮아지지만 영업이익은 210억원으로 예상을 넘어설 것으로 추정했는데요. 전기동 가격 하락으로 소재 판매단가가 낮아졌지만 영업이익에 미치는 영향은 제한적이기 때문이라는 거예요. 쉽게 말하면 베트남 배전 케이블과 동남아 수출 호조 덕분에 200억원대 영업이익을 지킨 셈입니다.",
+            "초고압 케이블과 신사업 확장: 내년 초에 덴마크 등 납품이 확대되면서 초고압 케이블 매출이 회복되고 울트라캐파시터와 사마륨 금속 양산도 순서대로 추진될 예정인데요. 울트라캐파시터는 월 100만 셀 생산 기준으로 연 매출 700~800억원이 가능한 규모라는 말이에요. 쉽게 말하면 새로운 먹거리들이 차근차근 더해지고 있다는 겁니다.",
+            "목표주가 하향 조정: 내년 실적 성장은 유효하다고 판단했지만 시장 전반의 밸류에이션 하락을 반영했다고 밝혔는데요. 이에 따라 목표 PER을 기존 40.9배에서 27.0배로 낮추고 목표주가를 69,000원으로 내렸다는 겁니다. 쉽게 말하면 회사는 잘 자라고 있지만 주변 눈높이가 낮아져서 주가 기준도 함께 조정했다는 말이에요."
+          ],
+          "evidence_ok": "6/6",
+          "bad_numbers": "",
+          "check_flags": "",
+          "body_chars": "13728",
+          "link": "https://m.stock.naver.com/research/company/98737",
+          "addr": "처리-2",
+          "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
+        },
+        {
+          "id": "ia806fc8b45",
+          "source_name": "네이버 리서치 종목",
+          "kind": "증권사 리포트",
+          "writer": "서울평가정보",
+          "title": "[서울평가정보] 일양약품 전문의약품 기반 백신 및 해외사업을 확대하는 제약기업",
+          "easy1_title": "전문의약품과 수출을 늘려 전체 매출을 키워가고 있습니다",
+          "easy1_desc": "서울평가정보에 따르면 일양약품은 전문의약품을 주력 매출원으로 삼고 있으며 원료의약품 수출을 꾸준히 늘려왔다고 해요. 실제로 수출 부문 매출액은 2023년 397.6억 원에서 2025년 496.1억 원으로 증가하면서 전체 외형 성장을 이끌었다는 겁니다. 쉽게 말하면 수출이 커지면서 전체 덩치가 같이 커진 셈이라는 말이에요.",
+          "easy2_title": "중국 사업을 새로 짜고 백신 생산도 직접 맡겠다고 합니다",
+          "easy2_desc": "그래서 서울평가정보는 일양약품이 중국 합작법인을 정리하고 현지 종속회사를 중심으로 원비디 판매를 다시 다지고 있다고 밝혔는데요, 백신 사업에서도 완제라인 증축을 끝내고 공정 내재화를 추진하고 있다는 계획이에요. 생산이 직접 가능해지면 원가 부담을 덜어낸다는 장점이 있는데, 대신 신규 라인의 허가 과정을 지켜봐야 한다는 점도 같이 따라온다는 겁니다.",
+          "topic": "일양약품의 사업 현황과 중국 사업 재편 및 백신 생산체계 개선에 대한 서울평가정보의 분석이에요.",
+          "points": [
+            "중국 사업 재편: 서울평가정보는 기존 중국 합작법인을 청산하고 일양약품(길림)유한공사를 통해 원비디 판매기반을 다시 구축하고 있다고 봤는데요, 슈펙트 품목허가도 현지 수탁기관을 통해 다시 신청할 계획이라는 겁니다. 뭔 소리냐면 파트너를 통한 방식에서 자체 종속회사 중심으로 현지 영업망을 바꿨다는 말이에요.",
+            "전문의약품 및 백신 강화: 그래서 일양약품은 놀텍플러스미니정 품목허가를 받고 위장관질환 치료제 선택권을 넓히고 있으며, 인플루엔자 백신은 영유아 대상 적응증을 추가했다고 밝혔는데요. 완제라인 증축도 완료되어 2027년에는 생산 효율성을 높이고 원가를 낮출 것으로 기대된다는 겁니다.",
+            "실적 및 전망: 서울평가정보는 2026년 연결매출액이 전년 대비 약 9.0% 증가한 2,970.0억 원에 이를 것으로 전망했는데요. 전문의약품과 수출 부문이 성장을 이끌고 길림일양을 통한 신규 매출도 더해질 것으로 봤다는 거예요."
+          ],
+          "evidence_ok": "6/6",
+          "bad_numbers": "",
+          "check_flags": "예측 의심: 완제라인 증축도 완료되어 2027년에는 생산 효율성을 높이고 원가를 낮출 것으로 기대된다는 겁니다.",
+          "body_chars": "26843",
+          "link": "https://m.stock.naver.com/research/company/98736",
+          "addr": "처리-2",
+          "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
+        },
+        {
+          "id": "ief1a36ad76",
+          "source_name": "네이버 리서치 종목",
+          "kind": "증권사 리포트",
+          "writer": "서울평가정보",
+          "title": "[서울평가정보] 노루홀딩스 도료사업 기반의 그룹 경쟁력과 친환경 바이오 소재 사업 확대",
+          "easy1_title": "노루홀딩스는 도료 사업을 기본으로 친환경 바이오 소재를 키우고 있어요",
+          "easy1_desc": "노루홀딩스는 1945년에 세워진 회사로, 지금은 건축이나 자동차에 쓰는 도료를 만드는 자회사들을 거느린 지주회사 역할을 하고 있는데요. 단순히 페인트만 파는 게 아니라, 자체 바이오융합연구소를 통해 친환경 소재인 3-HP를 개발하는 등 사업 영역을 넓히고 있거든요. 쉽게 말하면, 기존의 튼튼한 도료 사업을 발판 삼아 미래 먹거리인 화이트 바이오 분야로 체질을 바꾸고 있는 셈이에요.",
+          "easy2_title": "정부 과제와 협력을 통해 바이오 소재를 실제로 팔 준비를 하고 있어요",
+          "easy2_desc": "노루홀딩스는 정부 국책과제를 통해 3-HP를 대량으로 생산하는 기술을 실증하고 있는데요. 미국 농무부에서 바이오 인증을 받은 세정제를 내놓는 등 이미 성과도 나오고 있거든요. 연구 시설을 새로 짓고 생산 시설을 옮기는 등 투자를 아끼지 않고 있는데, 이런 노력들이 모여서 중장기적인 성장 기반이 될 것으로 보입니다.",
+          "topic": "노루홀딩스의 도료 사업 경쟁력과 친환경 바이오 소재 사업을 통한 중장기 성장 전략에 대한 분석이에요.",
+          "points": [
+            "도료 사업의 안정적 기반: 노루홀딩스는 건축, 자동차, PCM용 도료 등 다양한 전방산업에 제품을 공급하며 안정적인 매출 구조를 유지하고 있는데요. 특히 자동차용과 PCM용 도료 부문은 꾸준히 성장하며 전체 실적을 뒷받침하고 있습니다.",
+            "화이트 바이오 기술 고도화: 바이오융합연구소를 중심으로 3-HP 생산 기술을 확보하고 이를 아크릴산 등 다양한 소재로 전환하는 연구를 진행하고 있는데요. 도료 기술과 바이오 소재 기술을 연계해 친환경 제품군을 넓히겠다는 계획입니다.",
+            "연구개발 및 생산 인프라 확충: 안양공장 부지에 화이트 바이오 클러스터를 조성하고 연구개발 거점을 마련하겠다는 계획을 밝혔는데요. 이를 통해 연구 효율성을 높이고 친환경 고부가가치 소재 사업을 본격적으로 키우겠다는 전략입니다."
+          ],
+          "evidence_ok": "6/6",
+          "bad_numbers": "",
+          "check_flags": "예측 의심: 연구 시설을 새로 짓고 생산 시설을 옮기는 등 투자를 아끼지 않고 있는데, 이런 노력들이 모여서 중장기적인 ",
+          "body_chars": "23172",
+          "link": "https://m.stock.naver.com/research/company/98735",
+          "addr": "처리-2",
+          "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
+        },
+        {
+          "id": "i7a5022c641",
+          "source_name": "네이버 리서치 종목",
+          "kind": "증권사 리포트",
+          "writer": "서울평가정보",
+          "title": "[서울평가정보] 우리넷 광전송·양자보안·산업용 유무선통신 기술 기반으로 차세대 통신 인프라 시장으로 확장 중",
+          "easy1_title": "기존 통신장비를 줄이고 무선과 방산통신으로 사업을 넓히고 있거든요",
+          "easy1_desc": "우리넷은 유무선 통신장비 전문기업인데 최근에 비주력사업은 정리하고 통신장비 중심으로 사업구조를 다시 짜고 있어요. 구체적으로는 2026년 7월에 종속회사인 아이스톰이 비제이커넥트를 흡수합병하도록 해서 무선과 방산통신 분야의 사업기반을 강화했다고 해요. 이렇게 사업을 재편하면서 통신장비 중심의 체계를 다져가는 셈이에요. 쉽게 말하면, 돈이 안 되는 건 치우고 잘하는 통신과 방산 쪽에 집중하겠다는 겁니다.",
+          "easy2_title": "양자암호통신과 AI 데이터센터 장비로 새로운 성장을 노린다고 해요",
+          "easy2_desc": "앞으로는 인공지능 데이터센터와 양자암호통신 같은 차세대 통신 기술을 통해서 성장하겠다는 계획인데요. 2026년 5월에는 AI 데이터센터 간 전송기술 개발 국책과제의 주관기관으로 선정되면서 연구개발 범위를 넓히고 있어요. 이런 신사업들이 중장기적인 성장을 이끌어갈 것으로 보이지만, 실제 상용화 시점이나 성과가 나와야 한다는 점도 함께 기억해야 해요. 쉽게 말하면, 새로운 먹거리를 찾아서 기술 개발에 공을 들이고 있다는 말이에요.",
+          "topic": "우리넷은 유무선 통신장비 사업을 바탕으로 방산 및 양자보안, AI 데이터센터 등 차세대 통신 인프라 시장으로 영역을 넓혀가고 있다고 증권사는 봤어요.",
+          "points": [
+            "사업구조 재편: 우리넷은 블록체인이나 미술품 매매 같은 비주력사업 목적을 정관에서 삭제하고 통신장비에 집중하고 있어요. 종속회사 간 합병을 통해 무선과 방산통신 분야의 기반을 탄탄하게 다졌다는 거예요. 뭔 소리냐면, 주변 사업을 다 정리하고 본업인 통신장비에 역량을 몰아주겠다는 말이에요.",
+            "차세대 기술 개발: 대용량 광전송장비와 고속 암호화 기술을 바탕으로 양자보안통신과 AI 데이터센터용 전송기술을 개발하고 있어요. 특히 2026년 5월에는 AI 데이터센터 간 전송기술 개발 국책과제 주관기관으로 뽑히면서 영역을 넓혀가는 중이랍니다. 쉽게 말하면, 시대에 맞는 첨단 통신 기술을 미리 준비하고 있는 셈이에요.",
+            "실적과 재무 건전성: 2025년 매출액은 755.1억 원으로 전년보다 줄었지만 부채비율은 35.0%로 낮아지면서 재무 건전성은 좋아졌어요. 증권사는 2026년에 설치 및 유지보수 용역이 늘어나고 종속회사 편입 효과가 더해지면서 매출액이 850.0억 원으로 증가할 것으로 추정했어요. 뭔 소리냐면, 외형은 잠시 줄었어도 재무는 안정적이고 실적 반등을 노리고 있다는 말이에요."
+          ],
+          "evidence_ok": "6/6",
+          "bad_numbers": "",
+          "check_flags": "",
+          "body_chars": "26404",
+          "link": "https://m.stock.naver.com/research/company/98734",
+          "addr": "처리-2",
+          "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
+        },
+        {
+          "id": "i759ca6a8e4",
+          "source_name": "네이버 리서치 종목",
+          "kind": "증권사 리포트",
+          "writer": "서울평가정보",
+          "title": "[서울평가정보] 포스뱅크 하드웨어 설계·제조 역량과 글로벌 판매망을 기반으로 매장 자동화 영역 확대 중",
+          "easy1_title": "판매시점관리 단말기 수출을 늘리면서 자동화 영역도 넓히고 있거든요",
+          "easy1_desc": "포스뱅크는 판매시점관리 단말기와 무인정보단말기의 연구개발과 제조를 해 봤더니, 미국과 독일의 현지법인을 통해 세계 80여 개국에 제품을 공급하는 수출 구조를 가지고 있는데요. 최근에는 자율주행 서비스 로봇과 산업용 모바일 단말기 분야로 사업 영역을 확대하면서 종합 솔루션 기업으로 가고 있다는 말이에요. 사업이 넓어지면 매출이 커지는 장점이 있는데, 대신 신규 사업을 안착시키는 과정이 필요하다는 점도 같이 따라온다는 겁니다. 쉽게 말하면, 기존의 수출 중심 기반 위에 새로운 자동화 기기를 얹는 셈이에요.",
+          "easy2_title": "생산능력을 키우고 하청제품 공급을 늘리면서 실적이 좋아졌다고 해요",
+          "easy2_desc": "평택공장을 증축하고 자동화 생산라인을 만들었더니, 연간 생산능력이 36만 3천 대로 늘어났는데요. 하청제품 공급이 확대되면서 매출액이 2025년에 914억 3천만 원으로 증가했다는 말이에요. 생산량이 늘어나면 고정비 부담이 줄어드는 장점이 있는데, 주요 고객사의 발주 일정에 따라 실적이 흔들릴 수 있다는 단점도 있다는 겁니다. 쉽게 말하면, 공장 능력을 바탕으로 하청제품과 자체 제품을 같이 키우는 중이라고 보입니다.",
+          "topic": "포스뱅크가 판매시점관리 단말기를 중심으로 글로벌 판매망을 다지고 서비스 로봇과 산업용 모바일 단말기로 사업을 넓히고 있다는 분석이에요.",
+          "points": [
+            "생산 기반 확충: 평택공장을 넓히고 자동화 라인을 깔아 봤더니, 실제 생산수량 기준 연간 능력이 36만 3천 대로 늘어났거든요. 뭔 소리냐면, 앞으로 주문이 더 들어와도 충분히 받아낼 수 있는 기틀을 마련했다는 말이에요. 공장이 커지면 물량을 많이 뽑아내는 장점이 있는데, 가동률을 계속 채워야 한다는 부담도 같이 생긴다는 겁니다.",
+            "신규 사업 확장: 종속회사 팀코어를 만들어서 자율주행 서비스 로봇과 산업용 모바일 단말기 사업을 인수해 봤는데요. 결제 장비만 만들던 것에서 벗어나 매장과 물류 운영 자동화를 한꺼번에 지원하겠다는 계획이에요. 서비스가 다양해지는 장점이 있는데, 새로운 조직을 빨리 녹여내야 한다는 숙제도 같이 남는다는 말이에요.",
+            "실적과 재무 구조: 하청제품 공급이 늘어나면서 매출이 2025년에 914억 3천만 원으로 불어났거든요. 증권사는 2026년에 연결 매출액이 1,240억 원까지 커질 것으로 전망했다는 거예요. 부채비율은 2025년 기준 24.6%로 빚이 적은 편이지만, 신규 사업 투자가 계속 들어가기 때문에 돈 흐름을 계속 살펴봐야 한다는 겁니다."
+          ],
+          "evidence_ok": "5/6",
+          "bad_numbers": "1240 36 914",
+          "check_flags": "topic 근거 원문에 없음",
+          "body_chars": "26824",
+          "link": "https://m.stock.naver.com/research/company/98733",
+          "addr": "처리-2",
+          "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
+        },
+        {
+          "id": "i17176a3fb4",
+          "source_name": "네이버 리서치 종목",
+          "kind": "증권사 리포트",
+          "writer": "NICE평가정보",
+          "title": "[NICE평가정보] 비트플래닛 공공 IT서비스를 기반으로 디지털자산 사업으로 확장하는 기업",
+          "easy1_title": "공공 IT서비스를 하던 회사가 비트코인 채굴까지 시작했습니다",
+          "easy1_desc": "나이스평가정보는 비트플래닛이 교육과 공공기관 대상의 정보시스템 구축 사업을 바탕으로 사업을 해왔는데요, 2025년에 최대주주가 바뀌면서 비트코인 채굴과 디지털자산 재무전략을 신사업으로 결합하기 시작했다고 해요. 2026년 9월에는 채굴장비 1204대를 넘겨받아 오만과 파라과이에서 채굴 사업을 열었다는 말이에요. 쉽게 말하면, 기존 공공 IT에 비트코인 채굴이라는 새로운 먹거리를 얹은 셈이라는 말이에요.",
+          "easy2_title": "기존 사업에 신규 채굴 매출이 더해져 실적이 나아질 것으로 보입니다",
+          "easy2_desc": "나이스평가정보는 비트플래닛의 2026년 매출액이 전년보다 13.9% 늘어난 283억 원에 이를 것으로 내다봤는데요, 3분기까지 쌓인 교육 사업 매출에 연말에 몰리는 공공 IT 매출과 채굴 매출이 함께 보태지기 때문이라는 거예요. 외형이 커지는 장점이 있는데, 대신 신사업은 아직 초기 단계라서 채굴장비 가동률과 유지비용에 따라 결과가 달라진다는 점도 같이 따라온다는 겁니다. 쉽게 말하면, 연말 공공 매출과 채굴이 얼마나 받쳐주느냐가 관건이라고 보입니다.",
+          "topic": "비트플래닛이 공공 IT서비스를 기반으로 디지털자산 사업으로 영역을 넓히고 있는 현황과 전망에 대한 나이스평가정보의 분석이에요.",
+          "points": [
+            "공공 IT서비스 기반: 비트플래닛은 교육부나 교육청, 공공기관을 상대로 시스템통합과 시스템관리 같은 정보화 사업을 수행해 왔는데요, 시스템 구축부터 운영과 유지관리까지 이어지는 서비스를 제공한다는 거예요. 뭔 소리냐면, 공공 발주처 의존도가 높지만 그동안 쌓아온 실적이 기존 사업의 든든한 버팀목이 된다는 말이에요.",
+            "해외 비트코인 채굴: 그래서 2026년 9월에 비트메인 채굴장비 1204대를 사들여서 오만과 파라과이 데이터센터에서 채굴을 시작했는데요, 장비는 직접 소유하되 전력이나 냉각 같은 운영은 현지 호스팅 사업자에게 맡기는 구조라는 거예요. 채굴로 비트코인을 확보해 새로운 수익원을 만들겠다는 계획인데, 비트코인 가격이나 전력 단가에 따라 수익이 흔들릴 수 있다는 단점도 같이 있다는 겁니다.",
+            "2026년 실적 전망: 나이스평가정보는 2026년 매출액을 283억 원으로 추정하면서 공공 IT 서비스의 연말 집중과 채굴 매출 덕분에 성장을 기대했는데요, 보유한 비트코인은 무형자산으로 잡혀서 가격이 움직일 때마다 재평가 손실이나 이익이 순손익에 반영된다는 거예요. 쉽게 말하면, 매출은 본업과 채굴이 늘리지만 순이익은 가상자산 가격에 따라 크게 출렁인다는 셈이에요."
+          ],
+          "evidence_ok": "4/6",
+          "bad_numbers": "",
+          "check_flags": "topic 근거 원문에 없음; point2 근거 원문에 없음",
+          "body_chars": "18745",
+          "link": "https://m.stock.naver.com/research/company/98732",
+          "addr": "처리-2",
+          "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
+        },
+        {
+          "id": "if75ae342fb",
+          "source_name": "네이버 리서치 종목",
+          "kind": "증권사 리포트",
+          "writer": "NICE평가정보",
+          "title": "[NICE평가정보] 남해화학 국내 최대 비료 생산기반과 글로벌 수출 경쟁력을 갖춘 고기능성 농화학 전문기업",
+          "easy1_title": "남해화학은 국내 최대 비료 생산시설과 글로벌 수출망을 갖춘 50년 전통의 전문기업입니다",
+          "easy1_desc": "나이스평가정보는 남해화학이 여수국가산업단지의 대규모 생산시설을 바탕으로 복합비료와 기초화학제품을 공급해 왔다고 밝혔는데요. 농협경제지주와의 연간 입찰계약을 통해 국내 비료시장에 대량 납품체계를 운영하고 있거든요. 태국이나 베트남 등 동남아시아와 호주로 복합비료를 수출하며 글로벌 판로도 넓혀왔다는 말이에요. 쉽게 말하면, 오랜 기간 다져온 탄탄한 생산 기반과 유통망이 가장 큰 무기라는 셈이에요.",
+          "easy2_title": "고기능성 비료와 반도체용 황산으로 새로운 성장영역을 넓혀가고 있다고 보았습니다",
+          "easy2_desc": "그래서 증권사는 이 회사가 완효성비료 같은 친환경 기능성 제품을 개발해 시비 효율을 높이고 있다고 분석했는데요. 종속회사인 NES머티리얼즈를 통해 반도체용 고순도 황산사업까지 진출해 납품을 시작했다는 겁니다. 농화학에만 머무르지 않고 첨단소재 분야로 사업을 다각화한다는 장점이 있는데, 대신 신규 사업의 비중이 아직 크지 않다는 점도 함께 살펴야 한다는 겁니다. 쉽게 말하면, 기존 비료 사업을 바탕으로 반도체 소재라는 새로운 먹거리를 키우는 중이라는 말이에요.",
+          "topic": "나이스평가정보는 남해화학이 대규모 비료 생산 인프라와 글로벌 수출 경쟁력을 바탕으로 고기능성 농화학 및 반도체용 화학소재로 사업 영역을 넓히고 있다고 분석했어요.",
+          "points": [
+            "대규모 생산 및 물류 인프라: 나이스평가정보는 회사가 여수국가산업단지 안에 대규모 복합비료와 황산 생산시설을 확보하고 있다고 전했는데요. 전용부두와 컨베이어 운송체계를 연결해 원료 하역부터 제품 선적까지 효율적으로 처리하고 있다는 겁니다. 쉽게 말하면, 물류비용을 아끼며 대량으로 물건을 실어 나를 수 있는 조건을 갖췄다는 거예요.",
+            "완효성 및 친환경 피복비료 기술: 이어서 증권사는 회사가 오래가올원 같은 완효성비료를 통해 작물 생육기간에 맞춰 양분을 공급하고 있다고 설명했는데요. 노루페인트와 함께 바이오매스 기반 피복제 특허를 확보해 잔류 플라스틱을 줄이는 연구도 하고 있다는 겁니다. 노동력을 줄여주는 장점이 있는 동시에 친환경 트렌드에도 맞춘다는 말이에요.",
+            "반도체용 고순도 황산 진출: 마지막으로 증권사는 종속회사 NES머티리얼즈를 통해 반도체 제조공정용 고순도 황산 공급을 시작했다고 밝혔는데요. 2024년에 고객사 실공정 테스트를 통과해 상업 공급을 열었다는 겁니다. 기존의 기초화학 취급 경험을 반도체 첨단소재 산업으로 확장하고 있다는 셈이에요."
+          ],
+          "evidence_ok": "6/6",
+          "bad_numbers": "",
+          "check_flags": "",
+          "body_chars": "19026",
+          "link": "https://m.stock.naver.com/research/company/98731",
+          "addr": "처리-2",
+          "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
+        },
+        {
+          "id": "ie88fab2be1",
+          "source_name": "네이버 리서치 종목",
+          "kind": "증권사 리포트",
+          "writer": "NICE평가정보",
+          "title": "[NICE평가정보] 동아지질 지반조사부터 시공까지, 땅속 인프라를 완성하는 토탈 지반 솔루션 기업",
+          "easy1_title": "지하철이랑 전력선 넣는 터널 장비를 직접 만들어서 쓴대요",
+          "easy1_desc": "NICE평가정보에 따르면 동아지질은 2024년부터 터널을 파는 TBM 장비를 직접 만들기 시작해서 2026년 2월에는 5호기까지 자체 제작했는데요. 이렇게 장비를 직접 만들면 외부에서 빌려오는 비용을 아끼고 공사 현장에서 안정적으로 쓸 수 있는 장점이 있어요. 대신 장비를 직접 개발하고 정비해야 하는 부담도 같이 따라온다는 겁니다. 쉽게 말하면, 공사에 꼭 필요한 장비를 남의 손 안 빌리고 우리 힘으로 해결하는 셈이에요.",
+          "easy2_title": "싱가포르랑 필리핀에서 큰 공사를 맡아서 해외 비중이 높대요",
+          "easy2_desc": "NICE평가정보는 동아지질이 싱가포르와 필리핀 같은 해외 대형 인프라 사업을 꾸준히 해내면서 실적을 쌓아왔다고 밝혔는데요. 2025년 기준 전체 시공 실적의 60% 이상을 해외에서 가져왔다는 거예요. 해외에서 큰 공사를 해본 경험이 쌓이면 나중에 다른 나라에서 새 공사를 따낼 때 발주처가 요구하는 조건을 맞추기 쉬워진다는 장점이 있어요. 대신 환율이나 현지 사정에 따라 실적이 흔들릴 수도 있다는 단점도 같이 있다는 겁니다.",
+          "topic": "동아지질은 지반조사와 터널 시공, 지반개량 기술을 바탕으로 국내외 인프라 사업을 펼치는 토목 전문 기업이라고 NICE평가정보는 봤다.",
+          "points": [
+            "토탈서비스 체계: NICE평가정보는 동아지질이 지반조사와 시험, 계측, 설계, 시공을 한 번에 처리하는 토탈서비스 체계를 갖추고 있다고 설명했는데요. 발주가 나오기 전인 설계 단계부터 미리 들어가서 공사를 맡는 독특한 수주 구조를 가지고 있다는 말이에요. 뭔 소리냐면, 땅 밑이 어떤 상태인지 직접 조사하고 설계까지 해보기 때문에 더 안전하고 경제적인 시공이 가능하다는 겁니다.",
+            "전력구 지중화 수요: 한국전력이 반도체와 인공지능(AI) 데이터센터에 필요한 전기를 안정적으로 공급하려고 전력망을 땅에 묻는 지중화 사업을 추진하고 있다고 NICE평가정보는 분석했는데요. 제11차 장기 송변전설비계획에 들어간 투자비만 해도 약 72조 8,000억 원에 달한다는 거예요. 이렇게 전력구를 땅 밑으로 넣는 공사가 많아지면서 쉴드TBM 공법을 가진 동아지질에게 유리한 환경이 만들어지고 있다고 봤습니다.",
+            "실적과 주주환원: NICE평가정보는 동아지질의 2026년 매출액이 전년보다 1.3% 줄어든 4,618억 원 수준이 될 것으로 추정했는데요. 매출은 조금 줄지만 2026년 3분기 누적 영업이익은 환율과 원가 부담 속에서도 전년 같은 기간보다 13.0% 늘어났다는 거예요. 현금이 넉넉하게 남아 있는 것을 바탕으로 주당 배당금을 늘리고 자기주식을 소각하는 등 주주를 위한 정책도 계속 펼치고 있다고 밝혔습니다."
+          ],
+          "evidence_ok": "5/6",
+          "bad_numbers": "72 8000",
+          "check_flags": "point2 근거 원문에 없음",
+          "body_chars": "20725",
+          "link": "https://m.stock.naver.com/research/company/98730",
+          "addr": "처리-2",
+          "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
+        },
+        {
+          "id": "iee0b1a88c7",
+          "source_name": "네이버 리서치 종목",
+          "kind": "증권사 리포트",
+          "writer": "서울평가정보",
+          "title": "[서울평가정보] DRB동일 고무제품 제조사업을 기반으로 사업영역을 다각화한 지주회사",
+          "easy1_title": "고무 제품으로 시작해서 여러 사업을 하는 지주회사예요",
+          "easy1_desc": "DRB동일은 1945년에 세워진 회사로, 원래는 산업용 고무 제품을 만드는 곳이었는데요. 지금은 순수지주회사로 바뀌어서 자회사들을 통해 자동차 부품이나 자동화 시스템, 의료기기 같은 다양한 사업을 하고 있다는 말이에요. 쉽게 말하면 고무 기술을 바탕으로 사업 영역을 넓혀서 그룹 전체를 관리하는 회사가 된 셈이에요.",
+          "easy2_title": "산업용 고무 제품이 잘 팔리면서 매출이 늘고 있어요",
+          "easy2_desc": "최근 3년 동안 매출이 계속 늘고 있는데, 특히 산업용 고무 제품 부문이 전체 성장을 이끌고 있다고 봤거든요. 2025년에는 이 부문 매출이 전년보다 23.6%나 늘었는데요. 앞으로도 이쪽 제품의 글로벌 공급이 얼마나 더 늘어날지가 전체 실적을 결정할 중요한 열쇠가 될 것으로 보입니다.",
+          "topic": "DRB동일은 고무 소재 기술을 바탕으로 사업을 다각화하고 있으며, 산업용 제품을 중심으로 성장을 이어가고 있다는 분석이에요.",
+          "points": [
+            "사업 포트폴리오 다각화: 산업용 고무 제품뿐만 아니라 자동차 실링 시스템, 자동화 솔루션, 의료기기까지 사업을 넓혀서 특정 산업에만 쏠리는 위험을 줄였다는 거예요. 각 자회사가 전문성을 가지고 움직이면서 그룹 전체의 안정적인 매출 기반을 만들고 있거든요.",
+            "기술 경쟁력 확보: 고무 배합이나 복합 소재 설계 기술을 활용해서 제품 성능을 높이고 있는데요. 특히 건설 장비용 러버트랙이나 전기차용 실링 시스템처럼 고기능성 제품을 개발해서 경쟁력을 키우고 있다는 말이에요.",
+            "미래 성장동력 발굴: 기존 사업 외에도 AI나 로봇, 탄소나노튜브 같은 첨단 분야에 투자하면서 새로운 먹거리를 찾고 있는데요. 증권사는 이런 신사업이 실제로 매출에 얼마나 기여할지가 앞으로의 성장성을 좌우할 것이라고 봤다는 거예요."
+          ],
+          "evidence_ok": "6/6",
+          "bad_numbers": "",
+          "check_flags": "예측 의심: 앞으로도 이쪽 제품의 글로벌 공급이 얼마나 더 늘어날지가 전체 실적을 결정할 중요한 열쇠가 될 것으로 보입니",
+          "body_chars": "28297",
+          "link": "https://m.stock.naver.com/research/company/98729",
+          "addr": "처리-2",
+          "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
+        },
+        {
+          "id": "i0d211e1d49",
+          "source_name": "네이버 리서치 종목",
+          "kind": "증권사 리포트",
+          "writer": "서울평가정보",
+          "title": "[서울평가정보] 동일고무벨트 글로벌 공급망을 보유한 산업용 고무제품 제조 전문기업",
+          "easy1_title": "고무벨트 팔아서 커진 줄 알았더니 알고 보니 트랙이 다 먹여 살리고 있더라고요",
+          "easy1_desc": "동일고무벨트의 2026년 3분기 누적 연결 매출액을 확인해 봤더니 3,157.8억 원으로 전년 동기 대비 19.1% 늘어났거든요. 그게 뭔 소리냐면, 예전에는 전동벨트나 컨베어벨트가 중심이었는데 이제는 굴삭기나 컴바인에 들어가는 러버트랙 같은 기타고무제품이 전체 매출의 69.0%를 싹 쓸어담고 있다는 말이에요. 쉽게 말하면, 회사의 간판이 벨트에서 트랙 쪽으로 확 기울었다는 겁니다.",
+          "easy2_title": "친환경 인증에서 상을 받았더니 글로벌 대기업들이 먼저 알아보고 찾아온다는 거예요",
+          "easy2_desc": "글로벌 ESG 평가기관인 에코바디스에서 최고등급인 플래티넘을 3년 연속으로 받아냈는데요, 방법은 천연고무 조달 과정을 철저하게 관리하고 공장 탄소배출을 줄인 덕분이라는 겁니다. 이렇게 인증을 탄탄하게 받아두면 해외 완성장비 제조사들이 거래를 틀 때 훨씬 유리하다는 장점이 있는데, 대신 앞으로 공급망 온실가스 배출량 산정체계까지 더 고도화해야 한다는 숙제도 같이 따라온다는 겁니다.",
+          "topic": "동일고무벨트의 사업구조 변화와 재무 실적, 그리고 글로벌 ESG 경영을 통한 성장 전략을 분석한 리포트예요.",
+          "points": [
+            "러버트랙 중심 매출 성장: 기타고무제품 및 기타 부문의 2026년 3분기 누적 매출액을 뽑아봤더니 2,177.7억 원으로 작년 같은 기간보다 33.6%나 뛰었거든요. 뭔 소리냐면, 고무벨트 부문은 살짝 줄어들었는데 러버트랙이 전체 외형 성장을 혼자서 다 이끌고 있다는 말이에요.",
+            "수익성 및 재무구조 개선: 2025년 영업이익을 계산해 봤더니 185.6억 원으로 전년보다 93.7%나 치솟았고 부채비율은 48.7%까지 뚝 떨어졌더라고요. 매출원가율이 낮아지고 단기차입금도 줄어들면서 전체적인 자본 구조가 훨씬 단단해졌다는 겁니다.",
+            "중장비용 러버트랙 개발: 정부 과제에 참여해서 허용하중 20톤급 중장비용 러버트랙을 새로 만들고 있거든요. 내마모성 목표치를 80㎣ 이하로 잡고 시뮬레이션 기술까지 붙여서 고하중 환경에서도 버티는 제품을 완성하겠다는 계획이에요."
+          ],
+          "evidence_ok": "6/6",
+          "bad_numbers": "",
+          "check_flags": "",
+          "body_chars": "24261",
+          "link": "https://m.stock.naver.com/research/company/98728",
+          "addr": "처리-2",
+          "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
+        },
+        {
+          "id": "iedb0e5fcbf",
+          "source_name": "네이버 리서치 종목",
+          "kind": "증권사 리포트",
+          "writer": "서울평가정보",
+          "title": "[서울평가정보] 지아이에스 정밀 절단·위치제어 기술 기반으로 반도체·MLCC 제조장비와 디스플레이 검사장비 공급",
+          "easy1_title": "반도체와 전자부품을 정밀하게 자르고 검사하는 장비를 만드는 회사예요",
+          "easy1_desc": "지아이에스는 반도체나 MLCC(적층세라믹콘덴서) 같은 전자부품을 규격에 맞춰 정밀하게 자르는 장비를 주로 만드는데요. 여기에 디스플레이 패널의 불량을 찾아내거나 공정을 자동으로 처리하는 장비까지 함께 공급하고 있거든요. 쉽게 말하면, 전자제품을 만드는 데 꼭 필요한 정밀 가공과 검사 장비를 전문으로 하는 기업이라는 말이에요.",
+          "easy2_title": "사업을 하나로 합쳐서 효율을 높이고 새로운 분야로도 넓히고 있어요",
+          "easy2_desc": "최근에는 종속회사를 흡수합병하면서 흩어져 있던 반도체 장비와 디스플레이 검사 장비 사업을 하나로 통합했는데요. 이렇게 운영 체계를 일원화해서 효율을 높이는 한편, 방산 자동화나 산업용 드론, 새로운 검사장비 쪽으로도 사업 영역을 넓히겠다는 계획이에요. 장점이 많은 통합이지만, 새로운 사업이 실제로 수익으로 이어질지는 지켜봐야 한다는 겁니다.",
+          "topic": "지아이에스가 정밀 절단 및 제어 기술을 바탕으로 사업 구조를 통합하고 신규 시장으로 다변화를 추진하고 있다는 내용이에요.",
+          "points": [
+            "사업 통합과 운영 효율화: 지아이에스는 2026년 1월 기존 종속회사를 흡수합병하고 사명을 변경하며 사업 체계를 재정비했는데요. 이를 통해 반도체·MLCC 절단장비와 디스플레이 검사·자동화장비 사업을 단일 법인으로 통합 운영하게 됐다는 거예요. 증권사는 이런 조치가 경영 자원의 효율적 배분과 부문 간 협업에 기여할 것으로 봤습니다.",
+            "고부가 제품 수요와 성장 기회: 인공지능 서버와 데이터센터, 전기차 시장이 커지면서 고용량 MLCC와 첨단 반도체 패키징에 대한 수요가 늘고 있는데요. 이런 흐름에 맞춰 제조사들이 설비 투자를 늘리는 것이 지아이에스에게는 장비 공급을 확대할 수 있는 기회가 된다는 거예요. 다만 실제 매출은 고객사의 투자 일정과 장비 검수 시점에 따라 달라질 수 있다고 증권사는 분석했습니다.",
+            "신규 사업으로의 영역 확대: 기존 장비 사업 외에도 산업용 로봇이나 방산 자동화, X-ray 및 CT 검사장비 등으로 사업 영역을 넓히고 있는데요. 디스플레이 분야에서 쌓은 정밀 제어와 비전 검사 기술을 신규 분야에 접목하고 있다는 말이에요. 다만 증권사는 신규 사업의 경우 고객사 확보와 실제 양산 공정 적용 여부가 성과를 결정할 것이라고 봤습니다."
+          ],
+          "evidence_ok": "6/6",
+          "bad_numbers": "",
+          "check_flags": "",
+          "body_chars": "27160",
+          "link": "https://m.stock.naver.com/research/company/98727",
+          "addr": "처리-2",
+          "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
+        },
+        {
+          "id": "ie94ad27152",
+          "source_name": "네이버 리서치 종목",
+          "kind": "증권사 리포트",
+          "writer": "NICE평가정보",
+          "title": "[NICE평가정보] 케이쓰리아이 XR 미들웨어와 디지털트윈을 기반으로 한 산업용 Physical AI 전문기업",
+          "easy1_title": "공공 프로젝트를 하던 회사가 이제는 로봇 시뮬레이션까지 넓혀가고 있어요",
+          "easy1_desc": "케이쓰리아이는 원래 관람이나 교육에 쓰이는 확장현실(XR) 콘텐츠를 만들던 곳인데요, 최근에는 가상 공간에서 로봇을 미리 시험해 볼 수 있는 디지털트윈 기술까지 영역을 넓혔다고 해요. 공공기관이나 지자체에서 발주하는 프로젝트를 주로 맡아 왔는데, 이제는 제조업 현장까지 진출하려고 시도하는 셈이라는 말이에요. 쉽게 말하면, 옛날에는 보여주는 콘텐츠 위주였다면 지금은 공장을 가상으로 흉내 내는 기술까지 다루게 되었다고 보입니다.",
+          "easy2_title": "해외 전시관 운영이나 신사업 덕분에 앞으로의 쓰임새가 더 커질 수 있어요",
+          "easy2_desc": "증권사는 말레이시아 전시관 운영 경험이 계속 이어지고 있고 인공지능(AI)을 결합한 돌봄 서비스나 제조 가상검증 같은 신규 사업이 붙으면서 회사의 기반이 넓어질 거라고 봤는데요, 다만 공공 사업의 일정이 밀리거나 신사업이 실제 매출로 얼마나 이어질지는 지켜봐야 한다는 점도 같이 언급했어요. 새로운 자금을 확보하고 여러 사업을 추진하려는 계획이 잡혀 있기는 한데, 그게 실제로 어떻게 풀리느냐에 따라 회사의 모습이 달라질 수 있다는 겁니다. 쉽게 말하면, 새로운 먹거리를 잔뜩 벌려 놓았지만 실제로 돈을 벌어오는지 확인해 보는 과정이 남았다는 말이에요.",
+          "topic": "케이쓰리아이가 확장현실(XR) 미들웨어와 디지털트윈 기술을 바탕으로 제조 자동화와 인공지능(AI) 분야로 어떻게 사업을 넓혀가고 있는지 살펴본 내용이에요.",
+          "points": [
+            "사업 영역의 확장: 원래는 교육이나 전시용 실감형 콘텐츠를 주로 만들었지만, 도시 공간을 3차원으로 구현하는 기술을 거쳐 제조 설비나 로봇을 가상으로 검증하는 단계로 넓혀왔다고 해요. 뭔 소리냐면, 단순한 눈눈이 즐거운 콘텐츠 제작을 넘어서 공장이나 로봇이 제대로 움직이는지 미리 확인해 주는 일까지 발을 들였다는 말이에요.",
+            "실적과 재무 흐름: 2025년에는 말레이시아 전시관 매출이 처음 들어오면서 전체 매출이 커졌지만, 연구개발에 돈이 많이 들어가면서 영업손실이 이어지는 모습을 보였는데요, 상장을 통해 자본을 어느 정도 채우고 현금성 자산을 쥐고 있다는 점도 함께 나타났어요. 쉽게 말하면, 새로운 기술을 개발하느라 돈은 계속 쓰이고 있지만 해외 전시관 같은 새로운 매출원이 더해진 상태라고 보입니다.",
+            "앞으로의 전망과 변수: 증권사는 지자체나 공공기관의 발주 상황과 함께 로봇 시뮬레이션이나 인공지능 돌봄 서비스 같은 새로운 사업이 얼마나 자리를 잡느냐가 앞으로의 실적을 가를 거라고 봤는데요, 최대주주가 바뀌려던 계약이 무산되면서 원래 경영 체제가 그대로 유지되기도 했어요. 새로운 자금을 끌어오고 신사업을 정비하는 계획을 세웠지만, 이것들이 실제로 잘 이행되는지가 앞으로의 중요한 갈림길이 된다는 겁니다."
+          ],
+          "evidence_ok": "4/6",
+          "bad_numbers": "",
+          "check_flags": "easy2 근거 원문에 없음; point3 근거 원문에 없음",
+          "body_chars": "19407",
+          "link": "https://m.stock.naver.com/research/company/98726",
+          "addr": "처리-2",
+          "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
+        },
+        {
+          "id": "i9d46ee2251",
+          "source_name": "네이버 리서치 종목",
+          "kind": "증권사 리포트",
+          "writer": "서울평가정보",
+          "title": "[서울평가정보] 화천기공 소재·부품 내재화와 정밀가공 기술을 기반으로 지능형·고부가가치 장비를 확대 중",
+          "easy1_title": "주물부터 완제품까지 직접 만들면서 정밀 가공을 넓혀가고 있어요",
+          "easy1_desc": "서울평가정보는 화천기공이 주물 및 핵심부품 제조부터 공작기계 완제품 생산에 이르는 수직계열화 생산체계를 가지고 있다고 봤는데요, 이걸 통해 품질을 안정시키고 고정밀·다축·복합가공장비의 고부가가치화를 추진하고 있다는 거예요. 쉽게 말하면, 부품을 직접 만들어 쓰면서 복잡한 기계를 더 잘 만들게 됐다는 말입니다.",
+          "easy2_title": "오랜 배당을 바탕으로 주주환원과 기업가치 제고를 계획하고 있어요",
+          "easy2_desc": "증권사는 화천기공이 2025년 사업연도 결산배당으로 보통주 1주당 1300원의 현금배당을 실시해 배당을 확대했다고 밝혔는데요, 앞으로 3년 이내 주가순자산비율을 0.5배까지 높이고 자기자본이익률을 산업평균 수준으로 개선하겠다는 계획을 공시했다는 겁니다. 배당을 꾸준히 해 온 장점이 있는데, 대신 구체적인 중장기 배당 목표나 자기주식 활용계획은 아직 더 지켜봐야 한다는 단점도 같이 따라온다는 겁니다.",
+          "topic": "화천기공의 사업 구조와 기술 경쟁력, 그리고 향후 실적과 주주환원 계획에 대한 증권사의 분석이에요.",
+          "points": [
+            "수직계열화와 소프트웨어: 화천기공은 주물과 핵심부품 제조부터 완제품 조립까지 자체 체계를 가지고 있다고 하는데요, 여기에 자체 가공 소프트웨어와 자동화 솔루션을 더해서 제품의 부가가치를 높이고 있다는 겁니다. 뭔 소리냐면, 기계만 파는 게 아니라 공정 전체를 개선하는 솔루션까지 함께 제공한다는 말이에요.",
+            "실적과 재무구조: 2026년 3분기 누적 매출액은 1895억 4000만 원으로 전년 동기 대비 11.1% 늘어났고, 부채비율은 28.4%를 기록했다고 봤는데요, 외형이 커지면서 차입 부담이 줄어들어 자기자본 중심의 안정적인 재무구조를 유지하고 있다는 겁니다. 쉽게 말하면, 빚은 적고 곳간은 안정적이라는 말이에요.",
+            "주주환원 정책: 화천기공은 39년 연속 현금배당을 해 왔으며 최초로 기업가치 제고 계획을 공시했다고 밝혔는데요, 향후 배당 관련 정관을 고쳐서 주주의 배당 접근성을 개선할 계획이라는 거예요. 배당이 늘어난다는 장점이 있지만, 구체적인 중장기 배당 목표는 아직 다 나오지 않았다는 점도 함께 언급됐습니다."
+          ],
+          "evidence_ok": "5/6",
+          "bad_numbers": "1895 4000",
+          "check_flags": "point3 근거 원문에 없음",
+          "body_chars": "25474",
+          "link": "https://m.stock.naver.com/research/company/98725",
+          "addr": "처리-2",
+          "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
+        },
+        {
+          "id": "i04e227dc80",
           "source_name": "네이버 리서치 산업",
           "kind": "증권사 리포트",
           "writer": "한화투자증권",
-          "title": "[한화투자증권]  [ESG] 같은 땅인데, 자회사에선 1.7조원, 모회사에선 5천억원",
-          "easy1_title": "자회사는 땅값을 올리고 모회사는 가만히 있는 게 좀 이상하거든요",
-          "easy1_desc": "한화투자증권에서 하림산업의 양재동 부지 가치를 살펴봤더니, 자회사인 하림산업은 회계정책을 바꿔서 약 1조 7,380억원으로 3배 이상 키웠는데요, 모회사인 하림지주는 연결 기준 투자부동산을 약 5,424억원으로 그대로 두었다는 겁니다. 뭔 소리냐면, 같은 땅인데 자회사와 모회사의 장부상 금액이 다르게 적혀 있다는 말이에요. 이렇게 모회사 주도가 아니라 비상장 자회사만 따로 바꾼 점이 다소 부자연스럽다고 봤는데요, 쉽게 말하면 땅값 반영 모양새가 좀 엇갈려 있다는 셈이에요.",
-          "easy2_title": "인적분할을 통해 알짜 이익이 어떻게 움직였는지 짚어봤습니다",
-          "easy2_desc": "회계정책을 바꾼 지 1년도 안 되어 인적분할을 결의했다고 하는데요, 공정가치 평가로 늘어난 자본총계의 절반 이상을 신설회사인 하림식품이 가져가는 구조라는 거예요. 양재동 부지와 빚은 존속회사가 떠안고, 자산 재평가로 불어난 순자산은 식품 사업 쪽으로 나누어졌다는 장단점이 있는데요, 대신 식품 적자가 분리되면서 존속회사는 개발 이익이 나면 바로 배당을 줄 수 있게 바뀌었다는 겁니다. 쉽게 말하면, 자산 평가 이익과 부채를 나누는 과정이 복잡하게 얽혀 있다는 말이에요.",
-          "topic": "한화투자증권은 하림그룹의 양재동 부지 회계처리 방식과 인적분할 과정에서 나타난 특징을 짚어보고, 주주가치 제고를 위한 소통이 중요하다고 분석했다.",
+          "title": "[한화투자증권]  다올투자증권 일반주주의 가격은 이사회 몫",
+          "easy1_title": "일반주주 가격은 이사회 몫이라는 말이에요",
+          "easy1_desc": "한화투자증권에서 다올투자증권 일반주주가 기준으로 삼을 가격은 5,511원이라고 분석했는데요, 이 금액은 유진투자증권이 최대주주가 아닌 매도자 4인에게 주기로 한 평균 가격이라는 말이에요. 비교해 보면 12/9 종가 4,130원보다 33% 높다는 겁니다. 쉽게 말하면, 최대주주는 주당 13,007원을 받지만 일반주주에게 제시된 가격은 아직 없다는 셈이에요.",
+          "easy2_title": "미리 살 필요가 없다는 겁니다",
+          "easy2_desc": "그래서 매수청구권이 목적이라면 합병 공시 다음 영업일까지 산 주식에만 인정되므로 미리 살 필요가 없어 보인다고 했는데요, 지금 주가에는 공개매수나 유리한 합병 조건에 대한 기대가 반영돼 있다는 겁니다. 유진투자증권이 밝힌 목적은 합병이며 일반주주의 가격은 공개매수 없이 합병 단계에서 정해질 가능성이 높다는 장점도 있는데, 대신 그 가격이 5,511원보다 낮으면 설명 책임은 이사회에 있다는 점도 같이 따라온다는 겁니다. 쉽게 말하면, 권리가 아니라 기대감으로 오른 상태라는 말이에요.",
+          "topic": "다올투자증권 인수 과정에서 일반주주가 마주할 가격 결정 구조와 이사회의 책임에 대한 증권사의 분석이에요.",
           "points": [
-            "자산 가치 괴리: 하림산업은 양재동 부지의 회계정책을 원가모형에서 공정가치모형으로 바꾸어 장부금액이 약 1조 7,380억원으로 껑충 뛰었는데요, 반면 모회사 하림지주는 연결 재무제표에 원가모형을 적용해 약 5,424억원으로 기록해 차이가 난다는 겁니다. 뭔 소리냐면, 100% 자회사인데도 모회사는 반영하지 않고 자회사만 먼저 바꾼 모습이 다소 엇갈려 보인다는 말이에요.",
-            "인적분할 구조: 하림산업이 존속회사인 부동산 개발업과 신설회사인 하림식품 사업으로 인적분할을 진행했다고 하는데요, 양재동 부지와 관련 차입금은 존속회사에 남기고 자산 재평가로 늘어난 순자산의 절반 이상은 신설회사가 가져간다는 거예요. 식품 사업의 6년 누적 영업손실 약 5,589억원이 신설회사에 귀속되면서, 존속회사는 개발 이익이 생기면 모회사에 바로 배당을 줄 수 있는 구조가 되었다는 겁니다.",
-            "주주가치 소통 필요: 증권사는 단순히 자산 재평가를 빨리 하라는 주장을 하려는 것이 아니라고 밝혔는데요, 공정가치 평가이익은 미실현이익이라 배당재원으로 쓰기 어렵고 변동성이 커질 수도 있다는 단점이 있거든요. 다만 기업가치 제고 계획을 아직 공시하지 않은 하림지주가 개발 로드맵이나 자금 조달 계획 등을 적극적으로 소통한다면 주가 리레이팅이 가능할 것으로 보인다고 짚었습니다."
+            "가격 차이: 최대주주는 13,007원을 받고 나머지 매도자 4인은 평균 5,511원을 받아 차이가 2.4배에 이른다고 밝혔는데요, 일반주주에게 제시된 가격은 아직 없다는 말이에요. 뭔 소리냐면, 같은 회사의 보통주 1주인데도 주체에 따라 받는 값이 크게 다르다는 겁니다.",
+            "공개매수 영향: 국회 본회의에 계류된 의무공개매수 법안을 적용해도 유진투자증권이 더 살 주식은 0주라고 분석했는데요, 유진투자증권은 매도자 5인의 50.31%만으로 절반을 넘기 때문이라는 거예요. 쉽게 말하면, 이미 과반을 확보해 추가로 매수할 의무가 없다는 셈이에요.",
+            "합병과 이사회: 유진투자증권이 밝힌 인수 목적은 합병이며 공개매수 없이 합병 단계에서 가격이 정해질 가능성이 높다고 보았는데요, 그 가격이 5,511원보다 낮으면 설명 책임은 이사회에 있다는 겁니다. 뭔 소리냐면, 일반주주가 시장 가격과 다른 값에 팔 방법은 합병에 반대해 매수를 청구하는 것뿐이라는 말이에요."
+          ],
+          "evidence_ok": "5/6",
+          "bad_numbers": "",
+          "check_flags": "point3 근거 원문에 없음",
+          "body_chars": "7422",
+          "link": "https://m.stock.naver.com/research/industry/47508",
+          "addr": "처리-2",
+          "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
+        },
+        {
+          "id": "i4bc39816d0",
+          "source_name": "네이버 리서치 산업",
+          "kind": "증권사 리포트",
+          "writer": "신한투자증권",
+          "title": "[신한투자증권]  신한 자동차/철강금속 Weekly(2026.12.11)",
+          "easy1_title": "구리 시장은 AI 수요가 끌고 가고 가격은 미국이 쥐고 있습니다",
+          "easy1_desc": "글로벌 구리 시장에서 금융 시장 가격과 실물 수급 지표가 서로 다르게 움직이는 현상이 심해졌는데요, 가격이 조정을 받은 이유는 인공지능(AI) 투자 심리가 나빠지고 통화 긴축 우려가 겹쳤기 때문이라는 겁니다. 그렇다면 앞으로는 어떻게 될지 궁금해지는데, 2027년 구리 시장의 핵심 변수는 미국에 쏠려 있는 재고가 어떻게 다시 나뉘느냐에 달려 있다고 해요. 쉽게 말하면, 단기 가격은 흔들려도 데이터센터 같은 새로운 수요는 계속 늘어난다는 말이에요.",
+          "easy2_title": "중국 자동차 수출이 늘었지만 수익성은 떨어지고 있습니다",
+          "easy2_desc": "중국 자동차 업계가 내수 부진을 수출로 메우면서 올해 수출량이 처음으로 1,000만대를 넘어섰는데요, 자국 브랜드 점유율이 74%까지 오르는 동안 이익률은 3.2%로 떨어졌다는 겁니다. 이 때문에 해외 진출이 남는 생산 능력을 털어내고 수익성을 지키기 위한 생존 전략으로 바뀐 셈인데요, 유럽이나 신흥국에서 가격 경쟁이 더 심해질 수 있다는 점도 같이 따라온다는 겁니다. 쉽게 말하면, 차는 많이 팔았지만 남는 장사는 점차 어려워진다는 말이에요.",
+          "topic": "글로벌 구리 시장의 수급 전망과 중국 자동차 및 철강 산업의 수출 중심 전략 변화에 대한 신한투자증권의 분석이에요.",
+          "points": [
+            "구리 수요와 가격 전망: 데이터센터와 전력 인프라 쪽 구리 수요는 2026년 143.6만톤에서 2027년 192.8만톤으로 34.3% 늘어날 것으로 봤는데요, 전체 소비에서 차지하는 비중은 낮지만 새로 늘어나는 수요에서 차지하는 몫이 77.1%에 달한다는 겁니다. 공급 잉여 물량이 전체 소비의 1.3%에 불과해서 작은 차질에도 취약하다는 점을 짚었어요. 쉽게 말하면, 수요는 튼튼한데 공급이 빠듯해서 하반기에는 가격이 오를 거라는 말이에요.",
+            "중국 철강 시장 공급 조절: 중국 철강 산업은 부동산 투자가 줄면서 건설용 철강재 수요가 계속 위축되고 있는데요, 제강사들이 수출을 늘리고 판재류 중심으로 제품 구성을 바꾸고 있다는 겁니다. 11월 철강재 수출량이 1,072만톤으로 11개월 만에 가장 높았는데, 철강재보다 철광석의 수급 불균형이 더 심해졌다고 해요. 쉽게 말하면, 안에서 안 팔리니 밖으로 밀어내고 있지만 원재료는 더 쌓이고 있는 셈이에요.",
+            "자동차 부품 산업 수익성 악화: 글로벌 자동차 부품 산업에서 수익성이 나빠지는 흐름이 뚜렷해지고 있는데요, 전통 부품사의 영업이익률이 2015년 6.7%에서 2026년 4.5%로 낮아질 것으로 봤다는 겁니다. 완성차 업체의 자체 소프트웨어 개발 지출은 늘어나는 반면 기존 조달 예산은 줄어들어서 소프트웨어가 커져도 부품사 실적이 좋아지기를 담보하기 어렵다는 말이에요. 쉽게 말하면, 옛날 방식으로 장사해서는 옛날 이익을 내기 힘든 구조라는 겁니다."
           ],
           "evidence_ok": "6/6",
           "bad_numbers": "",
           "check_flags": "",
-          "body_chars": "5679",
-          "link": "https://m.stock.naver.com/research/industry/47490",
+          "body_chars": "23228",
+          "link": "https://m.stock.naver.com/research/industry/47507",
           "addr": "처리-2",
           "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
         },
         {
-          "id": "ie73fb3e8bb",
+          "id": "id713f826b2",
           "source_name": "네이버 리서치 산업",
           "kind": "증권사 리포트",
-          "writer": "DS투자증권",
-          "title": "[DS투자증권]  미국 국방수권법과 보스턴다이나믹스 청문회: 탈중국으로 수렴",
-          "easy1_title": "미국이 중국산 로봇을 콕 집어 규제하기 시작했어요",
-          "easy1_desc": "미국 국방부가 12월 8일 공개한 국방수권법 단일안을 보면 중국과 러시아 같은 우려국 기업이 만든 지상 로봇을 국방 조달에서 금지하겠다는 내용이 담겨 있는데요. 기존에는 사람 모양의 로봇만 대상이었지만 이제는 4족 보행 로봇이나 물류 로봇까지 범위가 넓어진 셈이에요. 다만 당장 시행하는 건 아니고 1년 정도 유예 기간을 뒀는데, 이건 미국이 중국을 뺀 새로운 공급망을 준비할 시간이 필요하기 때문이라고 증권사는 분석했어요.",
-          "easy2_title": "부품 공급망을 미국 쪽으로 돌리려면 정부 지원이 필요해요",
-          "easy2_desc": "보스턴다이나믹스는 로봇 완제품뿐만 아니라 부품까지 미국 안에서 구하는 게 중요해졌다고 강조했는데요. 지금은 미국산 부품을 일정 비율 이상 써야 하는데, 막상 미국 안에는 부품을 만들 기반이 부족해서 기업들이 비용 부담을 크게 느끼고 있다는 거예요. 그래서 정부가 세금을 깎아주거나 자금을 지원해서 부품사들을 키워달라고 요청한 건데, 이게 잘 이루어질지는 앞으로의 정책 결정 과정을 지켜봐야 한다는 말이에요.",
-          "topic": "미국이 로봇 산업에서 중국을 배제하고 공급망을 재편하려는 움직임과 그에 따른 한국 기업의 기회에 대한 분석이에요.",
+          "writer": "하나증권",
+          "title": "[하나증권]  공급부족이 만드는 판가인상 사이클",
+          "easy1_title": "핵심 부품 공급이 부족해 판가를 올리고 있어요",
+          "easy1_desc": "하나증권에서 IT 부품 업종을 살펴봤더니, 인공지능(AI) 투자 걱정 때문에 시장 피로도는 높아졌지만 실제로 국내 IT 부품사의 오더컷은 나오지 않았고 판가 협상도 잘 진행되고 있다고 해요. 뭔 소리냐면, 일부 데이터센터 구축이 늦어질 수도 있다는 이야기가 나오지만 핵심 부품 공급이 부족해서 개별 부품 업체의 실적에 미치는 영향은 제한적이라는 말이에요. 쉽게 말하면, 부품 공급이 부족한 상황 덕분에 판가 인상 사이클이 만들어진 셈이라는 말이에요.",
+          "easy2_title": "기판과 테스트 소켓 가격이 올라 실적이 좋아질 겁니다",
+          "easy2_desc": "그래서 하나증권은 메모리 패키지 기판과 테스트 소켓 가격이 오르면서 2027년에도 IT 부품 전반의 이익 성장이 가팔라질 거라고 전망했는데요, 대형 기판 업체들이 고부가 제품 중심으로 생산능력을 바꾸면서 공급은 제한되는 반면 AI 데이터센터 쪽 수요는 늘어나기 때문이라는 계획이에요. 판가가 올라 실적이 좋아진다는 장점이 있는데, 대신 부품과 소재 전반의 수급이 팍팍해지면서 원재료 안전재고와 조달이 안정적인지가 기업별 실적을 가르는 주요 변수로 작용한다는 점도 같이 따라온다는 겁니다.",
+          "topic": "하나증권은 인공지능(AI) 투자 우려에도 핵심 부품 공급 부족과 판가 인상으로 전기전자 업종의 이익 성장이 이어질 것이라고 봤어요.",
           "points": [
-            "미국 로봇 규제의 현실화: 미국은 중국 로봇 기업 6곳을 안보 위험 대상으로 지목하고 통신 장비 등을 조사하기로 했는데요. 이는 단순히 국방부 조달을 막는 것을 넘어 민간 판매까지 금지할 수 있는 근거가 될 수 있다고 증권사는 봤어요. 규제 시행을 1년 뒤로 미룬 건 탈중국 공급망을 구축하는 과정에서 생길 혼란을 줄이려는 현실적인 판단이라는 겁니다.",
-            "보스턴다이나믹스의 정책 요구: 보스턴다이나믹스는 로봇 청문회에서 부품 공급망을 미국으로 옮기는 과정에서 기업들이 겪는 비용 문제를 정부가 도와달라고 요청했는데요. 특히 규제가 정부의 결정만으로 바뀔 수 있는 행정조치가 아니라 법률로 확실히 정해지길 원하고 있어요. 그래야 기업들이 안심하고 장기적인 투자를 이어갈 수 있기 때문이라는 겁니다.",
-            "국내 부품 공급망의 수혜 가능성: 중국이 다리형 로봇 기술 수출을 제한하면서 비중국 공급망을 찾는 수요가 늘고 있는데요. 한국은 이미 액추에이터와 감속기 같은 핵심 부품 공급망을 갖추고 있어 미국 정책의 수혜를 입을 가능성이 높다고 증권사는 추정했어요. 특히 현대차그룹 계열사인 보스턴다이나믹스가 미국 정책 논의에서 중요한 역할을 하고 있다는 점도 긍정적인 신호라고 봤다는 거예요."
+            "기판 판가 인상: 하나증권은 메모리 패키지 기판의 판가 인상폭이 예상보다 클 것으로 추정했는데요, 대형 기판 업체들이 수익성이 높은 고부가 제품 중심으로 생산능력을 옮기면서 BT 기판 공급이 제한되기 때문이라는 거예요. 뭔 소리냐면, AI 데이터센터용 수요가 늘어나는 상황에서 고객사의 안정적인 물량 확보 필요성까지 겹쳐 기판 업체에 유리한 협상 환경이 만들어졌다는 말이에요.",
+            "테스트 소켓 수요: 하나증권은 테스트 소켓 또한 판가 인상 협의가 끝났다고 밝혔는데요, 제품별로 차이는 있지만 2~30% 수준의 유의미한 인상이 이루어졌다는 파악이에요. 뭔 소리냐면, 고대역폭 메모리(HBM) 다이 테스트 수요가 늘어나고 로직 반도체의 칩렛 구조 채택이 넓어지면서 테스트 소켓 수요와 가격 상승을 이끌고 있다는 말이에요.",
+            "실적 차별화 변수: 하나증권은 2027년 사업계획을 볼 때 IT 부품 전반의 판가 인상과 제품 믹스 개선으로 이익 개선이 가팔라질 것으로 전망했는데요, 다만 부품과 소재 수급이 팍팍해지면서 원재료 안전재고와 조달 안정성이 기업별 실적을 나누는 주요 변수가 될 것이라고 판단했다는 거예요. 쉽게 말하면, 이수페타시스는 CCL 벤더 다변화를 테스트하고 있고 대덕전자는 5개월 이상의 원재료 안전재고를 확보해 대응력이 높다는 점이 다르다는 말이에요."
           ],
           "evidence_ok": "6/6",
           "bad_numbers": "",
           "check_flags": "",
-          "body_chars": "5656",
-          "link": "https://m.stock.naver.com/research/industry/47489",
+          "body_chars": "4957",
+          "link": "https://m.stock.naver.com/research/industry/47506",
           "addr": "처리-2",
           "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
         },
         {
-          "id": "i60476ccb7c",
+          "id": "ifb51d10eda",
           "source_name": "네이버 리서치 산업",
           "kind": "증권사 리포트",
-          "writer": "유안타증권",
-          "title": "[유안타증권]  [유안타이슈테마] 양자내성암호 시장 개화 준비",
-          "easy1_title": "시중 은행들이 양자내성암호를 서둘러 도입하고 있거든요",
-          "easy1_desc": "국내 주요 5대 은행에서 양자내성암호(PQC) 기술 검증을 한창 진행하고 있다는 건데요. KB국민은행과 신한은행 등 각 은행마다 시범 적용이나 27년도 사업계획 반영을 추진하고 있다고 해요. 암호키 교환 영역에 우선 적용한 뒤 핵심 금융거래 시스템으로 넓혀간다는 계획인 겁니다. 쉽게 말하면, 미래 보안 위협에 대비해 은행들이 발빠르게 준비를 시작한 셈이에요.",
-          "easy2_title": "보안 인증서 수명이 점점 짧아져 관리가 필수입니다",
-          "easy2_desc": "웹사이트 보안 인증서의 유효기간이 과거 398일에서 26년 3월에는 200일로, 다시 27년 3월에는 100일, 29년 3월에는 47일까지 짧아진다는 겁니다. 서버마다 인증서를 일일이 바꾸기 힘들어서 자동화 관리나 보안관제 같은 기술이 주목받을 수 있다고 봤는데요. 인증서 갱신이 빨라지는 장점이 있지만, 그만큼 기업들이 관리해야 할 부담이 커진다는 점도 함께 따라온다는 겁니다.",
-          "topic": "유안타증권은 국내 주요 은행들의 양자내성암호(PQC) 도입 움직임과 보안 인증서 유효기간 단축에 따른 관련 기업들의 준비 상황을 분석했어요.",
+          "writer": "하나증권",
+          "title": "[하나증권]  비가 오면 비싸지는 SMP",
+          "easy1_title": "겨울 장마 때문에 태양광 발전이 줄어서 전력 가격이 올랐습니다",
+          "easy1_desc": "12월 7일에 일별 SMP(계통한계가격)가 160원/kWh을 넘으면서 연중 최고치를 기록했는데요, 처음 겪어보는 겨울 장마로 태양광 발전량이 크게 줄어들면서 전체 전력 수요가 늘어났기 때문이라는 겁니다. 쉽게 말하면, 비가 와서 태양광이 힘을 못 쓰니 전기를 구하기 어려워져 가격이 뛰었다는 말이에요.",
+          "easy2_title": "동서울변환소 공사가 주민투표에서 부결되어 착공이 미뤄지게 됐습니다",
+          "easy2_desc": "수도권 전력 수요를 맞추기 위한 동서울변환소 증설 사업의 주민투표 결과가 투표율 60.7%, 찬성률 42.7%, 반대율 57.3%로 부결되었는데요, 주민들의 동의를 얻지 못해 내년 초 착공이 불투명해졌다는 겁니다. 정부와 한국전력공사는 특별법에 따른 후속 절차를 검토하겠다고 했지만, 지연 리스크가 완전히 사라진 것은 아니라는 점도 함께 기억해야 합니다.",
+          "topic": "하나증권은 2026년 12월 11일 유틸리티 주간 리포트를 통해 전력 시장의 가격 동향과 주요 현안을 점검했습니다.",
           "points": [
-            "은행권 PQC 도입: 국민, 신한, 하나, 우리, 농협 등 5대 은행이 양자내성암호 기술 검증과 시범 적용을 추진하고 있다는 건데요. 은행별로 27년도 사업계획에 반영하거나 암호키 교환 영역에 우선 적용하는 방안을 검토 중이라고 해요. 뭔 소리냐면, 다가올 양자컴퓨팅 시대에 맞춰 핵심 금융거래 시스템의 보안 체계를 미리 손보고 있다는 말이에요.",
-            "국가 핵심산업 전환: 과기정통부와 한국인터넷진흥원이 양자내성암호 전환 성과공유회를 열고 통신, 금융, 교통, 국방, 우주 등 5개 분야로 시험전환을 넓혔다는 겁니다. 라온시큐어, 아이씨티케이, 아톤, 드림시큐리티, 케이사인 등의 기업들이 분야별 주관기업으로 참여해 기술 검증을 거쳤는데요. 쉽게 말하면, 국가 주요 산업 전반으로 양자 보안 적용이 확산되고 있다는 거예요.",
-            "인증서 유효기간 단축: 웹사이트 보안 인증서의 유효기간이 기존 398일에서 26년 3월 200일, 27년 3월 100일, 29년 3월 47일까지 짧아지고 있다는 건데요. 개별 교체 방식으로는 감당하기 어려워져서 인증서 자동화 관리(CLM)와 SSL 인증서 판매 사업 등이 주목받을 수 있다고 봤어요. 인증서 수명이 줄어들수록 수동 관리의 한계가 커지므로 자동화 시스템 도입이 불가피해진다는 겁니다."
+            "SMP 상승 원인: 처음 맞이한 겨울 장마로 인해 태양광 기여도가 크게 줄어들면서 일별 SMP가 160원/kWh을 넘는 등 연중 최고치를 기록했다고 밝혔습니다. 시간대별 패턴을 살펴보면 오전 9시 전후로 오르고 이른 오후에 저녁 시간대 다시 높아지는 경향을 보인다는 분석입니다.",
+            "동서울변환소 부결: 용인 반도체 클러스터를 포함한 수도권 전력 수요에 대응하기 위한 HVDC 선로의 종착지인 동서울변환소 증설 협의서안이 주민투표에서 부결되었습니다. 투표율 60.7%, 찬성률 42.7%, 반대율 57.3%를 기록하면서 인허가 이슈로 전력 공급이 늦어지고 있다는 설명입니다.",
+            "햇빛소득마을 태양광 국산화: 한국에너지공단이 재생에너지종합서비스기업에 햇빛소득마을 사업 추진 시 국산 태양광 셀과 모듈을 의무적으로 사용하도록 통보했다고 전했습니다. 마을당 최대 1MW 규모로 구축되는 점을 감안하면 한국산 셀 수요가 크게 증가할 수 있다는 분석입니다."
           ],
-          "evidence_ok": "4/6",
-          "bad_numbers": "29",
-          "check_flags": "easy1 근거 원문에 없음; point1 근거 원문에 없음",
-          "body_chars": "8539",
-          "link": "https://m.stock.naver.com/research/industry/47488",
+          "evidence_ok": "6/6",
+          "bad_numbers": "",
+          "check_flags": "",
+          "body_chars": "15518",
+          "link": "https://m.stock.naver.com/research/industry/47504",
           "addr": "처리-2",
           "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
         },
         {
-          "id": "id00bd96568",
+          "id": "i492f622630",
+          "source_name": "네이버 리서치 산업",
+          "kind": "증권사 리포트",
+          "writer": "하나증권",
+          "title": "[하나증권]  중국 자동차 판매 동향(2026년 11월): 중국 내수는 8개월째 20%대 감소, 수출은 정책 효과로 출렁",
+          "easy1_title": "중국 내수 판매는 계속 줄어들고 있답니다",
+          "easy1_desc": "중국 자동차 소매판매는 11월과 11월 누적으로 각각 마이너스 23%와 마이너스 22%를 기록하면서 8개월 연속으로 20%대 감소세를 보였는데요. 내연기관차 판매가 고유가 영향으로 크게 부진한 반면 신에너지차는 상대적으로 선전하면서 신에너지차 침투율이 72.2%로 사상 최고를 찍었다는 말이에요. 쉽게 말하면 전체 내수 시장은 쪼그라들었지만 친환경차 중심의 판도 변화는 계속되는 셈이라는 겁니다.",
+          "easy2_title": "수출은 정책에 따라 흔들리지만 해외로 눈을 돌리고 있어요",
+          "easy2_desc": "수출은 유럽의 쿼터제나 증치세 환급 축소 같은 정책 변화에 앞서 선적을 서두르면서 일시적으로 출렁였는데요. 중국 업체들이 관건인 중국 밖으로 눈을 돌려 해외 공장 램프업을 진행하고 현지 생산으로 전환하는 전략을 쓰고 있다는 겁니다. 수출 방어로 이익을 지키려는 움직임이 이어지지만 앞으로 무역 장벽과 정책 축소에 따른 둔화 가능성도 함께 눈여겨봐야 한다는 거예요.",
+          "topic": "하나증권은 2026년 11월 중국 자동차 시장이 내수 부진과 수출 변동 속에서 글로벌 경쟁을 이어가고 있다고 분석했어요.",
+          "points": [
+            "내수 침체와 신에너지차: 중국 소매판매가 8개월째 20%대 감소를 보인 가운데 내연기관차는 고유가로 큰 폭의 하락을 겪었는데요. 반면 신에너지차는 상대적으로 선전하며 침투율이 72.2%로 최고치를 기록했다는 겁니다. 쉽게 말하면 전통 차량 시장은 꺾였지만 친환경차 비중은 더 커졌다는 말이에요.",
+            "수출 동향과 정책 영향: 11월 수출은 전년 동기 대비 47% 증가했으나 유럽의 쿼터와 신에너지차 증치세 환급 축소 등 정책 변화에 맞춰 선적 시점이 출렁였는데요. 연말 비수기와 무역 장벽으로 인해 앞으로는 수출이 둔화되면서 영국이나 호주 등으로 물량이 이동할 것으로 보인다는 겁니다.",
+            "글로벌 경쟁과 한국차 영향: 중국 로컬 브랜드가 내수 점유율 74.0%로 위상을 키운 반면 현대차와 기아의 합산 소매판매는 부진한 흐름을 보였는데요. 다만 글로벌 판매에서 중국 비중이 낮아 주가 영향은 미미하지만, 결국 중국 밖에서의 경쟁을 위해 경형과 소형 전기차 경쟁력을 입증해야 한다고 분석했어요."
+          ],
+          "evidence_ok": "6/6",
+          "bad_numbers": "",
+          "check_flags": "예측 의심: 연말 비수기와 무역 장벽으로 인해 앞으로는 수출이 둔화되면서 영국이나 호주 등으로 물량이 이동할 것으로 보인; 긴 원문 — 앞 30000자만 읽음(전체 38713자)",
+          "body_chars": "38713",
+          "link": "https://m.stock.naver.com/research/industry/47503",
+          "addr": "처리-2",
+          "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
+        },
+        {
+          "id": "ie3ee48176a",
+          "source_name": "네이버 리서치 산업",
+          "kind": "증권사 리포트",
+          "writer": "하나증권",
+          "title": "[하나증권]  광통신보다는 무선 장비주 보세요",
+          "easy1_title": "광통신 대신 무선 장비주에 주목할 때입니다",
+          "easy1_desc": "통신장비 업종의 주가 움직임을 비교해 봤더니, 유선 광통신업체들은 이미 기대 이상의 실적을 낸 반면 무선 통신장비주는 이제야 호재가 구체화되고 있는 중이거든요. 광통신은 워낙 눈높이가 높아져서 웬만한 호재로는 반응하기 어렵다는 말이에요. 그런데 무선은 조그만 호재만 나와도 주가에 반영될 가능성이 높다는 겁니다. 쉽게 말하면, 기대감이 큰 쪽보다는 앞으로 나올 재료가 많은 무선 쪽이 유리해 보인다는 셈이에요.",
+          "easy2_title": "무선통신장비주는 지금 사도 부담이 없다고 봅니다",
+          "easy2_desc": "과거 글로벌 광통신 업종의 흐름을 대입해서 무선통신장비주의 주가 바닥을 따져봤는데요, 2025년 6월이 바닥이었을 가능성이 높고 2028년 6월까지 가파른 상승이 나타날 것으로 예상했다는 거예요. 미국 주파수 할당이나 스페이스X(미국의 우주 탐사 기업) 지상망 투자 같은 굵직한 재료들이 기다리고 있다는 장점이 있거든요. 대신 아직 주가 상승이 한참 남았다고 해서 무작정 들어가기보다는 매수 진입 시점을 잘 잡아야 한다는 점도 같이 따라온다는 겁니다.",
+          "topic": "하나증권은 2027년에 유선 광통신 대신 무선통신장비주가 주도주가 될 가능성이 높고 2026년 12월 전후부터 강한 주가 상승이 나타날 것이라고 분석했어요.",
+          "points": [
+            "유선과 무선의 차이: 유선 광통신은 이미 시장 기대치를 채웠지만, 무선 통신장비는 이제 호재가 구체화되는 단계라는 거예요. 뭔 소리냐면, 유선은 이미 성과가 반영되어 지루한 반면 무선은 앞으로 나올 재료가 많다는 말이에요.",
+            "과거 패턴으로 본 주가 전망: 과거 광통신 업종 주가가 실적을 2년 선행했던 경험을 적용해 봤는데요, 무선통신장비주는 2025년 6월이 바닥이었고 2026년 12월부터 2028년 6월까지 가파른 상승이 나타날 것으로 추정했다는 거예요. 쉽게 말하면, 과거 주가 사이클이 이번에도 비슷하게 반복될 거라는 말이에요.",
+            "통신 3사 및 장비주 선호도: 통신서비스 종목 중에서는 세후 배당수익률이 5%에 달하는 SKT(SK텔레콤)를 최선호종목으로 꼽았고요, 장비주는 미국 시장 진출 수혜를 입는 케이엠더블유(KMW)와 알에프에이치아이씨(RFHIC), LIG아큐버 등을 추천했다고 해요. 배당 매력과 해외 진출 재료를 동시에 노리겠다는 전략인 셈이에요."
+          ],
+          "evidence_ok": "5/6",
+          "bad_numbers": "",
+          "check_flags": "point2 근거 원문에 없음",
+          "body_chars": "10058",
+          "link": "https://m.stock.naver.com/research/industry/47502",
+          "addr": "처리-2",
+          "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
+        },
+        {
+          "id": "i77971f87a4",
+          "source_name": "네이버 리서치 산업",
+          "kind": "증권사 리포트",
+          "writer": "하나증권",
+          "title": "[하나증권]  시장 우려와 달리 ESS 발주 및 설치 지속 증가",
+          "easy1_title": "에너지 저장 장치 주문이 줄어들 거란 걱정과 달리 늘어나는 중이랍니다",
+          "easy1_desc": "증권사는 최근에 데이터센터 때문에 에너지 저장 장치 수요가 타격을 입을 거라는 우려가 있었는데요, 막상 뚜껑을 열어봤더니 유틸리티 업체와 디벨로퍼를 중심으로 한 수요가 늘면서 가파른 성장세가 확인되고 있다고 밝혔어요. 대표적인 기업인 플루언스 에너지의 신규 수주가 35억 달러를 기록하면서 기존 분기 최고치의 약 2.5배를 찍었거든요. 쉽게 말하면 시장의 걱정과 달리 주문이 엄청나게 몰리고 있는 셈이라는 말이에요.",
+          "easy2_title": "공급이 수요를 못 따라가서 가격이 오르고 있거든요",
+          "easy2_desc": "테슬라의 텍사스 공장이 가동되는데도 공급이 수요에 미치지 못해서 증설 스케줄을 앞당기고 있다고 하는데요, 이런 공급 부족이 결국 판가 상승으로 이어지고 있다는 거예요. 플루언스는 일부 경쟁사가 생산 능력을 다른 곳에 할당하면서 고객 불만이 생겼고, 이 과정에서 10% 이상 가격을 올린 사례가 있다고 밝혔어요. 장점은 가격 협상력이 공급자 쪽으로 확 기울었다는 건데, 대신 공급 부족 병목 현상이 생겼다는 단점도 같이 따라온다는 겁니다.",
+          "topic": "하나증권은 시장의 우려와 달리 인공지능 데이터센터와 전력 수요 확대로 에너지 저장 장치 발주와 설치가 계속 늘어나며 국내 배터리 셀 메이커들의 수혜가 커질 것으로 봤다.",
+          "points": [
+            "플루언스와 테슬라 실적: 플루언스 에너지는 신규 수주가 35억 달러를 기록해 분기 최고치의 약 2.5배를 찍었고, 테슬라도 3분기 에너지 저장 장치 설치량이 역대 두 번째로 많은 양을 기록했다고 하는데요. 테슬라는 2027년 메가팩 생산 계획 물량의 수요처가 이미 확정되어 공급 가능 물량이 소진됐다고 밝혔어요. 뭔 소리냐면 주요 기업들의 지표가 사상 최대치를 경신할 정도로 엄청난 호조를 보이고 있다는 말이에요.",
+            "공급자 우위 가격 협상: 공급이 수요를 따라가지 못하면서 플루언스는 신규 수주 협상 때 가격 상승을 반영하고 납기 대응이 가능한 수주만 선별할 계획이라고 했는데요. 테슬라도 인공지능 데이터센터 쪽 수요 강세로 판매 가격 상승과 추가 마진 개선 가능성을 언급했다는 거예요. 쉽게 말하면 반년 전과 비교해서 가격 협상력의 무게추가 완전히 공급자 쪽으로 이동했다고 증권사는 분석했어요.",
+            "국내 셀 메이커 수혜: 인공지능 연산에 필요한 전력 품질을 확보하기 위해 하이퍼스케일러들의 수요가 빠르게 늘고 있다고 하는데요, 삼성에스디아이와 엘지에너지솔루션 같은 국내 기업들의 배터리 수주도 같이 증가하고 있다는 거예요. 중국산 관세와 규제 요건 때문에 비중국 공급망 수요가 커지면서 미국 현지 생산 라인을 갖춘 국내 기업들의 수혜가 커질 것으로 증권사는 판단했어요."
+          ],
+          "evidence_ok": "6/6",
+          "bad_numbers": "",
+          "check_flags": "",
+          "body_chars": "5045",
+          "link": "https://m.stock.naver.com/research/industry/47501",
+          "addr": "처리-2",
+          "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
+        },
+        {
+          "id": "i3ade1a7f9d",
+          "source_name": "네이버 리서치 산업",
+          "kind": "증권사 리포트",
+          "writer": "SK증권",
+          "title": "[SK증권]  CATL 소듐 ESS 첫 출하: LFP 다음은 소듐?",
+          "easy1_title": "CATL이 소듐 ESS를 처음 내놓고 27년 확대 계획이라네요",
+          "easy1_desc": "SK증권은 CATL이 소듐(나트륨)이온 배터리 에너지저장장치(ESS) 양산을 시작해 12월 10일 첫 제품 출하를 발표했다고 밝혔는데요. 이번 프로젝트에서 소듐은 전체의 10%를 차지하며, LFP와 소듐배터리를 함께 쓰는 방식이라는 겁니다. 쉽게 말하면, 중국 허베이성 내 100MW/400MWh 독립형 ESS 프로젝트로 첫 납품 단계에 진입했다는 셈이에요.",
+          "easy2_title": "아직은 초기라 단가가 2배지만 LFP 다음 전장으로 본답니다",
+          "easy2_desc": "소듐배터리는 이미 판매 중이지만 물량은 소규모고 입찰 단가는 LFP의 약 2배라고 하는데요. 밀도는 LFP 배터리의 60%에서 70% 수준으로 향상됐다는 겁니다. SK증권은 한국 배터리 업체들의 전장이 LFP에서 소듐배터리로 넘어갈 가능성에 주목해야 한다고 봤다는 거예요.",
+          "topic": "SK증권은 CATL의 소듐 배터리 ESS 첫 출하를 계기로 LFP 다음 전장으로 소듐배터리가 주목받고 있으며, 국내 셀 3사의 대응과 알루미늄박 수혜를 살펴봐야 한다고 봤다.",
+          "points": [
+            "CATL의 소듐 ESS 첫 출하와 현황: SK증권은 CATL이 소듐이온 배터리 ESS 양산을 시작해 12월 10일 첫 제품 출하를 발표했다고 밝혔는데요. 첫 공급처는 중국 허베이성 내 100MW/400MWh 독립형 ESS 프로젝트며, 이번 프로젝트에서 소듐은 전체의 10%를 차지하고 입찰 단가는 LFP의 약 2배라고 합니다. 쉽게 말하면, 본격적인 상용화가 ESS에서 시작되고 있다는 겁니다.",
+            "국내 셀 3사의 소듐배터리 개발 현황: 국내 셀 3사는 소듐배터리 매출이 아직 없다고 하는데요. 언론 보도 기준에 따르면 LG에너지솔루션은 27년 테스트 출하를 계획 중이고, 삼성SDI는 UPS용으로 개발하고 있으며, SK온은 28년 ESS 상용화를 목표로 하고 있다는 겁니다.",
+            "애널리스트의 소듐배터리 전망: 소듐배터리는 LFP 못지않게 안전하고 양산 규모가 커지면 LFP보다도 저렴해질 수 있다고 하는데요. SK증권은 LFP에서 중국에 한 발 늦었던 구도가 소듐배터리에서도 반복된다면 기술 자체의 격차로 굳어질 수 있다고 경고했어요. 쉽게 말하면, 리튬 의존도를 낮추기 위해 소듐 기술을 확보해야 한다는 말이에요."
+          ],
+          "evidence_ok": "6/6",
+          "bad_numbers": "",
+          "check_flags": "",
+          "body_chars": "2189",
+          "link": "https://m.stock.naver.com/research/industry/47499",
+          "addr": "처리-2",
+          "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
+        },
+        {
+          "id": "ife86ceb9c1",
           "source_name": "네이버 리서치 산업",
           "kind": "증권사 리포트",
           "writer": "유진투자증권",
-          "title": "[유진투자증권]  안녕하세요 데일리에요 (로봇/방산/조선)",
-          "easy1_title": "중국 로봇 회사가 무더기로 문을 닫고 있다",
-          "easy1_desc": "중국 제일재경 집계 데이터를 바탕으로 살펴봤더니, 2025년 이후 최소 29개의 로봇 기업이 파산했거나 해산 및 영업 중단 상태라고 해요. 대규모 투자를 받았던 곳들도 포함되어 있어서, 결국 상위 휴머노이드와 몸 담은 인공지능(Embodied AI) 기업으로 판이 쏠리는 양극화가 시작된다는 겁니다. 쉽게 말하면, 중국 로봇 시장이 거품을 걷어내고 진짜 실력 있는 곳만 살아남는 옥석 가리기에 들어간 셈이라는 말이에요.",
-          "easy2_title": "한화오션이 사상 최대 규모의 LNG선 계약을 따냈다",
-          "easy2_desc": "한화오션이 미국 벤처글로벌을 발주처로 삼아 3조 2,200억 원 규모의 LNG 운반선 10척 계약을 확보했다고 하는데요, 이는 창사 이래 최대 상선 단일 계약이라는 거예요. 계약 기간은 2026년 12월 8일부터 2031년 5월 30일까지로 잡혀 있는데, 미국의 액화천연가스(LNG) 증설이 한국 조선사의 LNG선 발주 확대 공식으로 이어진다는 점을 다시 확인해 줬다는 겁니다. 대규모 수주로 실적에 숨통이 트이는 장점이 있지만, 그만큼 납기와 공정을 정확히 지켜내야 한다는 부담도 같이 커진다는 겁니다.",
-          "topic": "유진투자증권은 로봇과 방산, 조선 부문의 주요 뉴스 흐름과 중국 로봇 시장의 구조조정, 방산 수출 마케팅 및 한화오션의 대규모 수주 소식을 전했다.",
+          "title": "[유진투자증권]  안녕하세요 데일리에요(로봇/방산/조선)",
+          "easy1_title": "로봇부터 방산 조선까지 주요 소식을 모아봤습니다",
+          "easy1_desc": "유진투자증권이 전하는 로봇과 방산, 조선 분야의 주요 뉴스를 정리해 봤더니, 뉴로메카가 포항에 로봇 파운드리를 세우고 한화에어로스페이스 대전사업장은 복구를 거쳐 정상 가동을 준비 중이라는 소식이 눈에 띕니다. 뭔 소리냐면, 단순한 제품 판매를 넘어 제조 플랫폼으로 확장하거나 멈췄던 공장을 다시 돌리는 움직임이 바쁘게 이어지고 있다는 말이에요. 이런 변화는 현장 생산력을 끌어올리는 장점이 있는데, 대신 안전 점검이나 조건부 해제 같은 절차를 거쳐야 한다는 점도 함께 따르게 됩니다. 쉽게 말하면, 각 기업이 생산 기반을 다지는 데 힘을 쏟고 있는 셈이에요.",
+          "easy2_title": "페루와의 방산 협력에 기대를 걸어봅니다",
+          "easy2_desc": "이재명 대통령의 페루 방문을 앞두고 양국 정상회담에서 잠수함과 전차 같은 방산 협력이 주요 의제로 다뤄질 예정이라고 밝혔는데요, 이를 계기로 최대 2조원 규모의 잠수함 2척 사업이 LOI 단계로 나아갈 가능성이 보인다는 분석입니다. 아직 본계약이 확정된 것은 아니지만 성사된다면 HD현대중공업이 첫 잠수함 수출을 달성하게 된다는 장점이 부각되는데요, 다만 아직은 기대 단계에 머물러 있다는 점도 염두에 두어야 한다는 겁니다. 쉽게 말하면, 외교 일정을 발판 삼아 새로운 수출 길을 열 수 있을지 시선이 모이고 있는 셈이에요.",
+          "topic": "유진투자증권이 로봇, 방산, 조선 분야의 주요 국내외 뉴스 동향과 기업별 소식을 짚어봤습니다.",
           "points": [
-            "중국 로봇 옥석 가리기: 중국 제일재경 집계를 보면 2025년 이후 최소 29개 로봇 기업이 파산하거나 영업을 멈췄다고 하는데요, 투자금을 많이 받았던 곳들도 함께 무너졌다는 거예요. 뭔 소리냐면, 시장이 정리되면서 기술력을 가진 상위 업체들로 판이 쏠리고 있다는 말이에요.",
-            "방산 수출 마케팅: 국방장관 양자회담이 5개국과 열렸고 합참 회담도 4개국과 진행되었으며, 쿠웨이트 및 폴란드와는 정부 간 양해각서(MOU) 2건이 맺어졌다고 하는데요, 아제르바이잔과 사우디 및 아랍에미리트(UAE) 고위급은 국내 방산 기업 경영진을 직접 만났다는 거예요. 쉽게 말하면, 정부와 기업이 힘을 합쳐 해외 판로를 넓히는 데 집중하고 있다는 겁니다.",
-            "한화오션 LNGC 수주: 한화오션이 미국 벤처글로벌로부터 3조 2,200억 원 규모의 액화천연가스(LNG) 운반선 10척을 수주했다고 하는데요, 이는 창사 이래 가장 큰 상선 단일 계약이라는 거예요. 계약 기간은 2026년 12월 8일부터 2031년 5월 30일까지로 잡혀 있답니다."
+            "뉴로메카 로봇 파운드리: 뉴로메카가 포항에 로봇 파운드리 공장을 2027년 3월 착공할 계획이라고 밝혔는데요, 고객사 요구에 맞춘 로봇을 OEM과 ODM 방식으로 양산하는 생산기지를 만들겠다는 겁니다. 뭔 소리냐면, 단순한 로봇 판매에서 벗어나 제조 플랫폼 사업으로 영역을 넓히려는 전략이라는 말이에요.",
+            "한화 대전사업장 정상가동: 폭발사고로 중단되었던 한화에어로스페이스 대전사업장은 2027년 1월 정상가동을 목표로 복구 중이라고 전했습니다. 고용노동청의 작업중지 명령이 조건부로 해제되면서 일부 라인을 움직이기 시작했고, 한 달간 추가 점검을 거쳐 전면 정상화하겠다는 계획입니다.",
+            "페루 잠수함 수출 기대: 이재명 대통령의 페루 방문과 정상회담을 계기로 최대 2조원 규모의 잠수함 2척 사업이 LOI 단계로 진전될 가능성이 있다고 내다봤습니다. 아직 본계약은 아니지만 성사될 경우 HD현대중공업의 첫 잠수함 수출 기록이 된다는 설명입니다."
           ],
           "evidence_ok": "6/6",
-          "bad_numbers": "2200",
+          "bad_numbers": "",
           "check_flags": "",
-          "body_chars": "2192",
-          "link": "https://m.stock.naver.com/research/industry/47486",
+          "body_chars": "2096",
+          "link": "https://m.stock.naver.com/research/industry/47498",
           "addr": "처리-2",
           "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
         },
         {
-          "id": "i2dc4410c60",
+          "id": "iee0e719655",
           "source_name": "네이버 리서치 산업",
           "kind": "증권사 리포트",
-          "writer": "iM증권",
-          "title": "[iM증권]  삼성전자가 휴머노이드를 만드는 시대 (비어있는 공급망, 부품 업체들의 기회)",
-          "easy1_title": "삼성전자가 휴머노이드 사업 진출을 공식화했습니다",
-          "easy1_desc": "증권사는 삼성전자가 국제 가전 박람회인 CES 2027을 통해 휴머노이드(인간형 로봇) 사업 진출을 공식화할 것이라고 봤습니다. 삼성전자 이사회는 RX(경험) 사업추진실의 휴머노이드 시연을 점검했고, 이를 거쳐 공개를 확정한 것으로 보도되었다는 거예요. 이는 로봇을 단순한 연구 과제가 아닌 사업으로 격상해 사실상의 시장 진출을 선언한 것이라는 말입니다.",
-          "easy2_title": "부품 공급망에서 새로운 기회가 열리고 있습니다",
-          "easy2_desc": "증권사는 중국의 로봇 수출통제와 삼성전자의 자체 휴머노이드 개발이 겹치면서 국내 부품사들에게 새로운 수요처가 열리고 있다고 분석했습니다. 현대차그룹과 달리 삼성은 기존 2, 3차 협력사 기반이 없어 공급 레퍼런스를 먼저 확보하는 신규 업체의 진입 여지가 크다는 겁니다. 다만 관절 모듈의 세부 성능 기준이나 미중 정상회의 결과에 따른 유예 가능성은 확인이 필요하다는 점도 같이 짚어 줬어요.",
-          "topic": "증권사는 삼성전자의 휴머노이드 사업 진출과 중국의 로봇 수출통제가 국내 부품 업체들에 미칠 기회와 영향을 분석했습니다.",
+          "writer": "유진투자증권",
+          "title": "[유진투자증권]  스페이스X·테슬라, 합병 논의 중단",
+          "easy1_title": "스페이스X와 테슬라의 합병이 멈췄어요",
+          "easy1_desc": "지난 7 일에 스페이스X 와 테슬라가 미국 증권거래위원회 공시를 통해 합병 논의 중단을 발표했는데요, 기업가치 평가를 포함한 주요 조건에서 합의를 보지 못했기 때문이라는 겁니다. 양사 이사회 산하 특별위원회가 합병 조건을 협상해 왔으나 결국 의견을 좁히지 못해 위원회는 모두 해산됐다고 해요. 쉽게 말하면, 그동안 기대를 모았던 두 회사 사이의 합병이 일단 멈춰 선 셈이라는 말이에요.",
+          "easy2_title": "주식 비율에서 부딪혔지만 협력이 끝난 건 아니에요",
+          "easy2_desc": "이번 협상에서 가장 큰 문제였던 건 주식 교환 비율이었다고 하는데요, 테슬라 시총 약 1조 6,000 억 달러와 스페이스X 약 1 조 8,000 억 달러 사이에서 합의가 불발된 것으로 유진투자증권은 추정했어요. 그렇지만 테슬라의 스페이스X 지분이나 테라팹 합작 같은 기존 협력 구조는 그대로 유지된다는 점은 장점인데, 당분간 합병 관련 이슈는 주가에 작용하지 않을 것이라는 분석이라는 겁니다. 쉽게 말하면, 합병은 멈췄어도 두 회사의 다른 협력 관계는 계속 이어지는 셈이에요.",
+          "topic": "스페이스X와 테슬라의 합병 논의가 중단된 이유와 향후 전망에 대한 유진투자증권의 분석이에요.",
           "points": [
-            "삼성전자 휴머노이드 사업 진출: 증권사는 삼성전자가 CES 2027에서 연구용 HE 모델과 제조용 HR 모델을 공개할 예정이며, HR은 27.2H에 가전과 반도체 생산라인에 시범 투입될 것이라고 밝혔습니다. 공개될 휴머노이드의 핵심 성과는 로봇 손이며, 텐던(케이블) 방식과 직접 구동 방식을 병행하고 있는 것으로 판단된다는 거예요. 쉽게 말하면, 자사 공장 투입을 우선으로 하여 제조 현장에서 사람의 손을 대신할 수 있는지를 평가하겠다는 셈입니다.",
-            "중국 로봇 수출통제의 영향: 증권사는 중국 상무부와 해관총서가 발표한 공고 63호를 통해 고성능 다리형 로봇과 관절 모듈 등을 수출 허가 대상으로 추가했으며, 이는 26.12.29부터 시행된다고 설명했습니다. 전면 금지가 아닌 허가제이지만 미국산은 원가가 맞지 않고 중국산은 조달 불확실성이 남는다는 단점이 있는데요, 장점은 원가와 품질을 동시에 맞출 수 있는 국내 부품사가 세컨드 소스의 1순위 후반으로 떠오른다는 겁니다. 쉽게 말하면, 해외 고객사의 중국 단일 소싱 리스크가 커지면서 국내 부품사들에게 새로운 기회가 열린다는 말이에요.",
-            "국내 로보틱스 산업 투자 전략: 증권사는 국내 로보틱스 산업에 대한 투자의견 Overweight을 유지하고, 최선호주로 에스피지를, 관심종목으로 한국피아이엠을 제시했습니다. 첫 번째 투자 포인트는 삼성전자 부품 공급망에 진입할 수 있는 업체이고, 두 번째는 ETF 리밸런싱에 수혜를 볼 수 있는 업체라는 겁니다. 마지막 세 번째 투자 포인트는 주요 밸류체인에 중복 노출된 업체로서, 섹터 특성상 변동성을 줄일 수 있다는 점을 꼽았습니다."
+            "합병 논의 중단: 스페이스X 와 테슬라가 미국 증권거래위원회 공시를 통해 합병 논의 중단을 발표했다고 하는데요, 양사 이사회 산하 특별위원회가 합병 조건을 협상해 왔으나 주요 조건에서 합의하지 못했다고 해요. 뭔 소리냐면, 양측이 원하던 조건을 맞추지 못해 결국 협상 팀이 해산되었다는 말이에요.",
+            "주식 교환 비율의 쟁점: 이번 협상에서 가장 큰 쟁점은 주식 교환 비율이었다고 하는데요, 테슬라 정관상 과반 찬성이 필요해 일반 주주 설득에 15~35%의 프리미엄이 필요할 것이라는 관측이 제기되었다는 겁니다. 반면 높은 프리미엄은 스페이스X 기존 주주의 지분 희석을 뜻해 상장된 스페이스X로서는 부담이었을 것으로 유진투자증권은 판단했어요.",
+            "기존 협력 유지와 전망: 합병 가능성이 완전히 사라진 것은 아니며 테슬라의 스페이스X 지분과 테라팹 합작 등 기존 협력 구조는 그대로 유지된다고 하는데요, 향후 합병 논의가 재개될 수는 있겠으나 유진투자증권은 당분간 합병 관련 이슈가 작용하지 않을 것으로 판단했어요. 쉽게 말하면, 당장 급한 합병 논의는 멈췄지만 기존의 파트너십은 계속 간다는 겁니다."
           ],
           "evidence_ok": "6/6",
           "bad_numbers": "",
-          "check_flags": "긴 원문 — 앞 30000자만 읽음(전체 99762자)",
-          "body_chars": "99762",
-          "link": "https://m.stock.naver.com/research/industry/47484",
+          "check_flags": "",
+          "body_chars": "2549",
+          "link": "https://m.stock.naver.com/research/industry/47497",
+          "addr": "처리-2",
+          "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
+        },
+        {
+          "id": "i7cb5e0f221",
+          "source_name": "네이버 리서치 산업",
+          "kind": "증권사 리포트",
+          "writer": "iM증권",
+          "title": "[iM증권]  기업은행-KDB생명 이슈 Comment",
+          "easy1_title": "기업은행의 KDB생명 인수 합병을 검토 중이라고 해요",
+          "easy1_desc": "최근 언론을 통해 기업은행의 자회사인 IBK연금보험이 KDB생명을 흡수합병하는 방안이 거론되고 있는데요, 기업은행 측에서는 경쟁력 강화를 위한 여러 방안 중 하나로 검토 중이며 아직 확정된 내용은 없다고 밝혔다고 해요. 일부 언론에서는 빠르면 2027년 1월 말에 합병 계획이 공식화될 수 있다고 보도해 이르면 3Q26 실적 발표 시점에 세부 내용을 확인할 수 있을 것으로 전망한다는 겁니다. 쉽게 말하면, 보험사 인수 추진 소식이 돌고 있지만 아직 정해진 것은 없다는 말이에요.",
+          "easy2_title": "자본 확충과 이익 체력 회복이 가장 큰 과제라는 거예요",
+          "easy2_desc": "KDB생명의 가장 큰 문제는 취약한 자본력인데 3Q26 기준 경과조치 전 K-ICS비율이 규제 수준인 100%를 하회하고 있어서 권고 수준을 달성하려면 약 8,750억 원의 가용자본이 필요하다고 해요. IBK연금보험도 합병 시 자본 투입이 필요하지만 연금보험의 장수리스크와 종신보험의 사망리스크가 상쇄되면서 단순 합산보다는 투입 금액이 줄어들 것으로 추정된다는 겁니다. 다만 두 회사 모두 이익 변동성이 크고 이익기반이 취약해서 자본력이 안정되더라도 실질적인 이익체력이 정상화되기까지는 다소 장기간의 시간이 필요할 전망이라는 말이에요.",
+          "topic": "기업은행의 KDB생명 및 IBK연금보험 합병 검토에 따른 자본 영향과 전망을 다룬 리포트예요.",
+          "points": [
+            "KDB생명 자본 현황과 무상감자 효과: KDB생명의 3Q26 경과조치 전 K-ICS비율은 71.8%로 규제 수준을 밑돌고 있으며, 2027년부터 도입될 기본자본 규제 50%를 충족하려면 약 1.5조 원이 필요하다고 해요. 증권사는 무상감자나 자본잉여금 감액을 통해 이익잉여금을 늘리면 기본자본이 확보되어 규제 준수를 위해 요구되는 기본자본이 약 4,430억 원 수준으로 줄어들 것으로 예상했어요. 뭔 소리냐면, 감자를 통해 자본 구조를 손보면 자본 확충 부담을 일부 덜 수 있다는 말이에요.",
+            "기업은행의 CET1비율 영향과 부담 분석: 기업은행의 3Q26 CET1비율은 11.53%로 다른 시중은행지주에 비해 낮은 편이라 보험사 자본 투입이 부담으로 작용할지가 관건이라고 해요. 증권사는 우리금융지주의 동양생명 및 ABL생명 인수 사례를 준용해 계산해 보면 출자 금액 약 2.45조 원까지는 보통주자본 차감 없이 위험가중치 250%만 반영되어 CET1비율 하락 폭이 약 18bp 수준에 그칠 것으로 추정했어요. 쉽게 말하면, 밸류업 공시의 배당성향을 낮출 정도의 자본 타격은 크지 않다는 겁니다.",
+            "인수 추진에 따른 종합적 영향: 증권사는 KDB생명 인수를 추진하더라도 자본 투입에 따른 기업은행의 배당 영향은 제한적일 것으로 예상했어요. 하지만 합병 이후에도 중소기업 자금 공급을 유지하면 타이트한 자본 관리가 요구되며, 두 보험사의 취약한 이익체력 때문에 유의미한 이익 기여까지는 시간이 걸린다고 봤다는 거예요. 결국 ROE 제고나 주주가치 제고 같은 자본 활용의 효율성 관점에서는 일정 수준 부정적인 영향이 나타날 것으로 전망했어요."
+          ],
+          "evidence_ok": "6/6",
+          "bad_numbers": "",
+          "check_flags": "",
+          "body_chars": "7293",
+          "link": "https://m.stock.naver.com/research/industry/47496",
+          "addr": "처리-2",
+          "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
+        },
+        {
+          "id": "i6542f92b53",
+          "source_name": "네이버 리서치 산업",
+          "kind": "증권사 리포트",
+          "writer": "SK증권",
+          "title": "[SK증권]  지주회사 밸류에이션 점검",
+          "easy1_title": "세금 부담 줄이려고 주주환원을 늘릴 겁니다",
+          "easy1_desc": "상속증세법이 바뀌면서 주가순자산비율(PBR)이 0.8배를 넘겨야 세금이 줄어들기 때문에 대주주들이 배당과 자사주 매입 같은 주주환원을 늘릴 거라고 SK증권은 봤는데요. 쉽게 말하면 오너 입장에서 세금을 적게 내기 위해 기업가치를 올릴 가능성이 크다는 말이에요.",
+          "easy2_title": "정책 기대감이 큰 지주회사에 관심을 둘 때입니다",
+          "easy2_desc": "자본시장대전환위원회가 생기면서 지배구조 개선 기대감이 커졌고 SK증권은 이 시기를 주목하라고 했는데요. SK와 삼성물산 같은 종목이 유망하다고 봤다는 겁니다. 쉽게 말하면 정책 변화에 발맞춰 저PBR(주가순자산비율이 낮은) 지주회사들을 살펴보자는 셈이에요.",
+          "topic": "정책적 변화와 세법 개정에 따른 지주회사의 밸류에이션과 주주환원 기대감을 점검한 리포트예요.",
+          "points": [
+            "상증세법 개정과 세무상 PBR: 개정된 상증세법에 따라 2028년 1월 1일 이후 상속·증여되는 최대주주 주식은 PBR 0.8배 미만이면 보충적 평가를 받게 되는데요. 오너가 세금을 적게 내려면 PBR 0.8배 이상을 유지하는 게 유리해서 배당과 자사주 매입이 활발해질 거라고 SK증권은 분석했어요. 결국 세금 부담을 피하기 위해 자본효율성 개선에 나설 거라는 말이에요.",
+            "자본시장대전환위원회와 기대감: 대통령 지시로 설립된 자본시장대전환위원회가 국회와 금융당국 사이에서 소통하며 정책 제언 역할을 맡았는데요. 특히 위원장을 맡은 김용범 메리츠 금융지주 부회장이 중복상장을 해소했던 경험이 지배구조 개선 기대감을 높이고 있다고 SK증권은 전했어요.",
+            "종목별 탑픽과 관심종목 제시: 시장의 변동성 때문에 순자산가치 안정성이 떨어져서 SK증권은 순자산가치를 안정시키는 비상장자회사와 자체사업이 유망한 SK와 삼성물산을 탑픽으로 꼽았는데요. 이와 함께 롯데지주와 현대지에프홀딩스를 저PBR과 안정적인 주주환원을 갖춘 관심종목으로 제시했다는 겁니다."
+          ],
+          "evidence_ok": "5/6",
+          "bad_numbers": "",
+          "check_flags": "point3 근거 원문에 없음",
+          "body_chars": "5832",
+          "link": "https://m.stock.naver.com/research/industry/47494",
           "addr": "처리-2",
           "source": "v2_secretary/결과/거푸집2/거푸집2_요약표.csv"
         }
       ],
       "fed_speeches": [
-        {
-          "file": "2026-11-18_연설_Barr_barr20261118a.md",
-          "title": "[연설] 2026-11-18 · Governor Michael S. Barr",
-          "summary_lines": [
-            "\"물가가 너무 높아서 금리를 더 올릴 수도 있다는 거예요\"",
-            "\"돈이 잘 안 도는 동네에 민간과 공공이 힘을 합쳐야 해요\""
-          ],
-          "addr": "처리-6",
-          "source": "v2_secretary/결과/연준연설/2026-11-18_연설_Barr_barr20261118a.md"
-        },
         {
           "file": "2026-11-19_연설_Jefferson_jefferson20261119a.md",
           "title": "[연설] 2026-11-19 · Vice Chair Philip N. Jefferson",
@@ -4123,6 +4035,16 @@ window.PANEL_DATA = {
           ],
           "addr": "처리-6",
           "source": "v2_secretary/결과/연준연설/2026-12-01_증언_Bowman_bowman20261201a.md"
+        },
+        {
+          "file": "2026-12-11_연설_Cook_cook20261211a.md",
+          "title": "[연설] 2026-12-11 · Governor Lisa D. Cook",
+          "summary_lines": [
+            "\"금융 시스템을 더 잘 살피기 위해 외부 전문가들과 머리를 맞대고 있습니다\"",
+            "\"만약에 일어날 일을 미리 상상해 보는 시나리오 분석을 넓혀가고 있습니다\""
+          ],
+          "addr": "처리-6",
+          "source": "v2_secretary/결과/연준연설/2026-12-11_연설_Cook_cook20261211a.md"
         }
       ]
     },
@@ -4132,374 +4054,92 @@ window.PANEL_DATA = {
       "status": "돎 (하루 AI 2콜 독립 묶기 대조)",
       "counts": {
         "news_in": {
-          "val": 337,
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "val": 275,
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         "events_out": {
-          "val": 11,
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "val": 7,
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         "single_out": {
-          "val": 283,
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "val": 244,
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         "all_clusters": {
-          "val": 294,
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "val": 251,
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         "bad_numbers": {
           "val": 0,
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         "calls": {
           "val": 2,
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         }
       },
       "events": [
         {
-          "id": "e261211-01",
+          "id": "e261212-01",
           "rank_by_count": 1,
-          "name": "엔비디아 젠슨 황 연봉 삭감 및 보고서 지연",
-          "easy": "엔비디아가 젠슨 황 최고경영자의 연봉을 1달러로 삭감하고 주식 보상 권리도 박탈했습니다. 최근 분기 보고서 제출이 지연되면서 내부 통제 미비 문제를 인정한 데 따른 조치로 보입니다. 일각에서는 이번 사태가 엔비디아 주가에 악재로 작용할 수 있다는 우려도 나오고 있습니다.",
-          "quote": "연봉 1달러로 돌아온 젠슨황…엔비디아는 그래도 건재했다",
-          "member_count": 15,
+          "name": "삼성 반도체 기술 유출 기소",
+          "easy": "삼성전자가 3900억 원을 투자한 핵심 반도체 기술을 빼돌려 SK하이닉스 납품을 시도한 대형로펌 전 대표변호사가 구속기소되었습니다. 중국 시장 진출 계획까지 세우며 기술을 유출하려다 덜미를 잡힌 건데요, 그게 뭔 소리냐면 국내 반도체업계의 핵심 기술이 해외로 넘어갈 뻔한 위기를 겪었다는 말이에요. 쉽게 말하면 대형로펌 전 대표가 개입한 대규모 기술 유출 시도가 재판에 넘겨졌다는 겁니다.",
+          "quote": "삼성 반도체 기술 빼돌린 前 대표변호사 구속기소...중국시장 진출 계획도",
+          "member_count": 9,
           "sample_articles": [
             {
-              "n": 106,
-              "title": "연봉 1달러로 돌아온 젠슨황…엔비디아는 그래도 건재했다 - 한국경제",
-              "source_name": "'엔비디아'",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53RlB1cTdjZzlXVTFqZkVvZzRHWm0tM1FrNTRSUENNRmF6d1hoOFlBa3ZnYVVlZ0dzSmVOVUdJVVFYUEdIdnl4YXhBdE5EMEtPazVSUm9NQ0kzdw?oc=5"
-            },
-            {
-              "n": 108,
-              "title": "엔비디아, 젠슨 황 연봉 1달러로 삭감... 2500억원 주식 보상도 박탈 - 조선일보",
-              "source_name": "'엔비디아'",
-              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbWdobkZnM3RtSm1wNmV5NnJpTGdPZXh2T1RuWTFjallkeGE4TFVwU0tkWncxNDN5MHhYMmNFWVhKdF9xeWNoYTlYMlRUTHdESTdPUkpHdFE4LVJlYTRDWGVrYWNxd1R2enlDRzJTSGpwbE1RMlZyM0RyLVRlTlVFQ29mVQ?oc=5"
-            },
-            {
-              "n": 109,
-              "title": "엔비디아, 분기보고서 지각 제출…\"대만 배송 거액벌금 가능성\"(종합) - 연합뉴스",
-              "source_name": "'엔비디아'",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qay1lenZuWTJaQmh4bUdOTGg5Mkk1M1R5VERXeHpLVXlDTmdkOWpNTGx2dUtVWTZyQ2JzWWZLalhhNkI5aGJsazVxOXYwQjdkc1V0c2FZYk9MeTjSAWBBVV95cUxPRktmWXBleFFlVjlSV1oxWXRnY3pnS21oT1pPQXZNRXR4YmpMWWszd0lWdkJQRzBiVGRaVUVMd3lfMkVHUkhRTGZ1NVg1dGdFMTgyWEtqeGg0UGZJVnNBSlo?oc=5"
-            },
-            {
-              "n": 110,
-              "title": "엔비디아, 지연된 분기 보고서 제출…내부통제 미비 인정(상보) - 연합인포맥스",
-              "source_name": "'엔비디아'",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1RQU1FUTh3ZDEtZERyZzFOWGJseERVTk43VEZibUZaV3pPTnVZTUlBOFFhY2tLaEthNURkZWp2M25PaWFrTmhRUHI2UHUyaWdCN05feXM0UkZMdjdrUXFxREtQLVhwLVJhSkViVzZLdmE?oc=5"
-            },
-            {
-              "n": 111,
-              "title": "젠슨 황 연봉 1달러로 삭감…2500억원 주식 보상 권리도 몰수 - 한겨레",
-              "source_name": "'엔비디아'",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBVU0JaMmZ3aXNtbUNFd2tUTkliMGZhaThLTXRlR1BUQk5JWlpnbjdDTEhHTXF1eHVtcFFiVC1kdGdvZmtmLUNyd3JzbnVEbnZwUU1jNElMM3hRUWNmb2VWVE56bjBCUEswQ1dYUEs0Yw?oc=5"
-            },
-            {
-              "n": 205,
-              "title": "엔비디아, 젠슨 황의 연봉 1달러로 삭감 및 '벌금도 물 수 있다' 인정 - BBC",
-              "source_name": "'젠슨황 발언'",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XOGFLWFlEMGkzSU82emljOXB6eW5QNlBkNU1JZHV6NWYzNlFGRnBNbjF2THNjWWViRWpYakZWdVRrUDhRQXQ0VGpMd0lYTzJJRVg1Ml9mSkhaVXhPV0HSAWNBVV95cUxQM3BfVjl5cXJ4bUR0VkQybU40QlA0Qlczc2Nucms3ZWFveklXV2J6VjFEQlgzWHM3djBmT1NEYmZ2VnN2dzA3RG5ia2RrUG93YlE0MnYwNW1TVHd6dVhvZ0pTZnc?oc=5"
-            },
-            {
-              "n": 206,
-              "title": "[김대호 인물] 엔비디아 젠슨황 \"사랑없는 불륜\" - 글로벌이코노믹",
-              "source_name": "'젠슨황 발언'",
-              "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWndlSVZ6dmN4NmdCTUY3QVdCZDVOUHBmU0tCSnFTLWgwbFpfNDZ2RXZyMkFHY1FmTjVlbVh6Q21ZUmtRdjVsZ3IyT1BrT0lfM3NiRU8wWVBFVUJmZUJRQWFZNHg2d3JYTWpnTVVUb3pmVzYwR0ctYzZ0MGlMWFgtLVRZNXJmYWFl?oc=5"
-            },
-            {
-              "n": 207,
-              "title": "루비오 “엔비디아 밀반출 의혹, 철저히 조사…젠슨 황 첩보, 국무부는 책임 다한 것” - 경향신문",
-              "source_name": "'젠슨황 발언'",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGeXZla00yUGJEOTdsTnhySU5qRjItdDM5RllPaE8wTnpHcEZRN1ZQRHBhN3B0MlN0OVpJS1RlbzFRR3BGZ0R1RXNuRVVGSDdtaGZaR0Z1Y0RsZw?oc=5"
-            },
-            {
-              "n": 208,
-              "title": "젠슨 황 연봉 1달러로 삭감…2550억원 주식 보상도 포기 - 동아일보",
-              "source_name": "'젠슨황 발언'",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5NWnp5ejNfVjlPMms2RFpya3JjTzB4VjFMZWVneXVIRmFtaG1FLXNVbzZuazZiNC1ieWIxVkRlel9BbjRhZGhPaFVPZGJjY29EWmlTRVZybEtnZS02aHhkQ1g1QWNXTkNiOWtZaEM4WU1PVEnSAWZBVV95cUxPeUgxbldSSkpJSG12SFB2RWR3TnlBYTFRTFc1aGkyS0lEb0xfVmVyWEtsTmpKMXBGT1NyQVFHUGpVSGVjWDJxbXZIYmVzTFh3S3RreFdhbENhX21YaE1hMC1hSENmREE?oc=5"
-            },
-            {
-              "n": 209,
-              "title": "'젠슨황 해임위기'가 악재로?…코스피, 오락가락 등락하다 0.6%↓(종합) - 매일경제 마켓",
-              "source_name": "'젠슨황 발언'",
-              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5aaUM3QjVxLW5HemtsZG53NlpTMzJWYlR3TUs4STNLYlhNdFhRa2tYanhtdzR6ZW8zaF9NLTFDWDBrM0Y4NmpnX2ZDc1g1Q3FpTGc?oc=5"
-            }
-          ],
-          "flags": [
-            "분야로 묶였을 수 있음(제목끼리 거의 안 겹침)"
-          ],
-          "unlumped_from": "",
-          "is_single": false,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-02",
-          "rank_by_count": 2,
-          "name": "동서울변환소 증설 사업 강행",
-          "easy": "한국전력이 동서울변환소 증설 사업을 주민투표 부결에도 불구하고 연내 추진하겠다고 밝혔습니다. 주민들의 반발이 거세지만 전력망 특별법을 활용해 사업을 강행하겠다는 입장입니다. 전력 공급 차질을 막기 위한 조치라지만 지역 주민과의 갈등은 계속될 것으로 보입니다.",
-          "quote": "한전, ‘동해안-수도권 송전선로 관문’ 증설 주민투표 부결에도 “연내 추진”",
-          "member_count": 7,
-          "sample_articles": [
-            {
-              "n": 10,
-              "title": "동서울변환소 증설 ‘강행’ 수순…주민 반발에 사업 난항 예고",
-              "source_name": "전기신문",
-              "link": "https://www.electimes.com/news/articleView.html?idxno=375851"
-            },
-            {
-              "n": 64,
-              "title": "정부·한전 '3.9GW 송전' 난항에 전력망특별법 꺼냈다 : 반도체 클러스터 전력 공급 차질 우려 - 허프포스트코리아",
-              "source_name": "'전력망 송전선'",
-              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE02RzVvN2RrZG5UQWFaRjhJTnhoMVVXUFIzYXNSMl82UEctN1dpdldRdUp4Zi15OGpIVnN1RGZ4SjRRdWd0RDhzMkgyTWtqNjZRaEpFa1plNA?oc=5"
-            },
-            {
-              "n": 65,
-              "title": "한전 “동서울변환소, 연내 전력망특별법 절차 추진” - 대한경제",
-              "source_name": "'전력망 송전선'",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE50UnNTSDJ6ZzZLbndjUi1SdkxWY2N0T1FOM3pFSFJXU1lpWktBcVdSWXU4M1JUYVZPZHlnOGt4MHR4VXNtSENJRFg1UnFlNUJiVkxoS19RSDhUU1VHUHB3YXRCTG5QLWRHcDJPLTBOeTVRUkNa?oc=5"
-            },
-            {
-              "n": 66,
-              "title": "한전 동서울변환소 증설 사업 주민투표 부결, '전력망 특별법'으로 강행 추진 - 비즈니스포스트",
-              "source_name": "'전력망 송전선'",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9oSDN1OGVkUkpMVEJaMzcwU0dDWjlzSE16LVBjMU1ZNHRyVzg0bUJSa3RYVjBVeFJNU0JBVlgtU0lzejFwSXZoQXl0WW9icmZLVFA0d2o3aHo3ZGF4OTJsSnNDallVdmg4REVjWFE3eGpNT2M?oc=5"
-            },
-            {
-              "n": 67,
-              "title": "한전, ‘동해안-수도권 송전선로 관문’ 증설 주민투표 부결에도 “연내 추진” - 헤럴드경제",
-              "source_name": "'전력망 송전선'",
-              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9KWDBleVliaHNpcEE1STVBYU5JSzdxNjFJdkJ4STg0U1NzWTFFZzI3UFExWnNFM3VfS1pvUk1uWVdRMGEyTDFOd0d1RDVhTVpra05ERklyZw?oc=5"
-            },
-            {
-              "n": 69,
-              "title": "한전, 동서울변환소 증설 주민투표 부결에도… \"연내 사업 절차 추진\" - 비즈트리뷴",
-              "source_name": "'전력망 송전선'",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5vZnVTU0hCZU5JcmdkMEk2cEFnXy1lU1hkMVVkQVZFd1NnN0ZhbGJhUmlBX3dUWW94a3ZDX2V0UFo0TlFXSzFFbW9SaUt2Q21HU3lZZVk0NS0yeUhCOWVLdTVXLXdheG5nQ05WWENKeFQ?oc=5"
-            },
-            {
-              "n": 71,
-              "title": "동서울변환소, 특별법으로 연내 재추진 - 서울경제",
-              "source_name": "'전력망 송전선'",
-              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWS05TTUhEX2dHamVTUVNtX1BiYmxuZUotRVBwa3htaF9kX0I1bFFTaUotSm84bzhnclRsaTNlaDFXQkRpa3hocE9QaG5vZ0dpRFHSAVNBVV95cUxQUTRSTHRfbE5feDRtYXVxZi1lem5Ja0lUT0N1N25ZVUdZX3lnRjRZaFlvd0kwZ1RPX0ZxNUZQeTBvX01URGFVYjBsM1JjUjl5eWRrUQ?oc=5"
-            }
-          ],
-          "flags": [
-            "예측 의심: 전력 공급 차질을 막기 위한 조치라지만 지역 주민과의 갈등은 계속될 것으로 보입니다."
-          ],
-          "unlumped_from": "",
-          "is_single": false,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-03",
-          "rank_by_count": 3,
-          "name": "수출입은행 한국가스공사 금융 지원",
-          "easy": "한국수출입은행이 액화천연가스 확보를 위해 한국가스공사에 15억 달러, 약 2조 원 규모의 금융 지원을 결정했습니다. 최근 LNG 가격이 급등하면서 가스공사의 자금 부담이 커진 상황을 고려한 조치입니다.",
-          "quote": "LNG값 뛰자 … 수은, 가스公에 2조 금융지원",
-          "member_count": 5,
-          "sample_articles": [
-            {
-              "n": 118,
-              "title": "삼일PwC “원전 시장 확대…사업성 검증과 공급망 선점 병행해야” - 아시아투데이",
-              "source_name": "'원전 수주 SMR'",
-              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fWFZnZ24tcW81UlZXTXNqUzFMX21uckxfRUlJUm0yQzRWNGFadk5aZDkzZVVSZmhtNm9OWFNmUFFBOUFXbGw2cmE5RFh5SE5hWUZHa2xlNkd2cFpBUnk1RkdhMnFKaEk0TWJVVg?oc=5"
-            },
-            {
-              "n": 135,
-              "title": "5000억 출자도 모자랐나 … 한전에 또 3500억 지원 - 세이프타임즈",
-              "source_name": "'전기요금'",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9OT01pVTJIaGVSSWczRkhIbGlkSVZuVFk1LTh0WmhhOGQxamw2dmFrMTdjdncwOEY4Sm9zMmFWaHliQ28zTjhVUDJsM1EyVzNaMjRyM3JZR091SnlWcDBDbF9nRVRxVy1yWkJEaE5BaHF4ekXSAXNBVV95cUxPTk9NaVUySGhlUklnM0ZISGxpZElWblRZNS04dFpoYThkMWpsNnZhazE3Y3Z3MDhGOEpvczJhVmh5YkNvM044VVAybDNRMlczWjI0cjNyWUdPdUp5VnAwQ2xfZ0VUcVctclpCRGhOQWhxeHpF?oc=5"
-            },
-            {
-              "n": 144,
-              "title": "[단독] LNG 가격 두배로 뛰자…수은, 가스공사에 15억불 금융지원 - 매일경제",
-              "source_name": "'LNG 가격'",
-              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1SYzBYMFNDWHZhOWhqcm4wcklyUktqdFl2Y0loLTVXVnYtOE80WVJFbkdRZFV6OWRBZ1ljUlRjS1R1OWpVZ2lCNTd1ZGlaY2o0Q2daVQ?oc=5"
-            },
-            {
-              "n": 1186,
-              "title": "LNG값 뛰자 … 수은, 가스公에 2조 금융지원",
-              "source_name": "매일경제 경제",
-              "link": "https://www.mk.co.kr/news/economy/12231286"
-            },
-            {
-              "n": 1198,
-              "title": "[단독] LNG 가격 두배로 뛰자…수은, 가스공사에 15억불 금융지원",
-              "source_name": "매일경제 경제",
-              "link": "https://www.mk.co.kr/news/economy/12231193"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": false,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-04",
-          "rank_by_count": 4,
-          "name": "제12차 전력수급기본계획 지연 및 토론회",
-          "easy": "제12차 전력수급기본계획 수립이 첨단산업 전력 수요 급증 등으로 늦어지고 있습니다. 이에 따라 국회에서 관련 토론회가 열릴 예정입니다. 원전 비중과 전력망 확충 등 미래 전력 믹스에 대한 논의가 본격화될 것으로 보입니다.",
-          "quote": "제12차 전력수급기본계획, 왜 늦어지나…16일 국회 토론회",
-          "member_count": 5,
-          "sample_articles": [
-            {
-              "n": 1458,
-              "title": "[전력안보 재점검]전력수급기본계획 왜 늦어지나…정부 에너지정책 도마 - 전국뉴스",
-              "source_name": "'전력수급기본계획 에너지 정책'",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EN3NWWHhSWGdmVzFXcnJwNE1lTjd2N0x3SWZBTk5iNmw1VEF4LVEyNXlEazBBR1JXSXQ1Ukh3bUlNelRGZ1pLT0RSNWl4Z2xkcjZxa0RVOWJ0aXZZclB2Y2N1ZUdHY3I5VVJCbGdDTVI?oc=5"
-            },
-            {
-              "n": 1459,
-              "title": "제12차 전력수급기본계획, 왜 늦어지나…16일 국회 토론회 - 에너지안전신문",
-              "source_name": "'전력수급기본계획 에너지 정책'",
-              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBOSURyZUhZWDRJa3c5Nkd6N05semRpMW9wVlNuaXJlNUtoRUo5NlhqaFRRaTNxVlpYbFZyYl80bzZmeUVrb0hWWVI0Z0hEbDF5bUVtTk1PSVRIQzR6dG41LXdKblQ?oc=5"
-            },
-            {
-              "n": 1460,
-              "title": "첨단산업 전력수요 급증에 탄소중립·녹색성장 기본계획 수립 지연 - 기후에너지데이터뱅크",
-              "source_name": "'전력수급기본계획 에너지 정책'",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9zVTk1SkRpSDVmN1hWQlJkTWx1TW53QVljN2V1ZVQ2ejdfRXZmWmdpVmpYUTJtOGJfTFl4UlliXzFYd0ppUUtxWXR6VFZveUh2ckpXdW5WcDJveDZzaUE?oc=5"
-            },
-            {
-              "n": 1461,
-              "title": "원전 공론화 ‘운명의 3일’...미래 전력믹스 향방은? - 에너지신문",
-              "source_name": "'전력수급기본계획 에너지 정책'",
-              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5tVjdGY2tWRGJHa01qdzJhWFZHVHp1TVFjbXNfZXN4YkpYYlpOZjBfSnpjUWtPd2MtUWoyaEwyUjdlcWZyb3ROcW1ZUGx3T2d0OWZGZkdGQy1lbzNVS3Q4NDBSWnJDVnlmNFROSHJGaTQ3dw?oc=5"
-            },
-            {
-              "n": 1462,
-              "title": "임이자 의원, 16일 제12차 전력수급기본계획 지연 진단 토론회 - 핀포인트뉴스",
-              "source_name": "'전력수급기본계획 에너지 정책'",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ncl8xSlhCbTZtdHZoUXUzNTdJc3B2dmRyQVIwTmVXRllac0xMcTFKT19rbVlQTTVTVXpVMnBEeEo0a2tkRUh4T1FxeEE2Vm1zZmdYeU1IRXE5V3BpRmhrdEQ5UzdjWWMzSGlDZW5KUlZOQzTSAXdBVV95cUxNLUdZSnVYbmhNN2tkTkN4T1pEM29vVVExNUtFSnBCTkRvZk1rZWRWOWczLVF6aGNzTHZhYllyZTQ5TElqcDBpWWpmM0szSTFzejluVVlxN3pyaEh1cE1MS0QxM3N2RU8xU0xLbWU0eElFaUFfVk9zdw?oc=5"
-            }
-          ],
-          "flags": [
-            "예측 의심: 원전 비중과 전력망 확충 등 미래 전력 믹스에 대한 논의가 본격화될 것으로 보입니다."
-          ],
-          "unlumped_from": "",
-          "is_single": false,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-05",
-          "rank_by_count": 5,
-          "name": "중국 HBM 추격 및 양산 전망",
-          "easy": "중국 기업들이 HBM 시장 진출을 서두르고 있지만, 본격적인 양산은 2028년 이후에나 가능할 것이라는 관측이 나옵니다. 삼성전자와 SK하이닉스 등 국내 기업들이 기술 격차를 유지할 수 있을지가 관건입니다.",
-          "quote": "中 HBM 추격 속도 내지만… “본격 양산은 2028년 이후”",
-          "member_count": 5,
-          "sample_articles": [
-            {
-              "n": 80,
-              "title": "中 HBM 추격 속도 내지만… “본격 양산은 2028년 이후” - Chosunbiz",
-              "source_name": "'HBM 반도체'",
-              "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSzFmaUpJeUJpYndNRl85N2N5LUlJdDNaMW9XOFdqUmFnTTlHMWJXWUNiQ1cyNzRFZ0kxZXppLTg4djNsaEVnNVlOdjF5V2NzUVpITEtwdTdFY3Q3NkpOSnh5Z0JHYkhzeS1wRFljNzlpSFFZQWxtMmhydjM5aV9hczlwamN0emJDZU84OFlxbVNOZVpjdUHSAZYBQVVfeXFMT0sxZmlKSXlCaWJ3TUZfOTdjeS1JSXQzWjFvVzhXalJhZ005RzFiV1lDYkNXMjc0RWdJMWV6aS04OHYzbGhFZzVZTnYxeVdjc1FaSExLcHU3RWN0NzZKTkp4eWdCR2JIc3ktcERZYzc5aUh"
-            },
-            {
-              "n": 81,
-              "title": "중국 HBM 추격전에도…\"의미있는 양산은 2028년 이후 가능\" 관측 - 연합뉴스",
-              "source_name": "'HBM 반도체'",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45R2tVSmJrbTFBal81NVpZTDRUeTRoNldiQ3BpOFE5VkJVNUd1SlFIUmoyZ2E5QWlKeGVETzJkb09OVGRZZXpwY1dUd0hoZHRQNjRIb3JwZ1dQZVnSAWBBVV95cUxOdDBkaXZxTlhYZlN3TVNxZnEyZmEyWC1xb0k0QU9TNmpQQ0Z1akVHTmpfWTNRM25RLTNGckR2c3lWTDJhWnloTHFoRjhxb3VfcUZqVUQ2MUlXOUlycVNZa2Q?oc=5"
-            },
-            {
-              "n": 82,
-              "title": "'이제 한국 비켜?'…中 HBM 뚜껑 열자 삼전닉스 개미들 '깜짝' [차이나 워치] - 한국경제",
-              "source_name": "'HBM 반도체'",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6VEFVVktGZXRsZnhDSEZDTlVnNjNXQWNKNGZUdkVUVjNoRUE5LUcyOGVPZjF1OEtEakhVc0RWZWVVeWFlSGkzQy1QN0duUHZobEFaOVkwRlNLdw?oc=5"
-            },
-            {
-              "n": 85,
-              "title": "'이제 한국 비켜?'…中 HBM 뚜껑 열자 삼전닉스 개미들 '깜짝' [차이나 워치] - 블루밍비트",
-              "source_name": "'HBM 반도체'",
-              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBibFdGbjNjMEt5ZXp5cWVubGlqU0ZBeVZiRnF6Ymw2cGpnNEYtalQ5eDcxVHBoekdDakJGZl9EZEpnRTJoUExWbHlvQXdCYk5u?oc=5"
-            },
-            {
-              "n": 87,
-              "title": "삼전닉스 추월 어려워. 中 HBM 자급 계획 휘청 - 아시아투데이",
-              "source_name": "'HBM 반도체'",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBtOGd6eVBKS24zVTFXbU8zS3dHMGZsWjVpTVNRNU5UQjQwVDk0ZS1vd2wzT0hnakJsRHdLY0dFaTZMeU1lUDA2UW9yOHRySTlTX0Q1NWdNTUQ2MGJVdlQzQWRyUUthb1dVcnJzSjVR?oc=5"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": false,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-06",
-          "rank_by_count": 6,
-          "name": "SK하이닉스 말레이시아 후공정 공장 건설",
-          "easy": "SK하이닉스가 말레이시아에 범용 메모리 반도체 후공정 거점을 구축하기로 했습니다. 글로벌 생산 기지를 다변화해 반도체 공급망을 강화하려는 전략으로 보입니다. 이번 투자로 후공정 분야의 경쟁력을 높일 수 있을지 주목됩니다.",
-          "quote": "SK하이닉스, 말레이시아에 범용 메모리 패키징 거점 구축한다",
-          "member_count": 4,
-          "sample_articles": [
-            {
-              "n": 91,
-              "title": "SK하이닉스, 말레이시아에 범용 메모리 패키징 거점 구축한다 - 연합뉴스",
-              "source_name": "'SK하이닉스'",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IM2F0Y0NaVFU2bTBOcUs4QXltQWZzY2xaR3ozZDVTS2ZNby1vTGk2NW44dlVvaXpJemJ3VVQ0Zkx2VlY1UnA4aV8yS3g2bnhBaF9EbjQ5cnRQbzDSAWBBVV95cUxPRHlPand2MVRQcm9CeWNUaVhKbEg5cXRaWVFXNnBvaWR4XzlOUnJZbFAtWXNXUXBuc2xBYnl5ajM1Tmt6a2FQNDM5dXgtZU52Q0UtZmVWWldtangxUlZRaW8?oc=5"
-            },
-            {
-              "n": 92,
-              "title": "SK하이닉스, 말레이시아에 범용 메모리 후공정 공장 짓는다 - 글로벌이코노믹",
-              "source_name": "'SK하이닉스'",
-              "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVXNqMzNzeThIVTdvUGZaeGM2QzBmNGN5NkxyZFFDU1VCNi1WVUszdmY2SjNqc3RMVkgxMW42Q0doLXdYeVNKbjl1enhhaWNvLW9PRzR6dVpEYzVQV1NGSzBlRWVLSDVjQkxtV3VlemxpbUowTWtzaml3UzYwUWcwUnI2RzY?oc=5"
+              "n": 96,
+              "title": "삼성 반도체 기술 빼돌린 前 대표변호사 구속기소...中시장 진출 계획도 - 조세일보",
+              "source_name": "'삼성전자 반도체'",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qbkM1RlNybmlZMkpyRlUwbVRSUjkwNFZORXM5ZFJxTkZCQ0VuOGNibThWNGM0MFdnc3YwenBxdkJBRDlDSEVVVDdrVFFHOG50V2RNZlpRS3pJbllBTDl1ck93ZldOV3huMEMtaHVJQQ?oc=5"
             },
             {
               "n": 94,
-              "title": "SK하이닉스, 말레이시아에 반도체 후공정 팹 조성 - 경향신문",
+              "title": "대형로펌 대표가 판 짠 '3900억 삼성전자 반도체 기술유출'…中 진출 직전 덜미 - 인더스트리뉴스",
+              "source_name": "'삼성전자 반도체'",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9lVzRjc05qVGFCeEtkaGN0VUlMWDZJNW5UZ3ptQ3c0bmZWMmFGc1ZFMWtOc2U2ekdlQnE5VUZ3blFDcGZnNTBxeUw2cG83Qm1YcEVFRDZ1bnhvYks3Mzh4SExDN21raDU1ZDN5T0RDOFpQZw?oc=5"
+            },
+            {
+              "n": 87,
+              "title": "삼성 3900억 투자한 기술 빼돌려 SK하이닉스 납품 시도…반도체업계 '술렁' - 아이뉴스24",
               "source_name": "'SK하이닉스'",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5oajh2NFdLN2xWSFpadk81NnRnNENHX1VFOWdiU2U4cnZac2t1UFpFVnM2OFRSTUxZRzZVaVo2SktueE1pN0tRTHBlVjVjcnpJSTFHbzlpUlJ4Zw?oc=5"
+              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Tbm9WVEFOWUdYckFjVUE5TjMzaVl1WGgzaktDRlRmd2VDMUxwdjZvaVhiOEZiWkV5b2w4YVNOTFVVU1JpTTVFcDlKYw?oc=5"
+            },
+            {
+              "n": 99,
+              "title": "‘삼성 반도체 기술 유출’ 대형 로펌 前 대표변호사 구속기소 - 아시아투데이",
+              "source_name": "'삼성전자 반도체'",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1acjliYTNaaDZjVTE4ckZmVkFVVnQyQ1B1U0hsZ2RLOHRmUEN0TkhOWFhuWEN3b1JJR242a1dQbW4xS3lmVXAwcnpyeTZGUXJmd3RuekRzeDhUNFlJQ0ZTYXBqU3M1am1Xa3FsalNR?oc=5"
+            },
+            {
+              "n": 93,
+              "title": "삼성전자·반도체 기술 빼돌려 SK하이닉스 납품 시도…대륙아주 전 대표 구속기소 - 대한경제",
+              "source_name": "'삼성전자 반도체'",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5EZDM0bjlnTElIRy1nd0RWWFBGQ2NaNk9EVnNHLVBxd29ZUDl6VElNMkYtckpucTA2UE42cTNwVzdsUzllY1JPMHdfd29sRk5NSWdVUFRZWVliS3RuYkRnQ2ZubjZKUjJ0VEFDR3FKbkplWWpR?oc=5"
             },
             {
               "n": 95,
-              "title": "SK하이닉스, 말레이시아에 범용 메모리 후공정 기지 짓는다 - 서울경제TV",
-              "source_name": "'SK하이닉스'",
-              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xRnFuaEpnczJucVZPZHd4TGppbk93Y3JBSUZ4MEZUVjRVTEgzZV9rbjdhMnZPbjVvWEt0bkF4Q05JelZqV1FXODZFTXU5WEFiaVFOLXdudDFuNmd2eUpIekhKSTk?oc=5"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": false,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-07",
-          "rank_by_count": 7,
-          "name": "한국전력 '대한민국 존경받는 기업 대상' 수상",
-          "easy": "한국전력이 '2026 대한민국 존경받는 기업 대상'에서 공기업 중 유일하게 수상했습니다. ESG 경영 성과를 인정받은 결과로 보입니다. 앞으로도 지속 가능한 경영을 이어가겠다는 계획입니다.",
-          "quote": "한전, '2026 대한민국 존경받는 기업 대상' 공기업 유일 수상",
-          "member_count": 4,
-          "sample_articles": [
-            {
-              "n": 59,
-              "title": "한국전력, '2026 대한민국 존경받는 기업 대상' 공기업 유일 수상 - 머니투데이",
-              "source_name": "'한국전력'",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Pd2RZMHlWR0ZMeHBrT2VfSW5weTRYSGs3U1ppalowX1pQMjVmdWlWTE9WZGdPOEJKVF9TaEFyb2JKWEpwS243VVFfWU94SjkwX21pTmVYN05QeDFrTC1RV0dxN2JPV1pkSkHSAW9BVV95cUxNZXk5cjdLZGluUTlsM01qeDRnMHd2dXh0YU9EWTQzekpQWWt0d1BleVNGNEJnbDJ3dzM4S1lGWVMyODlPakN4VGF2ZTc3MUhyWTIySXpZM2lST1p0d2w5bnRIeFdWYlhqejVoSktITVk?oc=5"
+              "title": "삼성 반도체 기술 유출 혐의 변호사 구속 기소 - 법률신문",
+              "source_name": "'삼성전자 반도체'",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8wcnhlb2hOT2N5c3JaODUxeGdhTW9EMjNDZ2NMVER4UEFtZTBRMDRUdUdLQWNnZWx2QmxXOVR2SXBSX0JMNTVENW1rOGtWYkJsbENHRmFQZ1FlR3pYUG1VZ2JLNVdZZ2NrNXZsbWx30gFyQVVfeXFMTTgwWlhmOFBLTXdfblV4NUtPRHJYeWZiVHVNUWVYQlZyMEV6NmZaN1dmOG1WSi1lUDRrN2pVaEd1OXZiTHpsSVNCS0xUaDZHWlJORzdOcmhndzF0c3lFTzk3dGdISDF0RURZUzlBeGdqTFlB?oc=5"
             },
             {
-              "n": 60,
-              "title": "한전, '대한민국 존경받는 기업 대상' 공기업 유일 수상했다 - 에너지데일리",
-              "source_name": "'한국전력'",
-              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1pcnhDemE4M1dYR0JNMHBndzJJN3hMcmFfSW0xZXhqMHRfczdJNGhhU3M1b1g2bGVKNHZqLXpPMmkxRzNpTWVvWnIxSnk5SUFUcW5CR18wZFBEQmQybUZLZDNjTl9yOWQtOE9PSG5XMWFEZw?oc=5"
+              "n": 100,
+              "title": "삼성 반도체 기술 유출…대형 로펌 前대표 구속기소 - IT조선",
+              "source_name": "'삼성전자 반도체'",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTcW5jUmFPTkZDM3ZZR2VOVHR2Z05Gbmc3NUwzUUxTZ1hpc3UtZGxiTTF0Ry10OURmQW4tODZzVFNia2lvU3JXODBFUm8xM1dsMEwyTXFTUHdpeTA3M0JNWFhObmlxZFlQb3VtM0taS3ZOWVIt0gF0QVVfeXFMUFNxbmNSYU9ORkMzdllHZU5UdHZnTkZuZzc1TDNRTFNnWGlzdS1kbGJNMXRHLXQ5RGZBbi04NnNUU2JraW9Tclc4MEVSbzEzV2wwTDJNcVNQd2l5MDczQk1YWE5uaXFkWVBvdW0zS1pLdk5ZUi0?oc=5"
             },
             {
-              "n": 61,
-              "title": "한국전력, 존경받는 기업 대상 'ESG 최우수'…공기업 중 유일 - 팍스경제TV",
-              "source_name": "'한국전력'",
-              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pbFBKLWQ0dkdYRmtCSXktYUJWZ1dFdjhCV1JhX3l2MG9CYl90MzVkb0N4NmhlODdyVVREd2MxaDVHazktMTJtcHFkUklCaDB1VDAxaDZic0dSeEk1ZG1PeFB5UThCTlZX?oc=5"
+              "n": 98,
+              "title": "삼성 반도체 기술, SK하이닉스 유출 시도...대륙아주 전 대표 구속기소 - 테크M",
+              "source_name": "'삼성전자 반도체'",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJelR2NWtWaGxVWkFGOXhCYkkydnh6am1zNzFoVS00QzVXTHZzVXRWZjViWjA4NmQ3d2Z6VVZhdGt6UEFLZXItN1F1R296X25sY2Fzd0VOMzdoeDNoTWxuLThOSGdNd9IBakFVX3lxTE9qY2JLakczZUpKTlJYVVRGcGFKRi1HcHB2UjRJRENYRXdpN2xKaVFFMjBSYVlRX2lzdVo3YUpHZjNRRGplT2VyUHhZeVBLQkRVTmlHMVljV3pZelhWbkNSMGQybl9JT2JaYUE?oc=5"
             },
             {
-              "n": 63,
-              "title": "한전, '2026 대한민국 존경받는 기업 대상' 최우수상 받아…공기업 유일 | - 연합인포맥스",
-              "source_name": "'한국전력'",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE44aDhxS2w0ZVo2T3lScDFYbEV4OFdCaDlqbnJ2TEVCT2l5T25aSGptTWdjakhZdXRka19hMTFoUjA4dlJTUzhJN2dsZzg4ZUJQU0hER0w3QlRHMmVCWTlRc2NuV08tSWVvVi0yQzVVelZlekdV?oc=5"
+              "n": 97,
+              "title": "훔친 '삼성 반도체 기술' 중국에 넘어갈 뻔… 대형로펌 전 대표 구속기소 - 한국일보",
+              "source_name": "'삼성전자 반도체'",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1LWHlxMExnX3pOQ1UwN0xHS3NBeVR1TVRQenExLVhHWlhNZWxnbkVmc0ktMTN2QjBzRnV4b0ZiMzlKeG1qUjdIM195a2Uxal9LWjF4Yy1VYl9Cbm11S3hnVXY1LUQzamYzcDVzcUpjMEtUX2fSAXNBVV95cUxNS1h5cTBMZ196TkNVMDdMR0tzQXlUdU1UUHpxMS1YR1pYTWVsZ25FZnNJLTEzdkIwc0Z1eG9GYjM5SnhtalI3SDNfeWtlMWpfS1oxeGMtVWJfQm5tdUt4Z1V2NS1EM2pmM3A1c3FKYzBLVF9n?oc=5"
             }
           ],
           "flags": [
@@ -4508,1760 +4148,1786 @@ window.PANEL_DATA = {
           "unlumped_from": "",
           "is_single": false,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-08",
-          "rank_by_count": 8,
-          "name": "제이케이시냅스 HBM 소재 양산",
-          "easy": "제이케이시냅스가 HBM 공정에 필요한 특수 세정 소재 양산 체제를 구축했습니다. 차세대 HBM 시장을 겨냥해 소재 매출을 확대하겠다는 전략입니다. 반도체 소재 국산화에 기여할 수 있을지 기대됩니다.",
-          "quote": "제이케이시냅스, HBM 공정용 특수 세정 소재 양산 체제 구축 완료",
+          "id": "e261212-02",
+          "rank_by_count": 2,
+          "name": "장성군 송전선로 갈등 해결",
+          "easy": "전남 장성군에서 3년여 동안 이어져 온 국가기간 전력망 확충 관련 송전선로 집단 갈등이 원만히 해결되었습니다. 권익위의 중재와 주민 제안 노선 확정을 통해 지중화 구간이 확대되었다는 건데요, 그게 뭔 소리냐면 지역 사회와의 갈등을 풀고 국가기간 전력망 확충에 속도를 낼 수 있게 되었다는 말이에요. 쉽게 말하면 주민들이 제안한 노선으로 확정되면서 상생형 에너지 전환의 모델이 마련되었다는 겁니다.",
+          "quote": "권익위 '장성군 송전선로 집단 갈등 중재…국가기간 전력망 확충 속도'",
+          "member_count": 5,
+          "sample_articles": [
+            {
+              "n": 66,
+              "title": "권익위 \"장성군 송전선로 집단 갈등 중재…국가기간 전력망 확충 속도\" - 뉴시스",
+              "source_name": "'전력망 송전선'",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9NYlZyclN4bGNkRXVXdTNXVkptbV92bmoxM3l2bG9ybXVBcHhWeHBpb005aXd4Ym4xVzZXblFSQ2lyTkVnQkNqQ3dlbVpJbXh0c1ZPUFhUOGh4eEl5RDlxONIBeEFVX3lxTE4zWFZMclE4cURvMVNnb0loNnBjZ2pWTlZYQWxWSmRIRDZqUFkxTmJwbmJlWDVUSXpOdmw4YnNfYWNDclVmQ1pOa2U0WGJ2bWRBbDM5a0J6RGFSUzdsUjk4cVp1WEgtbHdkeDYzMm9rZzJnV2hxNnItdw?oc=5"
+            },
+            {
+              "n": 69,
+              "title": "'국가기간 전력망 확충' 갈등 장성군 3년여만에 풀었다 - 넷제로뉴스",
+              "source_name": "'전력망 송전선'",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE84SlNBRUprVjRzV0tWSzlrSERQbXpjeXhOUm1KXzJzcDJTNFcyOVhfNXJmbDFURzZrOEJsTnVUV0g3UGU1b204SFFzZENKTG4tTkoySGpSSGRTaGUwbjEwVDZVQUdUcF9tOXfSAW5BVV95cUxOaUYyQ2RYZFdlZEd1Y2p6S1A5SVBJNkFGNm9zZDhESHpuNzJWdFR0Mm0zOU00TXBjMTIzN1pjd1NMUGRtNWFRbzYtX1BuWDVtLV91MXVBRDBwb0E0eEs4OVhpY1FMREl1OFlYVDU3QQ?oc=5"
+            },
+            {
+              "n": 71,
+              "title": "“국가기간 전력망 확충, 속도 붙는다” 송전선로 관련, 장성군 지역 ‘집단 갈등’ 풀어내 - 일간대한뉴스",
+              "source_name": "'전력망 송전선'",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5aNTVzYXgwU2xyTG1WV3AxZ1A0MXdHbW5wSG9JZ0ZJVnBnVW1RQTRrWEF2UzkyYlZvckZiT2wwbzNqVkszU1hNbHRDcWVvYnJ1Q3BRUVQwMW5WM2VhalQyeXlPNEkzaFE?oc=5"
+            },
+            {
+              "n": 22,
+              "title": "전력망 건설 혜택, 지역주민 소득으로…고창·장성 상생모델 시동",
+              "source_name": "전기신문",
+              "link": "https://www.electimes.com/news/articleView.html?idxno=375968"
+            },
+            {
+              "n": 68,
+              "title": "장성 345kV 송전선로, 주민 제안 노선 확정···지중화 구간 확대 - 대한전문건설신문",
+              "source_name": "'전력망 송전선'",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0U0ZJVHY1Y3BxdENYQmQtUUhyREVCeG9fcHE3Xzlyc1oxcjhmZHhiZUQ0dTZ3LWx4VF9BeWVMQzVaUnBZWXBmem5BWm1fVFdxM1MwLWZQd3E4bjloNkFxTUNzOWQ5UUtBRFNQatIBbEFVX3lxTFA0U0ZJVHY1Y3BxdENYQmQtUUhyREVCeG9fcHE3Xzlyc1oxcjhmZHhiZUQ0dTZ3LWx4VF9BeWVMQzVaUnBZWXBmem5BWm1fVFdxM1MwLWZQd3E4bjloNkFxTUNzOWQ5UUtBRFNQag?oc=5"
+            }
+          ],
+          "flags": [
+            "대표 제목 인용이 원문과 다름"
+          ],
+          "unlumped_from": "",
+          "is_single": false,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-03",
+          "rank_by_count": 3,
+          "name": "미 연준 기준금리 인상",
+          "easy": "미국 연방준비제도(Fed)가 기준금리를 0.25%p 인상하여 4.00~4.25%로 조정했습니다. 3개월 만에 다시 단행된 매파적 금리 인상인데요, 내년에도 두 차례 추가 인상을 시사하면서 글로벌 금융시장에 긴장감이 돌고 있다는 말이에요. 쉽게 말하면 연준의 금리 인상 후폭풍으로 인해 국내 시장을 비롯한 안전자산 선호 심리가 강해졌다는 겁니다.",
+          "quote": "연준 3개월만에 또 0.25%p 금리 인상",
+          "member_count": 5,
+          "sample_articles": [
+            {
+              "n": 156,
+              "title": "연준 3개월만에 또 0.25%p 금리 인상 - VOA 한국어 홈페이지",
+              "source_name": "'연준 금리'",
+              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBsdXI0akJOOV9nOWpmdnBoa0RvMEdtLWJ4azQtZzVFWjdIbEwtcVNSNGNZamp3SVZhMXpYeUUwU0Vwemw4TGxuYXNZNjlpWW1WSVpGV29td1FJY29vUUNQQ0Fn0gFkQVVfeXFMUF84SlFvN2Jid2JSOVdDTEpNN1Z6Q2lEeGF4VUY5SFVmM0hiVE9fXzlqZFpGTjRsR2F6TzY3ckxKNEJGb2dtVXpsLUdZamdKWVFObzFTanJiaU92ZlFTS3hrTTgwNA?oc=5"
+            },
+            {
+              "n": 160,
+              "title": "美 연준, 만장일치로 금리 0.25%p 인상… 내년에도 두 차례 추가 인상 시사 - 조선일보",
+              "source_name": "'연준 금리'",
+              "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUDd0OXdTYl9lNFFONXYtOUZFaFRGVlNfaHhjdjJQRDl6SkdqaFluQ0Z6UkpUXzZPVlllUEJxZ29zT1lxdEVDV1BPd1FQaTViWFZFdXNOQ3VoNnBZNHVfckNDYUNadXplTFZ6bHFHeXRpS0dRLWlib0pSU0hkaC16YzNNUFpqMldy?oc=5"
+            },
+            {
+              "n": 170,
+              "title": "미 연준 기준금리 4.00~4.25%로 인상…한국 경제에 미칠 파장은 - 얼리어답터뉴스",
+              "source_name": "'한국은행 기준금리'",
+              "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9ST0liVUg2VUFLbGpkR0Vnd3MzSzhMVUNweFRVYXBOQUtqQk9tRk1QMVVFUjhBVGpEekVpZkJGOHZXYzdaalhfSUpn?oc=5"
+            },
+            {
+              "n": 157,
+              "title": "연준, 석달만에 다시 금리 인상…내년 '두번 인상' 시사(상보) - 연합인포맥스",
+              "source_name": "'연준 금리'",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04RzJHcUlERHdCNGd1RFQtZkJhdFVrV2FjWkphcVMxdTdWbkNNQlE1ZnBnUjZWU0paRHJBSDVndEg0X3dWS3l1amM5dVF1Zmp0M0k3cXJpSnNuRmhCWDBmV3FxaFNOa2JRRUg1Q1dLVHE?oc=5"
+            },
+            {
+              "n": 159,
+              "title": "미 연준, 기준금리 0.25%p 인상…내년 추가 인상도 시사 - 연합뉴스TV",
+              "source_name": "'연준 금리'",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jbGVoZmpSQUNNcXNCSjBTbkJvdU4ydXF2NFRTcFZrcUxaMFNCbWEtQXBqX29JMEYzZC1QOC16M21zdVdHOEJibVJMbTlpTXRWUFJ4dDdLUS1nR3FSbGdHc2RMSlQ5X1E?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": false,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-04",
+          "rank_by_count": 4,
+          "name": "미·중 무역 휴전 연장",
+          "easy": "도널드 트럼프 미국 대통령이 중국과의 무역 휴전을 연장하겠다고 밝혔습니다. 관세 충돌을 방지하고 농산물 구매를 확대하도록 압박하기 위한 조치인데요, 구체적인 기간이나 조건은 밝히지 않았다는 말이에요. 쉽게 말하면 내년 1월 만료 예정이었던 미·중 무역 휴전이 연장될 것으로 보입니다.",
+          "quote": "도널드 트럼프 미국 대통령은 중국과의 무역 휴전을 연장하겠다고 밝혔습니다.",
+          "member_count": 4,
+          "sample_articles": [
+            {
+              "n": 193,
+              "title": "도널드 트럼프 미국 대통령은 중국과의 무역 휴전을 연장하겠다고 밝혔습니다. - Vietnam.vn",
+              "source_name": "'희토류 수출통제'",
+              "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZVNjdjRURE5tRzlnRXQ4MUw3N0J2WFBQQjBWTHp1QTZIcEUtWTR3WExMbFEyMmUzUVVXQ1B6OVI0MkFGMVROaW9fMkhYdW56d2R1TndtQXU1YlhlRWwwVExEbnAySk9qY3M3bHJtZWJSUkJOSXlUeHI3WHNzandXMEtVQUZmVXp0ZUw0Zm44RVEyZmtwOHJLajExd0RTS2oybTlnTkVObw?oc=5"
+            },
+            {
+              "n": 150,
+              "title": "트럼프, 미·중 무역휴전 연장 시사… 관세 충돌 방지·농산물 구매 확대 압박 - 테크데일리",
+              "source_name": "'미국 관세 반도체'",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1UlRURWdGOGxBNHVRR0pzODJWQklLOFdsYWd4TkxBMGVna096MzIwb3cydTA2dFE2OVdsYWsxblNuRG5oNi0zR3R1YlJHOGNESl9ZemU3VTY2UGxEV200NHl5d0JxbS0tQ0lTd09Sek5RUdIBckFVX3lxTFB1UlRURWdGOGxBNHVRR0pzODJWQklLOFdsYWd4TkxBMGVna096MzIwb3cydTA2dFE2OVdsYWsxblNuRG5oNi0zR3R1YlJHOGNESl9ZemU3VTY2UGxEV200NHl5d0JxbS0tQ0lTd09Sek5RUQ?oc=5"
+            },
+            {
+              "n": 192,
+              "title": "트럼프, 내년 1월 만료 미중 무역휴전 “연장할 것”…기간·조건은 밝히지 않았다 - 위키트리",
+              "source_name": "'희토류 수출통제'",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YZkxOSXFqZl9aeWhXOVRIaTloa1lRb1dwaktwQlktLUVsV20tV0VjeXFWLWthc1dXak00aW1ONnBrT3ctV0Y0UHZCSVdfNmI4Ry14M1ZB?oc=5"
+            },
+            {
+              "n": 191,
+              "title": "트럼프, 美·中 무역 휴전 연장 선언…희토류·대두 협상 변수 - 더구루",
+              "source_name": "'희토류 수출통제'",
+              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5PYnBtMXY2SnlGb2FiWHJhS2N2SnFBZEtkd05lbk1kY2dzT0RzNnljZVZvZEZVdGh2X19MZ1RMcTBLaG5Zb09NSU9kQlFlREhhMFZ5Y1ZNejlrclRUeG1xQzdrYw?oc=5"
+            }
+          ],
+          "flags": [
+            "예측 의심: 쉽게 말하면 내년 1월 만료 예정이었던 미·중 무역 휴전이 연장될 것으로 보입니다."
+          ],
+          "unlumped_from": "",
+          "is_single": false,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-05",
+          "rank_by_count": 5,
+          "name": "전력망 확충 및 송전공사 제도 개선",
+          "easy": "전력망 확대에 맞춰 정부와 관련 업계가 송전공사 수주 문턱을 낮추고 성장 기반을 넓히는 제도 개선에 나섰습니다. 고가의 필수장비 구매 부담을 덜고 전문성을 갖춘 중소업체의 독립적인 입찰 참여를 돕겠다는 건데요, 그게 뭔 소리냐면 현장에서 이를 수용할 수 있는 여건을 함께 마련해 실질적인 경영 지원으로 이어지게 한다는 말이에요. 쉽게 말하면 제도의 변화를 통해 가공송전공사의 전문성과 시공품질을 높이겠다는 겁니다.",
+          "quote": "전력망 확대 맞춰 제도 개선, 송전공사 수주 문턱 낮추고 성장 기반 넓힌다",
           "member_count": 3,
           "sample_articles": [
             {
-              "n": 83,
-              "title": "제이케이시냅스, 반도체 소재 매출 성장세…차세대 HBM까지 노린다 - 파이낸셜뉴스",
-              "source_name": "'HBM 반도체'",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6TExSR3Nrd3Nyd3l5eHZmYVFuTFZyNC1LWW5wUm1Ha1JPNE5Zc2czSDA4OGg1b1ZsRFFlVVA2XzdvYWhaenh3RUxrZzhSTFBZX1V6Z2dxUUVkZw?oc=5"
+              "n": 20,
+              "title": "전력망 확대 맞춰 제도 개선, 송전공사 수주 문턱 낮추고 성장 기반 넓힌다",
+              "source_name": "전기신문",
+              "link": "https://www.electimes.com/news/articleView.html?idxno=375896"
             },
             {
-              "n": 84,
-              "title": "제이케이시냅스, 차세대 HBM 공정용 핵심 소재 양산 본격화 - 톱데일리",
-              "source_name": "'HBM 반도체'",
-              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBzUVoyOTEybGsyd0x0UkJyZTY5WDY1ZklmalRZNUxTRnF2emR4UnBfSjgzZkNPNC16UXZuU09NeXRPNTgxLU9hbFpoa0hzTTdo?oc=5"
+              "n": 18,
+              "title": "이재훈 가공송전협의회 사무총장 “제도 개선 넘어 실질적인 경영 지원으로…가공송전업계 성장 기반 다질 것”",
+              "source_name": "전기신문",
+              "link": "https://www.electimes.com/news/articleView.html?idxno=375897"
             },
             {
-              "n": 86,
-              "title": "제이케이시냅스, HBM 공정용 특수 세정 소재 양산 체제 구축 완료 - 뉴스핌",
-              "source_name": "'HBM 반도체'",
-              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1tOG9UX05USjFpX1lSQlRIRlM3eVFOU0ZQMjdBXy03ZjFxRDRCQldOZnU4cm5UQkhja0NFdVRxbjAyNmhrajVJbVlNNnZUdG8yemJxc01iMEo2bWt4?oc=5"
+              "n": 65,
+              "title": "전력망 확대 맞춰 제도 개선, 송전공사 수주 문턱 낮추고 성장 기반 넓힌다 - 전기신문",
+              "source_name": "'전력망 송전선'",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTcFBIS2pjcUF4WkhvcExLb0h4RWJfRkpSdkNWSlgxdWdnQVlXcHh3VFlSaUZPWVY5MW9NVzhhczVYc0VPOWdGaExEYWh0U0xLSjR1a2V5Z1p4Q0RUbngyTTNhZ2ZUX2RYWGx1UNIBcEFVX3lxTE85aWdaa2wzVkE4Rm1lcF83OVhCMGE0RHhPZkNVcWEzNE9USmQ0eVQxNTBRakNySXVHS2hHZ3VlZklHdDkyczZ6dGhNbEtoWFJGYkJOZ2lQNlk0NEZjNjhKak5ySlEyajAzZVlqNFVaS1Y?oc=5"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": false,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-09",
-          "rank_by_count": 9,
-          "name": "논산시 전기요금 절감",
-          "easy": "논산시가 전기요금 개선을 통해 연간 1억 2천만 원의 예산을 절감했습니다. 이 성과로 최우수 지방자치단체 대상을 수상했습니다. 에너지 효율을 높여 예산을 아낀 모범 사례로 꼽힙니다.",
-          "quote": "논산시, 전기요금 개선으로 연간 1억 2000만 원 절감",
-          "member_count": 2,
+          "id": "e261212-06",
+          "rank_by_count": 6,
+          "name": "석유 최고가격 인하",
+          "easy": "정부가 최근의 국제유가 하락세와 환율 안정 흐름을 반영해 13차 석유제품 최고가격을 ℓ당 60원 인하하기로 했습니다. 반년 만에 최고가격을 낮추어 국민의 유류비 부담을 덜어주겠다는 건데요, 2주 후에 추가 조정을 검토한다는 계획입니다. 쉽게 말하면 휘발유는 1724원, 경유는 1713원 수준으로 가격 상한이 조정된다는 겁니다.",
+          "quote": "석유 최고가, 6개월만에 60원 인하…2주후 추가 조정 검토",
+          "member_count": 3,
           "sample_articles": [
             {
-              "n": 132,
-              "title": "논산시, 전기요금 개선으로 연간 1억 2000만 원 절감 - 놀뫼신문",
-              "source_name": "'전기요금'",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8yN1BCZlRqQ0ctTlh0ellJeld0M0Z4c2dFNjJkSEdxMjhSVDlPdVAzTzhXVjNNU19objlVNlduR3RTcTBjSFRNOURndFdoVTY4VUxJMGlMemxpSDdjM2c?oc=5"
+              "n": 1292,
+              "title": "석유 최고가, 6개월만에 60원 인하…2주후 추가 조정 검토",
+              "source_name": "연합뉴스 경제",
+              "link": "https://www.yna.co.kr/view/AKR20261211137100003"
             },
             {
-              "n": 133,
-              "title": "논산시 ‘최우수 지방자치단체 대상’ 수상… 전기요금 연 1억 2천만원 절감 - 뉴스프리존",
-              "source_name": "'전기요금'",
-              "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE96dW5DaFVLbVhWNUU2eDBNOHplSUI4WTB4aVNxbnJUbVg5blRibmVXTllGTjNHNk1ZdVNuVDJGei1qOUxpS0s0Q1VlS0k3dDFiMzJhMUU1TGJwLVlYeW1RSkltNnEzVWR1dzd0U29zOGpRODNyRVlz0gF3QVVfeXFMT3p1bkNoVUttWFY1RTZ4ME04emVJQjhZMHhpU3FuclRtWDluVGJuZVdOWUZOM0c2TVl1U25UMkZ6LWo5TGlLSzRDVWVLSTd0MWIzMmExRTVMYnAtWVh5bVFKSW02cTNVZHV3N3RTb3M4alE4M3JFWXM?oc=5"
+              "n": 3,
+              "title": "13차 석유 최고가격 60원 인하…출구전략 논의도 본격화",
+              "source_name": "전기신문",
+              "link": "https://www.electimes.com/news/articleView.html?idxno=375975"
+            },
+            {
+              "n": 1228,
+              "title": "5개월만에 석유최고가격 인하… 휘발유 1724원·경유 1713원",
+              "source_name": "매일경제 경제",
+              "link": "https://www.mk.co.kr/news/economy/12232282"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": false,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-10",
-          "rank_by_count": 10,
-          "name": "미·중 무역 휴전 연장",
-          "easy": "트럼프 대통령이 내년 1월 만료되는 미·중 무역 휴전을 연장하겠다고 밝혔습니다. 양국 간의 무역 갈등이 일시적으로 봉합되는 모양새입니다. 시장에서는 이번 결정이 글로벌 경제 불확실성을 줄여줄 것으로 기대하고 있습니다.",
-          "quote": "트럼프, 내년 1월 만료되는 미·중 무역 휴전 “연장할 것”",
+          "id": "e261212-07",
+          "rank_by_count": 7,
+          "name": "한국투자금융지주 카디프생명 인수",
+          "easy": "한국투자금융지주가 BNP파리바카디프생명보험의 지분 100%를 인수하기로 계약을 맺었습니다. 증권사 중심의 금융투자업이 주력인 한국투자금융지주가 숙원이었던 생명보험업 진출을 이뤄낸 건데요, 그게 뭔 소리냐면 종합금융 포트폴리오를 한층 더 강화하게 되었다는 말이에요. 쉽게 말하면 카디프생명 인수를 통해 생보험 시장에 본격적으로 발을 들인 셈이에요.",
+          "quote": "한투금융, 카디프생명 인수 계약…숙원 ‘생명보험업’ 진출",
           "member_count": 2,
           "sample_articles": [
             {
-              "n": 203,
-              "title": "트럼프, 내년 1월 만료되는 미·중 무역 휴전 “연장할 것” - Chosunbiz",
-              "source_name": "'희토류 수출통제'",
-              "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVHV2M1VBTHBwNWFRNzlyS3Q3UDRzeWhDYVVybi1kSTJ4YWRvODZzRnhPQlk1eXQ3ekxGWHJZYl9lb3BXM0dyNjFVRHhKNkpwWkMtNVhjSXNfaXhhTUJaS1IxN2JLclZfbU10UmRSejhFTEktMEdZU3hpQmR3WEJWY2loRGVpbHJWOGcwVWVqVDBDanMzZ3FSa2RmeGNJb0lOdlV5bjBFNFJYNm1mU2w4UThn0gGyAUFVX3lxTE9UdXYzVUFMcHA1YVE3OXJLdDdQNHN5aENhVXJuLWRJMnhhZG84NnNGeE9CWTV5dDd6TEZYclliX2VvcFczR3I2MVVEeEo2SnBaQy01WGN"
+              "n": 1268,
+              "title": "한투금융, 카디프생명 인수 계약…숙원 ‘생명보험업’ 진출",
+              "source_name": "매일경제 증권",
+              "link": "https://www.mk.co.kr/news/stock/12231956"
             },
             {
-              "n": 204,
-              "title": "트럼프, '내년 1월 만료' 미중 무역휴전에 \"연장할 것\" - 연합뉴스",
-              "source_name": "'희토류 수출통제'",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlR1kxSUQ0OWhPekdqdld5b2lPSnUyVC1mcWFjNXRkRnpEYmI2ZC1YZzV1VHoxdF9fZzJxRjlVYzlJemhBWE1KcnVJOTZWaVlBbV9lUU5NNkNjaVXSAWBBVV95cUxOY014WHZwdzJUa2tQZFVldzRUNThsbXN1bFFyUkdNZ0NwVHhDSXd6Y003aVJYYkVTXzMtdm9RYl92S1B3V1YtcXc0cXJBTjJkMWNrTmlwcGY0M3FLeGJtd1Y?oc=5"
+              "n": 1259,
+              "title": "한투금융, 카디프생명 산다 … 숙원이던 보험업 진출",
+              "source_name": "매일경제 증권",
+              "link": "https://www.mk.co.kr/news/stock/12232229"
             }
           ],
-          "flags": [
-            "예측 의심: 시장에서는 이번 결정이 글로벌 경제 불확실성을 줄여줄 것으로 기대하고 있습니다."
-          ],
+          "flags": [],
           "unlumped_from": "",
           "is_single": false,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-11",
-          "rank_by_count": 11,
-          "name": "뇌과학 BCI 연구 동향",
-          "easy": "국내외에서 뇌-컴퓨터 인터페이스 기술 연구가 활발히 진행되고 있습니다. 침습적 임상부터 비침습적 뇌파 연구까지 기술 수준이 높아지고 있습니다. 미래에는 생각만으로 기기를 제어하는 기술이 상용화될 것으로 보입니다.",
-          "quote": "뇌과학 침습적 BCI 임상부터 비침습 2 채널 뇌파까지 국내외 뇌파 뉴로피드백 연구 현장 동향",
-          "member_count": 2,
-          "sample_articles": [
-            {
-              "n": 1455,
-              "title": "[뇌과학] 침습적 BCI 임상부터 비침습 2채널 뇌파까지… 국내외 뇌파·뉴로피드백 연구 현장 동향 - 패트론타임스",
-              "source_name": "'뇌과학 BCI 기술'",
-              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE83dDREUkdfbHl1ZUVodjBxMS1la1M1ekhGY2R5UGtybzRCTHN1VTZYekRHdjRUdHNEWDVGQi1zeTdpMVVaSjR4cmxlQU5faGx5QjF3?oc=5"
-            },
-            {
-              "n": 1456,
-              "title": "뇌과학 침습적 BCI 임상부터 비침습 2 채널 뇌파까지 국내외 뇌파 뉴로피드백 연구 현장 동향 - 얼리어답터뉴스",
-              "source_name": "'뇌과학 BCI 기술'",
-              "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBNOUpsT0hLNHNXdmlzNGFwd1gwd21MWFR2VE40c1gxQ1o4QzVtYUtoQ3NQaml2elhJZVRvVy15RmNxYVhCMTV5XzZn?oc=5"
-            }
-          ],
-          "flags": [
-            "예측 의심: 미래에는 생각만으로 기기를 제어하는 기술이 상용화될 것으로 보입니다."
-          ],
-          "unlumped_from": "",
-          "is_single": false,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         }
       ],
       "single_articles": [
         {
-          "id": "e261211-12",
-          "rank_by_count": 12,
-          "name": "뉴질랜드 기준금리 3%로 인상…NZD/AUD 전망 변화, Citi",
-          "easy": "",
-          "quote": "뉴질랜드 기준금리 3%로 인상…NZD/AUD 전망 변화, Citi",
+          "id": "e261212-08",
+          "rank_by_count": 8,
+          "name": "삼전닉스 시총 장중 100조 증발…반도체 수출 244% 늘었는데 이달 상승분 다 반납",
+          "easy": "삼성전자와 SK하이닉스 시가총액이 장중 100조 원 증발했는데요, 반도체 수출이 244% 늘었는데도 이달 상승분을 다 반납했다는 겁니다. 그게 뭔 소리냐면 수출 실적이 좋아도 주가는 다른 요인으로 흔들릴 수 있다는 말이에요.",
+          "quote": "삼전닉스 시총 장중 100조 증발…반도체 수출 244% 늘었는데 이달 상승분 다 반납",
           "member_count": 1,
           "sample_articles": [
             {
-              "n": 47,
-              "title": "뉴질랜드 기준금리 3%로 인상…NZD/AUD 전망 변화, Citi",
-              "source_name": "인베스팅 외환",
-              "link": "https://kr.investing.com/news/forex-news/article-93CH-2205935"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "미국 연준 기준금리 0.25%p 인상",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-13",
-          "rank_by_count": 13,
-          "name": "11월 물가 하락에도 1월 연준 금리 인상 기대…미 단기 국채금리 상승",
-          "easy": "",
-          "quote": "11월 물가 하락에도 1월 연준 금리 인상 기대…미 단기 국채금리 상승",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 49,
-              "title": "11월 물가 하락에도 1월 연준 금리 인상 기대…미 단기 국채금리 상승",
-              "source_name": "인베스팅 외환",
-              "link": "https://kr.investing.com/news/forex-news/article-2205797"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "미국 연준 기준금리 0.25%p 인상",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-14",
-          "rank_by_count": 14,
-          "name": "연준의 금리 인상, 주식시장에 호재일까 악재일까?",
-          "easy": "",
-          "quote": "연준의 금리 인상, 주식시장에 호재일까 악재일까?",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 160,
-              "title": "연준의 금리 인상, 주식시장에 호재일까 악재일까? - CME Group",
-              "source_name": "'연준 금리'",
-              "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOTlVUl9ReVhQRk1wSGVsdGNPblhZWDM3bHBLaFpDSkg0MHl6aVVxRFl1OFZnUWpBWGo2c1JmbktzOHhZRmQtcllRVjZHamdOcTdsdm00M0VHdHFHOTZwdDk0WG1UOVlsNXhuNnRROXBoeEgzYTlZX2FSSlFoZFZ3blVYR0lvVkU?oc=5"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "미국 연준 기준금리 0.25%p 인상",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-15",
-          "rank_by_count": 15,
-          "name": "美연준, 금리 0.25%p 인상… 워시 \"동시다발 긴축 시대\"",
-          "easy": "미 연준이 기준금리를 0.25%p 인상했는데요. 워시는 동시다발 긴축 시대라고 봤다는 거고요, 트럼프 압박에도 불구하고 내년 추가 인상 가능성과 내년 두세 차례 추가 인상 전망이 함께 나왔다는 겁니다.",
-          "quote": "美연준, 금리 0.25%p 인상… 워시 \"동시다발 긴축 시대\"",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 161,
-              "title": "美연준, 금리 0.25%p 인상… 워시 \"동시다발 긴축 시대\" - 조선일보",
-              "source_name": "'연준 금리'",
-              "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQmNJX2RwX3VCTFFkb3FEdVJmbTFSbHR5ZlhwamNEcGZkUWIwaDdwZXI3QTJ0d2hDYUxUeW9md1ZQTUdEWkxPb2VLNmo2OHI4UDBmRVBXbnY5U0JiMFljcVlFT2hjTFVhWkhHNXF3Q2l2c1FFZUllOVU3SEpvc2lNMk5hZWFFWVNYdFItYXpn?oc=5"
+              "n": 1280,
+              "title": "삼전닉스 시총 장중 100조 증발…반도체 수출 244% 늘었는데 이달 상승분 다 반납",
+              "source_name": "매일경제 증권",
+              "link": "https://www.mk.co.kr/news/stock/12231719"
             }
           ],
           "flags": [
             "쉬운 요약 = 고른 뒤 채움(합친 제목 기준)"
           ],
-          "unlumped_from": "미국 연준 기준금리 0.25%p 인상",
+          "unlumped_from": "AI 투자 자금경색 및 증시 급락",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-16",
-          "rank_by_count": 16,
-          "name": "미 연준, 기준금리 0.25%P 올려…내년 추가 인상 가능성 시사",
+          "id": "e261212-09",
+          "rank_by_count": 9,
+          "name": "[특징주] 美 긴축·AI 부채 우려에 삼전 5.9%·닉스 8.1% 급락(종합)",
           "easy": "",
-          "quote": "미 연준, 기준금리 0.25%P 올려…내년 추가 인상 가능성 시사",
+          "quote": "[특징주] 美 긴축·AI 부채 우려에 삼전 5.9%·닉스 8.1% 급락(종합)",
           "member_count": 1,
           "sample_articles": [
             {
-              "n": 162,
-              "title": "미 연준, 기준금리 0.25%P 올려…내년 추가 인상 가능성 시사 - VOA 한국어 홈페이지",
-              "source_name": "'연준 금리'",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOTzkwRTB5cVdiaDNOY0ljUmtxaTQ0QVhwNUFrNUdTekc2QkdnTzlLNnpVOUFMdEJ4R2ZidkxpT2xJQmFxU0tncEVuZ3FhUG5JY1pNSTN2OElGQ3A3eGU4UE9SQXVHU2dfZEJNUWJB0gFuQVVfeXFMUE5POTBFMHlxV2JoM05jSWNSa3FpNDRBWHA1QWs1R1N6RzZCR2dPOUs2elU5QUx0QnhHZmJ2TGlPbElCYXFTS2dwRW5ncWFQbkljWk1JM3Y4SUZDcDd4ZThQT1JBdUdTZ19kQk1RYkE?oc=5"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "미국 연준 기준금리 0.25%p 인상",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-17",
-          "rank_by_count": 17,
-          "name": "뉴욕증시 약세…美연준 내년에도 두차례 금리인상 시사",
-          "easy": "",
-          "quote": "뉴욕증시 약세…美연준 내년에도 두차례 금리인상 시사",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 163,
-              "title": "뉴욕증시 약세…美연준 내년에도 두차례 금리인상 시사 - 머니투데이",
-              "source_name": "'연준 금리'",
-              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jbnZDYVRaaTZ2UldTRC1jUE1hNzJlMmRBVkhXSmhtRVI2UjcxeGVRU3dXV2VsR1YxNlA3TVc2MkJjWWk2MjlJMlB5MlpJRklXN1lzZjYyeTMxdHotYzRpOUl3QjJ1VEdn0gFuQVVfeXFMTUVhQ0xzRXJRLWZKVXN1MU5zcmRMVWNldlV5YUhRb0tRbE5SVXhvckRZTmJqTVFwMmhxblpDRUdUVERXR3NXd1lZeWpTQlJral84NTRnOVRQZ2JRbzhQZnh6YzUyV2h0dXB5UzJFTUE?oc=5"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "미국 연준 기준금리 0.25%p 인상",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-18",
-          "rank_by_count": 18,
-          "name": "12월 미국 FOMC, 금리 올리고 내년에도 긴축 이어간다",
-          "easy": "",
-          "quote": "12월 미국 FOMC, 금리 올리고 내년에도 긴축 이어간다",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 164,
-              "title": "12월 미국 FOMC, 금리 올리고 내년에도 긴축 이어간다 - 네이버페이 머니스토리",
-              "source_name": "'연준 금리'",
-              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXNFM4YU1ZX1VZdG5KRUdMZFUwblR6bU91MVdqQjJhMHc4UUxWMWJvTmRIZTltWVY1QTN4c1RGOU42SmhKWVQxeWpyR1dYcDg0X3c?oc=5"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "미국 연준 기준금리 0.25%p 인상",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-19",
-          "rank_by_count": 19,
-          "name": "미 달러화 상승…연준 매파적 금리 인상에 DXY 104.8선 후반 |",
-          "easy": "",
-          "quote": "미 달러화 상승…연준 매파적 금리 인상에 DXY 104.8선 후반 |",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 165,
-              "title": "미 달러화 상승…연준 매파적 금리 인상에 DXY 104.8선 후반 | - 연합인포맥스",
-              "source_name": "'연준 금리'",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBwV2xYa3lSSUF1ZEpDY19qWFNfTFVXQVRTd0J3Q1lTNXZPWmdTNzBWU2ptOWg4cThHZGFyTlVzLXd2SlVGUllUbEdSVm10Y0JCY1hWQWJOQ2VRM0hNcUR0OWtFRzVLZVRiQjdiUmdRX04tNGsx?oc=5"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "미국 연준 기준금리 0.25%p 인상",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-20",
-          "rank_by_count": 20,
-          "name": "미국 금리 0.25%p 인상...연준 의장 \"트럼프와 소통 즐거워\"",
-          "easy": "",
-          "quote": "미국 금리 0.25%p 인상...연준 의장 \"트럼프와 소통 즐거워\"",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 166,
-              "title": "미국 금리 0.25%p 인상...연준 의장 \"트럼프와 소통 즐거워\" - YTN",
-              "source_name": "'연준 금리'",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5iZmVvbUFSSXVCaFo0a1d3WVZYQ0JGYzlHRk90bS16WXRsaS1SZTh1bVkzb1diRklobDMzMlZoSTR3YlVleE1QN0hKZWRHOUNmd3VMcnR5WFBieElrT3p6OENWMDhxZTZKMVF4d1g5TQ?oc=5"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "미국 연준 기준금리 0.25%p 인상",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-21",
-          "rank_by_count": 21,
-          "name": "미 연준, 트럼프 압박에도 금리 0.25%p 인상…내년 두세 차례 추가 인상 전망",
-          "easy": "",
-          "quote": "미 연준, 트럼프 압박에도 금리 0.25%p 인상…내년 두세 차례 추가 인상 전망",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 167,
-              "title": "미 연준, 트럼프 압박에도 금리 0.25%p 인상…내년 두세 차례 추가 인상 전망 - 한겨레",
-              "source_name": "'연준 금리'",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE41OVBQNHNUbWthX1NBOENRdXFpZXFqU2R2d1lRNE5WNmpfXzlmcmhaV1E3T3lzUTZiSjBqWmpLaEQzOU16anRwMWNoVDhnTWtyeDV1bnpsd3VJdXNPSzFsazJ3dWRmYTdmd202cGJPbw?oc=5"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "미국 연준 기준금리 0.25%p 인상",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-22",
-          "rank_by_count": 22,
-          "name": "미국 기준금리 인상…한은, 추가 긴축 나서나",
-          "easy": "",
-          "quote": "미국 기준금리 인상…한은, 추가 긴축 나서나",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 168,
-              "title": "미국 기준금리 인상…한은, 추가 긴축 나서나 - 연합뉴스TV",
-              "source_name": "'한국은행 기준금리'",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWUDJ5eHVpMGFLUXotYS1jNUtET3poS3RDNUhmY3Q5WGU4bGNaRnpRbHhtem0tT0tPOTMtczBtWmwycWR1T0RoYkdob1FCbzJhQmdnZlVtUVJ3TmhPTzNUM3hnUTJmREk?oc=5"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "미국 연준 기준금리 0.25%p 인상",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-23",
-          "rank_by_count": 23,
-          "name": "[기획] 한·미 금리차 1%p 재확대…한은 ‘내년 초 인상’ 딜레마",
-          "easy": "",
-          "quote": "[기획] 한·미 금리차 1%p 재확대…한은 ‘내년 초 인상’ 딜레마",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 169,
-              "title": "[기획] 한·미 금리차 1%p 재확대…한은 ‘내년 초 인상’ 딜레마 - 매일일보",
-              "source_name": "'한국은행 기준금리'",
-              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNblhZWlBSb2k4dFdEWGNSYkRaVHJydXJOLWpvYjNoaTFISlJjWTg5anNBTXNCRUlyNHc5MTNqZEdxaVNvTW1URUlPbmhwa1RUNndzdXpidkVKWjFxZnJlZ29vTDA?oc=5"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "미국 연준 기준금리 0.25%p 인상",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-24",
-          "rank_by_count": 24,
-          "name": "다시 벌어진 한미 금리차… 한은 내년에도 ‘긴축’ 전망",
-          "easy": "",
-          "quote": "다시 벌어진 한미 금리차… 한은 내년에도 ‘긴축’ 전망",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 170,
-              "title": "다시 벌어진 한미 금리차… 한은 내년에도 ‘긴축’ 전망 - 부산일보",
-              "source_name": "'한국은행 기준금리'",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YZFFOenJ1dHQzVEJXZUZfS1NHbmE5MXpLV1Q3akdqOWJTYXNBSWZVX1h2bi1RT0pzZVcyT1pyd04yai1BWEtEZW1nNGQzS1Rvb3RrcTE5S1hlcGw3R1VLckZnNUs5elRjQlpoWmQwdGVxTmNl?oc=5"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "미국 연준 기준금리 0.25%p 인상",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-25",
-          "rank_by_count": 25,
-          "name": "미국 기준금리 왜 ‘범위’로 정할까?",
-          "easy": "",
-          "quote": "미국 기준금리 왜 ‘범위’로 정할까?",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 171,
-              "title": "미국 기준금리 왜 ‘범위’로 정할까? - KB Think",
-              "source_name": "'한국은행 기준금리'",
-              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5XdTRONWxucUlBN2hjNVlkaVRSeFROVzF5aHRBd0NaaHczeVMxbFJvRDFGWVBrWWdsMFFha1lGM2VmajYxZ0xDZWU1UWN5d3ZOanFGUDN6dXE3VGhL?oc=5"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "미국 연준 기준금리 0.25%p 인상",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-26",
-          "rank_by_count": 26,
-          "name": "미국 내년 기준금리 두 번 더 올린다는데 한국도 “동반 긴축 예상”",
-          "easy": "",
-          "quote": "미국 내년 기준금리 두 번 더 올린다는데 한국도 “동반 긴축 예상”",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 172,
-              "title": "미국 내년 기준금리 두 번 더 올린다는데 한국도 “동반 긴축 예상” - 경향신문",
-              "source_name": "'한국은행 기준금리'",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YaWswYWpfS1VGM1VFSHhIZ2pGYm1rMHo5SDRXQWdSU2hQR3M0VkNvMk10U3lhWUduYThHRjN5SkhNaEhISWEzc2JPUTM5TFkzcUFZR3R5VVVTZw?oc=5"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "미국 연준 기준금리 0.25%p 인상",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-27",
-          "rank_by_count": 27,
-          "name": "한미 금리차 다시 1%p로 확대...미국 추가 금리 인상 예고에 고민 깊어진 한은",
-          "easy": "",
-          "quote": "한미 금리차 다시 1%p로 확대...미국 추가 금리 인상 예고에 고민 깊어진 한은",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 173,
-              "title": "한미 금리차 다시 1%p로 확대...미국 추가 금리 인상 예고에 고민 깊어진 한은 - JTBC",
-              "source_name": "'한국은행 기준금리'",
-              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Ra1h3d3FPaGNDaV9KSjFGcVd0aVpMM3FkRWNsQjAwYS1kQ3JiYzdEYmo5dUhxWTZUZkdkU2piSjNqM1gwT2dZZ01fTXJBVUk3UVJNTw?oc=5"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "미국 연준 기준금리 0.25%p 인상",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-28",
-          "rank_by_count": 28,
-          "name": "기준금리 인상에도… 은행 가계대출, 지난달 4조7000억 증가",
-          "easy": "",
-          "quote": "기준금리 인상에도… 은행 가계대출, 지난달 4조7000억 증가",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 174,
-              "title": "기준금리 인상에도… 은행 가계대출, 지난달 4조7000억 증가 - 동아일보",
-              "source_name": "'한국은행 기준금리'",
-              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkMG00T3hOMGxCcmpwMGI5bDFHdmRhaV94bXh2RTJLcklkUG15Mi1peXowRHhNckxLblptZHczanVoUmtoR09iak1GNGxFU0dTNUo3Z3piN19oME1CRFJ0RGZhanVHYW0zWktqdlhLd2R3YVdSclHSAWZBVV95cUxPeEFDeDJKUjNEVUduSFJiSkV4U3VJb1lhamNRZDBkMU5nR2lOdWtGenJlaWNuNTZQX0k2RWpDNE9rb3dtS01wQVNaMEJaVGlHXzRFTXdlLWtGUWVuZ3FpOUJxNWsxWVE?oc=5"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "미국 연준 기준금리 0.25%p 인상",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-29",
-          "rank_by_count": 29,
-          "name": "한미 금리차 다시 1%P 벌어져 … 한은, 소비 부진에 추가긴축 '고심'",
-          "easy": "",
-          "quote": "한미 금리차 다시 1%P 벌어져 … 한은, 소비 부진에 추가긴축 '고심'",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1194,
-              "title": "한미 금리차 다시 1%P 벌어져 … 한은, 소비 부진에 추가긴축 '고심'",
-              "source_name": "매일경제 경제",
-              "link": "https://www.mk.co.kr/news/economy/12231246"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "미국 연준 기준금리 0.25%p 인상",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-30",
-          "rank_by_count": 30,
-          "name": "트럼프에 선 긋는 ‘트럼프의 남자’ … 연준 의장과 대통령의 충돌 본격화 될까",
-          "easy": "",
-          "quote": "트럼프에 선 긋는 ‘트럼프의 남자’ … 연준 의장과 대통령의 충돌 본격화 될까",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1201,
-              "title": "트럼프에 선 긋는 ‘트럼프의 남자’ … 연준 의장과 대통령의 충돌 본격화 될까",
-              "source_name": "매일경제 경제",
-              "link": "https://www.mk.co.kr/news/economy/12231064"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "미국 연준 기준금리 0.25%p 인상",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-31",
-          "rank_by_count": 31,
-          "name": "초강력 매파 연준... 시장은 왜 겁먹지 않았나",
-          "easy": "",
-          "quote": "초강력 매파 연준... 시장은 왜 겁먹지 않았나",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1235,
-              "title": "초강력 매파 연준... 시장은 왜 겁먹지 않았나",
-              "source_name": "매일경제 증권",
-              "link": "https://www.mk.co.kr/news/stock/12230672"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "미국 연준 기준금리 0.25%p 인상",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-32",
-          "rank_by_count": 32,
-          "name": "원/달러 환율, 미국 금리 인상에도 소폭 상승…1,321.2원",
-          "easy": "",
-          "quote": "원/달러 환율, 미국 금리 인상에도 소폭 상승…1,321.2원",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1265,
-              "title": "원/달러 환율, 미국 금리 인상에도 소폭 상승…1,321.2원",
+              "n": 1312,
+              "title": "[특징주] 美 긴축·AI 부채 우려에 삼전 5.9%·닉스 8.1% 급락(종합)",
               "source_name": "연합뉴스 경제",
-              "link": "https://www.yna.co.kr/view/AKR20261210153500002"
+              "link": "https://www.yna.co.kr/view/AKR20261211046351008"
             }
           ],
           "flags": [],
-          "unlumped_from": "미국 연준 기준금리 0.25%p 인상",
+          "unlumped_from": "AI 투자 자금경색 및 증시 급락",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-33",
-          "rank_by_count": 33,
-          "name": "\"주가등락에 집중안해\"…워시, '연준 풋' 월가 기대에 찬물",
+          "id": "e261212-10",
+          "rank_by_count": 10,
+          "name": "[속보] SK하이닉스 -8%‘ 털썩’…코스피 5%대 급락 마감",
           "easy": "",
-          "quote": "\"주가등락에 집중안해\"…워시, '연준 풋' 월가 기대에 찬물",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1285,
-              "title": "\"주가등락에 집중안해\"…워시, '연준 풋' 월가 기대에 찬물",
-              "source_name": "연합뉴스 마켓+",
-              "link": "https://www.yna.co.kr/view/AKR20261210146000009"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "미국 연준 기준금리 0.25%p 인상",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-34",
-          "rank_by_count": 34,
-          "name": "전력망 선착순 접속 폐지...‘장기계약 낙찰 순’ 배분 세부안 공개",
-          "easy": "",
-          "quote": "전력망 선착순 접속 폐지...‘장기계약 낙찰 순’ 배분 세부안 공개",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1,
-              "title": "전력망 선착순 접속 폐지...‘장기계약 낙찰 순’ 배분 세부안 공개",
-              "source_name": "전기신문",
-              "link": "https://www.electimes.com/news/articleView.html?idxno=375948"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-35",
-          "rank_by_count": 35,
-          "name": "[전기공사 선도기업] 커지는 변전 시장에서의 생존, 홍은수 이호전기 대표의 진단은?",
-          "easy": "",
-          "quote": "[전기공사 선도기업] 커지는 변전 시장에서의 생존, 홍은수 이호전기 대표의 진단은?",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 2,
-              "title": "[전기공사 선도기업] 커지는 변전 시장에서의 생존, 홍은수 이호전기 대표의 진단은?",
-              "source_name": "전기신문",
-              "link": "https://www.electimes.com/news/articleView.html?idxno=375854"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-36",
-          "rank_by_count": 36,
-          "name": "그리드위즈, 주주가치 제고 나선다...24억원 규모 자기주식 취득",
-          "easy": "",
-          "quote": "그리드위즈, 주주가치 제고 나선다...24억원 규모 자기주식 취득",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 3,
-              "title": "그리드위즈, 주주가치 제고 나선다...24억원 규모 자기주식 취득",
-              "source_name": "전기신문",
-              "link": "https://www.electimes.com/news/articleView.html?idxno=375947"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-37",
-          "rank_by_count": 37,
-          "name": "“내년에도 ‘중대재해 Zero’ 이어간다”…수자원공사, 안전관리 강화",
-          "easy": "",
-          "quote": "“내년에도 ‘중대재해 Zero’ 이어간다”…수자원공사, 안전관리 강화",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 6,
-              "title": "“내년에도 ‘중대재해 Zero’ 이어간다”…수자원공사, 안전관리 강화",
-              "source_name": "전기신문",
-              "link": "https://www.electimes.com/news/articleView.html?idxno=375943"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-38",
-          "rank_by_count": 38,
-          "name": "기상청, 내년 연구용역·신규 R&D 사업 59개 사전 공개",
-          "easy": "",
-          "quote": "기상청, 내년 연구용역·신규 R&D 사업 59개 사전 공개",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 9,
-              "title": "기상청, 내년 연구용역·신규 R&D 사업 59개 사전 공개",
-              "source_name": "전기신문",
-              "link": "https://www.electimes.com/news/articleView.html?idxno=375940"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-39",
-          "rank_by_count": 39,
-          "name": "한난, 히트펌프·재생열 연계한 차세대 지역난방 모색",
-          "easy": "",
-          "quote": "한난, 히트펌프·재생열 연계한 차세대 지역난방 모색",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 11,
-              "title": "한난, 히트펌프·재생열 연계한 차세대 지역난방 모색",
-              "source_name": "전기신문",
-              "link": "https://www.electimes.com/news/articleView.html?idxno=375939"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-40",
-          "rank_by_count": 40,
-          "name": "일자리 주고 숙소까지…서부발전·협력社, 청년 자립 돕는다",
-          "easy": "",
-          "quote": "일자리 주고 숙소까지…서부발전·협력社, 청년 자립 돕는다",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 12,
-              "title": "일자리 주고 숙소까지…서부발전·협력社, 청년 자립 돕는다",
-              "source_name": "전기신문",
-              "link": "https://www.electimes.com/news/articleView.html?idxno=375938"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-41",
-          "rank_by_count": 41,
-          "name": "가스터빈 1기에 수천억 공사가 달렸다?…동해복합에 쏠린 눈",
-          "easy": "",
-          "quote": "가스터빈 1기에 수천억 공사가 달렸다?…동해복합에 쏠린 눈",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 13,
-              "title": "가스터빈 1기에 수천억 공사가 달렸다?…동해복합에 쏠린 눈",
-              "source_name": "전기신문",
-              "link": "https://www.electimes.com/news/articleView.html?idxno=375937"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-42",
-          "rank_by_count": 42,
-          "name": "(월요기획)히트펌프發 겨울철 전력피크…전력망은 준비됐나",
-          "easy": "",
-          "quote": "(월요기획)히트펌프發 겨울철 전력피크…전력망은 준비됐나",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 14,
-              "title": "(월요기획)히트펌프發 겨울철 전력피크…전력망은 준비됐나",
-              "source_name": "전기신문",
-              "link": "https://www.electimes.com/news/articleView.html?idxno=375924"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-43",
-          "rank_by_count": 43,
-          "name": "중앙·지방 손잡고 산재 사각지대 좁힌다…‘지중해 사업’ 첫 성과",
-          "easy": "",
-          "quote": "중앙·지방 손잡고 산재 사각지대 좁힌다…‘지중해 사업’ 첫 성과",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 15,
-              "title": "중앙·지방 손잡고 산재 사각지대 좁힌다…‘지중해 사업’ 첫 성과",
-              "source_name": "전기신문",
-              "link": "https://www.electimes.com/news/articleView.html?idxno=375926"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-44",
-          "rank_by_count": 44,
-          "name": "3차 ESS 중앙계약시장 PCS 수주 윤곽... HD현대플라스포 등 국내 3사 석권",
-          "easy": "",
-          "quote": "3차 ESS 중앙계약시장 PCS 수주 윤곽... HD현대플라스포 등 국내 3사 석권",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 16,
-              "title": "3차 ESS 중앙계약시장 PCS 수주 윤곽... HD현대플라스포 등 국내 3사 석권",
-              "source_name": "전기신문",
-              "link": "https://www.electimes.com/news/articleView.html?idxno=375933"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-45",
-          "rank_by_count": 45,
-          "name": "에스트래픽·철도연, K-철도 해외진출 협력 강화·시범사업 추진 논의",
-          "easy": "",
-          "quote": "에스트래픽·철도연, K-철도 해외진출 협력 강화·시범사업 추진 논의",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 18,
-              "title": "에스트래픽·철도연, K-철도 해외진출 협력 강화·시범사업 추진 논의",
-              "source_name": "전기신문",
-              "link": "https://www.electimes.com/news/articleView.html?idxno=375936"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-46",
-          "rank_by_count": 46,
-          "name": "삼성물산 홈닉, 대광건영과 손잡고 적용 단지 확대",
-          "easy": "",
-          "quote": "삼성물산 홈닉, 대광건영과 손잡고 적용 단지 확대",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 19,
-              "title": "삼성물산 홈닉, 대광건영과 손잡고 적용 단지 확대",
-              "source_name": "전기신문",
-              "link": "https://www.electimes.com/news/articleView.html?idxno=375935"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-47",
-          "rank_by_count": 47,
-          "name": "건산연 “건설금융, 새 제도보다 민·관·공제조합 역할 재설계해야”",
-          "easy": "",
-          "quote": "건산연 “건설금융, 새 제도보다 민·관·공제조합 역할 재설계해야”",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 20,
-              "title": "건산연 “건설금융, 새 제도보다 민·관·공제조합 역할 재설계해야”",
-              "source_name": "전기신문",
-              "link": "https://www.electimes.com/news/articleView.html?idxno=375932"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-48",
-          "rank_by_count": 48,
-          "name": "원전 비중 시민 판단에 맡긴다…공론화위 사흘간 숙의토론",
-          "easy": "",
-          "quote": "원전 비중 시민 판단에 맡긴다…공론화위 사흘간 숙의토론",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 21,
-              "title": "원전 비중 시민 판단에 맡긴다…공론화위 사흘간 숙의토론",
-              "source_name": "전기신문",
-              "link": "https://www.electimes.com/news/articleView.html?idxno=375934"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-49",
-          "rank_by_count": 49,
-          "name": "부산 원전기업, 부품 개발부터 시범납품까지...내년 9곳 맞춤 지원",
-          "easy": "",
-          "quote": "부산 원전기업, 부품 개발부터 시범납품까지...내년 9곳 맞춤 지원",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 22,
-              "title": "부산 원전기업, 부품 개발부터 시범납품까지...내년 9곳 맞춤 지원",
-              "source_name": "전기신문",
-              "link": "https://www.electimes.com/news/articleView.html?idxno=375888"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-50",
-          "rank_by_count": 50,
-          "name": "K-MSR 도입 앞둔 배출권 시장…산업계 참여 확대에 조달 전략 중요성↑",
-          "easy": "",
-          "quote": "K-MSR 도입 앞둔 배출권 시장…산업계 참여 확대에 조달 전략 중요성↑",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 23,
-              "title": "K-MSR 도입 앞둔 배출권 시장…산업계 참여 확대에 조달 전략 중요성↑",
-              "source_name": "전기신문",
-              "link": "https://www.electimes.com/news/articleView.html?idxno=375922"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-51",
-          "rank_by_count": 51,
-          "name": "이형주 회장 “모듈러 특별법 통한 분리발주 무력화 막아달라”…국회 협조 요청",
-          "easy": "",
-          "quote": "이형주 회장 “모듈러 특별법 통한 분리발주 무력화 막아달라”…국회 협조 요청",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 24,
-              "title": "이형주 회장 “모듈러 특별법 통한 분리발주 무력화 막아달라”…국회 협조 요청",
-              "source_name": "전기신문",
-              "link": "https://www.electimes.com/news/articleView.html?idxno=375929"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-52",
-          "rank_by_count": 52,
-          "name": "연준 자본규제 개편, 중소형 은행이 월가 대형 은행보다 더 큰 혜택 볼 듯",
-          "easy": "",
-          "quote": "연준 자본규제 개편, 중소형 은행이 월가 대형 은행보다 더 큰 혜택 볼 듯",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 26,
-              "title": "연준 자본규제 개편, 중소형 은행이 월가 대형 은행보다 더 큰 혜택 볼 듯",
-              "source_name": "인베스팅 주식",
-              "link": "https://kr.investing.com/news/stock-market-news/article-2206749"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-53",
-          "rank_by_count": 53,
-          "name": "칠레 규제당국, 사망 사고 관련 Codelco에 안전 위반 혐의 7건 제기 - 로이터",
-          "easy": "",
-          "quote": "칠레 규제당국, 사망 사고 관련 Codelco에 안전 위반 혐의 7건 제기 - 로이터",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 28,
-              "title": "칠레 규제당국, 사망 사고 관련 Codelco에 안전 위반 혐의 7건 제기 - 로이터",
-              "source_name": "인베스팅 주식",
-              "link": "https://kr.investing.com/news/stock-market-news/article-2206740"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-54",
-          "rank_by_count": 54,
-          "name": "UBS가 꼽은 2027년 유망 주식 투자 전략 6가지",
-          "easy": "",
-          "quote": "UBS가 꼽은 2027년 유망 주식 투자 전략 6가지",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 30,
-              "title": "UBS가 꼽은 2027년 유망 주식 투자 전략 6가지",
-              "source_name": "인베스팅 주식",
-              "link": "https://kr.investing.com/news/stock-market-news/article-2206727"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-55",
-          "rank_by_count": 55,
-          "name": "지멘스·지멘스 헬시니어스, 2027년 4월 분사 앞두고 분리 계약 체결",
-          "easy": "",
-          "quote": "지멘스·지멘스 헬시니어스, 2027년 4월 분사 앞두고 분리 계약 체결",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 31,
-              "title": "지멘스·지멘스 헬시니어스, 2027년 4월 분사 앞두고 분리 계약 체결",
-              "source_name": "인베스팅 주식",
-              "link": "https://kr.investing.com/news/stock-market-news/article-2206714"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-56",
-          "rank_by_count": 56,
-          "name": "Nvidia 10-Q 보고서: 악재와 심각한 위험, 시장이 놓친 것은",
-          "easy": "",
-          "quote": "Nvidia 10-Q 보고서: 악재와 심각한 위험, 시장이 놓친 것은",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 35,
-              "title": "Nvidia 10-Q 보고서: 악재와 심각한 위험, 시장이 놓친 것은",
-              "source_name": "인베스팅 주식",
-              "link": "https://kr.investing.com/news/stock-market-news/article-2206699"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-57",
-          "rank_by_count": 57,
-          "name": "미국 11월 소비자물가 전월 대비 0.1% 하락…휘발유값 급락 영향",
-          "easy": "",
-          "quote": "미국 11월 소비자물가 전월 대비 0.1% 하락…휘발유값 급락 영향",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 36,
-              "title": "미국 11월 소비자물가 전월 대비 0.1% 하락…휘발유값 급락 영향",
-              "source_name": "인베스팅 경제",
-              "link": "https://kr.investing.com/news/economic-indicators/article-2206289"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-58",
-          "rank_by_count": 58,
-          "name": "이집트 11월 전체 소비자물가 상승률 14.3%로 상승",
-          "easy": "",
-          "quote": "이집트 11월 전체 소비자물가 상승률 14.3%로 상승",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 37,
-              "title": "이집트 11월 전체 소비자물가 상승률 14.3%로 상승",
-              "source_name": "인베스팅 경제",
-              "link": "https://kr.investing.com/news/economic-indicators/article-93CH-2206033"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-59",
-          "rank_by_count": 59,
-          "name": "아일랜드 11월 소비자물가 상승률 4.2%로 소폭 둔화",
-          "easy": "",
-          "quote": "아일랜드 11월 소비자물가 상승률 4.2%로 소폭 둔화",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 38,
-              "title": "아일랜드 11월 소비자물가 상승률 4.2%로 소폭 둔화",
-              "source_name": "인베스팅 경제",
-              "link": "https://kr.investing.com/news/economic-indicators/article-93CH-2206009"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-60",
-          "rank_by_count": 60,
-          "name": "그리스 10월 산업생산 전년 대비 1.6% 감소",
-          "easy": "",
-          "quote": "그리스 10월 산업생산 전년 대비 1.6% 감소",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 39,
-              "title": "그리스 10월 산업생산 전년 대비 1.6% 감소",
-              "source_name": "인베스팅 경제",
-              "link": "https://kr.investing.com/news/economic-indicators/article-93CH-2205887"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-61",
-          "rank_by_count": 61,
-          "name": "SNB 총재 “향후 금리 인하 여력 위한 선제적 금리 인상은 없다”",
-          "easy": "",
-          "quote": "SNB 총재 “향후 금리 인하 여력 위한 선제적 금리 인상은 없다”",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 40,
-              "title": "SNB 총재 “향후 금리 인하 여력 위한 선제적 금리 인상은 없다”",
-              "source_name": "인베스팅 경제",
-              "link": "https://kr.investing.com/news/economic-indicators/article-93CH-2205824"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-62",
-          "rank_by_count": 62,
-          "name": "SNB, 당분간 높은 물가 전망…세계 경제는 완만한 성장 예상",
-          "easy": "",
-          "quote": "SNB, 당분간 높은 물가 전망…세계 경제는 완만한 성장 예상",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 41,
-              "title": "SNB, 당분간 높은 물가 전망…세계 경제는 완만한 성장 예상",
-              "source_name": "인베스팅 경제",
-              "link": "https://kr.investing.com/news/economic-indicators/article-93CH-2205785"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-63",
-          "rank_by_count": 63,
-          "name": "체코 11월 물가상승률 2.4%로 전월과 동일",
-          "easy": "",
-          "quote": "체코 11월 물가상승률 2.4%로 전월과 동일",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 42,
-              "title": "체코 11월 물가상승률 2.4%로 전월과 동일",
-              "source_name": "인베스팅 경제",
-              "link": "https://kr.investing.com/news/economic-indicators/article-93CH-2205735"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-64",
-          "rank_by_count": 64,
-          "name": "슬로바키아 10월 산업생산, 전년 동월 대비 3.4% 감소",
-          "easy": "",
-          "quote": "슬로바키아 10월 산업생산, 전년 동월 대비 3.4% 감소",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 43,
-              "title": "슬로바키아 10월 산업생산, 전년 동월 대비 3.4% 감소",
-              "source_name": "인베스팅 경제",
-              "link": "https://kr.investing.com/news/economic-indicators/article-93CH-2205734"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-65",
-          "rank_by_count": 65,
-          "name": "루마니아 1~10월 무역적자 5.6% 늘어난 293억 유로",
-          "easy": "",
-          "quote": "루마니아 1~10월 무역적자 5.6% 늘어난 293억 유로",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 44,
-              "title": "루마니아 1~10월 무역적자 5.6% 늘어난 293억 유로",
-              "source_name": "인베스팅 경제",
-              "link": "https://kr.investing.com/news/economic-indicators/article-93CH-2205696"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-66",
-          "rank_by_count": 66,
-          "name": "노르웨이 11월 근원물가 상승률 3.0%…예상치 웃돌아",
-          "easy": "",
-          "quote": "노르웨이 11월 근원물가 상승률 3.0%…예상치 웃돌아",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 45,
-              "title": "노르웨이 11월 근원물가 상승률 3.0%…예상치 웃돌아",
-              "source_name": "인베스팅 경제",
-              "link": "https://kr.investing.com/news/economic-indicators/article-93CH-2205685"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-67",
-          "rank_by_count": 67,
-          "name": "캐나다달러 약세…캐나다 중앙은행 추가 금리 인상 중단 시사",
-          "easy": "",
-          "quote": "캐나다달러 약세…캐나다 중앙은행 추가 금리 인상 중단 시사",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 46,
-              "title": "캐나다달러 약세…캐나다 중앙은행 추가 금리 인상 중단 시사",
-              "source_name": "인베스팅 외환",
-              "link": "https://kr.investing.com/news/forex-news/article-2206110"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-68",
-          "rank_by_count": 68,
-          "name": "뱅크오브아메리카 “ECB, 지급준비율 인상으로 유로 유동성 더 조일 수도”",
-          "easy": "",
-          "quote": "뱅크오브아메리카 “ECB, 지급준비율 인상으로 유로 유동성 더 조일 수도”",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 48,
-              "title": "뱅크오브아메리카 “ECB, 지급준비율 인상으로 유로 유동성 더 조일 수도”",
-              "source_name": "인베스팅 외환",
-              "link": "https://kr.investing.com/news/forex-news/article-93CH-2205913"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-69",
-          "rank_by_count": 69,
-          "name": "매파적 Fed 금리 인상에 달러 반등…21개월 최고치 근접",
-          "easy": "",
-          "quote": "매파적 Fed 금리 인상에 달러 반등…21개월 최고치 근접",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 50,
-              "title": "매파적 Fed 금리 인상에 달러 반등…21개월 최고치 근접",
-              "source_name": "인베스팅 외환",
-              "link": "https://kr.investing.com/news/forex-news/article-2205579"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-70",
-          "rank_by_count": 70,
-          "name": "한국전력기술 등 경북혁신도시 3개 기관, ‘인권경영’ 확산 위해 뭉쳤다",
-          "easy": "",
-          "quote": "한국전력기술 등 경북혁신도시 3개 기관, ‘인권경영’ 확산 위해 뭉쳤다",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 56,
-              "title": "한국전력기술 등 경북혁신도시 3개 기관, ‘인권경영’ 확산 위해 뭉쳤다 - 에너지플랫폼뉴스",
-              "source_name": "'한국전력'",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB1a25vcTVoU1F6TWttZmdkVktPZEpsNkJ3b3l0NWJTSmNmYk9GZDNxZjhaN3MxRWlkV0VxZ0FhbDVqWlB1ZVBXNTBma0FRZ2p0eENSOEVDYWxLa1o5NlVock5GLWFPOGFZM3ZoMmlB0gFwQVVfeXFMTnVsU3Q4R0lTelBmYTc0MGRZdEhGdXlxUWRVRmdEOHVOM0JqbkRPNnhNMXVQQnhGUGlSc1kwVHNBNnl4VE9oZFhDbnN1Z3ZGVW9pdTNYblNMMk9UdkdqS0tRQzkwakhhVHdsYWZHTHJZZA?oc=5"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-71",
-          "rank_by_count": 71,
-          "name": "한국전력공사 중부건설본부, 화성시 궁평항 해안서 해양정화활동 실시",
-          "easy": "",
-          "quote": "한국전력공사 중부건설본부, 화성시 궁평항 해안서 해양정화활동 실시",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 57,
-              "title": "한국전력공사 중부건설본부, 화성시 궁평항 해안서 해양정화활동 실시 - 기호일보",
-              "source_name": "'한국전력'",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzR013S0hzWHRzbXJzbmd1LUdiUGl2a2ZrVzVTNWJSTUJ2NE0yclpLVVdFQXViSTZJRHdjMDFoeHVDa3ZKRGM2RERLenVnMExjcVNuaXFpTmY2U3dRN0djOXNlZ1pSTjlsbEtrNFdxZw?oc=5"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-72",
-          "rank_by_count": 72,
-          "name": "\"디지털 정보격차 해소\"…한국전력·초록우산, 취약계층에 PC 전달",
-          "easy": "",
-          "quote": "\"디지털 정보격차 해소\"…한국전력·초록우산, 취약계층에 PC 전달",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 58,
-              "title": "\"디지털 정보격차 해소\"…한국전력·초록우산, 취약계층에 PC 전달 - 전남일보|진일보",
-              "source_name": "'한국전력'",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tdm1xSFBiOUNFOWI0emx6VXF2TndjT2xoM2llcUhZQU10Nk03WlRZYmhQSTA3SzNuMHp4dWFtX0l4UnNkOFhVTWl1dHFCWGFCQnhTc0JSSFdfZFczNXNzbGlHaWxsMEZxTTVoNUhsVQ?oc=5"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-73",
-          "rank_by_count": 73,
-          "name": "한국도로공사-한국전력기술-한국교통안전공단, ‘인권경영협의체’ 발족",
-          "easy": "",
-          "quote": "한국도로공사-한국전력기술-한국교통안전공단, ‘인권경영협의체’ 발족",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 62,
-              "title": "한국도로공사-한국전력기술-한국교통안전공단, ‘인권경영협의체’ 발족 - 뉴스밴드",
-              "source_name": "'한국전력'",
-              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtc3FKRXowaU5Gb0w4TjhYRzVjOHk0bnVEdS1jY3VMVnlqb3JxMFo5SUtXQXFxalhhZDFFZEVfbG9NdkZvUTBaM3VIb2UxMUFoWjZTZmFfR3owZnA3dzJhWkxHN1BGeUk2?oc=5"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-74",
-          "rank_by_count": 74,
-          "name": "[AI전력 질주]AI 전력 수요 타고…TIGER 전력기기 ETF 개인 순매수 7천억 돌파",
-          "easy": "",
-          "quote": "[AI전력 질주]AI 전력 수요 타고…TIGER 전력기기 ETF 개인 순매수 7천억 돌파",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 74,
-              "title": "[AI전력 질주]AI 전력 수요 타고…TIGER 전력기기 ETF 개인 순매수 7천억 돌파 - 전국뉴스",
-              "source_name": "'변압기 수출'",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qeDQyRkg5TER1Wjk2RklQMi1PYU5IeXdja1pBVVBvSm5MeVB6QnFFUDJXTWFhVldvVEc4QzV3M0RfZFBrZ1RfUjR0eFBDV2kySnBWWGNpTkNUVjhrVHNOVEs2Nk9BSEFTQjBhUEJoU3k?oc=5"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-75",
-          "rank_by_count": 75,
-          "name": "양병내 KTC 원장 \"K전력기기 수출 호황…시험·인증 인프라도 늘려야\"",
-          "easy": "",
-          "quote": "양병내 KTC 원장 \"K전력기기 수출 호황…시험·인증 인프라도 늘려야\"",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 77,
-              "title": "양병내 KTC 원장 \"K전력기기 수출 호황…시험·인증 인프라도 늘려야\" - 한국경제",
-              "source_name": "'변압기 수출'",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vYlp1WEZ0OUY2S1htRmVVZExXUG80bkU4YzhEc0wzLVVZQ1ZmY0dPRWdjRzlKMVpwSHdhUWszVzM5SU5lQnZ3QllJOXh1SG1mQTB0OTNJSVM5QQ?oc=5"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-76",
-          "rank_by_count": 76,
-          "name": "산업 전기화·데이터센터 확산…K-전력기기 5년새 2배 껑충",
-          "easy": "",
-          "quote": "산업 전기화·데이터센터 확산…K-전력기기 5년새 2배 껑충",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 78,
-              "title": "산업 전기화·데이터센터 확산…K-전력기기 5년새 2배 껑충 - 중기이코노미",
-              "source_name": "'변압기 수출'",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLNHBjUlJPVUhfTEZGVS1Sckd3UmNUaEpiOHdHdTdadVI2RV9DNmFIUS1CNkRmcVRHY05jUW9mb2ZGOGJhMW1IMGNISGNnMG1LTjBCNDBhVmFQaUk5RDk5REZvSy1LRmk2RHc?oc=5"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-77",
-          "rank_by_count": 77,
-          "name": "반도체 겨울 오나…\"2029년 SK하이닉스 이익 91% 급감할 수도\"",
-          "easy": "",
-          "quote": "반도체 겨울 오나…\"2029년 SK하이닉스 이익 91% 급감할 수도\"",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 88,
-              "title": "반도체 겨울 오나…\"2029년 SK하이닉스 이익 91% 급감할 수도\" - 뉴스핌",
-              "source_name": "'SK하이닉스'",
-              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KWmF2UXozalJFQ211T0FkanNrMHZ3N0lHbGl6RWJ5TFJoZ0ltbmpOc21IYkpHZWctQzJxMDlCOHU0V0I0a2l6N1pGTjRrZ3NGclZuOXJkanVGSW1x?oc=5"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-78",
-          "rank_by_count": 78,
-          "name": "증시의 ‘버팀목’ SK하이닉스 자사주 매입 85% 끝나…외국인·개인 매도 속 수급 공백 우려",
-          "easy": "",
-          "quote": "증시의 ‘버팀목’ SK하이닉스 자사주 매입 85% 끝나…외국인·개인 매도 속 수급 공백 우려",
+          "quote": "[속보] SK하이닉스 -8%‘ 털썩’…코스피 5%대 급락 마감",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 89,
-              "title": "증시의 ‘버팀목’ SK하이닉스 자사주 매입 85% 끝나…외국인·개인 매도 속 수급 공백 우려 - 조선일보",
+              "title": "[속보] SK하이닉스 -8%‘ 털썩’…코스피 5%대 급락 마감 - 서울신문",
               "source_name": "'SK하이닉스'",
-              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSV9LSUh3Uk9sRHo5ZDIzeGZRc1FlLUdtR3RmRzJyRmZXS3d0ZEhOSzdTT2F6dWpvbU55QzlqWlE2TW9lYTRpYU5DVFg0MXhWS1YwNmVBX1VMU1lrVGNOX05FZ3JKX0ZEUGU5ZlJvZk5CU2hYU3hNbVRDRXNGcUo4Sg?oc=5"
+              "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5jRElKQmpQRDhBV2ExZEJWUUFWRkVXN0xYSXV0dlJFeXVuSFRjQXFoc0Y3QTl1SEM5cEdxY2tCa1RrdGpPazhlWWFjSzhKN0ZaRDE5LTNzb0NQd1FDRDNXRmw5YU1TNHRKUVpodl81MmpWUzM1a2pVeWdzSFd4Zw?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "AI 투자 자금경색 및 증시 급락",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-11",
+          "rank_by_count": 11,
+          "name": "국고채 금리 위험회피 속 하락…AI 투자 불안에 증시 급락(종합)",
+          "easy": "",
+          "quote": "국고채 금리 위험회피 속 하락…AI 투자 불안에 증시 급락(종합)",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 1305,
+              "title": "국고채 금리 위험회피 속 하락…AI 투자 불안에 증시 급락(종합)",
+              "source_name": "연합뉴스 경제",
+              "link": "https://www.yna.co.kr/view/AKR20261211142451008"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "AI 투자 자금경색 및 증시 급락",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-12",
+          "rank_by_count": 12,
+          "name": "코스피, 인공지능 ‘돈가뭄’ 공포에 파랗게 질렸다…SK하이닉스 8%대 폭락",
+          "easy": "코스피가 5.36% 급락하면서 5,064로 마감했는데요, 인공지능 돈가뭄 공포와 미국 긴축 및 AI 부채 우려가 겹쳤기 때문이라는 겁니다. 그게 뭔 소리냐면 시장 전체가 자금 조달 우려에 휩싸였다는 말이에요. 삼성전자가 5%에서 5.9% 내렸고 SK하이닉스는 7%에서 8.1%까지 급락했습니다.",
+          "quote": "코스피, 인공지능 ‘돈가뭄’ 공포에 파랗게 질렸다…SK하이닉스 8%대 폭락",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 86,
+              "title": "코스피, 인공지능 ‘돈가뭄’ 공포에 파랗게 질렸다…SK하이닉스 8%대 폭락 - 한겨레",
+              "source_name": "'SK하이닉스'",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JNWV1d18zMDI0RW11aU5lcVdwR1U4X1Vsb04zMDF2UTduWDdTdkhYc1pFQ1J2XzVTNlNuSVowd0RCTk5HY3dPeHkzS0ZjNHgyaU1MM1NlVWJGbGZ4cTZaQVJpTFIyUk9ObFU5Qzhtem1TZw?oc=5"
+            }
+          ],
+          "flags": [
+            "쉬운 요약 = 고른 뒤 채움(합친 제목 기준)"
+          ],
+          "unlumped_from": "AI 투자 자금경색 및 증시 급락",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-13",
+          "rank_by_count": 13,
+          "name": "AI 위기에 짓눌린 K반도체株 … 외국인 5주만에 순매도 최대",
+          "easy": "",
+          "quote": "AI 위기에 짓눌린 K반도체株 … 외국인 5주만에 순매도 최대",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 1258,
+              "title": "AI 위기에 짓눌린 K반도체株 … 외국인 5주만에 순매도 최대",
+              "source_name": "매일경제 증권",
+              "link": "https://www.mk.co.kr/news/stock/12232247"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "AI 투자 자금경색 및 증시 급락",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-14",
+          "rank_by_count": 14,
+          "name": "고물가에 또 불거진 AI 자금경색 우려 … 연말 반등 열쇠는 23일 PCE",
+          "easy": "",
+          "quote": "고물가에 또 불거진 AI 자금경색 우려 … 연말 반등 열쇠는 23일 PCE",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 1275,
+              "title": "고물가에 또 불거진 AI 자금경색 우려 … 연말 반등 열쇠는 23일 PCE",
+              "source_name": "매일경제 증권",
+              "link": "https://www.mk.co.kr/news/stock/12231756"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "AI 투자 자금경색 및 증시 급락",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-15",
+          "rank_by_count": 15,
+          "name": "“내 주식 녹아내린 이유였네”…AI 데이터센터 곳곳서 공사중단",
+          "easy": "",
+          "quote": "“내 주식 녹아내린 이유였네”…AI 데이터센터 곳곳서 공사중단",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 1255,
+              "title": "“내 주식 녹아내린 이유였네”…AI 데이터센터 곳곳서 공사중단",
+              "source_name": "매일경제 증권",
+              "link": "https://www.mk.co.kr/news/world/12232318"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "AI 투자 자금경색 및 증시 급락",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-16",
+          "rank_by_count": 16,
+          "name": "'검은 금요일'…코스피, AI 자금 조달 우려에 5.36% 급락 5,064(종합)",
+          "easy": "",
+          "quote": "'검은 금요일'…코스피, AI 자금 조달 우려에 5.36% 급락 5,064(종합)",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 1329,
+              "title": "'검은 금요일'…코스피, AI 자금 조달 우려에 5.36% 급락 5,064(종합)",
+              "source_name": "연합뉴스 마켓+",
+              "link": "https://www.yna.co.kr/view/AKR20261211125051008"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "AI 투자 자금경색 및 증시 급락",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-17",
+          "rank_by_count": 17,
+          "name": "AI 투자 불안에 코스피 ‘와르르’…5%대 폭락에 5000선도 ‘위태’",
+          "easy": "",
+          "quote": "AI 투자 불안에 코스피 ‘와르르’…5%대 폭락에 5000선도 ‘위태’",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 1265,
+              "title": "AI 투자 불안에 코스피 ‘와르르’…5%대 폭락에 5000선도 ‘위태’",
+              "source_name": "매일경제 증권",
+              "link": "https://www.mk.co.kr/news/stock/12232020"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "AI 투자 자금경색 및 증시 급락",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-18",
+          "rank_by_count": 18,
+          "name": "미국 텍사스 AI 개발사업 18건 제동…데이터센터 전력 부족에 투자 불안 확산",
+          "easy": "",
+          "quote": "미국 텍사스 AI 개발사업 18건 제동…데이터센터 전력 부족에 투자 불안 확산",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 136,
+              "title": "미국 텍사스 AI 개발사업 18건 제동…데이터센터 전력 부족에 투자 불안 확산 - 제민일보",
+              "source_name": "'데이터센터 전력'",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9OSzNaVVFDcWlkd09URGZPWEJvd1B3N1ZxVlFyMlhWeXRCY2tXX0VqbmFxZ09pS2FLY0N2S0t6ZWlKN1dNX3RnRnpfTm9yYkNhelJ4LXBNZWNDbnhZSGc4RTFmeF9uWnM?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "AI 투자 자금경색 및 증시 급락",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-19",
+          "rank_by_count": 19,
+          "name": "삼성전자 주가 5%·SK하이닉스 7% 털렸다…사이드카",
+          "easy": "",
+          "quote": "삼성전자 주가 5%·SK하이닉스 7% 털렸다…사이드카",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 91,
+              "title": "삼성전자 주가 5%·SK하이닉스 7% 털렸다…사이드카 - 코인리더스",
+              "source_name": "'SK하이닉스'",
+              "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE12VUhGalpQOXFyd3picnBuNGNucG1JMW01bVlIQ05lVzJTbWFVdUZKN0l1OERJbkVlODkxUEZRRlZiOGQ0cmF3a3FR?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "AI 투자 자금경색 및 증시 급락",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-20",
+          "rank_by_count": 20,
+          "name": "신기술 제품 구매 2배로 늘린 한전KPS…대통령 표창",
+          "easy": "",
+          "quote": "신기술 제품 구매 2배로 늘린 한전KPS…대통령 표창",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 6,
+              "title": "신기술 제품 구매 2배로 늘린 한전KPS…대통령 표창",
+              "source_name": "전기신문",
+              "link": "https://www.electimes.com/news/articleView.html?idxno=375984"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-79",
-          "rank_by_count": 79,
-          "name": "SK하이닉스, 日 예비 반도체 인재에 개발 노하우 전한다",
+          "id": "e261212-21",
+          "rank_by_count": 21,
+          "name": "집단에너지 35년, 새로운 도약…열에너지 대전환 '주역' 다짐",
           "easy": "",
-          "quote": "SK하이닉스, 日 예비 반도체 인재에 개발 노하우 전한다",
+          "quote": "집단에너지 35년, 새로운 도약…열에너지 대전환 '주역' 다짐",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 7,
+              "title": "집단에너지 35년, 새로운 도약…열에너지 대전환 '주역' 다짐",
+              "source_name": "전기신문",
+              "link": "https://www.electimes.com/news/articleView.html?idxno=375976"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-22",
+          "rank_by_count": 22,
+          "name": "AI 도입 효과 따져보니…중부발전, AX 성과공유회 개최",
+          "easy": "",
+          "quote": "AI 도입 효과 따져보니…중부발전, AX 성과공유회 개최",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 8,
+              "title": "AI 도입 효과 따져보니…중부발전, AX 성과공유회 개최",
+              "source_name": "전기신문",
+              "link": "https://www.electimes.com/news/articleView.html?idxno=375982"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-23",
+          "rank_by_count": 23,
+          "name": "가스공사, 대구 방천리 매립가스로 수소·고체탄소 생산 추진",
+          "easy": "",
+          "quote": "가스공사, 대구 방천리 매립가스로 수소·고체탄소 생산 추진",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 9,
+              "title": "가스공사, 대구 방천리 매립가스로 수소·고체탄소 생산 추진",
+              "source_name": "전기신문",
+              "link": "https://www.electimes.com/news/articleView.html?idxno=375977"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-24",
+          "rank_by_count": 24,
+          "name": "겨울철 재난 대비…한수원·기후부·산업부 머리 맞댔다",
+          "easy": "",
+          "quote": "겨울철 재난 대비…한수원·기후부·산업부 머리 맞댔다",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 10,
+              "title": "겨울철 재난 대비…한수원·기후부·산업부 머리 맞댔다",
+              "source_name": "전기신문",
+              "link": "https://www.electimes.com/news/articleView.html?idxno=375981"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-25",
+          "rank_by_count": 25,
+          "name": "AI로 발전소 고장 24건 막았다…서부발전 ESG 대상",
+          "easy": "",
+          "quote": "AI로 발전소 고장 24건 막았다…서부발전 ESG 대상",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 11,
+              "title": "AI로 발전소 고장 24건 막았다…서부발전 ESG 대상",
+              "source_name": "전기신문",
+              "link": "https://www.electimes.com/news/articleView.html?idxno=375980"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-26",
+          "rank_by_count": 26,
+          "name": "에코프로, 젊은 과학자상 시상…에너지·환경 분야 연구자 2명 선정",
+          "easy": "",
+          "quote": "에코프로, 젊은 과학자상 시상…에너지·환경 분야 연구자 2명 선정",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 15,
+              "title": "에코프로, 젊은 과학자상 시상…에너지·환경 분야 연구자 2명 선정",
+              "source_name": "전기신문",
+              "link": "https://www.electimes.com/news/articleView.html?idxno=375974"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-27",
+          "rank_by_count": 27,
+          "name": "“미래 건설 인재들에게 실무 경험 제공”…삼표그룹, 대학생 산학투어 진행",
+          "easy": "",
+          "quote": "“미래 건설 인재들에게 실무 경험 제공”…삼표그룹, 대학생 산학투어 진행",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 16,
+              "title": "“미래 건설 인재들에게 실무 경험 제공”…삼표그룹, 대학생 산학투어 진행",
+              "source_name": "전기신문",
+              "link": "https://www.electimes.com/news/articleView.html?idxno=375972"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-28",
+          "rank_by_count": 28,
+          "name": "김동철 한전 사장, 대한전기학회 특별공로상 수상",
+          "easy": "",
+          "quote": "김동철 한전 사장, 대한전기학회 특별공로상 수상",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 17,
+              "title": "김동철 한전 사장, 대한전기학회 특별공로상 수상",
+              "source_name": "전기신문",
+              "link": "https://www.electimes.com/news/articleView.html?idxno=375971"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-29",
+          "rank_by_count": 29,
+          "name": "4MW급 공급 확대 이어 6MW급 개발 박차...유니슨, 육상풍력 공공트랙 공략 본격화",
+          "easy": "",
+          "quote": "4MW급 공급 확대 이어 6MW급 개발 박차...유니슨, 육상풍력 공공트랙 공략 본격화",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 19,
+              "title": "4MW급 공급 확대 이어 6MW급 개발 박차...유니슨, 육상풍력 공공트랙 공략 본격화",
+              "source_name": "전기신문",
+              "link": "https://www.electimes.com/news/articleView.html?idxno=375970"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-30",
+          "rank_by_count": 30,
+          "name": "현대차그룹, 5년간 8.5조원 투입…협력사 미래차 전환 지원",
+          "easy": "",
+          "quote": "현대차그룹, 5년간 8.5조원 투입…협력사 미래차 전환 지원",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 21,
+              "title": "현대차그룹, 5년간 8.5조원 투입…협력사 미래차 전환 지원",
+              "source_name": "전기신문",
+              "link": "https://www.electimes.com/news/articleView.html?idxno=375969"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-31",
+          "rank_by_count": 31,
+          "name": "산업교육연구소, 3차 BESS 중앙계약시장 제도 변화와 기업 대응전략 세미나 개최",
+          "easy": "",
+          "quote": "산업교육연구소, 3차 BESS 중앙계약시장 제도 변화와 기업 대응전략 세미나 개최",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 23,
+              "title": "산업교육연구소, 3차 BESS 중앙계약시장 제도 변화와 기업 대응전략 세미나 개최",
+              "source_name": "전기신문",
+              "link": "https://www.electimes.com/news/articleView.html?idxno=375966"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-32",
+          "rank_by_count": 32,
+          "name": "배터리협회 “14억대 비위 의혹 적발”...산업부, 별도 감사",
+          "easy": "",
+          "quote": "배터리협회 “14억대 비위 의혹 적발”...산업부, 별도 감사",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 24,
+              "title": "배터리협회 “14억대 비위 의혹 적발”...산업부, 별도 감사",
+              "source_name": "전기신문",
+              "link": "https://www.electimes.com/news/articleView.html?idxno=375965"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-33",
+          "rank_by_count": 33,
+          "name": "TS, 전기차 배터리 불나면 감지·경고·진압까지…실차로 검증",
+          "easy": "",
+          "quote": "TS, 전기차 배터리 불나면 감지·경고·진압까지…실차로 검증",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 25,
+              "title": "TS, 전기차 배터리 불나면 감지·경고·진압까지…실차로 검증",
+              "source_name": "전기신문",
+              "link": "https://www.electimes.com/news/articleView.html?idxno=375963"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-34",
+          "rank_by_count": 34,
+          "name": "Apollo·CVC, Melrose Industries 일부 사업 인수 제안 검토",
+          "easy": "",
+          "quote": "Apollo·CVC, Melrose Industries 일부 사업 인수 제안 검토",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 26,
+              "title": "Apollo·CVC, Melrose Industries 일부 사업 인수 제안 검토",
+              "source_name": "인베스팅 주식",
+              "link": "https://kr.investing.com/news/stock-market-news/article-2208062"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-35",
+          "rank_by_count": 35,
+          "name": "제프리스 선정, 미국 소프트웨어 주목 종목 5선",
+          "easy": "",
+          "quote": "제프리스 선정, 미국 소프트웨어 주목 종목 5선",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 30,
+              "title": "제프리스 선정, 미국 소프트웨어 주목 종목 5선",
+              "source_name": "인베스팅 주식",
+              "link": "https://kr.investing.com/news/stock-market-news/article-2208041"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-36",
+          "rank_by_count": 36,
+          "name": "Citi 설문 “2027년까지 심장 전기생리학 시장 점유율 변화 전망”",
+          "easy": "",
+          "quote": "Citi 설문 “2027년까지 심장 전기생리학 시장 점유율 변화 전망”",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 31,
+              "title": "Citi 설문 “2027년까지 심장 전기생리학 시장 점유율 변화 전망”",
+              "source_name": "인베스팅 주식",
+              "link": "https://kr.investing.com/news/stock-market-news/article-2208036"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-37",
+          "rank_by_count": 37,
+          "name": "Moody’s, 부채 축소에 Wolverine World Wide 등급 전망 ‘긍정적’ 상향",
+          "easy": "",
+          "quote": "Moody’s, 부채 축소에 Wolverine World Wide 등급 전망 ‘긍정적’ 상향",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 33,
+              "title": "Moody’s, 부채 축소에 Wolverine World Wide 등급 전망 ‘긍정적’ 상향",
+              "source_name": "인베스팅 주식",
+              "link": "https://kr.investing.com/news/stock-market-news/article-2208022"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-38",
+          "rank_by_count": 38,
+          "name": "Nuvation Bio 주가 약 5% 상승…EU 자문위, 폐암 치료제 승인 권고",
+          "easy": "",
+          "quote": "Nuvation Bio 주가 약 5% 상승…EU 자문위, 폐암 치료제 승인 권고",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 35,
+              "title": "Nuvation Bio 주가 약 5% 상승…EU 자문위, 폐암 치료제 승인 권고",
+              "source_name": "인베스팅 주식",
+              "link": "https://kr.investing.com/news/stock-market-news/article-2208011"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-39",
+          "rank_by_count": 39,
+          "name": "브라질 11월 IPCA 물가상승률 0.36%로 예상 웃돌아",
+          "easy": "",
+          "quote": "브라질 11월 IPCA 물가상승률 0.36%로 예상 웃돌아",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 36,
+              "title": "브라질 11월 IPCA 물가상승률 0.36%로 예상 웃돌아",
+              "source_name": "인베스팅 경제",
+              "link": "https://kr.investing.com/news/economic-indicators/article-93CH-2207698"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-40",
+          "rank_by_count": 40,
+          "name": "브라질 10월 경제활동 0.1% 증가…예상치 하회",
+          "easy": "",
+          "quote": "브라질 10월 경제활동 0.1% 증가…예상치 하회",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 37,
+              "title": "브라질 10월 경제활동 0.1% 증가…예상치 하회",
+              "source_name": "인베스팅 경제",
+              "link": "https://kr.investing.com/news/economic-indicators/article-93CH-2207697"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-41",
+          "rank_by_count": 41,
+          "name": "영란은행, 다음 주 금리 올릴까? 뱅크오브아메리카 전망",
+          "easy": "",
+          "quote": "영란은행, 다음 주 금리 올릴까? 뱅크오브아메리카 전망",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 38,
+              "title": "영란은행, 다음 주 금리 올릴까? 뱅크오브아메리카 전망",
+              "source_name": "인베스팅 경제",
+              "link": "https://kr.investing.com/news/economic-indicators/article-2207475"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-42",
+          "rank_by_count": 42,
+          "name": "영란은행 “영국 성장세 완만…물가 압력은 여전”",
+          "easy": "",
+          "quote": "영란은행 “영국 성장세 완만…물가 압력은 여전”",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 39,
+              "title": "영란은행 “영국 성장세 완만…물가 압력은 여전”",
+              "source_name": "인베스팅 경제",
+              "link": "https://kr.investing.com/news/economic-indicators/article-93CH-2207459"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-43",
+          "rank_by_count": 43,
+          "name": "이탈리아 10월 산업생산 전월 대비 0.2% 증가…예상 웃돌아",
+          "easy": "",
+          "quote": "이탈리아 10월 산업생산 전월 대비 0.2% 증가…예상 웃돌아",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 40,
+              "title": "이탈리아 10월 산업생산 전월 대비 0.2% 증가…예상 웃돌아",
+              "source_name": "인베스팅 경제",
+              "link": "https://kr.investing.com/news/economic-indicators/article-93CH-2207437"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-44",
+          "rank_by_count": 44,
+          "name": "프랑스 11월 소비자물가, 전월 대비 0.7% 하락·전년 대비 2.8% 상승",
+          "easy": "",
+          "quote": "프랑스 11월 소비자물가, 전월 대비 0.7% 하락·전년 대비 2.8% 상승",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 41,
+              "title": "프랑스 11월 소비자물가, 전월 대비 0.7% 하락·전년 대비 2.8% 상승",
+              "source_name": "인베스팅 경제",
+              "link": "https://kr.investing.com/news/economic-indicators/article-93CH-2207382"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-45",
+          "rank_by_count": 45,
+          "name": "스웨덴 11월 물가상승률 1.9%…중앙은행 목표치 근접",
+          "easy": "",
+          "quote": "스웨덴 11월 물가상승률 1.9%…중앙은행 목표치 근접",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 42,
+              "title": "스웨덴 11월 물가상승률 1.9%…중앙은행 목표치 근접",
+              "source_name": "인베스팅 경제",
+              "link": "https://kr.investing.com/news/economic-indicators/article-93CH-2207360"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-46",
+          "rank_by_count": 46,
+          "name": "튀르키예 10월 경상수지 흑자 10억4300만 달러로 축소",
+          "easy": "",
+          "quote": "튀르키예 10월 경상수지 흑자 10억4300만 달러로 축소",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 43,
+              "title": "튀르키예 10월 경상수지 흑자 10억4300만 달러로 축소",
+              "source_name": "인베스팅 경제",
+              "link": "https://kr.investing.com/news/economic-indicators/article-93CH-2207359"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-47",
+          "rank_by_count": 47,
+          "name": "영국 10월 GDP 정체…서비스업 부진 속 AI 관련 업종이 성장 뒷받침",
+          "easy": "",
+          "quote": "영국 10월 GDP 정체…서비스업 부진 속 AI 관련 업종이 성장 뒷받침",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 44,
+              "title": "영국 10월 GDP 정체…서비스업 부진 속 AI 관련 업종이 성장 뒷받침",
+              "source_name": "인베스팅 경제",
+              "link": "https://kr.investing.com/news/economic-indicators/article-2207340"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-48",
+          "rank_by_count": 48,
+          "name": "캐나다달러, 20개월 만의 최저치 부근…연준 추가 금리 인상 전망에 달러 강세",
+          "easy": "",
+          "quote": "캐나다달러, 20개월 만의 최저치 부근…연준 추가 금리 인상 전망에 달러 강세",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 46,
+              "title": "캐나다달러, 20개월 만의 최저치 부근…연준 추가 금리 인상 전망에 달러 강세",
+              "source_name": "인베스팅 외환",
+              "link": "https://kr.investing.com/news/forex-news/article-2207761"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-49",
+          "rank_by_count": 49,
+          "name": "Citi, 캐나다 중앙은행의 비둘기파적 결정과 높은 미국 CPI에 USD/CAD 매수 권고",
+          "easy": "",
+          "quote": "Citi, 캐나다 중앙은행의 비둘기파적 결정과 높은 미국 CPI에 USD/CAD 매수 권고",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 47,
+              "title": "Citi, 캐나다 중앙은행의 비둘기파적 결정과 높은 미국 CPI에 USD/CAD 매수 권고",
+              "source_name": "인베스팅 외환",
+              "link": "https://kr.investing.com/news/forex-news/article-2207759"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-50",
+          "rank_by_count": 50,
+          "name": "Citi “위험자산 회피에 호주달러 추가 하락 가능”",
+          "easy": "",
+          "quote": "Citi “위험자산 회피에 호주달러 추가 하락 가능”",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 48,
+              "title": "Citi “위험자산 회피에 호주달러 추가 하락 가능”",
+              "source_name": "인베스팅 외환",
+              "link": "https://kr.investing.com/news/forex-news/article-93CH-2207483"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-51",
+          "rank_by_count": 51,
+          "name": "AI 투자 자금 우려에 안전자산 선호…세계 국채 가격 상승",
+          "easy": "",
+          "quote": "AI 투자 자금 우려에 안전자산 선호…세계 국채 가격 상승",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 49,
+              "title": "AI 투자 자금 우려에 안전자산 선호…세계 국채 가격 상승",
+              "source_name": "인베스팅 외환",
+              "link": "https://kr.investing.com/news/forex-news/article-2207299"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-52",
+          "rank_by_count": 52,
+          "name": "달러, 21개월 최고치 아래로 후퇴…7주 연속 상승은 눈앞",
+          "easy": "",
+          "quote": "달러, 21개월 최고치 아래로 후퇴…7주 연속 상승은 눈앞",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 50,
+              "title": "달러, 21개월 최고치 아래로 후퇴…7주 연속 상승은 눈앞",
+              "source_name": "인베스팅 외환",
+              "link": "https://kr.investing.com/news/forex-news/article-2207240"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-53",
+          "rank_by_count": 53,
+          "name": "한국전력기술 등 경북혁신도시 3개 기관, 인권존중 한목소리··· 인권경영 공동선언",
+          "easy": "",
+          "quote": "한국전력기술 등 경북혁신도시 3개 기관, 인권존중 한목소리··· 인권경영 공동선언",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 56,
+              "title": "한국전력기술 등 경북혁신도시 3개 기관, 인권존중 한목소리··· 인권경영 공동선언 - 일렉트릭파워",
+              "source_name": "'한국전력'",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1PdUc2QU5NYlAwcmxlc2FoUV9ZNm1HVVdPZGFQekF3emlBcjFkdkpTMkdwWmtDMGgtV0d4LTdfaUp3STlqeWR1T1pqNklOZG9VME5uS1puSjREUlRKeTJWdVFudXJ3dw?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-54",
+          "rank_by_count": 54,
+          "name": "한국전력공사, 공공기관 혁신성과 경진대회 최우수상",
+          "easy": "",
+          "quote": "한국전력공사, 공공기관 혁신성과 경진대회 최우수상",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 57,
+              "title": "한국전력공사, 공공기관 혁신성과 경진대회 최우수상 - 글로벌뉴스통신GNA",
+              "source_name": "'한국전력'",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBsdGJfRFFZZ3F4YUJnSnhtRko4T0xyODAxZkF1dUpkQ1R0SnpLQlFRR0J0bzFreUVjU0NhSFVXMkV6bnMyYWE4RlZ5TmdldlRXNk5iVVlfbnNZNXNWZmFNT09TcUQ4WVJNR1Fnc1JXc2Z6RjFf?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-55",
+          "rank_by_count": 55,
+          "name": "한국전력 김동철 사장, 대한전기학회 특별공로상…전력산업 위기 극복 공로",
+          "easy": "",
+          "quote": "한국전력 김동철 사장, 대한전기학회 특별공로상…전력산업 위기 극복 공로",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 58,
+              "title": "한국전력 김동철 사장, 대한전기학회 특별공로상…전력산업 위기 극복 공로 - 팍스경제TV",
+              "source_name": "'한국전력'",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jM01LQnc0UXduem1PbnRSckFMNC1xdVNCaV9OSUFoZlRxRXlodVN0LTB5WjNNd1RMOF93Y2lKQzZLb1R2aElCN25reGtaekFtY3BrMEFxQ0xQbDBTTDUwZlZwWWlrYXM?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-56",
+          "rank_by_count": 56,
+          "name": "[공기업 NOW] 한국전력·한국동서발전",
+          "easy": "",
+          "quote": "[공기업 NOW] 한국전력·한국동서발전",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 59,
+              "title": "[공기업 NOW] 한국전력·한국동서발전 - 위키리크스한국",
+              "source_name": "'한국전력'",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JajFoNzZsR3BnZ1YycTRQOXlsZDF6OVloRW56a0t3RVFVZWRMeDBvSWRxRU91R0tMT19oSEUxSVJOYl9MYng3MGJFMndHRVBSVjBiQ0FiUkZ0Z1pBQmx3Qkd0cU51VGFwRC1mZkM4X0w?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-57",
+          "rank_by_count": 57,
+          "name": "한국전력기술, 영월군 노인·장애인복지시설에 가습기 기탁",
+          "easy": "",
+          "quote": "한국전력기술, 영월군 노인·장애인복지시설에 가습기 기탁",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 60,
+              "title": "한국전력기술, 영월군 노인·장애인복지시설에 가습기 기탁 - 한국장애인신문",
+              "source_name": "'한국전력'",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tMFJTT29qR2hTd1FMVGpaYVBwQzItUHhWenRvZ3BFRFA1MVd5WktBZm53NXd1dC1GamI1a2lDb0pqYzg4YzZCLU5hWWFpNUpkVHBPRXVnOFlIVXc1a1NUMHp5MUhhZC14UHg2aG9BN3NsZV9ESnfSAXhBVV95cUxNQ3RtMVlVODVJOWxWdkVRVXI5aFRsclN5RDE3V3hSdC0xY1lXNGNzQzI3RlM1S0ltUllJWDBqNjFUWnhuUGZDamJEcHdJcUF6SHg4Y2o1QV9Yc1NLaDA5cF9qZlNKeTA1VXdITVZmWmg2TE9aYnpSQnY?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-58",
+          "rank_by_count": 58,
+          "name": "한전 전력연구원, 대전 나눔명문기업 35호 가입",
+          "easy": "",
+          "quote": "한전 전력연구원, 대전 나눔명문기업 35호 가입",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 61,
+              "title": "한전 전력연구원, 대전 나눔명문기업 35호 가입 - 뉴스핌",
+              "source_name": "'한국전력'",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kVG9Ubk9ZYWU4TUJleGppa0NlTjNnT3cyLVhsU3FlOWxaNm11Qlh0NVp4ZUJLVGxtWFUwVUdkV05Mb0NjNFpqbnE1RmlzeHNXRXFvejN2dGZWcnc2?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-59",
+          "rank_by_count": 59,
+          "name": "한국전력, 비용 부담에도 원전 비중 확대에 실적 반등 기대-현대차",
+          "easy": "",
+          "quote": "한국전력, 비용 부담에도 원전 비중 확대에 실적 반등 기대-현대차",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 63,
+              "title": "한국전력, 비용 부담에도 원전 비중 확대에 실적 반등 기대-현대차 - 인포스탁데일리",
+              "source_name": "'한국전력'",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOd1R4NDNpbnZMZnFTZDQ0U1lTU3JTU25iVEFVeXhOYWloOUE4cXpwY0JHRmhEaVQxcG5GVFptMTNIM0lZYVNsd09ka1pNOXlBNEhLUzBSdWNURHFSUllaSFp6VkNEQzAzX25vbVJKbjRVcHBzUmc?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-60",
+          "rank_by_count": 60,
+          "name": "[분석] 전력망 건설, 주민 갈등 넘어 소득 창출로…지역 상생형 에너지 전환 본격화",
+          "easy": "",
+          "quote": "[분석] 전력망 건설, 주민 갈등 넘어 소득 창출로…지역 상생형 에너지 전환 본격화",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 64,
+              "title": "[분석] 전력망 건설, 주민 갈등 넘어 소득 창출로…지역 상생형 에너지 전환 본격화 - 에너지데일리",
+              "source_name": "'전력망 송전선'",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1OVGRLYWdOS2JjUEkwSFViLWdTY0hPc0t5ZzgyRVVZWW9NWC1EMk9sTUMxRTBPQ3pfTThoN04tRWlVTXVrTjM5djJSdVNwNzNaa01lbjlKWjJLc2Z6c3Y3RHRVOTlPMzVMS1NxSkxrMURHUQ?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-61",
+          "rank_by_count": 61,
+          "name": "기후부, 전력망 건설 현장서 지역 상생 모델 가동",
+          "easy": "",
+          "quote": "기후부, 전력망 건설 현장서 지역 상생 모델 가동",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 67,
+              "title": "기후부, 전력망 건설 현장서 지역 상생 모델 가동 - ebiznews",
+              "source_name": "'전력망 송전선'",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3UXNUb21sM1lOUHJYeEZ5OEk3cmFwVENoQmtnOWtrbGx2VVA0ZFlBVml5WnRVaDJFd3NCS2JvZFp3Skhnb1RpQ0I0VGs3REZfaUlfOTJFSHFPeEQ0cVBFYjNjX1NnNWtLYURR?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-62",
+          "rank_by_count": 62,
+          "name": "Google DeepMind, 합성 전력망에서 밀리초 단위로 작동하는 도구 테스트",
+          "easy": "",
+          "quote": "Google DeepMind, 합성 전력망에서 밀리초 단위로 작동하는 도구 테스트",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 70,
+              "title": "Google DeepMind, 합성 전력망에서 밀리초 단위로 작동하는 도구 테스트 - Unite.AI",
+              "source_name": "'전력망 송전선'",
+              "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcmZaZ2RQRFY3ZkpSMm9VSXY1cEw3ZURwQTdWb0pScTJaSmh0Um1JSWpqeGMtTk1UX3owQXhDdjBHQlZyZ1VseWFSejdFc0UzTE5ZU0NUbWtVaXR3Ri0wQ0pDR2hWZFkzSERWd3ZLazdNcUNkVnAxSWNERTFONWlwZTVRVk0ycnZqcEdPOHhTLVBjZGhvSGc?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-63",
+          "rank_by_count": 63,
+          "name": "변압기 다음은 차단기···HD현대·효성, 유럽 3조원 시장 노린다",
+          "easy": "",
+          "quote": "변압기 다음은 차단기···HD현대·효성, 유럽 3조원 시장 노린다",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 72,
+              "title": "변압기 다음은 차단기···HD현대·효성, 유럽 3조원 시장 노린다 - 시사저널e",
+              "source_name": "'변압기 수출'",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TY2JLU0RoVnRQanNKRHVJLTZ5LS1LZEtuU1FrT2RZV3FKeThmWGNxNGlJbW03dC1XSm9JZ0J2REV2SUw3V19rdk1nRnAzd0ZzRlNodXdwZVBWcWtlUU9OWmIxVjNkWWIxVkZnemhtemp1UURtOEHSAXZBVV95cUxOU2NiS1NEaFZ0UGpzSkR1SS02eS0tS2RLblNRa09kWVdxSnk4ZlhjcTRpSW1tN3QtV0pvSWdCdkRFdklMN1dfa3ZNZ0ZwM3dGc0ZTaHV3cGVQVnFrZVFPTlpiMVYzZFliMVZGZ3pobXpqdVFEbThB?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-64",
+          "rank_by_count": 64,
+          "name": "[중국 특징주] 中 금배전공, 5600억원대 변압기 권선용 전선 수주",
+          "easy": "",
+          "quote": "[중국 특징주] 中 금배전공, 5600억원대 변압기 권선용 전선 수주",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 73,
+              "title": "[중국 특징주] 中 금배전공, 5600억원대 변압기 권선용 전선 수주 - 뉴스핌",
+              "source_name": "'변압기 수출'",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1qZ3ZNeG5RejdsMmd3N3JibXh4dkE1dFFHY0psSmJqNTlZNFEwcWlta25wWHNwY0ZQSU1LbzRFMjJGM2dSdk90dEo1b0F3UUR2c0E3VDgwOHdDdDlQ?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-65",
+          "rank_by_count": 65,
+          "name": "AI데이터센터發 전력수요, 한중 변압기株 동반 강세",
+          "easy": "",
+          "quote": "AI데이터센터發 전력수요, 한중 변압기株 동반 강세",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 74,
+              "title": "AI데이터센터發 전력수요, 한중 변압기株 동반 강세 - kmjournal",
+              "source_name": "'변압기 수출'",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hckU5OWhpdWtXN0kzRWppWTd6ejhGb3c0UEViYmhTZklKQW1odksyUEx5eElabi1UUk5JT3VMTGNtTVhPazcwbjZUMU42SlpkRDBOSmhEVVRLeGRNNFJld3VJYjUzVmNUNnRF?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-66",
+          "rank_by_count": 66,
+          "name": "HBM 넘는 반도체 호황…SK하이닉스, 범용 메모리 공장도 말레이에 건설",
+          "easy": "",
+          "quote": "HBM 넘는 반도체 호황…SK하이닉스, 범용 메모리 공장도 말레이에 건설",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 78,
+              "title": "HBM 넘는 반도체 호황…SK하이닉스, 범용 메모리 공장도 말레이에 건설 - 뉴스핌",
+              "source_name": "'HBM 반도체'",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVYUQ3VnFRUDVDaC1fZW85eDZpM19qMkZFZHBSVW45dGtIXy1yMURUX2s3ZTU1R0FVd3FwSUxtNlotYkJ1Yk5fREZLblpHNVVJSWhQQXFBVDhYUjBM?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-67",
+          "rank_by_count": 67,
+          "name": "中 굴기에도 HBM은 여전히 삼성·SK…'양산 격차' 뚜렷",
+          "easy": "",
+          "quote": "中 굴기에도 HBM은 여전히 삼성·SK…'양산 격차' 뚜렷",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 79,
+              "title": "中 굴기에도 HBM은 여전히 삼성·SK…'양산 격차' 뚜렷 - 블로터",
+              "source_name": "'HBM 반도체'",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hSFVRYnhhT01kcEhEZ0QtdVBsUnhIQTJ2Y3pIYjM1ODd3blpWVTU5MDZ4SGFDVE45N0JrallYWjFWZjlTRDg0Q0hqZlB6M3ZIQkMtOXc0TjBRNE9id0oyZ19EM3paemc40gFsQVVfeXFMTnFjNjc4a1VnRklQNHBsNDVWaW9XcWpDMDVHalAwbmYzZmZkcm9MVnZXcEhWaWNHMDEzbUdaYUtObElSNncyNTU3V1N0bHRIbzkwNmI0U05xQmRhcFRrVEhudTFjVmpHVHdTTWdU?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-68",
+          "rank_by_count": 68,
+          "name": "한미반도체 주가 6.81% 하락…LS증권, HBM 넘어 두 번째 성장동력 주목?",
+          "easy": "",
+          "quote": "한미반도체 주가 6.81% 하락…LS증권, HBM 넘어 두 번째 성장동력 주목?",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 80,
+              "title": "한미반도체 주가 6.81% 하락…LS증권, HBM 넘어 두 번째 성장동력 주목? - CBC뉴스",
+              "source_name": "'HBM 반도체'",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51anNNU25kdmxTNGNydHE4QVNBQmQ4ODA0SHJqclZuNV9HV3VpMEtwYjJQVFJrMUhVWk1rYURKeTdIcEc4RkhCSG1yclBzN0VYdmRNRllHZGw2eVhSeVVNV2xNU1ZrLWEx?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-69",
+          "rank_by_count": 69,
+          "name": "中 반도체, 삼성 턱밑까지…HBM 수율 40%보다 무서운 물량",
+          "easy": "",
+          "quote": "中 반도체, 삼성 턱밑까지…HBM 수율 40%보다 무서운 물량",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 81,
+              "title": "中 반도체, 삼성 턱밑까지…HBM 수율 40%보다 무서운 물량 - 아주경제",
+              "source_name": "'HBM 반도체'",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zRVhuaXk1ZkhCa2Q1QXZJWTlJVkNWVkZVZTYzM1J5bEtBUWJSRTBqN3F2T21tWHlDNXJwWDJLdkNPTy1jX01MYXR6cWlJeHJBYm5yMUFUZGFwZ9IBWEFVX3lxTE9nLU5Fdk5VSzktTDJzdUVqTUZ5VGhtWEVNWlQybjdybExUWC1XMHd1Uld5MFJmVnJzZ3RPM2hYTnQ5MlNLRWZodUM0bWtTUEZLNG1jQU8xdHE?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-70",
+          "rank_by_count": 70,
+          "name": "제이케이시냅스, 차세대 HBM 공정용 핵심 소재 양산 체제 구축 완료",
+          "easy": "",
+          "quote": "제이케이시냅스, 차세대 HBM 공정용 핵심 소재 양산 체제 구축 완료",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 82,
+              "title": "제이케이시냅스, 차세대 HBM 공정용 핵심 소재 양산 체제 구축 완료 - 머니투데이",
+              "source_name": "'HBM 반도체'",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhVjIwMmdkY2NCMHg0bm1xVnEwQVBUNTFYTkpGRF9nekxUVVdGNm1Ea0N2VFlwOGNqSjltY09HNHBXNTBxcFV0UVJpVnBINjZ2VnZvY0RGQ0QwbFhHeE5lRU9oMmZnVTQt0gFuQVVfeXFMTVR0LXBBVmdUd2h6V2Zxak96dExaSllzLXQycC1FRTk2Z2lLZUxreTNXOGp2VUlsampHLTFhZ1B5TDVRSnN3bHFSOUV3RmNJQ1dzaGVrMGtpSUZzZVdJT09WWUh3Q000NmpHRGFjZ0E?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-71",
+          "rank_by_count": 71,
+          "name": "SK하이닉스 \"반도체 쌓는 패키징 집중\"…국내선 한화비전 ‘주목’",
+          "easy": "",
+          "quote": "SK하이닉스 \"반도체 쌓는 패키징 집중\"…국내선 한화비전 ‘주목’",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 83,
+              "title": "SK하이닉스 \"반도체 쌓는 패키징 집중\"…국내선 한화비전 ‘주목’ - 인사이트코리아",
+              "source_name": "'HBM 반도체'",
+              "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9seFhLLUtCVVVDS3hMM3prRWk3LTZJaHhjTWR1el9VUWIwemNsbHhsS1R1Qi00N281NFk0THg0aGlTejdWdUd5TkhzVkpDY3p3TzNJZm9FanhoSVBfWU1QVW9OYVBwaUJoalZFaFhVZElfV0Z3SkRv0gF3QVVfeXFMT2x4WEstS0JVVUNLeEwzemtFaTctNkloeGNNZHV6X1VRYjB6Y2xseGxLVHVCLTQ3bzU0WTRMeDRoaVN6N1Z1R3lOSHNWSkNjendPM0lmb0VqeGhJUF9ZTVBVb05hUHBpQmhqVkVoWFVkSV9XRndKRG8?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-72",
+          "rank_by_count": 72,
+          "name": "HBM은 韓·美, 범용은 동남아…삼전닉스, 메모리 생산지도 다시 그린다",
+          "easy": "",
+          "quote": "HBM은 韓·美, 범용은 동남아…삼전닉스, 메모리 생산지도 다시 그린다",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 84,
+              "title": "HBM은 韓·美, 범용은 동남아…삼전닉스, 메모리 생산지도 다시 그린다 - 에너지경제신문",
+              "source_name": "'HBM 반도체'",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PQzJJbW9RZS11WE1yUDRxb180a3ZyeWNucDRsYzZqRk1uZnhTQmJ0a3ZDU21iNHFsU1YzWXZ1b0hHOVduaXNJekpZNEhzTHZGSUh2ajdpbldXNVE?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-73",
+          "rank_by_count": 73,
+          "name": "SK하이닉스 HBM 점유율 44%로 하락…삼성 35%로 추격",
+          "easy": "",
+          "quote": "SK하이닉스 HBM 점유율 44%로 하락…삼성 35%로 추격",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 85,
+              "title": "SK하이닉스 HBM 점유율 44%로 하락…삼성 35%로 추격 - Counterpoint Research",
+              "source_name": "'HBM 반도체'",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBWMDBfbm4tX3FZVHJJSmV2TmtoSW11THBlTWZianhhLU1vZ2RSSXRRQm1hOVZNUGstVWFNaExJRlVHNkYwb2hPMERtRGZjR0JkSVJOODBvRTZBbll5cEtqaWttNnk1MlBQajRYRFZSSQ?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-74",
+          "rank_by_count": 74,
+          "name": "[ETF 시황] ETF도 직격탄…SK하이닉스 레버리지 16%↓",
+          "easy": "",
+          "quote": "[ETF 시황] ETF도 직격탄…SK하이닉스 레버리지 16%↓",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 88,
+              "title": "[ETF 시황] ETF도 직격탄…SK하이닉스 레버리지 16%↓ - 뉴스핌",
+              "source_name": "'SK하이닉스'",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5JRnJ1NElCX3I1dXliU3M4MF8zYlZHWS1nN2NWaTVDWjFtWEVnbHUxeGcwSW42MG5VdG5yalZCR0U4NkxFbVFrUE9BdEc1Y3lvRXV0eHgxWWp6eTl1?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-75",
+          "rank_by_count": 75,
+          "name": "웨이퍼 쏟아진다…SK하이닉스, 후공정 병목 선제 차단",
+          "easy": "",
+          "quote": "웨이퍼 쏟아진다…SK하이닉스, 후공정 병목 선제 차단",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 90,
-              "title": "SK하이닉스, 日 예비 반도체 인재에 개발 노하우 전한다 - 매일일보",
+              "title": "웨이퍼 쏟아진다…SK하이닉스, 후공정 병목 선제 차단 - 서울경제TV",
               "source_name": "'SK하이닉스'",
-              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBmeTRRWW0tNXVxN2hPVWJWUm11Q2xwYTd6S3gtOVFHMGVIMnpoZXlfUy1scVl6QldqWVFsUjhfOU5LdkFRNUtGM0U0YnpCb09WNkplNXR3ZWVMRFRGTkxTcWphakY?oc=5"
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE03cTdfZG5CZVpOWkE1bm05cHdQdnRZX2JRRW5XMVQtYWxiLVVXZzYwYUFHLUFWUGtlRmVTeUxyRDFBOTY0TGxkOXVJTkpwcGtzeVlkeXlJN3REU0l5R2hGQkt0TnQ?oc=5"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-80",
-          "rank_by_count": 80,
-          "name": "삼성전자 AI 빅딜…SK하이닉스는 글로벌 CVC로 전략적 투자",
+          "id": "e261212-76",
+          "rank_by_count": 76,
+          "name": "디아이티, SK하이닉스서 478억8,000만원 규모 반도체 제조장비 수주",
           "easy": "",
-          "quote": "삼성전자 AI 빅딜…SK하이닉스는 글로벌 CVC로 전략적 투자",
+          "quote": "디아이티, SK하이닉스서 478억8,000만원 규모 반도체 제조장비 수주",
           "member_count": 1,
           "sample_articles": [
             {
-              "n": 93,
-              "title": "삼성전자 AI 빅딜…SK하이닉스는 글로벌 CVC로 전략적 투자 - 연합인포맥스",
+              "n": 92,
+              "title": "디아이티, SK하이닉스서 478억8,000만원 규모 반도체 제조장비 수주 - FA저널",
               "source_name": "'SK하이닉스'",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JZzRPREtrUFNnSWpqY3RVaUdBQXNzcTZhMklfUnZlQkptUVVneUVRMFBjT2F5blZmOENrb01qTzU4NXd1aFRRRUxMRkg5Z2Q3TmRBTnlIRVhia1ZOTkdKRHd5NjlkQ3dWTlp3Y01ycTY?oc=5"
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBXSm9hU3dVa2p4QTdESUpfS0U3bllQS18xM1pqWXZuV1F2em1PRWEzeUkyeXhYLUtqYVlwQmZoRzNWUEVTaWo4eVg1b0w5dzdFaWVQWUVTVWlTa2R6UzZEazFvaktkTWM5ZVVJ?oc=5"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-81",
-          "rank_by_count": 81,
-          "name": "印 투자청 방한…삼성전자, '반도체·AI 냉각' 인도 영토 넓힌다",
+          "id": "e261212-77",
+          "rank_by_count": 77,
+          "name": "中 밀수 막으려…엔비디아, AI 서버 소유권 끝까지 쥔다",
           "easy": "",
-          "quote": "印 투자청 방한…삼성전자, '반도체·AI 냉각' 인도 영토 넓힌다",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 96,
-              "title": "印 투자청 방한…삼성전자, '반도체·AI 냉각' 인도 영토 넓힌다 - 한국신용신문",
-              "source_name": "'삼성전자 반도체'",
-              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5COVI3V0oweWVfWnl6cnBhV1ZLWXo2YXFOSS1PZDZHQklLeXVicVI1dzJodTR6Zkx5Q0FxeXZTbTRGbzY1Y3pNdlp0VmNIZHhpZTk4SkJZdGp2RWhhc1VzRGZUYjc1M3F5YXdz?oc=5"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-82",
-          "rank_by_count": 82,
-          "name": "삼성전자 고과 시즌 돌입…반도체 ‘긴장’ 완제품 ‘체념’",
-          "easy": "",
-          "quote": "삼성전자 고과 시즌 돌입…반도체 ‘긴장’ 완제품 ‘체념’",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 97,
-              "title": "삼성전자 고과 시즌 돌입…반도체 ‘긴장’ 완제품 ‘체념’ - IT조선",
-              "source_name": "'삼성전자 반도체'",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5yd1V1MmdTcTc2Z1Y0RWdBX1h3dHZmM2pGN0VqYlJ4eTlKQzRwcWFlT1dCd0FVdUc0QjJ5c09mTE5NYnljalFMZ3J2V0hlVUFSNndYU2xGeXM5dmtCQ0VEdGp6bTFudW5Xa1l3aDlvMVLSAXRBVV95cUxNLXVLRG9pZ3RHb1RkblpFQkhIU1d3SU9aOXhITEZncll2YlZYcTU5cE5kTXdmMTdidHBLUWk0RVVNYWhQT2NORWhQMHBHa3NJU2xMTHFCU3J5cWR2b1NHYU9ESHRPa0xCQTJfenphOXdRU2Y1UA?oc=5"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-83",
-          "rank_by_count": 83,
-          "name": "'반도체 대박' 삼성전자, 노노 갈등 격화…특별성과급 갈등 소송 가나",
-          "easy": "",
-          "quote": "'반도체 대박' 삼성전자, 노노 갈등 격화…특별성과급 갈등 소송 가나",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 98,
-              "title": "'반도체 대박' 삼성전자, 노노 갈등 격화…특별성과급 갈등 소송 가나 - 인사이트코리아",
-              "source_name": "'삼성전자 반도체'",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0wOExreVpHZU14OGdweGZUa1lmdDNidW9MVkF4YWd2QVFZTF9UNkhBQzlZVWgtU0ZzQlZpMlF0MkpEUnZGbVBrQjJvTmhvRU03V1RDZzhxbWdoN3V1MWxheExMTUVLNGQ4WWFHNlZwRlNER03SAXdBVV95cUxQUG15OGRxdWxsdUw3aFZ5aWpiRk1mdjhIR3dDbXJQZ0JBaUs4dDIzV0pqMmNrT3FRZDE0d2xHWHpjSlBTM2RxOHBIQ1E2MWpvaGwtTE5EcTlPWkdWOWpnVFJHQzRxMzFoeDhwWEZ0SFZpNlpoTkpGZw?oc=5"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-84",
-          "rank_by_count": 84,
-          "name": "삼성전자, \"용인 반도체산단 입주, 정부 공고 보고 선정사실 알아\"",
-          "easy": "",
-          "quote": "삼성전자, \"용인 반도체산단 입주, 정부 공고 보고 선정사실 알아\"",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 99,
-              "title": "삼성전자, \"용인 반도체산단 입주, 정부 공고 보고 선정사실 알아\" - 뉴스펭귄",
-              "source_name": "'삼성전자 반도체'",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uc2hUdFNUV1NSY184Y21qZW5aT2E2MU91dUowWkpqU2NPZXhxT044WUVxNld1cDYxcGxhbGN2aDBrcXFyb01PNThVYUJnYXBnWlctel9yYS1rMklqUmRhdW81UklsM2Q0RFdxRFZn0gFyQVVfeXFMTXZnZnJnM283QkQxYjJNQjRVRmVnRVJEcHlGRUhpOWFhZThYZGlTUUtQbUdQRW1ITDduX1NlcU0yNmduTEg5THgyOVZLdUdVOXJYczJyRHZWV3BySnFkZnlOYzFRTC16NDdkTGZLSWdla0FB?oc=5"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-85",
-          "rank_by_count": 85,
-          "name": "[단독] 삼성전자·네이버, AI 반도체 '메모리 병목' 줄이는 美 특허 확보",
-          "easy": "",
-          "quote": "[단독] 삼성전자·네이버, AI 반도체 '메모리 병목' 줄이는 美 특허 확보",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 100,
-              "title": "[단독] 삼성전자·네이버, AI 반도체 '메모리 병목' 줄이는 美 특허 확보 - 뉴스저널리즘",
-              "source_name": "'삼성전자 반도체'",
-              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5RF9fQ1VWX0VPNEdFSHRtYlVRYnJxLXh0eXRDTTljRVBWUk8tT2xjbTRzUlhaV3lQbzZIZEFSQWFxQ05yN05LX3czQmhJVGYtU0hvNElWd3RVdWJrTTVYa2RwYm9jUmROU2hR?oc=5"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-86",
-          "rank_by_count": 86,
-          "name": "엔비디아 오르자, 반도체 주 들썩…삼성전자도 '10만전자' 회복 [HK영상]",
-          "easy": "",
-          "quote": "엔비디아 오르자, 반도체 주 들썩…삼성전자도 '10만전자' 회복 [HK영상]",
+          "quote": "中 밀수 막으려…엔비디아, AI 서버 소유권 끝까지 쥔다",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 101,
-              "title": "엔비디아 오르자, 반도체 주 들썩…삼성전자도 '10만전자' 회복 [HK영상] - TradingView",
-              "source_name": "'삼성전자 반도체'",
-              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13Q2Y2OUtSM3k2UVlwSmlJMnFfT1lZNEtLUnFRalhOYS1fb0dhOUdueVNRTlFQLVg3cEw0UDdMZG91QkdGM3lwaHpHMmY3Mm1KZzItcVZ1Z2tiWnlZZWFsR1V1dE5HRHps?oc=5"
+              "title": "中 밀수 막으려…엔비디아, AI 서버 소유권 끝까지 쥔다 - 매일경제",
+              "source_name": "'엔비디아'",
+              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBkX21QQnJkcGE3ZFllcUMzczk3eFpSOEVmQWVyaXRjbXlDR25XS1M3dWFOa1ZTSDc0ZExFNk1uRVRobzF5S21tbXF4ZGxiQQ?oc=5"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-87",
-          "rank_by_count": 87,
-          "name": "초고수들, 오전에 반도체 엇갈린 선택… 삼성전자 이틀째 사고, SK하이닉스 '팔자' 선회",
+          "id": "e261212-78",
+          "rank_by_count": 78,
+          "name": "AI칩 밀반출 막으려… 엔비디아, 판매 대신 임대",
           "easy": "",
-          "quote": "초고수들, 오전에 반도체 엇갈린 선택… 삼성전자 이틀째 사고, SK하이닉스 '팔자' 선회",
+          "quote": "AI칩 밀반출 막으려… 엔비디아, 판매 대신 임대",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 102,
+              "title": "AI칩 밀반출 막으려… 엔비디아, 판매 대신 임대 - 조선일보",
+              "source_name": "'엔비디아'",
+              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWFJmQThJLWhZMnZCc0ZoNm1zdUJhQWw1X1dLdm1JQ29GRzlHd1hBSzNqTVlUNDhxVXp0enNHVHNJblpxd2hicXZ1QTg1cUVNWm1id0xkVG56ZnFWenVGd1drYzhhSGdKejdibU50MnctZlpYOXdFbWlBOG1xYVRLMV9fTQ?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-79",
+          "rank_by_count": 79,
+          "name": "유가가 진정시킨 AI 매도세…엔비디아·마이크론, 반등 위해 전력[박신영의 개장전 요것만]",
+          "easy": "",
+          "quote": "유가가 진정시킨 AI 매도세…엔비디아·마이크론, 반등 위해 전력[박신영의 개장전 요것만]",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 103,
-              "title": "초고수들, 오전에 반도체 엇갈린 선택… 삼성전자 이틀째 사고, SK하이닉스 '팔자' 선회 - 한국경제",
-              "source_name": "'삼성전자 반도체'",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50VmZNQjMzNzdHQVM3MHNJd0NhU3FoR3VSZUdzZzR6SzFub3VFX0xTeWg3aEdCMW9BUGQ2VG9BRjRleXVkMzdCTzQ2c2JjRTZkVjZvSzZnUnhiQQ?oc=5"
+              "title": "유가가 진정시킨 AI 매도세…엔비디아·마이크론, 반등 위해 전력[박신영의 개장전 요것만] - 한국경제",
+              "source_name": "'엔비디아'",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LY05JR1Y5bFNpQV9rdlo5VHo4QzdEdXNKUTFDWlhZV1A0YVVpVEpCS3FfWTcyd2JVQ2tsYkhTNXBRaTFqTTdSNWpETHlXYWo2cVpVaENmR0JuUQ?oc=5"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-88",
-          "rank_by_count": 88,
-          "name": "“엔비디아·삼전닉스, 나가 있어” … 내년 AI판 뒤집는다는 ‘추론 5대장’",
+          "id": "e261212-80",
+          "rank_by_count": 80,
+          "name": "엔비디아 CEO, 보안 관리 소홀 사과…SI 칩 중국 우회 반출 차단 약속",
           "easy": "",
-          "quote": "“엔비디아·삼전닉스, 나가 있어” … 내년 AI판 뒤집는다는 ‘추론 5대장’",
+          "quote": "엔비디아 CEO, 보안 관리 소홀 사과…SI 칩 중국 우회 반출 차단 약속",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 104,
-              "title": "“엔비디아·삼전닉스, 나가 있어” … 내년 AI판 뒤집는다는 ‘추론 5대장’ - 매일경제",
+              "title": "엔비디아 CEO, 보안 관리 소홀 사과…SI 칩 중국 우회 반출 차단 약속 - VOA 한국어 홈페이지",
               "source_name": "'엔비디아'",
-              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBbjlRSHhfWUJzNXNqM1NxM01mUHVVQnVIQU12WHNHU0JVUzdHY2pROFFrVjUzVnpsdXJzT0RKOWgzOWVEc1Q0MHE5QXhEbWVqX0ZhQTN3?oc=5"
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGUXNYUzMxaENmT2ZFeGp4cUFkR3B3Y3pYNllaQnh6SjJ5b2J3SVpwTkVkQWc5QTVZNm1HNFBwMzZlSm5lYTNsMzZoYzVLQ1U0Qi1aSDZqME5NbHB5Yk8zU1BuWUZweGvSAWpBVV95cUxQTllZaGtSSTJ6QVhuM0FON3RObmdnVHgzUzhoQ0FseE5lcmRySmd6S1l0ZnFCUGw3X3oweFFaMUtoRnEyTVRrN0ZmdTNKYTRMQ0RfXzlPcDllVU9FWERHbDFVOUVOMDJPMzRR?oc=5"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-89",
-          "rank_by_count": 89,
-          "name": "슈퍼위크는 오늘밤부터…FOMC·엔비디아 분기보고서가 가를 증시 향방",
-          "easy": "오늘밤부터 슈퍼위크가 시작되는데요. FOMC와 엔비디아 분기보고서가 증시 향방을 가를 거라는 전망이 나왔다는 겁니다.",
-          "quote": "슈퍼위크는 오늘밤부터…FOMC·엔비디아 분기보고서가 가를 증시 향방",
+          "id": "e261212-81",
+          "rank_by_count": 81,
+          "name": "엔비디아·앤트로픽 얽힌 엔스케일 ‘60조 데이터센터’ 중단…시장도 ‘출렁’",
+          "easy": "엔비디아와 앤트로픽이 얽힌 엔스케일의 60조 원 데이터센터 사업이 중단됐는데요, 이 때문에 시장도 출렁였다는 겁니다. 그게 뭔 소리냐면 대형 인공지능 인프라 투자에 차질이 생겼다는 말이에요.",
+          "quote": "엔비디아·앤트로픽 얽힌 엔스케일 ‘60조 데이터센터’ 중단…시장도 ‘출렁’",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 105,
-              "title": "슈퍼위크는 오늘밤부터…FOMC·엔비디아 분기보고서가 가를 증시 향방 - 머니투데이",
+              "title": "엔비디아·앤트로픽 얽힌 엔스케일 ‘60조 데이터센터’ 중단…시장도 ‘출렁’ - 한겨레",
               "source_name": "'엔비디아'",
-              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13bHJKWjV3NEhLaDBuS1EzVldfUjVOb0xTdDBFNl9GbmIwRlJlT241cXdRUDlKWjVuQWtjYkZLLXZYbm1iTEt0bVZtblBfT1A1RUhsSkpRWlJhQ2hhZmpCV3dCSDZhOUM10gFuQVVfeXFMUHVVZ0lzTVA4Qm9FZWw4Q1NoY2JxcHhLTVlTbkJmNFRZNlhUYzhZRXdIeWpvelJPWlpLZmVOVGs3bGpBR245Z1M1MXhjTDc3SE9vUzdtM0p4WEVqUnAtY2Y2N1BZb3NKM0xqQV9jNFE?oc=5"
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5kUlpRZ2ZuN0hFQ3R0SXVEY085SUhzUGY4ZW1PeHRUZUxkbFdndlMwTWlzakV6NU9ZTVlic3VvZ1MyMnFWSXZOTHpKYjdTQzE1UkZ5ZktxVldvNlJmalVHVEtwejJIQQ?oc=5"
             }
           ],
           "flags": [
@@ -6270,4318 +5936,3579 @@ window.PANEL_DATA = {
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-90",
-          "rank_by_count": 90,
-          "name": "엔비디아 주가, 2026 저점 부근…젠슨 황 4번째 청문회 앞둬",
+          "id": "e261212-82",
+          "rank_by_count": 82,
+          "name": "엔비디아 흔들리는데 금리 인상까지…AI 생태계 돈줄 마르나",
+          "easy": "엔비디아가 흔들리는 상황에서 금리 인상까지 겹쳤는데요, 인공지능 생태계의 돈줄이 마르는 게 아니냐는 우려가 나온다는 겁니다. 그게 뭔 소리냐면 자금 조달 환경이 나빠지고 있다는 말이에요.",
+          "quote": "엔비디아 흔들리는데 금리 인상까지…AI 생태계 돈줄 마르나",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 106,
+              "title": "엔비디아 흔들리는데 금리 인상까지…AI 생태계 돈줄 마르나 - 머니투데이",
+              "source_name": "'엔비디아'",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fWXN5SXp6S0ZGYnhOSk9sXzRPWmpxQVN0dW1rY09EMjhsQmZ3RERPdlRwZ2tXQmVBZGNMbGd2b3g0c2RLdnV3V2xzV0RSWEpENGxEckpxX0VMSUZqT0NUbTlKOWt1U3VK0gFuQVVfeXFMTWFUWWdOMHI0eHVoNHpvLWtzdDFTY2ZyVXhsTXoyMzd1VmY4OVFRc2I0ZUpZcmpqYnlkX09pQVlZV01EakpNNWl0SFdpN3NiYkkzTWlKVlRDT0hRcExUQkdMRUpRbE5jazZjVU55WFE?oc=5"
+            }
+          ],
+          "flags": [
+            "쉬운 요약 = 고른 뒤 채움(합친 제목 기준)"
+          ],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-83",
+          "rank_by_count": 83,
+          "name": "[美특징주]델, 개장전 5% 하락…엔비디아 AI 인프라 통제 강화 여파",
           "easy": "",
-          "quote": "엔비디아 주가, 2026 저점 부근…젠슨 황 4번째 청문회 앞둬",
+          "quote": "[美특징주]델, 개장전 5% 하락…엔비디아 AI 인프라 통제 강화 여파",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 107,
-              "title": "엔비디아 주가, 2026 저점 부근…젠슨 황 4번째 청문회 앞둬 - BeInCrypto",
+              "title": "[美특징주]델, 개장전 5% 하락…엔비디아 AI 인프라 통제 강화 여파 - 이데일리",
               "source_name": "'엔비디아'",
-              "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE81UkJmcmZlcldMSDhMU0FIX08tS2NfUmRqNjNSWTdXOF9LZkZzR1dBbG5oTUlmODZFUEdKMFU2SlA2QkNKaFRUS3VITHAyU1lPVVFRNk5WemdoU1JmYjBUZXlLTUJGT3lfVHNreWZuRkdkd09lb0oxRnFFelNfQQ?oc=5"
+              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOd3BjdUxJOGljOV80OWdxUUZZM2l4TUNQWFMySE9RSHV0MDFzY2VzMElDRXMydmFIUVdVT09jN09Kb3FtTWRnZWlDQVhadVY0ckhxN3l1QUNBMHhPMjJLNWpIMzdTMzJmZDY0YTItblJRaWhyNVpfdjROM1ptYzBVZQ?oc=5"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-91",
-          "rank_by_count": 91,
-          "name": "창립 30주년 한미글로벌, SMR 승부수…美 원전 정조준",
+          "id": "e261212-84",
+          "rank_by_count": 84,
+          "name": "엔비디아 주가, 젠슨 황 복귀 후 상승분 사실상 모두 반납",
           "easy": "",
-          "quote": "창립 30주년 한미글로벌, SMR 승부수…美 원전 정조준",
+          "quote": "엔비디아 주가, 젠슨 황 복귀 후 상승분 사실상 모두 반납",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 108,
+              "title": "엔비디아 주가, 젠슨 황 복귀 후 상승분 사실상 모두 반납 - MBC 뉴스",
+              "source_name": "'엔비디아'",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Eb0t2YkY3dno4R3REV1lzeUpVMzBUZEJmbFdsUU10NVZfN2JLelRvckVkVzJfQkFjMllWdXJlTnoteUZIUkpBaU1KQnB0cTZWTC1TZEZvc2JVNVFrWjBEZVNvLXpmdkR6eW1xb2h5bUdRcDZh0gF0QVVfeXFMTnRiSEc1bXlyX2RXWkh3clk0THJCUERQSXZjdktUZlk4bnozT25rQTdnRl82cncxSkZzZmZwN0tTTjhab181elZfalplLTJVUUFhUUNZd0tnSmR6RzdhZXJpMldlMFdVMHdPeUdERllROHZVZnU?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-85",
+          "rank_by_count": 85,
+          "name": "두산에너빌리티, '원전 3기' 발주 기대…가스터빈도 해외서 약진",
+          "easy": "",
+          "quote": "두산에너빌리티, '원전 3기' 발주 기대…가스터빈도 해외서 약진",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 109,
+              "title": "두산에너빌리티, '원전 3기' 발주 기대…가스터빈도 해외서 약진 - 파이낸셜뉴스",
+              "source_name": "'원전 수주 SMR'",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wOE1MYXI2Sm5GN2lYcFlFXzFSWS01Ui0wWEtCUnRreWhZVXZqOTdLZHJUZjd6eFpPb3dfS08xYzlaOEV2ajhLeXhkNHk5Z0pJb29JeWxsZGJodw?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-86",
+          "rank_by_count": 86,
+          "name": "美, 두산에너빌 기자재 공급 '테라파워 SMR 프로젝트'에 800만 달러 수수료 면제",
+          "easy": "",
+          "quote": "美, 두산에너빌 기자재 공급 '테라파워 SMR 프로젝트'에 800만 달러 수수료 면제",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 110,
+              "title": "美, 두산에너빌 기자재 공급 '테라파워 SMR 프로젝트'에 800만 달러 수수료 면제 - 더구루",
+              "source_name": "'원전 수주 SMR'",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5mQUpSWk1IaGIzYWNXUVR6SnNjZE5PaDA1VHJCczZvdS1SQzBZOFhxVGI0eC1EY1lqUS1IUzZyb3hoWUhYQ1dVX05JcWNJMVlfZXVOb2RjQjhIUTVKT2J4Nw?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-87",
+          "rank_by_count": 87,
+          "name": "현대건설, 美·獨 건설사와 원전 협력…북미·유럽 공략",
+          "easy": "",
+          "quote": "현대건설, 美·獨 건설사와 원전 협력…북미·유럽 공략",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 111,
+              "title": "현대건설, 美·獨 건설사와 원전 협력…북미·유럽 공략 - 에너지안전신문",
+              "source_name": "'원전 수주 SMR'",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5mTWRaYnI2SVcwdERGMGtXajg0a0RvVWJhcFpOSzV1VTlpbi1tSmxta18wTGtaX2lFVlExWXlPUmQzV3d0SllYXzM4OW5HRkstWll2eHhrU0tGLWx5Vk42TV9sRFY?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-88",
+          "rank_by_count": 88,
+          "name": "‘SMR 디벨로퍼’ 꿈꾸는 한미글로벌, 돈줄은 아직 반도체 PM",
+          "easy": "",
+          "quote": "‘SMR 디벨로퍼’ 꿈꾸는 한미글로벌, 돈줄은 아직 반도체 PM",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 112,
-              "title": "창립 30주년 한미글로벌, SMR 승부수…美 원전 정조준 - 서울경제TV",
+              "title": "‘SMR 디벨로퍼’ 꿈꾸는 한미글로벌, 돈줄은 아직 반도체 PM - SR타임스",
               "source_name": "'원전 수주 SMR'",
-              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SMWJnWk5wLVFXb3ZRVnMxbzBqc1d3eXVvNUxIZ05BNXhHVVJxdWdUUDlLSkZKTmJfczFrLW81bFNWcnBLWURJZEhJbzJMN2lzcktWSkFiU3d4V09zM0pBT01qMWI?oc=5"
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBzOFdEdzBXTFFqTE1zMXlTMDA1cXpFSm54UFNreVE3a1pVbHdPS0tOQ0FSaWJpZmd0M3lKTjV3LUxfR0tPUWpxZXcxOU0yZEk2cEo2akg0MnRNUjhDTnRtVHVtNFlwYkkwSks40gFrQVVfeXFMUHM4V0R3MFdMUWpMTXMxeVMwMDVxekVKbnhQU2t5UTdrWlVsd09LS05DQVJpYmlmZ3QzeUpONXctTF9HS09RanFldzE5TTJkSTZwSjZqSDQydE1SOENOdG1UdW00WXBiSTBKSzg?oc=5"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-92",
-          "rank_by_count": 92,
-          "name": "SMR·MMR, 이제 민간 스타트업에 판을 깔아줄 때다",
+          "id": "e261212-89",
+          "rank_by_count": 89,
+          "name": "삼일PwC “원전 시장 확대…사업성 검증과 공급망 선점 병행해야”",
           "easy": "",
-          "quote": "SMR·MMR, 이제 민간 스타트업에 판을 깔아줄 때다",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 113,
-              "title": "SMR·MMR, 이제 민간 스타트업에 판을 깔아줄 때다 - 에너지안전신문",
-              "source_name": "'원전 수주 SMR'",
-              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBhVEhRUU5IQTVrbUlQbWFEVXI0OVc1cm9zQ1JyX1RkaE85cUpSSDBETWhjQlRHaTBpWFMycl9Rdl9lUU1yWUltQW0wRkRtUU9TcVd1R2FBT3p3cGNpRksyOTgyTmQ?oc=5"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-93",
-          "rank_by_count": 93,
-          "name": "루마니아, SMR 사업 관련 뉴스케일과 결별하고 美 파트너 새로 물색",
-          "easy": "",
-          "quote": "루마니아, SMR 사업 관련 뉴스케일과 결별하고 美 파트너 새로 물색",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 114,
-              "title": "루마니아, SMR 사업 관련 뉴스케일과 결별하고 美 파트너 새로 물색 - 더구루",
-              "source_name": "'원전 수주 SMR'",
-              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1XdzdCek9lNUVnTkNFbzdtaDJUTV9fb1Z1cGJHSVhtRmVvei1QR2NtT05TdjhEVm9FQ2RMX3BKbERXbnlEa2h6dklWRXhWb29NMDJmZ3lSQlZyV0hqemVNZkJjWQ?oc=5"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-94",
-          "rank_by_count": 94,
-          "name": "美 제철소로 중동 수주 공백 메운 현대건설…내년 원전 본계약 추진",
-          "easy": "",
-          "quote": "美 제철소로 중동 수주 공백 메운 현대건설…내년 원전 본계약 추진",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 115,
-              "title": "美 제철소로 중동 수주 공백 메운 현대건설…내년 원전 본계약 추진 - 스마트투데이",
-              "source_name": "'원전 수주 SMR'",
-              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJMC1WLUJDZUg0TDFHRTVGUm9wTDlvOVNKaC1ZaEhZU09ycjZmLXlETTFNSjIxeVZueUJEYTVLQUdrSXVndXJfMUhpQUtxWHJLRkx3NHZ3eEhiNVpjZUdB?oc=5"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-95",
-          "rank_by_count": 95,
-          "name": "삼성물산·현대건설·DL이앤씨, SMR 개발 단계부터 참여…후속 수주 겨냥",
-          "easy": "",
-          "quote": "삼성물산·현대건설·DL이앤씨, SMR 개발 단계부터 참여…후속 수주 겨냥",
+          "quote": "삼일PwC “원전 시장 확대…사업성 검증과 공급망 선점 병행해야”",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 116,
-              "title": "삼성물산·현대건설·DL이앤씨, SMR 개발 단계부터 참여…후속 수주 겨냥 - 파이낸셜포스트",
+              "title": "삼일PwC “원전 시장 확대…사업성 검증과 공급망 선점 병행해야” - 조세일보",
               "source_name": "'원전 수주 SMR'",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9yVnRsd3dyWVZWQUtMekZIdXM4NEdLMEFDcXV0aTRnYlBVTWRJSmlnbnZ3Zmw3Sno4LVBMZHMxWFA2RlZudlh4Yk1wT1pPYlFINlNtQVlKcS1TWjVrTmN3bjlzWjNSR2FIRXk2c0dwLWktdXlf?oc=5"
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1Zm9FX2V2SFRpNzBINlVPYUhzdUVabTVFUU5CN0J2dkNFb1hzVS1ZRHZsUVY5VTVYOE82a01iVjRiamp2V1E0N2VsNWNGWXVpOXVXOExJWFMxTzkyNE9BRUxDVDVjTlBsYmhuY3VaY3VFbGNf?oc=5"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-96",
-          "rank_by_count": 96,
-          "name": "美 \"SMR·핵심광물 투자금 45일 내 지급하라\"…일본 반발, 5500억달러 투자협정 갈등",
+          "id": "e261212-90",
+          "rank_by_count": 90,
+          "name": "양극재 쏠림 벗는다…포항시, 리튬인산철·에너지저장장치로 2차전지 체질 전환",
           "easy": "",
-          "quote": "美 \"SMR·핵심광물 투자금 45일 내 지급하라\"…일본 반발, 5500억달러 투자협정 갈등",
+          "quote": "양극재 쏠림 벗는다…포항시, 리튬인산철·에너지저장장치로 2차전지 체질 전환",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 117,
+              "title": "양극재 쏠림 벗는다…포항시, 리튬인산철·에너지저장장치로 2차전지 체질 전환 - 매일신문",
+              "source_name": "'ESS 에너지저장'",
+              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1IVjRnc0s5OXBYYmNtcDJ0OGZySEs4b1UtV2lVelRiNnNZeHliNk9Zd21jUjNSdzFzYmM0azFSdE15Zlg0a3I2M1VfakVEX0ZncE0ySnhvUEFWaDFHend4cmx3?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-91",
+          "rank_by_count": 91,
+          "name": "배터리 가격 상승으로 ESS 설치 비용 하락세 둔화",
+          "easy": "",
+          "quote": "배터리 가격 상승으로 ESS 설치 비용 하락세 둔화",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 118,
+              "title": "배터리 가격 상승으로 ESS 설치 비용 하락세 둔화 - ESG경제",
+              "source_name": "'ESS 에너지저장'",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VZ05QcS1kVUg2ODVqTHpza0hhLTNsVU5jSnlVSlIwQWhfRkNjQS1pV0JXNUpQN0hmYy1TaGhmcVBXWTdIUFJ2SGJwQTZhd0NmVWg3bGo1Ylp6OWVGZUxpV0Y5NFZjSW56VnhRMw?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-92",
+          "rank_by_count": 92,
+          "name": "나주·화순 “햇빛소득마을 융자·부지 규제 풀고 ESS 지원 늘려야”",
+          "easy": "",
+          "quote": "나주·화순 “햇빛소득마을 융자·부지 규제 풀고 ESS 지원 늘려야”",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 119,
-              "title": "美 \"SMR·핵심광물 투자금 45일 내 지급하라\"…일본 반발, 5500억달러 투자협정 갈등 - 임팩트온",
-              "source_name": "'원전 수주 SMR'",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBlODlla2ZaRXhRRGJVWGx4Ym9mTGVFUlgtMUdGczA0aVpOaGlucU9HbjY3cVBjeFdiOWppeThNdzl3cVhiV2VaNDZQRnR4RGxoR0EyNThzNTNOMjQzdjY4YkFoR19kY2ZDdmc?oc=5"
+              "title": "나주·화순 “햇빛소득마을 융자·부지 규제 풀고 ESS 지원 늘려야” - 기후에너지데이터뱅크",
+              "source_name": "'ESS 에너지저장'",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9LblRhaHVucGIwUm1saV8wODZDZUlyRC1RZ2o2a2hOX0FRT3Vjd1JLeWZpVE4ySTc2SnVZVFRqSHlVbU5SVUR4QlhCcXdiM1RjdFZlUEZXdFhyWDAtTlE?oc=5"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-97",
-          "rank_by_count": 97,
-          "name": "해외 사례를 통한 송전용 ESS 활성화 관련 제도 이슈 분석 연구",
+          "id": "e261212-93",
+          "rank_by_count": 93,
+          "name": "프랑스 배터리 제조사 베르코르, 시레아와 고정형 에너지저장장치 상업 계약 체결",
           "easy": "",
-          "quote": "해외 사례를 통한 송전용 ESS 활성화 관련 제도 이슈 분석 연구",
+          "quote": "프랑스 배터리 제조사 베르코르, 시레아와 고정형 에너지저장장치 상업 계약 체결",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 120,
-              "title": "해외 사례를 통한 송전용 ESS 활성화 관련 제도 이슈 분석 연구 - 전기저널",
+              "title": "프랑스 배터리 제조사 베르코르, 시레아와 고정형 에너지저장장치 상업 계약 체결 - https://www.2news.co.kr/",
               "source_name": "'ESS 에너지저장'",
-              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1SQ0RnM2lnUllvaU01Q3RMcnF0YllvdzNiQlNESHZwUDFqanZfMklvZHBtaFZMUTZPNzZjQlRHZVhTQjNJSkRIWjZWX21TSllYel9hQ3FxR2w5Ukt4eDFOTDZR?oc=5"
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14ZzZDMTFUZ1lYSU5fLWd5eDZ1bUg1NGllMGhweEdVbFJlTGsxMzZDZmdrbm5wXzU0UWNJTFJnOEl5Y1dON3k3V2Z2RjVBN3FvTkd1V2hqVzZJY0c2UmVnTWxsMGZGTW5H?oc=5"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-98",
-          "rank_by_count": 98,
+          "id": "e261212-94",
+          "rank_by_count": 94,
           "name": "고양도시관리공사, '스마트 ESS 설치 지원 사업 추진 성공적 완수'",
           "easy": "",
           "quote": "고양도시관리공사, '스마트 ESS 설치 지원 사업 추진 성공적 완수'",
           "member_count": 1,
           "sample_articles": [
             {
-              "n": 121,
+              "n": 122,
               "title": "고양도시관리공사, '스마트 ESS 설치 지원 사업 추진 성공적 완수' - 서울매일신문",
               "source_name": "'ESS 에너지저장'",
-              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE43QmRhR0J1RGMwWFk5ZE14Z0I3NUZaMDBtNEdSdWlvRHF5MThfZ2JiYU42dVFXTEtCdHVsZ3RxeFN5aDc0YkhGZGE5YWozZlltOHo4ak1uMXVJSkI0SXlEbjZLMGdUaXVV0gFrQVVfeXFMT3gtWThwY1hOOHJ1UTQyMVMybl9ZX2lSRFhjdnk5S1h1MW0weHhtTWtmSllNcWszZUN1a2c4bi1uME9UWkhsczV4VUxNX2tic19qeTY1QmlzV3dheHFxS0RDdmw0YzFQREI2dk0?oc=5"
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE94LVk4cGNYTjhydVE0MjFTMm5fWV9pUkRYY3Z5OUtYdTFtMHh4bU1rZkpZTXFrM2VDdWtnOG4tbjBPVFpIbHM1eFVMTV9rYnNfank2NUJpc1d3YXhxcUtEQ3ZsNGMxUERCNnZN0gFrQVVfeXFMT3gtWThwY1hOOHJ1UTQyMVMybl9ZX2lSRFhjdnk5S1h1MW0weHhtTWtmSllNcWszZUN1a2c4bi1uME9UWkhsczV4VUxNX2tic19qeTY1QmlzV3dheHFxS0RDdmw0YzFQREI2dk0?oc=5"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-99",
-          "rank_by_count": 99,
-          "name": "中 선그로우, 독일 4GWh ESS 수주…유럽 탈석탄 시장 파고드는 중국 기업들",
+          "id": "e261212-95",
+          "rank_by_count": 95,
+          "name": "중국 CATL '나트륨 배터리' ESS 첫 출하해 현장 설치, \"납품 단계로 발전\" 평가",
           "easy": "",
-          "quote": "中 선그로우, 독일 4GWh ESS 수주…유럽 탈석탄 시장 파고드는 중국 기업들",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 122,
-              "title": "中 선그로우, 독일 4GWh ESS 수주…유럽 탈석탄 시장 파고드는 중국 기업들 - 임팩트온",
-              "source_name": "'ESS 에너지저장'",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90YU1QYW5qS25FSkJtckF1MVJBTVUtdk9TRlZHbVh2VDZ0N2VRWjZjVlgyQVZMMkQzd3hua1d0ZWM3SnRPMUxDdGx5Y2J0clJ0TERyRE5JX0dFeXBIb2J0VURYTmZzR2kzaXc?oc=5"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-100",
-          "rank_by_count": 100,
-          "name": "미국의 '에너지 저장 비용' 중국보다 3배 높아, 중장기 하락세는 지속 전망",
-          "easy": "",
-          "quote": "미국의 '에너지 저장 비용' 중국보다 3배 높아, 중장기 하락세는 지속 전망",
+          "quote": "중국 CATL '나트륨 배터리' ESS 첫 출하해 현장 설치, \"납품 단계로 발전\" 평가",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 123,
-              "title": "미국의 '에너지 저장 비용' 중국보다 3배 높아, 중장기 하락세는 지속 전망 - 비즈니스포스트",
+              "title": "중국 CATL '나트륨 배터리' ESS 첫 출하해 현장 설치, \"납품 단계로 발전\" 평가 - 비즈니스포스트",
               "source_name": "'ESS 에너지저장'",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBmUHJiS2xPNFdqQU1YVmN1U1dXclpTN2o5cWRWY0JXbXoyUFdIZjZjdjFGUUluVzlabktXRzRQeEhkaWQtNS1idm1Lajh3bU5nV3loSGdVLU9fUjdWeFZzOFdITWVhTzBqVEJUNWllcDllbm8?oc=5"
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9GendVZ0M0OE41bU1lOXFBcnA2WFhpTG9Ia3NXYl9iTmlTckpMTVpvMU01QnFhSjdtNzNJckdlUUJkTkhVTmprbTZubFR5RTRQbF9taEpFZ2NVZExwcFF0MEVfbkdma0dtS2RtX21yNGRlMGs?oc=5"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-101",
-          "rank_by_count": 101,
-          "name": "지에프아이, 삼성SDI ESS 수주에 안전시스템 공급 확대 기대",
+          "id": "e261212-96",
+          "rank_by_count": 96,
+          "name": "‘영상보안 강자’ 유니뷰, AI 기술력 앞세워 에너지 시장 공략",
           "easy": "",
-          "quote": "지에프아이, 삼성SDI ESS 수주에 안전시스템 공급 확대 기대",
+          "quote": "‘영상보안 강자’ 유니뷰, AI 기술력 앞세워 에너지 시장 공략",
           "member_count": 1,
           "sample_articles": [
             {
-              "n": 125,
-              "title": "지에프아이, 삼성SDI ESS 수주에 안전시스템 공급 확대 기대 - 헬로티",
+              "n": 124,
+              "title": "‘영상보안 강자’ 유니뷰, AI 기술력 앞세워 에너지 시장 공략 - 솔라투데이",
               "source_name": "'ESS 에너지저장'",
-              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNOTRmdTl5eUpDMmNRMl9STDRMeFMwT1NsREZjSXp4TFpRd3pmemNLNkF5aDNjNXVLb25PNXFsMl9jNnFZd0NJdUd1UjRwQzBwRVdxYk5oUGhpTF9jXzRZ?oc=5"
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NUkdhSnVqMWxGbmhFSGVBZmZhbUN3bnRkWFU5Wl82eDhEWGZkZ3VjRmNrb0FtTlZkOFByMmtZaHkzQnBxUExtQTlmZGZadjg0ODhxV0J1RVp1LTJOdVBkdUMxWlZMckpMOExiZEttLW8?oc=5"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-102",
-          "rank_by_count": 102,
-          "name": "한-에스토니아, ESS·연료전지 등 에너지 협력 확대",
+          "id": "e261212-97",
+          "rank_by_count": 97,
+          "name": "美 연말 가계 최대 부담은 난방·전기요금…선물·여행 비용보다 앞서",
           "easy": "",
-          "quote": "한-에스토니아, ESS·연료전지 등 에너지 협력 확대",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 126,
-              "title": "한-에스토니아, ESS·연료전지 등 에너지 협력 확대 - 에너지신문",
-              "source_name": "'ESS 에너지저장'",
-              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBidk9FS1dJUjNrZVYxMXJxS2hqV1VmOS0zQXZSQkE0LUJlbmh0UnJybDhJQU8yV1Bxb2xxQWZGR1NabFdwbHV2cWFxS1d2MzNkWW1oN0Z3MDRyUmJzaG54d0tOYXR6UVF4YURGWlpfOWxrQQ?oc=5"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-103",
-          "rank_by_count": 103,
-          "name": "[중국 특징주] 中 하이퍼스트롱, 독일서 1.4GWh 규모 ESS 프로젝트 수주",
-          "easy": "",
-          "quote": "[중국 특징주] 中 하이퍼스트롱, 독일서 1.4GWh 규모 ESS 프로젝트 수주",
+          "quote": "美 연말 가계 최대 부담은 난방·전기요금…선물·여행 비용보다 앞서",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 127,
-              "title": "[중국 특징주] 中 하이퍼스트롱, 독일서 1.4GWh 규모 ESS 프로젝트 수주 - 뉴스핌",
-              "source_name": "'ESS 에너지저장'",
-              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3VXlReFhxMXc0cDFVVklOallXamVBLWNRODNvMWdWWEttSVRrWXNKNE1oUUNNX0tzRFVHeUN0SzlkaHhzWFFOTnRRVVlKaGY3ZEtHT2M2RFpXc0l2?oc=5"
+              "title": "美 연말 가계 최대 부담은 난방·전기요금…선물·여행 비용보다 앞서 - 뉴스1",
+              "source_name": "'전기요금'",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tWDc2ekZZVmN2OEZSWUg4ZUVGMXI4YlFHZ2Jna3B5VEhjV2lCVW9sRjZ6NzRxdG40QXp3c2c3WlJ3TW5jRElKVkkzZl90Ry1QcElRT2RLTG1QZGhUemY2YVYycElIRE0?oc=5"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-104",
-          "rank_by_count": 104,
-          "name": "[단독] 지역별 전기요금제 재점화…내년 초 도매가격 차등화 근거 마련",
+          "id": "e261212-98",
+          "rank_by_count": 98,
+          "name": "‘연내 도입’ 공언했던 ‘산업용 전기요금 지역별 차등제’, 결국 해 넘긴다",
           "easy": "",
-          "quote": "[단독] 지역별 전기요금제 재점화…내년 초 도매가격 차등화 근거 마련",
+          "quote": "‘연내 도입’ 공언했던 ‘산업용 전기요금 지역별 차등제’, 결국 해 넘긴다",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 128,
-              "title": "[단독] 지역별 전기요금제 재점화…내년 초 도매가격 차등화 근거 마련 - 기후에너지데이터뱅크",
+              "title": "‘연내 도입’ 공언했던 ‘산업용 전기요금 지역별 차등제’, 결국 해 넘긴다 - Chosunbiz",
               "source_name": "'전기요금'",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5kczRBSE5kQlUzdDdjZWNwYm1URGZWR1I2RDhsV0RYb2ozYkFKNmVvMGtickJqV2NKcVZXczBCckw1dGpmSnIzWENEeEtNVUFFc2RPQjlCdlVyVTBTWVE?oc=5"
+              "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMTFZN0R6U3FXWERNYjRtWE9aSlZaaE9sdm50RW5aU0Y1ekd2dkJmU3lwTHY3UmpIMS1OaXRnbkl5R0xkZGxMeUhDeDdiQUtNQVZHS2NTcXdKLTg3UUl1dHlicmhsVzNnc2hHTlVNdG1uckd6OWlwSEhESFFKNEtWN084OXPSAZgBQVVfeXFMTU5HcnFtM3EyVTRGS2lVd3ZiaUxLcVRuTlp0bnVFaVNZUnFIeWY4VExEdlZWYVhuQjdad05nY2pucDR4Rmk2VDZ2WVJrTUZzUzdkREp3N2FqVTF5UmdES2ZDenlwbjRKZ1dPRjFIaXJwVVRQTnJQSUR0TXBwckctVThVWlp"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-105",
-          "rank_by_count": 105,
-          "name": "전기요금, 이제 전력회사가 먼저 챙긴다",
+          "id": "e261212-99",
+          "rank_by_count": 99,
+          "name": "EU, 에너지집약 산업 전력망 차등요금제 추진…탈탄소·전기화 사업에 접속 우선권",
           "easy": "",
-          "quote": "전기요금, 이제 전력회사가 먼저 챙긴다",
+          "quote": "EU, 에너지집약 산업 전력망 차등요금제 추진…탈탄소·전기화 사업에 접속 우선권",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 129,
-              "title": "전기요금, 이제 전력회사가 먼저 챙긴다 - 위클리코리아",
+              "title": "EU, 에너지집약 산업 전력망 차등요금제 추진…탈탄소·전기화 사업에 접속 우선권 - 임팩트온",
               "source_name": "'전기요금'",
-              "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPOFFLZ2ZuVlJMWWgtUmZpUndGR29pQUQ0MENmT0FaWl9tZFU0akI0TXdwQUJ1VXkydmNDcFdHdFI2YVczQkVPXzlHM1BveHM2ODlqN0VBVTRYS1ZuYXVxNzNHdG51OE1RWnVyUDZQZF9CaXB4RE9oVTBrQXFPdFVsWWRmNm1lRlhRTkFUSGhXdnZDMG1lcTZXYVR4RmxHQncxeVNhdW1iaG9lTUNrYm5YN1d0X09xQUFHWndLbW5qT1BEaGVxd1JRUVQwa2hhRlYxZVRQRXZTMTZZX2o0QjJQeEFWMUlHdnhmdjg5dVZfX3dIZGpPMkFkUnlCc25jUTdaWVdaZThheWJteUF"
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1iam1neW9yV3h4RnZROUlzdmlZRnNmWXZtVFNFNEhzOEotd1VydlgtdXRKYjAyOWszS050ZUFtSi1TWDMxa1R5RlN6OHNvU1VJNklYR1RGbmpWd2Y1c3FrcXV4d0cydUdtVGc?oc=5"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-106",
-          "rank_by_count": 106,
-          "name": "산업용 지역 전기요금제",
+          "id": "e261212-100",
+          "rank_by_count": 100,
+          "name": "AI 데이터센터, 전기요금·물 부담 직접 짊어진다…미국 연합체 7년 만에 첫 회원 자격 기준 도입",
           "easy": "",
-          "quote": "산업용 지역 전기요금제",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 130,
-              "title": "산업용 지역 전기요금제 - 국가기후위기대응위원회",
-              "source_name": "'전기요금'",
-              "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWjFBZ1BzN2pJdU5sSm94SFpsYUo0ZnFhSnJGQ1FJQ0ctUzAxZFYtb3BvWUV0R2RhWkFxUEVvVXh3NThlV1J4X1dTU2Q0ZjdkU182RlhFVS1rZXB1UVFfZHpUN2RLd2MyaVhRYUROcWtrMElLY1JRV0tUTzU3YW16VC15WGM1ZC1SMURkRUV6LWlVTnA4cEhpSmVvak5PelNhWUxFZFluZ2Y1T0NzcjFQOTlQbmpSRGM4dzRNZTFHc2pNQUhNTE9reUgtMnNaUjZPSGE4aDh3dVBPdw?oc=5"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-107",
-          "rank_by_count": 107,
-          "name": "[이슈&스토리] 지역 차등 산업용 전기요금제에 수도권 뿌리기업 ‘생존 벼랑’",
-          "easy": "",
-          "quote": "[이슈&스토리] 지역 차등 산업용 전기요금제에 수도권 뿌리기업 ‘생존 벼랑’",
+          "quote": "AI 데이터센터, 전기요금·물 부담 직접 짊어진다…미국 연합체 7년 만에 첫 회원 자격 기준 도입",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 131,
-              "title": "[이슈&스토리] 지역 차등 산업용 전기요금제에 수도권 뿌리기업 ‘생존 벼랑’ - 경인일보",
+              "title": "AI 데이터센터, 전기요금·물 부담 직접 짊어진다…미국 연합체 7년 만에 첫 회원 자격 기준 도입 - 뉴스N연합",
               "source_name": "'전기요금'",
-              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81RFhxYjNuVGVlMWE4VF9Ua05wXzgta2s3Y0dNbmZVQ0pfZ25oWDhHVWFxVzh5NDAxWXRaRG80YUVwX0lGM0Y5VEloVS1fZHQwWEE?oc=5"
+              "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9CT2Zvd0NJUnBkNFd1U2tZcGNzdUtFMVVDMkRWeWl0Ni1welk0Z2dPaXhaRkFNSHV6ZWhZSlhwY2hmRjNFdVByUFVB?oc=5"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-108",
-          "rank_by_count": 108,
-          "name": "태양광 발전량 추정부터 전기요금 절감까지⋯에너지공기업, 기술 123건 무상 이전",
+          "id": "e261212-101",
+          "rank_by_count": 101,
+          "name": "\"전기요금 폭탄 막자\"…美 상원서 'AI 데이터센터 1년 건설 중단법' 발의",
           "easy": "",
-          "quote": "태양광 발전량 추정부터 전기요금 절감까지⋯에너지공기업, 기술 123건 무상 이전",
+          "quote": "\"전기요금 폭탄 막자\"…美 상원서 'AI 데이터센터 1년 건설 중단법' 발의",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 132,
+              "title": "\"전기요금 폭탄 막자\"…美 상원서 'AI 데이터센터 1년 건설 중단법' 발의 - AI포스트",
+              "source_name": "'전기요금'",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FRGZnWlNqZDBWS2lQRDRnZENKZUtieGVwbERFVWFERkdlZ1REWmVqUkgzYVpKY0liNm1FaFh6T2YySmpXak4tVHludG1waVZlZ09xbjFfb1VLWVBUc0h3SDJoN2JrT05xeWxraGRn0gFyQVVfeXFMT1ZBd01rT0E2T2xwNEZzaDQzZkVhQTA4M2R0bmxXZ004THdOUGE0RTBYeFh4Q0xURkdPeTAyY19FczZJNVpMTXJKTmpsYkNsME00ZGp6SHdJSGdJZmlNbEVBX2d1WjdwbHNFbHo5Z0gyeDRB?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-102",
+          "rank_by_count": 102,
+          "name": "AI 데이터센터 러시…전력·용수 걱정",
+          "easy": "",
+          "quote": "AI 데이터센터 러시…전력·용수 걱정",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 133,
+              "title": "AI 데이터센터 러시…전력·용수 걱정 - 부산경남대표방송 KNN 뉴스",
+              "source_name": "'데이터센터 전력'",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE45OEV2QTNSZzVwNEtiRFptOU1LUWl1S01FSUhDZmFJYzF2cHozOGlENEltdWFmVUgydlVyMzJZeUJTaG1ubWktUk9TWHJRX0hiUHBrQw?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-103",
+          "rank_by_count": 103,
+          "name": "AI 데이터센터 전력 수요 전망 1년 새 3배…무탄소전력 조달 의무화 제안",
+          "easy": "",
+          "quote": "AI 데이터센터 전력 수요 전망 1년 새 3배…무탄소전력 조달 의무화 제안",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 134,
-              "title": "태양광 발전량 추정부터 전기요금 절감까지⋯에너지공기업, 기술 123건 무상 이전 - 이투데이",
-              "source_name": "'전기요금'",
-              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBhVDdyb2ZvNlBBUUdCQUVFUndDMkRmWHVHUHNCUHFvcWNlNnRMVlJfaUszRDlWaUxHRnhyQUlrd2tmbjN2ODNMVzV0eDdidmtNeW1CcA?oc=5"
+              "title": "AI 데이터센터 전력 수요 전망 1년 새 3배…무탄소전력 조달 의무화 제안 - 임팩트온",
+              "source_name": "'데이터센터 전력'",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MYTV1aG1Xb1lGS1FzS1doclltSnZ1S2laelV0c29vdlVtUmpHRmlUTk04alAtMC11QTYtZDNCM0N4eWNoYXB4NjlHVTQtMGlGbE43QWYzalFrQWZ1QUdwV19RTnpiS0c3THc?oc=5"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-109",
-          "rank_by_count": 109,
-          "name": "GS, 동해 AI 데이터센터 첫 삽…남은 변수는 '전력 공급'",
+          "id": "e261212-104",
+          "rank_by_count": 104,
+          "name": "AI 데이터센터 공기 단축 경쟁…전력·냉각 설비도 ‘공장 제작’",
           "easy": "",
-          "quote": "GS, 동해 AI 데이터센터 첫 삽…남은 변수는 '전력 공급'",
+          "quote": "AI 데이터센터 공기 단축 경쟁…전력·냉각 설비도 ‘공장 제작’",
           "member_count": 1,
           "sample_articles": [
             {
-              "n": 136,
-              "title": "GS, 동해 AI 데이터센터 첫 삽…남은 변수는 '전력 공급' - 녹색경제신문",
+              "n": 135,
+              "title": "AI 데이터센터 공기 단축 경쟁…전력·냉각 설비도 ‘공장 제작’ - 녹색경제신문",
               "source_name": "'데이터센터 전력'",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10clQ0XzJvNTBJb3pPZTNxMDF4ZW4zVlhYcHdyMXpXODN4c1BiSlU4akZfdDExMm1iNXdZMldORFo4M1RraXZzX19xOU1wT1FrdGZpb3pIS0VUbTZETXQ1ZEhlNFNHRnc?oc=5"
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2Q1BpMEFKM3FaQW9VbmNqZF9zTFRqaW1SZThmSmIzZnRmQTlQb0NGbW02c3BIaFl4SG15U1Z5emdrQmhMVy1WalpVbURDODMzeVhraHNUalAtLXA5VEVmWGxZRHJndjJs?oc=5"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-110",
-          "rank_by_count": 110,
-          "name": "환경단체, AI 활용 확대 속 데이터센터 전력·물 소비 우려",
+          "id": "e261212-105",
+          "rank_by_count": 105,
+          "name": "AI 데이터센터 전력 사용, 미국 정부가 처음으로 공식 집계에 나선 이유",
           "easy": "",
-          "quote": "환경단체, AI 활용 확대 속 데이터센터 전력·물 소비 우려",
+          "quote": "AI 데이터센터 전력 사용, 미국 정부가 처음으로 공식 집계에 나선 이유",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 137,
-              "title": "환경단체, AI 활용 확대 속 데이터센터 전력·물 소비 우려 - 기후에너지경제",
+              "title": "AI 데이터센터 전력 사용, 미국 정부가 처음으로 공식 집계에 나선 이유 - 뉴스N연합",
               "source_name": "'데이터센터 전력'",
-              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA4dVJkYVREOWZHYkY3dGZEY2hMTXp5a3NsMy1uRkN2YTJCVlBKTUZ4RFQ4aDFES2U2aTZCUXdQS05oYVdIS1BJNlRlTUx6MW5OR0g0N0tyeWxWR3Rrc1NSNG5menc?oc=5"
+              "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBKY1lEN1p4dU9qcWk4ZUF3RkNUM01JQXF5MENxRmxJdDBncWxhamszdnZwbFU3VnBENnEzdXR3RnNYcWt4czdBbUNB?oc=5"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-111",
-          "rank_by_count": 111,
-          "name": "AI 데이터센터 대기오염 배출, 위성에서 포착…배출허용량 초과 확인",
+          "id": "e261212-106",
+          "rank_by_count": 106,
+          "name": "“내 주식 녹아내린 이유였네”…AI 데이터센터 곳곳서 공사중단",
           "easy": "",
-          "quote": "AI 데이터센터 대기오염 배출, 위성에서 포착…배출허용량 초과 확인",
+          "quote": "“내 주식 녹아내린 이유였네”…AI 데이터센터 곳곳서 공사중단",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 138,
-              "title": "AI 데이터센터 대기오염 배출, 위성에서 포착…배출허용량 초과 확인 - 기후에너지데이터뱅크",
+              "title": "“내 주식 녹아내린 이유였네”…AI 데이터센터 곳곳서 공사중단 - 매일경제 마켓",
               "source_name": "'데이터센터 전력'",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9mRkFxWThRNmpJX1FYRFZudzRTQzYxUkl6MG9GaEZHc05Da2dTeFVMemlrdHdjNllwY01YOWVCeEpDRTZaWklFcmtHN1lXc190bVUyWmF3VE1KQXVfUnc?oc=5"
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ORGdwY1ZtbnhHMWRTVDRwbUlWSGxFcWRtOXFUTjhBY0FVeXBmcHVPV1k1S1dHVkR1cDBBTDB6YnZNdnFPWlg4MXZmWnpNVHpFblE?oc=5"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-112",
-          "rank_by_count": 112,
-          "name": "가온전선, 美 AI 데이터센터에 1340억원 공급···북미 전력설비 시장 확대",
+          "id": "e261212-107",
+          "rank_by_count": 107,
+          "name": "ABB-STX엔진, AI 데이터센터 비상전원 솔루션 협력",
           "easy": "",
-          "quote": "가온전선, 美 AI 데이터센터에 1340억원 공급···북미 전력설비 시장 확대",
+          "quote": "ABB-STX엔진, AI 데이터센터 비상전원 솔루션 협력",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 139,
-              "title": "가온전선, 美 AI 데이터센터에 1340억원 공급···북미 전력설비 시장 확대 - 폴리뉴스 Polinews",
+              "title": "ABB-STX엔진, AI 데이터센터 비상전원 솔루션 협력 - 디일렉",
               "source_name": "'데이터센터 전력'",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4ybUo5UjFZYkJFQXN5cU1VOTdTWHNMc2dNbFNYcnU5aWxIb3gwalVETGtiZDlKV3FRN2Jta0dGYVMwWWRXeXZSeVdsY0tpZkhpYTRZc3ZfQ0VLWWlaSUNMYkdkWklYYl8yeGRZUlpB?oc=5"
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HSlVncDZPWGpueklBX0ZodHVhS1BISEVxNEZoMnc5OXo5MG1jTldrSW5uVGE3cmNjREIwYTRBaDc1Z0FxM2RacURrNTFtcVJzeDQ3V19na1JlamdXM1gtTzJnbWlpQQ?oc=5"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-113",
-          "rank_by_count": 113,
-          "name": "미국 AI 데이터센터 투자 확대...전력･용수 확보가 과제로",
+          "id": "e261212-108",
+          "rank_by_count": 108,
+          "name": "AI 데이터센터 전력 안정성 강화… STX엔진·ABB코리아 기술 협력",
           "easy": "",
-          "quote": "미국 AI 데이터센터 투자 확대...전력･용수 확보가 과제로",
+          "quote": "AI 데이터센터 전력 안정성 강화… STX엔진·ABB코리아 기술 협력",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 140,
-              "title": "미국 AI 데이터센터 투자 확대...전력･용수 확보가 과제로 - 유스연합",
+              "title": "AI 데이터센터 전력 안정성 강화… STX엔진·ABB코리아 기술 협력 - 테크데일리",
               "source_name": "'데이터센터 전력'",
-              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9pcUFVWHIxRktPQUtsNlQzYWh0R0NNWnV3aWVycFBXeE02clEtVWc3VFR0MlNqVldBYktnRi1FVl9SZkVjVk1Rdk85R3pDS2tWeXRj?oc=5"
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBMd1JNb01mS0NFcUI1cm9zYk1pb0hyTHcxOUI0V1RlNVN2X29xNVkyRW5FaHZURHd1RUR5NmNad0lVSjBJR09qWW9fLUsxMi1qMHZUbXMyZl95OVZ0a0ZLSmUwQW5IbGR2RFhReWp30gFyQVVfeXFMTmpRM3VZa1Z6SWMtTFAxamh5RXR6SFprZnJWdUdwekZiX2NnSDM4TlVpOXlBcV91Mlk4ZlVxcENLb3hGVmFuUG1VZVdIYmt6aGNkblFoLXNwQXh0MXNwbE9lcWxsdjk0Y21XWmxoQmVfZktn?oc=5"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-114",
-          "rank_by_count": 114,
-          "name": "[현장] KT클라우드, AI 데이터센터 전력 특례 상한 100MW 제안",
+          "id": "e261212-109",
+          "rank_by_count": 109,
+          "name": "한화오션 '역대급 수주'에도 미래 낙관 못해, 김희철 '선가 약세' 더해 '인건비·원가 상승' 첩첩산중",
           "easy": "",
-          "quote": "[현장] KT클라우드, AI 데이터센터 전력 특례 상한 100MW 제안",
+          "quote": "한화오션 '역대급 수주'에도 미래 낙관 못해, 김희철 '선가 약세' 더해 '인건비·원가 상승' 첩첩산중",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 142,
-              "title": "[현장] KT클라우드, AI 데이터센터 전력 특례 상한 100MW 제안 - 아이티데일리",
-              "source_name": "'데이터센터 전력'",
-              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HT1pSYmp2emdGYzhQSjZMTjdCblZpY1NRSWc0czYtTDJZbENKUXlzb2o5bHNVd25Jel90SHBLeklhNDhNcEg4aFZ0bTVRWnA5T2N1aFFGVms2Qlh5TExRUUJxLUtLeWJ2?oc=5"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-115",
-          "rank_by_count": 115,
-          "name": "데이터센터 전력 확보 경쟁...대기오염방지법 흔든다",
-          "easy": "",
-          "quote": "데이터센터 전력 확보 경쟁...대기오염방지법 흔든다",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 143,
-              "title": "데이터센터 전력 확보 경쟁...대기오염방지법 흔든다 - 뉴스펭귄",
-              "source_name": "'데이터센터 전력'",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PcVBGN21BNEJlSTdLbk5VSW9oMF84enAwbWlTNG11dng5Vy1sbVphbmFqbHNGdXQwZjRSa2dMX25Eb1pHbFA3bWFxMmNxQTJ2MWFNYy1MSVc2N21ZSVRaMFdiUzB3bTFHSkN5Qnd30gFyQVVfeXFMT2RiblYxQnRoeGJJRjhiZlpFdmE0U2FEb2VSTDJONDNMclpKZ0hyY3pwY0UzTU1wenN1N2VpbklNNDRUY1l3S1VIUUlVVFhzem9VZHRPcWV5Wmh0YTNua1VSMEZVdFprMHNUN2FuZjNmaWZR?oc=5"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-116",
-          "rank_by_count": 116,
-          "name": "러시아 야말 LNG, EU 수입금지 앞두고 수출 확대…글로벌 LNG 공급망 재편 전망",
-          "easy": "",
-          "quote": "러시아 야말 LNG, EU 수입금지 앞두고 수출 확대…글로벌 LNG 공급망 재편 전망",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 145,
-              "title": "러시아 야말 LNG, EU 수입금지 앞두고 수출 확대…글로벌 LNG 공급망 재편 전망 - 에너지데일리",
+              "title": "한화오션 '역대급 수주'에도 미래 낙관 못해, 김희철 '선가 약세' 더해 '인건비·원가 상승' 첩첩산중 - 비즈니스포스트",
               "source_name": "'LNG 가격'",
-              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5UejRlR3lhZDd2d1JPaHd5RXctYlRlTDhlLXBpLVppVGlVc1ptTmljUkNkSzMzM1Q0OC1QV0R3WEtDNmVsYXdtenVSQWRkNXB6bXkxSWhsN1lQWGRpdHBNdVJWQllQYjNURDI0VUk3RVM5QQ?oc=5"
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE50YlFlY3hYUE5hd0lFYUdIYWVLVGc2Z2xQSHctMXRBNjFRVzFyT2d1TjFYWVBDdWZ4U1hPWHVwckkwTVo2dHppNWRCOU9WVWJ3NEJxZ1oyNU5RVWl0bG9DN2pkYS12dUFXNTZWT3hPWnJrUVE?oc=5"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-117",
-          "rank_by_count": 117,
-          "name": "LNG 10%만 일본과 같이 사도 매년 1600억 원 절감",
+          "id": "e261212-110",
+          "rank_by_count": 110,
+          "name": "K-조선, LNG선 앞세워 연말 스퍼트…수주 62조 돌파 '목표 눈앞'",
           "easy": "",
-          "quote": "LNG 10%만 일본과 같이 사도 매년 1600억 원 절감",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 146,
-              "title": "LNG 10%만 일본과 같이 사도 매년 1600억 원 절감 - 한국일보",
-              "source_name": "'LNG 가격'",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAtV1NyRFdpVWIyRXhoZkFHTDdqSlJkMzV1RV9nRUpwU0lOeE43Y252cTFvTzVGTnVSX05VT05WLXdyZzRIRnRrMlRuUWd0cXRMOEhNSmZNX2FWaHBUbWp4X29GOFpDTHk5NjNtRzNyOG9QMzjSAXNBVV95cUxQLVdTckRXaVViMkV4aGZBR0w3akpSZDM1dUVfZ0VKcFNJTnhON2NudnExb081Rk51Ul9OVU9OVi13cmc0SEZ0azJUblFndHF0TDhITUpmTV9hVmhwVG1qeF9vRjhaQ0x5OTYzbUczcjhvUDM4?oc=5"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-118",
-          "rank_by_count": 118,
-          "name": "천연가스: 겨울철 변동성 확대 후 2027년 하락 – ING",
-          "easy": "",
-          "quote": "천연가스: 겨울철 변동성 확대 후 2027년 하락 – ING",
+          "quote": "K-조선, LNG선 앞세워 연말 스퍼트…수주 62조 돌파 '목표 눈앞'",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 147,
-              "title": "천연가스: 겨울철 변동성 확대 후 2027년 하락 – ING - www.tmgm.com",
+              "title": "K-조선, LNG선 앞세워 연말 스퍼트…수주 62조 돌파 '목표 눈앞' - 뉴스1",
               "source_name": "'LNG 가격'",
-              "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeFhLZmM1U3B0MFd6ZUJCdVZsTDdOak5UcmI2blVMa0liOExIeVdtZ0JyX2F4NlZ6LW1wOGxDcVZDTzZiTnJGNV9JWWVMVDUzSVpsYWFMYzRfM1lJSVhfeUFVQUhOOE5mSWl0ejdqOThoV0NLOVpZV0RTbEp1V3MxWkNrS2gxcllkVkFhcjJ6cTRyTjVmOHVQNFpVb3hwMTJkOVh0WkM4TDA0bEMwLXlBaG9iZ19Obk0?oc=5"
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zcjJqN3dSY3l4U1FoOGxhX0IxdjF4ZDJ4b2N4bnNqM1dhajVhalFKaTJjYkpickc5U19oeWhiTzhWMk9Qa0EwWEF1d0pUR2ZMaUl2bEZJYnlLRThmcFgzY2tRWmw?oc=5"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-119",
-          "rank_by_count": 119,
-          "name": "한화오션 막판 스퍼트…이틀 새 3.7조 수주 잭폿",
+          "id": "e261212-111",
+          "rank_by_count": 111,
+          "name": "그리어 미 무역대표 “한국이 중국산 부품 세탁해 미국에 해 끼쳐···트럼프 ‘과잉생산 관세’ 정당”",
           "easy": "",
-          "quote": "한화오션 막판 스퍼트…이틀 새 3.7조 수주 잭폿",
+          "quote": "그리어 미 무역대표 “한국이 중국산 부품 세탁해 미국에 해 끼쳐···트럼프 ‘과잉생산 관세’ 정당”",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 148,
-              "title": "한화오션 막판 스퍼트…이틀 새 3.7조 수주 잭폿 - 부산일보",
-              "source_name": "'LNG 가격'",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9GU0I5NVZEeHdUNzZoVk9Ud0VmWEw5Q2ZrYXNYQ2QtemFGd1R6a3k1YlRhcEwyeG9UWWJZNGtVLVZnb195VDJPYkhVdGppcWJsSHAzQU5xRHB2YnBnQkY1QVI1LTFEYnhvcEJjVzFJVV93RE1X?oc=5"
+              "title": "그리어 미 무역대표 “한국이 중국산 부품 세탁해 미국에 해 끼쳐···트럼프 ‘과잉생산 관세’ 정당” - 경향신문",
+              "source_name": "'미국 관세 반도체'",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4VDhBaThwVC1tdnVyM2NFRWliS2lQZEJIdFNoTjR0eDdYbUdQeTU0U2h0TTByd25NSVNOelN5alNGODVBOWh1V3l0bzhGdmpnbFRUX05YazA1QQ?oc=5"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-120",
-          "rank_by_count": 120,
-          "name": "LNG 도입 여건 변화… 가스공사 평균요금제 경쟁력 높아지나",
+          "id": "e261212-112",
+          "rank_by_count": 112,
+          "name": "미중 정상회담 앞두고 트럼프, 관세 휴전 연장 예고…반도체 갈등은 여전",
           "easy": "",
-          "quote": "LNG 도입 여건 변화… 가스공사 평균요금제 경쟁력 높아지나",
+          "quote": "미중 정상회담 앞두고 트럼프, 관세 휴전 연장 예고…반도체 갈등은 여전",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 149,
-              "title": "LNG 도입 여건 변화… 가스공사 평균요금제 경쟁력 높아지나 - 에너지플랫폼뉴스",
-              "source_name": "'LNG 가격'",
-              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kTXI5NzkxMGg5WFNWWlN3cU5SbmNaRFFSZklwMFBfQjMzeDljcnVtWG5GSG5zaHVpLW9MOFAxcHI4dlhEdGtYMEVvclBRc0dya3dybFZERzRFTktMczVEUWJXamo5MHRqeENtRtIBcEFVX3lxTFAtdnpraFF1YVFZS3BiNU43Q20ycDJyN196RWRvemktVUxUSWJHM2VKR2FZZU5iWlhpNjhRWjl1VDRiTmRsdHA4cVVyT3BUWmZFd0UwZkp0RU1PWGFKOXJuUHVrdXZVejdtZ2xwYU8tWVk?oc=5"
+              "title": "미중 정상회담 앞두고 트럼프, 관세 휴전 연장 예고…반도체 갈등은 여전 - 뉴스워커",
+              "source_name": "'미국 관세 반도체'",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OQVRtdjVpc29FY21TME5EX1VSVXlLX3ZSRWNFbFo1V1RzN1ItQzBGMHREcXAwaHgzbzdXRFhIdm9EZVZfSmFXaXdLYXMzUFh6UXc2RmpaSjBkNjV6QjJFZDNyeGlzcHVCdjBQdC1SUHNrNkhz0gF0QVVfeXFMT05BVG12NWlzb0VjbVMwTkRfVVJVeUtfdlJFY0VsWjVXVHM3Ui1DMEYwdERxcDBoeDNvN1dEWEh2b0RlVl9KYVdpd0thczNQWHpRdzZGalpKMGQ2NXpCMkVkM3J4aXNwdUJ2MFB0LVJQc2s2SHM?oc=5"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-121",
-          "rank_by_count": 121,
-          "name": "한화오션, 3.2조원 규모 LNG 수주 '잭팟;...2년 연속 100억달러 돌파",
+          "id": "e261212-113",
+          "rank_by_count": 113,
+          "name": "엔비디아 스캔들에 유럽의 딜레마…美 요구도 中 공세도 부담",
           "easy": "",
-          "quote": "한화오션, 3.2조원 규모 LNG 수주 '잭팟;...2년 연속 100억달러 돌파",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 151,
-              "title": "한화오션, 3.2조원 규모 LNG 수주 '잭팟;...2년 연속 100억달러 돌파 - 더퍼블릭",
-              "source_name": "'LNG 가격'",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4ySXUtcldjWFBobGxRcm1FOTh2VjZkTjNMaWlRNTJRbk5wX2c2V08wVWZQdTcwSFlzVzJXUFFpbXdEUUN4YzhhYUdGX1F0VlgzcXRLRWdPaVVhY01JN3V6bGdBOENHQXNoQ0xJekVjY9IBb0FVX3lxTE4ySXUtcldjWFBobGxRcm1FOTh2VjZkTjNMaWlRNTJRbk5wX2c2V08wVWZQdTcwSFlzVzJXUFFpbXdEUUN4YzhhYUdGX1F0VlgzcXRLRWdPaVVhY01JN3V6bGdBOENHQXNoQ0xJekVjYw?oc=5"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-122",
-          "rank_by_count": 122,
-          "name": "미 FBI 국장, 트럼프 관세유예 날 '반도체X3 레버리지' 베팅",
-          "easy": "",
-          "quote": "미 FBI 국장, 트럼프 관세유예 날 '반도체X3 레버리지' 베팅",
+          "quote": "엔비디아 스캔들에 유럽의 딜레마…美 요구도 中 공세도 부담",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 152,
-              "title": "미 FBI 국장, 트럼프 관세유예 날 '반도체X3 레버리지' 베팅 - 연합뉴스",
+              "title": "엔비디아 스캔들에 유럽의 딜레마…美 요구도 中 공세도 부담 - 뉴시스",
               "source_name": "'미국 관세 반도체'",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zcHpaUWlBTmJyTDNKSXVXY2FKWGpVdEVLQ2xTallXTUFqa3k0WjJ5T3pGSjZNOHZPV0xkQUdPYUZGZzJtQmZjSVo2ZVlOaE9sNWVNVjdWSm1IQnfSAWBBVV95cUxNMmVTOVJ2VEliRS1xZThic1RQV1dhekFXZDlvNXl0aXV3eVdzSS1nS3FwcXM0WXZjWnhyaVVFQkdaZGdXeXBVT2FBZjhQckRKUU9yYUR4a0RJVS1qSWltZjA?oc=5"
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9xSnJ4bXp0Y3pGT0F3ODY1VjQtZUxSNjRFN2lEUmJaaUlOYkZOYVE1X3R6SnZWWjhua0QyV1N0VTlzQkhGdHF0UG5YSzFPM3U0MDBvaU5sQk9HMTBlU0J6MU9OTVM2LU9jejFPSjdsQ3dXaXlDVnVudNIBeEFVX3lxTE9xSnJ4bXp0Y3pGT0F3ODY1VjQtZUxSNjRFN2lEUmJaaUlOYkZOYVE1X3R6SnZWWjhua0QyV1N0VTlzQkhGdHF0UG5YSzFPM3U0MDBvaU5sQk9HMTBlU0J6MU9OTVM2LU9jejFPSjdsQ3dXaXlDVnVudA?oc=5"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-123",
-          "rank_by_count": 123,
-          "name": "트럼프 '관세유예' 당일 반도체 3배 ETF 베팅한 FBI국장…내부거래 의혹",
+          "id": "e261212-114",
+          "rank_by_count": 114,
+          "name": "수출 1조달러 시대의 그늘…반도체·미중 의존 심화",
           "easy": "",
-          "quote": "트럼프 '관세유예' 당일 반도체 3배 ETF 베팅한 FBI국장…내부거래 의혹",
+          "quote": "수출 1조달러 시대의 그늘…반도체·미중 의존 심화",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 153,
-              "title": "트럼프 '관세유예' 당일 반도체 3배 ETF 베팅한 FBI국장…내부거래 의혹 - 뉴스1",
+              "title": "수출 1조달러 시대의 그늘…반도체·미중 의존 심화 - 스페셜경제",
               "source_name": "'미국 관세 반도체'",
-              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9yOXg5U0JSeGhsX0VybnRFd1ZlQjRqUGE0ZmtFYzZQZ0RCTGdzdS1renc3RDFkWDFYMllaUkNtN2JibFl4SXhrRG4xSWJvZkFjMFVUWmN3ZEM?oc=5"
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CdE9kNFotZlM0SVg5WVBhNUtYUzhZeXFZSHgxdkNYbDcxOEVkaTBIWTNJelJuRDhwTGVVSHpvM2NROWM4VFJyV1VHVjd6MmtoRUNCOHBiV056WXV0aUJFWWhUTDJzTGpUQjNNaQ?oc=5"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-124",
-          "rank_by_count": 124,
-          "name": "미 FBI 국장, 트럼프 관세 유예 날 '반도체X3 레버리지' 베팅",
+          "id": "e261212-115",
+          "rank_by_count": 115,
+          "name": "엔비디아 사태에 유럽 경제안보 전략 시험대 올라",
           "easy": "",
-          "quote": "미 FBI 국장, 트럼프 관세 유예 날 '반도체X3 레버리지' 베팅",
+          "quote": "엔비디아 사태에 유럽 경제안보 전략 시험대 올라",
           "member_count": 1,
           "sample_articles": [
             {
-              "n": 154,
-              "title": "미 FBI 국장, 트럼프 관세 유예 날 '반도체X3 레버리지' 베팅 - SBS 뉴스",
+              "n": 155,
+              "title": "엔비디아 사태에 유럽 경제안보 전략 시험대 올라 - 팩트인뉴스",
               "source_name": "'미국 관세 반도체'",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBXZWtTRF9xRENvUmhsRWNVTUJhUWE0anZTY1psSm9uRU9vZnliaGs3Qi01OVJmQnRWZ2pzN2V4ZlJpRDZzOFpUazFoXzM4NHAzWnQ1dkNTRHJoamM3aDhHM3RhM1o0U3NYZFE?oc=5"
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3ZUJSSUhXbzVnbDdMeUJGRVBmSFRJVTJGZkphbVdqeG9hMGFqbEZ2SmQxcTFGNDhjWXdsdjhtRGdjRHdtb3FWZmhRM2xFYko2cVpidmJGOTRDR29rNjVaUUR3cDVKazBpaTN1amtHdVpaaVQ50gF0QVVfeXFMUHdlQlJJSFdvNWdsN0x5QkZFUGZIVElVMkZmSmFtV2p4b2EwYWpsRnZKZDFxMUY0OGNZd2x2OG1EZ2NEd21vcVZmaFEzbEViSjZxWmJ2YkY5NENHb2s2NVpRRHdwNUprMGlpM3Vqa0d1WlppVDk?oc=5"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-125",
-          "rank_by_count": 125,
-          "name": "무탄소 에너지원 ‘인공태양’, 2040년대에 상용전력 공급[대한민국 전기국가 2035⑭]",
+          "id": "e261212-116",
+          "rank_by_count": 116,
+          "name": "\"美 연준 금리 올렸지만 내년엔 인하 전환\"…김영익 교수의 반전 전망",
           "easy": "",
-          "quote": "무탄소 에너지원 ‘인공태양’, 2040년대에 상용전력 공급[대한민국 전기국가 2035⑭]",
+          "quote": "\"美 연준 금리 올렸지만 내년엔 인하 전환\"…김영익 교수의 반전 전망",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 158,
+              "title": "\"美 연준 금리 올렸지만 내년엔 인하 전환\"…김영익 교수의 반전 전망 - 뉴시스",
+              "source_name": "'연준 금리'",
+              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IQjAyUEpQZjhsRHFGcGRoN0hzQjRRSHU0OFlYUVc1TXktME4wWW85WjRRcHBqYVRoUmthZFJOR3RsOVRjWU1zWFNzb1N6VG44bUpLYWJnc0FpX1NJT3c5MtIBeEFVX3lxTE9EQVA3WDVUbndsaXZRRmxVTTFvcmp6LUYxYl9mMmJ0S2xpTEZRS3B3SjVOVmZoMTU5MzM0RWU4M3dJTXhHbDUwTzFqYmgxNlhrWUlJTG9FSldVbkRzTVdxV3Y5SmFGUzR4V01wNlA1SWRGNzdXLTZKVA?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-117",
+          "rank_by_count": 117,
+          "name": "\"연준이 강세장 죽인다\"…매파적 금리 인상 후폭풍, 국채시장의 경고[오미주]",
+          "easy": "",
+          "quote": "\"연준이 강세장 죽인다\"…매파적 금리 인상 후폭풍, 국채시장의 경고[오미주]",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 161,
+              "title": "\"연준이 강세장 죽인다\"…매파적 금리 인상 후폭풍, 국채시장의 경고[오미주] - 머니투데이",
+              "source_name": "'연준 금리'",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE82dnhsemU1Q0E5M213ZW5wYWNhbFNIclAzd1BkUGtYb1dvbmg5X2RvWkY2Zk1idFQ3NS1ZTzJjSnpUc1Q4SktTbmM0VElQMXRZZkJHQUNnRDM1cHlYaTBEREdFcmlRamQ30gFuQVVfeXFMUERVc3ZyZlBiUTNFN0lNdGs2cUk5RXpmZWlOWnJnR3dPb0RVUThzRmt0Ym5TMldxUzdyS2xzcFlBejNQeHh3WmlBN1JzMHA0RW1Ia1JWck1EUXlQa2k2SHBBZTcwS0RwWmkycVpBaXc?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-118",
+          "rank_by_count": 118,
+          "name": "이 부총리 \"미 금리인상에도 금융시장 안정적…증안펀드 가동 준비\"",
+          "easy": "",
+          "quote": "이 부총리 \"미 금리인상에도 금융시장 안정적…증안펀드 가동 준비\"",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 163,
+              "title": "이 부총리 \"미 금리인상에도 금융시장 안정적…증안펀드 가동 준비\" - 대한민국 정책브리핑",
+              "source_name": "'연준 금리'",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nWW1sRzc5aVIxVi1CdTV1ZGtVTEU5RWxuWm00TF9aWWczS0F3SDdtMGVoLVRvcUFpWGtNTmlrV2Y4a1lMc2ZBZkYzNXppOTNFbXpBVmk4aURJTEJ4bVMwODRZY1BEOVhxN0Foeg?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-119",
+          "rank_by_count": 119,
+          "name": "최태원 “전 세계가 금리 올리면 우리도 올리나” 신현송 “반드시 그렇진 않다”",
+          "easy": "",
+          "quote": "최태원 “전 세계가 금리 올리면 우리도 올리나” 신현송 “반드시 그렇진 않다”",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 164,
+              "title": "최태원 “전 세계가 금리 올리면 우리도 올리나” 신현송 “반드시 그렇진 않다” - 경향신문",
+              "source_name": "'한국은행 기준금리'",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxNzVNdlgyeG9ocFBRekpPZFZHTmx5RmNMZmlOcmg0Q0ltZElvSW9XT2ZkTEVkbDBIdDM3c2IwSWQ0RjFhcHJleWxCdG5kRTAtaEVnbDdiUXZvUQ?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-120",
+          "rank_by_count": 120,
+          "name": "한미 금리차 1%p로 확대…한은, 가계대출 1208조에 추가 인상 부담",
+          "easy": "",
+          "quote": "한미 금리차 1%p로 확대…한은, 가계대출 1208조에 추가 인상 부담",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 166,
+              "title": "한미 금리차 1%p로 확대…한은, 가계대출 1208조에 추가 인상 부담 - 더트래커",
+              "source_name": "'한국은행 기준금리'",
+              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5oTVdmMDUxeU00YVZZSEpCM3EtUVBvVVFPNllCMDVhWWdPeGJ5MXRYZ3lsME5HT2hzNEluSU03SGpPVlRfV3FpSkZOaHFUYXZaUTZHVlBIcTI?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-121",
+          "rank_by_count": 121,
+          "name": "한은, 내년 상반기 추가 인상 무게…1월 연속 인상 여부 ‘촉각’",
+          "easy": "",
+          "quote": "한은, 내년 상반기 추가 인상 무게…1월 연속 인상 여부 ‘촉각’",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 167,
+              "title": "한은, 내년 상반기 추가 인상 무게…1월 연속 인상 여부 ‘촉각’ - 뉴시안",
+              "source_name": "'한국은행 기준금리'",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xMnRTQkl5Q3RJWFJ4ZnNwdTFUUzd5NXNId2RTQll2VGxfeHJCZUZQcFhScFh5WVgzalpFUWZERmNCOHlMWEwxWnYwU1dOYm9pa05RaHlBLVFIRDdnWWc0QXlHZzEweEFFc1ZodQ?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-122",
+          "rank_by_count": 122,
+          "name": "한은 기준금리 3.25%로 인상…부동산 시장 향방은",
+          "easy": "",
+          "quote": "한은 기준금리 3.25%로 인상…부동산 시장 향방은",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 168,
+              "title": "한은 기준금리 3.25%로 인상…부동산 시장 향방은 - 한국공공정책신문",
+              "source_name": "'한국은행 기준금리'",
+              "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9TQ2NQRWZKWlBwdDM2anotVEh6ZWJsSmMwUUFNU2o4UWVBakZzUDg4b2NNMXB2Z2p1cXdOb3FmY0xjSkU?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-123",
+          "rank_by_count": 123,
+          "name": "최태원 \"해외와 같은 속도로 한은 금리인상?\"...신현송 총재 “호미로 선제 대응했다”",
+          "easy": "",
+          "quote": "최태원 \"해외와 같은 속도로 한은 금리인상?\"...신현송 총재 “호미로 선제 대응했다”",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 169,
+              "title": "최태원 \"해외와 같은 속도로 한은 금리인상?\"...신현송 총재 “호미로 선제 대응했다” - 글로벌이코노믹",
+              "source_name": "'한국은행 기준금리'",
+              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSm8xdUh5VUtlTFNYRFRaR2hkZXpaWFdNcENyajQyOXVIWTVtU24zSnAxbFBvUC16ZnA2ZUFMUGZfOV9pekM2WnNkbmdzc3NNNU9uWGExQmNlU3F2YTFaRlVBOFFGZzk2V1BlWE1Lbmw4ZFNYRmRVc2thLUlWTjMtcGtCMA?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-124",
+          "rank_by_count": 124,
+          "name": "신현송 한은 총재 \"금리 인상 속도 유연 대응\"·최태원 회장 \"AI 수요 지속 전망\"",
+          "easy": "",
+          "quote": "신현송 한은 총재 \"금리 인상 속도 유연 대응\"·최태원 회장 \"AI 수요 지속 전망\"",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 171,
+              "title": "신현송 한은 총재 \"금리 인상 속도 유연 대응\"·최태원 회장 \"AI 수요 지속 전망\" - 전남일보|진일보",
+              "source_name": "'한국은행 기준금리'",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5SaWQ3LTNXWFkybTJuWFBUX3cwMDhuZVNZM1hNNGtkaW9pM1dOVWFhSXNTZkxzV29Cdm4yY1c2UzJ0OWxpajkwQXB1NTI5cHh6cnhIX0ZJRERYR3E5cHBSazFXTmhxb3M2RW5KdVlfdw?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-125",
+          "rank_by_count": 125,
+          "name": "日, `핵융합 상용화` 57개 기업 연합 출범…철강업계도 대거 참여",
+          "easy": "",
+          "quote": "日, `핵융합 상용화` 57개 기업 연합 출범…철강업계도 대거 참여",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 172,
+              "title": "日, `핵융합 상용화` 57개 기업 연합 출범…철강업계도 대거 참여 - 에너지프로슈머",
+              "source_name": "'핵융합 초전도'",
+              "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE42Ym96eFZHVXNoLV9sb04xOEo3bmVJcFNLa1V3eGwxZkNuZ3J4cWZkeHQ3SGxjaFlLTG9hb2JYajZidHZHSXpqNmk2VF8?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-126",
+          "rank_by_count": 126,
+          "name": "엑스와이지, 세미 휴머노이드 로봇 ‘듀스’ 모듈형 설계 공개",
+          "easy": "",
+          "quote": "엑스와이지, 세미 휴머노이드 로봇 ‘듀스’ 모듈형 설계 공개",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 173,
+              "title": "엑스와이지, 세미 휴머노이드 로봇 ‘듀스’ 모듈형 설계 공개 - 물류신문",
+              "source_name": "'휴머노이드 로봇'",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRaFhBbmJEa21zbU5MU2x3eU9NSG1kWWh4Z2FQVEo4amlhYUZtdVpxQUk1WUFleUpJX1czWjBNZklVbEpOaHNkaTZaaWtuU3lIQWxPYkMyQmh5dTIwVHhlTldDOVc0UThZVGZv?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-127",
+          "rank_by_count": 127,
+          "name": "AMD, 휴머노이드 로봇 시장 정조준…크리아 AI 개발 플랫폼 주문 개시",
+          "easy": "",
+          "quote": "AMD, 휴머노이드 로봇 시장 정조준…크리아 AI 개발 플랫폼 주문 개시",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 174,
+              "title": "AMD, 휴머노이드 로봇 시장 정조준…크리아 AI 개발 플랫폼 주문 개시 - 제민일보",
+              "source_name": "'휴머노이드 로봇'",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9jZHQ2ODFIbnU2US1VTnBaT2RRcExUeExPdG5mdFB5cjd4TTVTTEtDbHhzWEFlZjg1NzNtZWx2bjhPT3F2dTRrVVN1QURtNXA3M1gwVVpPUlNMQ28zdzYyZUh4Q29uQQ?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-128",
+          "rank_by_count": 128,
+          "name": "[영상] 7000명 지켜본 휴머노이드 로봇들의 '실전 격투'",
+          "easy": "",
+          "quote": "[영상] 7000명 지켜본 휴머노이드 로봇들의 '실전 격투'",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 175,
+              "title": "[영상] 7000명 지켜본 휴머노이드 로봇들의 '실전 격투' - 지디넷코리아",
+              "source_name": "'휴머노이드 로봇'",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxUjctWHVDdm1HaXNER0tVZnlwUFNmSGh4RVpXcmRUUm42OUpuQ0ROSGdSWmRrb0JCZGd2clpibTBTb1ZmOFpSelkwSWhULTJId1pFVWt3?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-129",
+          "rank_by_count": 129,
+          "name": "중국 20년 걸린 휴머노이드 로봇 공급망, 미국은 몇 년이면 될까?",
+          "easy": "",
+          "quote": "중국 20년 걸린 휴머노이드 로봇 공급망, 미국은 몇 년이면 될까?",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 176,
+              "title": "중국 20년 걸린 휴머노이드 로봇 공급망, 미국은 몇 년이면 될까? - 아이티데일리",
+              "source_name": "'휴머노이드 로봇'",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tWFZFV3lfYVNNOVQ5S3ZvZGg5dTgwVFNjQnh6b3BBb1hCSWJVNGxOOTk2Zlh4M0RPUkx5S0ZwaXpIaEtILVlxYlcxa0JhbzhvQWlOZ205T0dxazF4UG1iWE5FWFdoTE9V?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-130",
+          "rank_by_count": 130,
+          "name": "한국피아이엠, 美 휴머노이드 로봇 양산 공급업체 선정",
+          "easy": "",
+          "quote": "한국피아이엠, 美 휴머노이드 로봇 양산 공급업체 선정",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 177,
+              "title": "한국피아이엠, 美 휴머노이드 로봇 양산 공급업체 선정 - 뉴스핌",
+              "source_name": "'휴머노이드 로봇'",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5FT3JzNjV4MndVb3lZNHhsaHM4Z2szaHl1WnV4eWhHVVFoU1FRcTRkR05VaXNocWthV2NXajNyZzZ3bFVtdnNmWVU1YjVJcGJ4cVRKWkRQYnJhS0hn?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-131",
+          "rank_by_count": 131,
+          "name": "[미리보기] 시사기획 창 : 휴머노이드 쇼는 끝났다",
+          "easy": "",
+          "quote": "[미리보기] 시사기획 창 : 휴머노이드 쇼는 끝났다",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 178,
+              "title": "[미리보기] 시사기획 창 : 휴머노이드 쇼는 끝났다 - KBS 뉴스",
+              "source_name": "'휴머노이드 로봇'",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mMXdLYTU4blUwQkt4S2pWdmRseVp5ZTBfV2FsZFhpdXM4UHlfNW9NQUxTaUI3d0RfRG43ZWw4Z2tYTEJXVS1GTkNIN3dYZkdSUFNOSUdLY21WQ00?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-132",
+          "rank_by_count": 132,
+          "name": "아시아뉴스 中 에어쇼 달군 '휴머노이드 로봇 병사'…전장 투입까진 수년 더 걸린다",
+          "easy": "",
+          "quote": "아시아뉴스 中 에어쇼 달군 '휴머노이드 로봇 병사'…전장 투입까진 수년 더 걸린다",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 179,
+              "title": "아시아뉴스 中 에어쇼 달군 '휴머노이드 로봇 병사'…전장 투입까진 수년 더 걸린다 - 뉴스케이",
+              "source_name": "'휴머노이드 로봇'",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VejZna1dnR1RCMFAtdzFPbmtYSFlYMUQ4X29OQjNpNk1rUlFIc0hvTzlXWlVZOS1MTHVIQXN1cFFUanBJM2k0OFZ0VlBqdEYtU0ZMMGluekhKQQ?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-133",
+          "rank_by_count": 133,
+          "name": "로봇에 바늘 줬더니…실 꿰고 바느질까지",
+          "easy": "",
+          "quote": "로봇에 바늘 줬더니…실 꿰고 바느질까지",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 180,
-              "title": "무탄소 에너지원 ‘인공태양’, 2040년대에 상용전력 공급[대한민국 전기국가 2035⑭] - 이투데이",
-              "source_name": "'핵융합 초전도'",
-              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1QY1dlYUpMcEFXN0tvdVlsNVlyc3JRWGg4VG5MdkNtWmZhaGxhclZVVTlmb2V4Zk1KYUVyMTczMU96YVBlZDlVZXN0bEkyc1l4Tm9kSw?oc=5"
+              "title": "로봇에 바늘 줬더니…실 꿰고 바느질까지 - 채널A",
+              "source_name": "'휴머노이드 로봇'",
+              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BWmN3a0tEYUVvWm05d2U1Zk5PVW9xeTExcWYzMW54TWViN2NKSnktUmNQUGVwY1ZMa3hETHBMS1RRUVY0RWpvQ2Q2WXdqb1gtSFZ3NmtwWEwxM3l0RWFYMTkxONIBY0FVX3lxTE1BWmN3a0tEYUVvWm05d2U1Zk5PVW9xeTExcWYzMW54TWViN2NKSnktUmNQUGVwY1ZMa3hETHBMS1RRUVY0RWpvQ2Q2WXdqb1gtSFZ3NmtwWEwxM3l0RWFYMTkxOA?oc=5"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-126",
-          "rank_by_count": 126,
-          "name": "中 갤봇, '학습 성능' 높인 휴머노이드 로봇 신제품 공개",
+          "id": "e261212-134",
+          "rank_by_count": 134,
+          "name": "버려지는 부산물 배터리 소재로…에코프로 '젊은 과학자상' 시상",
           "easy": "",
-          "quote": "中 갤봇, '학습 성능' 높인 휴머노이드 로봇 신제품 공개",
+          "quote": "버려지는 부산물 배터리 소재로…에코프로 '젊은 과학자상' 시상",
           "member_count": 1,
           "sample_articles": [
             {
-              "n": 182,
-              "title": "中 갤봇, '학습 성능' 높인 휴머노이드 로봇 신제품 공개 - 로봇신문",
-              "source_name": "'휴머노이드 로봇'",
-              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqYXFjeExUengwSkZ2LUJJR3ZBb3BxWXJSTWswWExkZUR6UWdVZmxmQ1hyM3JOREhPV1doRkxqbW51MFZoR1dvSThaSmlFYTFRVno1TF9PYXdkY0EwSnplTVVQTGhXTTFqa2F4Uw?oc=5"
+              "n": 181,
+              "title": "버려지는 부산물 배터리 소재로…에코프로 '젊은 과학자상' 시상 - 지디넷코리아",
+              "source_name": "'배터리 소재'",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByUlBhZWNlMl9sSWlvNnhGdldUcnpMZzFMaTBlTmE2TU1ZTXhNNTZJX3ZUUlVWbHZYR1NnM3RWbER0Q2I4YVlmT3Fwb0dTcWUwWHVhRGdn?oc=5"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-127",
-          "rank_by_count": 127,
-          "name": "삼성 휴머노이드 예고에 로봇주 '들썩'…\"급등주 추격은 자제해야\"",
+          "id": "e261212-135",
+          "rank_by_count": 135,
+          "name": "한국교통대 전기차배터리소재 연구팀 산업통상부 장관상.. 산학협력과제 경진대회 '2년 연속' 수상",
           "easy": "",
-          "quote": "삼성 휴머노이드 예고에 로봇주 '들썩'…\"급등주 추격은 자제해야\"",
+          "quote": "한국교통대 전기차배터리소재 연구팀 산업통상부 장관상.. 산학협력과제 경진대회 '2년 연속' 수상",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 183,
-              "title": "삼성 휴머노이드 예고에 로봇주 '들썩'…\"급등주 추격은 자제해야\" - 뉴시스",
-              "source_name": "'휴머노이드 로봇'",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAwaGZxWGN0eVZZSEczWVhKN1VTVkloT1o4STd2QnRGMktGaHdvOWNRUC0tR1BSTmlkOG9BTC1OZWpTM3B0a0xUd3BnejRHRC1KYkhNRnZjb0JoVzlYNi1iSdIBeEFVX3lxTFBrRXhGZF9kLWpxNkRrMXZFWmRVYmJjZjYyeV9QX2RSaTRvUnhxTXpTTHQ1QS1hWnEtUmw3dURxak92ZXhKbDBTRUlNd3ZJVWVpMmt2UzNpd1UySC1oTkxJLXp3TktvUDhLTmhHY0xReEVFMXdzWlVvag?oc=5"
+              "title": "한국교통대 전기차배터리소재 연구팀 산업통상부 장관상.. 산학협력과제 경진대회 '2년 연속' 수상 - 베리타스알파",
+              "source_name": "'배터리 소재'",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fekt2ZU5iR1FBdk9qTHRMbjloVkEzcDZpdEdCY3l6WW9adkZfZThuZ0hQWmdJX1NkZmNVbGUzeXB1VUlDMDdlM3NWbnZDanlBeHNOdHU1ZFd5elMwU0VPYWt2WFZkQTZ0X29UWg?oc=5"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-128",
-          "rank_by_count": 128,
-          "name": "[테마시황] 10일 오전장…휴머노이드 로봇·반도체·우주항공 동반 강세",
+          "id": "e261212-136",
+          "rank_by_count": 136,
+          "name": "“녹이지 않고 바로 쓴다”…경북대, 폐배터리 소재 '업사이클링' 신기술 개발",
           "easy": "",
-          "quote": "[테마시황] 10일 오전장…휴머노이드 로봇·반도체·우주항공 동반 강세",
+          "quote": "“녹이지 않고 바로 쓴다”…경북대, 폐배터리 소재 '업사이클링' 신기술 개발",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 184,
-              "title": "[테마시황] 10일 오전장…휴머노이드 로봇·반도체·우주항공 동반 강세 - 인포스탁데일리",
-              "source_name": "'휴머노이드 로봇'",
-              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wRXBKeWRFVWpqTVZvOGdYSmh5T01PbDh6OUZFZXZmSlRxVWI1bHJJMm1hbEg4WEI4T0R6TXBXMDRzempXREwwS2NXQUt2bUFTbERmdmk3RHNTZEljemRVQnc3SlEyZi1uMGxtdXFNX3B1OUF6c3c?oc=5"
+              "title": "“녹이지 않고 바로 쓴다”…경북대, 폐배터리 소재 '업사이클링' 신기술 개발 - 전자신문",
+              "source_name": "'배터리 소재'",
+              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA3WE5Dc2c3V2NTb2JqV0pZeHZWVWc3S1ZlTmdSalY4SnlBLWpMYXBVTGt6Nk9LcXItLU5lRDRwSjFzbHowSERuZzBTZDg2Zw?oc=5"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-129",
-          "rank_by_count": 129,
-          "name": "FFR, Hodge Industrial Technologies에 휴머노이드 로봇 공급",
+          "id": "e261212-137",
+          "rank_by_count": 137,
+          "name": "국립한국교통대 전기차 배터리 연구팀, 산업부 장관상 수상...2년 연속 쾌거",
           "easy": "",
-          "quote": "FFR, Hodge Industrial Technologies에 휴머노이드 로봇 공급",
+          "quote": "국립한국교통대 전기차 배터리 연구팀, 산업부 장관상 수상...2년 연속 쾌거",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 185,
-              "title": "FFR, Hodge Industrial Technologies에 휴머노이드 로봇 공급 - Investing.com 한국어",
-              "source_name": "'휴머노이드 로봇'",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBjeXBJZ0NTS0oybHQ1VlM2T2N0bXV4X05sdjg4d01QSWRCOUhvZFhMR05lbWJRMF9tZmhzeXdVemZzbndud1JQR2pZVmJmX3lha3k3QWU4V1RUX1hGanZnOUI3RTFjcUVaaWFYZmRRREQ?oc=5"
+              "title": "국립한국교통대 전기차 배터리 연구팀, 산업부 장관상 수상...2년 연속 쾌거 - 퍼블릭뉴스통신",
+              "source_name": "'배터리 소재'",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1nQ1BBcThscmxia0dhWnBKNzJMVllBaTB1Sm1YRXh3TUxaWXY3Y1BDeHJJZmJOSVIxYnlkU3JOdTRtQ0llTm1xekx0dWtYWWprZi10R0dxT1o1VGpvckxpUWZERXFjLXE3Z1BF?oc=5"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-130",
-          "rank_by_count": 130,
-          "name": "中 로봇 업체 줄도산에도 여전한 물량 공세...격투·마라톤 넘어 실용성 경쟁으로",
+          "id": "e261212-138",
+          "rank_by_count": 138,
+          "name": "포스코홀딩스, 호주 리튬·캐나다 동맹 합류…포스코퓨처엠 ‘날개’",
           "easy": "",
-          "quote": "中 로봇 업체 줄도산에도 여전한 물량 공세...격투·마라톤 넘어 실용성 경쟁으로",
+          "quote": "포스코홀딩스, 호주 리튬·캐나다 동맹 합류…포스코퓨처엠 ‘날개’",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 186,
-              "title": "中 로봇 업체 줄도산에도 여전한 물량 공세...격투·마라톤 넘어 실용성 경쟁으로 - 조선일보",
-              "source_name": "'휴머노이드 로봇'",
-              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeFp4UDdCMzNfYVRTRTZ2NnJ6NENheUNMNVdaak5PdVBGNzVPdjF4bGJOMjNhRkhteV9jT3prWm1FbW9USHdfaDZQOTNHbDBJVGc3QmpXcVdkR29tc2JwNWkydmxLWmF6c2o1VGNIZC1POVBXSFF3dmxmb1Q2b0g2YXc0dw?oc=5"
+              "title": "포스코홀딩스, 호주 리튬·캐나다 동맹 합류…포스코퓨처엠 ‘날개’ - 경북매일",
+              "source_name": "'배터리 소재'",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRdTZRaGdqUFRHNHhMdUQ2R3pVTGFkcVNvTkJvcmNYeEp3NFh5NEwyQVdRbC1wLUdILV9vdmN4a0Y3bmg4aVg1VG5zTTIxM1luSDg3SFNZWVMyQQ?oc=5"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-131",
-          "rank_by_count": 131,
-          "name": "파나소닉, 美 산업용 휴머노이드 로봇 스타트업 '노블 머신스' 투자…피지컬 AI 공략 가속",
-          "easy": "",
-          "quote": "파나소닉, 美 산업용 휴머노이드 로봇 스타트업 '노블 머신스' 투자…피지컬 AI 공략 가속",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 187,
-              "title": "파나소닉, 美 산업용 휴머노이드 로봇 스타트업 '노블 머신스' 투자…피지컬 AI 공략 가속 - IT타임스",
-              "source_name": "'휴머노이드 로봇'",
-              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BeEJkbUN3c2hwbGE3emR5cnFJY3ZaYjRoM2hIQUN5cnhhTnYyOXVIbTFPOTZOdDBSbVVqVTU5bEsxWlB6cFFmUnRqa2VxU0trMU9pVzdhbXFWZEpObWR2eDBHZlRIM2Vy?oc=5"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-132",
-          "rank_by_count": 132,
-          "name": "로봇 양산·美 전력망 투자 기대…휴머노이드·전력기기 ETF 강세",
-          "easy": "",
-          "quote": "로봇 양산·美 전력망 투자 기대…휴머노이드·전력기기 ETF 강세",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 188,
-              "title": "로봇 양산·美 전력망 투자 기대…휴머노이드·전력기기 ETF 강세 - 이투데이",
-              "source_name": "'휴머노이드 로봇'",
-              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9yeU9aLXZ6NEFJT0E5UnpUVVlQbFBRekpsVkxkOG9yMDVyenhISDV0SndpYVdUcXFnZldRVHFCdHBsVjZXYzZZUndTak9BeTlwSFptRQ?oc=5"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-133",
-          "rank_by_count": 133,
-          "name": "아이엘, 글로벌 자동차 부품 기업에 휴머노이드 로봇 공급",
-          "easy": "",
-          "quote": "아이엘, 글로벌 자동차 부품 기업에 휴머노이드 로봇 공급",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 189,
-              "title": "아이엘, 글로벌 자동차 부품 기업에 휴머노이드 로봇 공급 - 아시아경제",
-              "source_name": "'휴머노이드 로봇'",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCOUJhblZiN1p0eTFvcDJSUDRXa1hudmtnZzd5WVZVNE9TSXhqd1I1Zng3MHBkeW9zNXFJd2hCSTVCandfWnZ1LVRaNFBNV05JRDJ5VGRWUnl2clJBNDNlVA?oc=5"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-134",
-          "rank_by_count": 134,
+          "id": "e261212-139",
+          "rank_by_count": 139,
           "name": "`유럽산` 문턱 높이는 EU…K-배터리 소재 공급망 긴장 [배터리레이다]",
           "easy": "",
           "quote": "`유럽산` 문턱 높이는 EU…K-배터리 소재 공급망 긴장 [배터리레이다]",
           "member_count": 1,
           "sample_articles": [
             {
-              "n": 190,
+              "n": 187,
               "title": "`유럽산` 문턱 높이는 EU…K-배터리 소재 공급망 긴장 [배터리레이다] - 디지털데일리",
               "source_name": "'배터리 소재'",
-              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aSXpJMWFBVnliZDBVZ1QzeV84NGllTnVld25ubjdQRFZhem9VRzJJbnVmYVNhYW1ZamRtVHgydnBVclRaWFNtUGI2R2ZseF9sZHdIbkZKWUxydm1CWFlFMHdxWUQ?oc=5"
+              "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBiMTVSbmNWV243ZkdyX21Lelo2UFB5dUFUQTF4WDE2Q2RKLWdOZWphalRJa3N4aUFvRmxzd0I3endOUHFXZHJEcmVYb3RUWU81NUxaNlhiTUtTX25HemM0ZXBB?oc=5"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-135",
-          "rank_by_count": 135,
-          "name": "경북대, 폐배터리 은·탄소 소재 재활용 기술 개발",
+          "id": "e261212-140",
+          "rank_by_count": 140,
+          "name": "EU, 폐배터리 非OECD 국가에 수출 금지…中 희토류 통제 맞불",
           "easy": "",
-          "quote": "경북대, 폐배터리 은·탄소 소재 재활용 기술 개발",
+          "quote": "EU, 폐배터리 非OECD 국가에 수출 금지…中 희토류 통제 맞불",
           "member_count": 1,
           "sample_articles": [
             {
-              "n": 191,
-              "title": "경북대, 폐배터리 은·탄소 소재 재활용 기술 개발 - 경북신문",
-              "source_name": "'배터리 소재'",
-              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBFMHBFd2xyQUxsVnJuTk1OcXpFMFFNR2pKUGlNcEZxREREUDMzckVVMHFjYlJMNFZEWlFLRVFIR2c3dGVIbUhfb0xHOS1hN2RvNTBwOHFVaE0?oc=5"
+              "n": 189,
+              "title": "EU, 폐배터리 非OECD 국가에 수출 금지…中 희토류 통제 맞불 - 더구루",
+              "source_name": "'희토류 수출통제'",
+              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE12eEo4c1lNUHl5OHdtY3Z4aHhfbWdLdHBlUE02b3BhbHNVWFV2eUJHaTVleU5sTTBidWdvcVhnSXJZQmZLeWZmbWQ1V3h6QlZHRlpKSkxDamxCQkpCVHNNbk9mTQ?oc=5"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-136",
-          "rank_by_count": 136,
-          "name": "KETI, 전고체전지 신소재 개발…차세대 배터리 상용화 가능성 높인다",
+          "id": "e261212-141",
+          "rank_by_count": 141,
+          "name": "中, 노골적인 희토류 통제에…한국도 공급망 위협",
           "easy": "",
-          "quote": "KETI, 전고체전지 신소재 개발…차세대 배터리 상용화 가능성 높인다",
+          "quote": "中, 노골적인 희토류 통제에…한국도 공급망 위협",
           "member_count": 1,
           "sample_articles": [
             {
-              "n": 192,
-              "title": "KETI, 전고체전지 신소재 개발…차세대 배터리 상용화 가능성 높인다 - 테크데일리",
-              "source_name": "'배터리 소재'",
-              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBBeTFVR0RLUXBBSEprY1RNQXBjbXpObDBaYWJydkx4cWdHblhyNDcwejRpenJOOVpIaHdxWnduMjZnTGlDUWxyYlNvLWdyT2ZyM0dQbE1iU0M3SUtVZ0lrR1dpVURhRjc3M0Nkc3g2LUlLQdIBckFVX3lxTFBBeTFVR0RLUXBBSEprY1RNQXBjbXpObDBaYWJydkx4cWdHblhyNDcwejRpenJOOVpIaHdxWnduMjZnTGlDUWxyYlNvLWdyT2ZyM0dQbE1iU0M3SUtVZ0lrR1dpVURhRjc3M0Nkc3g2LUlLQQ?oc=5"
+              "n": 190,
+              "title": "中, 노골적인 희토류 통제에…한국도 공급망 위협 - 연합뉴스 한민족센터",
+              "source_name": "'희토류 수출통제'",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZbFJGdnN5VXdJbWR6bXZvdktuOUtHdGJzX09pbkY2RUZqamVUaThvYjZvaVZBZ2tZaEpTLVQtc3BoNHFoRHQxc001WXY3c1c5OGg0VUR6ekh4bjFkMG9rRjBpeGdLRnd6VXNkalJEVmYxY2xh?oc=5"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-137",
-          "rank_by_count": 137,
-          "name": "페인트 회사가 전고체전지 핵심 소재를?…29곳 뽑힌 '세계일류기업' 어디",
+          "id": "e261212-142",
+          "rank_by_count": 142,
+          "name": "ASML, 미국 대중국 반도체 수출 규제에 반발...\"中 경쟁력만 키울 것\"",
           "easy": "",
-          "quote": "페인트 회사가 전고체전지 핵심 소재를?…29곳 뽑힌 '세계일류기업' 어디",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 193,
-              "title": "페인트 회사가 전고체전지 핵심 소재를?…29곳 뽑힌 '세계일류기업' 어디 - 한국경제",
-              "source_name": "'배터리 소재'",
-              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mSWhhbVhSUkw3RFpRZS1pYzhVc3RnUzh4cG5mTXVSSDJ1Z1U5YzI3VTUwS0sySzJGLWJXNEQ1dzFZZTl5bG9kYl9OblpUSHZ2b05TeTFKZFFjQQ?oc=5"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-138",
-          "rank_by_count": 138,
-          "name": "포스코퓨처엠, 배터리 소재 공급망 재편···중국 의존 낮추고 북미 공략",
-          "easy": "",
-          "quote": "포스코퓨처엠, 배터리 소재 공급망 재편···중국 의존 낮추고 북미 공략",
+          "quote": "ASML, 미국 대중국 반도체 수출 규제에 반발...\"中 경쟁력만 키울 것\"",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 194,
-              "title": "포스코퓨처엠, 배터리 소재 공급망 재편···중국 의존 낮추고 북미 공략 - 폴리뉴스 Polinews",
-              "source_name": "'배터리 소재'",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xdkZGRXVJd3Bva2lWRy1VeVpGZzloeE5iLV8tbmR1Q2F4dHNfZV85S3VLVjRWcDFWWXdMOW1ZTzlGMXRoaWpDYjRoYzFkQWhLMzlkeWxBbnpkQkVnME1oV3kzY0FoWlVKMmZ3Qy13?oc=5"
+              "title": "ASML, 미국 대중국 반도체 수출 규제에 반발...\"中 경쟁력만 키울 것\" - https://www.ppss.kr/",
+              "source_name": "'희토류 수출통제'",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zM3FnRlpzNk9ZSUI4TFlvU0NBbDh1NThpWnVEQmNodGVDV2VpSWpRZ3pCVFF1eFBmMTBLb0NvMXFjUVJyZVhjODNPcEMtX0VDWmRNWE1pQUs5NVRYR1Vldk5kNm0?oc=5"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-139",
-          "rank_by_count": 139,
-          "name": "서울대, 차세대 전고체전지 소재 개발…5900회 충·방전에도 성능 유지",
+          "id": "e261212-143",
+          "rank_by_count": 143,
+          "name": "열흘 새 세 번 의회 불려 나온 젠슨 황‥여야 의원들 질타",
           "easy": "",
-          "quote": "서울대, 차세대 전고체전지 소재 개발…5900회 충·방전에도 성능 유지",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 195,
-              "title": "서울대, 차세대 전고체전지 소재 개발…5900회 충·방전에도 성능 유지 - 에너지프로슈머",
-              "source_name": "'배터리 소재'",
-              "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE04ZVFtSDlCS2ZjTlZzVzZDV1BKT3JvcXo2RHBHYzJKNXhGNzZSMnBsR0hTYnNrbUYzZnI5MGNuRTRiSmtnSmxJaDU0MnQ?oc=5"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-140",
-          "rank_by_count": 140,
-          "name": "알페스 “AI 반도체 방열부터 배터리까지…건식 분말 코팅으로 기존 소재 한계 넘는다” [SBA 글로벌]",
-          "easy": "",
-          "quote": "알페스 “AI 반도체 방열부터 배터리까지…건식 분말 코팅으로 기존 소재 한계 넘는다” [SBA 글로벌]",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 196,
-              "title": "알페스 “AI 반도체 방열부터 배터리까지…건식 분말 코팅으로 기존 소재 한계 넘는다” [SBA 글로벌] - 동아일보",
-              "source_name": "'배터리 소재'",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBqZm5RVW1Dc0JFV1VTZ2czdWFqejNvU0E0ZmpUMFN2WlpSUFEyNThVQkFCWS1DMTVFSkg4Z0JFWWJIZTYtNDRFTUp5UWcwSXBpVWR6am84NGk2VE8yWmJxdUdaMncxOHM2enBUdkxqRdIBZkFVX3lxTE9NQVBPUDRVMHJVU0hwVi1fWHFxNFFuMFVOTmxEcGVBb3JYcGx4MERJcEdnZHFLaE9sMmZwOGhKVU95d3ZyU1VEMHE4N25JZkNiUzNHazNLMnBMTXBvUFNDS0hicXhsdw?oc=5"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-141",
-          "rank_by_count": 141,
-          "name": "SBTL첨단소재, 200억 신규 투자 유치…대전 3만평 신공장 건립 본격화",
-          "easy": "",
-          "quote": "SBTL첨단소재, 200억 신규 투자 유치…대전 3만평 신공장 건립 본격화",
+          "quote": "열흘 새 세 번 의회 불려 나온 젠슨 황‥여야 의원들 질타",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 197,
-              "title": "SBTL첨단소재, 200억 신규 투자 유치…대전 3만평 신공장 건립 본격화 - 아시아투데이",
-              "source_name": "'배터리 소재'",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GQ1prOUFDcU5Bb25jZHpnU2wwbWxnbXgtT3liS3JSV0NUNnMwVGFmaUN1TjVCaW5yUUh2Y2JzQ29qV3BpbVNvYjF4al9xT25LRXRxaEtRU3QySVZSSVBzOHdpSGpaXzlVSWxqQUdB?oc=5"
+              "title": "열흘 새 세 번 의회 불려 나온 젠슨 황‥여야 의원들 질타 - MBC 뉴스",
+              "source_name": "'젠슨황 발언'",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52U195a2NWQXBCc3ZSTnZBeTlRN1RHTVBpTU8zTVdhODBYZ3lWRjRncEpRTWhxS3NUNHhPN0VOUExyc2hGVDBPNUljcVFrUkkwaVl4TVQ1dUR5bjhJM29aZDZPZGlzOU9nVzFnN2QzTmRNRnZ50gF0QVVfeXFMTXF1YnczMHhESDA5T3JmV3loUHlic21td3paUUc4ejFwcmhLdEZTNWljYWNON2pzN1pWOWpSek41d2V4Q3hiRWU2X3Vuc1Y5a2hma0FkRzZTWjZaNVQtS1QxSWE4ZTZFdnprNUI5NUV5b3hwcko?oc=5"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-142",
-          "rank_by_count": 142,
-          "name": "방산 공급망 재편 속 국내 방산업계가 주목해야 할 방향",
+          "id": "e261212-144",
+          "rank_by_count": 144,
+          "name": "열흘 새 3번 출석한 젠슨황…“메스꺼워진다” 질타",
           "easy": "",
-          "quote": "방산 공급망 재편 속 국내 방산업계가 주목해야 할 방향",
+          "quote": "열흘 새 3번 출석한 젠슨황…“메스꺼워진다” 질타",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 198,
-              "title": "방산 공급망 재편 속 국내 방산업계가 주목해야 할 방향 - 유스연합",
-              "source_name": "'희토류 수출통제'",
-              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE52VmlLR09IS0s1elpjRXhLS2RIdnl6cHM5enVqTDhzRkVTeEJLOHBLSmJ6cVhmbTdXWFhYYV8xXzJvbnlnUU9ZTFlWY2VsWDJFWXpB?oc=5"
+              "title": "열흘 새 3번 출석한 젠슨황…“메스꺼워진다” 질타 - 채널A",
+              "source_name": "'젠슨황 발언'",
+              "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBQTmxuNllvem04UVZPNHowcWNUWnAzWENNS2JUTXNSbW8xQnZoNW13Yi1WUDhnQTYxOV9TeXl2WmRwOHJSenZONTFKWUZYTzJ3SVpNTWZtYTl1bzFCcHhvWWwyRdIBY0FVX3lxTFBQTmxuNllvem04UVZPNHowcWNUWnAzWENNS2JUTXNSbW8xQnZoNW13Yi1WUDhnQTYxOV9TeXl2WmRwOHJSenZONTFKWUZYTzJ3SVpNTWZtYTl1bzFCcHhvWWwyRQ?oc=5"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-143",
-          "rank_by_count": 143,
-          "name": "희토류 앞에 물러선 미국…마부바니가 본 중국의 반격",
+          "id": "e261212-145",
+          "rank_by_count": 145,
+          "name": "열흘새 벌써 3번 의회로…젠슨 황 \"불륜은 안보상 판단착오\"",
           "easy": "",
-          "quote": "희토류 앞에 물러선 미국…마부바니가 본 중국의 반격",
+          "quote": "열흘새 벌써 3번 의회로…젠슨 황 \"불륜은 안보상 판단착오\"",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 199,
-              "title": "희토류 앞에 물러선 미국…마부바니가 본 중국의 반격 - 재경일보",
-              "source_name": "'희토류 수출통제'",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9xMzlDNHpMZnYxSzJYRUtFQkd6clpDc1dBX2x0Q3hBdHNLZHNOb1Qtd2NpckZ3S0VnWUdHTXA5Z3FGMlNrNzFqNWZwYw?oc=5"
+              "title": "열흘새 벌써 3번 의회로…젠슨 황 \"불륜은 안보상 판단착오\" - 연합뉴스TV",
+              "source_name": "'젠슨황 발언'",
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5cTgyeE9sb25jOWl3V3lhWlNEZG5Ndmxlb0hudHRZWDZtUFFEWjgtQW1IREpGdGplZ0EzRHczMXJSMEU4R195aDV0S0ExU2JZV1hucEViMjYxaXRxeVJoa1p6MnY1bUk?oc=5"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-144",
-          "rank_by_count": 144,
-          "name": "값싼 중국AI반격 끝나나…美AI,성능에 가격도 앞서기 시작",
-          "easy": "",
-          "quote": "값싼 중국AI반격 끝나나…美AI,성능에 가격도 앞서기 시작",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1119,
-              "title": "값싼 중국AI반격 끝나나…美AI,성능에 가격도 앞서기 시작",
-              "source_name": "한국경제 경제",
-              "link": "https://www.hankyung.com/article/202612113141i"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-145",
-          "rank_by_count": 145,
-          "name": "美물가 끌어올리는 주범 바뀌었다…관세에서 AI·에너지로",
-          "easy": "",
-          "quote": "美물가 끌어올리는 주범 바뀌었다…관세에서 AI·에너지로",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1122,
-              "title": "美물가 끌어올리는 주범 바뀌었다…관세에서 AI·에너지로",
-              "source_name": "한국경제 경제",
-              "link": "https://www.hankyung.com/article/202612103107i"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-146",
+          "id": "e261212-146",
           "rank_by_count": 146,
-          "name": "[속보] 美 11월 소비자물가 전년 대비 3.7%↑…예상치 부합",
+          "name": "열흘새 세번 의회 불려나온 젠슨 황…의원들 \"메스껍다\" 질타(종합)",
           "easy": "",
-          "quote": "[속보] 美 11월 소비자물가 전년 대비 3.7%↑…예상치 부합",
+          "quote": "열흘새 세번 의회 불려나온 젠슨 황…의원들 \"메스껍다\" 질타(종합)",
           "member_count": 1,
           "sample_articles": [
             {
-              "n": 1123,
-              "title": "[속보] 美 11월 소비자물가 전년 대비 3.7%↑…예상치 부합",
-              "source_name": "한국경제 경제",
-              "link": "https://www.hankyung.com/article/2026121030937"
+              "n": 200,
+              "title": "열흘새 세번 의회 불려나온 젠슨 황…의원들 \"메스껍다\" 질타(종합) - 연합뉴스",
+              "source_name": "'젠슨황 발언'",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrV3liOVJSQmhkV2NIM05qdUJocDN3Y1hndHUxcjgyRmVkS3FVYzFyLTJmYW53N0o4M3oxeUxJcXRlWm56WkdqMmlVSENqcy1VTFY3NWhTRWZZeW_SAWBBVV95cUxOTlpMeWpFTy1RRTlMV0hlbU85ZjlxWmgyUkd2VGRZT2pCeHNRQWVJTTJqU09HZTFCUUh3d1JNRWt0YTdYZlloSTExM2hDUTVwLWhySTZjSlpKSDlRVnJtQ2s?oc=5"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-147",
+          "id": "e261212-147",
           "rank_by_count": 147,
-          "name": "[속보] 美 11월 CPI 0.1% 하락…연율 3.7%상승",
+          "name": "열흘새 세번 의회 불려나온 젠슨 황...\"불륜은 안보상 판단착오\"",
           "easy": "",
-          "quote": "[속보] 美 11월 CPI 0.1% 하락…연율 3.7%상승",
+          "quote": "열흘새 세번 의회 불려나온 젠슨 황...\"불륜은 안보상 판단착오\"",
           "member_count": 1,
           "sample_articles": [
             {
-              "n": 1124,
-              "title": "[속보] 美 11월 CPI 0.1% 하락…연율 3.7%상승",
-              "source_name": "한국경제 경제",
-              "link": "https://www.hankyung.com/article/202612103087i"
+              "n": 201,
+              "title": "열흘새 세번 의회 불려나온 젠슨 황...\"불륜은 안보상 판단착오\" - YTN 사이언스",
+              "source_name": "'젠슨황 발언'",
+              "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTTNPLWU5TU1Cd3h3VlpZT2RxTlFvZFR2a1VJb1FELWl3RU9QQW92WDc1dHNDX2EzTldUX1J1cWJzaUZJZGI1SHZLckYydzFqR25QY09oSTRDaWkzem1qRUltMnJUaUVxY3A0bXoxOHZhOXUxM3FNUW5TYzdKY3djb0h6RG4?oc=5"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-148",
+          "id": "e261212-148",
           "rank_by_count": 148,
-          "name": "고점서 30% 넘게 추락한 금값…내년에 5000달러 회복할까?",
+          "name": "석유가격 반년만에 60원 인하…휘발유 1724원, 경유 1713원",
           "easy": "",
-          "quote": "고점서 30% 넘게 추락한 금값…내년에 5000달러 회복할까?",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1126,
-              "title": "고점서 30% 넘게 추락한 금값…내년에 5000달러 회복할까?",
-              "source_name": "한국경제 경제",
-              "link": "https://www.hankyung.com/article/202612103039i"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-149",
-          "rank_by_count": 149,
-          "name": "체코 \"韓 두코바니 원전 차질 없을 것\"",
-          "easy": "",
-          "quote": "체코 \"韓 두코바니 원전 차질 없을 것\"",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1134,
-              "title": "체코 \"韓 두코바니 원전 차질 없을 것\"",
-              "source_name": "한국경제 경제",
-              "link": "https://www.hankyung.com/article/2026121027891"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-150",
-          "rank_by_count": 150,
-          "name": "한화오션, 4700억 부유식 LNG 설비 수주",
-          "easy": "한화오션이 4700억 부유식 LNG 설비 수주와 함께 3.2조원 규모 LNG 수주 잭팟을 터뜨렸는데요. 그 결과 2년 연속 100억달러를 돌파했다는 겁니다.",
-          "quote": "한화오션, 4700억 부유식 LNG 설비 수주",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1136,
-              "title": "한화오션, 4700억 부유식 LNG 설비 수주",
-              "source_name": "한국경제 경제",
-              "link": "https://www.hankyung.com/article/2026121027901"
-            }
-          ],
-          "flags": [
-            "쉬운 요약 = 고른 뒤 채움(합친 제목 기준)"
-          ],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-151",
-          "rank_by_count": 151,
-          "name": "\"관세 압박에 美 증설 불가피…고금리에 대규모 자금조달 어려워\"",
-          "easy": "",
-          "quote": "\"관세 압박에 美 증설 불가피…고금리에 대규모 자금조달 어려워\"",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1138,
-              "title": "\"관세 압박에 美 증설 불가피…고금리에 대규모 자금조달 어려워\"",
-              "source_name": "한국경제 경제",
-              "link": "https://www.hankyung.com/article/2026121027351"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-152",
-          "rank_by_count": 152,
-          "name": "미국도, 중국도 아니었다…메모리 수요 폭발에 SK하닉 '결단'",
-          "easy": "",
-          "quote": "미국도, 중국도 아니었다…메모리 수요 폭발에 SK하닉 '결단'",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1139,
-              "title": "미국도, 중국도 아니었다…메모리 수요 폭발에 SK하닉 '결단'",
-              "source_name": "한국경제 경제",
-              "link": "https://www.hankyung.com/article/2026121027881"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-153",
-          "rank_by_count": 153,
-          "name": "낸드플래시·LNG선까지 '차이나 쇼크'",
-          "easy": "",
-          "quote": "낸드플래시·LNG선까지 '차이나 쇼크'",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1140,
-              "title": "낸드플래시·LNG선까지 '차이나 쇼크'",
-              "source_name": "한국경제 경제",
-              "link": "https://www.hankyung.com/article/2026121027341"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-154",
-          "rank_by_count": 154,
-          "name": "앞날 캄캄해도…기업 37% \"미래 먹거리는 공격 투자\"",
-          "easy": "",
-          "quote": "앞날 캄캄해도…기업 37% \"미래 먹거리는 공격 투자\"",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1141,
-              "title": "앞날 캄캄해도…기업 37% \"미래 먹거리는 공격 투자\"",
-              "source_name": "한국경제 경제",
-              "link": "https://www.hankyung.com/article/2026121027361"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-155",
-          "rank_by_count": 155,
-          "name": "국민성장펀드, 내년 40조로 해외 창업기업·광물도 투자",
-          "easy": "",
-          "quote": "국민성장펀드, 내년 40조로 해외 창업기업·광물도 투자",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1142,
-              "title": "국민성장펀드, 내년 40조로 해외 창업기업·광물도 투자",
-              "source_name": "한국경제 경제",
-              "link": "https://www.hankyung.com/article/2026121026881"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-156",
-          "rank_by_count": 156,
-          "name": "내년이 더 무섭다…한국 대기업들 덮칠 '5대 시한폭탄'",
-          "easy": "",
-          "quote": "내년이 더 무섭다…한국 대기업들 덮칠 '5대 시한폭탄'",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1143,
-              "title": "내년이 더 무섭다…한국 대기업들 덮칠 '5대 시한폭탄'",
-              "source_name": "한국경제 경제",
-              "link": "https://www.hankyung.com/article/2026121028411"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-157",
-          "rank_by_count": 157,
-          "name": "HBM4로 매출은 늘었지만…삼성 파운드리, TSMC와 점유율 격차 커져",
-          "easy": "",
-          "quote": "HBM4로 매출은 늘었지만…삼성 파운드리, TSMC와 점유율 격차 커져",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1144,
-              "title": "HBM4로 매출은 늘었지만…삼성 파운드리, TSMC와 점유율 격차 커져",
-              "source_name": "한국경제 경제",
-              "link": "https://www.hankyung.com/article/202612102588i"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-158",
-          "rank_by_count": 158,
-          "name": "[단독] 현대차그룹, 협력사 대미관세 보전…\"車산업 생태계 뿌리 지켜야\"",
-          "easy": "",
-          "quote": "[단독] 현대차그룹, 협력사 대미관세 보전…\"車산업 생태계 뿌리 지켜야\"",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1145,
-              "title": "[단독] 현대차그룹, 협력사 대미관세 보전…\"車산업 생태계 뿌리 지켜야\"",
-              "source_name": "한국경제 경제",
-              "link": "https://www.hankyung.com/article/2026121026821"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-159",
-          "rank_by_count": 159,
-          "name": "[단독] HD현대, 페루에 2조 규모 국산 잠수함 수출 '초읽기'",
-          "easy": "",
-          "quote": "[단독] HD현대, 페루에 2조 규모 국산 잠수함 수출 '초읽기'",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1147,
-              "title": "[단독] HD현대, 페루에 2조 규모 국산 잠수함 수출 '초읽기'",
-              "source_name": "한국경제 경제",
-              "link": "https://www.hankyung.com/article/2026121026801"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-160",
-          "rank_by_count": 160,
-          "name": "\"M&A·해외투자로 반도체 호황 이후 대비를\"",
-          "easy": "",
-          "quote": "\"M&A·해외투자로 반도체 호황 이후 대비를\"",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1148,
-              "title": "\"M&A·해외투자로 반도체 호황 이후 대비를\"",
-              "source_name": "한국경제 경제",
-              "link": "https://www.hankyung.com/article/2026121027071"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-161",
-          "rank_by_count": 161,
-          "name": "\"AI 에이전트 플랫폼 '마인즈', 500만달러 투자 유치\"",
-          "easy": "",
-          "quote": "\"AI 에이전트 플랫폼 '마인즈', 500만달러 투자 유치\"",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1151,
-              "title": "\"AI 에이전트 플랫폼 '마인즈', 500만달러 투자 유치\"",
-              "source_name": "한국경제 증권",
-              "link": "https://www.hankyung.com/article/2026121029196"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-162",
-          "rank_by_count": 162,
-          "name": "양자암호주 동반 강세…\"5대銀도 도입 추진\"",
-          "easy": "",
-          "quote": "양자암호주 동반 강세…\"5대銀도 도입 추진\"",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1152,
-              "title": "양자암호주 동반 강세…\"5대銀도 도입 추진\"",
-              "source_name": "한국경제 증권",
-              "link": "https://www.hankyung.com/article/2026121026901"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-163",
-          "rank_by_count": 163,
-          "name": "보안주 급등에도…'빅쇼트' 버리, 하락 베팅",
-          "easy": "",
-          "quote": "보안주 급등에도…'빅쇼트' 버리, 하락 베팅",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1154,
-              "title": "보안주 급등에도…'빅쇼트' 버리, 하락 베팅",
-              "source_name": "한국경제 증권",
-              "link": "https://www.hankyung.com/article/2026121027301"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-164",
-          "rank_by_count": 164,
-          "name": "빅스텝 피하고 엔비디아 악재 일단락…코스피 상승",
-          "easy": "",
-          "quote": "빅스텝 피하고 엔비디아 악재 일단락…코스피 상승",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1155,
-              "title": "빅스텝 피하고 엔비디아 악재 일단락…코스피 상승",
-              "source_name": "한국경제 증권",
-              "link": "https://www.hankyung.com/article/2026121027131"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-165",
-          "rank_by_count": 165,
-          "name": "美민주 대승에도 AI 성장은 지속 [한경 프리미엄9 TODAY]",
-          "easy": "",
-          "quote": "美민주 대승에도 AI 성장은 지속 [한경 프리미엄9 TODAY]",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1156,
-              "title": "美민주 대승에도 AI 성장은 지속 [한경 프리미엄9 TODAY]",
-              "source_name": "한국경제 증권",
-              "link": "https://www.hankyung.com/article/2026121026911"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-166",
-          "rank_by_count": 166,
-          "name": "주가 누르기 방지법 '진짜 수혜주'는 배당확대 기업",
-          "easy": "",
-          "quote": "주가 누르기 방지법 '진짜 수혜주'는 배당확대 기업",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1158,
-              "title": "주가 누르기 방지법 '진짜 수혜주'는 배당확대 기업",
-              "source_name": "한국경제 증권",
-              "link": "https://www.hankyung.com/article/2026121026461"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-167",
-          "rank_by_count": 167,
-          "name": "\"삼전닉스 순익 증가세…2028년 급속 둔화\"",
-          "easy": "",
-          "quote": "\"삼전닉스 순익 증가세…2028년 급속 둔화\"",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1159,
-              "title": "\"삼전닉스 순익 증가세…2028년 급속 둔화\"",
-              "source_name": "한국경제 증권",
-              "link": "https://www.hankyung.com/article/2026121026481"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-168",
-          "rank_by_count": 168,
-          "name": "와이즈버즈, 한달 새 81% 껑충…AI로 광고 만들자 영업익 급증",
-          "easy": "",
-          "quote": "와이즈버즈, 한달 새 81% 껑충…AI로 광고 만들자 영업익 급증",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1160,
-              "title": "와이즈버즈, 한달 새 81% 껑충…AI로 광고 만들자 영업익 급증",
-              "source_name": "한국경제 증권",
-              "link": "https://www.hankyung.com/article/2026121026441"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-169",
-          "rank_by_count": 169,
-          "name": "대주주 12만원 받을 때 일반주주는 91만원… 소액주주 우대하는 차등배당 기업들",
-          "easy": "",
-          "quote": "대주주 12만원 받을 때 일반주주는 91만원… 소액주주 우대하는 차등배당 기업들",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1161,
-              "title": "대주주 12만원 받을 때 일반주주는 91만원… 소액주주 우대하는 차등배당 기업들",
-              "source_name": "한국경제 증권",
-              "link": "https://www.hankyung.com/article/202612101920i"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-170",
-          "rank_by_count": 170,
-          "name": "어도비, 매출 전망치 예상 하회·AI 경쟁 심화에 주가 급락",
-          "easy": "",
-          "quote": "어도비, 매출 전망치 예상 하회·AI 경쟁 심화에 주가 급락",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1162,
-              "title": "어도비, 매출 전망치 예상 하회·AI 경쟁 심화에 주가 급락",
-              "source_name": "한국경제 증권",
-              "link": "https://www.hankyung.com/article/202612102372i"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-171",
-          "rank_by_count": 171,
-          "name": "美 AI 광통신 ETF 경쟁 가열…신한운용, 마벨·루멘텀에 50% 투자",
-          "easy": "",
-          "quote": "美 AI 광통신 ETF 경쟁 가열…신한운용, 마벨·루멘텀에 50% 투자",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1164,
-              "title": "美 AI 광통신 ETF 경쟁 가열…신한운용, 마벨·루멘텀에 50% 투자",
-              "source_name": "한국경제 증권",
-              "link": "https://www.hankyung.com/article/202612102271i"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-172",
-          "rank_by_count": 172,
-          "name": "빅테크 공급설에 LG이노텍 8% 급등…CPU 기판 새 성장동력되나",
-          "easy": "",
-          "quote": "빅테크 공급설에 LG이노텍 8% 급등…CPU 기판 새 성장동력되나",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1165,
-              "title": "빅테크 공급설에 LG이노텍 8% 급등…CPU 기판 새 성장동력되나",
-              "source_name": "한국경제 증권",
-              "link": "https://www.hankyung.com/article/202612102182i"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-173",
-          "rank_by_count": 173,
-          "name": "'절대 보안' 은행도 모셔간다…'급등' 양자내성암호주 진짜 수혜주는",
-          "easy": "",
-          "quote": "'절대 보안' 은행도 모셔간다…'급등' 양자내성암호주 진짜 수혜주는",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1167,
-              "title": "'절대 보안' 은행도 모셔간다…'급등' 양자내성암호주 진짜 수혜주는",
-              "source_name": "한국경제 증권",
-              "link": "https://www.hankyung.com/article/202612102120i"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-174",
-          "rank_by_count": 174,
-          "name": "MS 주가 반년 만에 최대 낙폭…'알짜' 클라우드에 EU 규제",
-          "easy": "",
-          "quote": "MS 주가 반년 만에 최대 낙폭…'알짜' 클라우드에 EU 규제",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1168,
-              "title": "MS 주가 반년 만에 최대 낙폭…'알짜' 클라우드에 EU 규제",
-              "source_name": "한국경제 증권",
-              "link": "https://www.hankyung.com/article/202612102312i"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-175",
-          "rank_by_count": 175,
-          "name": "'주가 누르기 방지법' 믿고 지주사 샀는데…수혜주는 딴 데 있었다",
-          "easy": "",
-          "quote": "'주가 누르기 방지법' 믿고 지주사 샀는데…수혜주는 딴 데 있었다",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1169,
-              "title": "'주가 누르기 방지법' 믿고 지주사 샀는데…수혜주는 딴 데 있었다",
-              "source_name": "한국경제 증권",
-              "link": "https://www.hankyung.com/article/202612102165i"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-176",
-          "rank_by_count": 176,
-          "name": "코스피, 반도체 강세에 1%대 상승…5350선 마감",
-          "easy": "",
-          "quote": "코스피, 반도체 강세에 1%대 상승…5350선 마감",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1170,
-              "title": "코스피, 반도체 강세에 1%대 상승…5350선 마감",
-              "source_name": "한국경제 증권",
-              "link": "https://www.hankyung.com/article/2026121022666"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-177",
-          "rank_by_count": 177,
-          "name": "코스피 5360 뚫었는데…금리·지수 편출 '이중고'에 무너진 리츠",
-          "easy": "",
-          "quote": "코스피 5360 뚫었는데…금리·지수 편출 '이중고'에 무너진 리츠",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1171,
-              "title": "코스피 5360 뚫었는데…금리·지수 편출 '이중고'에 무너진 리츠",
-              "source_name": "한국경제 증권",
-              "link": "https://www.hankyung.com/article/202612102187i"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-178",
-          "rank_by_count": 178,
-          "name": "'반도체 고점론' 반영하는 증권가...삼전닉스 내후년 실적 전망치 낮췄다",
-          "easy": "",
-          "quote": "'반도체 고점론' 반영하는 증권가...삼전닉스 내후년 실적 전망치 낮췄다",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1172,
-              "title": "'반도체 고점론' 반영하는 증권가...삼전닉스 내후년 실적 전망치 낮췄다",
-              "source_name": "한국경제 증권",
-              "link": "https://www.hankyung.com/article/202612102183i"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-179",
-          "rank_by_count": 179,
-          "name": "'양극화' 역풍 맞은 미국 경제, AI 성장은 멈출 수 없는 이유",
-          "easy": "",
-          "quote": "'양극화' 역풍 맞은 미국 경제, AI 성장은 멈출 수 없는 이유",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1173,
-              "title": "'양극화' 역풍 맞은 미국 경제, AI 성장은 멈출 수 없는 이유",
-              "source_name": "한국경제 증권",
-              "link": "https://www.hankyung.com/article/202612040664i"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-180",
-          "rank_by_count": 180,
-          "name": "'자사주 매입' 족쇄 풀리자 '불기둥'…마이크론 주가 향방 어떻게",
-          "easy": "",
-          "quote": "'자사주 매입' 족쇄 풀리자 '불기둥'…마이크론 주가 향방 어떻게",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1174,
-              "title": "'자사주 매입' 족쇄 풀리자 '불기둥'…마이크론 주가 향방 어떻게",
-              "source_name": "한국경제 증권",
-              "link": "https://www.hankyung.com/article/202612101824i"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-181",
-          "rank_by_count": 181,
-          "name": "1년 반 만에 240억 돌파…미래에셋운용 로보어드바이저로 퇴직연금 굴린다",
-          "easy": "",
-          "quote": "1년 반 만에 240억 돌파…미래에셋운용 로보어드바이저로 퇴직연금 굴린다",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1175,
-              "title": "1년 반 만에 240억 돌파…미래에셋운용 로보어드바이저로 퇴직연금 굴린다",
-              "source_name": "한국경제 증권",
-              "link": "https://www.hankyung.com/article/2026120994006"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-182",
-          "rank_by_count": 182,
-          "name": "정용진, 이마트 주주환원 강화…최저배당 20% 상향",
-          "easy": "",
-          "quote": "정용진, 이마트 주주환원 강화…최저배당 20% 상향",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1176,
-              "title": "정용진, 이마트 주주환원 강화…최저배당 20% 상향",
-              "source_name": "한국경제 증권",
-              "link": "https://www.hankyung.com/article/2026121020337"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-183",
-          "rank_by_count": 183,
-          "name": "美 금리 인상에 단기채 주목…4개월 만기에 年 3.77% [채권투자 길라잡이]",
-          "easy": "",
-          "quote": "美 금리 인상에 단기채 주목…4개월 만기에 年 3.77% [채권투자 길라잡이]",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1177,
-              "title": "美 금리 인상에 단기채 주목…4개월 만기에 年 3.77% [채권투자 길라잡이]",
-              "source_name": "한국경제 증권",
-              "link": "https://www.hankyung.com/article/202612101779i"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-184",
-          "rank_by_count": 184,
-          "name": "코스피 급등에 불안했다는 李대통령…“한국 증시 여전히 저평가”",
-          "easy": "",
-          "quote": "코스피 급등에 불안했다는 李대통령…“한국 증시 여전히 저평가”",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1179,
-              "title": "코스피 급등에 불안했다는 李대통령…“한국 증시 여전히 저평가”",
-              "source_name": "매일경제 경제",
-              "link": "https://www.mk.co.kr/news/economy/12231428"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-185",
-          "rank_by_count": 185,
-          "name": "“같은 수술인데 1900만원 차이”…다급한 환자 울리는 로봇수술비",
-          "easy": "",
-          "quote": "“같은 수술인데 1900만원 차이”…다급한 환자 울리는 로봇수술비",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1180,
-              "title": "“같은 수술인데 1900만원 차이”…다급한 환자 울리는 로봇수술비",
-              "source_name": "매일경제 경제",
-              "link": "https://www.mk.co.kr/news/economy/12231411"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-186",
-          "rank_by_count": 186,
-          "name": "확대거시경제금융회의 참석하는 경제수장들",
-          "easy": "",
-          "quote": "확대거시경제금융회의 참석하는 경제수장들",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1182,
-              "title": "확대거시경제금융회의 참석하는 경제수장들",
-              "source_name": "매일경제 경제",
-              "link": "https://www.mk.co.kr/news/economy/12231335"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-187",
-          "rank_by_count": 187,
-          "name": "한자리에 모인 금융수장들",
-          "easy": "",
-          "quote": "한자리에 모인 금융수장들",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1183,
-              "title": "한자리에 모인 금융수장들",
-              "source_name": "매일경제 경제",
-              "link": "https://www.mk.co.kr/news/economy/12231333"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-188",
-          "rank_by_count": 188,
-          "name": "확대거시경제금융회의 발언하는 경제부총리",
-          "easy": "",
-          "quote": "확대거시경제금융회의 발언하는 경제부총리",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1184,
-              "title": "확대거시경제금융회의 발언하는 경제부총리",
-              "source_name": "매일경제 경제",
-              "link": "https://www.mk.co.kr/news/economy/12231332"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-189",
-          "rank_by_count": 189,
-          "name": "AMRO, 내년 한국 성장률…두달만에 2.7%→4% 상향",
-          "easy": "",
-          "quote": "AMRO, 내년 한국 성장률…두달만에 2.7%→4% 상향",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1185,
-              "title": "AMRO, 내년 한국 성장률…두달만에 2.7%→4% 상향",
-              "source_name": "매일경제 경제",
-              "link": "https://www.mk.co.kr/news/economy/12231288"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-190",
-          "rank_by_count": 190,
-          "name": "K원전 수주 쏟아지는데 … 건설인력 태부족",
-          "easy": "",
-          "quote": "K원전 수주 쏟아지는데 … 건설인력 태부족",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1187,
-              "title": "K원전 수주 쏟아지는데 … 건설인력 태부족",
-              "source_name": "매일경제 경제",
-              "link": "https://www.mk.co.kr/news/economy/12231287"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-191",
-          "rank_by_count": 191,
-          "name": "\"삼전닉스 여윳돈 363조…배당 늘릴 유인책 필요\"",
-          "easy": "",
-          "quote": "\"삼전닉스 여윳돈 363조…배당 늘릴 유인책 필요\"",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1188,
-              "title": "\"삼전닉스 여윳돈 363조…배당 늘릴 유인책 필요\"",
-              "source_name": "매일경제 경제",
-              "link": "https://www.mk.co.kr/news/economy/12231284"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-192",
-          "rank_by_count": 192,
-          "name": "국세청 '홈택스' AI 장착 \"세금신고 방법 물어봐요\"",
-          "easy": "",
-          "quote": "국세청 '홈택스' AI 장착 \"세금신고 방법 물어봐요\"",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1189,
-              "title": "국세청 '홈택스' AI 장착 \"세금신고 방법 물어봐요\"",
-              "source_name": "매일경제 경제",
-              "link": "https://www.mk.co.kr/news/economy/12231285"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-193",
-          "rank_by_count": 193,
-          "name": "북극항로 첫 운항, 연료비 5.5% 절감",
-          "easy": "",
-          "quote": "북극항로 첫 운항, 연료비 5.5% 절감",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1191,
-              "title": "북극항로 첫 운항, 연료비 5.5% 절감",
-              "source_name": "매일경제 경제",
-              "link": "https://www.mk.co.kr/news/economy/12231283"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-194",
-          "rank_by_count": 194,
-          "name": "교총 \"학교 내 AI 사용 금지해야\"",
-          "easy": "",
-          "quote": "교총 \"학교 내 AI 사용 금지해야\"",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1193,
-              "title": "교총 \"학교 내 AI 사용 금지해야\"",
-              "source_name": "매일경제 경제",
-              "link": "https://www.mk.co.kr/news/economy/12231264"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-195",
-          "rank_by_count": 195,
-          "name": "50년뒤 한국 절반이 62세 이상 … 노년부양비 OECD 1위 전망",
-          "easy": "",
-          "quote": "50년뒤 한국 절반이 62세 이상 … 노년부양비 OECD 1위 전망",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1195,
-              "title": "50년뒤 한국 절반이 62세 이상 … 노년부양비 OECD 1위 전망",
-              "source_name": "매일경제 경제",
-              "link": "https://www.mk.co.kr/news/economy/12231241"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-196",
-          "rank_by_count": 196,
-          "name": "5천만명 붕괴 5년 늦췄지만 … 생산인구 10년뒤 381만명↓",
-          "easy": "",
-          "quote": "5천만명 붕괴 5년 늦췄지만 … 생산인구 10년뒤 381만명↓",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1196,
-              "title": "5천만명 붕괴 5년 늦췄지만 … 생산인구 10년뒤 381만명↓",
-              "source_name": "매일경제 경제",
-              "link": "https://www.mk.co.kr/news/economy/12231240"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-197",
-          "rank_by_count": 197,
-          "name": "국민성장펀드 내년 40조원으로 확대…피지컬AI·로봇 집중 투자",
-          "easy": "",
-          "quote": "국민성장펀드 내년 40조원으로 확대…피지컬AI·로봇 집중 투자",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1204,
-              "title": "국민성장펀드 내년 40조원으로 확대…피지컬AI·로봇 집중 투자",
-              "source_name": "매일경제 경제",
-              "link": "https://www.mk.co.kr/news/economy/12230967"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-198",
-          "rank_by_count": 198,
-          "name": "현대모비스 협력사에 3000억 우대보증...무역보험공사 지원",
-          "easy": "",
-          "quote": "현대모비스 협력사에 3000억 우대보증...무역보험공사 지원",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1205,
-              "title": "현대모비스 협력사에 3000억 우대보증...무역보험공사 지원",
-              "source_name": "매일경제 경제",
-              "link": "https://www.mk.co.kr/news/economy/12230963"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-199",
-          "rank_by_count": 199,
-          "name": "고가주택 주담대 자본부담 최대 4배로…은행 대출 문턱 높인다",
-          "easy": "",
-          "quote": "고가주택 주담대 자본부담 최대 4배로…은행 대출 문턱 높인다",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1207,
-              "title": "고가주택 주담대 자본부담 최대 4배로…은행 대출 문턱 높인다",
-              "source_name": "매일경제 경제",
-              "link": "https://www.mk.co.kr/news/economy/12230946"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-200",
-          "rank_by_count": 200,
-          "name": "내년에 40조원 푸는 국민성장펀드…피지컬 AI·핵심광물 등 6대 분야 선정",
-          "easy": "",
-          "quote": "내년에 40조원 푸는 국민성장펀드…피지컬 AI·핵심광물 등 6대 분야 선정",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1208,
-              "title": "내년에 40조원 푸는 국민성장펀드…피지컬 AI·핵심광물 등 6대 분야 선정",
-              "source_name": "매일경제 경제",
-              "link": "https://www.mk.co.kr/news/economy/12230915"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-201",
-          "rank_by_count": 201,
-          "name": "다올투자증권, 4년만에 태국법인 분리매각 추진",
-          "easy": "",
-          "quote": "다올투자증권, 4년만에 태국법인 분리매각 추진",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1211,
-              "title": "다올투자증권, 4년만에 태국법인 분리매각 추진",
-              "source_name": "매일경제 증권",
-              "link": "https://www.mk.co.kr/news/stock/12231315"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-202",
-          "rank_by_count": 202,
-          "name": "美 23시간·日 5시간 30분 … 도쿄거래소도 연장 검토",
-          "easy": "",
-          "quote": "美 23시간·日 5시간 30분 … 도쿄거래소도 연장 검토",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1212,
-              "title": "美 23시간·日 5시간 30분 … 도쿄거래소도 연장 검토",
-              "source_name": "매일경제 증권",
-              "link": "https://www.mk.co.kr/news/stock/12231275"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-203",
-          "rank_by_count": 203,
-          "name": "IMM, 코오롱인더 반도체 소재 사업 품었다",
-          "easy": "",
-          "quote": "IMM, 코오롱인더 반도체 소재 사업 품었다",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1214,
-              "title": "IMM, 코오롱인더 반도체 소재 사업 품었다",
-              "source_name": "매일경제 증권",
-              "link": "https://www.mk.co.kr/news/stock/12231274"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-204",
-          "rank_by_count": 204,
-          "name": "'FOMC 파도' 넘었지만 … 美물가·외국인 귀환은 숙제",
-          "easy": "",
-          "quote": "'FOMC 파도' 넘었지만 … 美물가·외국인 귀환은 숙제",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1216,
-              "title": "'FOMC 파도' 넘었지만 … 美물가·외국인 귀환은 숙제",
-              "source_name": "매일경제 증권",
-              "link": "https://www.mk.co.kr/news/stock/12231270"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-205",
-          "rank_by_count": 205,
-          "name": "'대주주·일반주주' 동일가 공개매수 올해 4건 … 모두 상장폐지",
-          "easy": "",
-          "quote": "'대주주·일반주주' 동일가 공개매수 올해 4건 … 모두 상장폐지",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1217,
-              "title": "'대주주·일반주주' 동일가 공개매수 올해 4건 … 모두 상장폐지",
-              "source_name": "매일경제 증권",
-              "link": "https://www.mk.co.kr/news/stock/12231223"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-206",
-          "rank_by_count": 206,
-          "name": "H&Q, 햄버거 프랜차이즈 ‘파이브가이즈’ 575억에 품었다",
-          "easy": "",
-          "quote": "H&Q, 햄버거 프랜차이즈 ‘파이브가이즈’ 575억에 품었다",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1218,
-              "title": "H&Q, 햄버거 프랜차이즈 ‘파이브가이즈’ 575억에 품었다",
-              "source_name": "매일경제 증권",
-              "link": "https://www.mk.co.kr/news/stock/12231177"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-207",
-          "rank_by_count": 207,
-          "name": "VIP운용 첫 ‘경영권 영향’ 공시 대상은 LF",
-          "easy": "",
-          "quote": "VIP운용 첫 ‘경영권 영향’ 공시 대상은 LF",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1219,
-              "title": "VIP운용 첫 ‘경영권 영향’ 공시 대상은 LF",
-              "source_name": "매일경제 증권",
-              "link": "https://www.mk.co.kr/news/stock/12231121"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-208",
-          "rank_by_count": 208,
-          "name": "삼성전자도 제치고 ‘LG전자’ 앞다퉈 담아 [주식 초고수는 지금]",
-          "easy": "",
-          "quote": "삼성전자도 제치고 ‘LG전자’ 앞다퉈 담아 [주식 초고수는 지금]",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1221,
-              "title": "삼성전자도 제치고 ‘LG전자’ 앞다퉈 담아 [주식 초고수는 지금]",
-              "source_name": "매일경제 증권",
-              "link": "https://www.mk.co.kr/news/stock/12231055"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-209",
-          "rank_by_count": 209,
-          "name": "슈퍼 목요일에…삼전 ‘사자’ 하닉 ‘팔자’ [주식 초고수는 지금]",
-          "easy": "",
-          "quote": "슈퍼 목요일에…삼전 ‘사자’ 하닉 ‘팔자’ [주식 초고수는 지금]",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1225,
-              "title": "슈퍼 목요일에…삼전 ‘사자’ 하닉 ‘팔자’ [주식 초고수는 지금]",
-              "source_name": "매일경제 증권",
-              "link": "https://www.mk.co.kr/news/stock/12230916"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-210",
-          "rank_by_count": 210,
-          "name": "티슈진 이어 디앤디파마텍까지…바이오 베팅 사모펀드 잔혹사",
-          "easy": "",
-          "quote": "티슈진 이어 디앤디파마텍까지…바이오 베팅 사모펀드 잔혹사",
+          "quote": "석유가격 반년만에 60원 인하…휘발유 1724원, 경유 1713원",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 1227,
-              "title": "티슈진 이어 디앤디파마텍까지…바이오 베팅 사모펀드 잔혹사",
-              "source_name": "매일경제 증권",
-              "link": "https://www.mk.co.kr/news/stock/12230801"
+              "title": "석유가격 반년만에 60원 인하…휘발유 1724원, 경유 1713원",
+              "source_name": "매일경제 경제",
+              "link": "https://www.mk.co.kr/news/economy/12232284"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-211",
-          "rank_by_count": 211,
-          "name": "[MK시그널] 유진테크, DRAM 공정 미세화 수혜 등에 주가 상승세... MK시그널 추천 후 상승률 28.30% 기록",
+          "id": "e261212-149",
+          "rank_by_count": 149,
+          "name": "젠슨 황, 세번째 의회 출석…\"앨리스 황 불륜은 안보 판단착오\"",
           "easy": "",
-          "quote": "[MK시그널] 유진테크, DRAM 공정 미세화 수혜 등에 주가 상승세... MK시그널 추천 후 상승률 28.30% 기록",
+          "quote": "젠슨 황, 세번째 의회 출석…\"앨리스 황 불륜은 안보 판단착오\"",
           "member_count": 1,
           "sample_articles": [
             {
-              "n": 1229,
-              "title": "[MK시그널] 유진테크, DRAM 공정 미세화 수혜 등에 주가 상승세... MK시그널 추천 후 상승률 28.30% 기록",
-              "source_name": "매일경제 증권",
-              "link": "https://www.mk.co.kr/news/stock/12230744"
+              "n": 204,
+              "title": "젠슨 황, 세번째 의회 출석…\"앨리스 황 불륜은 안보 판단착오\" - 공감신문",
+              "source_name": "'젠슨황 발언'",
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hMEZ3dTBNTHhHOEtScDlsNG9STTVyVnJsSlpFQkdibUhSVl9EX1RFVUZTYlNNVVN0LXJaWGFuVEVxaUtqUkxLOHU2MjB1ZDlGRXJsZm82NFZydVVkQ1hsc2wxS0VyN0Y1?oc=5"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-212",
-          "rank_by_count": 212,
-          "name": "美 금리인상 예상했던 수준대로 ... 마이크론發 반도체 랠리",
-          "easy": "미국 금리가 예상했던 수준대로 움직였는데요. 그 소식 속에 마이크론발 반도체 랠리가 이어졌다는 말이에요.",
-          "quote": "美 금리인상 예상했던 수준대로 ... 마이크론發 반도체 랠리",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1230,
-              "title": "美 금리인상 예상했던 수준대로 ... 마이크론發 반도체 랠리",
-              "source_name": "매일경제 증권",
-              "link": "https://www.mk.co.kr/news/stock/12230743"
-            }
-          ],
-          "flags": [
-            "쉬운 요약 = 고른 뒤 채움(합친 제목 기준)"
-          ],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-213",
-          "rank_by_count": 213,
-          "name": "코스피, 미 반도체 훈풍·FOMC 불확실성 해소에 5400선 개장",
+          "id": "e261212-150",
+          "rank_by_count": 150,
+          "name": "은행 ETF신탁 선취수수료 비중 뚝",
           "easy": "",
-          "quote": "코스피, 미 반도체 훈풍·FOMC 불확실성 해소에 5400선 개장",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1232,
-              "title": "코스피, 미 반도체 훈풍·FOMC 불확실성 해소에 5400선 개장",
-              "source_name": "매일경제 증권",
-              "link": "https://www.mk.co.kr/news/stock/12230721"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-214",
-          "rank_by_count": 214,
-          "name": "우진플라임, 토지 자산재평가로 423억 평가차익…재무구조 개선 기대",
-          "easy": "",
-          "quote": "우진플라임, 토지 자산재평가로 423억 평가차익…재무구조 개선 기대",
+          "quote": "은행 ETF신탁 선취수수료 비중 뚝",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 1233,
-              "title": "우진플라임, 토지 자산재평가로 423억 평가차익…재무구조 개선 기대",
-              "source_name": "매일경제 증권",
-              "link": "https://www.mk.co.kr/news/stock/12230720"
+              "title": "은행 ETF신탁 선취수수료 비중 뚝",
+              "source_name": "매일경제 경제",
+              "link": "https://www.mk.co.kr/news/economy/12232239"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-215",
-          "rank_by_count": 215,
-          "name": "삼성, 역대 최대 19조 현금 베팅…9년만에 올인한 ‘회사’ 정체는?",
+          "id": "e261212-151",
+          "rank_by_count": 151,
+          "name": "20대 힘든 이유 있었네 … 일자리 가장 많이 줄어",
           "easy": "",
-          "quote": "삼성, 역대 최대 19조 현금 베팅…9년만에 올인한 ‘회사’ 정체는?",
+          "quote": "20대 힘든 이유 있었네 … 일자리 가장 많이 줄어",
           "member_count": 1,
           "sample_articles": [
             {
-              "n": 1234,
-              "title": "삼성, 역대 최대 19조 현금 베팅…9년만에 올인한 ‘회사’ 정체는?",
-              "source_name": "매일경제 증권",
-              "link": "https://www.mk.co.kr/news/stock/12230684"
+              "n": 1235,
+              "title": "20대 힘든 이유 있었네 … 일자리 가장 많이 줄어",
+              "source_name": "매일경제 경제",
+              "link": "https://www.mk.co.kr/news/economy/12232234"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-216",
-          "rank_by_count": 216,
-          "name": "남의 불행에 남몰래 웃는 주주들…AI해킹 반사이익 종목 어디길래 [오늘 나온 보고서]",
+          "id": "e261212-152",
+          "rank_by_count": 152,
+          "name": "최태원 \"AI시대, 한명이 명함 10장 갖게될것\"",
           "easy": "",
-          "quote": "남의 불행에 남몰래 웃는 주주들…AI해킹 반사이익 종목 어디길래 [오늘 나온 보고서]",
+          "quote": "최태원 \"AI시대, 한명이 명함 10장 갖게될것\"",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 1236,
-              "title": "남의 불행에 남몰래 웃는 주주들…AI해킹 반사이익 종목 어디길래 [오늘 나온 보고서]",
-              "source_name": "매일경제 증권",
-              "link": "https://www.mk.co.kr/news/it/12230669"
+              "title": "최태원 \"AI시대, 한명이 명함 10장 갖게될것\"",
+              "source_name": "매일경제 경제",
+              "link": "https://www.mk.co.kr/news/economy/12232235"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-217",
-          "rank_by_count": 217,
-          "name": "듀켐바이오 파킨슨병 진단제, 대만 품목허가 신청 준비…2028년 상용화 목표",
+          "id": "e261212-153",
+          "rank_by_count": 153,
+          "name": "'수출 8배' 성장신화 30년 … 양극화는 숙제",
           "easy": "",
-          "quote": "듀켐바이오 파킨슨병 진단제, 대만 품목허가 신청 준비…2028년 상용화 목표",
+          "quote": "'수출 8배' 성장신화 30년 … 양극화는 숙제",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 1237,
-              "title": "듀켐바이오 파킨슨병 진단제, 대만 품목허가 신청 준비…2028년 상용화 목표",
-              "source_name": "매일경제 증권",
-              "link": "https://www.mk.co.kr/news/stock/12230612"
+              "title": "'수출 8배' 성장신화 30년 … 양극화는 숙제",
+              "source_name": "매일경제 경제",
+              "link": "https://www.mk.co.kr/news/economy/12232233"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-218",
-          "rank_by_count": 218,
-          "name": "DL케미칼, 여천NCC 주식 1조1천742억원에 추가취득…지분율 50%",
+          "id": "e261212-154",
+          "rank_by_count": 154,
+          "name": "K-수출 1조달러 축배에 “우린 4조달러” … 美 관세폭탄에도 힘 내는 中",
           "easy": "",
-          "quote": "DL케미칼, 여천NCC 주식 1조1천742억원에 추가취득…지분율 50%",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1238,
-              "title": "DL케미칼, 여천NCC 주식 1조1천742억원에 추가취득…지분율 50%",
-              "source_name": "연합뉴스 경제",
-              "link": "https://www.yna.co.kr/view/AKR20261210184200008"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-219",
-          "rank_by_count": 219,
-          "name": "해수부 \"어항 내 낚시 일률 금지 아냐…전용 공간 조성 검토\"",
-          "easy": "",
-          "quote": "해수부 \"어항 내 낚시 일률 금지 아냐…전용 공간 조성 검토\"",
+          "quote": "K-수출 1조달러 축배에 “우린 4조달러” … 美 관세폭탄에도 힘 내는 中",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 1239,
-              "title": "해수부 \"어항 내 낚시 일률 금지 아냐…전용 공간 조성 검토\"",
-              "source_name": "연합뉴스 경제",
-              "link": "https://www.yna.co.kr/view/AKR20261210191800030"
+              "title": "K-수출 1조달러 축배에 “우린 4조달러” … 美 관세폭탄에도 힘 내는 中",
+              "source_name": "매일경제 경제",
+              "link": "https://www.mk.co.kr/news/economy/12232192"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-220",
-          "rank_by_count": 220,
-          "name": "자본시장대전환위, 여당과 증시 개혁 입법 협력 논의",
+          "id": "e261212-155",
+          "rank_by_count": 155,
+          "name": "“석유·가스 남아돌던 시대 끝났지만 … 에너지 부족이 투자 기회 될 것”",
           "easy": "",
-          "quote": "자본시장대전환위, 여당과 증시 개혁 입법 협력 논의",
+          "quote": "“석유·가스 남아돌던 시대 끝났지만 … 에너지 부족이 투자 기회 될 것”",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 1241,
+              "title": "“석유·가스 남아돌던 시대 끝났지만 … 에너지 부족이 투자 기회 될 것”",
+              "source_name": "매일경제 경제",
+              "link": "https://www.mk.co.kr/news/economy/12232064"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-156",
+          "rank_by_count": 156,
+          "name": "민주노총 사회적대화 본격 참여... 경사노위 돌아올까",
+          "easy": "",
+          "quote": "민주노총 사회적대화 본격 참여... 경사노위 돌아올까",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 1242,
+              "title": "민주노총 사회적대화 본격 참여... 경사노위 돌아올까",
+              "source_name": "매일경제 경제",
+              "link": "https://www.mk.co.kr/news/economy/12232015"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-157",
+          "rank_by_count": 157,
+          "name": "[단독] 7배 더 뜯어가던 은행 ETF 선취수수료…적용건수 반토막 났다",
+          "easy": "",
+          "quote": "[단독] 7배 더 뜯어가던 은행 ETF 선취수수료…적용건수 반토막 났다",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 1243,
-              "title": "자본시장대전환위, 여당과 증시 개혁 입법 협력 논의",
-              "source_name": "연합뉴스 경제",
-              "link": "https://www.yna.co.kr/view/AKR20261210175800002"
+              "title": "[단독] 7배 더 뜯어가던 은행 ETF 선취수수료…적용건수 반토막 났다",
+              "source_name": "매일경제 경제",
+              "link": "https://www.mk.co.kr/news/economy/12231890"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-221",
-          "rank_by_count": 221,
-          "name": "한유원, 천안에 소담스퀘어 충남 개소…소상공 디지털 전환 지원",
+          "id": "e261212-158",
+          "rank_by_count": 158,
+          "name": "“이러니 서울서울 하지”…가구당 평균자산 9억 치솟은 서울, 이유 보니",
           "easy": "",
-          "quote": "한유원, 천안에 소담스퀘어 충남 개소…소상공 디지털 전환 지원",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1244,
-              "title": "한유원, 천안에 소담스퀘어 충남 개소…소상공 디지털 전환 지원",
-              "source_name": "연합뉴스 경제",
-              "link": "https://www.yna.co.kr/view/AKR20261210175100030"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-222",
-          "rank_by_count": 222,
-          "name": "전자금융·온투업 해킹 47건에 60억 탈취…즉시 계좌동결 추진(종합)",
-          "easy": "",
-          "quote": "전자금융·온투업 해킹 47건에 60억 탈취…즉시 계좌동결 추진(종합)",
+          "quote": "“이러니 서울서울 하지”…가구당 평균자산 9억 치솟은 서울, 이유 보니",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 1245,
-              "title": "전자금융·온투업 해킹 47건에 60억 탈취…즉시 계좌동결 추진(종합)",
-              "source_name": "연합뉴스 경제",
-              "link": "https://www.yna.co.kr/view/AKR20261210120051002"
+              "title": "“이러니 서울서울 하지”…가구당 평균자산 9억 치솟은 서울, 이유 보니",
+              "source_name": "매일경제 경제",
+              "link": "https://www.mk.co.kr/news/economy/12231840"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-223",
-          "rank_by_count": 223,
-          "name": "국고채 금리 대체로 상승…FOMC 결과·코스피 상승 소화(종합)",
+          "id": "e261212-159",
+          "rank_by_count": 159,
+          "name": "금융상품 불편·AI 행정 아이디어…금융위, 국민 제안 받는다",
           "easy": "",
-          "quote": "국고채 금리 대체로 상승…FOMC 결과·코스피 상승 소화(종합)",
+          "quote": "금융상품 불편·AI 행정 아이디어…금융위, 국민 제안 받는다",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 1246,
-              "title": "국고채 금리 대체로 상승…FOMC 결과·코스피 상승 소화(종합)",
-              "source_name": "연합뉴스 경제",
-              "link": "https://www.yna.co.kr/view/AKR20261210165651008"
+              "title": "금융상품 불편·AI 행정 아이디어…금융위, 국민 제안 받는다",
+              "source_name": "매일경제 경제",
+              "link": "https://www.mk.co.kr/news/economy/12231807"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-224",
-          "rank_by_count": 224,
-          "name": "대통령 페루 방문에 잠수함 수출 속도 기대…정기선도 동행할 듯",
+          "id": "e261212-160",
+          "rank_by_count": 160,
+          "name": "[속보] 12월 1∼10일 수출 377억달러, 83.4% 늘어…일평균 83.4%↑",
           "easy": "",
-          "quote": "대통령 페루 방문에 잠수함 수출 속도 기대…정기선도 동행할 듯",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1247,
-              "title": "대통령 페루 방문에 잠수함 수출 속도 기대…정기선도 동행할 듯",
-              "source_name": "연합뉴스 경제",
-              "link": "https://www.yna.co.kr/view/AKR20261210173200003"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-225",
-          "rank_by_count": 225,
-          "name": "우상호 강원지사 \"지방교부세율·지방소비세율 높여야\"",
-          "easy": "",
-          "quote": "우상호 강원지사 \"지방교부세율·지방소비세율 높여야\"",
+          "quote": "[속보] 12월 1∼10일 수출 377억달러, 83.4% 늘어…일평균 83.4%↑",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 1248,
-              "title": "우상호 강원지사 \"지방교부세율·지방소비세율 높여야\"",
-              "source_name": "연합뉴스 경제",
-              "link": "https://www.yna.co.kr/view/AKR20261210170800062"
+              "title": "[속보] 12월 1∼10일 수출 377억달러, 83.4% 늘어…일평균 83.4%↑",
+              "source_name": "매일경제 경제",
+              "link": "https://www.mk.co.kr/news/economy/12231702"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-226",
-          "rank_by_count": 226,
-          "name": "한국은행 \"충남 20대 인구 연평균 1천600명 수도권 등으로 유출\"",
+          "id": "e261212-161",
+          "rank_by_count": 161,
+          "name": "공항 장기주차차량 배터리 방전 걱정마세요…삼성화재, 긴급출동 서비스 확대",
           "easy": "",
-          "quote": "한국은행 \"충남 20대 인구 연평균 1천600명 수도권 등으로 유출\"",
+          "quote": "공항 장기주차차량 배터리 방전 걱정마세요…삼성화재, 긴급출동 서비스 확대",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 1249,
+              "title": "공항 장기주차차량 배터리 방전 걱정마세요…삼성화재, 긴급출동 서비스 확대",
+              "source_name": "매일경제 경제",
+              "link": "https://www.mk.co.kr/news/economy/12231701"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-162",
+          "rank_by_count": 162,
+          "name": "“맘껏 써도 360조 남네요”…삼전닉스 여윳돈, 배당으로 풀라는 한은",
+          "easy": "",
+          "quote": "“맘껏 써도 360조 남네요”…삼전닉스 여윳돈, 배당으로 풀라는 한은",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 1250,
+              "title": "“맘껏 써도 360조 남네요”…삼전닉스 여윳돈, 배당으로 풀라는 한은",
+              "source_name": "매일경제 경제",
+              "link": "https://www.mk.co.kr/news/economy/12231557"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-163",
+          "rank_by_count": 163,
+          "name": "돈 주고도 석유 못 사는 날 온다 … 日 40%·韓 10% 이 숫자가 위험한 이유",
+          "easy": "",
+          "quote": "돈 주고도 석유 못 사는 날 온다 … 日 40%·韓 10% 이 숫자가 위험한 이유",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 1251,
-              "title": "한국은행 \"충남 20대 인구 연평균 1천600명 수도권 등으로 유출\"",
-              "source_name": "연합뉴스 경제",
-              "link": "https://www.yna.co.kr/view/AKR20261210142500063"
+              "title": "돈 주고도 석유 못 사는 날 온다 … 日 40%·韓 10% 이 숫자가 위험한 이유",
+              "source_name": "매일경제 경제",
+              "link": "https://www.mk.co.kr/news/economy/12231327"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-227",
-          "rank_by_count": 227,
-          "name": "정부 \"북극항로, 연료비 21% 절감…9천TEU급 선박 운항 가능\"",
+          "id": "e261212-164",
+          "rank_by_count": 164,
+          "name": "강방천이 아들에게 전한 ‘인생 투자원칙’…“공포스러울 때 다가서라” [한국의 위대한 투자자]",
           "easy": "",
-          "quote": "정부 \"북극항로, 연료비 21% 절감…9천TEU급 선박 운항 가능\"",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1252,
-              "title": "정부 \"북극항로, 연료비 21% 절감…9천TEU급 선박 운항 가능\"",
-              "source_name": "연합뉴스 경제",
-              "link": "https://www.yna.co.kr/view/AKR20261210155400051"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-228",
-          "rank_by_count": 228,
-          "name": "식품진흥원-전북중기청, 해외바이어 초청 수출상담",
-          "easy": "",
-          "quote": "식품진흥원-전북중기청, 해외바이어 초청 수출상담",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1254,
-              "title": "식품진흥원-전북중기청, 해외바이어 초청 수출상담",
-              "source_name": "연합뉴스 경제",
-              "link": "https://www.yna.co.kr/view/AKR20261210166500055"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-229",
-          "rank_by_count": 229,
-          "name": "국고채 금리 대체로 상승 …3년물 연 3.628%",
-          "easy": "",
-          "quote": "국고채 금리 대체로 상승 …3년물 연 3.628%",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1255,
-              "title": "국고채 금리 대체로 상승 …3년물 연 3.628%",
-              "source_name": "연합뉴스 경제",
-              "link": "https://www.yna.co.kr/view/AKR20261210165600008"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-230",
-          "rank_by_count": 230,
-          "name": "AMRO, 내년 한국 성장률 4.0%로 상향…\"반도체 수요 강세 유지\"(종합)",
-          "easy": "",
-          "quote": "AMRO, 내년 한국 성장률 4.0%로 상향…\"반도체 수요 강세 유지\"(종합)",
+          "quote": "강방천이 아들에게 전한 ‘인생 투자원칙’…“공포스러울 때 다가서라” [한국의 위대한 투자자]",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 1256,
-              "title": "AMRO, 내년 한국 성장률 4.0%로 상향…\"반도체 수요 강세 유지\"(종합)",
-              "source_name": "연합뉴스 경제",
-              "link": "https://www.yna.co.kr/view/AKR20261210126351002"
+              "title": "강방천이 아들에게 전한 ‘인생 투자원칙’…“공포스러울 때 다가서라” [한국의 위대한 투자자]",
+              "source_name": "매일경제 증권",
+              "link": "https://www.mk.co.kr/news/stock/12232299"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-231",
-          "rank_by_count": 231,
-          "name": "무역협회, 2026 한-인도 비즈니스 포럼 개최",
+          "id": "e261212-165",
+          "rank_by_count": 165,
+          "name": "상장사 1530개, 올해 리포트 한 건도 없었다",
           "easy": "",
-          "quote": "무역협회, 2026 한-인도 비즈니스 포럼 개최",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1257,
-              "title": "무역협회, 2026 한-인도 비즈니스 포럼 개최",
-              "source_name": "연합뉴스 경제",
-              "link": "https://www.yna.co.kr/view/AKR20261210160400003"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-232",
-          "rank_by_count": 232,
-          "name": "창원시의회, 경남·부산은행 합병 반대 건의안 채택",
-          "easy": "",
-          "quote": "창원시의회, 경남·부산은행 합병 반대 건의안 채택",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1258,
-              "title": "창원시의회, 경남·부산은행 합병 반대 건의안 채택",
-              "source_name": "연합뉴스 경제",
-              "link": "https://www.yna.co.kr/view/AKR20261210157400052"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-233",
-          "rank_by_count": 233,
-          "name": "우정사업본부, 3.2조 보유채 신탁 운용…위탁증권사 8곳 선정",
-          "easy": "",
-          "quote": "우정사업본부, 3.2조 보유채 신탁 운용…위탁증권사 8곳 선정",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1259,
-              "title": "우정사업본부, 3.2조 보유채 신탁 운용…위탁증권사 8곳 선정",
-              "source_name": "연합뉴스 경제",
-              "link": "https://www.yna.co.kr/view/AKR20261210156400008"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-234",
-          "rank_by_count": 234,
-          "name": "배민 라이더 시민 점검단, 올해 도로 위험 9천653건 제보",
-          "easy": "",
-          "quote": "배민 라이더 시민 점검단, 올해 도로 위험 9천653건 제보",
+          "quote": "상장사 1530개, 올해 리포트 한 건도 없었다",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 1260,
-              "title": "배민 라이더 시민 점검단, 올해 도로 위험 9천653건 제보",
-              "source_name": "연합뉴스 경제",
-              "link": "https://www.yna.co.kr/view/AKR20261210156700030"
+              "title": "상장사 1530개, 올해 리포트 한 건도 없었다",
+              "source_name": "매일경제 증권",
+              "link": "https://www.mk.co.kr/news/stock/12232227"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-235",
-          "rank_by_count": 235,
-          "name": "코스피, 美반도체 강세에 1.7% 상승 5,351 마감…코스닥 1%대↑(종합)",
+          "id": "e261212-166",
+          "rank_by_count": 166,
+          "name": "“이런 한국차는 처음인데” 뉴욕에 등장한 2억원대 SUV",
           "easy": "",
-          "quote": "코스피, 美반도체 강세에 1.7% 상승 5,351 마감…코스닥 1%대↑(종합)",
+          "quote": "“이런 한국차는 처음인데” 뉴욕에 등장한 2억원대 SUV",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 1261,
-              "title": "코스피, 美반도체 강세에 1.7% 상승 5,351 마감…코스닥 1%대↑(종합)",
-              "source_name": "연합뉴스 경제",
-              "link": "https://www.yna.co.kr/view/AKR20261210149451008"
+              "title": "“이런 한국차는 처음인데” 뉴욕에 등장한 2억원대 SUV",
+              "source_name": "매일경제 증권",
+              "link": "https://www.mk.co.kr/news/business/12232119"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-236",
-          "rank_by_count": 236,
-          "name": "'채용과정서 AI에 어디까지 맡길까'…정부, 시민 100명과 논의",
+          "id": "e261212-167",
+          "rank_by_count": 167,
+          "name": "“안전한 투자라고 믿었는데”…67% 올라야 겨우 본전이라는 금값, 어디로?",
           "easy": "",
-          "quote": "'채용과정서 AI에 어디까지 맡길까'…정부, 시민 100명과 논의",
+          "quote": "“안전한 투자라고 믿었는데”…67% 올라야 겨우 본전이라는 금값, 어디로?",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 1262,
-              "title": "'채용과정서 AI에 어디까지 맡길까'…정부, 시민 100명과 논의",
-              "source_name": "연합뉴스 경제",
-              "link": "https://www.yna.co.kr/view/AKR20261209135600017"
+              "title": "“안전한 투자라고 믿었는데”…67% 올라야 겨우 본전이라는 금값, 어디로?",
+              "source_name": "매일경제 증권",
+              "link": "https://www.mk.co.kr/news/stock/12232087"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-237",
-          "rank_by_count": 237,
-          "name": "[특징주] 디앤디파마텍, 비만치료제 기술이전 해지 소식에 급락(종합)",
+          "id": "e261212-168",
+          "rank_by_count": 168,
+          "name": "씽크풀, 주식 투자 AI 챗봇 ‘AI PB Pro’ 오픈…질문에 맞춰 차트와 표 만들어 답한다",
           "easy": "",
-          "quote": "[특징주] 디앤디파마텍, 비만치료제 기술이전 해지 소식에 급락(종합)",
+          "quote": "씽크풀, 주식 투자 AI 챗봇 ‘AI PB Pro’ 오픈…질문에 맞춰 차트와 표 만들어 답한다",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 1263,
-              "title": "[특징주] 디앤디파마텍, 비만치료제 기술이전 해지 소식에 급락(종합)",
-              "source_name": "연합뉴스 경제",
-              "link": "https://www.yna.co.kr/view/AKR20261210066851008"
+              "title": "씽크풀, 주식 투자 AI 챗봇 ‘AI PB Pro’ 오픈…질문에 맞춰 차트와 표 만들어 답한다",
+              "source_name": "매일경제 증권",
+              "link": "https://www.mk.co.kr/news/stock/12232043"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-238",
-          "rank_by_count": 238,
-          "name": "NH증권 \"증권사 첫 전환금융 실행\"…저탄소 전환 지원 본격화",
+          "id": "e261212-169",
+          "rank_by_count": 169,
+          "name": "코스피 5% 빠지자… 삼전닉스 집중 매수 [주식 초고수는 지금]",
           "easy": "",
-          "quote": "NH증권 \"증권사 첫 전환금융 실행\"…저탄소 전환 지원 본격화",
+          "quote": "코스피 5% 빠지자… 삼전닉스 집중 매수 [주식 초고수는 지금]",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 1264,
-              "title": "NH증권 \"증권사 첫 전환금융 실행\"…저탄소 전환 지원 본격화",
-              "source_name": "연합뉴스 경제",
-              "link": "https://www.yna.co.kr/view/AKR20261210154500008"
+              "title": "코스피 5% 빠지자… 삼전닉스 집중 매수 [주식 초고수는 지금]",
+              "source_name": "매일경제 증권",
+              "link": "https://www.mk.co.kr/news/stock/12232042"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-239",
-          "rank_by_count": 239,
-          "name": "美반도체주 강세에 삼전 2.4%·SK하닉 3.1% 상승 마감(종합)",
-          "easy": "미국 반도체주가 강세를 보이면서 삼성전자는 2.4% 오르고 SK하이닉스는 3.1% 상승 마감했는데요. 엔비디아가 오르자 반도체 주가 들썩이면서 삼성전자도 10만전자를 회복했다는 겁니다.",
-          "quote": "美반도체주 강세에 삼전 2.4%·SK하닉 3.1% 상승 마감(종합)",
+          "id": "e261212-170",
+          "rank_by_count": 170,
+          "name": "소프트센, 3분기 해외 매출 136억원…전년 동기 대비 약 10% ↑",
+          "easy": "",
+          "quote": "소프트센, 3분기 해외 매출 136억원…전년 동기 대비 약 10% ↑",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 1266,
-              "title": "美반도체주 강세에 삼전 2.4%·SK하닉 3.1% 상승 마감(종합)",
-              "source_name": "연합뉴스 경제",
-              "link": "https://www.yna.co.kr/view/AKR20261210049951008"
+              "title": "소프트센, 3분기 해외 매출 136억원…전년 동기 대비 약 10% ↑",
+              "source_name": "매일경제 증권",
+              "link": "https://www.mk.co.kr/news/stock/12231989"
             }
           ],
-          "flags": [
-            "쉬운 요약 = 고른 뒤 채움(합친 제목 기준)"
-          ],
+          "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-240",
-          "rank_by_count": 240,
-          "name": "[특징주] 반도체 강세에 기판주 상승…LG이노텍 8.1%↑(종합)",
+          "id": "e261212-171",
+          "rank_by_count": 171,
+          "name": "“美 금리 가변적…신흥시장, 리스크 감수할 만한 밸류에이션”",
           "easy": "",
-          "quote": "[특징주] 반도체 강세에 기판주 상승…LG이노텍 8.1%↑(종합)",
+          "quote": "“美 금리 가변적…신흥시장, 리스크 감수할 만한 밸류에이션”",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 1267,
-              "title": "[특징주] 반도체 강세에 기판주 상승…LG이노텍 8.1%↑(종합)",
-              "source_name": "연합뉴스 경제",
-              "link": "https://www.yna.co.kr/view/AKR20261210054551008"
+              "title": "“美 금리 가변적…신흥시장, 리스크 감수할 만한 밸류에이션”",
+              "source_name": "매일경제 증권",
+              "link": "https://www.mk.co.kr/news/stock/12231987"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-241",
-          "rank_by_count": 241,
-          "name": "李대통령 \"韓주식시장 저평가 여전…이제 조정 국면\"",
+          "id": "e261212-172",
+          "rank_by_count": 172,
+          "name": "15조 달러 퇴직연금 문 열렸다…가상자산 편입이 바꾸는 미국 금융[엠블록레터]",
           "easy": "",
-          "quote": "李대통령 \"韓주식시장 저평가 여전…이제 조정 국면\"",
+          "quote": "15조 달러 퇴직연금 문 열렸다…가상자산 편입이 바꾸는 미국 금융[엠블록레터]",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 1269,
-              "title": "李대통령 \"韓주식시장 저평가 여전…이제 조정 국면\"",
-              "source_name": "연합뉴스 마켓+",
-              "link": "https://www.yna.co.kr/view/AKR20261210197200001"
+              "title": "15조 달러 퇴직연금 문 열렸다…가상자산 편입이 바꾸는 미국 금융[엠블록레터]",
+              "source_name": "매일경제 증권",
+              "link": "https://www.mk.co.kr/news/stock/12231950"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-242",
-          "rank_by_count": 242,
-          "name": "TSMC창업자, 해외이전 언급하다 \"대만 전력 부족\"…당국 반박(종합)",
+          "id": "e261212-173",
+          "rank_by_count": 173,
+          "name": "KKR “韓증시 반도체 쏠림 경계…亞에너지서 기회”",
           "easy": "",
-          "quote": "TSMC창업자, 해외이전 언급하다 \"대만 전력 부족\"…당국 반박(종합)",
+          "quote": "KKR “韓증시 반도체 쏠림 경계…亞에너지서 기회”",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 1270,
-              "title": "TSMC창업자, 해외이전 언급하다 \"대만 전력 부족\"…당국 반박(종합)",
-              "source_name": "연합뉴스 마켓+",
-              "link": "https://www.yna.co.kr/view/AKR20261210151451089"
+              "title": "KKR “韓증시 반도체 쏠림 경계…亞에너지서 기회”",
+              "source_name": "매일경제 증권",
+              "link": "https://www.mk.co.kr/news/stock/12231895"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-243",
-          "rank_by_count": 243,
-          "name": "\"주방기기 관리만도 못해\"…美민주, AI 산업 초강력 규제 예고(종합)",
+          "id": "e261212-174",
+          "rank_by_count": 174,
+          "name": "제테마, UAE서 보툴리눔 톡신 품목허가 획득",
           "easy": "",
-          "quote": "\"주방기기 관리만도 못해\"…美민주, AI 산업 초강력 규제 예고(종합)",
+          "quote": "제테마, UAE서 보툴리눔 톡신 품목허가 획득",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 1273,
+              "title": "제테마, UAE서 보툴리눔 톡신 품목허가 획득",
+              "source_name": "매일경제 증권",
+              "link": "https://www.mk.co.kr/news/stock/12231767"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-175",
+          "rank_by_count": 175,
+          "name": "“삼전닉스 다음이 이 종목?”…거래대금 3위 꿰찬 새내기주",
+          "easy": "",
+          "quote": "“삼전닉스 다음이 이 종목?”…거래대금 3위 꿰찬 새내기주",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 1274,
+              "title": "“삼전닉스 다음이 이 종목?”…거래대금 3위 꿰찬 새내기주",
+              "source_name": "매일경제 증권",
+              "link": "https://www.mk.co.kr/news/stock/12231763"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-176",
+          "rank_by_count": 176,
+          "name": "반도체 급락을 매수 찬스로 삼는 초고수들 [주식 초고수는 지금]",
+          "easy": "",
+          "quote": "반도체 급락을 매수 찬스로 삼는 초고수들 [주식 초고수는 지금]",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 1276,
-              "title": "\"주방기기 관리만도 못해\"…美민주, AI 산업 초강력 규제 예고(종합)",
-              "source_name": "연합뉴스 마켓+",
-              "link": "https://www.yna.co.kr/view/AKR20261210155600009"
+              "title": "반도체 급락을 매수 찬스로 삼는 초고수들 [주식 초고수는 지금]",
+              "source_name": "매일경제 증권",
+              "link": "https://www.mk.co.kr/news/stock/12231743"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-244",
-          "rank_by_count": 244,
-          "name": "[특징주] 美 금리인상에 부동산주 약세 마감…이자부담 우려(종합)",
+          "id": "e261212-177",
+          "rank_by_count": 177,
+          "name": "[MK시그널] 발전 및 에너지 기업 비스트라 에너지, 매수신호 발생",
           "easy": "",
-          "quote": "[특징주] 美 금리인상에 부동산주 약세 마감…이자부담 우려(종합)",
+          "quote": "[MK시그널] 발전 및 에너지 기업 비스트라 에너지, 매수신호 발생",
           "member_count": 1,
           "sample_articles": [
             {
-              "n": 1277,
-              "title": "[특징주] 美 금리인상에 부동산주 약세 마감…이자부담 우려(종합)",
-              "source_name": "연합뉴스 마켓+",
-              "link": "https://www.yna.co.kr/view/AKR20261210078751008"
+              "n": 1278,
+              "title": "[MK시그널] 발전 및 에너지 기업 비스트라 에너지, 매수신호 발생",
+              "source_name": "매일경제 증권",
+              "link": "https://www.mk.co.kr/news/stock/12231724"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-245",
-          "rank_by_count": 245,
-          "name": "외국환시세(12월10일·15:30 기준가)",
+          "id": "e261212-178",
+          "rank_by_count": 178,
+          "name": "핑거, 라오스 법인 ‘핑거라오’ 설립…EV 국제감축 본격화",
           "easy": "",
-          "quote": "외국환시세(12월10일·15:30 기준가)",
+          "quote": "핑거, 라오스 법인 ‘핑거라오’ 설립…EV 국제감축 본격화",
           "member_count": 1,
           "sample_articles": [
             {
-              "n": 1283,
-              "title": "외국환시세(12월10일·15:30 기준가)",
-              "source_name": "연합뉴스 마켓+",
-              "link": "https://www.yna.co.kr/view/AKR20261210149500002"
+              "n": 1279,
+              "title": "핑거, 라오스 법인 ‘핑거라오’ 설립…EV 국제감축 본격화",
+              "source_name": "매일경제 증권",
+              "link": "https://www.mk.co.kr/news/stock/12231723"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-246",
-          "rank_by_count": 246,
-          "name": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+          "id": "e261212-179",
+          "rank_by_count": 179,
+          "name": "관세청 \"수출입인증 받은 기업 연 11억원 혜택…수출 62% 담당\"",
           "easy": "",
-          "quote": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+          "quote": "관세청 \"수출입인증 받은 기업 연 11억원 혜택…수출 62% 담당\"",
           "member_count": 1,
           "sample_articles": [
             {
-              "n": 1286,
-              "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+              "n": 1296,
+              "title": "관세청 \"수출입인증 받은 기업 연 11억원 혜택…수출 62% 담당\"",
+              "source_name": "연합뉴스 경제",
+              "link": "https://www.yna.co.kr/view/AKR20261211156800002"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-180",
+          "rank_by_count": 180,
+          "name": "강원랜드, 올해 2차 신입직원 50명 공개채용",
+          "easy": "",
+          "quote": "강원랜드, 올해 2차 신입직원 50명 공개채용",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 1298,
+              "title": "강원랜드, 올해 2차 신입직원 50명 공개채용",
+              "source_name": "연합뉴스 경제",
+              "link": "https://www.yna.co.kr/view/AKR20261211153300062"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-181",
+          "rank_by_count": 181,
+          "name": "우리은행, 연말까지 중도상환수수료 면제…주담대 금리도 인하(종합)",
+          "easy": "",
+          "quote": "우리은행, 연말까지 중도상환수수료 면제…주담대 금리도 인하(종합)",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 1299,
+              "title": "우리은행, 연말까지 중도상환수수료 면제…주담대 금리도 인하(종합)",
+              "source_name": "연합뉴스 경제",
+              "link": "https://www.yna.co.kr/view/AKR20261211129951002"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-182",
+          "rank_by_count": 182,
+          "name": "최태원 금리 인상 질문에 신현송 \"집무실에 호미 뒀다\"(종합)",
+          "easy": "",
+          "quote": "최태원 금리 인상 질문에 신현송 \"집무실에 호미 뒀다\"(종합)",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 1304,
+              "title": "최태원 금리 인상 질문에 신현송 \"집무실에 호미 뒀다\"(종합)",
+              "source_name": "연합뉴스 경제",
+              "link": "https://www.yna.co.kr/view/AKR20261211142800002"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-183",
+          "rank_by_count": 183,
+          "name": "국고채 금리 일제히 하락…3년물 연 3.555%",
+          "easy": "",
+          "quote": "국고채 금리 일제히 하락…3년물 연 3.555%",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 1307,
+              "title": "국고채 금리 일제히 하락…3년물 연 3.555%",
+              "source_name": "연합뉴스 경제",
+              "link": "https://www.yna.co.kr/view/AKR20261211142400008"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-184",
+          "rank_by_count": 184,
+          "name": "전주기전대, 부안서 로코페스타…농생명 연계 치유 콘텐츠 개발",
+          "easy": "",
+          "quote": "전주기전대, 부안서 로코페스타…농생명 연계 치유 콘텐츠 개발",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 1310,
+              "title": "전주기전대, 부안서 로코페스타…농생명 연계 치유 콘텐츠 개발",
+              "source_name": "연합뉴스 경제",
+              "link": "https://www.yna.co.kr/view/AKR20261211135700055"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-185",
+          "rank_by_count": 185,
+          "name": "춘천시, 한림성심대·베베쿡과 '푸드테크' 육성 협약",
+          "easy": "",
+          "quote": "춘천시, 한림성심대·베베쿡과 '푸드테크' 육성 협약",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 1311,
+              "title": "춘천시, 한림성심대·베베쿡과 '푸드테크' 육성 협약",
+              "source_name": "연합뉴스 경제",
+              "link": "https://www.yna.co.kr/view/AKR20261211135500062"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-186",
+          "rank_by_count": 186,
+          "name": "태광산업, 케이조선 인수 포기…\"공동투자자 한국카본과 이견\"",
+          "easy": "",
+          "quote": "태광산업, 케이조선 인수 포기…\"공동투자자 한국카본과 이견\"",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 1315,
+              "title": "태광산업, 케이조선 인수 포기…\"공동투자자 한국카본과 이견\"",
+              "source_name": "연합뉴스 마켓+",
+              "link": "https://www.yna.co.kr/view/AKR20261211167400003"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-187",
+          "rank_by_count": 187,
+          "name": "'홈플러스 사태' 사건심의위 17일 개최…MBK경영진 기소 여부 논의",
+          "easy": "",
+          "quote": "'홈플러스 사태' 사건심의위 17일 개최…MBK경영진 기소 여부 논의",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 1316,
+              "title": "'홈플러스 사태' 사건심의위 17일 개최…MBK경영진 기소 여부 논의",
+              "source_name": "연합뉴스 마켓+",
+              "link": "https://www.yna.co.kr/view/AKR20261211165900004"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-188",
+          "rank_by_count": 188,
+          "name": "조원태, 호반 제치고 다시 한진칼 최대주주…0.36%p 앞서",
+          "easy": "",
+          "quote": "조원태, 호반 제치고 다시 한진칼 최대주주…0.36%p 앞서",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 1317,
+              "title": "조원태, 호반 제치고 다시 한진칼 최대주주…0.36%p 앞서",
+              "source_name": "연합뉴스 마켓+",
+              "link": "https://www.yna.co.kr/view/AKR20261211163900003"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-189",
+          "rank_by_count": 189,
+          "name": "[특징주] 지수 급락에도…AI·로봇주, CES 기대감에 강세 마감(종합)",
+          "easy": "",
+          "quote": "[특징주] 지수 급락에도…AI·로봇주, CES 기대감에 강세 마감(종합)",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 1325,
+              "title": "[특징주] 지수 급락에도…AI·로봇주, CES 기대감에 강세 마감(종합)",
+              "source_name": "연합뉴스 마켓+",
+              "link": "https://www.yna.co.kr/view/AKR20261211080851008"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-190",
+          "rank_by_count": 190,
+          "name": "이녹스첨단소재 \"종속회사 이녹스리튬 주식 500억원에 추가취득\"",
+          "easy": "",
+          "quote": "이녹스첨단소재 \"종속회사 이녹스리튬 주식 500억원에 추가취득\"",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 1327,
+              "title": "이녹스첨단소재 \"종속회사 이녹스리튬 주식 500억원에 추가취득\"",
+              "source_name": "연합뉴스 마켓+",
+              "link": "https://www.yna.co.kr/view/AKR20261211132400008"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-191",
+          "rank_by_count": 191,
+          "name": "원/달러 환율, 강달러·위험회피에 6.5원↑…한때 1,335원 돌파",
+          "easy": "",
+          "quote": "원/달러 환율, 강달러·위험회피에 6.5원↑…한때 1,335원 돌파",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 1328,
+              "title": "원/달러 환율, 강달러·위험회피에 6.5원↑…한때 1,335원 돌파",
+              "source_name": "연합뉴스 마켓+",
+              "link": "https://www.yna.co.kr/view/AKR20261211132100002"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-192",
+          "rank_by_count": 192,
+          "name": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+          "easy": "",
+          "quote": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 1333,
+              "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
               "source_name": "연준 보도자료",
-              "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm"
+              "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-247",
-          "rank_by_count": 247,
-          "name": "Frank Elderson: Interview with Milano Finanza",
+          "id": "e261212-193",
+          "rank_by_count": 193,
+          "name": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
           "easy": "",
-          "quote": "Frank Elderson: Interview with Milano Finanza",
+          "quote": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
           "member_count": 1,
           "sample_articles": [
             {
-              "n": 1300,
-              "title": "Frank Elderson: Interview with Milano Finanza",
-              "source_name": "ECB 보도자료",
-              "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-248",
-          "rank_by_count": 248,
-          "name": "Investing in San Francisco",
-          "easy": "",
-          "quote": "Investing in San Francisco",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1320,
-              "title": "Investing in San Francisco",
+              "n": 1368,
+              "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
               "source_name": "OpenAI 공식 뉴스",
-              "link": "https://openai.com/index/investing-in-san-francisco-housing"
+              "link": "https://openai.com/business/customer-stories/mozilla-firefox-security"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-249",
-          "rank_by_count": 249,
-          "name": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+          "id": "e261212-194",
+          "rank_by_count": 194,
+          "name": "Additional privacy information for Australian users",
           "easy": "",
-          "quote": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+          "quote": "Additional privacy information for Australian users",
           "member_count": 1,
           "sample_articles": [
             {
-              "n": 1322,
-              "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+              "n": 1371,
+              "title": "Additional privacy information for Australian users",
               "source_name": "OpenAI 공식 뉴스",
-              "link": "https://openai.com/index/violence-interventions-in-chatgpt"
+              "link": "https://openai.com/policies/au-privacy-information"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-250",
-          "rank_by_count": 250,
-          "name": "How much water and electricity does AI use?",
+          "id": "e261212-195",
+          "rank_by_count": 195,
+          "name": "Reconstructing molecular structures with AI",
           "easy": "",
-          "quote": "How much water and electricity does AI use?",
+          "quote": "Reconstructing molecular structures with AI",
           "member_count": 1,
           "sample_articles": [
             {
-              "n": 1324,
-              "title": "How much water and electricity does AI use?",
+              "n": 1372,
+              "title": "Reconstructing molecular structures with AI",
               "source_name": "OpenAI 공식 뉴스",
-              "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+              "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-251",
-          "rank_by_count": 251,
-          "name": "Accurate, robust transcription for real-world audio",
+          "id": "e261212-196",
+          "rank_by_count": 196,
+          "name": "Easing power grid congestion",
           "easy": "",
-          "quote": "Accurate, robust transcription for real-world audio",
+          "quote": "Easing power grid congestion",
           "member_count": 1,
           "sample_articles": [
             {
-              "n": 1330,
-              "title": "Accurate, robust transcription for real-world audio",
+              "n": 1378,
+              "title": "Easing power grid congestion",
               "source_name": "Google DeepMind 블로그",
-              "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
+              "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-252",
-          "rank_by_count": 252,
-          "name": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+          "id": "e261212-197",
+          "rank_by_count": 197,
+          "name": "How humpback whales beat the heat in tropical waters",
           "easy": "",
-          "quote": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+          "quote": "How humpback whales beat the heat in tropical waters",
           "member_count": 1,
           "sample_articles": [
             {
-              "n": 1331,
-              "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-              "source_name": "Google DeepMind 블로그",
-              "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-253",
-          "rank_by_count": 253,
-          "name": "The maggot makes the Malbec",
-          "easy": "",
-          "quote": "The maggot makes the Malbec",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1340,
-              "title": "The maggot makes the Malbec",
+              "n": 1389,
+              "title": "How humpback whales beat the heat in tropical waters",
               "source_name": "Nature 저널 최신호",
-              "link": "https://www.nature.com/articles/d41586-026-03991-3"
+              "link": "https://www.nature.com/articles/d41586-026-03995-z"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-254",
-          "rank_by_count": 254,
-          "name": "How to spot a sham scientific society — and protect your reputation",
+          "id": "e261212-198",
+          "rank_by_count": 198,
+          "name": "Briefing Chat: Live from the world’s biggest AI conference",
           "easy": "",
-          "quote": "How to spot a sham scientific society — and protect your reputation",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1341,
-              "title": "How to spot a sham scientific society — and protect your reputation",
-              "source_name": "Nature 저널 최신호",
-              "link": "https://www.nature.com/articles/d41586-026-03758-w"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-255",
-          "rank_by_count": 255,
-          "name": "I work with an astronaut on Earth-bound research — perhaps you could, too",
-          "easy": "",
-          "quote": "I work with an astronaut on Earth-bound research — perhaps you could, too",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1342,
-              "title": "I work with an astronaut on Earth-bound research — perhaps you could, too",
-              "source_name": "Nature 저널 최신호",
-              "link": "https://www.nature.com/articles/d41586-026-04034-7"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-256",
-          "rank_by_count": 256,
-          "name": "This ‘immortal’ jellyfish can escape death — now biologists know how",
-          "easy": "",
-          "quote": "This ‘immortal’ jellyfish can escape death — now biologists know how",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1343,
-              "title": "This ‘immortal’ jellyfish can escape death — now biologists know how",
-              "source_name": "Nature 저널 최신호",
-              "link": "https://www.nature.com/articles/d41586-026-04041-8"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-257",
-          "rank_by_count": 257,
-          "name": "What’s a Nobel prize really worth?",
-          "easy": "",
-          "quote": "What’s a Nobel prize really worth?",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1344,
-              "title": "What’s a Nobel prize really worth?",
-              "source_name": "Nature 저널 최신호",
-              "link": "https://www.nature.com/articles/d41586-026-03850-1"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-258",
-          "rank_by_count": 258,
-          "name": "Know your Santa Claws from your ski jumps? Take Nature ’s festive science quiz",
-          "easy": "",
-          "quote": "Know your Santa Claws from your ski jumps? Take Nature ’s festive science quiz",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1345,
-              "title": "Know your Santa Claws from your ski jumps? Take Nature ’s festive science quiz",
-              "source_name": "Nature 저널 최신호",
-              "link": "https://www.nature.com/articles/d41586-026-03855-w"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-259",
-          "rank_by_count": 259,
-          "name": "AI researchers’ big fear: being responsible for a technology they do not control",
-          "easy": "",
-          "quote": "AI researchers’ big fear: being responsible for a technology they do not control",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1346,
-              "title": "AI researchers’ big fear: being responsible for a technology they do not control",
-              "source_name": "Nature 저널 최신호",
-              "link": "https://www.nature.com/articles/d41586-026-04063-2"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-260",
-          "rank_by_count": 260,
-          "name": "What the world’s fastest growing bacteria are teaching biologists about evolution",
-          "easy": "",
-          "quote": "What the world’s fastest growing bacteria are teaching biologists about evolution",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1348,
-              "title": "What the world’s fastest growing bacteria are teaching biologists about evolution",
-              "source_name": "Nature 저널 최신호",
-              "link": "https://www.nature.com/articles/d41586-026-04030-x"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-261",
-          "rank_by_count": 261,
-          "name": "New AlphaFold model maps hidden chemical signals in cells",
-          "easy": "",
-          "quote": "New AlphaFold model maps hidden chemical signals in cells",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1349,
-              "title": "New AlphaFold model maps hidden chemical signals in cells",
-              "source_name": "Nature 저널 최신호",
-              "link": "https://www.nature.com/articles/d41586-026-04042-7"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-262",
-          "rank_by_count": 262,
-          "name": "Systerel S2OPC",
-          "easy": "",
-          "quote": "Systerel S2OPC",
+          "quote": "Briefing Chat: Live from the world’s biggest AI conference",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 1390,
-              "title": "Systerel S2OPC",
-              "source_name": "미국 사이버보안청(CISA) 보안권고",
-              "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06"
+              "title": "Briefing Chat: Live from the world’s biggest AI conference",
+              "source_name": "Nature 저널 최신호",
+              "link": "https://www.nature.com/articles/d41586-026-04071-2"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-263",
-          "rank_by_count": 263,
-          "name": "Sungrow Logger1000A",
+          "id": "e261212-199",
+          "rank_by_count": 199,
+          "name": "Surge in delayed grant renewals at NIH linked to political screening",
           "easy": "",
-          "quote": "Sungrow Logger1000A",
+          "quote": "Surge in delayed grant renewals at NIH linked to political screening",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 1391,
-              "title": "Sungrow Logger1000A",
-              "source_name": "미국 사이버보안청(CISA) 보안권고",
-              "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04"
+              "title": "Surge in delayed grant renewals at NIH linked to political screening",
+              "source_name": "Nature 저널 최신호",
+              "link": "https://www.nature.com/articles/d41586-026-04062-3"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-264",
-          "rank_by_count": 264,
-          "name": "Dynon SkyView HDX EFIS",
+          "id": "e261212-200",
+          "rank_by_count": 200,
+          "name": "Three maths problems AI is yet to crack: ‘twin primes’, polynomials and well-behaved shapes",
           "easy": "",
-          "quote": "Dynon SkyView HDX EFIS",
+          "quote": "Three maths problems AI is yet to crack: ‘twin primes’, polynomials and well-behaved shapes",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 1392,
-              "title": "Dynon SkyView HDX EFIS",
-              "source_name": "미국 사이버보안청(CISA) 보안권고",
-              "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03"
+              "title": "Three maths problems AI is yet to crack: ‘twin primes’, polynomials and well-behaved shapes",
+              "source_name": "Nature 저널 최신호",
+              "link": "https://www.nature.com/articles/d41586-026-03914-2"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-265",
-          "rank_by_count": 265,
-          "name": "CyberPower Systems PowerPanel Business Edition (PPBE)",
+          "id": "e261212-201",
+          "rank_by_count": 201,
+          "name": "The last famous astronaut",
           "easy": "",
-          "quote": "CyberPower Systems PowerPanel Business Edition (PPBE)",
+          "quote": "The last famous astronaut",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 1393,
-              "title": "CyberPower Systems PowerPanel Business Edition (PPBE)",
-              "source_name": "미국 사이버보안청(CISA) 보안권고",
-              "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02"
+              "title": "The last famous astronaut",
+              "source_name": "Nature 저널 최신호",
+              "link": "https://www.nature.com/articles/d41586-026-03530-0"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-266",
-          "rank_by_count": 266,
-          "name": "Mindray TE5, TE7, TE7 Max Ultrasound Machines",
+          "id": "e261212-202",
+          "rank_by_count": 202,
+          "name": "‘Almost all important scientific discoveries will involve AI’: Anthropic co-founder on what’s coming",
           "easy": "",
-          "quote": "Mindray TE5, TE7, TE7 Max Ultrasound Machines",
+          "quote": "‘Almost all important scientific discoveries will involve AI’: Anthropic co-founder on what’s coming",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 1394,
-              "title": "Mindray TE5, TE7, TE7 Max Ultrasound Machines",
-              "source_name": "미국 사이버보안청(CISA) 보안권고",
-              "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01"
+              "title": "‘Almost all important scientific discoveries will involve AI’: Anthropic co-founder on what’s coming",
+              "source_name": "Nature 저널 최신호",
+              "link": "https://www.nature.com/articles/d41586-026-04061-4"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-267",
-          "rank_by_count": 267,
-          "name": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
+          "id": "e261212-203",
+          "rank_by_count": 203,
+          "name": "Tracking microplastics in wild ecosystems",
           "easy": "",
-          "quote": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
+          "quote": "Tracking microplastics in wild ecosystems",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 1395,
-              "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
-              "source_name": "미국 사이버보안청(CISA) 보안권고",
-              "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01"
+              "title": "Tracking microplastics in wild ecosystems",
+              "source_name": "Nature 저널 최신호",
+              "link": "https://www.nature.com/articles/d41586-026-03691-y"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-268",
-          "rank_by_count": 268,
-          "name": "Sunhillo Sureline",
+          "id": "e261212-204",
+          "rank_by_count": 204,
+          "name": "Simulation theory goes to space",
           "easy": "",
-          "quote": "Sunhillo Sureline",
+          "quote": "Simulation theory goes to space",
           "member_count": 1,
           "sample_articles": [
             {
-              "n": 1396,
-              "title": "Sunhillo Sureline",
-              "source_name": "미국 사이버보안청(CISA) 보안권고",
-              "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05"
+              "n": 1403,
+              "title": "Simulation theory goes to space",
+              "source_name": "Science 저널 최신호",
+              "link": "https://www.science.org/doi/abs/10.1126/science.ael6226?af=R"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-269",
-          "rank_by_count": 269,
-          "name": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching",
+          "id": "e261212-205",
+          "rank_by_count": 205,
+          "name": "Animating Earth",
           "easy": "",
-          "quote": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching",
+          "quote": "Animating Earth",
           "member_count": 1,
           "sample_articles": [
             {
-              "n": 1397,
-              "title": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching",
-              "source_name": "미국 사이버보안청(CISA) 보안권고",
-              "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching"
+              "n": 1404,
+              "title": "Animating Earth",
+              "source_name": "Science 저널 최신호",
+              "link": "https://www.science.org/doi/abs/10.1126/science.aej0110?af=R"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-270",
-          "rank_by_count": 270,
-          "name": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
+          "id": "e261212-206",
+          "rank_by_count": 206,
+          "name": "A martian meteorite that formed ≳4.1 billion years ago samples Mars’ early crust and mantle",
           "easy": "",
-          "quote": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1398,
-              "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
-              "source_name": "미국 사이버보안청(CISA) 보안권고",
-              "link": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-271",
-          "rank_by_count": 271,
-          "name": "As Data Centers Strain the Grid, a Christian College Builds a Nuclear Reactor",
-          "easy": "",
-          "quote": "As Data Centers Strain the Grid, a Christian College Builds a Nuclear Reactor",
+          "quote": "A martian meteorite that formed ≳4.1 billion years ago samples Mars’ early crust and mantle",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 1405,
-              "title": "As Data Centers Strain the Grid, a Christian College Builds a Nuclear Reactor - Christianity Today",
-              "source_name": "구글뉴스-en '데이터센터 원전 전력계약'",
-              "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ1pWVGNBVDVBSnpPYkRLODZDNXVoXzhQWVFhUl9SUGRTNUtLU0hjUm1Gd2JWRHhCcEFkVjlITl9CYkMtemdLM3RHUnBab2kyMEZqOTZTdUVYcVU5dEdvTldSeHNrNTA0TWJFY1FzRXpiam0taWNqNVpNUzdqdGJFRmJYaHQ2RDFGdEhWYjNYOVl1MDc1SFR0NFNaMGxLUDAtX0hjZWFsX1VnaGU0enZhcTJUbw?oc=5"
+              "title": "A martian meteorite that formed ≳4.1 billion years ago samples Mars’ early crust and mantle",
+              "source_name": "Science 저널 최신호",
+              "link": "https://www.science.org/doi/abs/10.1126/science.adz5646?af=R"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-272",
-          "rank_by_count": 272,
-          "name": "NuScale Loses Romania Project: Can Its U.S. Growth Drive a Recovery?",
+          "id": "e261212-207",
+          "rank_by_count": 207,
+          "name": "A tumor-to-brainstem circuit drives sympathetic outflow and myelopoiesis in BAP1-deficient cancers",
           "easy": "",
-          "quote": "NuScale Loses Romania Project: Can Its U.S. Growth Drive a Recovery?",
+          "quote": "A tumor-to-brainstem circuit drives sympathetic outflow and myelopoiesis in BAP1-deficient cancers",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 1406,
-              "title": "NuScale Loses Romania Project: Can Its U.S. Growth Drive a Recovery? - TradingView",
-              "source_name": "구글뉴스-en '데이터센터 원전 전력계약'",
-              "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOS1dFQURrRWs5aUhJVGpCbU9aN0JDUWlWWmtCaTBWQXh5emFqMUJ4T3hnYThWeVFsUWNLNkREYXRrYjZwZFV0Wm1HMVhMNEd6WFFFcmh4S2g3WUE2c2YtZDVmQWd3U3N1TUdsRW9uVGRnRXRwc2lnMnBCSWJac3ZLdlAxUHB4NU5WRzhkbnBLY1RDNjlwOEdwd3lpNHFwQUxVb3ZNOHdBMFBtanNKc2tyelljRXhqZGRGLWwwQTVR?oc=5"
+              "title": "A tumor-to-brainstem circuit drives sympathetic outflow and myelopoiesis in BAP1-deficient cancers",
+              "source_name": "Science 저널 최신호",
+              "link": "https://www.science.org/doi/abs/10.1126/science.aed1271?af=R"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-273",
-          "rank_by_count": 273,
-          "name": "Special Program at DACC Shows Small Modular Nuclear Reactor Usage in Illinois and U.S. has Long Way to Go",
+          "id": "e261212-208",
+          "rank_by_count": 208,
+          "name": "Cytoplasmic NLP7 nitrate sensor activates Ca2+-CPK-TOR circuitry to remodel shoot growth",
           "easy": "",
-          "quote": "Special Program at DACC Shows Small Modular Nuclear Reactor Usage in Illinois and U.S. has Long Way to Go",
+          "quote": "Cytoplasmic NLP7 nitrate sensor activates Ca2+-CPK-TOR circuitry to remodel shoot growth",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 1407,
-              "title": "Special Program at DACC Shows Small Modular Nuclear Reactor Usage in Illinois and U.S. has Long Way to Go - Vermilion County First",
-              "source_name": "구글뉴스-en '데이터센터 원전 전력계약'",
-              "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQV3dXeWhUVDI0dUo5czBITWRvZFphdDNkWjQtNzVJczZMV2ltRVgzU0o5UDhXNWlScVRZVVd0X0hoWDU0YUI3Ym9oZ0IwRFNpYXNRY0ZTR1dTeVpFUkRHcDlCQXNQZXg4WHpOTlNzWnFkTWR5NXNna0ZjZDZOTHl5QjJJRktBTEt5SjVGN1B5T3JtQm9kb243b3RpOUNNaGFYMEdheXBMekxMTEdXZUd0RlBXOWxsbVZPZnlITUI2M05KM0xmMUhrSW9Hbm4xQ01USnAtTE1YSHNCNTA1X1NmaXVMNA?oc=5"
+              "title": "Cytoplasmic NLP7 nitrate sensor activates Ca2+-CPK-TOR circuitry to remodel shoot growth",
+              "source_name": "Science 저널 최신호",
+              "link": "https://www.science.org/doi/abs/10.1126/science.aed2894?af=R"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-274",
-          "rank_by_count": 274,
-          "name": "Ocean County Data Center Debate Takes A Nuclear Twist",
+          "id": "e261212-209",
+          "rank_by_count": 209,
+          "name": "Early-life conditions shape lifetime reproductive outcomes in a wild mammal",
           "easy": "",
-          "quote": "Ocean County Data Center Debate Takes A Nuclear Twist",
+          "quote": "Early-life conditions shape lifetime reproductive outcomes in a wild mammal",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 1408,
-              "title": "Ocean County Data Center Debate Takes A Nuclear Twist - Jersey Shore Online",
-              "source_name": "구글뉴스-en '데이터센터 원전 전력계약'",
-              "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVEJlQlZ5RkdzX0RFa1UtTEd1NnRPYjE1YVJGWVZYWkxVTXdGYkc1UnFDWU1jSmdCbjJvalpjVmlqQm8zUDlYdXVlNGpDbzNvMksxQ2szaXBmaGpOVWRLOERqX2puazBSa3N1eEpRSkI0eVk1VXhmb19GdFZuMTdEQWNJVUNCYVF0Yjl5cl94OXFlRExQM3RNTVJOWEpNdGZsTjFzSkJB?oc=5"
+              "title": "Early-life conditions shape lifetime reproductive outcomes in a wild mammal",
+              "source_name": "Science 저널 최신호",
+              "link": "https://www.science.org/doi/abs/10.1126/science.aed6509?af=R"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-275",
-          "rank_by_count": 275,
-          "name": "Google backs repowering of 16 TEPCO hydropower plants in Japan",
+          "id": "e261212-210",
+          "rank_by_count": 210,
+          "name": "Uniformly strained stable phase-pure FAPbI3 perovskite photovoltaics",
           "easy": "",
-          "quote": "Google backs repowering of 16 TEPCO hydropower plants in Japan",
+          "quote": "Uniformly strained stable phase-pure FAPbI3 perovskite photovoltaics",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 1409,
+              "title": "Uniformly strained stable phase-pure FAPbI3 perovskite photovoltaics",
+              "source_name": "Science 저널 최신호",
+              "link": "https://www.science.org/doi/abs/10.1126/science.aee1827?af=R"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-211",
+          "rank_by_count": 211,
+          "name": "Multidisciplinary approach reveals archaeological Indigenous breads in the Amazon",
+          "easy": "",
+          "quote": "Multidisciplinary approach reveals archaeological Indigenous breads in the Amazon",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 1410,
-              "title": "Google backs repowering of 16 TEPCO hydropower plants in Japan - MLQ.ai",
-              "source_name": "구글뉴스-en '데이터센터 원전 전력계약'",
-              "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdHpYLUxQZ0FCNERpdmN4RGRSblkySEZqYkloeXFzQ2NYY253TXFjam5IWkpsQlFBazg0RTc1bk5Ybkh3Zkt0eDVNUHMyc0RKVU8zR0hCNXJYM3hRZm1Xc0kxTkRvRHpNSXFDekVEOExSSmljeHdVQnRKVTRpX2taOFN4OVNlUTZ3N1Nn?oc=5"
+              "title": "Multidisciplinary approach reveals archaeological Indigenous breads in the Amazon",
+              "source_name": "Science 저널 최신호",
+              "link": "https://www.science.org/doi/abs/10.1126/science.aee9865?af=R"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-276",
-          "rank_by_count": 276,
-          "name": "PJM power auction proceeds, despite pleas for delay from Maryland, other states",
+          "id": "e261212-212",
+          "rank_by_count": 212,
+          "name": "CO2-driven chemical recycling of dynamic polymers",
           "easy": "",
-          "quote": "PJM power auction proceeds, despite pleas for delay from Maryland, other states",
+          "quote": "CO2-driven chemical recycling of dynamic polymers",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 1411,
+              "title": "CO2-driven chemical recycling of dynamic polymers",
+              "source_name": "Science 저널 최신호",
+              "link": "https://www.science.org/doi/abs/10.1126/science.aef3421?af=R"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-213",
+          "rank_by_count": 213,
+          "name": "Neural correlates of combinatorial reasoning in the dorsolateral prefrontal cortex",
+          "easy": "",
+          "quote": "Neural correlates of combinatorial reasoning in the dorsolateral prefrontal cortex",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 1412,
+              "title": "Neural correlates of combinatorial reasoning in the dorsolateral prefrontal cortex",
+              "source_name": "Science 저널 최신호",
+              "link": "https://www.science.org/doi/abs/10.1126/science.aeh5125?af=R"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-214",
+          "rank_by_count": 214,
+          "name": "Coupling of electron-bifurcation modules powers aromatic ring reduction",
+          "easy": "",
+          "quote": "Coupling of electron-bifurcation modules powers aromatic ring reduction",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 1413,
+              "title": "Coupling of electron-bifurcation modules powers aromatic ring reduction",
+              "source_name": "Science 저널 최신호",
+              "link": "https://www.science.org/doi/abs/10.1126/science.aei0873?af=R"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-215",
+          "rank_by_count": 215,
+          "name": "Androgen deprivation induces prostate epithelial ferroptosis",
+          "easy": "",
+          "quote": "Androgen deprivation induces prostate epithelial ferroptosis",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 1414,
-              "title": "PJM power auction proceeds, despite pleas for delay from Maryland, other states - Maryland Matters",
-              "source_name": "구글뉴스-en 'PJM FERC 송전망'",
-              "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRkZfVmNyYkFXYmtSdmhNS3NtRzBRTG5GQjEwNC1FMjZ2R0ppdVRlckdYODI5NWNKdDJqWmJkbDJKNUtCV095OUhfNGVHOG5KQTh0S0p1R1VpU0RTZmF4azZOWHZPX2dtbDZySTY5aHNMN2JGT0ptSTJhQnhEZ2w3dHR4UlZiZ0FEVG9XM0pUazk0VThOWTJFckNoZ0FYejdhejFPNFM5R2s5aTk0Q3Iwa3dlV0hKZW1a?oc=5"
+              "title": "Androgen deprivation induces prostate epithelial ferroptosis",
+              "source_name": "Science 저널 최신호",
+              "link": "https://www.science.org/doi/abs/10.1126/science.aei8587?af=R"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-277",
-          "rank_by_count": 277,
-          "name": "IBM, 양자 컴퓨팅 데이 개최…상용화 전략 주목",
+          "id": "e261212-216",
+          "rank_by_count": 216,
+          "name": "Decoupling the molecular origins of epilepsy and cognitive dysfunction in mTORC1-mediated disease",
           "easy": "",
-          "quote": "IBM, 양자 컴퓨팅 데이 개최…상용화 전략 주목",
+          "quote": "Decoupling the molecular origins of epilepsy and cognitive dysfunction in mTORC1-mediated disease",
           "member_count": 1,
           "sample_articles": [
             {
-              "n": 1439,
-              "title": "IBM, 양자 컴퓨팅 데이 개최…상용화 전략 주목 - 더페어",
-              "source_name": "'양자컴퓨팅 기술 상용화'",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9RN29QX25LcWt6S2NhSXVJRzJtSGFRaFg3T2FpRTVWNDBzR051ajlGejIyMjM0VW93UGUyVlhiNHUtbDVra2hhTXpGaFBiLVQtZGQxSkt5ZlB3US1ROFptZG5hTmxMSUVlOFd4UVdsaW7SAXRBVV95cUxQNU9xd1hpc2pkVFpwYXNpOWZsakNaTVYxQmtva0xlSlI2OU5sUmNRTk1qZjZzaTJQVHowMGppTzU3cENiY0ZDbXBJcV9vTGZ4ZkF6SnhaNzlLZTRJcC0zaEF3bkx3QU9SSDBMQXUtbmhseThKYw?oc=5"
+              "n": 1415,
+              "title": "Decoupling the molecular origins of epilepsy and cognitive dysfunction in mTORC1-mediated disease",
+              "source_name": "Science 저널 최신호",
+              "link": "https://www.science.org/doi/abs/10.1126/science.aej0828?af=R"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-278",
-          "rank_by_count": 278,
-          "name": "구글, 양자컴퓨터 첫 외부 배치…‘과학 명문’ MIT와 손잡는다",
+          "id": "e261212-217",
+          "rank_by_count": 217,
+          "name": "Geometric-phase resonators",
           "easy": "",
-          "quote": "구글, 양자컴퓨터 첫 외부 배치…‘과학 명문’ MIT와 손잡는다",
+          "quote": "Geometric-phase resonators",
           "member_count": 1,
           "sample_articles": [
             {
-              "n": 1442,
-              "title": "구글, 양자컴퓨터 첫 외부 배치…‘과학 명문’ MIT와 손잡는다 - 서울경제",
-              "source_name": "'양자컴퓨팅 기술 상용화'",
-              "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5LN2NzQXozdlhGNmk5VlgzRmNoMGphM2hCNld4UlAyUXFXTzhxN0dtYXJQYUF3Yk9tZkI3ZFVpTW1ibFd0ZXdTNkllYlk1VXpIR09B0gFTQVVfeXFMTks3Y3NBejN2WEY2aTlWWDNGY2gwamEzaEI2V3hSUDJRcVdPOHE3R21hclBhQXdiT21mQjdkVWlNbWJsV3Rld1M2SWViWTVVekhHT0E?oc=5"
+              "n": 1416,
+              "title": "Geometric-phase resonators",
+              "source_name": "Science 저널 최신호",
+              "link": "https://www.science.org/doi/abs/10.1126/science.aej9101?af=R"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-279",
-          "rank_by_count": 279,
-          "name": "AI 해킹·양자컴퓨터 보안 위협에 시중은행들 양자내성암호 도입 본격 추진",
+          "id": "e261212-218",
+          "rank_by_count": 218,
+          "name": "Meta–decision-making in hierarchical planning",
           "easy": "",
-          "quote": "AI 해킹·양자컴퓨터 보안 위협에 시중은행들 양자내성암호 도입 본격 추진",
+          "quote": "Meta–decision-making in hierarchical planning",
           "member_count": 1,
           "sample_articles": [
             {
-              "n": 1443,
-              "title": "AI 해킹·양자컴퓨터 보안 위협에 시중은행들 양자내성암호 도입 본격 추진 - 생생비즈플러스",
-              "source_name": "'양자컴퓨팅 기술 상용화'",
-              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FWEFIeFFEdXQzQTBCOEpiT0YwcXdyZjhYaEdyT2Z3Um5ydU9NV0dFclNkOURPUEh0c21FSVcwTGs0amZQYklrWkNseTk4MTJ2OUJ0ZExCRVA1MGFuSzZoNXhRd0dfS1JtU2xyLQ?oc=5"
+              "n": 1417,
+              "title": "Meta–decision-making in hierarchical planning",
+              "source_name": "Science 저널 최신호",
+              "link": "https://www.science.org/doi/abs/10.1126/science.aeg1460?af=R"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-280",
-          "rank_by_count": 280,
-          "name": "이퀄원 블루 프로젝트, 유럽 양자컴퓨팅 그랜드 챌린지 선정",
+          "id": "e261212-219",
+          "rank_by_count": 219,
+          "name": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
           "easy": "",
-          "quote": "이퀄원 블루 프로젝트, 유럽 양자컴퓨팅 그랜드 챌린지 선정",
+          "quote": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
           "member_count": 1,
           "sample_articles": [
             {
-              "n": 1444,
-              "title": "이퀄원 블루 프로젝트, 유럽 양자컴퓨팅 그랜드 챌린지 선정 - 양자신문",
-              "source_name": "'양자컴퓨팅 기술 상용화'",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90QnRhVWh1cDdud2tQZndBeUJoSWIySy1jaGktbFJvOU5ORDZKR0ZWdEREek9wTktyb1BuTXNkTzdjQVVBRWZoSEx4TTQ5UHR6dDgzcjhCT2xqRmpkU05tSVM1VkxxVmVERHlvNGZnVQ?oc=5"
+              "n": 1438,
+              "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+              "source_name": "미국 사이버보안청(CISA) 보안권고",
+              "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-281",
-          "rank_by_count": 281,
-          "name": "2026년 세계 풀스택 양자 과학 계산 플랫폼 시장 조사 보고서｜QYResearch",
+          "id": "e261212-220",
+          "rank_by_count": 220,
+          "name": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
           "easy": "",
-          "quote": "2026년 세계 풀스택 양자 과학 계산 플랫폼 시장 조사 보고서｜QYResearch",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1445,
-              "title": "2026년 세계 풀스택 양자 과학 계산 플랫폼 시장 조사 보고서｜QYResearch - note",
-              "source_name": "'양자컴퓨팅 기술 상용화'",
-              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zMFdCal9yVEI1NGJBLWtzQ2tmak42TVQ0a0V6R19LWHVrSDZuUmJrWWdHV3dRdzRYN1VkbWNJeGVKekhWT19naV9HU1I1QVF2UjJsLThJRkVMMWtpcEQ4?oc=5"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-282",
-          "rank_by_count": 282,
-          "name": "IBM, 양자·PQC 역량 부각…BoA \"2027년 매출 성장 1%p 추가 기여\"",
-          "easy": "",
-          "quote": "IBM, 양자·PQC 역량 부각…BoA \"2027년 매출 성장 1%p 추가 기여\"",
+          "quote": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 1446,
-              "title": "IBM, 양자·PQC 역량 부각…BoA \"2027년 매출 성장 1%p 추가 기여\" - 연합인포맥스",
-              "source_name": "'양자컴퓨팅 기술 상용화'",
-              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ZY3JqNUZKTTNrcm5hQTA1R08zeS1IdEcza19jSGVPMUJjcVhzenlmVkJKNFpHb0dMVVFRZ1RLNUVXcE9ZMWlmeE15d1NkNWFiUDJZMTNSOHdVeG1HamtPMkNXdUhaSDFQYlpwb3JPNmR1bUF00gF0QVVfeXFMTVljcmo1RkpNM2tybmFBMDVHTzN5LUh0RzNrX2NIZU8xQmNxWHN6eWZWQko0WkdvR0xVUVFnVEs1RVdwT1kxaWZ4TXl3U2Q1YWJQMlkxM1I4d1V4bUdqa08yQ1d1SFpIMVBiWnBvck82ZHVtQXQ?oc=5"
+              "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
+              "source_name": "미국 사이버보안청(CISA) 보안권고",
+              "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-283",
-          "rank_by_count": 283,
-          "name": "FDA 신약심사 특혜 관련 용어 … 바이오산업 이해 도움 줄 용어설명",
+          "id": "e261212-221",
+          "rank_by_count": 221,
+          "name": "The AI vs. Energy Talent War Is Just Getting Started",
           "easy": "",
-          "quote": "FDA 신약심사 특혜 관련 용어 … 바이오산업 이해 도움 줄 용어설명",
+          "quote": "The AI vs. Energy Talent War Is Just Getting Started",
           "member_count": 1,
           "sample_articles": [
             {
               "n": 1453,
-              "title": "FDA 신약심사 특혜 관련 용어 … 바이오산업 이해 도움 줄 용어설명 - 헬스오",
-              "source_name": "'바이오의약품 임상 승인'",
-              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBvbjI0RTdpLUM5czJFTHFYTWdfbllucFdYaGc3aHBaMHNjU0pyTXJKZWZLZF9nWDNzeDRIUElWczZ4elZmN2JkY0p0QWJsSmxOcDNWQzh3a0Q0NWtPa2NBSTJZankyOXFaYjBXSGlIaTd5by1ZellTbg?oc=5"
+              "title": "The AI vs. Energy Talent War Is Just Getting Started - Environment+Energy Leader",
+              "source_name": "구글뉴스-en '데이터센터 원전 전력계약'",
+              "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY0wtQVJWcWNrQWtFcjV5YTVHZl9oVnhfV2E4Yzhpd1E5SDlQWUQxbzc2SmVxcEQwX3BpdUtvSm5PaFJocEdHOExNV3FIM2Z3OGc1ZHVfQ3B4QXJqdVY2eGdqNmpsTWVUcnYyTUdZYXozSnFTeHducHdMYWF1WkJ0N1BaYUx0amN3bDFERkYwVFoyTzBnbE53YVVFeGM5OXp2MFVBbE5LUENDZw?oc=5"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-284",
-          "rank_by_count": 284,
+          "id": "e261212-222",
+          "rank_by_count": 222,
+          "name": "From solar to nuclear, Geenex eyes Clarion County for small modular reactor",
+          "easy": "",
+          "quote": "From solar to nuclear, Geenex eyes Clarion County for small modular reactor",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 1455,
+              "title": "From solar to nuclear, Geenex eyes Clarion County for small modular reactor - Pocono Record",
+              "source_name": "구글뉴스-en '데이터센터 원전 전력계약'",
+              "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOT3VzNy1jRVhpSEpfaGVMTm5fSzBGUHVIeEJIcGJhQnRGSDBaM0p3d3AxRjUtd2xvQTd3d3lFdDU4VUhjVW94ekpKU1U3RS1BaU5VUks2YnBBcEczampkdTFvbXNXOUxYVTBjd3pBdllWcVFOdTZtMmhzYk55Vl9DOTJtT0dMRW00bllwOU93aXZ2WDBQUTJfTnhkVGxhY295alNLaWptUWxveVZpVmdrYkh6YUhYUXZweGtwZmNXbWczZw?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-223",
+          "rank_by_count": 223,
+          "name": "Romania Moves to Replace NuScale in Doicești SMR Project Over Unmet Investment Conditions",
+          "easy": "",
+          "quote": "Romania Moves to Replace NuScale in Doicești SMR Project Over Unmet Investment Conditions",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 1456,
+              "title": "Romania Moves to Replace NuScale in Doicești SMR Project Over Unmet Investment Conditions - POWER Magazine",
+              "source_name": "구글뉴스-en '데이터센터 원전 전력계약'",
+              "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUFkxR1hvSl9XZzBaQ2h6SmlIaVNLZTNRdHBQN2Q5dHJvckEzTHhnN2o0Z3MxT0pEZHhERFpmVnFfd2RjYm8xNU14Z3pNQUhLOVhBS3ZNeHIwQWhkQnVtTU05RUlVUW5aM0FhdDJoeEV3REtKNS1fWmhmZVNmV1F0YkNFWFY0Yk9aV1pjUnp0V3pKNFhaR2lGbXJ2UWFaaXN5WGNLVk55NThEbWFDN3RHemZxYmV3Zw?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-224",
+          "rank_by_count": 224,
+          "name": "PJM Interconnection CEO: Ratepayers Have To Pay More To Send The Right Signals To Investors To Build More Electric Generation To Meet Spike In A.I. Data Center Energy Demands; Electricity Prices Are 40% Higher Than In 2020",
+          "easy": "",
+          "quote": "PJM Interconnection CEO: Ratepayers Have To Pay More To Send The Right Signals To Investors To Build More Electric Generation To Meet Spike In A.I. Data Center Energy Demands; Electricity Prices Are 40% Higher Than In 2020",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 1459,
+              "title": "PJM Interconnection CEO: Ratepayers Have To Pay More To Send The Right Signals To Investors To Build More Electric Generation To Meet Spike In A.I. Data Center Energy Demands; Electricity Prices Are 40% Higher Than In 2020 - PA Environment Digest Blog",
+              "source_name": "구글뉴스-en 'PJM FERC 송전망'",
+              "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVF9DbmI1UkF1NHRRakFvcGYxX0toV1JJMGhqdERXbm9WQ3drcmtUb0VaamQ3QVFMMlJvUUlrMkZEZ045dC1nelQ3bU91blZEUHNhWnBaYVFqQjM5N2dnMnBkSkYxYU1CN2hxelowZ1h4d1NTUHZON1JqNmN1LWs1R19PWTVJOHdscnJRRzhLTUYtMkY4cnc?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-225",
+          "rank_by_count": 225,
+          "name": "FERC to flex new transmission powers, but staffing limits could pose challenge",
+          "easy": "",
+          "quote": "FERC to flex new transmission powers, but staffing limits could pose challenge",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 1461,
+              "title": "FERC to flex new transmission powers, but staffing limits could pose challenge - Utility Dive",
+              "source_name": "구글뉴스-en 'PJM FERC 송전망'",
+              "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEpDem9paE1QYkxYQWpOemFZVEpKa1ZITlB1SHB6cm9yUEE1Sm52NUxZWjRPNlM3M3pCSkUyZHpEc1BFNkM5VjJScTcyVy1Lc01wVDNXbVJEWGU4MEM0a1JoQlUzazZlSm9QQ1Y0VU5lendQcDUyei1Qa1hSV3FtNW1BTF90ZDRpRURwQmRTYVpULWtuZjBIenQyUW5MenNwT1JiSm1TSGVQbGdCWHpJZ1BhVjY?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-226",
+          "rank_by_count": 226,
+          "name": "America Can’t Delay Its Way Out of an Electricity Shortage",
+          "easy": "",
+          "quote": "America Can’t Delay Its Way Out of an Electricity Shortage",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 1463,
+              "title": "America Can’t Delay Its Way Out of an Electricity Shortage - PJM Inside Lines",
+              "source_name": "구글뉴스-en 'PJM FERC 송전망'",
+              "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxON2lCQnlKdG5Xc2xZb1JsR2VoRGNKQ2M5ZHJZUGtjbGZzYVJob2xvV2hoSEVzb1h0REd2TWJBN2htaXBnOGMzUG5qcldqYm9SY0RqSWp0UElGQU1QWkNINUlQOEl6VEZWNHV6dEhsT2QxdzZqZnlGclUta0FXU0lYNHpDdVBWS2s3MVdLTXRWOA?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-227",
+          "rank_by_count": 227,
+          "name": "Congress Passes BAAJA: What the Major Permitting and Grid Reforms Mean for the Energy Industry",
+          "easy": "",
+          "quote": "Congress Passes BAAJA: What the Major Permitting and Grid Reforms Mean for the Energy Industry",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 1464,
+              "title": "Congress Passes BAAJA: What the Major Permitting and Grid Reforms Mean for the Energy Industry - JD Supra",
+              "source_name": "구글뉴스-en 'PJM FERC 송전망'",
+              "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNG9Jc2Z6bWxFNlRsbWxxVnl5TG1BY0t1VTdZQ2RpbGlMMlgyV1ZJalg2OEw2RXBsQ2Z5ZTlfMHlOY2NLWmczS3hiU1Y1TXFnLTM0RlhYb25OTHp6QzlKdmc2UEJ6YVVOZFdUcDBWdzdfTlVHLVpVQXo2TWUzcHBnM2N5dDJxUQ?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-228",
+          "rank_by_count": 228,
+          "name": "AI발 보안 위협에 IBM 양자 사업 주목…10년 내 연 매출 300억 달러 전망",
+          "easy": "",
+          "quote": "AI발 보안 위협에 IBM 양자 사업 주목…10년 내 연 매출 300억 달러 전망",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 1487,
+              "title": "AI발 보안 위협에 IBM 양자 사업 주목…10년 내 연 매출 300억 달러 전망 - 헬로티",
+              "source_name": "'양자컴퓨팅 기술 상용화'",
+              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1LTUs4VWhpcTlLZllFaktSLUpLSklqQ08wRUFXYWhENG5tLUg4OFZQRDV2djdxTElVQk5wLVlJMGJZVnFGc1pqQnhfRnpmc0IyNmJNT0ZXcVNmQUdKMWIw?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-229",
+          "rank_by_count": 229,
+          "name": "IBM \"10년 내 양자컴퓨팅 연 매출 300억 달러 가능\"",
+          "easy": "",
+          "quote": "IBM \"10년 내 양자컴퓨팅 연 매출 300억 달러 가능\"",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 1488,
+              "title": "IBM \"10년 내 양자컴퓨팅 연 매출 300억 달러 가능\" - 지디넷코리아",
+              "source_name": "'양자컴퓨팅 기술 상용화'",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE50cmQ4LXFyVUNGdHoySTRZYll4NW96b0R2WG1aUEFvUjFqMjRfckJrSE41UWlFVGdhQ3Q5ZXIzejBMOXhSZTJfTXo2djhMUG9IMlpscU9R?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-230",
+          "rank_by_count": 230,
+          "name": "IBM, 양자컴퓨터 연매출 300억 달러 청사진…아이온큐·리게티와 시장 경쟁 가속",
+          "easy": "",
+          "quote": "IBM, 양자컴퓨터 연매출 300억 달러 청사진…아이온큐·리게티와 시장 경쟁 가속",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 1489,
+              "title": "IBM, 양자컴퓨터 연매출 300억 달러 청사진…아이온큐·리게티와 시장 경쟁 가속 - 제민일보",
+              "source_name": "'양자컴퓨팅 기술 상용화'",
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE11a1RyeWdjTnlCWEItdmdhR0dIN1FIZHdHQlZxT3l6cHhUSF8tQUloejR3dXo0WkZKUjdxZjA5eDJOdDBvMkdMemt2QXJfeUxPWVg4bU1CUlRBRFIwd25OTGEwY3N2dw?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-231",
+          "rank_by_count": 231,
+          "name": "유니버설 퀀텀, 일본 첨단 양자 패키징 프로젝트 참여",
+          "easy": "",
+          "quote": "유니버설 퀀텀, 일본 첨단 양자 패키징 프로젝트 참여",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 1491,
+              "title": "유니버설 퀀텀, 일본 첨단 양자 패키징 프로젝트 참여 - 양자신문",
+              "source_name": "'양자컴퓨팅 기술 상용화'",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE15TnNkbUxjck1zVDlwQVBNb25CVEdEQXdTTnIwQUJTV1lid2VKMW5HcVFiWTY0VWgtMHBSZVNNRFFLYWQxUi04UGpQM21UaERvQTkzcjcyUUVNSWdKVURtc2x1VEMwYU1UQXNYbUtHVQ?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-232",
+          "rank_by_count": 232,
+          "name": "[사설] 국가 사이버보안 AI모델 기대한다",
+          "easy": "",
+          "quote": "[사설] 국가 사이버보안 AI모델 기대한다",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 1494,
+              "title": "[사설] 국가 사이버보안 AI모델 기대한다 - 전자신문",
+              "source_name": "'양자컴퓨팅 기술 상용화'",
+              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBGdTU1TFBMRk5pcl9fZmotSmZtUFgydGlSb2t3cnVsQVQxR3lURW1kbkNvc0pTaldPODRYSV9GQURxM1RnVXBXSTRRQTJ2QQ?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-233",
+          "rank_by_count": 233,
+          "name": "보건산업진흥원, 국산 의료기기 시판 후 임상평가에 과제당 최대 2억원",
+          "easy": "",
+          "quote": "보건산업진흥원, 국산 의료기기 시판 후 임상평가에 과제당 최대 2억원",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 1495,
+              "title": "보건산업진흥원, 국산 의료기기 시판 후 임상평가에 과제당 최대 2억원 - 메디포뉴스",
+              "source_name": "'바이오의약품 임상 승인'",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GbmFiYlhzX2JCX2JGZ3pNWGhOeWgtdWJKaXMwUk8yNE5yYTd6R1ptNGZUSkRqWEtDR1hBbXdyZGkzQTVxS1RWcHM4WDNvSDFlX0tTbjJpYVlnNDB6YlpXMUswb2I?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-234",
+          "rank_by_count": 234,
+          "name": "페니트리움바이오, 류마티스관절염 사업권 반환…항암제 개발 전념",
+          "easy": "",
+          "quote": "페니트리움바이오, 류마티스관절염 사업권 반환…항암제 개발 전념",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 1496,
+              "title": "페니트리움바이오, 류마티스관절염 사업권 반환…항암제 개발 전념 - 팜이데일리",
+              "source_name": "'바이오의약품 임상 승인'",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1vaDgySGRLSTNnbHRhT3JwRC1xUmxrYzBfZ1o1RzhuRDBEem1tM19lN2xNUWMyV0I5V2k0ZWlPbTE2VTJfNl9IT2ZEajBwNllpaTVGWEgxdW1zNXM1ckR5ay1sVDVpbC1NMzJzUkRB?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-235",
+          "rank_by_count": 235,
+          "name": "동신대 선도연구센터·앵커사업단, 조절 T세포 기반 차세대 면역치료제 세미나 개최",
+          "easy": "",
+          "quote": "동신대 선도연구센터·앵커사업단, 조절 T세포 기반 차세대 면역치료제 세미나 개최",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 1497,
+              "title": "동신대 선도연구센터·앵커사업단, 조절 T세포 기반 차세대 면역치료제 세미나 개최 - 스포트라이트유",
+              "source_name": "'바이오의약품 임상 승인'",
+              "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPUVZUMVBPRDIwSUZVR3NuOERWXzI0YTgyeDJyN3NLRHMtTUgzVDVvSWk5UXJ3cEFzb05uZGVPQVNCd21tRWVESTY3QW8ydy1kdW5CZjZ0SkhleVRnc2NTWnRHbDVmb01uZ2YzZDQzWFpHQmNWdzA1Z21FRVhCTTRxc1Z0ZjFScGhVcjM4cDczQjAtaWFoZERMY0VWZnVhXzlnVGVoVTJMWW5iY1A2MUJjd3E0aVIzclJucHZqMl85WU03VnB0a19uZ21QQnk0OWZUc29CdmVPRVN6ZkxnUzZEMHNBZW1UbFRSYkVzaDFYVmFndWQ0X0JNejZPbFdhd21XZFZZWmhtcGZiend"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-236",
+          "rank_by_count": 236,
+          "name": "페니트리움바이오, 항암제 전 암종 기술도입…‘가짜내성’ 극복 임상 나선다",
+          "easy": "",
+          "quote": "페니트리움바이오, 항암제 전 암종 기술도입…‘가짜내성’ 극복 임상 나선다",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 1498,
+              "title": "페니트리움바이오, 항암제 전 암종 기술도입…‘가짜내성’ 극복 임상 나선다 - 바이오타임즈",
+              "source_name": "'바이오의약품 임상 승인'",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5UcEQ1TXNUWkowclhHZXZaa3F6YVRKRDhmZTVlVE1Cd0JFS3h1NmZzdE1ucTFTWjJLOTVoYlExcDRjdm1IRDhUV3RLUTBYeXNPT3VGLW5mNnZva2taV004X1BVWUFuaWZ5TGFEZw?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-237",
+          "rank_by_count": 237,
+          "name": "에임드바이오, AMB303 1상 승인 신청기관에 한국 식약처 추가…FDA와 함께 기재",
+          "easy": "",
+          "quote": "에임드바이오, AMB303 1상 승인 신청기관에 한국 식약처 추가…FDA와 함께 기재",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 1500,
+              "title": "에임드바이오, AMB303 1상 승인 신청기관에 한국 식약처 추가…FDA와 함께 기재 - 파이낸스투데이",
+              "source_name": "'바이오의약품 임상 승인'",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Gb3Rmc3VOOXVTUzl5Q1R4S2YxZ3FhOFdKOUNxOHdXWnpaVmxoSU1mZy00OURGcER0ZExtUG9NTEozYWxYV0p2M0RmcjBqNEl2cDBKT09Cem9yNjZ5b2o1SGw1cG5kRnBkMUdhbg?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-238",
+          "rank_by_count": 238,
+          "name": "동신대 선도연구센터-앵커사업단 '조절 T세포 기반 면역치료제' 세미나 개최.. 김용찬 박사 특강",
+          "easy": "",
+          "quote": "동신대 선도연구센터-앵커사업단 '조절 T세포 기반 면역치료제' 세미나 개최.. 김용찬 박사 특강",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 1501,
+              "title": "동신대 선도연구센터-앵커사업단 '조절 T세포 기반 면역치료제' 세미나 개최.. 김용찬 박사 특강 - 베리타스알파",
+              "source_name": "'바이오의약품 임상 승인'",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9NcWxMdmlOYVZlN2p4anJTbkZBYTdGRXFvRG83aWtEa2ZidXEtQ1JLQk1hWXEwQ3FQY01lVjVqS1dRRFNDZEhKVlN4VFc2V0tOZHZtX0IybmpCT1J5U1oxbWo3ZFhZUHNTc3NMLQ?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-239",
+          "rank_by_count": 239,
+          "name": "페니트리움바이오, 전 암종 항암제 사업권 확보…가짜내성 극복 신약 개발 본격화",
+          "easy": "",
+          "quote": "페니트리움바이오, 전 암종 항암제 사업권 확보…가짜내성 극복 신약 개발 본격화",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 1502,
+              "title": "페니트리움바이오, 전 암종 항암제 사업권 확보…가짜내성 극복 신약 개발 본격화 - 코리아포스트 한글판",
+              "source_name": "'바이오의약품 임상 승인'",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9GdWFWNVY2OG1zVm5rOEpqbHg1azRIZ2ZuR290bUpkSXVUWVM1cVFURDdmX1JqeGhlelJEWXYzOVNOQ1haNG94OWV1YUdSSkE2SmVDdlhGWDRVYUE4SHhVYnhJUTg0Mk4tTkFmLVB3?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-240",
+          "rank_by_count": 240,
+          "name": "[뇌과학] 침습적 BCI 임상부터 비침습 2채널 뇌파까지… 국내외 뇌파·뉴로피드백 연구 현장 동향",
+          "easy": "",
+          "quote": "[뇌과학] 침습적 BCI 임상부터 비침습 2채널 뇌파까지… 국내외 뇌파·뉴로피드백 연구 현장 동향",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 1503,
+              "title": "[뇌과학] 침습적 BCI 임상부터 비침습 2채널 뇌파까지… 국내외 뇌파·뉴로피드백 연구 현장 동향 - 한국IT산업뉴스",
+              "source_name": "'뇌과학 BCI 기술'",
+              "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5zTFhqVVhyRjlGVk93eHZtUVRRR25tYl9ucy1FZGJvZHZTelo3TEhyNzg2RjhaNEx1WGN5dFdINE8yblN1VHJ5eE1tWS0?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-241",
+          "rank_by_count": 241,
           "name": "[투데이 포커스] 생각만으로 분당 110자 해독·온라인 쇼핑까지...中 뇌-컴퓨터 인터페이스 임상 가속",
           "easy": "",
           "quote": "[투데이 포커스] 생각만으로 분당 110자 해독·온라인 쇼핑까지...中 뇌-컴퓨터 인터페이스 임상 가속",
           "member_count": 1,
           "sample_articles": [
             {
-              "n": 1457,
-              "title": "[투데이 포커스] 생각만으로 분당 110자 해독·온라인 쇼핑까지...中 뇌-컴퓨터 인터페이스 임상 가속 - 신화망",
+              "n": 1504,
+              "title": "[투데이 포커스] 생각만으로 분당 110자 해독·온라인 쇼핑까지...中 뇌-컴퓨터 인터페이스 임상 가속 - 내외뉴스통신",
               "source_name": "'뇌과학 BCI 기술'",
-              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pVms0QnlRNmV2Tm1SQWFYTWVEa3FRVm9rNER6SG1QMkJxSi00YXBKdGp1aWtaMG04ODhubHRJME5ldUctR0F1Nkd5N01HZkdCUTBBUEJOUjRBMkhBdVlhSWdoa1lwcS1jMTI0b0JtSnJoWUEwdVE?oc=5"
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ickx0N3h2WjJ4SkNwb3Boam9JOUpSdEE4U1NQQXZ0WDdCQkozVEdKUkVNQlhZcUg1RXpmTGtYQkJ3SGRXMm9IajhSSzJ4SDBBaVhHR0tsd2tnbFZZNEstR2NadGRtWER3aVcxRDkwbW3SAXBBVV95cUxOYnJMdDd4dloyeEpDcG9waGpvSTlKUnRBOFNTUEF2dFg3QkJKM1RHSlJFTUJYWXFINUV6ZkxrWEJCd0hkVzJvSGo4UksyeEgwQWlYR0dLbHdrZ2xWWTRLLUdjWnRkbVhEd2lXMUQ5MG1t?oc=5"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-285",
-          "rank_by_count": 285,
-          "name": "【위클리 ESG 행사】 12월 3주차",
+          "id": "e261212-242",
+          "rank_by_count": 242,
+          "name": "[초점] 미래 전력수급·원전 비중 시민에게 묻는다…원전 공론화 본격화",
           "easy": "",
-          "quote": "【위클리 ESG 행사】 12월 3주차",
+          "quote": "[초점] 미래 전력수급·원전 비중 시민에게 묻는다…원전 공론화 본격화",
           "member_count": 1,
           "sample_articles": [
             {
-              "n": 1463,
-              "title": "【위클리 ESG 행사】 12월 3주차 - 임팩트온",
+              "n": 1505,
+              "title": "[초점] 미래 전력수급·원전 비중 시민에게 묻는다…원전 공론화 본격화 - 에너지데일리",
               "source_name": "'전력수급기본계획 에너지 정책'",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5QNVQ4bFljVEphWnhiWkxycFdzdXZzaEhJYVowRnVGc1o5bTBKc2RLUnZaR3ZWOXFNTF83bGFwRmJXcGl5R2pJbU5CYWI3dlJ1cmtEUVZqTWVVcjQxSW0wNnV4dUQzZTNYblE?oc=5"
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1iYmtEZHV1VEZ6QTJRMnEwOUtOQVJZWGF6YTRhTG5FYXYzSjR4blNKY2pvbEFycEk3UU5rdFRrYnJqUEtlczRTLV9TMEtrS2tXeE1GbnZYeXdoUjNYZ25XT1lKZV9ONzlCbndLLWl3d0dtUQ?oc=5"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-286",
-          "rank_by_count": 286,
-          "name": "기후위기 시대 원전, 시민에게 ‘다른 질문’ 30개 던졌다",
+          "id": "e261212-243",
+          "rank_by_count": 243,
+          "name": "임이자 국민의힘 정책위의장 '제12차 전력수급기본계획, 정부안 왜? 늦나' 토론회",
           "easy": "",
-          "quote": "기후위기 시대 원전, 시민에게 ‘다른 질문’ 30개 던졌다",
+          "quote": "임이자 국민의힘 정책위의장 '제12차 전력수급기본계획, 정부안 왜? 늦나' 토론회",
           "member_count": 1,
           "sample_articles": [
             {
-              "n": 1464,
-              "title": "기후위기 시대 원전, 시민에게 ‘다른 질문’ 30개 던졌다 - 현대건강신문",
+              "n": 1507,
+              "title": "임이자 국민의힘 정책위의장 '제12차 전력수급기본계획, 정부안 왜? 늦나' 토론회 - 전국구직노조신문",
               "source_name": "'전력수급기본계획 에너지 정책'",
-              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81MEdFTkdxTW42YVRhUXdvakxVbnhjbGZ4Vk9mNWpaSGlqekhfd3N3ZkZ4Y0s3OFk5LWNEaGtyRVpqQUpQTGhydndOV1RvWHFaSkQwVUVB?oc=5"
+              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jOS1FVXVFNlktWmFIcGkzR1JNd0paNG01a244LWJ1SDFfcldTM082RXR0bUtMVGotRVFLdUNMaFNxVEFiZFI4RDlUV2x5UjFPNVFSaUtKWHdHRlEzR1Fmckh4d0ZTdDQ?oc=5"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-287",
-          "rank_by_count": 287,
-          "name": "석탄화력 폐지계획 이행해도 19GW 남는다…한국 탈석탄의 청구서는 누가 부담하나",
+          "id": "e261212-244",
+          "rank_by_count": 244,
+          "name": "“석탄 빈자리 가스로 채우면 온실가스 목표 43% 초과”",
           "easy": "",
-          "quote": "석탄화력 폐지계획 이행해도 19GW 남는다…한국 탈석탄의 청구서는 누가 부담하나",
+          "quote": "“석탄 빈자리 가스로 채우면 온실가스 목표 43% 초과”",
           "member_count": 1,
           "sample_articles": [
             {
-              "n": 1465,
-              "title": "석탄화력 폐지계획 이행해도 19GW 남는다…한국 탈석탄의 청구서는 누가 부담하나 - https://www.climatepol.com/",
+              "n": 1509,
+              "title": "“석탄 빈자리 가스로 채우면 온실가스 목표 43% 초과” - 투데이에너지",
               "source_name": "'전력수급기본계획 에너지 정책'",
-              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UMnRod19haG40cHR1Wjh2YndKNG9aNnZ5Y1o2OTRiUWxQT1hLR2dVNmdPeWJnRlJnbFNPLVQ2T3hJRV9vQUpjeHZOOWFlZHdMcWpGSVdoTFlqRXZxb1pmTHF6aktyZFBuSzVzSA?oc=5"
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03dERnc19XSGRja284T2pzZG1ISTdyc1h4enNJTDFfOFdEbm5FWTRFdGpQVndnQ1QtUVFVcXowaFVZaldRU2YtVkhhRUh0bS1nZ0hRaFBkcjlOWTVfcDBJcDNQbEV0aEtHMGVrbg?oc=5"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-288",
-          "rank_by_count": 288,
-          "name": "[6G 비전페스트 2026] 6G 무대 우주로…위성·NTN 기술 한자리에",
+          "id": "e261212-245",
+          "rank_by_count": 245,
+          "name": "(기자의 눈) 프랑스는 짓고 대만은 되돌리고…한국 원전 정책은 어디로",
           "easy": "",
-          "quote": "[6G 비전페스트 2026] 6G 무대 우주로…위성·NTN 기술 한자리에",
+          "quote": "(기자의 눈) 프랑스는 짓고 대만은 되돌리고…한국 원전 정책은 어디로",
           "member_count": 1,
           "sample_articles": [
             {
-              "n": 1466,
-              "title": "[6G 비전페스트 2026] 6G 무대 우주로…위성·NTN 기술 한자리에 - 전자신문",
+              "n": 1510,
+              "title": "(기자의 눈) 프랑스는 짓고 대만은 되돌리고…한국 원전 정책은 어디로 - 전기신문",
+              "source_name": "'전력수급기본계획 에너지 정책'",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9pZFlxbUV0ME5qWE5DUUQzRDJObWxpQ0lqcWdxcWs2dE8wQks2RXI2cVFDTHlfWE9vc2NVeFh0TFZ5SWYtSFdlM1kxZHJBaVVyaVp2SldmV2c3VlRiMFl0WVNPTmR2THpuRXF4V9IBcEFVX3lxTFAwYnBNc2NDdHF1ZV9MQTdvYlRVY1Q5MkNKVTRxYzd1cmNiVm5kTDNJdGlWNkJNY1ZFZ3lKM0pPeEhaazVzSzZwRUJET1Y4QXItLWZyalJGYnkzZExRQlBRYlJCeXZVcTZCSXJvcXE1SFc?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-246",
+          "rank_by_count": 246,
+          "name": "[6G 비전 페스트 2026] AI와 만나 달라진 통신망, SKT 전시관에서 본 6G의 미래",
+          "easy": "",
+          "quote": "[6G 비전 페스트 2026] AI와 만나 달라진 통신망, SKT 전시관에서 본 6G의 미래",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 1513,
+              "title": "[6G 비전 페스트 2026] AI와 만나 달라진 통신망, SKT 전시관에서 본 6G의 미래 - SK텔레콤 뉴스룸",
               "source_name": "'위성통신 6G 기술'",
-              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBPMnhHUndBZWVrM2VwMGJMWWQ2X3lGR1hkMS0yN2tfZzFlcnVvZENDX2FEekxyVHo5TGRfNWZIV3U3Z2pwWXVZM0VETnNNZw?oc=5"
+              "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9uR01aY0trZnFGUHdsSmx0ODc5N1JoZ3FmYWdGNWJLRkZQbVRxcU5LRi1wdS1wQ3ZEZzl3QXBOdjV2QWQ1OElWcw?oc=5"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-289",
-          "rank_by_count": 289,
-          "name": "﻿중국, 6G 기술개발 본격화…육지·바다·하늘 연결 추진",
+          "id": "e261212-247",
+          "rank_by_count": 247,
+          "name": "6G·인공지능 융합 가속…미래 통신 인프라 대전환",
           "easy": "",
-          "quote": "﻿중국, 6G 기술개발 본격화…육지·바다·하늘 연결 추진",
+          "quote": "6G·인공지능 융합 가속…미래 통신 인프라 대전환",
           "member_count": 1,
           "sample_articles": [
             {
-              "n": 1467,
-              "title": "﻿중국, 6G 기술개발 본격화…육지·바다·하늘 연결 추진 - 서울일보",
+              "n": 1515,
+              "title": "6G·인공지능 융합 가속…미래 통신 인프라 대전환 - 정보통신신문",
               "source_name": "'위성통신 6G 기술'",
-              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00d0RQN0d6cWJDSlFtVEpaSWFYWXlValg0NUxGWkZ2ZjNtMjA1djY4TTd5SkJrVHloSlMxWnVMSzBYdlMzYkpKVWlyRjBCWFlmV2VUMVNzN0xqWjhGRDc0YzJXZTVVbEFFTDduVtIBb0FVX3lxTFBZWUFweUdSMlA0MmVPdHctUnZrd0lUUGpRZEtnd1gtOVczTURIR2JXbUtUUjRZekNVNVZzUk1hS19icUtON3lvLWNZY3ZGT3hYOE1KcVBwY1ZTTjlaTHVCMEhHZ09vU1hKSkNZZngyRQ?oc=5"
+              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9aSWxqMy11YkxlN2xrOTlzR296YjUxc3JYS1ZIajAxY1BlYWdNelRlcFRKb0RISEtTajBwVHN3YWNRLVZaRVpHNmhaa1dwNTFRVEFONU44WTQ1TTdPbTQ0SGEyc2huSFRi0gFsQVVfeXFMT0taVTN2MDFaWlYtWUJyanRWWUFYRXUxZGh6bm1TdjhNTjVXMFpHeEgyOVlBT3FSZ0lrMER3ejg2V2ZJYlVxekJQS2NKU3EwekxicXJIRHFGUkZROG55ZjdScnB0UEhfeUFRVnJM?oc=5"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-290",
-          "rank_by_count": 290,
-          "name": "도시 전체가 기술 실험실로…인천, AI·6G 실증 거점 구축 추진",
+          "id": "e261212-248",
+          "rank_by_count": 248,
+          "name": "인천 전역이 6G 테스트베드…미래 통신 거점 도약",
           "easy": "",
-          "quote": "도시 전체가 기술 실험실로…인천, AI·6G 실증 거점 구축 추진",
+          "quote": "인천 전역이 6G 테스트베드…미래 통신 거점 도약",
           "member_count": 1,
           "sample_articles": [
             {
-              "n": 1468,
-              "title": "도시 전체가 기술 실험실로…인천, AI·6G 실증 거점 구축 추진 - 뉴스후플러스",
+              "n": 1519,
+              "title": "인천 전역이 6G 테스트베드…미래 통신 거점 도약 - 서울경제",
               "source_name": "'위성통신 6G 기술'",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YTFZ0YWkwTmp0TFhoVGZkRnZRYnd4Q3BsdzJ6UnRkdW1GMWhuRmN1VzBobUFWVTZ2eWhPU0pKMmZOSHJfVFA2YVJtdkNFVFlpWW9yOGJ3cTJjT1ZQalJIbTNDczhtdHJ4MV9FcmVn?oc=5"
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83azVJVEJ3N3pRUzA5TmEzS0RZci1FckZ3a3hoWVRmRVZCS2Z2RDFkcEE0TDJYb1ZVTDlCOUJ1Yzh0d2dQNEs0Unp4aTU3LXlSVWfSAVNBVV95cUxOUU5Lb1VCMDVnVXdnaWxOeUoyaTlGdnZBLXdqNktiYmxfRG1LRzk5TEFfVnU2aVVGNzJaWUpEOEtKUGl5X09Pb0R2dGNLZ2dBaEtBNA?oc=5"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-291",
-          "rank_by_count": 291,
-          "name": "6G, AI와 만나 산업·일상 바꿀 미래 통신 연다",
+          "id": "e261212-249",
+          "rank_by_count": 249,
+          "name": "[6G 비전 페스트 2026] K-통신장비, 6G 기술력 뽐냈다…글로벌 시장 선점 채비",
           "easy": "",
-          "quote": "6G, AI와 만나 산업·일상 바꿀 미래 통신 연다",
+          "quote": "[6G 비전 페스트 2026] K-통신장비, 6G 기술력 뽐냈다…글로벌 시장 선점 채비",
           "member_count": 1,
           "sample_articles": [
             {
-              "n": 1469,
-              "title": "6G, AI와 만나 산업·일상 바꿀 미래 통신 연다 - 정보통신신문",
+              "n": 1520,
+              "title": "[6G 비전 페스트 2026] K-통신장비, 6G 기술력 뽐냈다…글로벌 시장 선점 채비 - 전자신문",
               "source_name": "'위성통신 6G 기술'",
-              "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBQeXZGcjRLbC1DYzdwNE9OZFNvNjNldDNaRE8zTTFTb3J0d1V5NlRWZjdWMkd2MG5Ld1hBbE9xdUFNZU5mbTVzejlLVi1OVzlKUjluVVA1bTRVQ2tZUG1rSUJaQnNLSjdu0gFsQVVfeXFMUFRidzBhcHRkbFpiVERLcFFVQVY5N3R2bWxEUGlub29yNHBxYm80Zi1pRnV6OWtoZU9IakQ3N2ZtLXQ0TVdJbmY0eE9ERV9GNm1ZNXBkNWlwVEYybmpKRFl1ejloQkk1MFZfZEJC?oc=5"
+              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1TcXppNVljMnVFM1o3VU9KZjRsdnYtaTMyMHp5MUxyNm1lUG43UEI2ZGFPejdBcDc4YnRLQ3d4N1dVaVA2LVRJTnJ0WGQxdw?oc=5"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         },
         {
-          "id": "e261211-292",
-          "rank_by_count": 292,
-          "name": "SKT, ‘6G 비전 페스트 2026’ 참가, 피지컬 AI의 두뇌가 될 네트워크 선보인다",
+          "id": "e261212-250",
+          "rank_by_count": 250,
+          "name": "김경수 티앤이코리아 부사장 “전투기 식히는 터보기술을 연료전지와 수소차에 적용”│릴레이 인터뷰 ①",
           "easy": "",
-          "quote": "SKT, ‘6G 비전 페스트 2026’ 참가, 피지컬 AI의 두뇌가 될 네트워크 선보인다",
+          "quote": "김경수 티앤이코리아 부사장 “전투기 식히는 터보기술을 연료전지와 수소차에 적용”│릴레이 인터뷰 ①",
           "member_count": 1,
           "sample_articles": [
             {
-              "n": 1470,
-              "title": "SKT, ‘6G 비전 페스트 2026’ 참가, 피지컬 AI의 두뇌가 될 네트워크 선보인다 - SK텔레콤 뉴스룸",
-              "source_name": "'위성통신 6G 기술'",
-              "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAzcU90RDFSU3FpbXNZdUxFaENJOFRCTzB5X0ZIUXB1QTV1ckV1RTRBcWpVLWJyM0puMjh0bDhBdDd2YVJfUmdWUQ?oc=5"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-293",
-          "rank_by_count": 293,
-          "name": "200km 떨어진 로봇과 가위바위보…6G 기술 어디까지 왔나[현장]",
-          "easy": "",
-          "quote": "200km 떨어진 로봇과 가위바위보…6G 기술 어디까지 왔나[현장]",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1472,
-              "title": "200km 떨어진 로봇과 가위바위보…6G 기술 어디까지 왔나[현장] - 뉴시스",
-              "source_name": "'위성통신 6G 기술'",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42NUZ2WHA5VmdnY3FSbkk4TDdEelpYTGdtODJvdE04ZXlNVC1zc0pXQWpiU29wUmJUTVJWYnBRX29GM3pXZkFuSkdYQ0s0RE1BS1RTYV9VQzN0U1hVR3Zpd9IBeEFVX3lxTFBFZmQ0Y3FoSEhIU1luVmxGVjlNT3N6cU83S3ZuVERYWFczbndQaHUxaFRBVnYwV3o3WV9XMEZRQzlucUFhaTl6Y0o5bTk5dVNJUm1CcE0tUWdoYnViY252NEpCWEZNSnVyUzl3Ql9EZGhJbF95cTlzRw?oc=5"
-            }
-          ],
-          "flags": [],
-          "unlumped_from": "",
-          "is_single": true,
-          "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
-        },
-        {
-          "id": "e261211-294",
-          "rank_by_count": 294,
-          "name": "[종목+] 미코그룹, 발전설비 이어 수소연료전지 사업 …-증권플러스",
-          "easy": "",
-          "quote": "[종목+] 미코그룹, 발전설비 이어 수소연료전지 사업 …-증권플러스",
-          "member_count": 1,
-          "sample_articles": [
-            {
-              "n": 1474,
-              "title": "[종목+] 미코그룹, 발전설비 이어 수소연료전지 사업 …-증권플러스 - 증권플러스",
+              "n": 1521,
+              "title": "김경수 티앤이코리아 부사장 “전투기 식히는 터보기술을 연료전지와 수소차에 적용”│릴레이 인터뷰 ① - 월간수소경제",
               "source_name": "'고체산화물 연료전지 수소'",
-              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE80Ul83enhHVHdYbkgybTVIT3c0SFlFR1Y1alRmdmxGSjMxcFp3d2E3cXRVRWgxV3hoV2M4WFNsU0tIbm9uMVFaOGtpT19IVk9USllzWGZMYw?oc=5"
+              "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5LcmFZMHk4MjlXS1Izb2JXT1FZMkotR05vdEk4Nl9QQnR5MWxZOVhJS2twQXhLcDhYakRPeDN3bEh1dGxIOEdYblJWZE9MNDEtc0tyd2lxdFUwRlpaTkpXV0Z6RXJ1dw?oc=5"
             }
           ],
           "flags": [],
           "unlumped_from": "",
           "is_single": true,
           "addr": "처리-3",
-          "source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
+        },
+        {
+          "id": "e261212-251",
+          "rank_by_count": 251,
+          "name": "[테마시황] 코스피 4%대 급락 속 테마 차별화…로봇·차부품 선방 vs 반도체·AI인프라 급락",
+          "easy": "",
+          "quote": "[테마시황] 코스피 4%대 급락 속 테마 차별화…로봇·차부품 선방 vs 반도체·AI인프라 급락",
+          "member_count": 1,
+          "sample_articles": [
+            {
+              "n": 1522,
+              "title": "[테마시황] 코스피 4%대 급락 속 테마 차별화…로봇·차부품 선방 vs 반도체·AI인프라 급락 - 인포스탁데일리",
+              "source_name": "'고체산화물 연료전지 수소'",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE94dlIzZ2dDaENlb0VnTkxwRjliT2MtaFdnRlBmdEdyQ0NhRFJXQlBaSEVpZ2FBVzBpVTFaMVY5M01CUmwxSnduWDZ5aHQySHQwamQ2SzBQZWhLUGV5TThOMFJaUEtsYnYwcXhHQm5nczFvcFY5UFE?oc=5"
+            }
+          ],
+          "flags": [],
+          "unlumped_from": "",
+          "is_single": true,
+          "addr": "처리-3",
+          "source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         }
       ]
     },
@@ -10590,15 +9517,15 @@ window.PANEL_DATA = {
       "addr": "처리-4",
       "kind": "papers",
       "day": "2026-12-11",
-      "day_label": "12월 11일(오늘)",
-      "day_rel": "오늘",
-      "day_note": "12월 11일(오늘) 논문 — 논문 풀이가 끝난 결과예요.",
+      "day_label": "12월 11일(어제)",
+      "day_rel": "어제",
+      "day_note": "12월 11일(어제) 논문이에요. 오늘 논문은 논문 풀이(새벽 바퀴 바로 뒤, 백업 12:07)가 끝나면 이 자리로 바뀌어요.",
       "made": "2026-12-11T15:42:14",
       "picks_max": 10,
       "status": "돎 — 2026-12-11 논문 풀이 193편 / 새 논문 178편",
       "headline": {
-        "text": "오늘 새 논문 178편 · 풀이한 193편 중 AI 모델·학습법 쪽이 80편으로 가장 많아요.",
-        "text_orig": "",
+        "text": "12월 11일(어제) 새 논문 178편 · 풀이한 193편 중 AI 모델·학습법 쪽이 80편으로 가장 많아요.",
+        "text_orig": "오늘 새 논문 178편 · 풀이한 193편 중 AI 모델·학습법 쪽이 80편으로 가장 많아요.",
         "n_new": {
           "val": 178,
           "source": "v2_secretary/결과/논문/2026-12-11_논문.json"
@@ -10630,12 +9557,13 @@ window.PANEL_DATA = {
         }
       },
       "flow": {
-        "text": "오늘 풀이한 논문들 중에서는 인공지능 모델 학습법이나 에이전트 도구 분야를 다룬 내용이 가장 눈에 띄었는데요. 반면 초전도체나 양자 생성 모델 같은 수학·이론이나 하드웨어 쪽을 다룬 연구도 함께 올라왔습니다. 예를 들어 에이전트 효율을 높이는 전략을 적용해 비용을 57% 절감한 연구와, 메모리와 SSD 구조를 함께 설계해 처리량을 높인 반도체 연구가 있었습니다. 쉽게 말하면 인공지능 고도화와 효율화 쪽이 중심을 이루면서 여러 세부 분야로 뻗어나간 셈이에요.",
+        "text": "12월 11일에 풀이한 논문들 중에서는 인공지능 모델 학습법이나 에이전트 도구 분야를 다룬 내용이 가장 눈에 띄었는데요. 반면 초전도체나 양자 생성 모델 같은 수학·이론이나 하드웨어 쪽을 다룬 연구도 함께 올라왔습니다. 예를 들어 에이전트 효율을 높이는 전략을 적용해 비용을 57% 절감한 연구와, 메모리와 SSD 구조를 함께 설계해 처리량을 높인 반도체 연구가 있었습니다. 쉽게 말하면 인공지능 고도화와 효율화 쪽이 중심을 이루면서 여러 세부 분야로 뻗어나간 셈이에요.",
         "by": "ai",
         "flags": [
           "센 값에 없는 숫자 57",
           "비율·퍼센트를 씀"
-        ]
+        ],
+        "text_orig": "오늘 풀이한 논문들 중에서는 인공지능 모델 학습법이나 에이전트 도구 분야를 다룬 내용이 가장 눈에 띄었는데요. 반면 초전도체나 양자 생성 모델 같은 수학·이론이나 하드웨어 쪽을 다룬 연구도 함께 올라왔습니다. 예를 들어 에이전트 효율을 높이는 전략을 적용해 비용을 57% 절감한 연구와, 메모리와 SSD 구조를 함께 설계해 처리량을 높인 반도체 연구가 있었습니다. 쉽게 말하면 인공지능 고도화와 효율화 쪽이 중심을 이루면서 여러 세부 분야로 뻗어나간 셈이에요."
       },
       "map": [
         {
@@ -27937,7 +26865,7 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 코드 내 출처 38곳 + 구글뉴스 검색어 20개 목록",
         "line_rule": "규칙: daily.py SOURCES 배열 (5층 후보 156개 표와는 아직 미연결)",
-        "line_out": "내보냄: 수집 대상 38곳 (v2_secretary/결과/2026-12-11_하루_전체.md)",
+        "line_out": "내보냄: 수집 대상 38곳 (v2_secretary/결과/2026-12-12_하루_전체.md)",
         "metrics": {
           "in": 156,
           "out": 38,
@@ -27957,13 +26885,13 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 출처 38곳 RSS·웹·OpenDART 공시 목록",
         "line_rule": "규칙: daily.collect() + dart_api.as_items(날짜)",
-        "line_out": "내보냄: 오늘 들어온 글 1474건 (v2_secretary/결과/문앞/2026-12-11_문앞교통정리_길별.json)",
+        "line_out": "내보냄: 오늘 들어온 글 1522건 (v2_secretary/결과/문앞/2026-12-12_문앞교통정리_길별.json)",
         "metrics": {
           "in": 38,
-          "out": 1474,
+          "out": 1522,
           "calls": 0,
-          "secs": 67.3,
-          "num_source": "v2_secretary/결과/문앞/2026-12-11_문앞교통정리_길별.json"
+          "secs": 86.3,
+          "num_source": "v2_secretary/결과/문앞/2026-12-12_문앞교통정리_길별.json"
         }
       },
       {
@@ -27975,15 +26903,15 @@ window.PANEL_DATA = {
         "status_kind": "run",
         "editable": "`gate_rules/길_규칙.txt` · `반키워드.txt`",
         "source": "구간_주소표.md",
-        "line_in": "받음: 들어온 글 1474건 (새 글 1227 + 이미 본 글 247)",
+        "line_in": "받음: 들어온 글 1522건 (새 글 1266 + 이미 본 글 256)",
         "line_rule": "규칙: gate_rules/길_규칙.txt · 관심_키워드.txt · 반키워드.txt (AI 0콜)",
-        "line_out": "내보냄: 거푸집1 100 · 거푸집2 40 · 뉴스 337 · 제외 629 · 논문T 76 · 모름 45",
+        "line_out": "내보냄: 거푸집1 114 · 거푸집2 46 · 뉴스 275 · 제외 714 · 논문T 83 · 모름 34",
         "metrics": {
-          "in": 1474,
-          "out": 1227,
+          "in": 1522,
+          "out": 1266,
           "calls": 0,
-          "secs": 138.8,
-          "num_source": "v2_secretary/결과/문앞/2026-12-11_문앞교통정리_길별.json"
+          "secs": 65.9,
+          "num_source": "v2_secretary/결과/문앞/2026-12-12_문앞교통정리_길별.json"
         }
       },
       {
@@ -27995,12 +26923,12 @@ window.PANEL_DATA = {
         "status_kind": "run",
         "editable": "`gate_rules/되살리기.txt`",
         "source": "구간_주소표.md",
-        "line_in": "받음: 문 앞 제외 규칙에 걸린 글 629건",
+        "line_in": "받음: 문 앞 제외 규칙에 걸린 글 714건",
         "line_rule": "규칙: exclude.py + gate_rules/되살리기.txt (관심 키워드 든 글 표시)",
-        "line_out": "내보냄: 결과/제외보관함/제외보관함.csv (15654행 누적)",
+        "line_out": "내보냄: 결과/제외보관함/제외보관함.csv (16368행 누적)",
         "metrics": {
-          "in": 629,
-          "out": 629,
+          "in": 714,
+          "out": 714,
           "calls": 0,
           "secs": 0.1,
           "num_source": "v2_secretary/결과/제외보관함/제외보관함.csv"
@@ -28019,7 +26947,7 @@ window.PANEL_DATA = {
         "line_rule": "규칙: gate_rules/ECOS_지표짝.txt · FRED_지표.txt 대조",
         "line_out": "내보냄: 한은 표 63행 · FRED 표 54행 · DART 표 0행(오늘)",
         "metrics": {
-          "in": 100,
+          "in": 114,
           "out": 54,
           "calls": 0,
           "secs": 0.0,
@@ -28037,13 +26965,13 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 연준 FOMC·한은 금통위 공식 일정표 + gate_rules 손 일정",
         "line_rule": "규칙: calendar 단계(하루 바퀴 2-2, 0콜) — 지난 7일·앞 60일만 화면으로",
-        "line_out": "내보냄: 일정 26개 · 60일 안 4개 (결과/일정/2026-12-11_거시일정.json)",
+        "line_out": "내보냄: 일정 26개 · 60일 안 4개 (결과/일정/2026-12-12_거시일정.json)",
         "metrics": {
           "in": 26,
           "out": 4,
           "calls": 0,
-          "secs": 3.0,
-          "num_source": "v2_secretary/결과/일정/2026-12-11_거시일정.json"
+          "secs": 5.3,
+          "num_source": "v2_secretary/결과/일정/2026-12-12_거시일정.json"
         }
       },
       {
@@ -28057,12 +26985,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 7번 · 장부 새 줄 22개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 17.2초",
+        "line_out": "내보냄: 오늘 받기 1번 · 장부 새 줄 5개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 16.2초",
         "metrics": {
-          "in": 7,
-          "out": 22,
+          "in": 1,
+          "out": 5,
           "calls": 0,
-          "secs": 114.0,
+          "secs": 16.2,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -28077,13 +27005,13 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 그날 고른 뉴스·거시 사건의 기사 주소(사건마다 3개까지)",
         "line_rule": "규칙: article_body.py (0콜) — 구글뉴스 주소 풀기 + 본문 추출 + 옛 내용 의심 검사",
-        "line_out": "내보냄: 핵심 기사 13개 · 본문 12 · 옛 내용 의심 1 (결과/본문/2026-12-11_핵심기사.json)",
+        "line_out": "내보냄: 핵심 기사 15개 · 본문 14 · 옛 내용 의심 0 (결과/본문/2026-12-12_핵심기사.json)",
         "metrics": {
-          "in": 13,
-          "out": 12,
+          "in": 15,
+          "out": 14,
           "calls": 0,
-          "secs": 19.5,
-          "num_source": "v2_secretary/결과/본문/2026-12-11_핵심기사.json"
+          "secs": 21.3,
+          "num_source": "v2_secretary/결과/본문/2026-12-12_핵심기사.json"
         }
       },
       {
@@ -28095,15 +27023,15 @@ window.PANEL_DATA = {
         "status_kind": "run",
         "editable": "—",
         "source": "구간_주소표.md",
-        "line_in": "받음: 문 앞 거푸집1 길 100건",
+        "line_in": "받음: 문 앞 거푸집1 길 114건",
         "line_rule": "규칙: plate1.py 정규식 숫자 추출 + 직전 값 계산·공식 API 대조 (AI 0콜)",
         "line_out": "내보냄: 오늘 DART 표 0건 · 한은 0건 · FRED 54종",
         "metrics": {
-          "in": 100,
+          "in": 114,
           "out": 0,
           "calls": 0,
-          "secs": 110.1,
-          "num_source": "v2_secretary/결과/거푸집1/2026-12-11_거푸집1.md"
+          "secs": 358.3,
+          "num_source": "v2_secretary/결과/거푸집1/2026-12-12_거푸집1.md"
         }
       },
       {
@@ -28115,15 +27043,15 @@ window.PANEL_DATA = {
         "status_kind": "run",
         "editable": "—",
         "source": "구간_주소표.md",
-        "line_in": "받음: 문 앞 거푸집2 길 40건 (보도자료·리포트·연방관보)",
+        "line_in": "받음: 문 앞 거푸집2 길 46건 (보도자료·리포트·연방관보)",
         "line_rule": "규칙: body.py 본문 추출(0콜) → plate2.py 글당 AI 1콜 요약 + 파이썬 원문·숫자 대조 검사",
-        "line_out": "내보냄: 오늘 요약 34건 (결과/거푸집2/2026-12-11_거푸집2.md)",
+        "line_out": "내보냄: 오늘 요약 44건 (결과/거푸집2/2026-12-12_거푸집2.md)",
         "metrics": {
-          "in": 40,
-          "out": 34,
-          "calls": 43,
-          "secs": 438.1,
-          "num_source": "v2_secretary/결과/거푸집2/2026-12-11_거푸집2.md"
+          "in": 46,
+          "out": 44,
+          "calls": 52,
+          "secs": 324.7,
+          "num_source": "v2_secretary/결과/거푸집2/2026-12-12_거푸집2.md"
         }
       },
       {
@@ -28135,15 +27063,15 @@ window.PANEL_DATA = {
         "status_kind": "run",
         "editable": "—",
         "source": "구간_주소표.md",
-        "line_in": "받음: 문 앞 뉴스 길 337건",
+        "line_in": "받음: 문 앞 뉴스 길 275건",
         "line_rule": "규칙: news.py 하루 AI 2콜(A·B 독립 묶기 대조) + 없는 숫자·중복 검사",
-        "line_out": "내보냄: 사건 11개 묶음 (결과/뉴스/2026-12-11_뉴스사건.json)",
+        "line_out": "내보냄: 사건 7개 묶음 (결과/뉴스/2026-12-12_뉴스사건.json)",
         "metrics": {
-          "in": 337,
-          "out": 11,
-          "calls": 3,
-          "secs": 15.0,
-          "num_source": "v2_secretary/결과/뉴스/2026-12-11_뉴스사건.json"
+          "in": 275,
+          "out": 7,
+          "calls": 2,
+          "secs": 10.5,
+          "num_source": "v2_secretary/결과/뉴스/2026-12-12_뉴스사건.json"
         }
       },
       {
@@ -28155,7 +27083,7 @@ window.PANEL_DATA = {
         "status_kind": "separate",
         "editable": "—",
         "source": "구간_주소표.md",
-        "line_in": "받음: [12월 11일(오늘) 논문] 새벽 바퀴 5-1(0콜)이 모으기 원본(arXiv·허깅페이스)으로 만든 새 논문 카드 178편",
+        "line_in": "받음: [12월 11일(어제) 논문 — 이 화면 기준일(2026-12-12)보다 앞선 날, 오늘 논문은 논문 풀이 뒤] 새벽 바퀴 5-1(0콜)이 모으기 원본(arXiv·허깅페이스)으로 만든 새 논문 카드 178편",
         "line_rule": "규칙: papers.py — 새벽 카드(0콜) → 새벽 바퀴가 끝나면 바로 v2-papers(백업 12:07·14:07)가 점수 순으로 편당 AI 1콜 풀이 + 근거 문장 원문 대조 (gate_rules/논문_설정·주제·키워드.txt)",
         "line_out": "내보냄: 풀이 193편(새 카드 60 + 밀린 카드 133) · 새 카드 중 대기 118편 · AI 197콜(그날 합계) · 논문 파일 마지막으로 쓴 시각 2026-12-11 15:42 (v2_secretary/결과/논문/2026-12-11_논문.json)",
         "metrics": {
@@ -28177,13 +27105,13 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 지표 장부(data/indicators.jsonl) — 시장·전력 지표 값",
         "line_rule": "규칙: interp.py (0콜) — 60일 기준 '보통 날 폭의 몇 배'(z) · 동시에 튄 수 · 헛경보 평균",
-        "line_out": "내보냄: 지표 20/20개 해석 · 공통 기준일 2026-12-09 (결과/해석/2026-12-11_해석.json)",
+        "line_out": "내보냄: 지표 20/20개 해석 · 공통 기준일 2026-12-10 (결과/해석/2026-12-12_해석.json)",
         "metrics": {
           "in": 20,
           "out": 20,
           "calls": 0,
-          "secs": 0.8,
-          "num_source": "v2_secretary/결과/해석/2026-12-11_해석.json"
+          "secs": 0.6,
+          "num_source": "v2_secretary/결과/해석/2026-12-12_해석.json"
         }
       },
       {
@@ -28197,12 +27125,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 미국 연준 FOMC 성명서·연설·증언 피드",
         "line_rule": "규칙: fed_watch.py → fomc.py(직전 성명서 단어 대조) · speech.py(연설 원문 인용 검사)",
-        "line_out": "내보냄: 누적 연설 브리핑 33편 (결과/연준연설/)",
+        "line_out": "내보냄: 누적 연설 브리핑 34편 (결과/연준연설/)",
         "metrics": {
-          "in": 33,
-          "out": 33,
-          "calls": 0,
-          "secs": 0.1,
+          "in": 34,
+          "out": 34,
+          "calls": 1,
+          "secs": 5.5,
           "num_source": "v2_secretary/결과/연준연설/"
         }
       },
@@ -28257,13 +27185,13 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 그날 사실 카드(거푸집2·뉴스·연준·공시에서 뽑은 문장)",
         "line_rule": "규칙: flows.py — 사실 카드 → 묶음 후보기 → 흐름 5개 → 검사(fact_check) → 채점 카드",
-        "line_out": "내보냄: 흐름 5개 · 카드 291장 · 검사 문제 1 · AI 12콜(실패 6) (data/flows/2026-12-11.json)",
+        "line_out": "내보냄: 흐름 5개 · 카드 306장 · 검사 문제 0 · AI 6콜(실패 0) (data/flows/2026-12-12.json)",
         "metrics": {
-          "in": 291,
+          "in": 306,
           "out": 5,
-          "calls": 12,
-          "secs": 436.6,
-          "num_source": "v2_secretary/data/flows/2026-12-11.json"
+          "calls": 6,
+          "secs": 388.5,
+          "num_source": "v2_secretary/data/flows/2026-12-12.json"
         }
       },
       {
@@ -28277,12 +27205,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 그날 후보(뉴스 사건·숫자·보도·논문·공시)",
         "line_rule": "규칙: rank.py 수식 점수(관심·여러 곳·급증·숫자·새로움) → AI 판정(judge.py) → 자리 수만큼 (gate_rules/중요도_설정.txt)",
-        "line_out": "내보냄: 후보 351개 중 11개 고름 · AI 3콜",
+        "line_out": "내보냄: 후보 324개 중 14개 고름 · AI 3콜",
         "metrics": {
-          "in": 351,
-          "out": 11,
+          "in": 324,
+          "out": 14,
           "calls": 3,
-          "secs": 62.3,
+          "secs": 49.3,
           "num_source": "v2_secretary/data/picks.jsonl"
         }
       },
@@ -28297,13 +27225,13 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 0~5단계 실행 결과 및 요약 파일들",
         "line_rule": "규칙: run_day.py 종합 마크다운 생성 (AI 0콜)",
-        "line_out": "내보냄: 결과/2026-12-11_하루_전체.md 외 5종 결과지",
+        "line_out": "내보냄: 결과/2026-12-12_하루_전체.md 외 5종 결과지",
         "metrics": {
           "in": 6,
           "out": 6,
           "calls": 0,
           "secs": 0.1,
-          "num_source": "v2_secretary/결과/2026-12-11_하루_전체.md"
+          "num_source": "v2_secretary/결과/2026-12-12_하루_전체.md"
         }
       },
       {
@@ -28335,11 +27263,11 @@ window.PANEL_DATA = {
         "status_kind": "run",
         "editable": "—",
         "source": "구간_주소표.md",
-        "line_in": "받음: 2026-12-11 결과 파일들 + runs.jsonl + calls.jsonl + 구간_주소표.md",
+        "line_in": "받음: 2026-12-12 결과 파일들 + runs.jsonl + calls.jsonl + 구간_주소표.md",
         "line_rule": "규칙: export_panel.py 세기와 옮겨 적기 (새 공식 없음, AI 0콜)",
         "line_out": "내보냄: v2_secretary/결과/화면/panel.json",
         "metrics": {
-          "in": 1474,
+          "in": 1522,
           "out": 1,
           "calls": 0,
           "secs": 0.2,
@@ -28357,10 +27285,10 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 고르기(출력-1)의 후보 전부와 고른 것",
         "line_rule": "규칙: picks.py — 덧붙이기만, 같은 날 두 번 불러도 줄 안 늚",
-        "line_out": "내보냄: 후보 351줄(data/picks/2026-12-11_후보.jsonl) · 고른 것 11줄(data/picks.jsonl)",
+        "line_out": "내보냄: 후보 324줄(data/picks/2026-12-12_후보.jsonl) · 고른 것 14줄(data/picks.jsonl)",
         "metrics": {
-          "in": 351,
-          "out": 11,
+          "in": 324,
+          "out": 14,
           "calls": 0,
           "secs": 0.0,
           "num_source": "v2_secretary/data/picks.jsonl"
@@ -28483,7 +27411,7 @@ window.PANEL_DATA = {
           "out": 15,
           "calls": 0,
           "secs": 0.0,
-          "num_source": "v2_secretary/결과/문앞/2026-12-11_문앞교통정리_길별.json"
+          "num_source": "v2_secretary/결과/문앞/2026-12-12_문앞교통정리_길별.json"
         }
       },
       {
@@ -28537,12 +27465,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1311초 · AI 84콜 · partial · 그 뒤 낮 갱신·지표만 6번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1334초 · AI 80콜 · partial",
         "metrics": {
-          "in": 7,
+          "in": 1,
           "out": 1,
-          "calls": 84,
-          "secs": 1311.0,
+          "calls": 80,
+          "secs": 1334.0,
           "num_source": "v2_secretary/data/auto/runs.jsonl (그날 mode=run 줄)"
         }
       },
