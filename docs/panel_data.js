@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-12",
-  "generated_at": "2026-12-12 15:39:28",
-  "made_iso": "2026-12-12T15:39:28+09:00",
+  "generated_at": "2026-12-12 16:08:03",
+  "made_iso": "2026-12-12T16:08:03+09:00",
   "freshness": {
     "lines": [
       "실패 단계 1개",
@@ -14,47 +14,21 @@ window.PANEL_DATA = {
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
   "refresh": {
-    "tag": "1206",
-    "made_iso": "2026-12-12T12:06:52+09:00",
-    "new": 176,
-    "news_new": 168,
+    "tag": "1606",
+    "made_iso": "2026-12-12T16:06:25+09:00",
+    "new": 211,
+    "news_new": 203,
     "calls": 2,
     "error": "",
     "times": [
-      "1206"
+      "1206",
+      "1606"
     ],
     "picks": [
       {
         "seat": "뉴스",
-        "title": "엔스케일 쇼크와 증시 영향",
-        "easy": "엔스케일의 데이터센터 공사 중단으로 인해 뉴욕증시가 3% 하락했습니다. 이로 인해 나스닥이 3% 내리고 엔비디아가 5%대 급락하는 모습을 보였는데요, 쉽게 말하면 AI 인프라 확충에 경고등이 켜졌다는 말이에요.",
-        "score": 0.6,
-        "macro": [
-          "증시"
-        ],
-        "n": 3,
-        "arts": [
-          {
-            "t": "뉴욕증시 3% 하락, 원인은 엔스케일의 데이터센터 공사 중단",
-            "s": "네이버페이 머니스토리",
-            "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8tM0tzV3pRWTBQN1FWQnVrNlNhajdMdmZLblNxazQzaUdwWTRGWUdyNzhlWVBWZTlucUNwQVctMW5EVkx3T29odUJYQTNiOGkyMjkzY3A3eF8?oc=5"
-          },
-          {
-            "t": "'엔스케일 쇼크' 나스닥 3%↓, 엔비디아 5%대 급락[뉴욕마감]",
-            "s": "머니투데이",
-            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vLXNpVzFaa2lJVWQ2V3RnWElwU2F1WEhxc1VxRUxNb2ZXdGxkUzNubEtaZjRqU2M3alltUTNqdzZHNTV6bFhPbGdMQ1pQZ2RPSlh0TTJqUkZWeXVHMFU4NnNLYTNET3Ny0gFuQVVfeXFMTVBmQ1QySzRiZDVoZjhDTDJYN0hKSXhXLWFpTkZTcGhJM0xUckxCd0FyT2UzdUdHa1JNdjJuY2ltNV9PeHJWSE56Sk5ucUE4ZDlNZTlYQTc0WlRoY0V3dVdWblozRXZlLXNxS2I1eHc?oc=5"
-          },
-          {
-            "t": "[AI세계속으로]전력·자금난에 멈춰 선 美 데이터센터…AI 인프라 확충 '경고등'",
-            "s": "아시아경제",
-            "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YeFE1MnBMdTZJU1hfSWNZNTdoMUNISVNrVkVMRi02ZGRPTmhsRkNtOEtNek1RZUFfbmhPeVpRQ2c2MHF1SEt1cHVyX0NIcHFfRDdvSzZ6alB2TVBLNTc3Sg?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "엔비디아 GPU 임대 전환",
-        "easy": "엔비디아가 AI 반도체 판매에서 임대로 사업 방식을 전환하기로 했습니다. 이 영향으로 네오클라우드 업체의 주가가 이틀째 급락세를 보였는데요, 쉽게 말하면 AI 연산 용량을 빌려주는 사업 구조가 바뀌면서 시장에 촉각을 곤두세우게 만들었다는 말이에요.",
+        "title": "엔비디아 AI 반도체 임대",
+        "easy": "엔비디아가 AI 반도체를 임대하는 방식으로 선회해 봤더니, 관련 네오클라우드 업체의 주가가 이틀째 급락하는 모습을 보여줬습니다. 뭔 소리냐면, 인공지능 연산 용량을 빌려주는 기업들의 수익 구조에 변화가 생길 수 있다는 말이에요. 그래서 앞으로 공급망 개편이 어떻게 이루어질지 관심이 쏠리는 셈입니다.",
         "score": 0.6,
         "macro": [],
         "n": 3,
@@ -93,6 +67,21 @@ window.PANEL_DATA = {
       },
       {
         "seat": "뉴스",
+        "title": "中, 대형 LNG선 수주 42%까지…K조선, 3년치 일감 이후가 관건",
+        "easy": "",
+        "score": 0.6,
+        "macro": [],
+        "n": 1,
+        "arts": [
+          {
+            "t": "中, 대형 LNG선 수주 42%까지…K조선, 3년치 일감 이후가 관건",
+            "s": "아이뉴스24",
+            "u": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5nb3BqcGFDaFNPclNwYXJRWld6S3VORV9nZ0RHNWsteHllWkNzUEFEZklqSENBcVg2bUg0ZjhSRXZ2bnkyMmhz?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
         "title": "[경제기획-①] LNG는 들어왔는데 우리 집에는 없다?…제주 도시가스 보급의 사각지대",
         "easy": "",
         "score": 0.6,
@@ -108,71 +97,68 @@ window.PANEL_DATA = {
       },
       {
         "seat": "뉴스",
-        "title": "대한상의 \"일본과 LNG 공동 구매하면 연 1614억원 절감\"",
+        "title": "UBS, 천연가스 가격 전망 악화에 Gulfport Energy 투자의견 하향",
         "easy": "",
         "score": 0.6,
         "macro": [],
         "n": 1,
         "arts": [
           {
-            "t": "대한상의 \"일본과 LNG 공동 구매하면 연 1614억원 절감\"",
-            "s": "조선일보",
-            "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdTVFaEhQS1gzSzJBNGV2R2IwNFJUbmV6X3VHelhxQzdablYwcjhnZU1oTjlMdmsxUVU0bG42M29ha3FkT0hZMHRKVXlGblBEM1dTRnJoT2stYkZBYWctLUR4cFFsUTBEcmV0OXVuNnNfZlR1N3pEaWlSamlHYmpEakNGNFNtNEx3NEY0RS1QZw?oc=5"
+            "t": "UBS, 천연가스 가격 전망 악화에 Gulfport Energy 투자의견 하향",
+            "s": "Investing.com 한국어",
+            "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE50VjRfeG9MVW1uV0QxQlZGZlpWOVNGS0lkVnk2MldyLW9pRlFnQk0xd3YyNVdfUHI5QWM5WDVjcFdQaWVoZUlXb1JIbmdYYjlZaEN0aHEyajUtQnhtZGYyRUJWR3J2VkpMZi1qUnFLYmtHOEFP?oc=5"
           }
         ]
       },
       {
         "seat": "거시",
-        "title": "미국 증시 야간거래 첫주",
-        "easy": "미국 증시에서 야간거래가 시작된 첫 주에 거래대금이 403억1000만 달러에 달했습니다. 반도체와 레버리지 ETF에 뭉칫돈이 몰리면서 SOXL과 엔비디아 등에 거래가 집중됐는데요, 쉽게 말하면 총 53조원이 넘는 자금이 야간에 거래된 셈이에요.",
-        "score": 0.45,
-        "macro": [
-          "증시"
-        ],
-        "n": 2,
-        "arts": [
-          {
-            "t": "반도체·레버리지 ETF ‘뭉칫돈’…美 야간거래 첫주 53조원",
-            "s": "매일경제 증권",
-            "u": "https://www.mk.co.kr/news/stock/12232543"
-          },
-          {
-            "t": "美 야간거래 첫주 53조원…반도체·레버리지 ETF 쏠림",
-            "s": "연합뉴스 마켓+",
-            "u": "https://www.yna.co.kr/view/AKR20261212023500009"
-          }
-        ]
-      },
-      {
-        "seat": "거시",
-        "title": "미 연준 금리 인상",
-        "easy": "미 연준이 기준금리를 0.25%P 올리며 내년 추가 인상 가능성을 시사했습니다. 이 과정에서 크리스토퍼 월러 이사는 도널드 트럼프 대통령의 금리 인하 이메일을 읽고 바로 지웠다고 밝혔는데요, 쉽게 말하면 중앙은행의 독립성을 강조하며 빅스텝 언급과 함께 연준 위원들이 긴축 의지를 다진 겁니다.",
-        "score": 0.3,
+        "title": "연준 월러 이사 금리 메일",
+        "easy": "미 연준의 크리스토퍼 월러 이사가 도널드 트럼프 대통령의 금리 인하 촉구 이메일을 읽고 바로 삭제했다고 밝혔습니다. 비슷한 점은? 중앙은행의 독립성을 지키겠다는 태도를 보여준 건데요, 다른 점은 시장에서 이를 두고 향후 통화정책 방향에 어떤 영향을 줄지 해석이 엇갈린다는 겁니다.",
+        "score": 0.2,
         "macro": [
           "금리",
           "연준"
         ],
-        "n": 5,
+        "n": 3,
         "arts": [
           {
-            "t": "미 연준, 기준금리 0.25%P 올려…내년 추가 인상 가능성 시사",
-            "s": "VOA 한국어 홈페이지",
-            "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5PNmdYd1doeEF6WkMwejNEMHU0blZxQXdYaFZxbFZSdkptZEIxRzk0cEVWMThwZTZyWW5YZngwVmVhMzRBWGsxUzNSQkFQQnViT1YyRzF3UmFYRm1hUnlOVGlDUlYwdnRadmNR0gFuQVVfeXFMUE5POTBFMHlxV2JoM05jSWNSa3FpNDRBWHA1QWs1R1N6RzZCR2dPOUs2elU5QUx0QnhHZmJ2TGlPbElCYXFTS2dwRW5ncWFQbkljWk1JM3Y4SUZDcDd4ZThQT1JBdUdTZ19kQk1RYkE?oc=5"
-          },
-          {
-            "t": "“읽고 지웠다”… 트럼프 ‘금리 인하’ 이메일 무시한 연준 이사",
-            "s": "문화일보",
-            "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBPa3NCWE1uTGZybVRtSklnV0E5RFNRTHdBWk1zRnRlZExnRWhYM09Kb0VwMnV2am9WenBsWTdMdFZYcE5xMDRkT1dwX0pCcjB3?oc=5"
+            "t": "美 연준 월러 이사 \"트럼프 금리 인하 촉구 이메일, 읽고 삭제했다\"",
+            "s": "뉴시스",
+            "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBDVHExOTJTVloxMjN4NmVEbVRwcGdXY1FmNUtwUHBPMl9nMmNvbGdQSVhCcXVldFZmdmNoYThEMHBtWGRNSFE3c19SclU0Y2drZ2tWbW9GUjh5V2sydnNPUzRNWVJYZDFVZWc3VTM4YmhEQWgwRW5IT9IBeEFVX3lxTFBDVHExOTJTVloxMjN4NmVEbVRwcGdXY1FmNUtwUHBPMl9nMmNvbGdQSVhCcXVldFZmdmNoYThEMHBtWGRNSFE3c19SclU0Y2drZ2tWbW9GUjh5V2sydnNPUzRNWVJYZDFVZWc3VTM4YmhEQWgwRW5ITw?oc=5"
           },
           {
             "t": "'빅스텝 언급' 美연준 월러 \"트럼프 이메일 읽고 바로 삭제\"",
-            "s": "매일경제 마켓",
-            "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5NS2gtNkVmS01fZkIyMUJzRi0zb2VtRTVkRmQ1ZWhnV2FUQmQwTGJXR2JKa3cyQUtYRkFUcXRSdTdRM2IwbTBuNFR2WEpTTXZRUEE?oc=5"
+            "s": "연합뉴스 경제",
+            "u": "https://www.yna.co.kr/view/AKR20261212019100009"
+          },
+          {
+            "t": "월러 연준 이사 \"트럼프 금리인하 이메일, 읽고 바로 지웠다\"",
+            "s": "서울경제TV",
+            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5sYTJ4RnR2cnYxeGVneGVIMjcyMzB6R3M3clhRSEdxUTRRWnlYMGx0ZG1XRmJHTl9EdjJnSnNLaTc2RG10czQ1Y2d4b2xKQ2wyWmhWWTktemw5eDZTeEpGT1RHS2s?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "거시",
+        "title": "유가 폭락에 나스닥 1% 반등…월가 \"두 번 인상, 침체 없다\" [김현석의 월스트리트나우]",
+        "easy": "",
+        "score": 0.2,
+        "macro": [
+          "나스닥",
+          "유가",
+          "침체"
+        ],
+        "n": 1,
+        "arts": [
+          {
+            "t": "유가 폭락에 나스닥 1% 반등…월가 \"두 번 인상, 침체 없다\" [김현석의 월스트리트나우]",
+            "s": "한국경제 증권",
+            "u": "https://www.hankyung.com/article/202612125609i"
           }
         ]
       }
     ],
-    "source": "v2_secretary/결과/갱신/2026-12-12_1206.json"
+    "source": "v2_secretary/결과/갱신/2026-12-12_1606.json"
   },
   "flows": {
     "day": "2026-12-12",
@@ -1855,14 +1841,14 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-12",
-      "start": "2026-12-12 12:06:51",
+      "start": "2026-12-12 16:06:25",
       "by": "github",
       "where": "GitHub",
       "mode": "refresh",
       "flows_retry_exit": 0,
       "indicators_refresh_exit": 0,
-      "end": "2026-12-12 12:08:53",
-      "secs": 122,
+      "end": "2026-12-12 16:08:02",
+      "secs": 98,
       "exit": 0,
       "calls": 2,
       "result": "ok"
@@ -25401,12 +25387,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 2번 · 장부 새 줄 11개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 16.2초",
+        "line_out": "내보냄: 오늘 받기 3번 · 장부 새 줄 16개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 16.2초",
         "metrics": {
-          "in": 2,
-          "out": 11,
+          "in": 3,
+          "out": 16,
           "calls": 0,
-          "secs": 34.599999999999994,
+          "secs": 52.3,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -25881,9 +25867,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1334초 · AI 80콜 · partial · 그 뒤 낮 갱신·지표만 1번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1334초 · AI 80콜 · partial · 그 뒤 낮 갱신·지표만 2번",
         "metrics": {
-          "in": 2,
+          "in": 3,
           "out": 1,
           "calls": 80,
           "secs": 1334.0,
