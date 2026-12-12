@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-12",
-  "generated_at": "2026-12-12 20:00:19",
-  "made_iso": "2026-12-12T20:00:19+09:00",
+  "generated_at": "2026-12-12 21:11:37",
+  "made_iso": "2026-12-12T21:11:37+09:00",
   "freshness": {
     "lines": [
       "실패 단계 1개",
@@ -14,29 +14,30 @@ window.PANEL_DATA = {
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
   "refresh": {
-    "tag": "1606",
-    "made_iso": "2026-12-12T16:06:25+09:00",
-    "new": 211,
-    "news_new": 203,
+    "tag": "2108",
+    "made_iso": "2026-12-12T21:08:54+09:00",
+    "new": 263,
+    "news_new": 215,
     "calls": 2,
     "error": "",
     "times": [
       "1206",
-      "1606"
+      "1606",
+      "2108"
     ],
     "picks": [
       {
         "seat": "뉴스",
-        "title": "엔비디아 AI 반도체 임대",
-        "easy": "엔비디아가 AI 반도체를 임대하는 방식으로 선회해 봤더니, 관련 네오클라우드 업체의 주가가 이틀째 급락하는 모습을 보여줬습니다. 뭔 소리냐면, 인공지능 연산 용량을 빌려주는 기업들의 수익 구조에 변화가 생길 수 있다는 말이에요. 그래서 앞으로 공급망 개편이 어떻게 이루어질지 관심이 쏠리는 셈입니다.",
-        "score": 0.6,
+        "title": "엔비디아 GPU 임대 전환",
+        "easy": "엔비디아가 AI 칩을 직접 판매하는 대신 클라우드 업체에 빌려주는 방식으로 사업 모델을 바꾸기로 했습니다. 이 소식에 연산 용량을 빌려주던 네오클라우드 같은 업체들의 주가가 이틀째 급락하는 등 시장이 민감하게 반응하고 있는데요. 쉽게 말하면 엔비디아가 직접 서비스 시장에 뛰어들면서 기존 중간 업체들의 입지가 좁아질 수 있다는 우려가 나오는 겁니다.",
+        "score": 0.7,
         "macro": [],
-        "n": 3,
+        "n": 5,
         "arts": [
           {
-            "t": "엔비디아, AI 반도체 임대로 선회",
-            "s": "OBC 뉴스",
-            "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1zMmYyN0Uzdl9objQ3ZGdtMTdWdlI4cjR3ZkdPWUJtUlVSTGZhV2ZkRi1oc1N2QXlmUDBTZEI3NHQxeVp0Z19aUmU4YjMyem8yd0FnUlROZkpXS0pNUUs3QkNBUGIyT0pwSlE?oc=5"
+            "t": "엔비디아, 해외 클라우드업체에 AI 칩 판매 대신 임대…사업모델 전환",
+            "s": "블로터",
+            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hU3JlSHhhbU9ibEt3RjE2SGdlMTRrLWhEeWxSdXBiWjZtNXlrV0hHMmlhX1NSY2FYMkNjdlo2RndzN1FYNXNtel9CUk9hcVMxSEtGZWhOMkpFbjI5MUtzVFNVWm11aUswVDVzStIBbEFVX3lxTE5hU3JlSHhhbU9ibEt3RjE2SGdlMTRrLWhEeWxSdXBiWjZtNXlrV0hHMmlhX1NSY2FYMkNjdlo2RndzN1FYNXNtel9CUk9hcVMxSEtGZWhOMkpFbjI5MUtzVFNVWm11aUswVDVzSg?oc=5"
           },
           {
             "t": "엔비디아 GPU 임대 전환 촉각…네오클라우드 이틀째 급락",
@@ -44,24 +45,34 @@ window.PANEL_DATA = {
             "u": "https://www.yna.co.kr/view/AKR20261212012700009"
           },
           {
-            "t": "엔비디아 GPU 임대 전환 촉각…네오클라우드 이틀째 급락",
-            "s": "연합뉴스",
-            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81ay1nbExNRTZLUTNzTnFnWXBDUUpVYlY4QUZYZnhNZTlLVTB6WHlMSGlvUy1Ta2E1UzVNZ3RiakplbUozVTdWWTBmR1hyazNuVE9Ka3BZOXBkSFnSAWBBVV95cUxNTFljTDlnU1hzVEFxeE9LNjl1MlU0RUpOMFdPdlRmdGMtMjFFeXkwUU1qZmVNSkpMQlZxUEJRMzJsVmh0MVcxSS1yeTNUdEJ1akIzWFVZS0l6UDlZanF6R1c?oc=5"
+            "t": "엔비디아 젠슨 황 GPU 임대 전환 선언 의미와 파장",
+            "s": "네이버 프리미엄콘텐츠",
+            "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUjZGMWpWRGNOQnVXRGk4SmtNUmRQVHBnYTAwTFJncHRNXzItMm9PcU5abmlLdnJVWnZaXzN1aHdQVGo5amhTcmVHQTRjTzZpT3R3emt1aTJ6bS02QnlTak1zZGItNEdWQmZCMm1VVF9LbXluMVN1QUlFUkhPTjFEdVNvWQ?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "이란전쟁 장기화에 글로벌 '천연가스 대란'…레버리지 ETN 폭등",
-        "easy": "",
+        "title": "AI 데이터센터 전력난과 인프라 위기",
+        "easy": "AI 데이터센터가 늘어나면서 전력 사용량이 급증하자 미국 정부가 처음으로 공식 집계에 나섰습니다. 하지만 전력 부족과 자금난으로 인해 텍사스 등지에서 데이터센터 사업이 멈춰 서거나 의회에서 1년 동결 법안까지 나오는 등 제동이 걸린 상태인데요. 인프라 확충에 대한 경고등이 켜지면서 관련 투자 심리도 얼어붙고 있습니다.",
         "score": 0.6,
         "macro": [],
-        "n": 1,
+        "n": 6,
         "arts": [
           {
-            "t": "이란전쟁 장기화에 글로벌 '천연가스 대란'…레버리지 ETN 폭등",
-            "s": "한국경제 증권",
-            "u": "https://www.hankyung.com/article/202612114800i"
+            "t": "AI 데이터센터 전력 사용, 미국 정부가 처음으로 공식 집계에 나선 이유",
+            "s": "얼리어답터뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBvUFNQdE9uRVdHMTBQVXRtVUFDR0ZmY2N4dE5NTFlqTjFLUTJuYk5EZ1BsTnZacVJPaEhnZ2o1d3liTXZOQmtERDF3?oc=5"
+          },
+          {
+            "t": "美 AI 데이터센터 제동 걸렸다… 텍사스 11GW 탈락·의회 ‘1년 동결’ 법안까지",
+            "s": "이로운넷",
+            "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1UQ3ltemtYZG1NTkNvS1hybGFPX2JwbWJrR1daMm5ROGRlZ0hhdUVQSi1Xek5MUEJsbGFkb3dzY1JTRzhOVjZyVWFCamYtTzI3dlBGXzREdUhrYTRaQ2dHTkhTWEU5dw?oc=5"
+          },
+          {
+            "t": "워싱턴주, 데이터센터에 막대한 혜택 주고도 물 사용량조차 모른다 > 시애틀 뉴스/핫이슈",
+            "s": "SeattleN",
+            "u": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE13eFhFeGh0a0tKVDhKeUtjMk15TnBTbG1UWDdHQnZvOXJncUx4OGJDaGtOeTFwODZmcV9LNTVyN0xfWXRxVUZ1YjFB?oc=5"
           }
         ]
       },
@@ -82,21 +93,6 @@ window.PANEL_DATA = {
       },
       {
         "seat": "뉴스",
-        "title": "[경제기획-①] LNG는 들어왔는데 우리 집에는 없다?…제주 도시가스 보급의 사각지대",
-        "easy": "",
-        "score": 0.6,
-        "macro": [],
-        "n": 1,
-        "arts": [
-          {
-            "t": "[경제기획-①] LNG는 들어왔는데 우리 집에는 없다?…제주 도시가스 보급의 사각지대",
-            "s": "일간제주",
-            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0yeEdFRGRuRWwtcWZXWTh4TldkNGRxMFFMU283VW1mSHZqTUQ5cFhxeW9XMVZkdm9CdmduanM4dTRjN0tlZUl5U3oyWThESFNsbVRiVlFCbkc1NElUek9FX1gwekxPLWstcUZKUA?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
         "title": "UBS, 천연가스 가격 전망 악화에 Gulfport Energy 투자의견 하향",
         "easy": "",
         "score": 0.6,
@@ -111,30 +107,45 @@ window.PANEL_DATA = {
         ]
       },
       {
+        "seat": "뉴스",
+        "title": "LNG선 수주 ‘잭팟’…K조선 3사 올해 63조 일감 따냈다",
+        "easy": "",
+        "score": 0.6,
+        "macro": [],
+        "n": 1,
+        "arts": [
+          {
+            "t": "LNG선 수주 ‘잭팟’…K조선 3사 올해 63조 일감 따냈다",
+            "s": "매일경제",
+            "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84WE94NUNpT2JQYW9WZDZDcHQ4MUpKM1p3ODRYN0plQTlPQWlQYUJMZTFDMWpmRmlDLVJoVmtHVmZDbXBteUhOSVZraXM3bnBOMmV4SXZR?oc=5"
+          }
+        ]
+      },
+      {
         "seat": "거시",
-        "title": "연준 월러 이사 금리 메일",
-        "easy": "미 연준의 크리스토퍼 월러 이사가 도널드 트럼프 대통령의 금리 인하 촉구 이메일을 읽고 바로 삭제했다고 밝혔습니다. 비슷한 점은? 중앙은행의 독립성을 지키겠다는 태도를 보여준 건데요, 다른 점은 시장에서 이를 두고 향후 통화정책 방향에 어떤 영향을 줄지 해석이 엇갈린다는 겁니다.",
-        "score": 0.2,
+        "title": "트럼프 금리 인하 압박과 연준의 대응",
+        "easy": "도널드 트럼프가 연준 이사들에게 금리를 내리라는 내용의 이메일을 보냈는데, 크리스토퍼 월러 이사가 이를 읽자마자 삭제했다고 밝히며 화제가 됐습니다. 연준의 독립성을 지키겠다는 의지를 보여준 셈인데요. 시장에서는 트럼프의 압박에도 불구하고 연준이 통화 정책을 독자적으로 결정할 것이라는 점을 확인한 것으로 보고 있습니다.",
+        "score": 0.3,
         "macro": [
           "금리",
           "연준"
         ],
-        "n": 3,
+        "n": 6,
         "arts": [
+          {
+            "t": "“금리 내려라” 트럼프 이메일에…美연준 이사 “읽자마자 지웠다”",
+            "s": "매일경제",
+            "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5mSEVtM1VwdlhkMkxtMDF6TUR4QWxSeXdkWEYxZzNNTWRHNFdPZl9ncnFyRGFmNFZzVGJaY3dwNk5pT004TlBqQ1lNMUlRZw?oc=5"
+          },
           {
             "t": "美 연준 월러 이사 \"트럼프 금리 인하 촉구 이메일, 읽고 삭제했다\"",
             "s": "뉴시스",
             "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBDVHExOTJTVloxMjN4NmVEbVRwcGdXY1FmNUtwUHBPMl9nMmNvbGdQSVhCcXVldFZmdmNoYThEMHBtWGRNSFE3c19SclU0Y2drZ2tWbW9GUjh5V2sydnNPUzRNWVJYZDFVZWc3VTM4YmhEQWgwRW5IT9IBeEFVX3lxTFBDVHExOTJTVloxMjN4NmVEbVRwcGdXY1FmNUtwUHBPMl9nMmNvbGdQSVhCcXVldFZmdmNoYThEMHBtWGRNSFE3c19SclU0Y2drZ2tWbW9GUjh5V2sydnNPUzRNWVJYZDFVZWc3VTM4YmhEQWgwRW5ITw?oc=5"
           },
           {
-            "t": "'빅스텝 언급' 美연준 월러 \"트럼프 이메일 읽고 바로 삭제\"",
-            "s": "연합뉴스 경제",
-            "u": "https://www.yna.co.kr/view/AKR20261212019100009"
-          },
-          {
-            "t": "월러 연준 이사 \"트럼프 금리인하 이메일, 읽고 바로 지웠다\"",
-            "s": "서울경제TV",
-            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5sYTJ4RnR2cnYxeGVneGVIMjcyMzB6R3M3clhRSEdxUTRRWnlYMGx0ZG1XRmJHTl9EdjJnSnNLaTc2RG10czQ1Y2d4b2xKQ2wyWmhWWTktemw5eDZTeEpGT1RHS2s?oc=5"
+            "t": "“읽고 지웠다”… 트럼프 ‘금리 인하’ 이메일 무시한 연준 이사",
+            "s": "문화일보",
+            "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBPa3NCWE1uTGZybVRtSklnV0E5RFNRTHdBWk1zRnRlZExnRWhYM09Kb0VwMnV2am9WenBsWTdMdFZYcE5xMDRkT1dwX0pCcjB3?oc=5"
           }
         ]
       },
@@ -158,7 +169,7 @@ window.PANEL_DATA = {
         ]
       }
     ],
-    "source": "v2_secretary/결과/갱신/2026-12-12_1606.json"
+    "source": "v2_secretary/결과/갱신/2026-12-12_2108.json"
   },
   "flows": {
     "day": "2026-12-12",
@@ -1841,14 +1852,16 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-12",
-      "start": "2026-12-12 19:59:56",
+      "start": "2026-12-12 21:08:54",
       "by": "github",
       "where": "GitHub",
-      "mode": "indicators",
-      "end": "2026-12-12 20:00:19",
-      "secs": 22,
+      "mode": "refresh",
+      "flows_retry_exit": 0,
       "indicators_refresh_exit": 0,
-      "calls": 0,
+      "end": "2026-12-12 21:11:37",
+      "secs": 163,
+      "exit": 0,
+      "calls": 4,
       "result": "ok"
     },
     "last_auto_run_source": "v2_secretary/data/auto/runs.jsonl",
@@ -25385,12 +25398,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 5번 · 장부 새 줄 16개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 16.2초",
+        "line_out": "내보냄: 오늘 받기 6번 · 장부 새 줄 16개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 16.2초",
         "metrics": {
-          "in": 5,
+          "in": 6,
           "out": 16,
           "calls": 0,
-          "secs": 88.0,
+          "secs": 100.5,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -25865,9 +25878,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1334초 · AI 80콜 · partial · 그 뒤 낮 갱신·지표만 4번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1334초 · AI 80콜 · partial · 그 뒤 낮 갱신·지표만 5번",
         "metrics": {
-          "in": 5,
+          "in": 6,
           "out": 1,
           "calls": 80,
           "secs": 1334.0,
