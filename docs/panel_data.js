@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-13",
-  "generated_at": "2026-12-13 18:58:55",
-  "made_iso": "2026-12-13T18:58:55+09:00",
+  "generated_at": "2026-12-13 21:10:36",
+  "made_iso": "2026-12-13T21:10:36+09:00",
   "freshness": {
     "lines": [
       "실패 단계 1개",
@@ -14,79 +14,30 @@ window.PANEL_DATA = {
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
   "refresh": {
-    "tag": "1606",
-    "made_iso": "2026-12-13T16:06:23+09:00",
-    "new": 246,
-    "news_new": 233,
+    "tag": "2108",
+    "made_iso": "2026-12-13T21:08:58+09:00",
+    "new": 303,
+    "news_new": 285,
     "calls": 2,
     "error": "",
     "times": [
       "1206",
-      "1606"
+      "1606",
+      "2108"
     ],
     "picks": [
       {
         "seat": "뉴스",
-        "title": "SK하이닉스 GSA 아태 기업상 수상",
-        "easy": "SK하이닉스가 글로벌 반도체 협회(GSA) 아태 지역 기업상을 2년 연속으로 수상했습니다. 인공지능(AI) 메모리 분야에서 뛰어난 경쟁력을 입증받은 결과인데요. 차세대 메모리 성장을 이어가겠다는 의지를 보여주는 대목입니다.",
+        "title": "SK하이닉스 HBM 점유율",
+        "easy": "삼성전자와 SK하이닉스의 HBM 점유율 격차가 9%포인트로 좁혀졌습니다. 이게 무슨 소리냐면, SK하이닉스가 지켜오던 1위 자리를 삼성전자가 바짝 쫓고 있다는 말이에요. 장점은 차세대 HBM4 세대교체로 시장 판도가 바뀔 수 있다는 건데, 두 회사 간 경쟁이 치열해진 셈입니다.",
         "score": 0.7,
         "macro": [],
-        "n": 8,
+        "n": 6,
         "arts": [
           {
-            "t": "SK하이닉스, GSA 아태 반도체 기업상 2년 연속 수상…AI 메모리 경쟁력 입증",
-            "s": "스트레이트뉴스",
-            "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1iTDJXNWdsWXNIOEVnOFUzTEV3a1MteTdQUDI3ZDJMazZid28teXNtMzNfSXVaSkQzT2d0RWotWThSNlk5akI3cGx1alQ0VXVqakdIRC1JTDVnQ1BUeTd0NEc1M0YySkdtYjlfaFJFelY2b03SAXdBVV95cUxQVy1NbVZER2ItQzA1UzRBZmY4MDRYYTR2TjRNemhBYVVrdTMyOXpIQVRSY1pjbDZUc1RpR0d1QzJDNFQ0M0c2S2pZck1ta2poS0NPa2d6elFXWnFsWVN0Nm00eDl6T2UySXBxeUd6UXdHS2tOX0FtUQ?oc=5"
-          },
-          {
-            "t": "SK하이닉스, GSA서 ‘아태 반도체 기업상’ 2년 연속 수상",
-            "s": "대한경제",
-            "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aQUJjeEJXVHdGU3JpN0liRFFLY3BvclB2ZzFZWjVtSlBvT2F6YllkZkVNN0hPc05ydEozdHpnNm14OS1fZEtjb2k0dEZWeHc2bmU2UzEtZlNjQnFkanFVN2F2aDBOZnlyd1djcnFYd1NNNkd3?oc=5"
-          },
-          {
-            "t": "SK하이닉스, HBM 넘어 AI 메모리 확장…국제 반도체상 2년 연속 수상",
-            "s": "PRESS9",
-            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BZm96dTdmcE1CSC1nVS1pVEJfcmZYWXJIeEFTSF9TdWJ1UHM0UFh2ZWRwVGpVT3BqZ045bjBvejYxZnR5RnJwbVRNM00wN2tXQTJIN3lnY2tNcFI5YjkxRUxJNGw?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "엔비디아 주가 급락과 신입 주식보상",
-        "easy": "엔비디아가 최근 주가 급락을 겪으면서 신입사원들의 인재 이탈을 막기 위해 추가 주식 보상 카드를 꺼내 들었습니다. 주가가 떨어지면서 직원들이 흔들릴 수 있는 상황인데요. 회사는 이를 방지하기 위해 총력전을 펼치는 모습입니다.",
-        "score": 0.7,
-        "macro": [],
-        "n": 5,
-        "arts": [
-          {
-            "t": "’주가급락’ 엔비디아, 신입사원에 추가 주식보상…“이탈하지마“",
-            "s": "연합뉴스TV",
-            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSSVl0NzVjR2FYdEVyNkZVYTVrNUVheFY0TnpjSzRDSWtXbHVKMkNISUtkVUg1Wkw3NGZxSG1BMHM3dzEyd2VBbWR6b08yVTZybHllOTlqaDhQWHQyblVYX19DYWdUX2c?oc=5"
-          },
-          {
-            "t": "주가 급락에 인재 이탈할까...엔비디아 추가 주식 지급",
-            "s": "조선일보",
-            "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMlJqSHJlbnZsNGxDVHVfUzFEOWRCcl9RWE5YdWxvRkxDdW0tcTFqWWtuSkhlWXVrZjVjZFRmaXBoSnR0aUtaSnp0TEZWdHJITm1zdTczdEJqSkpoVWVrYlZCUzlWWWpVX2tHaTZXZ01jdVRQaURHYWlaTWxUT08zSE1ZVQ?oc=5"
-          },
-          {
-            "t": "“먼저 입사한 직원만 돈방석?” 엔비디아의 신입 챙기기",
-            "s": "국민일보",
-            "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5vVF81cEs3ZHRtaHlPOGVtWjA1UkRvOVAxTWtiS3EwWHQ2cDV4TXBTbWxiWlRaOWd4N1BXUnY0N1VJQWdQa2xfZ0hXaWU3Z2tCd0dkV2F6MW4?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "삼성전자·SK하이닉스 HBM 점유율 격차 축소",
-        "easy": "삼성전자가 고대역폭 메모리(HBM) 시장에서 맹추격을 벌이면서 SK하이닉스와의 점유율 격차가 한 자릿수포인트로 좁혀졌습니다. 1년 새 격차가 크게 줄어든 것인데요. HBM4 등 차세대 시장에서는 판도가 어떻게 바뀔지 주목됩니다.",
-        "score": 0.65,
-        "macro": [],
-        "n": 4,
-        "arts": [
-          {
-            "t": "삼성전자, HBM 시장서도 ‘두각’…하이닉스와 점유율 격차 한자릿수로",
-            "s": "부산일보",
-            "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1lVTlERmxQZlA4c3FJN3FWZC1nZlAzOTRGdzlmV1lFR0VFOTc3S1M2Nmt5OXBlNy1SVWpCYTBkQUJrT1FrRm9fdDRNbHpfVHZmZldzYk1tTDdIRkpvZmw2b1YwNkZmOUwwVVhMdkhWMExmczd4?oc=5"
+            "t": "삼전닉스, 9%p로 좁혀진 HBM 1·2위 격차…HBM4 세대교체가 판도 바꾼다",
+            "s": "인베스팅 주식",
+            "u": "https://kr.investing.com/news/stock-market-news/article-2208550"
           },
           {
             "t": "SK하이닉스·삼성전자 HBM 점유율 격차 한자릿수로…HBM4에 시장 판도 변화",
@@ -94,59 +45,109 @@ window.PANEL_DATA = {
             "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRzlWeElRVEk3Y0VQejNJN0xORmtaR1M2cXByaFlaU05ES0NMUXE2LU4wZFNndHE2endiT1kwOW5VVTJ5RHFSdEhWZENPRTFHMlAtVUxpeGdTWk9mWFNfZ25BNkJJLXhMX1ZTYzJxa2pjcW04NXZkM180M1QwUXM5Vzg5UQ?oc=5"
           },
           {
-            "t": "삼성전자 HBM 맹추격…SK하이닉스와 점유율 격차 1년새 33→9%p",
-            "s": "연합뉴스",
-            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jZ2JaTnpYdmpHb2FYMVZSX3kxc1VOODY0SEpLWFJIV2xTdE9XT2htUXFuUmJGSVd1aE9yaThzOUJvZktHbUhXa0RoczJWTkIyTzE3Y0FSNmpSUVnSAWBBVV95cUxQOXQza1FXaXpYb05zV2M1YnIxV3NCUjU3NlBwemxUYU04MzVpaDNBLUNIakpCaFRqSzktOS1jMzA0Q2FhMnlONEVUV3NGbGhhbXJlSkgtdE4zLTYtanJiT3M?oc=5"
+            "t": "삼성전자, SK하이닉스 맹추격…HBM 점유율 격차 9%p",
+            "s": "월요신문",
+            "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GcUNNZ3JMOHBtQnBsdWE2ZTN1WW5DTWhXOTRKVnhsYm9ZUTRjVDNGWmVkUXk5WWZFZ09CZWZ1UUdBVmNUQzFfR211dFJPYlV6YTM2ZHVXdTJ3RHRhWDlMajBEX09aMXFMV1E?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "LNG 열병합발전소 본입찰",
-        "easy": "정부가 1.3기가와트(GW) 규모의 신규 액화천연가스(LNG) 열병합발전소 건설을 추진하면서, 내년 1월에 본입찰 공고를 내기로 했습니다. 그동안 장기간 지연되었던 사업이 다시 속도를 내는 셈인데요. 발전소 건설을 통해 전력 수급에 어떤 변화가 생길지 주목해 볼 만합니다.",
+        "title": "휴머노이드 로봇 및 ETF",
+        "easy": "로봇 양산 경쟁이 본격화되면서 휴머노이드 관련 ETF 상품들이 한 달 동안 30%가 넘는 수익률을 기록하며 질주하고 있습니다. 이게 무슨 소리냐면, CES를 앞두고 로봇 시장에 대한 투자자들의 기대감이 커졌다는 말이에요. 현대차와 삼성 등 대기업들도 핵심 부품 협력과 로봇 시장 공략에 나서고 있는 셈입니다.",
+        "score": 0.7,
+        "macro": [],
+        "n": 5,
+        "arts": [
+          {
+            "t": "로봇 양산 경쟁 본격화…휴머노이드 ETF '질주'",
+            "s": "한국경제",
+            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wNDY5eG5sQjRLNXFfRTNkMWc2SEZfSFhfOERIbFd3LWZvZ0tNTlZrLU1IN25nbGE0eXRSMklZOXp0WEQ0VHowUzd2Y05DTDBhUm8zZncyQjZPUQ?oc=5"
+          },
+          {
+            "t": "'삼성도 로봇', CES 앞두고 달리는 휴머노이드 ETF… 한 달 수익률 30%",
+            "s": "머니투데이",
+            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5kLWdlamVIUE1XRUlBUHRQNVg1U3N4akdydi1TRXRhNWtra2ppZVBvdS00R0I3VmdfUnBTSlU3OTNLVjdteWRPT1ZMSkZVLVhPZzBWSUhxLWFtaF9fMUQ5RGloR3Y4Yzc20gFuQVVfeXFMT1Rid2F2M0h2RTMtWHpybjBaakYzMW1QbjhNQlRXQXVpYzRUWGdRNmczX0VaUmh0TUJ4ckVQS3ltTkI3MEJYM3lrQWlsWVVSMV9SakkzVTY5SVQzVWVJOWFDTFFwa2JGTnlUM2tNdWc?oc=5"
+          },
+          {
+            "t": "삼성 이재용 가세하는 휴머노이드 경쟁…현대차 정의선, 수익성 시험대",
+            "s": "뉴스필드",
+            "u": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNd2tjOWJ6b2ZYVXVDRXBzQWZQRnp6Y1dSQV9wajZ5eHEwaWVMMnZMSU12c2xCWURxaXVwMkRsVGloWTJnUnZvNlcyLVl3X0tjOVFHYl9xd3lqcDNmSjZFOWEwWnBOY2U0TFdxOWJuS0tONDk5eGdQYllJcC00dmdRcEhqb3ppQzVwcWVrUHFpcGhzVVY5aUJCdXhwMW9ySzhBSjJtcWUyM0d5SjEwX1IzakswS3ZTOWJ2ODVGcGZ2ZW9ubEE3RDU0T2s3RV9XeU5qWXc2LVRhc3BkNmtmWDFuckF4UVBORVFyRjkycUFsVVVXcmMtT2dpZjFoZjNOTE1oV0NHdWhReGpsNW0"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "엔비디아 신입 추가 주식보상",
+        "easy": "엔비디아가 주가 급락에 대응해 신입사원들에게 추가 주식 보상을 지급하기로 했습니다. 이게 무슨 소리냐면, 인재 이탈을 막기 위한 총력전에 나섰다는 말이에요. 장점은 직원들의 이탈을 방지할 수 있다는 건데, 단점은 실적과 주가 부진에 대한 우려가 그만큼 크다는 셈입니다.",
+        "score": 0.65,
+        "macro": [],
+        "n": 4,
+        "arts": [
+          {
+            "t": "\"주가 폭락해서 힘들지?\"…엔비디아, 신입 직원들 추가 주식보상",
+            "s": "뉴스1",
+            "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5jVFV5MksxRy1uVGg2bWxFRHNLVTFtT2Rzb05nWUk4VFUxR3Z4eEthX1Z0b0lvUGxULW9TYUdPbkRBb29PNjlDYkdJekJmU3VSTnBxaWltUnc?oc=5"
+          },
+          {
+            "t": "’주가급락’ 엔비디아, 신입사원에 추가 주식보상…“이탈하지마“",
+            "s": "연합뉴스TV",
+            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSSVl0NzVjR2FYdEVyNkZVYTVrNUVheFY0TnpjSzRDSWtXbHVKMkNISUtkVUg1Wkw3NGZxSG1BMHM3dzEyd2VBbWR6b08yVTZybHllOTlqaDhQWHQyblVYX19DYWdUX2c?oc=5"
+          },
+          {
+            "t": "엔비디아, 신입 직원에 추가 주식",
+            "s": "서울신문",
+            "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5rZnlMZ19LckhXNUQyUDM0dUdreHNvcndkNXVGV0RwVEZ3eEtsbjJaMncwQ1dwUkVqX3ZHRUxMTmNFMlZxelhrc2Z0N2xVMnB2TkRjM1BVVnpPV2dlUC1jM3lRbUNjWkp3UjN3azVGWEUzRHVVc2t5VjJIOA?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "삼성전자 리벨리온 투자",
+        "easy": "삼성전자가 인공지능 반도체 설계기업 리벨리온에 3000억 원 규모의 지분 투자를 검토해 왔는데요. 이게 무슨 소리냐면, 토종 AI 반도체 생태계를 키우기 위해 양사가 손을 잡는 셈이에요. 장점은 AI 원팀을 꾸려 경쟁력을 높일 수 있다는 건데, 구체적인 투자 금액과 지분 비율은 조율 중인 단계로 보입니다.",
         "score": 0.6,
         "macro": [],
         "n": 8,
         "arts": [
           {
-            "t": "장기간 지연된 LNG 용량시장 열린다…1.3GW 내년 1월 입찰공고",
-            "s": "이데일리",
-            "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUjBZS2MtaVV4MUFnVUJqcjYwYlo2V3lqa1dVdUludDZ1c1E3dU5GZEF6RUUwLWdsZnhYRk1Bb1NuZzg1c0FKMnJycWNOUGdwWE1xOHFEOHAxU0xpZWhhR0Z1bUhxZFdFQTN0dUczUVVWeHV5cklqbTZEX0RlQUkxZQ?oc=5"
+            "t": "삼성전자, 리벨리온 지분 투자 추진…설계·파운드리·HBM 'AI 원팀'",
+            "s": "조세일보",
+            "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9TQkwxNlhrTEYxblJyUGVnZzhpVGNUZHc2eFRSTGJfRHVwUXN0enZXZkRpNWVXMEFLSjhHaVNqYzFXUFBDUWxqSVltMmNRWnFzVjJscWVzT28tS0IzUEpz?oc=5"
           },
           {
-            "t": "LNG 열병합 1.3GW 주인 가린다…내년 1월 용량시장 본입찰",
-            "s": "전기신문",
-            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MWjdhZjRMOXRtb2QzS0lyRlZieEp4U2piRFVIWFdFemxpRno4U01fcDlub0dGR0hkdGd3TzFwVmFKUlI4amRPdkdpaHVDTVpaWnNRdmVCbHYwMlpSSTJRNUtBLVRlUXNMcE5Vcg?oc=5"
+            "t": "삼성전자, AI 반도체 팹리스 리벨리온에 3000억 투자 검토",
+            "s": "뉴스토마토",
+            "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1UdzhNTXV5RGU5WERfYjJMT1E4TF9kNXhjQXJQQjZOc3VENVNaR2p3NmVBNzVkR01JNnljVHVhQ1J5bG03alZqa0ZfTnc1UUNiZTRjWTNMQy1SOExmSjJtVw?oc=5"
           },
           {
-            "t": "2년 만에 열리는 LNG열병합 본입찰…\"평택 반도체산단은 별도 트랙 전망\"",
-            "s": "한국경제",
-            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90OTdRUFB5WnlBb1E5dG94TVd5YXlZY2gtb2c5VElaeHZ5MkM3SWt6YnRSU2FsUnJQRHVaaUo5XzUtRkR0TjBjaUVRZWlzTFZkQTFjOTZpNEpHUQ?oc=5"
+            "t": "삼성전자, 국내 AI반도체 설계기업 리벨리온 투자 검토",
+            "s": "연합뉴스TV",
+            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEeWFfV0xtQkc3RE1YdVYwamdDNGZfX0F3X25PMWxxcXVKckEteU1DVkZrYjJaQmI4a2ZWdnBpOVBra1ByZTBJOTFaVEZ6VEpRUERsZTZfVDZ1Nno1djRGR3lXYkN0RFE?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "미중 무역 휴전 연장",
-        "easy": "미국과 중국이 G20 정상회의를 계기로 무역 휴전을 연장하며 일단 시간 벌기에 나섰습니다. 다만 반도체 갈등 등 여전히 넘어야 할 산이 많은데요. 양국 관계가 앞으로 어떻게 흘러갈지 시장의 관심이 쏠립니다.",
+        "title": "LNG 열병합발전소 용량시장 입찰",
+        "easy": "정부가 1.3기가와트 규모의 LNG 열병합발전소 신규 건설을 위한 본입찰 공고를 내년 1월에 추진합니다. 이게 무슨 소리냐면, 장기간 지연되었던 전력 설비 입찰이 드디어 시작된다는 말이에요. 탈탄소 기조 속에서 전력 수급에 어떤 영향을 줄지 주목되는 셈입니다.",
         "score": 0.6,
         "macro": [],
         "n": 7,
         "arts": [
           {
-            "t": "[G20 정상회의] 미중, 무역 휴전 연장으로 시간벌기…내년 기술전쟁 격화하나",
-            "s": "아주경제",
-            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE41bXFuNkhMdXZYNHNyZkoxMmh4VHRhYXQtUzgybTQ2STlHaUdDd01rdWw0Vkp1RUNSSmRoWnN4blZtcnVPaXRLd1dIUVFSZ0w0NDdoZ3FnNlNIQdIBWEFVX3lxTE8wdTFzZHJtdzkwYVQ3eHJMRk5BNU4wNWlsM2w5ZjRuRERhQXVBMElJcXVDekh1c002Q3ZfcC1YTXJ4RlpNbWRLdUlNNjlIMGx1MlBveVFBZWk?oc=5"
+            "t": "기후부, 1.3GW LNG열병합 내년 1월 입찰…탈탄소 기조 반영 가늠자될까",
+            "s": "에너지경제신문",
+            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40S3A2ZVRSM0NUdGp1ZVQ0NV9pc0ZUUFRHNWVMcXh5V3FQLWFha0JUMVhXNmU5Vjc1MEFqOWVXN25wZWVBSVAwRmREbkZYNHk2WVpJdU51QUtnQXc?oc=5"
           },
           {
-            "t": "트럼프, G20서 시진핑과 만찬... \"별도 발표는 없을 것\"",
-            "s": "OhmyNews",
-            "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE93SXhZMEJkVnF0SGppMUxUQm9oSTh1WEtCS1dSbnd2SE9JMkM1Q1BqWU1vU2NlRTFZcXJFSzB1YU52VGtBa2hJcm5vMU1lRHpBTmtQNGUzcmVHeWRLTF82R2R6c05ZbFNPbFluc1RmaE0wRHhaQTJV0gF0QVVfeXFMTkx2Wi1PaTk4bTRmdThISVZJSG12b0czLWdvcWdfdjZkekx6Q3p5SnN6NXVoSHBrNUhvakRXMmJKYTJxbGRIUWhfdVVGbTYyUGVxQ1QycDRkNXVTamJKVXlfNk9KM1V4YjVrOVozcG43emcwODA?oc=5"
+            "t": "LNG 열병합 1.3GW 주인 가린다…내년 1월 용량시장 본입찰",
+            "s": "전기신문",
+            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MWjdhZjRMOXRtb2QzS0lyRlZieEp4U2piRFVIWFdFemxpRno4U01fcDlub0dGR0hkdGd3TzFwVmFKUlI4amRPdkdpaHVDTVpaWnNRdmVCbHYwMlpSSTJRNUtBLVRlUXNMcE5VctIBcEFVX3lxTFBva012bVJzcDYzb3ZMYWl5LWU4V0l6YnhUcHAxNG5JRFM0eldSSHRCRl9zUmVVZmpLeGw2RS1DSGF5LUFqaWFrUnpiU2d5NjNJNlFWd1BjVVBONHk0OGdzaXhpR2lPMmc3TlVydHhYZ0g?oc=5"
           },
           {
-            "t": "[미중 관세전쟁] 트럼프, 무역휴전 연장에도 반도체 갈등에 관계 시험대",
-            "s": "넘버스",
-            "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1NWXNBaFBoMGZzQzRSWC1ZTWhGOGZqZjZZaWZJem9HTjF4d3FXczQ5UUVMNFpPd01wd2V0OThFMTFpbEFJblVYM2ZCUjBKYThiUkhSREdBRGcyMHlCSkpKcTlOazdRQTk5OXEw?oc=5"
+            "t": "LNG 열병합발전소 1.3GW 새로 짓는다",
+            "s": "전자신문",
+            "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5GYXRNcEdxYVNRbFdMVG85S1pmT212U0VLRE5pZEZLU1NuZnYzRmFmcG9ma1U4VjlNOTFjM2dhX3Z5UTRuTXNHOXpLQXRQUQ?oc=5"
           }
         ]
       },
@@ -189,7 +190,7 @@ window.PANEL_DATA = {
         ]
       }
     ],
-    "source": "v2_secretary/결과/갱신/2026-12-13_1606.json"
+    "source": "v2_secretary/결과/갱신/2026-12-13_2108.json"
   },
   "flows": {
     "day": "2026-12-13",
@@ -1875,14 +1876,16 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-13",
-      "start": "2026-12-13 18:58:37",
+      "start": "2026-12-13 21:08:57",
       "by": "github",
       "where": "GitHub",
-      "mode": "indicators",
-      "end": "2026-12-13 18:58:55",
-      "secs": 18,
+      "mode": "refresh",
+      "flows_retry_exit": 0,
       "indicators_refresh_exit": 0,
-      "calls": 0,
+      "end": "2026-12-13 21:10:36",
+      "secs": 99,
+      "exit": 0,
+      "calls": 2,
       "result": "ok"
     },
     "last_auto_run_source": "v2_secretary/data/auto/runs.jsonl",
@@ -22495,12 +22498,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 6번 · 장부 새 줄 5개 · 새벽: 지표 15/21 받음 · 새 줄 0개 · 못 받음: curr_demand, reserve_rate, reserve_pwr, supp_ability, smp, renewable_share · 77.0초",
+        "line_out": "내보냄: 오늘 받기 7번 · 장부 새 줄 5개 · 새벽: 지표 15/21 받음 · 새 줄 0개 · 못 받음: curr_demand, reserve_rate, reserve_pwr, supp_ability, smp, renewable_share · 77.0초",
         "metrics": {
-          "in": 6,
+          "in": 7,
           "out": 5,
           "calls": 0,
-          "secs": 152.4,
+          "secs": 165.8,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -22975,9 +22978,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 558초 · AI 21콜 · partial · 그 뒤 낮 갱신·지표만 5번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 558초 · AI 21콜 · partial · 그 뒤 낮 갱신·지표만 6번",
         "metrics": {
-          "in": 6,
+          "in": 7,
           "out": 1,
           "calls": 21,
           "secs": 558.0,
