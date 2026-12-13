@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-13",
-  "generated_at": "2026-12-13 15:39:53",
-  "made_iso": "2026-12-13T15:39:53+09:00",
+  "generated_at": "2026-12-13 16:07:56",
+  "made_iso": "2026-12-13T16:07:56+09:00",
   "freshness": {
     "lines": [
       "실패 단계 1개",
@@ -14,113 +14,139 @@ window.PANEL_DATA = {
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
   "refresh": {
-    "tag": "1206",
-    "made_iso": "2026-12-13T12:06:46+09:00",
-    "new": 192,
-    "news_new": 183,
+    "tag": "1606",
+    "made_iso": "2026-12-13T16:06:23+09:00",
+    "new": 246,
+    "news_new": 233,
     "calls": 2,
     "error": "",
     "times": [
-      "1206"
+      "1206",
+      "1606"
     ],
     "picks": [
       {
         "seat": "뉴스",
-        "title": "SK하이닉스 GSA 수상",
-        "easy": "SK하이닉스가 글로벌 반도체 협회인 GSA에서 아시아 태평양 부문 우수 반도체 기업상을 받았습니다. 2년 연속 수상 기록을 세웠는데요. 인공지능 메모리 분야에서의 기술 경쟁력을 국제적으로 인정받은 셈입니다.",
+        "title": "SK하이닉스 GSA 아태 기업상 수상",
+        "easy": "SK하이닉스가 글로벌 반도체 협회(GSA) 아태 지역 기업상을 2년 연속으로 수상했습니다. 인공지능(AI) 메모리 분야에서 뛰어난 경쟁력을 입증받은 결과인데요. 차세대 메모리 성장을 이어가겠다는 의지를 보여주는 대목입니다.",
         "score": 0.7,
         "macro": [],
-        "n": 7,
+        "n": 8,
         "arts": [
           {
-            "t": "SK하이닉스, GSA 아태 우수 반도체 기업상 2년 연속 수상",
-            "s": "브릿지경제",
-            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xTTl3Y1hEbkxfM0prb2Jld0dWSlpGOXJqenRwVlY0M3haLWQzeWJyX0FGdHZyNVR3M2RNZEduN3ZUVUdUcERnVy1TOGszZkJxdUdHaVZ5bHh4QQ?oc=5"
+            "t": "SK하이닉스, GSA 아태 반도체 기업상 2년 연속 수상…AI 메모리 경쟁력 입증",
+            "s": "스트레이트뉴스",
+            "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1iTDJXNWdsWXNIOEVnOFUzTEV3a1MteTdQUDI3ZDJMazZid28teXNtMzNfSXVaSkQzT2d0RWotWThSNlk5akI3cGx1alQ0VXVqakdIRC1JTDVnQ1BUeTd0NEc1M0YySkdtYjlfaFJFelY2b03SAXdBVV95cUxQVy1NbVZER2ItQzA1UzRBZmY4MDRYYTR2TjRNemhBYVVrdTMyOXpIQVRSY1pjbDZUc1RpR0d1QzJDNFQ0M0c2S2pZck1ta2poS0NPa2d6elFXWnFsWVN0Nm00eDl6T2UySXBxeUd6UXdHS2tOX0FtUQ?oc=5"
+          },
+          {
+            "t": "SK하이닉스, GSA서 ‘아태 반도체 기업상’ 2년 연속 수상",
+            "s": "대한경제",
+            "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aQUJjeEJXVHdGU3JpN0liRFFLY3BvclB2ZzFZWjVtSlBvT2F6YllkZkVNN0hPc05ydEozdHpnNm14OS1fZEtjb2k0dEZWeHc2bmU2UzEtZlNjQnFkanFVN2F2aDBOZnlyd1djcnFYd1NNNkd3?oc=5"
           },
           {
             "t": "SK하이닉스, HBM 넘어 AI 메모리 확장…국제 반도체상 2년 연속 수상",
             "s": "PRESS9",
             "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BZm96dTdmcE1CSC1nVS1pVEJfcmZYWXJIeEFTSF9TdWJ1UHM0UFh2ZWRwVGpVT3BqZ045bjBvejYxZnR5RnJwbVRNM00wN2tXQTJIN3lnY2tNcFI5YjkxRUxJNGw?oc=5"
-          },
-          {
-            "t": "SK하이닉스, GSA 어워즈 '우수 아태 반도체 기업상' 2년 연속 수상",
-            "s": "아이뉴스24",
-            "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBKUGRnMEh4NUs4RTF3YkJwdkJsUW1wQVhVYXhFRWNJSlhiMXZxSG8xREx0S0o1T3F3LXlVWHpkdDBnZHN5QkpUdWl5QQ?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "엔비디아 신입 주식 보상",
-        "easy": "엔비디아가 최근 주가가 급락하면서 인재 이탈을 막기 위해 나섰습니다. 신입사원들에게 주식을 추가로 지급하기로 했는데요. 주가 하락 시기에 핵심 인력을 붙잡기 위한 총력전으로 보입니다.",
+        "title": "엔비디아 주가 급락과 신입 주식보상",
+        "easy": "엔비디아가 최근 주가 급락을 겪으면서 신입사원들의 인재 이탈을 막기 위해 추가 주식 보상 카드를 꺼내 들었습니다. 주가가 떨어지면서 직원들이 흔들릴 수 있는 상황인데요. 회사는 이를 방지하기 위해 총력전을 펼치는 모습입니다.",
+        "score": 0.7,
+        "macro": [],
+        "n": 5,
+        "arts": [
+          {
+            "t": "’주가급락’ 엔비디아, 신입사원에 추가 주식보상…“이탈하지마“",
+            "s": "연합뉴스TV",
+            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSSVl0NzVjR2FYdEVyNkZVYTVrNUVheFY0TnpjSzRDSWtXbHVKMkNISUtkVUg1Wkw3NGZxSG1BMHM3dzEyd2VBbWR6b08yVTZybHllOTlqaDhQWHQyblVYX19DYWdUX2c?oc=5"
+          },
+          {
+            "t": "주가 급락에 인재 이탈할까...엔비디아 추가 주식 지급",
+            "s": "조선일보",
+            "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMlJqSHJlbnZsNGxDVHVfUzFEOWRCcl9RWE5YdWxvRkxDdW0tcTFqWWtuSkhlWXVrZjVjZFRmaXBoSnR0aUtaSnp0TEZWdHJITm1zdTczdEJqSkpoVWVrYlZCUzlWWWpVX2tHaTZXZ01jdVRQaURHYWlaTWxUT08zSE1ZVQ?oc=5"
+          },
+          {
+            "t": "“먼저 입사한 직원만 돈방석?” 엔비디아의 신입 챙기기",
+            "s": "국민일보",
+            "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5vVF81cEs3ZHRtaHlPOGVtWjA1UkRvOVAxTWtiS3EwWHQ2cDV4TXBTbWxiWlRaOWd4N1BXUnY0N1VJQWdQa2xfZ0hXaWU3Z2tCd0dkV2F6MW4?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "삼성전자·SK하이닉스 HBM 점유율 격차 축소",
+        "easy": "삼성전자가 고대역폭 메모리(HBM) 시장에서 맹추격을 벌이면서 SK하이닉스와의 점유율 격차가 한 자릿수포인트로 좁혀졌습니다. 1년 새 격차가 크게 줄어든 것인데요. HBM4 등 차세대 시장에서는 판도가 어떻게 바뀔지 주목됩니다.",
         "score": 0.65,
         "macro": [],
         "n": 4,
         "arts": [
           {
-            "t": "주가 급락에 인재 이탈 막는다… 엔비디아, 신입사원에 주식 추가 지급",
-            "s": "Chosunbiz",
-            "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYXU3QWRnd0JLbkNqNGpVU0JQOFEzamFGVHdmWS1sYjhXa3h2WWIyZEU0OGhVYWtvR2NhODd0TnB0TjNoS2dmeVFQWE5Cb19IeGJ1RUpBWi05QThYTXlFNWNMb0g0RVlxUUZJakpLR2E5QkdfRDA1Rm4tSmNqUEVGbVBFeHVuTWpBZ1YtdmJOa1U4bnBYR1dzZHA1Y1E1Z9IBsgFBVV95cUxNeE1MR1Q4OVh1aDVyNFkwaExiNHljVVJjX2kxRmVlejhkNHQtcFNQX0V1ZHRmYU0yYl8yQmRmMHZnLVR3SFkzNmRjYU05R2dLempKSnVyMko4OFBQTThCSzJwbGdfcWN6MmM"
+            "t": "삼성전자, HBM 시장서도 ‘두각’…하이닉스와 점유율 격차 한자릿수로",
+            "s": "부산일보",
+            "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1lVTlERmxQZlA4c3FJN3FWZC1nZlAzOTRGdzlmV1lFR0VFOTc3S1M2Nmt5OXBlNy1SVWpCYTBkQUJrT1FrRm9fdDRNbHpfVHZmZldzYk1tTDdIRkpvZmw2b1YwNkZmOUwwVVhMdkhWMExmczd4?oc=5"
           },
           {
-            "t": "'주가급락' 엔비디아, 신입사원에 추가 주식보상…이탈방지 총력",
-            "s": "m.news.sbs.co.kr",
-            "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSU03WEhPc3RGVVNqeXdDRE5xWmtEQi1aaWt2QmhmZGdjWTc5WmM1Q1ZpWVhmVk15ekRVc1huLVhwczdvNkZLSTAwUzJINjdmUTBTWFo0Z2VDRkVNQ29pMlpVcFFEOFRuQkQzTXNLLVhwdTE5YUswVWx0NzhVVC1LWU5Ta0ZDMlJTYmJIT3NvZFRfMlROMWotblVzQkVscEFFekhsb2s5Q29Ka3lu?oc=5"
+            "t": "SK하이닉스·삼성전자 HBM 점유율 격차 한자릿수로…HBM4에 시장 판도 변화",
+            "s": "조선일보",
+            "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRzlWeElRVEk3Y0VQejNJN0xORmtaR1M2cXByaFlaU05ES0NMUXE2LU4wZFNndHE2endiT1kwOW5VVTJ5RHFSdEhWZENPRTFHMlAtVUxpeGdTWk9mWFNfZ25BNkJJLXhMX1ZTYzJxa2pjcW04NXZkM180M1QwUXM5Vzg5UQ?oc=5"
           },
           {
-            "t": "’주가급락’ 엔비디아, 신입사원에 추가 주식보상…“이탈하지마“",
-            "s": "연합뉴스TV",
-            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSSVl0NzVjR2FYdEVyNkZVYTVrNUVheFY0TnpjSzRDSWtXbHVKMkNISUtkVUg1Wkw3NGZxSG1BMHM3dzEyd2VBbWR6b08yVTZybHllOTlqaDhQWHQyblVYX19DYWdUX2c?oc=5"
+            "t": "삼성전자 HBM 맹추격…SK하이닉스와 점유율 격차 1년새 33→9%p",
+            "s": "연합뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jZ2JaTnpYdmpHb2FYMVZSX3kxc1VOODY0SEpLWFJIV2xTdE9XT2htUXFuUmJGSVd1aE9yaThzOUJvZktHbUhXa0RoczJWTkIyTzE3Y0FSNmpSUVnSAWBBVV95cUxQOXQza1FXaXpYb05zV2M1YnIxV3NCUjU3NlBwemxUYU04MzVpaDNBLUNIakpCaFRqSzktOS1jMzA0Q2FhMnlONEVUV3NGbGhhbXJlSkgtdE4zLTYtanJiT3M?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "삼성전자 글로벌 전략회의",
-        "easy": "삼성전자가 16일부터 글로벌 전략회의를 열고 내년도 사업 전략을 논의합니다. 반도체와 모바일 등의 부문에서 원가 부담과 통상 환경에 대응할 해법을 모색하는데요. 특히 반도체에 쏠린 이익 구조를 바꾸고 에이전틱 인공지능으로 실적 반등을 노린다는 계획입니다.",
+        "title": "LNG 열병합발전소 본입찰",
+        "easy": "정부가 1.3기가와트(GW) 규모의 신규 액화천연가스(LNG) 열병합발전소 건설을 추진하면서, 내년 1월에 본입찰 공고를 내기로 했습니다. 그동안 장기간 지연되었던 사업이 다시 속도를 내는 셈인데요. 발전소 건설을 통해 전력 수급에 어떤 변화가 생길지 주목해 볼 만합니다.",
         "score": 0.6,
         "macro": [],
-        "n": 5,
+        "n": 8,
         "arts": [
           {
-            "t": "삼성전자, 16일 글로벌 전략협의회…‘에이전틱 AI’로 DX 실적 반등 노린다",
-            "s": "에너지경제신문",
-            "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5vWTRHN1FiVlBlckFaOFRaME9fS0JwVWhocjA3b2l3ajZtNlhJaG1HU3IxYUowQUc1bTJrRjMxQ0FTendkZDFWd0k0cVhuVkp5SndCNkMxMXp1djl6UEo4VGpIcw?oc=5"
+            "t": "장기간 지연된 LNG 용량시장 열린다…1.3GW 내년 1월 입찰공고",
+            "s": "이데일리",
+            "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUjBZS2MtaVV4MUFnVUJqcjYwYlo2V3lqa1dVdUludDZ1c1E3dU5GZEF6RUUwLWdsZnhYRk1Bb1NuZzg1c0FKMnJycWNOUGdwWE1xOHFEOHAxU0xpZWhhR0Z1bUhxZFdFQTN0dUczUVVWeHV5cklqbTZEX0RlQUkxZQ?oc=5"
           },
           {
-            "t": "삼성전자, 16일부터 글로벌 전략회의 반도체·파운드리 내년 공급전략 논의",
-            "s": "중소기업신문",
-            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KQ3M3Y2w3UVd0RTRZTVpWR0FNODk1NE9mbl9heG16QjFlMVN6UnRVVEloNWhMcnJnZTR2MWZaNm52bjhqRjNZRWVmQmpUaEdMS1RtSERFR2RyYmpUMnRsY0wwdHZtNDRVREpRcg?oc=5"
+            "t": "LNG 열병합 1.3GW 주인 가린다…내년 1월 용량시장 본입찰",
+            "s": "전기신문",
+            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MWjdhZjRMOXRtb2QzS0lyRlZieEp4U2piRFVIWFdFemxpRno4U01fcDlub0dGR0hkdGd3TzFwVmFKUlI4amRPdkdpaHVDTVpaWnNRdmVCbHYwMlpSSTJRNUtBLVRlUXNMcE5Vcg?oc=5"
           },
           {
-            "t": "삼성전자, 16일부터 글로벌 전략회의…반도체·모바일 사업 논의",
-            "s": "뉴스락",
-            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FOEtWblhWT1hPYUFVNHQzdEVUb1p5OVB5UjdHN3J1a012ZjAxaFF0X1Z1UmU5dllMYVhUX1RLZ0V1WEdWaExwX3FTVVp6UXA3SER6Y3l3M2ZsakhMRE1wdkt2aU5LQm1WMGhRcA?oc=5"
+            "t": "2년 만에 열리는 LNG열병합 본입찰…\"평택 반도체산단은 별도 트랙 전망\"",
+            "s": "한국경제",
+            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90OTdRUFB5WnlBb1E5dG94TVd5YXlZY2gtb2c5VElaeHZ5MkM3SWt6YnRSU2FsUnJQRHVaaUo5XzUtRkR0TjBjaUVRZWlzTFZkQTFjOTZpNEpHUQ?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "LG디스플레이 로봇 얼굴",
-        "easy": "LG디스플레이가 세계 최대 가전·정보기술 전시회인 CES에서 로봇 관련 신제품을 공개했습니다. 구체적으로는 휴머노이드 로봇 전용 얼굴 디스플레이를 선보였는데요. 로봇 시장을 적극적으로 공략하겠다는 의도로 풀이됩니다.",
-        "score": 0.5,
+        "title": "미중 무역 휴전 연장",
+        "easy": "미국과 중국이 G20 정상회의를 계기로 무역 휴전을 연장하며 일단 시간 벌기에 나섰습니다. 다만 반도체 갈등 등 여전히 넘어야 할 산이 많은데요. 양국 관계가 앞으로 어떻게 흘러갈지 시장의 관심이 쏠립니다.",
+        "score": 0.6,
         "macro": [],
-        "n": 3,
+        "n": 7,
         "arts": [
           {
-            "t": "LG디스플레이, CES서 '휴머노이드 얼굴' 공개…로봇 시장 공략",
-            "s": "아시아경제",
-            "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LSUs3cDhCa2hXUnVwNUdWUGd4Z2NlZms5dEVHaFFtcnRlc0Vaa0c4YnRySFFYRUdHdWFqUjBUdW5FX3Vja2VoaDdSekJWYmFNQmtrSVgwNXA0clRCZzhVQg?oc=5"
+            "t": "[G20 정상회의] 미중, 무역 휴전 연장으로 시간벌기…내년 기술전쟁 격화하나",
+            "s": "아주경제",
+            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE41bXFuNkhMdXZYNHNyZkoxMmh4VHRhYXQtUzgybTQ2STlHaUdDd01rdWw0Vkp1RUNSSmRoWnN4blZtcnVPaXRLd1dIUVFSZ0w0NDdoZ3FnNlNIQdIBWEFVX3lxTE8wdTFzZHJtdzkwYVQ3eHJMRk5BNU4wNWlsM2w5ZjRuRERhQXVBMElJcXVDekh1c002Q3ZfcC1YTXJ4RlpNbWRLdUlNNjlIMGx1MlBveVFBZWk?oc=5"
           },
           {
-            "t": "LG디스플레이, CES서 '로봇 얼굴' 공개…휴머노이드 시장 공략",
-            "s": "연합인포맥스",
-            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ETkpkNEh2SEJYeFhCOExrbDh6bDNrV3lLMEtORDJuT08wTXlGckdubUdsa2U2RkxEV2dqMG9oQlVYWGZFOUprX0tnd1FMa0ZqUzBrMTlFREdsQlNyY2dvUTE3VnNDY3AyeXRORXhOeEE?oc=5"
+            "t": "트럼프, G20서 시진핑과 만찬... \"별도 발표는 없을 것\"",
+            "s": "OhmyNews",
+            "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE93SXhZMEJkVnF0SGppMUxUQm9oSTh1WEtCS1dSbnd2SE9JMkM1Q1BqWU1vU2NlRTFZcXJFSzB1YU52VGtBa2hJcm5vMU1lRHpBTmtQNGUzcmVHeWRLTF82R2R6c05ZbFNPbFluc1RmaE0wRHhaQTJV0gF0QVVfeXFMTkx2Wi1PaTk4bTRmdThISVZJSG12b0czLWdvcWdfdjZkekx6Q3p5SnN6NXVoSHBrNUhvakRXMmJKYTJxbGRIUWhfdVVGbTYyUGVxQ1QycDRkNXVTamJKVXlfNk9KM1V4YjVrOVozcG43emcwODA?oc=5"
           },
           {
-            "t": "LG디스플레이, CES 2027서 휴머노이드 전용 얼굴 디스플레이 공개",
-            "s": "글로벌이코노믹",
-            "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVm5TNkxNSVA3NlJCM3JnMDVQako5aHp4TVQ2SElFSC05RmhsY0NBMHF4Tjk5UkdzUnZRWG1YUFNZdVVGUlJDTzl6WF9vbVhnRmpZbkxLaTR5TnlxNHR3UHMtMVVwRHplaWN0dkNDa2htRUItZmh5TjFMX3E1QTFtem50S2c?oc=5"
+            "t": "[미중 관세전쟁] 트럼프, 무역휴전 연장에도 반도체 갈등에 관계 시험대",
+            "s": "넘버스",
+            "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1NWXNBaFBoMGZzQzRSWC1ZTWhGOGZqZjZZaWZJem9HTjF4d3FXczQ5UUVMNFpPd01wd2V0OThFMTFpbEFJblVYM2ZCUjBKYThiUkhSREdBRGcyMHlCSkpKcTlOazdRQTk5OXEw?oc=5"
           }
         ]
       },
@@ -145,25 +171,25 @@ window.PANEL_DATA = {
       },
       {
         "seat": "거시",
-        "title": "한은 물가 점검에 추가 긴축 촉각…日·유럽 금리 결정도 주목 [한동훈의 위클리 전망대]",
+        "title": "[금리·물가 예측] 연준 인상 신호에도 4월 인하 13%…하루 새 4%p 뛰었다",
         "easy": "",
         "score": 0.1,
         "macro": [
           "금리",
           "물가",
-          "한은"
+          "연준"
         ],
         "n": 1,
         "arts": [
           {
-            "t": "한은 물가 점검에 추가 긴축 촉각…日·유럽 금리 결정도 주목 [한동훈의 위클리 전망대]",
-            "s": "서울경제",
-            "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0tN2R3Z3JZNFYzVmNVcUY5bEhWcGhXdmxVVEk5Rk5GcERvTXBSdm5iWkVHd1l1RTFVT3FxSFFoWkhlX01qUnY0cG0tbVhyN3pabnfSAVNBVV95cUxNRGx3N0JOVE81VndKNGdpbmdGZW5BbllqU1JtcTB4cXQta1hwLWxldzhEVmdMR1JBbVhzRDZLV2ktQWUwMXlnbTVRUlNlSHoxcmZoQQ?oc=5"
+            "t": "[금리·물가 예측] 연준 인상 신호에도 4월 인하 13%…하루 새 4%p 뛰었다",
+            "s": "코인리더스",
+            "u": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9PS21YUnUwZlRnZ3gySzllUUZ3UmVDR2ZVWGtsVUtGb0J2R3k5UFNFWVZIdHpCdlFpRXJGWENHYjk3S0NuenV1RnJn?oc=5"
           }
         ]
       }
     ],
-    "source": "v2_secretary/결과/갱신/2026-12-13_1206.json"
+    "source": "v2_secretary/결과/갱신/2026-12-13_1606.json"
   },
   "flows": {
     "day": "2026-12-13",
@@ -1849,16 +1875,16 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-13",
-      "start": "2026-12-13 12:06:46",
+      "start": "2026-12-13 16:06:23",
       "by": "github",
       "where": "GitHub",
       "mode": "refresh",
       "flows_retry_exit": 0,
       "indicators_refresh_exit": 0,
-      "end": "2026-12-13 12:09:38",
-      "secs": 172,
+      "end": "2026-12-13 16:07:56",
+      "secs": 93,
       "exit": 0,
-      "calls": 4,
+      "calls": 2,
       "result": "ok"
     },
     "last_auto_run_source": "v2_secretary/data/auto/runs.jsonl",
@@ -22471,12 +22497,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 2번 · 장부 새 줄 5개 · 새벽: 지표 15/21 받음 · 새 줄 0개 · 못 받음: curr_demand, reserve_rate, reserve_pwr, supp_ability, smp, renewable_share · 77.0초",
+        "line_out": "내보냄: 오늘 받기 3번 · 장부 새 줄 5개 · 새벽: 지표 15/21 받음 · 새 줄 0개 · 못 받음: curr_demand, reserve_rate, reserve_pwr, supp_ability, smp, renewable_share · 77.0초",
         "metrics": {
-          "in": 2,
+          "in": 3,
           "out": 5,
           "calls": 0,
-          "secs": 90.9,
+          "secs": 100.7,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -22951,9 +22977,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 558초 · AI 21콜 · partial · 그 뒤 낮 갱신·지표만 1번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 558초 · AI 21콜 · partial · 그 뒤 낮 갱신·지표만 2번",
         "metrics": {
-          "in": 2,
+          "in": 3,
           "out": 1,
           "calls": 21,
           "secs": 558.0,
