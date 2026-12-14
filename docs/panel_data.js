@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-14",
-  "generated_at": "2026-12-14 21:11:49",
-  "made_iso": "2026-12-14T21:11:49+09:00",
+  "generated_at": "2026-12-15 03:58:15",
+  "made_iso": "2026-12-15T03:58:15+09:00",
   "freshness": {
     "lines": [
       "모델 감시: 새 모델 이름 gemini-4-caching-pricing-changes, gemini-nano-banana-3, gemini-omni-flash-deprecated-models, gemini-transcribe-1, gemini-transcribe-live-1 · 단종·전환 말 든 줄 29개 (2026-12-14 확인 — 결과지 아래쪽)"
