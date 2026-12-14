@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-14",
-  "generated_at": "2026-12-14 07:04:54",
-  "made_iso": "2026-12-14T07:04:54+09:00",
+  "generated_at": "2026-12-14 12:09:20",
+  "made_iso": "2026-12-14T12:09:20+09:00",
   "freshness": {
     "lines": [
       "모델 감시: 새 모델 이름 gemini-4-caching-pricing-changes, gemini-nano-banana-3, gemini-omni-flash-deprecated-models, gemini-transcribe-1, gemini-transcribe-live-1 · 단종·전환 말 든 줄 29개 (2026-12-14 확인 — 결과지 아래쪽)"
@@ -11,7 +11,180 @@ window.PANEL_DATA = {
     "pc_locked": "",
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
-  "refresh": {},
+  "refresh": {
+    "tag": "1206",
+    "made_iso": "2026-12-14T12:06:55+09:00",
+    "new": 375,
+    "news_new": 310,
+    "calls": 2,
+    "error": "",
+    "times": [
+      "1206"
+    ],
+    "picks": [
+      {
+        "seat": "뉴스",
+        "title": "삼성·SK HBM 격차 축소",
+        "easy": "삼성전자가 고대역폭 메모리 시장에서 SK하이닉스를 바짝 쫓고 있는데요. 두 회사 사이의 점유율 격차가 9%포인트까지 좁혀졌다는 말이에요. 삼성이 추격에 속도를 내면서 판을 흔들고 있거든요. 쉽게 말하면 양사 간의 기술 경쟁이 한층 더 치열해졌다는 겁니다.",
+        "score": 0.65,
+        "macro": [],
+        "n": 4,
+        "arts": [
+          {
+            "t": "한 자릿수로 좁혀진 HBM 격차…삼성전자 매서운 추격",
+            "s": "비즈워치",
+            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zTVZHZkZheU5xX0Q4TGg5Z1M0cjJUWU1VVE9IMVFRNk5SeEtyVXBYR09Hd0k3Tnc0QzBMOHlRSl9JMDlhWEZrSUVKaGlwelFOU0VTaXhxaktDTS02NXVhMjRGRG5xelRZVkhBWA?oc=5"
+          },
+          {
+            "t": "SK와 격차 33%p서 9%p로···삼성, HBM 판 흔든다",
+            "s": "서울파이낸스",
+            "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oS3NiUEcyLTk1M0UxdmRkQ2l0MmdTXzNyaGxMaVBCcDNPTjIyMDZGUUpwQ3lYS3JoYWkycTJTQ3RxdFdBQmo4NDI2SDk5c0JXTUg0cElKazdkVTJpOURMZGhkU0pKMkRnamc?oc=5"
+          },
+          {
+            "t": "삼성전자 HBM 점유율, SK하이닉스와 격차 9%p로 좁혀",
+            "s": "nbn 시사경제",
+            "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE41VXdUUnJjemlOMDZZYmhpVnJuNXNyLVFEREJud1JRanpEM3pzc19uc3VyeFV1YzI3MEgwQlVZVzZ6bmlhVVFDZmR2aEU1UFVTcUJQTDIycS1CMnRTeVJnUU5nWXpiYU9qLVE?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "삼성전자 스마트글래스 반입 제한",
+        "easy": "삼성전자 반도체 부문이 사내로 스마트글래스를 전면 반입 금지하기로 했는데요. 보안을 강화하기 위한 조치라는 말이에요. 기술 유출을 막으려는 목적에서 이런 결정을 내렸거든요. 쉽게 말하면 사내 보안을 철저하게 지키기 위해 스마트안경 휴대를 제한했다는 겁니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 5,
+        "arts": [
+          {
+            "t": "삼성전자 반도체, 스마트글래스 사내 반입 전면 제한",
+            "s": "Chosunbiz",
+            "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWVNrNmRWMHdjRDlPMWpkc3A4bEhSOEVMLS1MZXBKUzN4NDU5SVdVdFlkczFhZ1lfQkU4X19yLWQ1Qld3aUhXRkt3YWdINUF6Yk05M2lDSWdza25lQ2NnVVpEcmZrZW4zc1llemhPQzVkZXRUOW52WGpYT2xTYnBUejN3?oc=5"
+          },
+          {
+            "t": "삼성전자 반도체 부문 \"모든 스마트글래스 사내 반입 제한\" 보안 강화",
+            "s": "뉴데일리 경제",
+            "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5MQzE1VUYzdjFtYlU3aFFmRkRlUU1MMGlDanJyYUdJbzE4dDNkMHlGby1BMUg0Y0oxcjNnb3BLdFoxYUd6SDRLZWZjOXJHM3p2am9WbV8tS1pMSV92NGEtT2N3cVJzWFFJSTNvblF6V2ZKazVETWRHYUExUdIBgAFBVV95cUxPVlVQWm5ram1vRnRnLUdwLThTU0pfekVsakdTVGxvVnh2M0lJUkpsNGphUjBJc2hhSWdCaFpWQ0M0QXc0X2JINHJNcFlhX1ZkeHk4MVl5VFVmdVdxTUphamVaWDVYb1FKeHZncGRrYllrUzBlU3lMQjNNaTd2Vzc5Qw?oc=5"
+          },
+          {
+            "t": "삼성전자 반도체 사업장, 스마트글래스 반입 제한… 보안 강화",
+            "s": "천지일보",
+            "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8yRkdIaDVHYXVVWW5zN0U2azI0QXVUQ3Fhb2JfVkZVX3I5bTE3U0ZIbERNYmZCQ1cxOXllejVuSWx5LVBldzhDWGxrc055cHZlbTFsX3pubW1LSDRNdzR0Z21Ia3JhZFpQVXc?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "LS, 히말라야 전력시장 공략…10GW급 AI 데이터센터 개발 구상도",
+        "easy": "",
+        "score": 0.6,
+        "macro": [],
+        "n": 1,
+        "arts": [
+          {
+            "t": "LS, 히말라야 전력시장 공략…10GW급 AI 데이터센터 개발 구상도",
+            "s": "이코노미트리뷴",
+            "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9abWRndDVIOXpMWFBwRElwdU1yazNuZVM5eXNSTUhEY1NTdzFSZVZpM1hpOFU1MVdwMTRkenBKRV9TX3JtSVAta3BEdDByTjlvMWlPSVNXTXFwS0toOHFnNDhzdFNpTFk0WHgxaG96Y05vZnRnbmRF?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "한국전력 공공감사 대상 수상",
+        "easy": "한국전력 감사실이 공공감사 분야에서 최고상과 대상을 잇달아 받았는데요. 인공지능 기반의 감사혁신 성과를 인정받았다는 말이에요. 상을 여러 개 받으면서 공공기관 최초로 3년 연속 대상이라는 기록도 세웠거든요. 쉽게 말하면 인공지능 기술로 감사 업무를 효율적으로 바꾼 성과가 높게 평가받았다는 겁니다.",
+        "score": 0.55,
+        "macro": [],
+        "n": 4,
+        "arts": [
+          {
+            "t": "한국전력 감사실, 공공감사 분야 최고상 연이어 수상",
+            "s": "일간투데이",
+            "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40Zmo1ZzBTUW5Cc0V1ZXd3NVZMMENnWjlYQWZoVXVUN1BIaUMySHhDdHlfUkdzX0FKTGhxNXhFcEVMdlp0YWZLMmR3SzZMVTl1MUVxUnNGUjl3Y2VTNXpYU3hlU0pTOXNITy1v?oc=5"
+          },
+          {
+            "t": "한전, 공공기관 최초 감사원 3년 연속 대상…AI 통했다",
+            "s": "에너지안전신문",
+            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwZTM5QjNqajBSeEwzZlhNTjFSMm56SHRtSHhreTVRMU5mcEhrV0VOWEExWmkxNXNYRG1TM0l5dGtBVnZ1Wmdqd2hhMHduQzhDZTZHQjVqYWN3eUdoank2LTZoNE8?oc=5"
+          },
+          {
+            "t": "한전, 공공감사 분야 잇단 대상 수상…AI 기반 감사혁신 성과 인정",
+            "s": "파이낸셜신문",
+            "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9UWktpMXZTQUt2bGVaY2xtcG14N29oY3pIQzh4LVFwWnFvUVBvZ0NocEh1c21uUWRDMHZCU2VuY19ER2JzNXVVbHNnWGVFYWVtR19laEJsRXN5ZHZSM0h4N29EazR3MDZyVHMw?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "LNG 열병합발전 1.3GW 입찰 추진",
+        "easy": "정부가 1.3기가와트 규모의 엘엔지 열병합발전소 신규 사업자 찾기에 나섰는데요. 전력수급 안정과 무탄소 전환을 위한 입찰을 내년 1월에 추진한다는 말이에요. 전력 시장에서 중요한 시험대가 될 것으로 보이거든요. 쉽게 말하면 안정적인 전력 공급을 위해 새로운 발전소 건설 입찰 공고를 낸다는 겁니다.",
+        "score": 0.5,
+        "macro": [],
+        "n": 3,
+        "arts": [
+          {
+            "t": "정부, 1.3GW 규모 LNG 열병합발전소 입찰 추진…내년 1월 공고",
+            "s": "페로타임즈",
+            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAtSjNCUVEyMTJpOXV4dV9uZjhPY0pxMTdkRFZ6a201WjVYeTJkV0M3bHJHVzNRR21SbGdUSWJjR2h6SWx3eUFxZFdyNmhtQ0FvZmRKbHZVa0NOWDhLd05BTVZGcENqekEtWFZaWA?oc=5"
+          },
+          {
+            "t": "기후부, LNG 열병합발전 1.3GW 신규 사업자 찾는다… 내년 1월 입찰",
+            "s": "디스커버리뉴스(DISCOVERYNEWS)",
+            "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1FckozclBuazMxbnBYbDM3RVNrbFN3djlGRkJiSmxvaDBHaVl4cFJLb09OX3VKWmphek03MDM0YXZEOTlhUmMzQmllYnlPVl96aFJUcEhKSTJSZDF0aTRsSWJyLUlvandYbGhEVDFLUjhCZw?oc=5"
+          },
+          {
+            "t": "[분석] LNG 열병합발전 1.3GW 경쟁입찰…전력수급 안정·무탄소 전환 시험대",
+            "s": "에너지데일리",
+            "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE9UbTd5MHRSUVI2NHRpMnJ6dGpEMEhBcXo3S0g4ajNzVUt6c0FRQVEtOVBoZ0RjN3d3YmpJSlZzbHludTBycU5yMTJqd2txcW0xVTlOSXZUMWpzbEhrZEl4MmgzVHhzUmwxLTF2S3hoU2hTQQ?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "거시",
+        "title": "미·중 관세 휴전 속 반도체 갈등",
+        "easy": "미국과 중국이 관세 휴전 연장을 앞두고 회동을 가졌는데요. 무역 긴장은 완화됐지만 반도체 수출 통제는 계속 유지되고 있다는 말이에요. 국가 안보를 우선으로 두면서 견제가 이어지고 있거든요. 쉽게 말하면 관세 문제에는 합의를 보면서도 반도체 분야에서는 팽팽한 신경전이 계속된다는 겁니다.",
+        "score": 0.5,
+        "macro": [
+          "관세"
+        ],
+        "n": 3,
+        "arts": [
+          {
+            "t": "마이애미 도착한 시진핑…관세 휴전에도 '반도체 전쟁'은 계속?",
+            "s": "머니투데이",
+            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mR0poN3hURTVZVGNidDk5ZlRycTl0V1RQR1E5VHF4dmNIbkNMei1nanhLSGdGdDg5V05SeXNNckJtOGNOZURXemJibGx5SVctNDRQWE5yejdwZHVjX1hZd2NXV1Nybzh60gFuQVVfeXFMUDFhVmVjYk5LcXJrMGQ5Q0hyT19faHN5RDdsZG1LNWdDbUxkS2pKRTdudUgzSUwybklDRmhpOTJvTHVwS0lRQUI5NktDbnA1OHNaYzMzZG1LdVdaOHNRQnhOdllRbE9QVkJHdkhmZVE?oc=5"
+          },
+          {
+            "t": "미중 관세 휴전 연장 기대 속 반도체 견제…삼성·SK, G20 촉각",
+            "s": "뉴스토마토",
+            "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QUWNxYTF2SHdlZVo2NFBWSVBKTFY4TEIyVkZIcEdzOVhDNmlldko2WTZBOVIwVmRqY2Fqa3MyalhQOFphTzhTRExFZllYR256NUhBV2hWeHlONHljMDlCLQ?oc=5"
+          },
+          {
+            "t": "엔비디아에 발목 잡힌 미·중, 15일 회동…무역 휴전 연장 험로",
+            "s": "헤럴드경제",
+            "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jZ1FaaVAwQmoxT3Q4azdSZWhRZnZRemR2NXFWU3I0Nlo0bmwtQ0txem8tRTlZVXpfMy1LbUJ4bmQwa3o4VlM2WkhqLVVUTHNKNTUtd21R?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "거시",
+        "title": "[이슈PICK+] 글로벌 긴축에 마통 금리 8% 육박···증시 열풍에 잔액은 증가",
+        "easy": "",
+        "score": 0.2,
+        "macro": [
+          "금리",
+          "증시"
+        ],
+        "n": 1,
+        "arts": [
+          {
+            "t": "[이슈PICK+] 글로벌 긴축에 마통 금리 8% 육박···증시 열풍에 잔액은 증가",
+            "s": "인베스팅 주식",
+            "u": "https://kr.investing.com/news/stock-market-news/article-2208677"
+          }
+        ]
+      }
+    ],
+    "source": "v2_secretary/결과/갱신/2026-12-14_1206.json"
+  },
   "flows": {
     "day": "2026-12-14",
     "same_day": true,
@@ -1729,16 +1902,16 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-14",
-      "start": "2026-12-14 04:13:37",
+      "start": "2026-12-14 12:06:55",
       "by": "github",
       "where": "GitHub",
-      "mode": "run",
-      "end": "2026-12-14 04:22:33",
-      "secs": 536,
+      "mode": "refresh",
+      "flows_retry_exit": 0,
+      "indicators_refresh_exit": 0,
+      "end": "2026-12-14 12:09:20",
+      "secs": 145,
       "exit": 0,
-      "result_md": true,
-      "failed_stages": 0,
-      "calls": 24,
+      "calls": 2,
       "result": "ok"
     },
     "last_auto_run_source": "v2_secretary/data/auto/runs.jsonl",
@@ -9546,12 +9719,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 1번 · 장부 새 줄 5개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 14.5초",
+        "line_out": "내보냄: 오늘 받기 2번 · 장부 새 줄 5개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 14.5초",
         "metrics": {
-          "in": 1,
+          "in": 2,
           "out": 5,
           "calls": 0,
-          "secs": 14.5,
+          "secs": 27.0,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -10026,9 +10199,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 536초 · AI 24콜 · ok",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 536초 · AI 24콜 · ok · 그 뒤 낮 갱신·지표만 1번",
         "metrics": {
-          "in": 1,
+          "in": 2,
           "out": 1,
           "calls": 24,
           "secs": 536.0,
