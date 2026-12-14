@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-14",
-  "generated_at": "2026-12-14 12:09:20",
-  "made_iso": "2026-12-14T12:09:20+09:00",
+  "generated_at": "2026-12-14 16:08:39",
+  "made_iso": "2026-12-14T16:08:39+09:00",
   "freshness": {
     "lines": [
       "모델 감시: 새 모델 이름 gemini-4-caching-pricing-changes, gemini-nano-banana-3, gemini-omni-flash-deprecated-models, gemini-transcribe-1, gemini-transcribe-live-1 · 단종·전환 말 든 줄 29개 (2026-12-14 확인 — 결과지 아래쪽)"
@@ -12,63 +12,91 @@ window.PANEL_DATA = {
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
   "refresh": {
-    "tag": "1206",
-    "made_iso": "2026-12-14T12:06:55+09:00",
-    "new": 375,
-    "news_new": 310,
+    "tag": "1606",
+    "made_iso": "2026-12-14T16:06:22+09:00",
+    "new": 477,
+    "news_new": 332,
     "calls": 2,
     "error": "",
     "times": [
-      "1206"
+      "1206",
+      "1606"
     ],
     "picks": [
       {
         "seat": "뉴스",
-        "title": "삼성·SK HBM 격차 축소",
-        "easy": "삼성전자가 고대역폭 메모리 시장에서 SK하이닉스를 바짝 쫓고 있는데요. 두 회사 사이의 점유율 격차가 9%포인트까지 좁혀졌다는 말이에요. 삼성이 추격에 속도를 내면서 판을 흔들고 있거든요. 쉽게 말하면 양사 간의 기술 경쟁이 한층 더 치열해졌다는 겁니다.",
-        "score": 0.65,
-        "macro": [],
-        "n": 4,
+        "title": "미국 기준금리 인상과 은행주 약세",
+        "easy": "미국 연방준비제도가 기준금리를 올렸는데도 국내 은행주가 약세를 보였는데요, 경제 성장 둔화에 대한 우려가 겹쳤기 때문이라는 말이에요. 금리가 올랐는데도 주가가 내린 셈입니다. 쉽게 말하면 금리 인상 효과보다 경기 둔화 우려가 더 크게 작용했다고 보입니다.",
+        "score": 0.7,
+        "macro": [
+          "기준금리"
+        ],
+        "n": 6,
         "arts": [
           {
-            "t": "한 자릿수로 좁혀진 HBM 격차…삼성전자 매서운 추격",
-            "s": "비즈워치",
-            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zTVZHZkZheU5xX0Q4TGg5Z1M0cjJUWU1VVE9IMVFRNk5SeEtyVXBYR09Hd0k3Tnc0QzBMOHlRSl9JMDlhWEZrSUVKaGlwelFOU0VTaXhxaktDTS02NXVhMjRGRG5xelRZVkhBWA?oc=5"
+            "t": "기준금리 인상에도 은행주 약세…\"경제성장에 대한 우려 과도\"(종합)",
+            "s": "연합뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01VGZuT2VHLVJyN1dtUnJqYU0wZU5vZm41Z1NsSFhZNXVoSHlXeFgxU05NVmpJU0EwVXhacnJJckotZzE2TkhjWGgzVm9TUl9ic2p0aG5wZkcxbjA?oc=5"
           },
           {
-            "t": "SK와 격차 33%p서 9%p로···삼성, HBM 판 흔든다",
-            "s": "서울파이낸스",
-            "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oS3NiUEcyLTk1M0UxdmRkQ2l0MmdTXzNyaGxMaVBCcDNPTjIyMDZGUUpwQ3lYS3JoYWkycTJTQ3RxdFdBQmo4NDI2SDk5c0JXTUg0cElKazdkVTJpOURMZGhkU0pKMkRnamc?oc=5"
+            "t": "연준 기준금리 인상에 국내 은행주 급락",
+            "s": "데일리바이트(DAILY BYTE)",
+            "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTWY5Y2FVbWpmSWVqMHdtWm9tbzJrZTNLTUdVWGNtWXZ4VlduSHMzVThDOWVoNks5emZ4bFM0cGpOaXA3X0hXdU13MDdmcXk5MUhVTEExeFozMmMwTkhpU2FDSy1USXEwcG1ZNXF1MGxZQ1hFZXNxRDU5S0dtMTloN3F4OFc4bmx3bDlPLXhtNlgxWU1STVE?oc=5"
           },
           {
-            "t": "삼성전자 HBM 점유율, SK하이닉스와 격차 9%p로 좁혀",
-            "s": "nbn 시사경제",
-            "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE41VXdUUnJjemlOMDZZYmhpVnJuNXNyLVFEREJud1JRanpEM3pzc19uc3VyeFV1YzI3MEgwQlVZVzZ6bmlhVVFDZmR2aEU1UFVTcUJQTDIycS1CMnRTeVJnUU5nWXpiYU9qLVE?oc=5"
+            "t": "한미 금리 인상에도 은행주 약세…경기 둔화·자본규제 부담",
+            "s": "산경투데이",
+            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4MFlBcExaSUxIS1Fkcy03eVhpd2pTOHEwRm9QS0dUTXM4dDA4U1VjcDZndFdHMFkwOFNyVmpFcUJkVGh6X3V4WGZkcmNtVVRXdzJHOXByMkx3bUJ2MHlobFdSNkdRcWxkMXIxMHU1ckfSAXRBVV95cUxQZlc0RmU2SkUwa29jMGs3cWtmQXJ3aWI3WGJ1bWpKX0RBMFlKLUJ5aE1qUnJDUlo4TExUdTVGY3BCOWJTcVRPN0tDNHUyUElPOXhObnFGQV8yNzRCbk80S0RrMVZGRktoTm8yRFR6R3FNcm1saw?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "삼성전자 스마트글래스 반입 제한",
-        "easy": "삼성전자 반도체 부문이 사내로 스마트글래스를 전면 반입 금지하기로 했는데요. 보안을 강화하기 위한 조치라는 말이에요. 기술 유출을 막으려는 목적에서 이런 결정을 내렸거든요. 쉽게 말하면 사내 보안을 철저하게 지키기 위해 스마트안경 휴대를 제한했다는 겁니다.",
-        "score": 0.6,
+        "title": "삼성전자 HBM 점유율 추격",
+        "easy": "삼성전자가 3분기 글로벌 HBM 점유율 35%를 기록했는데요, SK하이닉스와의 격차가 9%포인트로 좁혀졌다는 말이에요. 그동안 독주하던 SK하이닉스를 삼성전자가 매섭게 추격하고 있는 셈입니다. 쉽게 말하면 두 회사 사이의 점유율 차이가 한 자릿수로 줄어들었다고 보입니다.",
+        "score": 0.65,
         "macro": [],
-        "n": 5,
+        "n": 4,
         "arts": [
           {
-            "t": "삼성전자 반도체, 스마트글래스 사내 반입 전면 제한",
-            "s": "Chosunbiz",
-            "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWVNrNmRWMHdjRDlPMWpkc3A4bEhSOEVMLS1MZXBKUzN4NDU5SVdVdFlkczFhZ1lfQkU4X19yLWQ1Qld3aUhXRkt3YWdINUF6Yk05M2lDSWdza25lQ2NnVVpEcmZrZW4zc1llemhPQzVkZXRUOW52WGpYT2xTYnBUejN3?oc=5"
+            "t": "삼성전자, 3분기 글로벌 HBM 점유율 35% 기록… SK하이닉스와 격차 ‘9%p’로 축소",
+            "s": "산경일보",
+            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qd1JjWWZFYklPV01MRGs5YzNmQXdqLVN4SWotT2RIZ2oyQzlmVTg2UVlwS1kwRUUtQkZoNFJub21UOHRheHcwX3psdGxGR1lrTVRIWHhqVGZIN0Q2VlhPSER2ZkNZWGlHYkQxdjgtSlI?oc=5"
           },
           {
-            "t": "삼성전자 반도체 부문 \"모든 스마트글래스 사내 반입 제한\" 보안 강화",
-            "s": "뉴데일리 경제",
-            "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5MQzE1VUYzdjFtYlU3aFFmRkRlUU1MMGlDanJyYUdJbzE4dDNkMHlGby1BMUg0Y0oxcjNnb3BLdFoxYUd6SDRLZWZjOXJHM3p2am9WbV8tS1pMSV92NGEtT2N3cVJzWFFJSTNvblF6V2ZKazVETWRHYUExUdIBgAFBVV95cUxPVlVQWm5ram1vRnRnLUdwLThTU0pfekVsakdTVGxvVnh2M0lJUkpsNGphUjBJc2hhSWdCaFpWQ0M0QXc0X2JINHJNcFlhX1ZkeHk4MVl5VFVmdVdxTUphamVaWDVYb1FKeHZncGRrYllrUzBlU3lMQjNNaTd2Vzc5Qw?oc=5"
+            "t": "삼성전자, 글로벌 HBM 점유율 35%로 확대…SK하이닉스와 격차 9%p로 좁혀",
+            "s": "뉴스인",
+            "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfbnRIZHRIWFVEcFVGRTd5U1FtUUtpc1NrYkFIV3ZscjlYd3pkNVcyTGQxdUU0SXpfMXZLT2ktcjFpMXpCWTd0cHVMXzFOQkNxTDJyU3RhZkNOSFgtbU9VdG1yMTRzYTNlc2xz?oc=5"
           },
           {
-            "t": "삼성전자 반도체 사업장, 스마트글래스 반입 제한… 보안 강화",
-            "s": "천지일보",
-            "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8yRkdIaDVHYXVVWW5zN0U2azI0QXVUQ3Fhb2JfVkZVX3I5bTE3U0ZIbERNYmZCQ1cxOXllejVuSWx5LVBldzhDWGxrc055cHZlbTFsX3pubW1LSDRNdzR0Z21Ia3JhZFpQVXc?oc=5"
+            "t": "한 자릿수로 좁혀진 HBM 격차…삼성전자 매서운 추격",
+            "s": "비즈워치",
+            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zTVZHZkZheU5xX0Q4TGg5Z1M0cjJUWU1VVE9IMVFRNk5SeEtyVXBYR09Hd0k3Tnc0QzBMOHlRSl9JMDlhWEZrSUVKaGlwelFOU0VTaXhxaktDTS02NXVhMjRGRG5xelRZVkhBWA?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "충북도 전력망 제도개선 건의",
+        "easy": "충북도가 한국전에 국가기간 전력망 제도 개선을 건의했는데요, 송전선로 구축 과정에서 주민 동의와 피해 지역 보상을 강화해 달라는 요구라는 말이에요. 송전망 갈등에 제동을 걸고 입지선정 절차를 손질하자는 겁니다. 쉽게 말하면 전력망 건설 때 주민 소득과 보상을 늘려야 한다는 목소리라고 보입니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 6,
+        "arts": [
+          {
+            "t": "충북도, ‘국가기간 전력망 구축 제도개선’ 한전에 건의",
+            "s": "청주일보",
+            "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5fbG8yOVlkYlFqaGJzdEgySmNRMWZRX1NILWp1bVRnSkdaTXdIcXYwLUNrR0s4T0VBaFhyVnp3b2lmbVcwYk81eWZUQ21sUmUzYmxKQjVBdXV5X0dRazl2U3BYZW8wa2M2R3BN?oc=5"
+          },
+          {
+            "t": "충북 송전망 갈등에 제동…‘입지선정 절차’ 전면 손질 촉구",
+            "s": "공뉴스",
+            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBncTByVmVPYjZVdmNiNWhPTE8xM2JhQlNENWJpQWRNb3IzQW1lVC1wajFVRjRxX0JWOFlUZlRkQjhJY0VGdEVGWHo3eTlhaUl4YnM3c3BZdzJzN0ZnT3FMTkJ2WlBJZ21NUjRXbw?oc=5"
+          },
+          {
+            "t": "충북도, 송전선로 구축 제도 개선 요구…\"피해지역 보상 강화\"",
+            "s": "뉴스1",
+            "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MTjlNMlFieWNJY2NSem9DWmlYMGNVN2xlU1ozOWkyZFJKUlBOcUpGbmNhZUNyb1JlMkV2UDRuTkZvSmlfcEtLRXhLaEczamxaaEdQdDFFcXVVVlctSHM4?oc=5"
           }
         ]
       },
@@ -89,101 +117,69 @@ window.PANEL_DATA = {
       },
       {
         "seat": "뉴스",
-        "title": "한국전력 공공감사 대상 수상",
-        "easy": "한국전력 감사실이 공공감사 분야에서 최고상과 대상을 잇달아 받았는데요. 인공지능 기반의 감사혁신 성과를 인정받았다는 말이에요. 상을 여러 개 받으면서 공공기관 최초로 3년 연속 대상이라는 기록도 세웠거든요. 쉽게 말하면 인공지능 기술로 감사 업무를 효율적으로 바꾼 성과가 높게 평가받았다는 겁니다.",
+        "title": "한국전력 감사실 공공감사 2관왕",
+        "easy": "한국전력 감사실이 감사인대회와 감사성과 콘테스트에서 나란히 대상을 받았는데요, 인공지능을 활용한 감사혁신 성과를 인정받았다는 겁니다. 공공분야 감사에서 최고상을 연이어 수상한 셈이에요. 쉽게 말하면 한전이 AI를 도입해 감사 역량을 높였다고 보입니다.",
         "score": 0.55,
         "macro": [],
         "n": 4,
         "arts": [
           {
+            "t": "[공사 Pick] 한국전력·LH, AI 감사혁신 최고상과 청년 임차인 신용가점 지원",
+            "s": "라이센스뉴스",
+            "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sajU1azBReEp1RmRoM19ZMzlRN21BYVg2OHN3NTA5dmVDQkR1eFRUMWVzbjRkX21KdHVuZXAtVkN1cnZrWGFmc2JyTlpQV3g5eHJnclE5YnRuNVg0LXhLZlBfaU5hcTdpR1pZ?oc=5"
+          },
+          {
+            "t": "한국전력 감사실, 감사인대회·감사성과 콘테스트서 나란히 대상",
+            "s": "팍스경제TV",
+            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKZVRQSS1zVG0zTEdHTGNrc3c5cWVmUjRFSHl6TEZUdGRJbmJsLXZyM3dGcDduSDdkQ0xpRVV3eExSWjNQRVd0X3hxRmdnZU9YTDQzemV5NkxUcmVRajM5SDV0VG5LcWs?oc=5"
+          },
+          {
             "t": "한국전력 감사실, 공공감사 분야 최고상 연이어 수상",
             "s": "일간투데이",
             "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40Zmo1ZzBTUW5Cc0V1ZXd3NVZMMENnWjlYQWZoVXVUN1BIaUMySHhDdHlfUkdzX0FKTGhxNXhFcEVMdlp0YWZLMmR3SzZMVTl1MUVxUnNGUjl3Y2VTNXpYU3hlU0pTOXNITy1v?oc=5"
-          },
-          {
-            "t": "한전, 공공기관 최초 감사원 3년 연속 대상…AI 통했다",
-            "s": "에너지안전신문",
-            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwZTM5QjNqajBSeEwzZlhNTjFSMm56SHRtSHhreTVRMU5mcEhrV0VOWEExWmkxNXNYRG1TM0l5dGtBVnZ1Wmdqd2hhMHduQzhDZTZHQjVqYWN3eUdoank2LTZoNE8?oc=5"
-          },
-          {
-            "t": "한전, 공공감사 분야 잇단 대상 수상…AI 기반 감사혁신 성과 인정",
-            "s": "파이낸셜신문",
-            "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9UWktpMXZTQUt2bGVaY2xtcG14N29oY3pIQzh4LVFwWnFvUVBvZ0NocEh1c21uUWRDMHZCU2VuY19ER2JzNXVVbHNnWGVFYWVtR19laEJsRXN5ZHZSM0h4N29EazR3MDZyVHMw?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "LNG 열병합발전 1.3GW 입찰 추진",
-        "easy": "정부가 1.3기가와트 규모의 엘엔지 열병합발전소 신규 사업자 찾기에 나섰는데요. 전력수급 안정과 무탄소 전환을 위한 입찰을 내년 1월에 추진한다는 말이에요. 전력 시장에서 중요한 시험대가 될 것으로 보이거든요. 쉽게 말하면 안정적인 전력 공급을 위해 새로운 발전소 건설 입찰 공고를 낸다는 겁니다.",
-        "score": 0.5,
-        "macro": [],
-        "n": 3,
-        "arts": [
-          {
-            "t": "정부, 1.3GW 규모 LNG 열병합발전소 입찰 추진…내년 1월 공고",
-            "s": "페로타임즈",
-            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAtSjNCUVEyMTJpOXV4dV9uZjhPY0pxMTdkRFZ6a201WjVYeTJkV0M3bHJHVzNRR21SbGdUSWJjR2h6SWx3eUFxZFdyNmhtQ0FvZmRKbHZVa0NOWDhLd05BTVZGcENqekEtWFZaWA?oc=5"
-          },
-          {
-            "t": "기후부, LNG 열병합발전 1.3GW 신규 사업자 찾는다… 내년 1월 입찰",
-            "s": "디스커버리뉴스(DISCOVERYNEWS)",
-            "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1FckozclBuazMxbnBYbDM3RVNrbFN3djlGRkJiSmxvaDBHaVl4cFJLb09OX3VKWmphek03MDM0YXZEOTlhUmMzQmllYnlPVl96aFJUcEhKSTJSZDF0aTRsSWJyLUlvandYbGhEVDFLUjhCZw?oc=5"
-          },
-          {
-            "t": "[분석] LNG 열병합발전 1.3GW 경쟁입찰…전력수급 안정·무탄소 전환 시험대",
-            "s": "에너지데일리",
-            "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE9UbTd5MHRSUVI2NHRpMnJ6dGpEMEhBcXo3S0g4ajNzVUt6c0FRQVEtOVBoZ0RjN3d3YmpJSlZzbHludTBycU5yMTJqd2txcW0xVTlOSXZUMWpzbEhrZEl4MmgzVHhzUmwxLTF2S3hoU2hTQQ?oc=5"
           }
         ]
       },
       {
         "seat": "거시",
-        "title": "미·중 관세 휴전 속 반도체 갈등",
-        "easy": "미국과 중국이 관세 휴전 연장을 앞두고 회동을 가졌는데요. 무역 긴장은 완화됐지만 반도체 수출 통제는 계속 유지되고 있다는 말이에요. 국가 안보를 우선으로 두면서 견제가 이어지고 있거든요. 쉽게 말하면 관세 문제에는 합의를 보면서도 반도체 분야에서는 팽팽한 신경전이 계속된다는 겁니다.",
-        "score": 0.5,
-        "macro": [
-          "관세"
-        ],
-        "n": 3,
-        "arts": [
-          {
-            "t": "마이애미 도착한 시진핑…관세 휴전에도 '반도체 전쟁'은 계속?",
-            "s": "머니투데이",
-            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mR0poN3hURTVZVGNidDk5ZlRycTl0V1RQR1E5VHF4dmNIbkNMei1nanhLSGdGdDg5V05SeXNNckJtOGNOZURXemJibGx5SVctNDRQWE5yejdwZHVjX1hZd2NXV1Nybzh60gFuQVVfeXFMUDFhVmVjYk5LcXJrMGQ5Q0hyT19faHN5RDdsZG1LNWdDbUxkS2pKRTdudUgzSUwybklDRmhpOTJvTHVwS0lRQUI5NktDbnA1OHNaYzMzZG1LdVdaOHNRQnhOdllRbE9QVkJHdkhmZVE?oc=5"
-          },
-          {
-            "t": "미중 관세 휴전 연장 기대 속 반도체 견제…삼성·SK, G20 촉각",
-            "s": "뉴스토마토",
-            "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QUWNxYTF2SHdlZVo2NFBWSVBKTFY4TEIyVkZIcEdzOVhDNmlldko2WTZBOVIwVmRqY2Fqa3MyalhQOFphTzhTRExFZllYR256NUhBV2hWeHlONHljMDlCLQ?oc=5"
-          },
-          {
-            "t": "엔비디아에 발목 잡힌 미·중, 15일 회동…무역 휴전 연장 험로",
-            "s": "헤럴드경제",
-            "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jZ1FaaVAwQmoxT3Q4azdSZWhRZnZRemR2NXFWU3I0Nlo0bmwtQ0txem8tRTlZVXpfMy1LbUJ4bmQwa3o4VlM2WkhqLVVUTHNKNTUtd21R?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "거시",
-        "title": "[이슈PICK+] 글로벌 긴축에 마통 금리 8% 육박···증시 열풍에 잔액은 증가",
+        "title": "美 연준 금리 두 번 올렸는데…10년물 국채금리는 되레 하락",
         "easy": "",
-        "score": 0.2,
+        "score": 0.1,
         "macro": [
+          "국채",
           "금리",
-          "증시"
+          "연준"
         ],
         "n": 1,
         "arts": [
           {
-            "t": "[이슈PICK+] 글로벌 긴축에 마통 금리 8% 육박···증시 열풍에 잔액은 증가",
-            "s": "인베스팅 주식",
-            "u": "https://kr.investing.com/news/stock-market-news/article-2208677"
+            "t": "美 연준 금리 두 번 올렸는데…10년물 국채금리는 되레 하락",
+            "s": "뉴시스",
+            "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA2Q2VZMVFVUVNXSzRYUHNZSTFCU0MtNnVkZnN1YXE1dzFTRFQwZzhJczBfcHFIRXpCS2xULV9PWU5WYWFJNWpRckwzY2ZoZGRWSEZPYi1YcFlIYlhpV2paa9IBeEFVX3lxTE04TlVsVzk0VXczUlloMFRYSW9XdUozSjJpVFItQjBYaTBia3lsQl9yeFhENlNKcGZzelVkLU5vY2lZTkFtNTR4ZHdvVUlLSkFDMEU0NmFFNEhNZy0wZHdPaF94b21xSU9nOXJvbjg2RE5yLTRwSmtmVw?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "거시",
+        "title": "美 기준금리 두 차례 올렸는데 국채금리 하락...연준 ‘과잉 긴축’ 우려",
+        "easy": "",
+        "score": 0.1,
+        "macro": [
+          "국채",
+          "기준금리",
+          "연준"
+        ],
+        "n": 1,
+        "arts": [
+          {
+            "t": "美 기준금리 두 차례 올렸는데 국채금리 하락...연준 ‘과잉 긴축’ 우려",
+            "s": "메트로신문",
+            "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wOEZVVlUtZTBZZmhHLTZ1N0pIbm82dkxUNGVFeGhhdVdrdGM0Z0cyNmdMNjhmX3ZCTlVQUnFsUHBBRHNqZUJuaFN3WFoxSlp4cUx3cXlkWC13VWhzdHpTaQ?oc=5"
           }
         ]
       }
     ],
-    "source": "v2_secretary/결과/갱신/2026-12-14_1206.json"
+    "source": "v2_secretary/결과/갱신/2026-12-14_1606.json"
   },
   "flows": {
     "day": "2026-12-14",
@@ -1902,14 +1898,14 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-14",
-      "start": "2026-12-14 12:06:55",
+      "start": "2026-12-14 16:06:21",
       "by": "github",
       "where": "GitHub",
       "mode": "refresh",
       "flows_retry_exit": 0,
       "indicators_refresh_exit": 0,
-      "end": "2026-12-14 12:09:20",
-      "secs": 145,
+      "end": "2026-12-14 16:08:39",
+      "secs": 138,
       "exit": 0,
       "calls": 2,
       "result": "ok"
@@ -9719,12 +9715,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 2번 · 장부 새 줄 5개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 14.5초",
+        "line_out": "내보냄: 오늘 받기 3번 · 장부 새 줄 9개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 14.5초",
         "metrics": {
-          "in": 2,
-          "out": 5,
+          "in": 3,
+          "out": 9,
           "calls": 0,
-          "secs": 27.0,
+          "secs": 39.0,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -10199,9 +10195,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 536초 · AI 24콜 · ok · 그 뒤 낮 갱신·지표만 1번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 536초 · AI 24콜 · ok · 그 뒤 낮 갱신·지표만 2번",
         "metrics": {
-          "in": 2,
+          "in": 3,
           "out": 1,
           "calls": 24,
           "secs": 536.0,
