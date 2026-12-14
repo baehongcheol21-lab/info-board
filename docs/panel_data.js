@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-14",
-  "generated_at": "2026-12-14 19:39:51",
-  "made_iso": "2026-12-14T19:39:51+09:00",
+  "generated_at": "2026-12-14 21:11:49",
+  "made_iso": "2026-12-14T21:11:49+09:00",
   "freshness": {
     "lines": [
       "모델 감시: 새 모델 이름 gemini-4-caching-pricing-changes, gemini-nano-banana-3, gemini-omni-flash-deprecated-models, gemini-transcribe-1, gemini-transcribe-live-1 · 단종·전환 말 든 줄 29개 (2026-12-14 확인 — 결과지 아래쪽)"
@@ -12,91 +12,90 @@ window.PANEL_DATA = {
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
   "refresh": {
-    "tag": "1606",
-    "made_iso": "2026-12-14T16:06:22+09:00",
-    "new": 477,
-    "news_new": 332,
+    "tag": "2108",
+    "made_iso": "2026-12-14T21:08:52+09:00",
+    "new": 531,
+    "news_new": 369,
     "calls": 2,
     "error": "",
     "times": [
       "1206",
-      "1606"
+      "1606",
+      "2108"
     ],
     "picks": [
       {
         "seat": "뉴스",
-        "title": "미국 기준금리 인상과 은행주 약세",
-        "easy": "미국 연방준비제도가 기준금리를 올렸는데도 국내 은행주가 약세를 보였는데요, 경제 성장 둔화에 대한 우려가 겹쳤기 때문이라는 말이에요. 금리가 올랐는데도 주가가 내린 셈입니다. 쉽게 말하면 금리 인상 효과보다 경기 둔화 우려가 더 크게 작용했다고 보입니다.",
-        "score": 0.7,
-        "macro": [
-          "기준금리"
-        ],
-        "n": 6,
-        "arts": [
-          {
-            "t": "기준금리 인상에도 은행주 약세…\"경제성장에 대한 우려 과도\"(종합)",
-            "s": "연합뉴스",
-            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01VGZuT2VHLVJyN1dtUnJqYU0wZU5vZm41Z1NsSFhZNXVoSHlXeFgxU05NVmpJU0EwVXhacnJJckotZzE2TkhjWGgzVm9TUl9ic2p0aG5wZkcxbjA?oc=5"
-          },
-          {
-            "t": "연준 기준금리 인상에 국내 은행주 급락",
-            "s": "데일리바이트(DAILY BYTE)",
-            "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTWY5Y2FVbWpmSWVqMHdtWm9tbzJrZTNLTUdVWGNtWXZ4VlduSHMzVThDOWVoNks5emZ4bFM0cGpOaXA3X0hXdU13MDdmcXk5MUhVTEExeFozMmMwTkhpU2FDSy1USXEwcG1ZNXF1MGxZQ1hFZXNxRDU5S0dtMTloN3F4OFc4bmx3bDlPLXhtNlgxWU1STVE?oc=5"
-          },
-          {
-            "t": "한미 금리 인상에도 은행주 약세…경기 둔화·자본규제 부담",
-            "s": "산경투데이",
-            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4MFlBcExaSUxIS1Fkcy03eVhpd2pTOHEwRm9QS0dUTXM4dDA4U1VjcDZndFdHMFkwOFNyVmpFcUJkVGh6X3V4WGZkcmNtVVRXdzJHOXByMkx3bUJ2MHlobFdSNkdRcWxkMXIxMHU1ckfSAXRBVV95cUxQZlc0RmU2SkUwa29jMGs3cWtmQXJ3aWI3WGJ1bWpKX0RBMFlKLUJ5aE1qUnJDUlo4TExUdTVGY3BCOWJTcVRPN0tDNHUyUElPOXhObnFGQV8yNzRCbk80S0RrMVZGRktoTm8yRFR6R3FNcm1saw?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "삼성전자 HBM 점유율 추격",
-        "easy": "삼성전자가 3분기 글로벌 HBM 점유율 35%를 기록했는데요, SK하이닉스와의 격차가 9%포인트로 좁혀졌다는 말이에요. 그동안 독주하던 SK하이닉스를 삼성전자가 매섭게 추격하고 있는 셈입니다. 쉽게 말하면 두 회사 사이의 점유율 차이가 한 자릿수로 줄어들었다고 보입니다.",
-        "score": 0.65,
+        "title": "충북 송전선로 제도개선 건의",
+        "easy": "충청북도가 한국전력에 송전선로 지중화 확대와 입지선정 절차 개선 등을 건의했습니다. 송전탑은 지역에 세워지는데 부담은 주민이 진다는 불만이 커졌기 때문인데요, 주민 참여를 늘려야 한다는 목소리가 높습니다.",
+        "score": 0.6,
         "macro": [],
-        "n": 4,
+        "n": 7,
         "arts": [
           {
-            "t": "삼성전자, 3분기 글로벌 HBM 점유율 35% 기록… SK하이닉스와 격차 ‘9%p’로 축소",
-            "s": "산경일보",
-            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qd1JjWWZFYklPV01MRGs5YzNmQXdqLVN4SWotT2RIZ2oyQzlmVTg2UVlwS1kwRUUtQkZoNFJub21UOHRheHcwX3psdGxGR1lrTVRIWHhqVGZIN0Q2VlhPSER2ZkNZWGlHYkQxdjgtSlI?oc=5"
+            "t": "충북도, 한전에 송전선로 지중화 확대 건의",
+            "s": "동양일보",
+            "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5BOWVSbGVFR0R2ZGpndXNJWV9TaEV3V3ZpMndyWWRBekZyWHRaR0ViVzBzVnJOUUpwZFFEczZmdUphUVBJZkhZRG83bWhQSGNpR3FqRjR1VW5mRmVuaXBzX0h0Skx4RUtFcXI0?oc=5"
           },
           {
-            "t": "삼성전자, 글로벌 HBM 점유율 35%로 확대…SK하이닉스와 격차 9%p로 좁혀",
-            "s": "뉴스인",
-            "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfbnRIZHRIWFVEcFVGRTd5U1FtUUtpc1NrYkFIV3ZscjlYd3pkNVcyTGQxdUU0SXpfMXZLT2ktcjFpMXpCWTd0cHVMXzFOQkNxTDJyU3RhZkNOSFgtbU9VdG1yMTRzYTNlc2xz?oc=5"
+            "t": "충북도, 한전에 국가기간 전력망 구축 제도개선 건의",
+            "s": "충청투데이",
+            "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE96NkR2QmxTZVVaVlFYck9kYW1VX3RrVWJ6YVo5TnFtcC1Hc3hXd2pIX1dEQ0ktZUdvOU9HWUxkUVNpcjVEYk5CM3JzcEdLYTVnN0NfYlNMWU9CQnhFZWxvRkxHcU43eXRUMThsMER3?oc=5"
           },
           {
-            "t": "한 자릿수로 좁혀진 HBM 격차…삼성전자 매서운 추격",
-            "s": "비즈워치",
-            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zTVZHZkZheU5xX0Q4TGg5Z1M0cjJUWU1VVE9IMVFRNk5SeEtyVXBYR09Hd0k3Tnc0QzBMOHlRSl9JMDlhWEZrSUVKaGlwelFOU0VTaXhxaktDTS02NXVhMjRGRG5xelRZVkhBWA?oc=5"
+            "t": "이재한 충북도 정무특보 “국가 전력망 구축, 주민 참여 늘려야”",
+            "s": "아이뉴스24",
+            "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1PbVlBa1h1NUR1c2FybC1wVmo5WFItOE1CeTJJTGFMMkhuaXJvQVB0VU9pNXNvNXRITGNHSXRUbHhabnc4ekZwS3NNMDQ?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "충북도 전력망 제도개선 건의",
-        "easy": "충북도가 한국전에 국가기간 전력망 제도 개선을 건의했는데요, 송전선로 구축 과정에서 주민 동의와 피해 지역 보상을 강화해 달라는 요구라는 말이에요. 송전망 갈등에 제동을 걸고 입지선정 절차를 손질하자는 겁니다. 쉽게 말하면 전력망 건설 때 주민 소득과 보상을 늘려야 한다는 목소리라고 보입니다.",
+        "title": "삼성전자 스마트글라스 반입",
+        "easy": "삼성전자가 반도체 사업장에서 스마트 안경 반입을 제한하거나 조건부로 허용하는 조치를 추진하고 있습니다. 산업기밀 유출을 막기 위한 조치인데요, 쉽게 말하면 보안을 강화하겠다는 겁니다.",
         "score": 0.6,
         "macro": [],
         "n": 6,
         "arts": [
           {
-            "t": "충북도, ‘국가기간 전력망 구축 제도개선’ 한전에 건의",
-            "s": "청주일보",
-            "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5fbG8yOVlkYlFqaGJzdEgySmNRMWZRX1NILWp1bVRnSkdaTXdIcXYwLUNrR0s4T0VBaFhyVnp3b2lmbVcwYk81eWZUQ21sUmUzYmxKQjVBdXV5X0dRazl2U3BYZW8wa2M2R3BN?oc=5"
+            "t": "삼성전자 반도체 부문, 스마트 안경 사내 반입 제한…산업기밀 유출 우려",
+            "s": "조선일보",
+            "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTHZwZFBRTnF3SWFsSUdONng5NnMySkc4MTE3RE40Yl9teDdkbUx1WUllRGJVRmhORHVFeXowYVVIU012aHY4RWtqYXdEbzNWT0NKSzJ2aDhsdXRxenYtSmg2d05nNTM5WjMtUEdNcDJGTjVKcURSci1YY09rNS1VZVpLSQ?oc=5"
           },
           {
-            "t": "충북 송전망 갈등에 제동…‘입지선정 절차’ 전면 손질 촉구",
-            "s": "공뉴스",
-            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBncTByVmVPYjZVdmNiNWhPTE8xM2JhQlNENWJpQWRNb3IzQW1lVC1wajFVRjRxX0JWOFlUZlRkQjhJY0VGdEVGWHo3eTlhaUl4YnM3c3BZdzJzN0ZnT3FMTkJ2WlBJZ21NUjRXbw?oc=5"
+            "t": "삼성전자 반도체, 스마트글래스 조건부 반입 허용 추진",
+            "s": "뉴스토마토",
+            "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rS3dwNE00WWJ5RGswSV9CTEoxSE5qZnI1aENjVXJCS2FETnl3UUp2emRSTXNtNFZDS0QwcWNLeFRscTB4WHVGNklEcW8yV2tBM0w1MjJlWTZZZ3djWlJGag?oc=5"
           },
           {
-            "t": "충북도, 송전선로 구축 제도 개선 요구…\"피해지역 보상 강화\"",
-            "s": "뉴스1",
-            "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MTjlNMlFieWNJY2NSem9DWmlYMGNVN2xlU1ozOWkyZFJKUlBOcUpGbmNhZUNyb1JlMkV2UDRuTkZvSmlfcEtLRXhLaEczamxaaEdQdDFFcXVVVlctSHM4?oc=5"
+            "t": "삼성전자 반도체 부문 ‘스마트글라스’ 보안 강화",
+            "s": "문화일보",
+            "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBBeVVEOWl1RWZ1YzFlZGpSZUxSeVo5NFIzaDFBajhqVjMtcEd5TnJlRk0zc2Vpc0thb2FyNlNlVHdUdDhCV1M1MzlacG5JLVBS?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "한국전력기술 AI 혁신대상 수상",
+        "easy": "한국전력기술이 망분리 환경에서 자체 개발한 인공지능(AI)으로 업무 혁신 성과를 인정받아 감사원 대회 등에서 공공기관 최초 3년 연속 대상을 수상했습니다. 외부 AI를 쓰기 어려운 원전 설계 현장에서 '일하는 AI'를 구현했다는 평가를 받았습니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 6,
+        "arts": [
+          {
+            "t": "한국전력기술, ‘대한민국 인공지능 혁신대상’ 3회 연속 수상",
+            "s": "김천신문",
+            "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE93MTdhSjBjTlFQSm5XUlhQSkVHbzl5QnFyaTVmZVBnM2JERWxMalE5ZlhPOVBDTDBSSEZNTWxCYk1BMl95TEdMWVJjNWNERXI3RGgxUA?oc=5"
+          },
+          {
+            "t": "외부 AI 못 쓰는 원전 설계 현장... 한국전력기술, 자체 AI로 혁신대상 3연속 수상",
+            "s": "한국일보",
+            "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qNVRaXzZDZGFQcnZEeUFCVHc0Z2VsdEhsdGVtRXptczFXR0VaaDlkYnppQzRubUtqNThJUHNMWkNzRmNBVGNKcm1faHloV1JlbVlvR3QzLU5fd1JrSlN2c0NCcFRlNGlXcDM4V2NxLXdBdGfSAXNBVV95cUxPajVUWl82Q2RhUHJ2RHlBQlR3NGdlbHRIbHRlbUV6bXMxV0dFWmg5ZGJ6aUM0bm1LajU4SVBzTFpDc0ZjQVRjSnJtX2h5aFdSZW1Zb0d0My1OX3dSa0pTdnNDQnBUZTRpV3AzOFdjcS13QXRn?oc=5"
+          },
+          {
+            "t": "한국전력기술, ‘일하는 AI’ 구현 공로 인정받아 기노위원장상 수상…‘3회 연속’ 금자탑",
+            "s": "에너지플랫폼뉴스",
+            "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9uLTUxdnIzWVljc3huUDhSdkF6bFpUS0JaU3Z5NUw0bGVPTVhUTUhqT1ZKZkQ2b0NaYm9zUDNrZVo5VHlLMlFFYWxpU2I0Z3FOZzVlc3BUNHNCdWZNV0hqZEdFaVc5NURBTFdzOGdR0gFwQVVfeXFMTWZUYU5TVVJHaVZKOVRTeGY2TmY1Nk9RWjV3ZFdPU1ZNWWJvSGxPZ1hqNC04UTRFM25xeUNRV2pka1cydW04Y3hibVlTUzlYcHFuY1IwalNJaEN3QmQzM3J4MVI2VC1INDVqLVBjdG95Wg?oc=5"
           }
         ]
       },
@@ -117,26 +116,43 @@ window.PANEL_DATA = {
       },
       {
         "seat": "뉴스",
-        "title": "한국전력 감사실 공공감사 2관왕",
-        "easy": "한국전력 감사실이 감사인대회와 감사성과 콘테스트에서 나란히 대상을 받았는데요, 인공지능을 활용한 감사혁신 성과를 인정받았다는 겁니다. 공공분야 감사에서 최고상을 연이어 수상한 셈이에요. 쉽게 말하면 한전이 AI를 도입해 감사 역량을 높였다고 보입니다.",
-        "score": 0.55,
+        "title": "전력시장 운영·감시 분리 추진…전기요금 결정권 놓고 국회·정부 이견",
+        "easy": "",
+        "score": 0.6,
         "macro": [],
-        "n": 4,
+        "n": 1,
         "arts": [
           {
-            "t": "[공사 Pick] 한국전력·LH, AI 감사혁신 최고상과 청년 임차인 신용가점 지원",
-            "s": "라이센스뉴스",
-            "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sajU1azBReEp1RmRoM19ZMzlRN21BYVg2OHN3NTA5dmVDQkR1eFRUMWVzbjRkX21KdHVuZXAtVkN1cnZrWGFmc2JyTlpQV3g5eHJnclE5YnRuNVg0LXhLZlBfaU5hcTdpR1pZ?oc=5"
+            "t": "전력시장 운영·감시 분리 추진…전기요금 결정권 놓고 국회·정부 이견",
+            "s": "에너지경제신문",
+            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CTWRkZFhnRXZWWnV0Qk8xX25yU0s0T2NOUk1PLUE3R01mbU0yWThrdEpjeUprSXA1VHlBa2wyMXFuTmRucl9QU3N4dnYxSUY2TE14ZHdZU1RuTmc?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "거시",
+        "title": "한국은행 국내산 금 첫 매입",
+        "easy": "한국은행이 국내에서 생산된 금 350kg을 사들였습니다. 실물 금 매입은 2013년 이후 13년 만에 처음인데요, 금 매입 경로를 다변화하겠다는 의도로 풀이됩니다.",
+        "score": 0.15,
+        "macro": [
+          "한국은행"
+        ],
+        "n": 3,
+        "arts": [
+          {
+            "t": "한은, 국내 생산 금 350㎏ 첫 매입…13년만에 실물 금 매입",
+            "s": "연합뉴스 경제",
+            "u": "https://www.yna.co.kr/view/AKR20261214158900002"
           },
           {
-            "t": "한국전력 감사실, 감사인대회·감사성과 콘테스트서 나란히 대상",
-            "s": "팍스경제TV",
-            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKZVRQSS1zVG0zTEdHTGNrc3c5cWVmUjRFSHl6TEZUdGRJbmJsLXZyM3dGcDduSDdkQ0xpRVV3eExSWjNQRVd0X3hxRmdnZU9YTDQzemV5NkxUcmVRajM5SDV0VG5LcWs?oc=5"
+            "t": "“국내 생산 금 350㎏ 첫 매입”…한은, 13년만에 실물 금 매입",
+            "s": "매일경제 경제",
+            "u": "https://www.mk.co.kr/news/economy/12233962"
           },
           {
-            "t": "한국전력 감사실, 공공감사 분야 최고상 연이어 수상",
-            "s": "일간투데이",
-            "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40Zmo1ZzBTUW5Cc0V1ZXd3NVZMMENnWjlYQWZoVXVUN1BIaUMySHhDdHlfUkdzX0FKTGhxNXhFcEVMdlp0YWZLMmR3SzZMVTl1MUVxUnNGUjl3Y2VTNXpYU3hlU0pTOXNITy1v?oc=5"
+            "t": "한은, 국내 생산 金 첫 매입",
+            "s": "매일경제 경제",
+            "u": "https://www.mk.co.kr/news/economy/12233977"
           }
         ]
       },
@@ -158,28 +174,9 @@ window.PANEL_DATA = {
             "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA2Q2VZMVFVUVNXSzRYUHNZSTFCU0MtNnVkZnN1YXE1dzFTRFQwZzhJczBfcHFIRXpCS2xULV9PWU5WYWFJNWpRckwzY2ZoZGRWSEZPYi1YcFlIYlhpV2paa9IBeEFVX3lxTE04TlVsVzk0VXczUlloMFRYSW9XdUozSjJpVFItQjBYaTBia3lsQl9yeFhENlNKcGZzelVkLU5vY2lZTkFtNTR4ZHdvVUlLSkFDMEU0NmFFNEhNZy0wZHdPaF94b21xSU9nOXJvbjg2RE5yLTRwSmtmVw?oc=5"
           }
         ]
-      },
-      {
-        "seat": "거시",
-        "title": "美 기준금리 두 차례 올렸는데 국채금리 하락...연준 ‘과잉 긴축’ 우려",
-        "easy": "",
-        "score": 0.1,
-        "macro": [
-          "국채",
-          "기준금리",
-          "연준"
-        ],
-        "n": 1,
-        "arts": [
-          {
-            "t": "美 기준금리 두 차례 올렸는데 국채금리 하락...연준 ‘과잉 긴축’ 우려",
-            "s": "메트로신문",
-            "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wOEZVVlUtZTBZZmhHLTZ1N0pIbm82dkxUNGVFeGhhdVdrdGM0Z0cyNmdMNjhmX3ZCTlVQUnFsUHBBRHNqZUJuaFN3WFoxSlp4cUx3cXlkWC13VWhzdHpTaQ?oc=5"
-          }
-        ]
       }
     ],
-    "source": "v2_secretary/결과/갱신/2026-12-14_1606.json"
+    "source": "v2_secretary/결과/갱신/2026-12-14_2108.json"
   },
   "flows": {
     "day": "2026-12-14",
@@ -1898,14 +1895,16 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-14",
-      "start": "2026-12-14 19:39:31",
+      "start": "2026-12-14 21:08:52",
       "by": "github",
       "where": "GitHub",
-      "mode": "indicators",
-      "end": "2026-12-14 19:39:51",
-      "secs": 20,
+      "mode": "refresh",
+      "flows_retry_exit": 0,
       "indicators_refresh_exit": 0,
-      "calls": 0,
+      "end": "2026-12-14 21:11:48",
+      "secs": 177,
+      "exit": 0,
+      "calls": 2,
       "result": "ok"
     },
     "last_auto_run_source": "v2_secretary/data/auto/runs.jsonl",
@@ -9713,12 +9712,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 6번 · 장부 새 줄 10개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 14.5초",
+        "line_out": "내보냄: 오늘 받기 7번 · 장부 새 줄 10개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 14.5초",
         "metrics": {
-          "in": 6,
+          "in": 7,
           "out": 10,
           "calls": 0,
-          "secs": 99.6,
+          "secs": 121.0,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -10193,9 +10192,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 536초 · AI 24콜 · ok · 그 뒤 낮 갱신·지표만 5번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 536초 · AI 24콜 · ok · 그 뒤 낮 갱신·지표만 6번",
         "metrics": {
-          "in": 6,
+          "in": 7,
           "out": 1,
           "calls": 24,
           "secs": 536.0,
