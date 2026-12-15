@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-15",
-  "generated_at": "2026-12-15 16:08:20",
-  "made_iso": "2026-12-15T16:08:20+09:00",
+  "generated_at": "2026-12-15 21:10:46",
+  "made_iso": "2026-12-15T21:10:46+09:00",
   "freshness": {
     "lines": [
       "모델 감시: 새 모델 이름 gemini-4-caching-pricing-changes, gemini-nano-banana-3, gemini-omni-flash-deprecated-models, gemini-transcribe-1, gemini-transcribe-live-1 · 단종·전환 말 든 줄 29개 (2026-12-14 확인 — 결과지 아래쪽)"
@@ -12,172 +12,191 @@ window.PANEL_DATA = {
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
   "refresh": {
-    "tag": "1606",
-    "made_iso": "2026-12-15T16:06:20+09:00",
-    "new": 448,
-    "news_new": 352,
+    "tag": "2108",
+    "made_iso": "2026-12-15T21:08:56+09:00",
+    "new": 539,
+    "news_new": 357,
     "calls": 2,
     "error": "",
     "times": [
       "1206",
-      "1606"
+      "1606",
+      "2108"
     ],
     "picks": [
       {
         "seat": "뉴스",
-        "title": "한화오션·한국전력기술 부유식 원전 개발",
-        "easy": "한화오션과 한국전력기술이 손을 잡고 소형모듈원자력을 탑재한 부유식 원자력 발전선 공동개발에 나섰습니다. 바다 위에 원전을 얹어 해양 SMR 시장진입 속도를 높여 보겠다는 건데요, 그게 뭔 소리냐면 차세대 원전 기술을 해양 인프라에 접목해 탈탄소와 전력난을 동시에 해결하겠다는 말이에요. 쉽게 말하면 바다 위 원전이라는 새로운 시장을 선점하기 위한 도전인 셈입니다.",
+        "title": "한화오션·한전기술 해양 SMR 개발",
+        "easy": "한화오션과 한국전력기술이 바다 위에서 원자력 발전을 할 수 있는 해양 SMR(소형모듈원전)을 공동 개발하기로 했습니다. 이는 데이터센터 등에서 늘어나는 전력 수요에 대응하기 위한 것으로, 양사는 '반디'라는 모델을 기반으로 사업화를 추진할 계획입니다.",
         "score": 0.8,
         "macro": [],
-        "n": 10,
+        "n": 7,
         "arts": [
           {
-            "t": "한화오션, 한국전력기술과 부유식 원자력 발전선 공동개발 '맞손'",
-            "s": "전자신문",
-            "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5wQS1tNndIVUZ4RjBiNTRIeXM2ZVp1Q0M5eC1fODNBaXd3em1XRndKVFU4OUg4bENZM3I5ZGZZclIyUXdsaFN4S25wc25DZw?oc=5"
+            "t": "배 위에 SMR 얹는다 … 한화오션·한전기술 '바다 위 원전' 공동개발",
+            "s": "뉴데일리 경제",
+            "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTFByYlJaV3RmVF9zZU1OSVVnazdrelhGNVNIV2lsX3Njc01LanpJWFJTX0NXLUtTRkNUbFQyN19HaWdVelBuSjRZMnFlRkFUR3M0bG1XWG9tN2ZxSGJzcjNjajlPeTlQY0hCZTcyUXdaeUU5dEtrQmlJUEU3QdIBgAFBVV95cUxQNTR0ZkJTR3g0WHEwRXFNaUtxUEZ5bk0xdnRncHZMM0EzejZJUThncTI3MEtTSTJrWkhEVlRjT19iUTd5dmI2c2Z4bWNkcEtfMDBHWTRPNEoyYTNFdkVLSVI3SFMzay0wSXlMbnJLajJTTlYtcDZNWEZjRC0yV2s0OA?oc=5"
           },
           {
-            "t": "한전기술·한화오션, ‘부유식 원전’ 공동개발 맞손",
-            "s": "이투데이",
-            "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5HNHJKNEN3b21xbFFqS0xNQURSYkc0S29LMTU5ZUtVRUxFWDFXaUl6RktBQW92M1VTWWw3TFRjVzFwa1h2VEx3VTVDZFowOEZGa0lXbQ?oc=5"
+            "t": "한전기술, 해양 SMR ‘반디’ 실증 기반 다진다…한화오션과 맞손",
+            "s": "이코노미톡뉴스",
+            "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1SRmktQlZxaTFEMm5CUkpLOTZpS21vbGhfU3dLR2F4LVpONzdhM2xFVXdRaEg5TFVwVGQwdkpWLTgxcGxHODhxNzk1ZVdSaXFFZHkzaDdvNTA5NFI5TDJLbE5qY3EtQXhydTUySThB?oc=5"
           },
           {
-            "t": "Hanwha Ocean, KEPCO E&C to jointly develop floating nuclear power plant",
-            "s": "Yonhap News Agency",
-            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKMjZKMmZiS1h0U0dVcWdDaVlBNWR0eWRHaU9GYXNmYkRUM1llR1VsdUdZbGtDdUxCdDBHYWM4WERFekdHcmttd01YRVRNSFJrNWtyUU5JLW95QQ?oc=5"
+            "t": "한화오션, 데이터센터 전력 수요 대응…‘해상 원전‘ 개발 나선다",
+            "s": "인사이트코리아",
+            "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1MOTIxSXY0ZG1QYWNQWVFkY2hMVG5fNjNTTk5jaWt5TXdIcnFtd0ZKTGp5a052anJkcWVpOVVPanVuREl2UFZING82V1dhdG1Jb01KMDA1d2tFM2ZaaDAxOGt5elJnZVpDVDE5akk4NDVFeEnSAXdBVV95cUxOaVlyaURqaGx3NmlCdGNtUF90V2dNUjNJMV81d3hUUVU2TUt1aVBzT1NFTXNTWGlWODlHOW9WTElVZlNDWVRZWnQ0TlYtc2xwRjhDdUEzWjd0ck02VGkwUzFab1ZGZDJzcU5WYUFqbHBFa2M1cVlFQQ?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "제주 전기차 배터리 가정용 ESS 실증",
-        "easy": "제주도에서 수명이 다한 전기차 사용 후 배터리를 모아 가정용 에너지저장장치로 활용하는 실증 사업이 진행됐습니다. 낮에는 태양광을 저장하고 밤에는 난방에 활용해 봤더니, 겨울철 전기요금을 49%나 절감할 수 있는 것으로 나타났는데요, 그게 뭔 소리냐면 버려지는 배터리를 재사용해 친환경과 난방비 절약을 동시에 잡는다는 말이에요. 장점은 가계 부담을 줄여주지만, 안전성 검증 등 과제도 남아 있다는 겁니다.",
+        "title": "미중 희토류 및 반도체 수출 통제",
+        "easy": "미국이 중국에 대한 반도체 수출 통제를 강화하는 가운데, 중국이 희토류 카드로 맞대응할 가능성이 제기되고 있습니다. G20 정상회의를 앞두고 양국 간의 무역 갈등과 기술 통제 논의가 긴장감을 높이고 있습니다.",
         "score": 0.6,
         "macro": [],
         "n": 6,
         "arts": [
           {
-            "t": "전기차 사용후 배터리, ESS로 재사용...제주 일반 가정 난방에 활용",
-            "s": "M이코노미뉴스",
-            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43UUphdlM0clFCelFScmVNdjlUM1NtSHQ4cGxCLV81eF9pemhQWXNNLWFrUEJoT0hmblA0S2wwVnpLNE0wSWhUaThWd3BGSmlNOFpmbW9ZX3pkNlBQM1dGRjIzaVVXTlk?oc=5"
+            "t": "대중 반도체 수출 허용 시사? 미중 회담 앞둔 트럼프 \"칩 통제 어려운 일\"",
+            "s": "한국일보",
+            "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBpS0tvR2hwSlBUTG82c3NUU0pEWkI2MXpEajRnVENwNE9KZzQ3UUI2RzJBZnJ0clFNbDd3S0JRSFc5emxYWHVLc0dfdWFBU3JxbERSZDZ1Wll4aklRTHlWMS03OTVQY1dpZ3RwMWx30gFzQVVfeXFMUG5zeWxoUUg1Q3FRTHdhcHpTcVNxenhKVm5kUTA0NjluNWlTRHJZa3pBQml3djJDTUFWeThjNVY3bEhrQjBYNVY0aWxVR29sdTJ6UlJDNGo1V2RLTmptOUlvQmpidUswa0hCVnlncmpjRXRnNA?oc=5"
           },
           {
-            "t": "낮엔 태양광 저장하고 밤엔 난방…제주서 전기차 배터리 실증",
-            "s": "매일경제 마켓",
-            "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5qZ241aGlpdlg1QmRDbmNTOUNDcGtvd2lLaGZac0JXTXhXRDBqbWxfX1liV1FxZkN1LU9NU3U3V2x4T3JZZkRhSGlwanpVZHgyOVE?oc=5"
+            "t": "중국 희토류 통제...엔비디아도 위협",
+            "s": "초이스경제",
+            "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE94X2dpNXFjZUlYVUw1SG1nUExhcURmTW1Pb1Jtdjdyd1Q3WFRWbmZRNDNzMzl1Zm9pdG5hbk95dGM0U0prd250UmpFZEFnQ0h0MkxTWjJJNFlxWHUtQlJobnNoeHJPaXE4SnVDVHhVWdIBc0FVX3lxTE0tU1oxdm5QQVItQ01JWU5WMGhmN2p4enN3MGsyMmpndmRUeldfU2tZS09xLU9rY1BMdUpwbEh1ejdpbWdTQzRhTWxNSVBKMGI0V3MwYmFCNDgxSUdYTVE3UUZTNHdsYnlfY3FDZU16SUtzSzQ?oc=5"
           },
           {
-            "t": "제주, 전기차 사용 후 배터리 가정용 ESS로 활용 실증",
-            "s": "아시아경제",
-            "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhNU5DaW10SHBtbTVpeHJ1azdXZVE5YVVoUUxHZGMwVGlLUGZ6dkNtbi15d2pWWFBlR3BqLW56aTBtdF91bWE3RnFPaTVvcmN0RXNHSVFfaE5YZVpBOTRzdg?oc=5"
+            "t": "美 반도체 수출통제 압박에… 中 ‘희토류 카드’로 반격 채비 [G20 정상회의]",
+            "s": "세계일보",
+            "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBfZ21WcFVxX19RcXJlLVJXWEtrRkZ6RGRiblJuamh5N0pnLWh3NFh3Zk1YR0c0Y05DRFkxdTNzMENxSFU4VTlza1pHZHhmWWFUZzBiWA?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "경기도교육청 학교 전기요금 진단 절감",
-        "easy": "경기도교육청이 학교 전기요금 진단 사업을 통해 연간 17억 원에 달하는 전기요금을 절감하겠다고 밝혔습니다. 물류센터나 학교 천장 등에서 새는 에너지를 스마트 센서 조명 등으로 잡겠다는 건데요, 뭔 소리냐면 불필요하게 낭비되는 예산을 줄이고 교육 재정의 효율성을 높이겠다는 말이에요. 장점은 공공 예산 아끼기지만, 추가적인 시설 투자 비용이 든다는 단점도 함께 지니고 있습니다.",
-        "score": 0.6,
-        "macro": [],
-        "n": 6,
-        "arts": [
-          {
-            "t": "경기도교육청, 학교 전기요금 연 17억 원 절감 추진",
-            "s": "브릿지경제",
-            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00WFhXcy1NcVNDUlllTFZsN0wtY2RlSWhMaElSTUZWT19WTzF6Mk85bTQyc25UeUlTckpHNFp0Q1FCdmtCVWQ1RXJJeTByM3VuWkZRMHBhaGNFQQ?oc=5"
-          },
-          {
-            "t": "경기도교육청, 학교 전기요금 연 17억 절감 가능···60억 추가 부담 확인",
-            "s": "스마트비즈",
-            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HTG9tUk1YNkVzWF9PUG1WaUg5NERCNjlVLS1ZNWNmU3JHeWRNWEJ6VTQzNWJKUlpmdHJ4X25QZkxhUGk1eHlKYlJGWE1qbXhuVkV3azRlNU40TllBYlF5WGdfN1hZS0pyLWlDdA?oc=5"
-          },
-          {
-            "t": "물류센터 천장에서 새는 전기요금 스마트 센서 조명으로 잡는다",
-            "s": "물류신문",
-            "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1OV1gwR3BrbEdlUkJSTXlVTFRnUnpSZWRZY2ZjU2Jjc1hvdHZRVl9BOC01eW9oVlhEUVZGUGF2ZGpnejlDOWpsMktuQTlGV0lVR3ZuT2hPekYyeXEtVW1lYlpEY3lzRTYwRFNF?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "볼보 휴머노이드 로봇 생산 현장 투입",
-        "easy": "볼보자동차가 내년부터 유럽 공장 생산 현장에 휴머노이드 로봇을 본격 투입하기로 했습니다. 24시간 공장을 가동하기 위해 로봇을 도입해 봤더니, 로봇 가격보다 현장 적응 비용이 더 크게 다가오는 과제도 있는데요, 뭔 소리냐면 자동차 생산 혁신을 앞당기기 위한 시도지만 실제 현장에 녹아들기까지는 넘어야 할 산이 많다는 말이에요. 쉽게 말하면 로봇이 차를 만드는 미래가 성큼 다가왔다는 셈입니다.",
+        "title": "경기도교육청 학교 전기요금 절감",
+        "easy": "경기도교육청이 학교의 전기요금을 줄이기 위해 스마트 센서 조명 등을 활용한 전기요금 진단 사업을 추진합니다. 이를 통해 연간 17억 원 정도의 예산을 아낄 수 있을 것으로 보입니다.",
         "score": 0.6,
         "macro": [],
         "n": 5,
         "arts": [
           {
-            "t": "볼보, 휴머노이드 로봇 도입으로 차세대 자동차 생산 혁신 나선다",
-            "s": "오토뷰",
-            "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9rdUxHNTJmRTJKaGZnTW9DN0M0NDF1QllyZmljZGtTTUozN093V0VoYkgtV1lhM1hWeFhJUi1JaWVnVENLemVrd1ZnRmZqY3RtdkFmZEhheGhTR1RH?oc=5"
+            "t": "\"경기도교육청, 학교 전기요금 진단으로 연간 17억 원 아낀다\"",
+            "s": "CNB뉴스",
+            "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE51V1VxbGgzbXVIdXMyWmttMG9HUGkyR0pmZnNZb0U5RUpXZlM3WWNXOUtZb1dMNmVHUnR1ZkFXQ2NMeWVJN2Z1Q1U0U3R2TTY1VllsV2ROYzYtTlYtMkI5bkJYTGFabm03QkNR?oc=5"
           },
           {
-            "t": "볼보차, 생산 현장에 '휴머노이드 로봇' 투입…내년 실전 배치",
-            "s": "뉴스핌",
-            "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1tdHE4R2xoSWdJZ053SjZTME5UZ3p6SUsyU1pZRGk5VVBKRHVZdWJnWWs4VS1hcDR0NzQycVNXcG9nOUg5ZlNJSmYwLTlkMUtSYmN3V0pFaDZSWmJf?oc=5"
+            "t": "경기도교육청, 학교 전기요금 진단으로 연간 17억 원 아낀다",
+            "s": "인천교육일보",
+            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oMERLUlVoTFc0dl80ZDFRYWFKYzkyVjBlZktOM1FDcnJxWDVvYWExNXlBV2dMOWNXbUJJRFFyQmlSWnk3QTZKcFJGWS1LeHRQM0QyTkRZMzFCdllBRzF4MmZhUVJER2FW?oc=5"
           },
           {
-            "t": "볼보자동차, 내년 유럽 공장에 휴머노이드 로봇 '에이온' 투입",
-            "s": "전자신문",
-            "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9CTDJYRW5TYzlvSVFyaWlTcEo2SjlqTHVCbDc5VWp5eDVPVTZEZDRua0I0Z1lzdGVyeDVLQnFTdU5QeHRhTUZOaFBBSW9yUQ?oc=5"
+            "t": "경기도교육청, 학교 전기요금 진단 연간 17억4000만 원 아낀다",
+            "s": "아이뉴스24",
+            "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBPYWtYck9wbUp6NVRwTThZU1ZpMVJDNk1MOEFseWcxYzBCYXMwSy1BMk0tUFNLc1daUnFYeFNqaUxuVGZOS05TUTZHUQ?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "(KECA 네트워크) 전기공사협회 경북도회·한전 경북본부, 중대재해 예방 성과 공유",
+        "title": "전기차 폐배터리 가정용 ESS 활용",
+        "easy": "전기차에서 나온 폐배터리를 일반 가정에서 에너지저장장치(ESS)로 재사용하는 실증 사업이 제주도에서 시작됐습니다. 이를 활용하면 가정의 난방비를 크게 줄일 수 있을 것으로 기대됩니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 5,
+        "arts": [
+          {
+            "t": "전기차 폐배터리 가정에서 활용된다",
+            "s": "제민일보",
+            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13ZWNyQV8wYTktNXZ2TGotVDlWcFZYZ2FBOC1MOVBSOEthNEItWElFZk52am5UZUdVTjZVbWJCaVlacmtjcnppbUJUTnFVVFBxNWdvSFRtaDdmNUhYeXAtYjZTWTRBUWs?oc=5"
+          },
+          {
+            "t": "전기차 사용 후 배터리 활용 일반 가정까지 확대한다",
+            "s": "헤드라인제주",
+            "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5aZldpMjN0aXVmeFNiYnFlRDBoM2dPRlNpMmxBOEYxSXBlUVRhNEpjNl90Xzk3QjU3bHdoR0c0a0lRS0ZPWG9ac05WaFRoWXU2dHpoek01Yi1KUW1GeGt6LTNBdWhzSDJCb3JsT05ydml2eTQ?oc=5"
+          },
+          {
+            "t": "전기차 사용 후 배터리가 가정의 난방비 줄인다…제주 가정용 ESS 실증 착수",
+            "s": "뉴스N제주",
+            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yazZDRXdXV1pjVF9BSE1QdjRzX1ZSRElCa1pCbWpuemxOMVFNX1JJOGFaRGdTdExKVk5LMlBVV3dBVnlMUHlCVzg5ZWVZWXBTSmxtVWRkaFhiTjBnSFpOWnhubUx3ekE?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "한전 내년 1분기 전기요금 동결 가닥",
         "easy": "",
         "score": 0.6,
         "macro": [],
         "n": 1,
         "arts": [
           {
-            "t": "(KECA 네트워크) 전기공사협회 경북도회·한전 경북본부, 중대재해 예방 성과 공유",
-            "s": "전기신문",
-            "u": "https://www.electimes.com/news/articleView.html?idxno=376082"
+            "t": "한전 내년 1분기 전기요금 동결 가닥",
+            "s": "중소기업신문",
+            "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KZXp1MzltMm1IcHY3TmZvMzdSaVdmOG1LNWJibUN0S1l4X1hqelRJRUlLQWkxcEs0X21NNHlDb0FxRTBLU3RNbVg4NnFic2NSSFBTeVB2RFlJV2lSalZwWjFQQzJZM291bmpCM3Fn?oc=5"
           }
         ]
       },
       {
         "seat": "거시",
-        "title": "신현송, FOMC 후 환율 안정에 한은 '호미질' 효과 묻자 \"어느 정도 작용\"",
-        "easy": "",
-        "score": 0.1,
+        "title": "한은 기준금리 및 물가안정목표제",
+        "easy": "한국은행이 소비자물가 상승률 2%를 목표로 하는 현행 물가안정목표제를 유지하기로 했습니다. 금통위 내부에서는 AI 불확실성과 내수 상황을 고려해 추가 금리 인상 속도를 조절해야 한다는 의견도 나왔습니다.",
+        "score": 0.3,
         "macro": [
-          "fomc",
-          "한은",
-          "환율"
-        ],
-        "n": 1,
-        "arts": [
-          {
-            "t": "신현송, FOMC 후 환율 안정에 한은 '호미질' 효과 묻자 \"어느 정도 작용\"",
-            "s": "KB Think",
-            "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE55LTgxb3ZSRzV3VWVkUGpPUmlmbXF0U2hTdFR4UHExemRGS0EtbHM1eGxPMkpQd1p5bFhYT1RlaFAwTDlOdExfMkdlZFdUNDhhVmFWbHJCR1FKNFNRYjBacWJyVDE0UnVjWGl3MTZfWndCZw?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "거시",
-        "title": "한은, 물가 2% 고수…신현송, 추가 금리 인상 길 열어",
-        "easy": "",
-        "score": 0.1,
-        "macro": [
-          "금리",
+          "기준금리",
           "물가",
           "한은"
         ],
-        "n": 1,
+        "n": 6,
         "arts": [
           {
-            "t": "한은, 물가 2% 고수…신현송, 추가 금리 인상 길 열어",
-            "s": "OBC 뉴스",
-            "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1KVnoxMGpWb1BlSUVycUtERERBdmFhclQyN1BDZEpOTkdGSk1wTDZldXlyUE50WnQ5RTJabklmV0tKVnc5YkpXNzZYc3Z1MkxFZWVGWTdqd1JZUDdicXNhS3JZTmdhOHF2bmc?oc=5"
+            "t": "[속보] 한은 총재 “소비자물가 상승률 2% 목표제 유지하기로”",
+            "s": "매일경제 경제",
+            "u": "https://www.mk.co.kr/news/economy/12234596"
+          },
+          {
+            "t": "11월 금통위 금리 인상에 동결 소수의견 2명…추가 긴축은 내수 회복 관건",
+            "s": "뉴스핌",
+            "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xWUZMa2tkbG1PQlN5VVZ4Z1djYVBUVjhZNUNpRzl1YUY3UWpvRTUzMXNta1hOSXE3YzF0MnhRakZ6VlZ1eGhkWUQ0X3hSdEx0R3hjZWE1X0ItcFVD?oc=5"
+          },
+          {
+            "t": "\"금리인상 좀 더 지켜봐도 된다\"…금통위 '동결 소수의견' 배경은",
+            "s": "머니투데이",
+            "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0yQXZOYURvb0p1TG5Mcy00czJrQmd2aW93Sy1UbElKTnN0TUJuam1vdE9STmNSQV9wNTVnVmMzVUNGZWQ2eEtfX3p2SERHcmhDSU1OMVJ4X3hJY3k5NFRqYXdURHlYTzh4V1ZZ0gFwQVVfeXFMUHhIUTF6VHpuclFrSUEydGljeGFBaks0WmpGaVhWcFJZamt4REFlN09VTEdJTUVoUGlOYzA3WVZ1WV90VjFSLWdLX1FoTVQ4NnFrR1kwTWRUTDB5UEo1R0dCd2NsbTM5V0gxV185VENmcw?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "거시",
+        "title": "한국은행 실물 금 매입",
+        "easy": "한국은행이 13년 10개월 만에 실물 금을 매입했습니다. 특히 사상 처음으로 국내 생산업체의 수출 예정 물량 350kg을 직접 사들여 금 보유량을 늘렸습니다.",
+        "score": 0.2,
+        "macro": [
+          "한국은행"
+        ],
+        "n": 3,
+        "arts": [
+          {
+            "t": "한은, 13년 10개월 만에 실물 금 매입…국내산 350㎏",
+            "s": "인더스트리뉴스",
+            "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE5TaXptWWxaMGoyaWF5UGEyaWszM3pyS2xNbFBncmd4UHFrblhxRlpKcUxfX3FrU0hkSHpUN3hBc3hqcHJUUTVzcDVaT3V4U2MwVzdXZDlrRmJRQnNGY25WdnMzUjQwSHRvaHNYYUg0aDBWQQ?oc=5"
+          },
+          {
+            "t": "한은, 13년 만에 금 사들였다 … 사상 첫 ‘국내산’ 매입, 왜 지금?",
+            "s": "매일경제 증권",
+            "u": "https://www.mk.co.kr/news/stock/12234460"
+          },
+          {
+            "t": "30년만에 판 호주 vs. 13년만에 사들인 한은…'금테크' 승자는?",
+            "s": "한국경제 증권",
+            "u": "https://www.hankyung.com/article/202612151117i"
           }
         ]
       }
     ],
-    "source": "v2_secretary/결과/갱신/2026-12-15_1606.json"
+    "source": "v2_secretary/결과/갱신/2026-12-15_2108.json"
   },
   "flows": {
     "day": "2026-12-15",
@@ -1936,16 +1955,16 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-15",
-      "start": "2026-12-15 16:06:20",
+      "start": "2026-12-15 21:08:56",
       "by": "github",
       "where": "GitHub",
       "mode": "refresh",
       "flows_retry_exit": 0,
       "indicators_refresh_exit": 0,
-      "end": "2026-12-15 16:08:20",
-      "secs": 120,
+      "end": "2026-12-15 21:10:46",
+      "secs": 110,
       "exit": 0,
-      "calls": 2,
+      "calls": 3,
       "result": "ok"
     },
     "last_auto_run_source": "v2_secretary/data/auto/runs.jsonl",
@@ -19294,12 +19313,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 3번 · 장부 새 줄 20개 · 새벽: 지표 20/21 받음 · 새 줄 4개 · 못 받음: renewable_share · 24.4초",
+        "line_out": "내보냄: 오늘 받기 4번 · 장부 새 줄 21개 · 새벽: 지표 20/21 받음 · 새 줄 4개 · 못 받음: renewable_share · 24.4초",
         "metrics": {
-          "in": 3,
-          "out": 20,
+          "in": 4,
+          "out": 21,
           "calls": 0,
-          "secs": 59.4,
+          "secs": 79.0,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -19774,9 +19793,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1246초 · AI 89콜 · ok · 그 뒤 낮 갱신·지표만 2번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1246초 · AI 89콜 · ok · 그 뒤 낮 갱신·지표만 3번",
         "metrics": {
-          "in": 3,
+          "in": 4,
           "out": 1,
           "calls": 89,
           "secs": 1246.0,
