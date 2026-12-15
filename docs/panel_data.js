@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-15",
-  "generated_at": "2026-12-15 15:40:30",
-  "made_iso": "2026-12-15T15:40:30+09:00",
+  "generated_at": "2026-12-15 16:08:20",
+  "made_iso": "2026-12-15T16:08:20+09:00",
   "freshness": {
     "lines": [
       "모델 감시: 새 모델 이름 gemini-4-caching-pricing-changes, gemini-nano-banana-3, gemini-omni-flash-deprecated-models, gemini-transcribe-1, gemini-transcribe-live-1 · 단종·전환 말 든 줄 29개 (2026-12-14 확인 — 결과지 아래쪽)"
@@ -12,23 +12,24 @@ window.PANEL_DATA = {
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
   "refresh": {
-    "tag": "1206",
-    "made_iso": "2026-12-15T12:06:54+09:00",
-    "new": 361,
-    "news_new": 300,
+    "tag": "1606",
+    "made_iso": "2026-12-15T16:06:20+09:00",
+    "new": 448,
+    "news_new": 352,
     "calls": 2,
     "error": "",
     "times": [
-      "1206"
+      "1206",
+      "1606"
     ],
     "picks": [
       {
         "seat": "뉴스",
-        "title": "한화오션·한국전력기술 부유식 원전",
-        "easy": "한화오션과 한국전력기술이 소형모듈원자로인 반디를 탑재한 부유식 원자력 발전선을 공동으로 개발하기로 했는데요. 바다 위에 원전을 띄워 전력을 공급하겠다는 건데, 해양 SMR 사업화에 속도를 내겠다는 말이에요.",
+        "title": "한화오션·한국전력기술 부유식 원전 개발",
+        "easy": "한화오션과 한국전력기술이 손을 잡고 소형모듈원자력을 탑재한 부유식 원자력 발전선 공동개발에 나섰습니다. 바다 위에 원전을 얹어 해양 SMR 시장진입 속도를 높여 보겠다는 건데요, 그게 뭔 소리냐면 차세대 원전 기술을 해양 인프라에 접목해 탈탄소와 전력난을 동시에 해결하겠다는 말이에요. 쉽게 말하면 바다 위 원전이라는 새로운 시장을 선점하기 위한 도전인 셈입니다.",
         "score": 0.8,
         "macro": [],
-        "n": 8,
+        "n": 10,
         "arts": [
           {
             "t": "한화오션, 한국전력기술과 부유식 원자력 발전선 공동개발 '맞손'",
@@ -36,135 +37,147 @@ window.PANEL_DATA = {
             "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5wQS1tNndIVUZ4RjBiNTRIeXM2ZVp1Q0M5eC1fODNBaXd3em1XRndKVFU4OUg4bENZM3I5ZGZZclIyUXdsaFN4S25wc25DZw?oc=5"
           },
           {
-            "t": "한화오션·한국전력기술, 부유식 원자력 발전선 공동개발",
-            "s": "해사신문",
-            "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96ZXk2cW84M1RpZldSYmlHMkR4RUU3aGR3d21BckJVdDc4NHdhaWs3RVphdHctTUs2RUVWR2U1YmgxQTQ0czZ1SWdDWjIxWmZqMVozU21Sa3RNbUVabzl2a0xhT2VFRlp1Q25V?oc=5"
+            "t": "한전기술·한화오션, ‘부유식 원전’ 공동개발 맞손",
+            "s": "이투데이",
+            "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5HNHJKNEN3b21xbFFqS0xNQURSYkc0S29LMTU5ZUtVRUxFWDFXaUl6RktBQW92M1VTWWw3TFRjVzFwa1h2VEx3VTVDZFowOEZGa0lXbQ?oc=5"
           },
           {
-            "t": "한국전력기술, 해양 SMR ‘반디’ 사업화 본격 시동… 부유식 원전 시장 선점 나선다",
-            "s": "에너지데일리",
-            "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE03S21lVkV4MnNMc05TVG9sMGJUT1VUakNHZHd6ZERZaDFjckZWTnZhNDI4U3VhVzd1aXV0VTBWRTZmZDNpenE0RVdDSjZobXU2b0huMG1kaGZmczdubmNCVXFRN19RREQ4RVZqdHpHeHJPQQ?oc=5"
+            "t": "Hanwha Ocean, KEPCO E&C to jointly develop floating nuclear power plant",
+            "s": "Yonhap News Agency",
+            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKMjZKMmZiS1h0U0dVcWdDaVlBNWR0eWRHaU9GYXNmYkRUM1llR1VsdUdZbGtDdUxCdDBHYWM4WERFekdHcmttd01YRVRNSFJrNWtyUU5JLW95QQ?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "SK하이닉스 일본 공장 신설 추진",
-        "easy": "SK하이닉스가 일본 미야기현에 반도체 후공정 공장을 신설하는 방안을 추진하고 있는데요. 일본 언론에서 관련 계획을 보도하면서 양국 간 반도체 협력이 한층 강화될 것으로 보입니다.",
+        "title": "제주 전기차 배터리 가정용 ESS 실증",
+        "easy": "제주도에서 수명이 다한 전기차 사용 후 배터리를 모아 가정용 에너지저장장치로 활용하는 실증 사업이 진행됐습니다. 낮에는 태양광을 저장하고 밤에는 난방에 활용해 봤더니, 겨울철 전기요금을 49%나 절감할 수 있는 것으로 나타났는데요, 그게 뭔 소리냐면 버려지는 배터리를 재사용해 친환경과 난방비 절약을 동시에 잡는다는 말이에요. 장점은 가계 부담을 줄여주지만, 안전성 검증 등 과제도 남아 있다는 겁니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 6,
+        "arts": [
+          {
+            "t": "전기차 사용후 배터리, ESS로 재사용...제주 일반 가정 난방에 활용",
+            "s": "M이코노미뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43UUphdlM0clFCelFScmVNdjlUM1NtSHQ4cGxCLV81eF9pemhQWXNNLWFrUEJoT0hmblA0S2wwVnpLNE0wSWhUaThWd3BGSmlNOFpmbW9ZX3pkNlBQM1dGRjIzaVVXTlk?oc=5"
+          },
+          {
+            "t": "낮엔 태양광 저장하고 밤엔 난방…제주서 전기차 배터리 실증",
+            "s": "매일경제 마켓",
+            "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5qZ241aGlpdlg1QmRDbmNTOUNDcGtvd2lLaGZac0JXTXhXRDBqbWxfX1liV1FxZkN1LU9NU3U3V2x4T3JZZkRhSGlwanpVZHgyOVE?oc=5"
+          },
+          {
+            "t": "제주, 전기차 사용 후 배터리 가정용 ESS로 활용 실증",
+            "s": "아시아경제",
+            "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhNU5DaW10SHBtbTVpeHJ1azdXZVE5YVVoUUxHZGMwVGlLUGZ6dkNtbi15d2pWWFBlR3BqLW56aTBtdF91bWE3RnFPaTVvcmN0RXNHSVFfaE5YZVpBOTRzdg?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "경기도교육청 학교 전기요금 진단 절감",
+        "easy": "경기도교육청이 학교 전기요금 진단 사업을 통해 연간 17억 원에 달하는 전기요금을 절감하겠다고 밝혔습니다. 물류센터나 학교 천장 등에서 새는 에너지를 스마트 센서 조명 등으로 잡겠다는 건데요, 뭔 소리냐면 불필요하게 낭비되는 예산을 줄이고 교육 재정의 효율성을 높이겠다는 말이에요. 장점은 공공 예산 아끼기지만, 추가적인 시설 투자 비용이 든다는 단점도 함께 지니고 있습니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 6,
+        "arts": [
+          {
+            "t": "경기도교육청, 학교 전기요금 연 17억 원 절감 추진",
+            "s": "브릿지경제",
+            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00WFhXcy1NcVNDUlllTFZsN0wtY2RlSWhMaElSTUZWT19WTzF6Mk85bTQyc25UeUlTckpHNFp0Q1FCdmtCVWQ1RXJJeTByM3VuWkZRMHBhaGNFQQ?oc=5"
+          },
+          {
+            "t": "경기도교육청, 학교 전기요금 연 17억 절감 가능···60억 추가 부담 확인",
+            "s": "스마트비즈",
+            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HTG9tUk1YNkVzWF9PUG1WaUg5NERCNjlVLS1ZNWNmU3JHeWRNWEJ6VTQzNWJKUlpmdHJ4X25QZkxhUGk1eHlKYlJGWE1qbXhuVkV3azRlNU40TllBYlF5WGdfN1hZS0pyLWlDdA?oc=5"
+          },
+          {
+            "t": "물류센터 천장에서 새는 전기요금 스마트 센서 조명으로 잡는다",
+            "s": "물류신문",
+            "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1OV1gwR3BrbEdlUkJSTXlVTFRnUnpSZWRZY2ZjU2Jjc1hvdHZRVl9BOC01eW9oVlhEUVZGUGF2ZGpnejlDOWpsMktuQTlGV0lVR3ZuT2hPekYyeXEtVW1lYlpEY3lzRTYwRFNF?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "볼보 휴머노이드 로봇 생산 현장 투입",
+        "easy": "볼보자동차가 내년부터 유럽 공장 생산 현장에 휴머노이드 로봇을 본격 투입하기로 했습니다. 24시간 공장을 가동하기 위해 로봇을 도입해 봤더니, 로봇 가격보다 현장 적응 비용이 더 크게 다가오는 과제도 있는데요, 뭔 소리냐면 자동차 생산 혁신을 앞당기기 위한 시도지만 실제 현장에 녹아들기까지는 넘어야 할 산이 많다는 말이에요. 쉽게 말하면 로봇이 차를 만드는 미래가 성큼 다가왔다는 셈입니다.",
         "score": 0.6,
         "macro": [],
         "n": 5,
         "arts": [
           {
-            "t": "\"SK하이닉스, 日미야기현에 반도체 후공정 공장 신설계획\"",
-            "s": "연합뉴스",
-            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QZG1GZWFpY1B6SzZGaFhvTmc2dm1iS0xOcWpXUmFkeW01b25paFo0MzVfN0xWa0VyVi0zVHBHTURUUE51VFF4R0o3cHlocWlRQmN4ZjBpWFd2Rnc?oc=5"
+            "t": "볼보, 휴머노이드 로봇 도입으로 차세대 자동차 생산 혁신 나선다",
+            "s": "오토뷰",
+            "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9rdUxHNTJmRTJKaGZnTW9DN0M0NDF1QllyZmljZGtTTUozN093V0VoYkgtV1lhM1hWeFhJUi1JaWVnVENLemVrd1ZnRmZqY3RtdkFmZEhheGhTR1RH?oc=5"
           },
           {
-            "t": "닛케이 \"SK하이닉스, 日 반도체 후공정 공장 건설 추진\"",
-            "s": "디일렉",
-            "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBpS0dNTVJzMnpBZXVPOUR6dEZPekw2MGtpQkltdzBRaGRVUy16MVZmYWh6V1pQOW1VWElHc0FBUENRbXk5alpkN1c5XzRGVm1zYldfeERnaC1OcjV3V0ZRdC03ekc1Zw?oc=5"
+            "t": "볼보차, 생산 현장에 '휴머노이드 로봇' 투입…내년 실전 배치",
+            "s": "뉴스핌",
+            "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1tdHE4R2xoSWdJZ053SjZTME5UZ3p6SUsyU1pZRGk5VVBKRHVZdWJnWWs4VS1hcDR0NzQycVNXcG9nOUg5ZlNJSmYwLTlkMUtSYmN3V0pFaDZSWmJf?oc=5"
           },
           {
-            "t": "日 언론 \"SK하이닉스, 일본에 반도체 후공정 공장 신설 추진\"",
-            "s": "주간조선",
-            "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1IYXVsUTY3ZTV6QjJ1VnZ6b2Z4S0NwQmIwdEkxb050WWpYZlRFSnZmbFlZODJLS0pFZ3ZWQW1jNVhrcUNvNHlEeTJ4MjczQ1ZCUHFQWlI2WmRrU3k5U1ZDMURnclVJTHRjenJ3?oc=5"
+            "t": "볼보자동차, 내년 유럽 공장에 휴머노이드 로봇 '에이온' 투입",
+            "s": "전자신문",
+            "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9CTDJYRW5TYzlvSVFyaWlTcEo2SjlqTHVCbDc5VWp5eDVPVTZEZDRua0I0Z1lzdGVyeDVLQnFTdU5QeHRhTUZOaFBBSW9yUQ?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "엔비디아 19개월 만에 최저치",
-        "easy": "미국 엔비디아 주가가 19개월 만에 최저 수준으로 떨어졌는데요. 미국 의회에서 대중국 AI 칩 수출 허가를 즉각 철회하라는 압박이 거세지면서 수출 중단 위기감이 커졌기 때문이라는 겁니다.",
-        "score": 0.6,
-        "macro": [],
-        "n": 5,
-        "arts": [
-          {
-            "t": "美 상원 여야 의원들 \"엔비디아 AI 칩 중국 수출 허가 즉각 철회\" 요구",
-            "s": "MBC 뉴스",
-            "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96dGVYX3lTOXNCV29rMGZMdlZ3dlVid3ltMEdVQkdaN2w2TWVCNkFLTE5uTmtpSS1MWFRFUXoxb1lZdy1LVk54WllJSktVNTJLOXE1ZEMwZnR4QjcyZ2hpc1dDY1B1Tnltc0pCSG4wdmx2T3ltREHSAXZBVV95cUxQelRsYzBxS0lpSkxxMVQzek9ybmNtMG41Wm9MMVVjc2dwVUtBakp1emhqZVhYV25jM3EyUzhzZXZMZkdVRmQzZ05CX09pTV9ZVnBwVGdKczdqZ3QyZUtZT1ZmcERGcUxpQUFrbEF1VHNNRW5EOGVn?oc=5"
-          },
-          {
-            "t": "'美의회 압박' 엔비디아 19개월만에 최저…반도체지수 3%↓",
-            "s": "연합뉴스",
-            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54M01tbGNnelRhRGcydU1yXzdGV1ExV0puRXVPRlFsM0kzYWt2cGcwaGQxSmFBNEVWZlhEdFZWYmFrY2ZBakFWV1ZXTy12THNlQ09seDM1YVhjd2_SAWBBVV95cUxNQ05temFkTjNaZ2U1TTh4dlZMRXhRMm0xbkVVSmJCalJrNklld0g0OHJhSERSNk1RaVFTSHFCcE5OVTM1RUdxNEMxNzU2dTFzRkRvdWVxc0tfcGg1cDVYV24?oc=5"
-          },
-          {
-            "t": "美 엔비디아 주가 19개월 만에 최저, 수출 중단 위기",
-            "s": "파이낸셜뉴스",
-            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wZGpuQWVkcWVkZXpsWThZMjNFaGRNSXphaGo0c29tbmJ6OUMzVmc1Y1dqbEp0M0lPLXpVOW9BREdjcWkwT2dhSmxxT1ZuSjdhU2ZCdjhOMm5NUQ?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "바다 위에 띄우는 SMR…한전기술·한화오션 손잡았다",
+        "title": "(KECA 네트워크) 전기공사협회 경북도회·한전 경북본부, 중대재해 예방 성과 공유",
         "easy": "",
         "score": 0.6,
         "macro": [],
         "n": 1,
         "arts": [
           {
-            "t": "바다 위에 띄우는 SMR…한전기술·한화오션 손잡았다",
+            "t": "(KECA 네트워크) 전기공사협회 경북도회·한전 경북본부, 중대재해 예방 성과 공유",
             "s": "전기신문",
-            "u": "https://www.electimes.com/news/articleView.html?idxno=376072"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "한국전력산업중소사업자협회, 박진규 전 산업부 차관 등 3인 자문위원으로 위촉",
-        "easy": "",
-        "score": 0.6,
-        "macro": [],
-        "n": 1,
-        "arts": [
-          {
-            "t": "한국전력산업중소사업자협회, 박진규 전 산업부 차관 등 3인 자문위원으로 위촉",
-            "s": "Chosunbiz",
-            "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdzFUQ2Zubk1iR2hfVDFkYXRFQnJMT2tQaXlJaVoxUWliSU45aWJTemQySC1FRlYxS3hhRkxZTnFZcWo5UUtVQlJ1QXpZZXY1dEVhVzQyQ2Fnc2JTMThtTUFUZFY4RVg1S0VqRFZJSlMxbVJid3FreF9NN3JVVnZZdEtYdFTSAZgBQVVfeXFMTmp1YWUtZXhxQmFGX2pZUWNWX3RxWGtyX0xNcjdkandEck5xa3BkMTV4cTMwNmJuQXVKdzFxYnJpT3RzUTFlWVQzRUlTcjhKd1c0X2N1TWVxTTdnZWVGMy11ZGlwNXR1U3BFT3QyeE50cU50cGtSUEF6ZzlDZWxTbGNnWWh"
+            "u": "https://www.electimes.com/news/articleView.html?idxno=376082"
           }
         ]
       },
       {
         "seat": "거시",
-        "title": "트럼프 G20서 \"연준, 제대로 된 일 하지 않아…금리 인하해야\"(상보) |",
+        "title": "신현송, FOMC 후 환율 안정에 한은 '호미질' 효과 묻자 \"어느 정도 작용\"",
         "easy": "",
         "score": 0.1,
         "macro": [
-          "금리",
-          "연준"
+          "fomc",
+          "한은",
+          "환율"
         ],
         "n": 1,
         "arts": [
           {
-            "t": "트럼프 G20서 \"연준, 제대로 된 일 하지 않아…금리 인하해야\"(상보) |",
-            "s": "연합인포맥스",
-            "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FMlE5M3B6em9ENE9zYkZjeXJkYTFNcjM2ZzBnaFE2Q1FHSUotQ05tMHJPOUFxUUxEX0J5a2V1LVhGaWl5M0kxYVE4UERQNDVyczFqdDRjM1BGQWo3SHV0WTRlYWZfU21LQ2JseTkweHp3NEJi?oc=5"
+            "t": "신현송, FOMC 후 환율 안정에 한은 '호미질' 효과 묻자 \"어느 정도 작용\"",
+            "s": "KB Think",
+            "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE55LTgxb3ZSRzV3VWVkUGpPUmlmbXF0U2hTdFR4UHExemRGS0EtbHM1eGxPMkpQd1p5bFhYT1RlaFAwTDlOdExfMkdlZFdUNDhhVmFWbHJCR1FKNFNRYjBacWJyVDE0UnVjWGl3MTZfWndCZw?oc=5"
           }
         ]
       },
       {
         "seat": "거시",
-        "title": "연준이 금리를 올렸는데 미국 10년물은 왜 4.86%로 내려왔을까",
+        "title": "한은, 물가 2% 고수…신현송, 추가 금리 인상 길 열어",
         "easy": "",
         "score": 0.1,
         "macro": [
           "금리",
-          "연준"
+          "물가",
+          "한은"
         ],
         "n": 1,
         "arts": [
           {
-            "t": "연준이 금리를 올렸는데 미국 10년물은 왜 4.86%로 내려왔을까",
-            "s": "네이버 프리미엄콘텐츠",
-            "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQLXFxRzBYeERhTFdINE5lTHJHNWZITWc0dkVPckpPMFhxUE9aLTFCWi1MYWhPQVlwcmtkSzNDcXJ3UVg2bTlRd1MyU0FaM0FVeTNCc3hlRFltSTlfZWkyTUF3STdWNjhCZWNHV0NxZ0tEZjlZR0g1WW9PUHJqT09zNVRndGM4eE4xdUNJWEVqSDM?oc=5"
+            "t": "한은, 물가 2% 고수…신현송, 추가 금리 인상 길 열어",
+            "s": "OBC 뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1KVnoxMGpWb1BlSUVycUtERERBdmFhclQyN1BDZEpOTkdGSk1wTDZldXlyUE50WnQ5RTJabklmV0tKVnc5YkpXNzZYc3Z1MkxFZWVGWTdqd1JZUDdicXNhS3JZTmdhOHF2bmc?oc=5"
           }
         ]
       }
     ],
-    "source": "v2_secretary/결과/갱신/2026-12-15_1206.json"
+    "source": "v2_secretary/결과/갱신/2026-12-15_1606.json"
   },
   "flows": {
     "day": "2026-12-15",
@@ -1923,14 +1936,14 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-15",
-      "start": "2026-12-15 12:06:54",
+      "start": "2026-12-15 16:06:20",
       "by": "github",
       "where": "GitHub",
       "mode": "refresh",
       "flows_retry_exit": 0,
       "indicators_refresh_exit": 0,
-      "end": "2026-12-15 12:08:38",
-      "secs": 104,
+      "end": "2026-12-15 16:08:20",
+      "secs": 120,
       "exit": 0,
       "calls": 2,
       "result": "ok"
@@ -19281,12 +19294,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 2번 · 장부 새 줄 15개 · 새벽: 지표 20/21 받음 · 새 줄 4개 · 못 받음: renewable_share · 24.4초",
+        "line_out": "내보냄: 오늘 받기 3번 · 장부 새 줄 20개 · 새벽: 지표 20/21 받음 · 새 줄 4개 · 못 받음: renewable_share · 24.4초",
         "metrics": {
-          "in": 2,
-          "out": 15,
+          "in": 3,
+          "out": 20,
           "calls": 0,
-          "secs": 43.3,
+          "secs": 59.4,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -19761,9 +19774,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1246초 · AI 89콜 · ok · 그 뒤 낮 갱신·지표만 1번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1246초 · AI 89콜 · ok · 그 뒤 낮 갱신·지표만 2번",
         "metrics": {
-          "in": 2,
+          "in": 3,
           "out": 1,
           "calls": 89,
           "secs": 1246.0,
