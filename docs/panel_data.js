@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-15",
-  "generated_at": "2026-12-15 11:26:54",
-  "made_iso": "2026-12-15T11:26:54+09:00",
+  "generated_at": "2026-12-15 12:08:38",
+  "made_iso": "2026-12-15T12:08:38+09:00",
   "freshness": {
     "lines": [
       "모델 감시: 새 모델 이름 gemini-4-caching-pricing-changes, gemini-nano-banana-3, gemini-omni-flash-deprecated-models, gemini-transcribe-1, gemini-transcribe-live-1 · 단종·전환 말 든 줄 29개 (2026-12-14 확인 — 결과지 아래쪽)"
@@ -11,7 +11,161 @@ window.PANEL_DATA = {
     "pc_locked": "",
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
-  "refresh": {},
+  "refresh": {
+    "tag": "1206",
+    "made_iso": "2026-12-15T12:06:54+09:00",
+    "new": 361,
+    "news_new": 300,
+    "calls": 2,
+    "error": "",
+    "times": [
+      "1206"
+    ],
+    "picks": [
+      {
+        "seat": "뉴스",
+        "title": "한화오션·한국전력기술 부유식 원전",
+        "easy": "한화오션과 한국전력기술이 소형모듈원자로인 반디를 탑재한 부유식 원자력 발전선을 공동으로 개발하기로 했는데요. 바다 위에 원전을 띄워 전력을 공급하겠다는 건데, 해양 SMR 사업화에 속도를 내겠다는 말이에요.",
+        "score": 0.8,
+        "macro": [],
+        "n": 8,
+        "arts": [
+          {
+            "t": "한화오션, 한국전력기술과 부유식 원자력 발전선 공동개발 '맞손'",
+            "s": "전자신문",
+            "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5wQS1tNndIVUZ4RjBiNTRIeXM2ZVp1Q0M5eC1fODNBaXd3em1XRndKVFU4OUg4bENZM3I5ZGZZclIyUXdsaFN4S25wc25DZw?oc=5"
+          },
+          {
+            "t": "한화오션·한국전력기술, 부유식 원자력 발전선 공동개발",
+            "s": "해사신문",
+            "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96ZXk2cW84M1RpZldSYmlHMkR4RUU3aGR3d21BckJVdDc4NHdhaWs3RVphdHctTUs2RUVWR2U1YmgxQTQ0czZ1SWdDWjIxWmZqMVozU21Sa3RNbUVabzl2a0xhT2VFRlp1Q25V?oc=5"
+          },
+          {
+            "t": "한국전력기술, 해양 SMR ‘반디’ 사업화 본격 시동… 부유식 원전 시장 선점 나선다",
+            "s": "에너지데일리",
+            "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE03S21lVkV4MnNMc05TVG9sMGJUT1VUakNHZHd6ZERZaDFjckZWTnZhNDI4U3VhVzd1aXV0VTBWRTZmZDNpenE0RVdDSjZobXU2b0huMG1kaGZmczdubmNCVXFRN19RREQ4RVZqdHpHeHJPQQ?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "SK하이닉스 일본 공장 신설 추진",
+        "easy": "SK하이닉스가 일본 미야기현에 반도체 후공정 공장을 신설하는 방안을 추진하고 있는데요. 일본 언론에서 관련 계획을 보도하면서 양국 간 반도체 협력이 한층 강화될 것으로 보입니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 5,
+        "arts": [
+          {
+            "t": "\"SK하이닉스, 日미야기현에 반도체 후공정 공장 신설계획\"",
+            "s": "연합뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QZG1GZWFpY1B6SzZGaFhvTmc2dm1iS0xOcWpXUmFkeW01b25paFo0MzVfN0xWa0VyVi0zVHBHTURUUE51VFF4R0o3cHlocWlRQmN4ZjBpWFd2Rnc?oc=5"
+          },
+          {
+            "t": "닛케이 \"SK하이닉스, 日 반도체 후공정 공장 건설 추진\"",
+            "s": "디일렉",
+            "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBpS0dNTVJzMnpBZXVPOUR6dEZPekw2MGtpQkltdzBRaGRVUy16MVZmYWh6V1pQOW1VWElHc0FBUENRbXk5alpkN1c5XzRGVm1zYldfeERnaC1OcjV3V0ZRdC03ekc1Zw?oc=5"
+          },
+          {
+            "t": "日 언론 \"SK하이닉스, 일본에 반도체 후공정 공장 신설 추진\"",
+            "s": "주간조선",
+            "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1IYXVsUTY3ZTV6QjJ1VnZ6b2Z4S0NwQmIwdEkxb050WWpYZlRFSnZmbFlZODJLS0pFZ3ZWQW1jNVhrcUNvNHlEeTJ4MjczQ1ZCUHFQWlI2WmRrU3k5U1ZDMURnclVJTHRjenJ3?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "엔비디아 19개월 만에 최저치",
+        "easy": "미국 엔비디아 주가가 19개월 만에 최저 수준으로 떨어졌는데요. 미국 의회에서 대중국 AI 칩 수출 허가를 즉각 철회하라는 압박이 거세지면서 수출 중단 위기감이 커졌기 때문이라는 겁니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 5,
+        "arts": [
+          {
+            "t": "美 상원 여야 의원들 \"엔비디아 AI 칩 중국 수출 허가 즉각 철회\" 요구",
+            "s": "MBC 뉴스",
+            "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96dGVYX3lTOXNCV29rMGZMdlZ3dlVid3ltMEdVQkdaN2w2TWVCNkFLTE5uTmtpSS1MWFRFUXoxb1lZdy1LVk54WllJSktVNTJLOXE1ZEMwZnR4QjcyZ2hpc1dDY1B1Tnltc0pCSG4wdmx2T3ltREHSAXZBVV95cUxQelRsYzBxS0lpSkxxMVQzek9ybmNtMG41Wm9MMVVjc2dwVUtBakp1emhqZVhYV25jM3EyUzhzZXZMZkdVRmQzZ05CX09pTV9ZVnBwVGdKczdqZ3QyZUtZT1ZmcERGcUxpQUFrbEF1VHNNRW5EOGVn?oc=5"
+          },
+          {
+            "t": "'美의회 압박' 엔비디아 19개월만에 최저…반도체지수 3%↓",
+            "s": "연합뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54M01tbGNnelRhRGcydU1yXzdGV1ExV0puRXVPRlFsM0kzYWt2cGcwaGQxSmFBNEVWZlhEdFZWYmFrY2ZBakFWV1ZXTy12THNlQ09seDM1YVhjd2_SAWBBVV95cUxNQ05temFkTjNaZ2U1TTh4dlZMRXhRMm0xbkVVSmJCalJrNklld0g0OHJhSERSNk1RaVFTSHFCcE5OVTM1RUdxNEMxNzU2dTFzRkRvdWVxc0tfcGg1cDVYV24?oc=5"
+          },
+          {
+            "t": "美 엔비디아 주가 19개월 만에 최저, 수출 중단 위기",
+            "s": "파이낸셜뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wZGpuQWVkcWVkZXpsWThZMjNFaGRNSXphaGo0c29tbmJ6OUMzVmc1Y1dqbEp0M0lPLXpVOW9BREdjcWkwT2dhSmxxT1ZuSjdhU2ZCdjhOMm5NUQ?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "바다 위에 띄우는 SMR…한전기술·한화오션 손잡았다",
+        "easy": "",
+        "score": 0.6,
+        "macro": [],
+        "n": 1,
+        "arts": [
+          {
+            "t": "바다 위에 띄우는 SMR…한전기술·한화오션 손잡았다",
+            "s": "전기신문",
+            "u": "https://www.electimes.com/news/articleView.html?idxno=376072"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "한국전력산업중소사업자협회, 박진규 전 산업부 차관 등 3인 자문위원으로 위촉",
+        "easy": "",
+        "score": 0.6,
+        "macro": [],
+        "n": 1,
+        "arts": [
+          {
+            "t": "한국전력산업중소사업자협회, 박진규 전 산업부 차관 등 3인 자문위원으로 위촉",
+            "s": "Chosunbiz",
+            "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdzFUQ2Zubk1iR2hfVDFkYXRFQnJMT2tQaXlJaVoxUWliSU45aWJTemQySC1FRlYxS3hhRkxZTnFZcWo5UUtVQlJ1QXpZZXY1dEVhVzQyQ2Fnc2JTMThtTUFUZFY4RVg1S0VqRFZJSlMxbVJid3FreF9NN3JVVnZZdEtYdFTSAZgBQVVfeXFMTmp1YWUtZXhxQmFGX2pZUWNWX3RxWGtyX0xNcjdkandEck5xa3BkMTV4cTMwNmJuQXVKdzFxYnJpT3RzUTFlWVQzRUlTcjhKd1c0X2N1TWVxTTdnZWVGMy11ZGlwNXR1U3BFT3QyeE50cU50cGtSUEF6ZzlDZWxTbGNnWWh"
+          }
+        ]
+      },
+      {
+        "seat": "거시",
+        "title": "트럼프 G20서 \"연준, 제대로 된 일 하지 않아…금리 인하해야\"(상보) |",
+        "easy": "",
+        "score": 0.1,
+        "macro": [
+          "금리",
+          "연준"
+        ],
+        "n": 1,
+        "arts": [
+          {
+            "t": "트럼프 G20서 \"연준, 제대로 된 일 하지 않아…금리 인하해야\"(상보) |",
+            "s": "연합인포맥스",
+            "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FMlE5M3B6em9ENE9zYkZjeXJkYTFNcjM2ZzBnaFE2Q1FHSUotQ05tMHJPOUFxUUxEX0J5a2V1LVhGaWl5M0kxYVE4UERQNDVyczFqdDRjM1BGQWo3SHV0WTRlYWZfU21LQ2JseTkweHp3NEJi?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "거시",
+        "title": "연준이 금리를 올렸는데 미국 10년물은 왜 4.86%로 내려왔을까",
+        "easy": "",
+        "score": 0.1,
+        "macro": [
+          "금리",
+          "연준"
+        ],
+        "n": 1,
+        "arts": [
+          {
+            "t": "연준이 금리를 올렸는데 미국 10년물은 왜 4.86%로 내려왔을까",
+            "s": "네이버 프리미엄콘텐츠",
+            "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQLXFxRzBYeERhTFdINE5lTHJHNWZITWc0dkVPckpPMFhxUE9aLTFCWi1MYWhPQVlwcmtkSzNDcXJ3UVg2bTlRd1MyU0FaM0FVeTNCc3hlRFltSTlfZWkyTUF3STdWNjhCZWNHV0NxZ0tEZjlZR0g1WW9PUHJqT09zNVRndGM4eE4xdUNJWEVqSDM?oc=5"
+          }
+        ]
+      }
+    ],
+    "source": "v2_secretary/결과/갱신/2026-12-15_1206.json"
+  },
   "flows": {
     "day": "2026-12-15",
     "same_day": true,
@@ -1766,16 +1920,16 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-15",
-      "start": "2026-12-15 04:13:38",
+      "start": "2026-12-15 12:06:54",
       "by": "github",
       "where": "GitHub",
-      "mode": "run",
-      "end": "2026-12-15 04:34:24",
-      "secs": 1246,
+      "mode": "refresh",
+      "flows_retry_exit": 0,
+      "indicators_refresh_exit": 0,
+      "end": "2026-12-15 12:08:38",
+      "secs": 104,
       "exit": 0,
-      "result_md": true,
-      "failed_stages": 0,
-      "calls": 89,
+      "calls": 2,
       "result": "ok"
     },
     "last_auto_run_source": "v2_secretary/data/auto/runs.jsonl",
@@ -12764,12 +12918,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 1번 · 장부 새 줄 4개 · 새벽: 지표 20/21 받음 · 새 줄 4개 · 못 받음: renewable_share · 24.4초",
+        "line_out": "내보냄: 오늘 받기 2번 · 장부 새 줄 15개 · 새벽: 지표 20/21 받음 · 새 줄 4개 · 못 받음: renewable_share · 24.4초",
         "metrics": {
-          "in": 1,
-          "out": 4,
+          "in": 2,
+          "out": 15,
           "calls": 0,
-          "secs": 24.4,
+          "secs": 43.3,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -13244,9 +13398,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1246초 · AI 89콜 · ok",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1246초 · AI 89콜 · ok · 그 뒤 낮 갱신·지표만 1번",
         "metrics": {
-          "in": 1,
+          "in": 2,
           "out": 1,
           "calls": 89,
           "secs": 1246.0,
