@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-16",
-  "generated_at": "2026-12-16 19:10:45",
-  "made_iso": "2026-12-16T19:10:45+09:00",
+  "generated_at": "2026-12-16 21:12:15",
+  "made_iso": "2026-12-16T21:12:15+09:00",
   "freshness": {
     "lines": [
       "실패 단계 2개",
@@ -15,99 +15,50 @@ window.PANEL_DATA = {
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
   "refresh": {
-    "tag": "1606",
-    "made_iso": "2026-12-16T16:06:19+09:00",
-    "new": 493,
-    "news_new": 345,
+    "tag": "2109",
+    "made_iso": "2026-12-16T21:09:04+09:00",
+    "new": 559,
+    "news_new": 392,
     "calls": 2,
     "error": "",
     "times": [
       "1206",
-      "1606"
+      "1606",
+      "2109"
     ],
     "picks": [
       {
         "seat": "뉴스",
-        "title": "엔비디아 주가 하락과 AI 투자 전망",
-        "easy": "엔비디아 주가가 반토막 나면서 시장에서는 저점 매수 기회라는 의견과 추가 하락 가능성이라는 전망이 엇갈리고 있습니다. 월가에서는 AI 투자 증가세가 둔화할 것이라는 분석도 내놓고 있는데요. 엔비디아의 스캔들과 규제 이슈가 겹치면서 관련 반도체 기업들의 공급망에도 긴장감이 돌고 있습니다.",
+        "title": "젠슨 황 불륜 스캔들 및 조사",
+        "easy": "엔비디아의 젠슨 황 CEO가 불륜 사실을 인정하면서 파장이 커지고 있습니다. 미국 의회와 뉴욕주 검찰이 이를 인지했는지 여부와 칩 밀반출 의혹 등을 조사하기 시작했습니다.",
         "score": 0.6,
         "macro": [],
-        "n": 9,
+        "n": 8,
         "arts": [
           {
-            "t": "엔비디아 스캔들, 경쟁 반도체 제조사들에 기회일까?",
-            "s": "BBC",
-            "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9mV09FcmsyWEJOd0k0RE5rcjUzS3lTRHJRZzYtaDRGUHNnY1hpY1FQalhWeFNJaVJJZ1lxNzgyeXVyVGRJX1FSaHlJQnlYc1hYc2o5V1NBLXItUkxEZWfSAWNBVV95cUxNdnU3Y0taclNXa2Zfanlqal9VRFk5eDg0S2ZCSDI4OXNpRmUtRnZSSkFKamM2UUNOaVNlakRZTnhFRVpPTF9NczNWTFV0S1RJYW1aRVpIUFlIdHByUkZ1VHVDR1E?oc=5"
+            "t": "젠슨 황 '불륜 스캔들' 후폭풍…뉴욕주도 엔비디아 조사 착수",
+            "s": "한국경제",
+            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pZVdvOTBwd2tCS1c0U2lFNnY2dkRnaVJFVmZIeHgzcm54UTlZV1BIOGdONkpuN3paMjcwX0xwNm4yNDRvN2VWN0Z4RHV6SDdJNkk3SnhsVnltUQ?oc=5"
           },
           {
-            "t": "빅테크 투자 위축 막아라…엔비디아, 아마존에 '1년 외상' 파격 조건",
-            "s": "머니투데이",
-            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBQVjd0Y1VBd2tYUzNLSkZYVTdDTzRfV1NILTg2WUxaSnBwNHBFektaYVRVbDRvVGs0VllrSVFKOTBURTlPSmRnNU5mVE10cHNwcXJveTZsbU5ZMnZLNm1fQUNTS2h3Nzg10gFuQVVfeXFMTXJ2UWxTZTNyRnNyek9pMVF3Tkx1aTFWNlp3RHp2dGpXaFN0d3M1ck5jcUtmblB6SmZpUjJmS2lxX1ZPaHEzVmJPMjd0ZG9IZWNMUG93YTlxN0VaVGsyQTdyT0VjbGc2QlZUNDY5Tnc?oc=5"
-          },
-          {
-            "t": "엔비디아, 중국 수출 가능한 AI 칩마저 공급 중단",
-            "s": "AI타임스",
-            "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yb28yeUp1aDZSZFd4YnRmRTBISWxwRHNsUGRkbmx3MWIzZnZ6bDdja2pqVmtXOHFSOXlsSnUyWUt0eFI3Um13TExERjg4Z3BJeExJRHF5MXBSLUpaZkNoczU5Zy1IR0hLcUE?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "한전 농업 폐기물 바이오가스 실증",
-        "easy": "한국전력이 버려지던 농업 폐기물을 활용해 전기를 만드는 건식 바이오가스 실증 플랜트를 준공했습니다. 롯데건설 등과 협력해 진행하는 사업인데요. 그동안 소각되거나 버려지던 자원을 에너지로 바꾼다는 점에서 의미가 큽니다.",
-        "score": 0.6,
-        "macro": [],
-        "n": 7,
-        "arts": [
-          {
-            "t": "택배터미널이 태양광 발전소로…동서발전-로젠 맞손",
-            "s": "전기신문",
-            "u": "https://www.electimes.com/news/articleView.html?idxno=376162"
-          },
-          {
-            "t": "한국전력, 그리네플·롯데건설과 바이오가스 실증 플랜트 준공",
-            "s": "팍스경제TV",
-            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xVFRDUlk3cks5dWo1N1c1MlNBeXNwbExOSU9ndEFsSzlCYS15ek5iSkFMMXVPRlpqR1VRc21lWG1Jc2NWUGliOFp1OE1wMkZwN183eXh4YnhWTGNTdFpsVVRwNGFudFk?oc=5"
-          },
-          {
-            "t": "한국전력, 롯데건설과 '농·임업 폐자원 활용' 건식 바이오가스 실증 플랜트 준공",
-            "s": "비즈니스포스트",
-            "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBlSnlPbjRIeTJUNU1HRzk4YURrMG85TVFOWllaS2l2U3NPQkRCXzViZnZYQzRyWHo0U2J1OWZWSTFIdmZUaU5GbC1iRi1wcE55TXNVRlM5MUw3b3Eydy1BNDlqRTQxbnRMTk9aNWk1RnFRWjg?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "젠슨 황 스캔들",
-        "easy": "젠슨 황 엔비디아 CEO가 비공개 청문회에서 여러 여성과의 혼외 관계를 인정하며 논란이 커지고 있습니다. 트럼프 대통령은 엔비디아의 중요성을 언급하며 황 CEO를 몰아세우지 말아야 한다고 주장했는데요. 정치권에서는 이 스캔들을 계기로 엔비디아에 대한 규제와 압박을 강화하려는 움직임도 보입니다.",
-        "score": 0.6,
-        "macro": [],
-        "n": 7,
-        "arts": [
-          {
-            "t": "관세전쟁에도 갈렸던 美민주·공화…젠슨 황 스캔들에 손잡았다",
+            "t": "까도 까도 불륜…젠슨 황, 다른 외국 여성들과도 성관계 시인",
             "s": "이데일리",
-            "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPakNuWDBKa0ZGbVNTZzVlZ1p2TlN5TDlyMVItUnlqcHFBVE9kWXltTkRrT2VwQVJOd3IyTUN1TWtHQXRsSW1QaWdtZUctOG82X0ZXNjhqN1ZTTTNFemlqV0FQT2w1dFhpZlZRZ25LcHpiUi14dWpvVGJLTzZmbzUzYw?oc=5"
+            "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVV9uZ25WZnVXWmFZdDBiRjN6aVprOWQ2Z2dYRi0wNzRac2ZxeVFpcjFQcmVWOFlxSEJhNUtXcndrcHRRYTh1dDA3YWUtWFRxeUR3UFFrRFFDWEV5WWtTQnMzTzEtRFpIYkZiZUY1dEJ3M1dZUk5XM3Ffb2gxMlNnYg?oc=5"
           },
           {
-            "t": "젠슨 황, 비공개 청문회서 '폭탄발언'…새로운 여성의 등장 [지금이뉴스]",
-            "s": "YTN",
-            "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yU0dONUQ1WDFrUWZhRExoa0NvYTFld2otb0x4ZUFhREE5YWhrX3hnTTBJYnhwR1NDN09MOFF0Z1I1Y3d0Y3lLSnpETk1WWDNCQjQxdUhLWDZ1NDlONHJPVTlKbnh6YzA3cklreGRpXzRPWTNSWHc?oc=5"
-          },
-          {
-            "t": "젠슨 황 불륜 상대 또… 美 의회서 최소 4명과 혼외관계 인정",
-            "s": "대전일보",
-            "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBrSnd6MHExbndkeUxIUFVKbjNvbmZVOUVwSWUwV2hPVnV0NHdidG9ZZTJVV0IwNGtZdXZZWkNaNlFrQmxMYWF6emctNTdwWm5SdExfdzcxbHEzSngycmZ5V2hFUXdYNUpVX0RaT0pjSdIBc0FVX3lxTE0zaEN6OTZsSTM0TWNNMGVNdFhITXVFT3EzMlpvTk1oeHRjZkZ4MmhkRWhET3RVNnlQMExGLTBNeVk3Q0Fla3hXb01lMkNqWXVJRjlvMlJSa3pLLVMyRVJzM2JLUGU1Ylc2Q050MXJuN0JBMmc?oc=5"
+            "t": "NYT \"젠슨 황, 대만 여성 등 최소 2명과 추가 혼외관계 인정\"",
+            "s": "파이낸셜뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwWVVkTXo5NkxCWTJtWjNZaDVDdmx1RXFpdF90bEE5ZHdvcUxBUUVBQldJcnczODJoTVhHR3M5Q2lzOGI4VFNXZ0ZUbVlFd2Eyazh5MS1FeDBXdw?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "삼성전자 DX부문 임원 연봉 동결",
-        "easy": "삼성전자가 반도체 부문은 호황을 누리고 있지만, 스마트폰과 가전을 담당하는 DX 부문 임원 600여 명의 연봉을 동결하기로 했습니다. 적자 탈출을 위한 결단이라는 분석이 나오는데요. 반도체 부문이 전체 영업이익의 99%를 차지할 정도로 쏠림 현상이 심해지자, 비반도체 부문의 실적 개선을 압박하려는 의도로 보입니다.",
+        "title": "삼성전자 DX 임원 연봉 동결",
+        "easy": "삼성전자가 반도체 부문은 호황을 누리고 있지만, 스마트폰과 가전이 포함된 DX 부문은 부진을 겪고 있습니다. 이에 따라 DX 부문 임원 600여 명의 연봉을 동결하기로 결정했습니다.",
         "score": 0.6,
         "macro": [],
-        "n": 6,
+        "n": 5,
         "arts": [
           {
             "t": "삼성전자, 반도체 호황 속 DX 임원 전원 연봉 동결",
@@ -115,29 +66,54 @@ window.PANEL_DATA = {
             "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBCRTV5SXFpTFp6M3NKaldza3hRSFYyU0VSYXVlMGFsYzRiOHRKNU05ZVlIN1lXMGUxVVNrY1dyNE9ZX1RKb3BwaHItdGNGUl9ZWEM5ekRrc01qV3hidF9VSHJ1THM?oc=5"
           },
           {
+            "t": "삼성전자 한 지붕 두 살림…반도체는 초호황, 완제품 임원은 연봉 동결",
+            "s": "아이뉴스24",
+            "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1YbjVhZWdHRXdaNFpxajBtYTJ1M2t5eHU2TDh1ZjMwTmtKRngxR1NicERUS1E1eUt6LVJ0OWhHcUdEZVpGdVJZbGJXQQ?oc=5"
+          },
+          {
             "t": "삼성전자, ‘반도체 초호황’ 속 DX 부문 임원 600여명 연봉 동결",
             "s": "한겨레",
             "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SVG9VNXJnOEFZbF9GbEFLdzZwSmVuRDhOTnVsNVA5Z2FTQmdoRWFRWkt5Y3V1WTVkVUp2WUtCckJRNXJjcWVfSEt1QUpjamJhcG9wcE5BbzBRLWs5ZElYQmdoSklyNzZaWXc?oc=5"
-          },
-          {
-            "t": "삼성전자 비반도체 임원 연봉 동결..\"적자 탈출 절박한 심정\"",
-            "s": "브레이크뉴스",
-            "u": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9ha3pTWjZuNXBsdDlOWUNwUlJLcEZRNGJDTzkzTVNMVVNnNGFGOExYVTV3WWtEcW1OMzQ1SWhhTmpmZw?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "미국 AI 데이터센터 전력 과세 추진",
-        "easy": "미국 민주당이 AI 데이터센터의 전력 사용량에 과세를 추진하고 있습니다. 10년간 4400억 달러의 세수를 확보하겠다는 계획인데요. 데이터센터의 전력 소비가 급증하면서 에너지 정책과 입법 실험이 활발해지고 있습니다.",
-        "score": 0.55,
+        "title": "트럼프 알래스카 LNG 압박",
+        "easy": "트럼프 미국 대통령이 한국과 일본 정상에게 알래스카 LNG 프로젝트에 투자할 것을 재차 압박했습니다. 이에 따라 국내 에너지 업계와 대미 투자 전략에 대한 논의가 이어지고 있습니다.",
+        "score": 0.6,
         "macro": [],
-        "n": 4,
+        "n": 5,
         "arts": [
           {
-            "t": "AI 데이터센터 전기요금 고삐 쥔다…美 펜실베이니아 민주당의 100일 에너지 입법 실험",
-            "s": "뉴스N연합",
-            "u": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBrbDRKRV9tTzk3eGtlSTNyMFFhd0dMNGdEQWZ2LXpraWJxV01FUFN6UnA2T0NwUjNNc2VyZTlHSkJ1SE5yMjhfRFhn?oc=5"
+            "t": "'알래스카 LNG 사업 뭐길래?'... 트럼프는 왜 다시 압박하고 한국은 왜 망설이나",
+            "s": "BBC",
+            "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5OM3BLMWtNN0JQMG1DVkUxSGhObnoyYjV1TzZ2XzJXWHYzeHV4aHVmWjNDbVpqZ243aU9sVlZJNTg3NF9OV05DQldVeE5kQzR6LWlDMzNnMC1ZTnQtRlHSAWNBVV95cUxPSFZhX1o2YUp0bjZTWGJiQV91emFVb21wVTBZaUJHdFdYM2xlS05Lc3daNEE4aEt4dF8weHg3WVVWWXBTeFVELWx4WjF0aUhKb0JCZHg0ZFVjY1Jza2h5WEhNZG8?oc=5"
+          },
+          {
+            "t": "트럼프, 이재명·다카이치에 ‘알래스카 LNG’ 압박…상업성 논란은 여전",
+            "s": "에너지경제신문",
+            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50NkxiRnBSbzE3OThfcTRadDJDXzAtNWtRSGJPZ0dabjFuXy15N0Z0OFZ2ZzREWVY3aThnbXV1c3FheFVpaWlYWHhuN1VsUGZjMFMtbEhEekROM00?oc=5"
+          },
+          {
+            "t": "韓日 정상 앞에서 ‘알래스카 LNG’ 꺼낸 트럼프… 韓 에너지·대미투자 전략 주목",
+            "s": "메트로신문",
+            "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5JUDhqWXQ0dWhCRzlFZEQ4dENSR2s3MVA4clhBWnQ4UDhuckZBSjJid09BbXF3ZUNRQjZQaDBBS0RaWVhCeklXR3hxZzRYcXF5NTFwdElqRFJLQWRBS0dGTQ?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "AI 데이터센터 전력 과세 논의",
+        "easy": "미국 민주당이 AI 데이터센터의 전력 사용량에 세금을 부과하는 법안을 추진하고 있습니다. 데이터센터 전력 수요가 급증함에 따라 세수 확보와 에너지 효율화를 위한 조치로 보입니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 5,
+        "arts": [
+          {
+            "t": "美, 데이터센터에 전력세 매기나",
+            "s": "블루밍비트",
+            "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1jcTVNd0lrT2UwdnlmT25zaUdLc0FxQ3lVaUpNRFVzZmQza2h0RUloUkRwUjlIQzlGNzlKT09lLUw2U1VCSm1TMFBvSW9zRU8t?oc=5"
           },
           {
             "t": "美민주당, AI 데이터센터 전력 사용량에 과세 추진…10년간 4400억 달러 확보 예상",
@@ -145,26 +121,52 @@ window.PANEL_DATA = {
             "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBxVmhwR3dxR1hHRlZZYVJCRlRLY1VLT2dQU3B6MzFxMl9EZjRDb3hMRG9RYWJUaXpLajQ5WUxtRG83SlJfbi1aUGQ1TDEwT0tVY3JpTVJlR0VxMjdyamNFeTFmZw?oc=5"
           },
           {
-            "t": "[미국 특징주] 민주당 진보·중도, AI 데이터센터 전력 과세 법안 발의",
-            "s": "뉴스핌",
-            "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzTVROOXk2VnBvMnFUZ0lLcTV3TlAyTmpocjhVUmdzQlpGWU4yMlFtRVpyYmNxeFBqNjRvU2FrbG1aMWVVVjlwZU8wMzRPUnlqaGhjQTk2SHpucUhO?oc=5"
+            "t": "美 AI규제 급증…'데이터센터 전력세' 연 640조 세수 걷나",
+            "s": "머니투데이",
+            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JcGxPSlA5QVFmakRWWVZkVXRhT1VIdXNjVnR3WjhuekV0VnhBOTJMdmZJaDN4Q24tRmduQzhobzYwQ1lXbjhob0NiNkNpLWszekNxYWRSM2NUYkRoYWpsbmdpY2FldExR0gFuQVVfeXFMT1RHQkFHdUhZbjdlTVhLZjFFQl9DUHh4TzRoRFk3Z1VuM1Z6YVE1cjd5Tmt3T05Dc29JWjZqODZYTDVJclNZcXdXekRFYUx1X21tVzFIdHN0VGNUakZYbHA4RHc0UndEYlJ1amtuLVE?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "제주 폐배터리 가정용 ESS 실증",
+        "easy": "제주도에서 전기차 사용 후 배터리를 활용해 가정용 ESS를 구축하는 실증 사업이 진행됩니다. 낮에 남은 태양광 전기를 저장했다가 밤에 난방 등에 사용하여 전기료를 절반으로 줄이는 것이 목표입니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 5,
+        "arts": [
+          {
+            "t": "전기차 배터리의 두 번째 삶…가정용 ESS로 전기료 절반 줄여",
+            "s": "포쓰저널",
+            "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBYUXN2bWdwZmZ1SjV1OHhyWVp6Wnhzd0huajgzckZhbllVbGFPSjU4S2J6MzZFN0h5MElrMVl5Z1B1RTBmMGhDaXE0UlhWRDQ3ZWVWS2l4dlNIZWJHRXpJRkxGMA?oc=5"
+          },
+          {
+            "t": "제주도, 폐배터리 활용 가정용 ESS 실증 나선다",
+            "s": "투데이에너지",
+            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GTXI2ZXhsY0ZIQzRXcnJXUUtZTmNmWGpwZDc3a21QWXNHSlNsZUkxbXJxZTBjOURvMk8zaFRDaVRkcVVsRDRBUnlfUjhuRE9zWnotMDNVMGM3ejcxMm9XV0k0VHZwSXJFRmplNw?oc=5"
+          },
+          {
+            "t": "“낮에 남은 태양광 전기, 밤에는 제주 주택 난방에 쓴다..제로에너지주택 실증”",
+            "s": "누리일보",
+            "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OYWN1bkhFOTNRd3dndTcyTFRKZ0Y0aThxTWZVU1ZON0N2WnRyZzMwVGNlVmdtaFRXNUZZdDVLWHZsV2hsNzBBTmNJSExMbzZEN1VKblBkbTByZVhyUHRV?oc=5"
           }
         ]
       },
       {
         "seat": "거시",
-        "title": "골드만삭스 금리 인상 전망 수정",
-        "easy": "골드만삭스가 미국의 마지막 금리 인상 시점을 기존 3월에서 1월로 앞당겼습니다. 연준이 긴축 속도를 유지할 가능성이 작아졌다는 분석 때문인데요. 시장에서는 연준의 금리 인상이 실물 경제에 미칠 영향과 침체 가능성을 두고 경고음이 나오고 있습니다.",
-        "score": 0.25,
+        "title": "골드만삭스 연준 금리 인상 전망 수정",
+        "easy": "골드만삭스가 미국 연준의 마지막 금리 인상 시점을 기존 내년 3월에서 1월로 앞당겼습니다. 인플레이션이 여전히 높은 수준이라는 판단에 따른 것으로 보입니다.",
+        "score": 0.3,
         "macro": [
-          "금리"
+          "금리",
+          "연준"
         ],
-        "n": 4,
+        "n": 5,
         "arts": [
           {
-            "t": "골드만, 연준 마지막 금리 인상 전망 내년 3월→1월로 앞당겨",
-            "s": "KB Think",
-            "u": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJLVBwUTYtRDYzRFF6a0t5RzVxQ2VHNVF3NTVTQktoZi1PZEs3SEE0UWk0NHhUd1h5bVJLOHRGZ0JRSnQxY3JHcEJ3UTRpeHFuVTJadE04QWxoc0R6S0swZjd4OG9peVZOcEJteWp3VldZQQ?oc=5"
+            "t": "뉴욕｜골드만, 연준 마지막 금리 인상 1월로 앞당겨",
+            "s": "OBC 뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SSklrY1lfdlhoZWJPY3JoR0NZN1QxOWU1MHRKWS1GQjhCeGc3M3NFQk5JTXd0VlRlYU0wZndEcldJUGFrLTBhQng3X2lheEZhN1JkUW96dTF4VTZ2NTZzdGtlbjI0V3JSVXc?oc=5"
           },
           {
             "t": "골드만삭스, 연준 마지막 금리인상 시점 내년 3월→1월 앞당겨",
@@ -172,16 +174,16 @@ window.PANEL_DATA = {
             "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE50eGR5OVpYU25TYTNvS2hSNlExVzhYT1Q2c2xDdTlNTV9WdkFOV2RvNFF6M0xxZlgyTTNHWmpNcUI5T2lOQjR0QXo3VlhrX3dHNGowNEdyYm93QjNvQ3BIWnZjUVE0bVE?oc=5"
           },
           {
-            "t": "골드만삭스 \"美금리인상 내년 1월이 마지막\" 전망 변경",
-            "s": "연합뉴스",
-            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fWDRCenFLMExXUzJwNzI0QlItakZOQkZMT2NaSmZseXhnRjg0WVlkd2tTNjJSb0F3cnNuX2FsWERreWxNSVVGOW9xdW04akZCMHZnX2RzRkNveE3SAWBBVV95cUxPOWJSS1hwa0prbVNvdlNjV0ctSlZWbHNRMDFTcUxpNkxBRUFrX0Vfd2pEdHBRMHZ1b1ViaVh6OVBSWGhNaWh0eWZiVmpoT19mNjdUSnBjS1AtMTRkd3IyMUE?oc=5"
+            "t": "골드만, 연준 마지막 금리 인상 전망 내년 3월→1월로 앞당겨",
+            "s": "연합인포맥스",
+            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5vNGpHUmZyM2Y3LXktOVVscmh6R2R3WUVlM1AzbVFYX0FXb3U2aDNrTWJDRWZ2VWVUdG8tcjFta3F1Z2lYdEU2elRFVTBEWW1EaU9zWnphYkFLV3B0ZVk2WW9kSjljOU8wZEllUUFvN3TSAXRBVV95cUxOdVNPVmRERmo2bjkyMUFOYl84dHh2WkNhYXQtblY2NFRDbmNkZGNya0N2ZFVuT2N3X2l4c0l2dlYwcHFibkRSakczTm9NN0tFT2hkZGZ0LVNLUVAyNUxKMVBSbTIzeDIyNllTY3MzOGVhX0hjNA?oc=5"
           }
         ]
       },
       {
         "seat": "거시",
-        "title": "한은 총재 지방 이전 반대",
-        "easy": "신현송 한국은행 총재가 정부의 한은 본점 지방 이전 움직임에 대해 공개적으로 반대 의사를 밝혔습니다. 중앙은행은 금융결제망이 있는 경제 중심지에 있어야 한다는 건데요. 이전할 경우 통화정책의 독립성과 대외신인도가 훼손될 수 있다는 우려를 표명했습니다.",
+        "title": "한은 본점 지방 이전 논란",
+        "easy": "한국은행 본점을 지방으로 이전하는 방안이 검토되자 내부 반발이 거셉니다. 신현송 한은 총재는 대외신인도와 통화정책 독립성이 훼손될 수 있다며 공개적으로 우려를 표명했습니다.",
         "score": 0.2,
         "macro": [
           "한은"
@@ -189,9 +191,9 @@ window.PANEL_DATA = {
         "n": 5,
         "arts": [
           {
-            "t": "[속보] 한은 총재 \"한은 본점, 경제·금융 중심지에 있어야\"",
-            "s": "한국경제 경제",
-            "u": "https://www.hankyung.com/article/2026121641247"
+            "t": "\"한은 지방이전땐 국가 대외신인도 악영향\"",
+            "s": "매일경제 경제",
+            "u": "https://www.mk.co.kr/news/economy/12235917"
           },
           {
             "t": "[속보] 한은 총재 “한은 지방 이전 시 대외신인도에 부정적” 공개 우려 표명",
@@ -199,14 +201,14 @@ window.PANEL_DATA = {
             "u": "https://www.mk.co.kr/news/economy/12235626"
           },
           {
-            "t": "한은 총재, 지방 이전 움직임에 반발…\"대외신인도에 부정적\"(종합)",
+            "t": "한은, 지방 이전 움직임에 술렁…총력 저지 태세",
             "s": "연합뉴스 경제",
-            "u": "https://www.yna.co.kr/view/AKR20261216138451002"
+            "u": "https://www.yna.co.kr/view/AKR20261216178200002"
           }
         ]
       }
     ],
-    "source": "v2_secretary/결과/갱신/2026-12-16_1606.json"
+    "source": "v2_secretary/결과/갱신/2026-12-16_2109.json"
   },
   "flows": {
     "day": "2026-12-16",
@@ -1983,14 +1985,16 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-16",
-      "start": "2026-12-16 19:10:31",
+      "start": "2026-12-16 21:09:04",
       "by": "github",
       "where": "GitHub",
-      "mode": "indicators",
-      "end": "2026-12-16 19:10:45",
-      "secs": 14,
+      "mode": "refresh",
+      "flows_retry_exit": 0,
       "indicators_refresh_exit": 0,
-      "calls": 0,
+      "end": "2026-12-16 21:12:15",
+      "secs": 191,
+      "exit": 0,
+      "calls": 3,
       "result": "ok"
     },
     "last_auto_run_source": "v2_secretary/data/auto/runs.jsonl",
@@ -29709,12 +29713,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 8번 · 장부 새 줄 19개 · 새벽: 지표 20/21 받음 · 새 줄 4개 · 못 받음: renewable_share · 23.6초",
+        "line_out": "내보냄: 오늘 받기 9번 · 장부 새 줄 19개 · 새벽: 지표 20/21 받음 · 새 줄 4개 · 못 받음: renewable_share · 23.6초",
         "metrics": {
-          "in": 8,
+          "in": 9,
           "out": 19,
           "calls": 0,
-          "secs": 203.70000000000002,
+          "secs": 217.3,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -30189,9 +30193,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 00:23 시작 · 1843초 · AI 148콜 · partial · 그 뒤 낮 갱신·지표만 7번",
+        "line_out": "내보냄: 새벽 바퀴 00:23 시작 · 1843초 · AI 148콜 · partial · 그 뒤 낮 갱신·지표만 8번",
         "metrics": {
-          "in": 8,
+          "in": 9,
           "out": 1,
           "calls": 148,
           "secs": 1843.0,
