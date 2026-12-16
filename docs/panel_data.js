@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-16",
-  "generated_at": "2026-12-16 15:40:33",
-  "made_iso": "2026-12-16T15:40:33+09:00",
+  "generated_at": "2026-12-16 16:08:45",
+  "made_iso": "2026-12-16T16:08:45+09:00",
   "freshness": {
     "lines": [
       "실패 단계 2개",
@@ -15,182 +15,198 @@ window.PANEL_DATA = {
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
   "refresh": {
-    "tag": "1206",
-    "made_iso": "2026-12-16T12:06:56+09:00",
-    "new": 374,
-    "news_new": 312,
+    "tag": "1606",
+    "made_iso": "2026-12-16T16:06:19+09:00",
+    "new": 493,
+    "news_new": 345,
     "calls": 2,
     "error": "",
     "times": [
-      "1206"
+      "1206",
+      "1606"
     ],
     "picks": [
       {
         "seat": "뉴스",
-        "title": "한화 건설부문 데이터센터",
-        "easy": "한화 건설부문이 전력과 냉각 기술 경쟁력을 바탕으로 데이터센터 시장 공략에 적극적으로 나서고 있습니다. 지금까지 데이터센터 10곳을 준공하며 실적을 쌓아왔는데요, 앞으로 관련 기술력을 더 높여 수주 경쟁력을 강화한다는 겁니다.",
+        "title": "엔비디아 주가 하락과 AI 투자 전망",
+        "easy": "엔비디아 주가가 반토막 나면서 시장에서는 저점 매수 기회라는 의견과 추가 하락 가능성이라는 전망이 엇갈리고 있습니다. 월가에서는 AI 투자 증가세가 둔화할 것이라는 분석도 내놓고 있는데요. 엔비디아의 스캔들과 규제 이슈가 겹치면서 관련 반도체 기업들의 공급망에도 긴장감이 돌고 있습니다.",
         "score": 0.6,
         "macro": [],
-        "n": 6,
+        "n": 9,
         "arts": [
           {
-            "t": "한화 건설부문, 데이터센터 시장 공략 확대⋯전력·냉각 기술 경쟁력 강화",
-            "s": "이투데이",
-            "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE54Y2NQMkM4M09RNnVxWUhwb1FQVi1fQmdScmVKWldXN1lmN2ZOd04yMnNZM0N5Y3g3WWM5bXpSczVYRUlhZ1BFWEd4Nkl5ZXJKcUVkYw?oc=5"
+            "t": "엔비디아 스캔들, 경쟁 반도체 제조사들에 기회일까?",
+            "s": "BBC",
+            "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9mV09FcmsyWEJOd0k0RE5rcjUzS3lTRHJRZzYtaDRGUHNnY1hpY1FQalhWeFNJaVJJZ1lxNzgyeXVyVGRJX1FSaHlJQnlYc1hYc2o5V1NBLXItUkxEZWfSAWNBVV95cUxNdnU3Y0taclNXa2Zfanlqal9VRFk5eDg0S2ZCSDI4OXNpRmUtRnZSSkFKamM2UUNOaVNlakRZTnhFRVpPTF9NczNWTFV0S1RJYW1aRVpIUFlIdHByUkZ1VHVDR1E?oc=5"
           },
           {
-            "t": "한화 건설부문, 데이터센터 시장 공략 강화…전력·냉각 기술력 높인다",
-            "s": "전기신문",
-            "u": "https://www.electimes.com/news/articleView.html?idxno=376137"
+            "t": "빅테크 투자 위축 막아라…엔비디아, 아마존에 '1년 외상' 파격 조건",
+            "s": "머니투데이",
+            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBQVjd0Y1VBd2tYUzNLSkZYVTdDTzRfV1NILTg2WUxaSnBwNHBFektaYVRVbDRvVGs0VllrSVFKOTBURTlPSmRnNU5mVE10cHNwcXJveTZsbU5ZMnZLNm1fQUNTS2h3Nzg10gFuQVVfeXFMTXJ2UWxTZTNyRnNyek9pMVF3Tkx1aTFWNlp3RHp2dGpXaFN0d3M1ck5jcUtmblB6SmZpUjJmS2lxX1ZPaHEzVmJPMjd0ZG9IZWNMUG93YTlxN0VaVGsyQTdyT0VjbGc2QlZUNDY5Tnc?oc=5"
           },
           {
-            "t": "한화 건설부문, 실적·전력·냉각 기술 장착…데이터센터 시장 공략 강화",
-            "s": "팍스경제TV",
-            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5QbXNvck5ibGg2Vk5hbGVBbmh2bmI1M0VwTlZlTGNldzJIUE5VUWY5SWlHX3gyRV9YLUplM0hIa2JYMDBQcFBUNlNGSUtKZWlZUTdRUXRKRFRaQlFqZGt5elN0UXFKX2c?oc=5"
+            "t": "엔비디아, 중국 수출 가능한 AI 칩마저 공급 중단",
+            "s": "AI타임스",
+            "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yb28yeUp1aDZSZFd4YnRmRTBISWxwRHNsUGRkbmx3MWIzZnZ6bDdja2pqVmtXOHFSOXlsSnUyWUt0eFI3Um13TExERjg4Z3BJeExJRHF5MXBSLUpaZkNoczU5Zy1IR0hLcUE?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "한전 바이오가스 실증 플랜트",
-        "easy": "한국전력이 롯데건설 등과 손잡고 국내 최초로 건식 혐기소화 바이오가스 실증 플랜트를 준공했습니다. 버려지는 농·임업 부산물을 전력 에너지 자원으로 전환하는 기술을 실제 현장에서 선보인 건데요, 이를 통해 친환경 에너지 생산에 속도를 낼 것으로 보입니다.",
-        "score": 0.55,
+        "title": "한전 농업 폐기물 바이오가스 실증",
+        "easy": "한국전력이 버려지던 농업 폐기물을 활용해 전기를 만드는 건식 바이오가스 실증 플랜트를 준공했습니다. 롯데건설 등과 협력해 진행하는 사업인데요. 그동안 소각되거나 버려지던 자원을 에너지로 바꾼다는 점에서 의미가 큽니다.",
+        "score": 0.6,
         "macro": [],
-        "n": 4,
+        "n": 7,
         "arts": [
           {
-            "t": "한전, 국내 최초 건식 혐기소화 바이오가스 실증 플랜트 준공",
+            "t": "택배터미널이 태양광 발전소로…동서발전-로젠 맞손",
             "s": "전기신문",
-            "u": "https://www.electimes.com/news/articleView.html?idxno=376121"
+            "u": "https://www.electimes.com/news/articleView.html?idxno=376162"
+          },
+          {
+            "t": "한국전력, 그리네플·롯데건설과 바이오가스 실증 플랜트 준공",
+            "s": "팍스경제TV",
+            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xVFRDUlk3cks5dWo1N1c1MlNBeXNwbExOSU9ndEFsSzlCYS15ek5iSkFMMXVPRlpqR1VRc21lWG1Jc2NWUGliOFp1OE1wMkZwN183eXh4YnhWTGNTdFpsVVRwNGFudFk?oc=5"
           },
           {
             "t": "한국전력, 롯데건설과 '농·임업 폐자원 활용' 건식 바이오가스 실증 플랜트 준공",
             "s": "비즈니스포스트",
             "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBlSnlPbjRIeTJUNU1HRzk4YURrMG85TVFOWllaS2l2U3NPQkRCXzViZnZYQzRyWHo0U2J1OWZWSTFIdmZUaU5GbC1iRi1wcE55TXNVRlM5MUw3b3Eydy1BNDlqRTQxbnRMTk9aNWk1RnFRWjg?oc=5"
-          },
-          {
-            "t": "한전, 국내 최초 건식 혐기소화 바이오가스 실증 플랜트 준공했다",
-            "s": "에너지데일리",
-            "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE5RVTFMYk9mTzRjZWFOSmdCVHVZYlJCb1VSb0lWcWkzVGN0RnNBRjE1Wkx5Z3EzYW53VXZXWEdRM01uNFdWQVNobFk0RmF1bDlwOU9uRHJfeFQ1dzAyWjRjcmljYlRRdHcyUGNQOC1FdTh1dw?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "경기도교육청 학교 전기요금",
-        "easy": "경기도교육청이 도내 학교의 전기요금을 전수 진단하여 요금제만 바꿔도 연간 17억 4천만 원의 비용을 아낄 수 있다고 밝혔습니다. 그동안 학교들이 전기요금을 더 냈던 문제를 바로잡고 예산을 절감하겠다는 건데요, 구체적으로는 연간 17억 원 이상의 절감 효과가 있을 것으로 보입니다.",
+        "title": "젠슨 황 스캔들",
+        "easy": "젠슨 황 엔비디아 CEO가 비공개 청문회에서 여러 여성과의 혼외 관계를 인정하며 논란이 커지고 있습니다. 트럼프 대통령은 엔비디아의 중요성을 언급하며 황 CEO를 몰아세우지 말아야 한다고 주장했는데요. 정치권에서는 이 스캔들을 계기로 엔비디아에 대한 규제와 압박을 강화하려는 움직임도 보입니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 7,
+        "arts": [
+          {
+            "t": "관세전쟁에도 갈렸던 美민주·공화…젠슨 황 스캔들에 손잡았다",
+            "s": "이데일리",
+            "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPakNuWDBKa0ZGbVNTZzVlZ1p2TlN5TDlyMVItUnlqcHFBVE9kWXltTkRrT2VwQVJOd3IyTUN1TWtHQXRsSW1QaWdtZUctOG82X0ZXNjhqN1ZTTTNFemlqV0FQT2w1dFhpZlZRZ25LcHpiUi14dWpvVGJLTzZmbzUzYw?oc=5"
+          },
+          {
+            "t": "젠슨 황, 비공개 청문회서 '폭탄발언'…새로운 여성의 등장 [지금이뉴스]",
+            "s": "YTN",
+            "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yU0dONUQ1WDFrUWZhRExoa0NvYTFld2otb0x4ZUFhREE5YWhrX3hnTTBJYnhwR1NDN09MOFF0Z1I1Y3d0Y3lLSnpETk1WWDNCQjQxdUhLWDZ1NDlONHJPVTlKbnh6YzA3cklreGRpXzRPWTNSWHc?oc=5"
+          },
+          {
+            "t": "젠슨 황 불륜 상대 또… 美 의회서 최소 4명과 혼외관계 인정",
+            "s": "대전일보",
+            "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBrSnd6MHExbndkeUxIUFVKbjNvbmZVOUVwSWUwV2hPVnV0NHdidG9ZZTJVV0IwNGtZdXZZWkNaNlFrQmxMYWF6emctNTdwWm5SdExfdzcxbHEzSngycmZ5V2hFUXdYNUpVX0RaT0pjSdIBc0FVX3lxTE0zaEN6OTZsSTM0TWNNMGVNdFhITXVFT3EzMlpvTk1oeHRjZkZ4MmhkRWhET3RVNnlQMExGLTBNeVk3Q0Fla3hXb01lMkNqWXVJRjlvMlJSa3pLLVMyRVJzM2JLUGU1Ylc2Q050MXJuN0JBMmc?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "삼성전자 DX부문 임원 연봉 동결",
+        "easy": "삼성전자가 반도체 부문은 호황을 누리고 있지만, 스마트폰과 가전을 담당하는 DX 부문 임원 600여 명의 연봉을 동결하기로 했습니다. 적자 탈출을 위한 결단이라는 분석이 나오는데요. 반도체 부문이 전체 영업이익의 99%를 차지할 정도로 쏠림 현상이 심해지자, 비반도체 부문의 실적 개선을 압박하려는 의도로 보입니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 6,
+        "arts": [
+          {
+            "t": "삼성전자, 반도체 호황 속 DX 임원 전원 연봉 동결",
+            "s": "https://www.ppss.kr/",
+            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBCRTV5SXFpTFp6M3NKaldza3hRSFYyU0VSYXVlMGFsYzRiOHRKNU05ZVlIN1lXMGUxVVNrY1dyNE9ZX1RKb3BwaHItdGNGUl9ZWEM5ekRrc01qV3hidF9VSHJ1THM?oc=5"
+          },
+          {
+            "t": "삼성전자, ‘반도체 초호황’ 속 DX 부문 임원 600여명 연봉 동결",
+            "s": "한겨레",
+            "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SVG9VNXJnOEFZbF9GbEFLdzZwSmVuRDhOTnVsNVA5Z2FTQmdoRWFRWkt5Y3V1WTVkVUp2WUtCckJRNXJjcWVfSEt1QUpjamJhcG9wcE5BbzBRLWs5ZElYQmdoSklyNzZaWXc?oc=5"
+          },
+          {
+            "t": "삼성전자 비반도체 임원 연봉 동결..\"적자 탈출 절박한 심정\"",
+            "s": "브레이크뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9ha3pTWjZuNXBsdDlOWUNwUlJLcEZRNGJDTzkzTVNMVVNnNGFGOExYVTV3WWtEcW1OMzQ1SWhhTmpmZw?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "미국 AI 데이터센터 전력 과세 추진",
+        "easy": "미국 민주당이 AI 데이터센터의 전력 사용량에 과세를 추진하고 있습니다. 10년간 4400억 달러의 세수를 확보하겠다는 계획인데요. 데이터센터의 전력 소비가 급증하면서 에너지 정책과 입법 실험이 활발해지고 있습니다.",
         "score": 0.55,
         "macro": [],
         "n": 4,
         "arts": [
           {
-            "t": "경기도교육청, 학교 전기요금 진단으로 연간 17억원 아낀다",
-            "s": "광교신문",
-            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pN2FQUUlsY1ZON0VKanliVlQ5S1lyTU9xRnRRdHIwWHBtT2hkYkZOYVAwQjlKam9WcHdXR1lPTzhzWDFkeEk0Z2pTTjRYSG9RTzlHZ1IwYmNjUWV4c3JjdG9fVDY3RVE5?oc=5"
+            "t": "AI 데이터센터 전기요금 고삐 쥔다…美 펜실베이니아 민주당의 100일 에너지 입법 실험",
+            "s": "뉴스N연합",
+            "u": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBrbDRKRV9tTzk3eGtlSTNyMFFhd0dMNGdEQWZ2LXpraWJxV01FUFN6UnA2T0NwUjNNc2VyZTlHSkJ1SE5yMjhfRFhn?oc=5"
           },
           {
-            "t": "경기 학교들 전기요금 60억 더 냈다…도교육청 \"요금제만 바꿔도 연 17억 절감\"",
-            "s": "우리일보",
-            "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE45S3I3OVpjVUdkREg0NHM2UVp4LTF2TURRVVFSeGhzbjhvaWxiWnZETVVwMXJGNnA4Yi04Nm9Ec252aVpWbHZYQk9aeDMzUDlienpvazVWTjFEenFEZ3loTzE5Zw?oc=5"
+            "t": "美민주당, AI 데이터센터 전력 사용량에 과세 추진…10년간 4400억 달러 확보 예상",
+            "s": "더구루",
+            "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBxVmhwR3dxR1hHRlZZYVJCRlRLY1VLT2dQU3B6MzFxMl9EZjRDb3hMRG9RYWJUaXpLajQ5WUxtRG83SlJfbi1aUGQ1TDEwT0tVY3JpTVJlR0VxMjdyamNFeTFmZw?oc=5"
           },
           {
-            "t": "경기도교육청, 학교 전기요금 진단해 연간 17억4000만원 절감 추진",
-            "s": "매일일보",
-            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1EV2JKOHBORExyNzNpbG9PUEZxOEdmb2NmaUx0by1ROGVFMlhZdWtwSGZtcGk3VmVjX3FsRXZIVlJRRm5mN0tuS0ZxQlNkUXIxZG9CNVdBRUd6dTE3WHVsSGhfMUY?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "트럼프 알래스카 LNG 압박",
-        "easy": "도널드 트럼프 미국 대통령이 한일 정상을 향해 알래스카 액화천연가스(LNG) 프로젝트 투자를 재차 언급하며 압박에 나섰습니다. 이와 관련해 80조 원 규모의 청구서가 올 수 있다는 관측과 함께 국내 정부는 신중론을 유지하고 있는데요, 이 발언 직후 국내 중소 철강주 등이 강세를 보였습니다.",
-        "score": 0.55,
-        "macro": [],
-        "n": 4,
-        "arts": [
-          {
-            "t": "트럼프 또 압박.. 알래스카 LNG 거론에 '韓 80조원' 청구서? > 뉴스",
-            "s": "지데일리",
-            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92blduRW5KcWNubFZ0M2lUSVZHcjNZb0kycURUR0Y3b2YzQjhGMzBTN1FiaUNIR2ZmMFk0bHp2d0hvYmhxS0NwZUpaSnN3NFY1RjJtTnBocWZ2OHNXdGhqcnFxa1B2SVFjczNhUg?oc=5"
-          },
-          {
-            "t": "트럼프, 알래스카 LNG 사업 참여 재차 압박…한국 정부는 ‘신중론’ 유지",
-            "s": "직썰",
-            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MMHRLZEJnR1VMRmRTWm12RjNqeVRpQzJ2Y0J5eGUtUkZRQVBWNVg0dUxwTzJBQlljMU5QTldLbHp4dzROdDI1aU92ak5sdWVjTWVZc0szakczSWN1MWx3bjVTWXdDLW5v0gFsQVVfeXFMT09PY1p6bGtkVngyaTZuZE5BNWlXVTMyWjN3RjJjdHBSQ3I3Ymg5NHo1eXp0WlFzejhVWlJ4Xzl3TGRPSmVUZ0RjZnV4dXN4Y1ZaZjJiMGRBalVjV0xRQlpvYWU0eDJEcDNlWmxH?oc=5"
-          },
-          {
-            "t": "[특징주] 중소 철강주, 트럼프 '알래스카 LNG' 재언급에 강세",
-            "s": "연합뉴스 마켓+",
-            "u": "https://www.yna.co.kr/view/AKR20261216062900008"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "이브이첨단소재 프롤로지움 배터리",
-        "easy": "이브이첨단소재의 투자사인 프롤로지움이 CES 2027에서 차세대 배터리를 공개할 예정이라고 밝혔습니다. 구체적으로는 차세대 리튬 세라믹 배터리를 선보인다는 건데요, 이 소식이 전해지면서 시장의 주목을 받고 있는 셈이에요.",
-        "score": 0.5,
-        "macro": [],
-        "n": 3,
-        "arts": [
-          {
-            "t": "이브이첨단소재 투자사 프롤로지움, CES 2027서 차세대 배터리 공개",
-            "s": "머니투데이",
-            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFByeHVMOXJDX19ORWZjc3pFZFp3XzRvN2JuRE1MS250d3k2MDBjN1gtNkFWMHBLa3MwMlNwYTJRdm91WElaVmdOMjVta0w1MEtrX3pqd1RpUDlTYmVmMkxEdjRVVnZZS0Jf0gFuQVVfeXFMTkpGSE55bGdSMllxWmY4eVkycHhrMTRsZUtqQ0huWFpZSklqa3N2Qm1WSUNHWkwtaHhsTkRLNGFZek5tajhJOVQ5NFJYVVZIMmQxb1Z0UFRLY19nRnRBRGxNU1BpQWFPOU56SDEyWFE?oc=5"
-          },
-          {
-            "t": "이브이첨단소재 \"프롤로지움, CES 2027서 차세대 배터리 공개\"",
+            "t": "[미국 특징주] 민주당 진보·중도, AI 데이터센터 전력 과세 법안 발의",
             "s": "뉴스핌",
-            "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1JUThFcDV5Y182SEFQcHV2WV9JM2U1YUpQTmlDWW9VNTExUGwwaEM1V2lGRE1aR0FmNEN6SV9IUC1fRUxjeGJreHFLUGxqamZGblVKM2NPU0YyRWV0?oc=5"
+            "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzTVROOXk2VnBvMnFUZ0lLcTV3TlAyTmpocjhVUmdzQlpGWU4yMlFtRVpyYmNxeFBqNjRvU2FrbG1aMWVVVjlwZU8wMzRPUnlqaGhjQTk2SHpucUhO?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "거시",
+        "title": "골드만삭스 금리 인상 전망 수정",
+        "easy": "골드만삭스가 미국의 마지막 금리 인상 시점을 기존 3월에서 1월로 앞당겼습니다. 연준이 긴축 속도를 유지할 가능성이 작아졌다는 분석 때문인데요. 시장에서는 연준의 금리 인상이 실물 경제에 미칠 영향과 침체 가능성을 두고 경고음이 나오고 있습니다.",
+        "score": 0.25,
+        "macro": [
+          "금리"
+        ],
+        "n": 4,
+        "arts": [
+          {
+            "t": "골드만, 연준 마지막 금리 인상 전망 내년 3월→1월로 앞당겨",
+            "s": "KB Think",
+            "u": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJLVBwUTYtRDYzRFF6a0t5RzVxQ2VHNVF3NTVTQktoZi1PZEs3SEE0UWk0NHhUd1h5bVJLOHRGZ0JRSnQxY3JHcEJ3UTRpeHFuVTJadE04QWxoc0R6S0swZjd4OG9peVZOcEJteWp3VldZQQ?oc=5"
           },
           {
-            "t": "이브이첨단소재 \"프롤로지움, CES서 차세대 리튬 세라믹 배터리 공개\"",
-            "s": "뉴시스",
-            "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kSHpjelNXWENqdzhDTzktdDNldnItZjRJNVVhUk16dEROVWNaM1pBRzZ5VnpBWXFDUkZGMW9xQ3JhTFh0a0hYN0RUd28xd1VFUndiXzJwekZJMVNJWmFCctIBeEFVX3lxTE9ZVm9wVV9Hd0lULVdrWjdobU45WHZsNHFHdUtWbEg5LWFLZWh4ZkZLUThlR2NiMzMxWk9IUU1qVWRseG93WjYtanVGaTF6aVVHMFoyTFpWOGgwZk5wOXlOb3pNVmFYa0FNRnlTU2RQYy1ESHpPcEJyaA?oc=5"
+            "t": "골드만삭스, 연준 마지막 금리인상 시점 내년 3월→1월 앞당겨",
+            "s": "뉴스1",
+            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE50eGR5OVpYU25TYTNvS2hSNlExVzhYT1Q2c2xDdTlNTV9WdkFOV2RvNFF6M0xxZlgyTTNHWmpNcUI5T2lOQjR0QXo3VlhrX3dHNGowNEdyYm93QjNvQ3BIWnZjUVE0bVE?oc=5"
+          },
+          {
+            "t": "골드만삭스 \"美금리인상 내년 1월이 마지막\" 전망 변경",
+            "s": "연합뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fWDRCenFLMExXUzJwNzI0QlItakZOQkZMT2NaSmZseXhnRjg0WVlkd2tTNjJSb0F3cnNuX2FsWERreWxNSVVGOW9xdW04akZCMHZnX2RzRkNveE3SAWBBVV95cUxPOWJSS1hwa0prbVNvdlNjV0ctSlZWbHNRMDFTcUxpNkxBRUFrX0Vfd2pEdHBRMHZ1b1ViaVh6OVBSWGhNaWh0eWZiVmpoT19mNjdUSnBjS1AtMTRkd3IyMUE?oc=5"
           }
         ]
       },
       {
         "seat": "거시",
-        "title": "월가 전문가 \"美 국채금리 역전, 침체 경고…연준 금리 인상은 실수\"",
-        "easy": "",
-        "score": 0.1,
+        "title": "한은 총재 지방 이전 반대",
+        "easy": "신현송 한국은행 총재가 정부의 한은 본점 지방 이전 움직임에 대해 공개적으로 반대 의사를 밝혔습니다. 중앙은행은 금융결제망이 있는 경제 중심지에 있어야 한다는 건데요. 이전할 경우 통화정책의 독립성과 대외신인도가 훼손될 수 있다는 우려를 표명했습니다.",
+        "score": 0.2,
         "macro": [
-          "국채",
-          "금리",
-          "연준",
-          "침체"
+          "한은"
         ],
-        "n": 1,
+        "n": 5,
         "arts": [
           {
-            "t": "월가 전문가 \"美 국채금리 역전, 침체 경고…연준 금리 인상은 실수\"",
-            "s": "KB Think",
-            "u": "https://news.google.com/rss/articles/CBMickFVX3lxTFBFbEt5eHNuRUlOMTlrdVM3N2hjdkpDLXliNGJTZHRjck9MSWU2anVfUEthRW9zbG1qc2tna0xGSm5jRVdLTW03aGQ2Qzl0NkFCSlNiSTNsblpsWThYamJIemlYQkVpRThuMlBDWGowNlBmdw?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "거시",
-        "title": "한국은행, 내년 상반기 물가 상승률 2.8% 전망…추가 금리 인상 가능성",
-        "easy": "",
-        "score": 0.1,
-        "macro": [
-          "금리",
-          "물가",
-          "한국은행"
-        ],
-        "n": 1,
-        "arts": [
+            "t": "[속보] 한은 총재 \"한은 본점, 경제·금융 중심지에 있어야\"",
+            "s": "한국경제 경제",
+            "u": "https://www.hankyung.com/article/2026121641247"
+          },
           {
-            "t": "한국은행, 내년 상반기 물가 상승률 2.8% 전망…추가 금리 인상 가능성",
-            "s": "뉴스21 통신",
-            "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE04SGZza0kzREdPTXNpeWtUQUZqLVRRMUMxTXlBZUl0R181TzVQajVYMjV0NTNnRERZalpMNG9xckVMV0xsSl9DZS1EMGNSb3g0MTBhSFNB?oc=5"
+            "t": "[속보] 한은 총재 “한은 지방 이전 시 대외신인도에 부정적” 공개 우려 표명",
+            "s": "매일경제 경제",
+            "u": "https://www.mk.co.kr/news/economy/12235626"
+          },
+          {
+            "t": "한은 총재, 지방 이전 움직임에 반발…\"대외신인도에 부정적\"(종합)",
+            "s": "연합뉴스 경제",
+            "u": "https://www.yna.co.kr/view/AKR20261216138451002"
           }
         ]
       }
     ],
-    "source": "v2_secretary/결과/갱신/2026-12-16_1206.json"
+    "source": "v2_secretary/결과/갱신/2026-12-16_1606.json"
   },
   "flows": {
     "day": "2026-12-16",
@@ -1967,16 +1983,16 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-16",
-      "start": "2026-12-16 12:06:55",
+      "start": "2026-12-16 16:06:19",
       "by": "github",
       "where": "GitHub",
       "mode": "refresh",
       "flows_retry_exit": 0,
       "indicators_refresh_exit": 0,
-      "end": "2026-12-16 12:14:25",
-      "secs": 449,
+      "end": "2026-12-16 16:08:44",
+      "secs": 146,
       "exit": 0,
-      "calls": 6,
+      "calls": 3,
       "result": "ok"
     },
     "last_auto_run_source": "v2_secretary/data/auto/runs.jsonl",
@@ -29695,12 +29711,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 4번 · 장부 새 줄 14개 · 새벽: 지표 20/21 받음 · 새 줄 4개 · 못 받음: renewable_share · 23.6초",
+        "line_out": "내보냄: 오늘 받기 5번 · 장부 새 줄 18개 · 새벽: 지표 20/21 받음 · 새 줄 4개 · 못 받음: renewable_share · 23.6초",
         "metrics": {
-          "in": 4,
-          "out": 14,
+          "in": 5,
+          "out": 18,
           "calls": 0,
-          "secs": 68.10000000000001,
+          "secs": 92.7,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -30175,9 +30191,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 00:23 시작 · 1843초 · AI 148콜 · partial · 그 뒤 낮 갱신·지표만 3번",
+        "line_out": "내보냄: 새벽 바퀴 00:23 시작 · 1843초 · AI 148콜 · partial · 그 뒤 낮 갱신·지표만 4번",
         "metrics": {
-          "in": 4,
+          "in": 5,
           "out": 1,
           "calls": 148,
           "secs": 1843.0,
