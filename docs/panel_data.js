@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-17",
-  "generated_at": "2026-12-17 10:46:43",
-  "made_iso": "2026-12-17T10:46:43+09:00",
+  "generated_at": "2026-12-17 12:08:38",
+  "made_iso": "2026-12-17T12:08:38+09:00",
   "freshness": {
     "lines": [
       "실패 단계 1개",
@@ -13,7 +13,135 @@ window.PANEL_DATA = {
     "pc_locked": "",
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
-  "refresh": {},
+  "refresh": {
+    "tag": "1206",
+    "made_iso": "2026-12-17T12:06:55+09:00",
+    "new": 343,
+    "news_new": 284,
+    "calls": 2,
+    "error": "",
+    "times": [
+      "1206"
+    ],
+    "picks": [
+      {
+        "seat": "뉴스",
+        "title": "삼성전자 미국 반도체 투자 확대",
+        "easy": "삼성전자가 미국 텍사스 투자를 기존 50조원에서 180조원으로 늘려 반도체 공장 3개를 추가로 짓기로 했습니다. 미국 정부의 요구에 대응하고 반도체 관세 돌파구를 마련하기 위한 조치인데요, 첨단 패키징 공장을 지어 맞춤형 HBM 부품을 생산한다는 계획입니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 9,
+        "arts": [
+          {
+            "t": "삼성전자, 미 텍사스 투자 50조→180조…반도체 공장 3개 추가 건설",
+            "s": "한겨레",
+            "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93RGE4bDkzNzhaeG1kX3FPOHUtOGJURnZxWUh4ajVjWUJlcnViNkpPRjlNZVUxM1JKYTZpX2tjY3VESm4taWNES2czQ3dkVDUtZWV0ekk4c3hENnhWSFA3MWlQenVaczdkZnc?oc=5"
+          },
+          {
+            "t": "삼성, 한미정상회담 앞두고 미국 반도체에 130조 추가 투자",
+            "s": "매일경제 마켓",
+            "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56U1pyd3l3ZS1TckFkTngtdGdMaTJEc2xQM0t4SU5TdHFncEFjdXZFVkM4N25IN0hMeVZERmhueENsZmotVEJqeFV6R0ZIMFM5ZGc?oc=5"
+          },
+          {
+            "t": "삼성전자, 180조원 美 투자 발표…‘반도체 관세’ 돌파구 될까",
+            "s": "뉴스버스",
+            "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1tX2ZvMkZUZi1aQmtSWGRYN085WjlDS1JBV1F6X2ExWlZ6VE9VT21hbGpCbWkzYU5EczJ5aXFJRjZ1Q3QwNTdFUkJXeWFiZEIyeUEyT3ZSTnRkM09ObUwyV3N1YV82NTRRcFHSAW5BVV95cUxOTGxPMy1Bc2E3UWxhZG1qQzlwME8wZk5LMUVLY2JqcW0ycm1hVE9MemdqMTBLQzRIbElBdF9tQTB6d3Q4S3J0NWo4ZjgzRVJEeW9OOVdOTVBTZjNVbkVUZkRQTEFqQU9GODRiREVhQQ?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "엔비디아 칩 도난 사건",
+        "easy": "미국 고속도로에서 2700억원어치의 엔비디아 칩을 실은 트럭이 통째로 도난당하는 사건이 발생했습니다. 경찰의 추적 끝에 해당 칩은 무사히 회수됐거든요. 거액의 물품이 한꺼번에 사라졌다가 되찾으면서 큰 화제가 됐습니다.",
+        "score": 0.55,
+        "macro": [],
+        "n": 4,
+        "arts": [
+          {
+            "t": "美 고속도로서 ‘2700억원’ 엔비디아 칩 트럭째 도난…경찰 추적 끝 회수",
+            "s": "경기일보",
+            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0eXZMSVZFR2FFM1dIRTBjalNXaXZENXNXRVd4a2tVMDZtcldnWU82UzI3Z1NOSkFUSE1KNWp5bHhNQm1TLUxvTU8xbXZfa01lX2xjSUtFQmFJb00?oc=5"
+          },
+          {
+            "t": "‘2700억원’ 엔비디아 칩 트럭째 털렸다…고속도로 한복판서 회수",
+            "s": "JTBC",
+            "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBkVG0tckpIY09haVYxc09IMkk3TGR0UHhYdU5vM3ZRMlBVN2Z2d0cxY05RTW1OeTd5Nmp1bW9MbG96a0EtT0p3TVVKY3BXOW1ta1Atcg?oc=5"
+          },
+          {
+            "t": "2,700억 원 상당 엔비디아 칩 훔쳤다가…고속도로서 덜미",
+            "s": "KBC광주방송",
+            "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQN2wzcGtPRmVwMXVwWnZmRk1TVVpRODQ5Y3Y4N1B1Ym1UbjFFYWVtOThXR0NHRjJpMUc2cHhNa3V0aUFfSTlsdG5tOWVaeU5uR09FVkFENmlTeVFuQjhUTg?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "삼기 휴머노이드 로봇 부품 수주",
+        "easy": "알루미늄 다이캐스팅 전문기업 삼기가 글로벌 로봇 전문기업으로부터 휴머노이드 로봇용 상체 프레임을 추가로 수주했습니다. 기존 규모보다 6배 늘어난 물량인데요, 실제 양산 공급에 한 걸음 더 다가섰다는 평가를 받고 있습니다.",
+        "score": 0.45,
+        "macro": [],
+        "n": 2,
+        "arts": [
+          {
+            "t": "삼기, 휴머노이드 로봇 상체 프레임 6배 규모 추가 수주",
+            "s": "매일경제",
+            "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5sZEVNT09PZVdGOFZ0a0Q1VVNnSWhaTHlYNWRHcXY5ay0tOVdlMlVmdzZJdTZhT0lBcFNXYWU2bkRfeEozc3BXcThuU3pwREczcmc?oc=5"
+          },
+          {
+            "t": "에코프로, 내년 사업화할 '5대 중점기술' 확정…비배터리 영역 확장",
+            "s": "데이터뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpTEJZSEx0SlNPeXp2aHRoTkFDcm9XY09jOE8welhtWTJEbzAtb19EUXBJQ3Nydkt2cjZRTnFkcDZvUTUyS1dCdmh3U0R6QkJvYlljaHRONktfSmloZmNz?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "거시",
+        "title": "한국은행 지방 이전 반발",
+        "easy": "정부의 한국은행 본점 지방 이전 검토 움직임에 신현송 총재와 노동조합에 이어 부서장들까지 전면 반발하고 나섰습니다. 중앙은행의 독립성과 지역균형발전이 충돌하는 양상인데요, 한은 노조는 파업 찬반 총투표까지 추진하며 거세게 반대하고 있습니다.",
+        "score": 0.3,
+        "macro": [
+          "한국은행"
+        ],
+        "n": 7,
+        "arts": [
+          {
+            "t": "한은 부서장들도 지방 이전 반발…\"논의 즉각 중단해야\"",
+            "s": "연합뉴스 마켓+",
+            "u": "https://www.yna.co.kr/view/AKR20261217068900002"
+          },
+          {
+            "t": "[속보] ‘지방 이전 반대’ 한은 노조 “파업 찬반 총투표 추진”",
+            "s": "매일경제 경제",
+            "u": "https://www.mk.co.kr/news/economy/12236404"
+          },
+          {
+            "t": "한국은행 지방 이전 논란 격화…부서장도 반발",
+            "s": "인베스팅 주식",
+            "u": "https://kr.investing.com/news/stock-market-news/article-2212590"
+          }
+        ]
+      },
+      {
+        "seat": "거시",
+        "title": "美 달러화 가치 20개월 만에 최고치…연준 금리 인상 전망 반영",
+        "easy": "",
+        "score": 0.1,
+        "macro": [
+          "금리",
+          "연준"
+        ],
+        "n": 1,
+        "arts": [
+          {
+            "t": "美 달러화 가치 20개월 만에 최고치…연준 금리 인상 전망 반영",
+            "s": "더구루",
+            "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBETkdjU1pGcEh1WXBUSUdFZFZaOUdFc0tKMDlJQ1ZNTlRKZ3JHWWtNTG03NGpKWHlScGhuQl9kRWFtMXNhdlZoWUgtNEhnN3JPd0gxdmtaQjdVSnB0MEE?oc=5"
+          }
+        ]
+      }
+    ],
+    "source": "v2_secretary/결과/갱신/2026-12-17_1206.json"
+  },
   "flows": {
     "day": "2026-12-17",
     "same_day": true,
@@ -1807,14 +1935,16 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-17",
-      "start": "2026-12-17 10:46:21",
+      "start": "2026-12-17 12:06:55",
       "by": "github",
       "where": "GitHub",
-      "mode": "indicators",
-      "end": "2026-12-17 10:46:42",
-      "secs": 22,
+      "mode": "refresh",
+      "flows_retry_exit": 0,
       "indicators_refresh_exit": 0,
-      "calls": 0,
+      "end": "2026-12-17 12:08:38",
+      "secs": 103,
+      "exit": 0,
+      "calls": 2,
       "result": "ok"
     },
     "last_auto_run_source": "v2_secretary/data/auto/runs.jsonl",
@@ -28608,12 +28738,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 3번 · 장부 새 줄 13개 · 새벽: 지표 21/21 받음 · 새 줄 7개 · 12.5초",
+        "line_out": "내보냄: 오늘 받기 4번 · 장부 새 줄 18개 · 새벽: 지표 21/21 받음 · 새 줄 7개 · 12.5초",
         "metrics": {
-          "in": 3,
-          "out": 13,
+          "in": 4,
+          "out": 18,
           "calls": 0,
-          "secs": 53.4,
+          "secs": 66.9,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -29088,9 +29218,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 817초 · AI 83콜 · partial · 그 뒤 낮 갱신·지표만 2번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 817초 · AI 83콜 · partial · 그 뒤 낮 갱신·지표만 3번",
         "metrics": {
-          "in": 3,
+          "in": 4,
           "out": 1,
           "calls": 83,
           "secs": 817.0,
