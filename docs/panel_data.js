@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-17",
-  "generated_at": "2026-12-17 15:42:02",
-  "made_iso": "2026-12-17T15:42:02+09:00",
+  "generated_at": "2026-12-17 16:09:08",
+  "made_iso": "2026-12-17T16:09:08+09:00",
   "freshness": {
     "lines": [
       "실패 단계 1개",
@@ -14,133 +14,193 @@ window.PANEL_DATA = {
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
   "refresh": {
-    "tag": "1206",
-    "made_iso": "2026-12-17T12:06:55+09:00",
-    "new": 343,
-    "news_new": 284,
+    "tag": "1606",
+    "made_iso": "2026-12-17T16:06:20+09:00",
+    "new": 463,
+    "news_new": 323,
     "calls": 2,
     "error": "",
     "times": [
-      "1206"
+      "1206",
+      "1606"
     ],
     "picks": [
       {
         "seat": "뉴스",
         "title": "삼성전자 미국 반도체 투자 확대",
-        "easy": "삼성전자가 미국 텍사스 투자를 기존 50조원에서 180조원으로 늘려 반도체 공장 3개를 추가로 짓기로 했습니다. 미국 정부의 요구에 대응하고 반도체 관세 돌파구를 마련하기 위한 조치인데요, 첨단 패키징 공장을 지어 맞춤형 HBM 부품을 생산한다는 계획입니다.",
+        "easy": "삼성전자가 미국 텍사스주에 181조 원 규모의 대규모 반도체 투자를 단행합니다. 기존 계획보다 투자액을 대폭 늘려 첨단 패키징 공장 3곳을 추가로 건설하기로 했는데요. 이는 TSMC와의 기술 경쟁에서 우위를 점하고 미국 정부의 반도체 관세 정책에 대응하기 위한 전략으로 보입니다.",
         "score": 0.6,
         "macro": [],
-        "n": 9,
+        "n": 11,
         "arts": [
           {
-            "t": "삼성전자, 미 텍사스 투자 50조→180조…반도체 공장 3개 추가 건설",
-            "s": "한겨레",
-            "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93RGE4bDkzNzhaeG1kX3FPOHUtOGJURnZxWUh4ajVjWUJlcnViNkpPRjlNZVUxM1JKYTZpX2tjY3VESm4taWNES2czQ3dkVDUtZWV0ekk4c3hENnhWSFA3MWlQenVaczdkZnc?oc=5"
+            "t": "삼성, 美 테일러 반도체 팹 3곳 증설…HBM 베이스 다이 생산 추진",
+            "s": "아이티데일리",
+            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VLUo1LUFyN0RMNHRZUFlLb2VvWWxUbXRyem5HdWI4MG1MSEVrVUFXcUdka1BDVnBVV2FwVlM5bV91cTRkUDNSQ0JQZlVSR1lhVXpwVU1JcFBnUUlwVWdqWGVWUVRVblpo?oc=5"
           },
           {
-            "t": "삼성, 한미정상회담 앞두고 미국 반도체에 130조 추가 투자",
-            "s": "매일경제 마켓",
-            "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56U1pyd3l3ZS1TckFkTngtdGdMaTJEc2xQM0t4SU5TdHFncEFjdXZFVkM4N25IN0hMeVZERmhueENsZmotVEJqeFV6R0ZIMFM5ZGc?oc=5"
+            "t": "삼성전자 텍사스 반도체 투자 181조원 확대",
+            "s": "세이프머니",
+            "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1aS3JjM2x6YUhudmVMeUpnUGF5R3JkUmp2YUZsMUdaMmNEOVJCOGxnd05vWTU5ZnNVNVlfUGlOdGNNN3dobE9qRndicmN2LWZjVWFtdUhRMHpUMmR1R3c3MmZkdDhWLUE1X3pGUldn?oc=5"
           },
           {
-            "t": "삼성전자, 180조원 美 투자 발표…‘반도체 관세’ 돌파구 될까",
-            "s": "뉴스버스",
-            "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1tX2ZvMkZUZi1aQmtSWGRYN085WjlDS1JBV1F6X2ExWlZ6VE9VT21hbGpCbWkzYU5EczJ5aXFJRjZ1Q3QwNTdFUkJXeWFiZEIyeUEyT3ZSTnRkM09ObUwyV3N1YV82NTRRcFHSAW5BVV95cUxOTGxPMy1Bc2E3UWxhZG1qQzlwME8wZk5LMUVLY2JqcW0ycm1hVE9MemdqMTBLQzRIbElBdF9tQTB6d3Q4S3J0NWo4ZjgzRVJEeW9OOVdOTVBTZjNVbkVUZkRQTEFqQU9GODRiREVhQQ?oc=5"
+            "t": "삼성전자, 對美 반도체 투자 180조원으로 확대",
+            "s": "문화일보",
+            "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9lUUtsSjFxSHRhazVTXzdKR1dpTXNwNkQ3bHVSQW9rVFhvbURUN0pQWDIwanhjeEI2c2lIYXlOSFM2YmxuT0hSd1lVTnpwYTg4?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "엔비디아 칩 도난 사건",
-        "easy": "미국 고속도로에서 2700억원어치의 엔비디아 칩을 실은 트럭이 통째로 도난당하는 사건이 발생했습니다. 경찰의 추적 끝에 해당 칩은 무사히 회수됐거든요. 거액의 물품이 한꺼번에 사라졌다가 되찾으면서 큰 화제가 됐습니다.",
+        "title": "SK하이닉스 차세대 HBM 플랫폼 공개",
+        "easy": "SK하이닉스가 인공지능 서비스별로 최적화된 메모리를 설계할 수 있는 차세대 HBM 플랫폼인 'STCO'를 공개했습니다. 소자부터 시스템까지 아우르는 이 기술을 통해 AI 서버의 효율을 예측하고 성능을 극대화할 수 있는데요. AI 시장이 커지면서 서비스마다 요구하는 메모리 사양이 달라지는 상황에 맞춘 전략으로 보입니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 7,
+        "arts": [
+          {
+            "t": "AI 서비스마다 ‘최적 메모리’가 다르다… SK하이닉스, 소자부터 AI 시스템까지 잇는 차세대 HBM ‘STCO’ 플랫폼 IEDM 2026서 공개",
+            "s": "SK hynix",
+            "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBhUmRCSWxnNFcwelJzWkxfNElwOThlRTFLRnB4UWhKMktBZFp3ZV84cXYwUUlOZjdldzQxUFAzc2FDNmdZLTdLYnJqTjVWRGlQZzN1eU44di1qdEkwOUE?oc=5"
+          },
+          {
+            "t": "SK하이닉스, HBM 설계 단계서 AI 서버 효율 예측",
+            "s": "매일일보",
+            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZVHNpd09sS2dOYjhQQjRNTkIyNWx6WlF6N2hPVndzMWpDUU5OTlFGVFNuWmxOVl9MdkZZOXF1RW9yN0ZsTDBsMmNoV2MwY0tSNW43QUtPUDVhcHN0a2ZqcmQ0X0M?oc=5"
+          },
+          {
+            "t": "SK하이닉스, AI 서비스별 최적 HBM 설계 제시…차세대 ‘STCO’ 플랫폼 공개",
+            "s": "테크월드",
+            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9EOFpKSXVnZnFkX1dmemFOaTlaTVhPWENuQkpqc2FkYzF1MnREYlh5SHNKTlozRENOZU9fakdodk05WlljWHVCS0xpV01jX0g1cEo2TkIzQkhzdVBvcGlJUmlReGpybGsz?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "에코프로 5대 중점기술 선정",
+        "easy": "에코프로가 내년 사업화를 목표로 5대 중점기술을 선정했습니다. 차세대 배터리 소재를 넘어 반도체 소재까지 영역을 확장하겠다는 계획인데요. 배터리 전 주기를 고도화하고 비배터리 분야에서도 경쟁력을 확보하려는 전략으로 보입니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 5,
+        "arts": [
+          {
+            "t": "에코프로, 내년 사업화 5대 중점기술 선정",
+            "s": "디일렉",
+            "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9tUmpNdDZ3WEloeE5YYlotT3dieHBRV21kMmtSRlg5dkpOTGhZVVZDcGl3TlNOUDlXSm9KX1FYU1daZ1JSLUh1ajloQTVvRmo1OGhWek9WMjdNT3RvamttalN0N0FFdw?oc=5"
+          },
+          {
+            "t": "에코프로, 차세대 배터리부터 반도체까지…5대 기술 사업화 속도",
+            "s": "스트레이트뉴스",
+            "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1jZDdZUTNERUFPTEg4VGxsNHE5Z0FQcnhfUlVBa3Mzd0cyUC13UGh4RF84NmlmUS1ETHJ1M0d5LTR3NFBRdGFOM2Z6RjdNenlPYkY5cEdjZnpNTFlYMXFnTXF0OTNmd0FSMnY5ZC13M2Rtd2PSAXdBVV95cUxOVDRFMW1xbFh4bWozWjJpSnBreGNyRVFtUklyTHV6eGlBS3k4RkoxTVFLMmI2QklCVzR6dkVxbE9pTFcyTGF1Yy1uVUdGeHlmbmR5ZXJLMmtQSHBQRnRubm00eVFaT0ZMbGR3Yk93NHN0R3l4eUFWYw?oc=5"
+          },
+          {
+            "t": "에코프로, 내년 사업화 `5대 중점기술` 선정… 배터리 전 주기 고도화·반도체 소재 확장",
+            "s": "디지털데일리",
+            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxX04xVWtxQlVFU283azNsN3lxRUcyR2d3elZQb3JMaW16QUdNWWcwZC1GSVhlUHg5REFsNVA4X2ZKZWo1TFRVckhOcFR0Tl96dTZxUndFd3JBR0tWYThhMGVUZC0?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "미국 데이터센터 전력 및 SMR 사업",
+        "easy": "미국에서 데이터센터 전력 확보를 위해 소형모듈원전(SMR) 도입이 활발해지고 있습니다. 엑스에너지가 데이터센터 캠퍼스에 SMR을 배치하는 사업을 추진 중인데요. 국내 기업인 두산에너빌리티와 DL 등도 수혜를 입을 것으로 기대됩니다.",
         "score": 0.55,
         "macro": [],
         "n": 4,
         "arts": [
           {
-            "t": "美 고속도로서 ‘2700억원’ 엔비디아 칩 트럭째 도난…경찰 추적 끝 회수",
-            "s": "경기일보",
-            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0eXZMSVZFR2FFM1dIRTBjalNXaXZENXNXRVd4a2tVMDZtcldnWU82UzI3Z1NOSkFUSE1KNWp5bHhNQm1TLUxvTU8xbXZfa01lX2xjSUtFQmFJb00?oc=5"
+            "t": "美엑스에너지, 데이터센터용 SMR 사업 추진…DL·두산에너빌 수혜 기대감",
+            "s": "더구루",
+            "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ubFlYVGJsaE05eDVmd2tKcjdJVGcwanBOdVU2VEJMY3RZNGQ3WVFENHg2MEMzMVVtQU9uWE91T3IxUmNPNXphRU1NYTZGR3RBaFVMWExyOW5HWHB5SkNtR2gycw?oc=5"
           },
           {
-            "t": "‘2700억원’ 엔비디아 칩 트럭째 털렸다…고속도로 한복판서 회수",
-            "s": "JTBC",
-            "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBkVG0tckpIY09haVYxc09IMkk3TGR0UHhYdU5vM3ZRMlBVN2Z2d0cxY05RTW1OeTd5Nmp1bW9MbG96a0EtT0p3TVVKY3BXOW1ta1Atcg?oc=5"
+            "t": "Small Nuclear Reactors Were Supposed to Solve AI’s Energy Crisis. The Numbers Aren’t Adding Up.",
+            "s": "The Globe and Mail",
+            "u": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQUGdvUlJjWFFqSzJLSW5EQ2lJX191cFREWUEzeVdwRmI2MkdCUUVoTWVEdXJRSUVmY2xOR2NyZWVhLW84Z0haeHUyU2U4V0hSNUgwVTA3SDV5a21hY0JjdFVJYmxvakpiX3plOWpZb0hlZlpNRThUVW9tQjlHU0pJSFNmajVsZ0NxRFlaMHc5Mm1HYkJxVWZwY1NBY00yaThoMDBSbDdGcGoxaFFkRHNPSWFCbTBuZnRaU2dOckRjXzB4WXYyLXFvcTZBX29rc3FFZ1BmNFJqbmlFcDlUbTcyM3NwTGJHOXhFZk5HeUdXMDdaU0hTOGxHaHdmVXRnUzBpakhCcXh3?oc=5"
           },
           {
-            "t": "2,700억 원 상당 엔비디아 칩 훔쳤다가…고속도로서 덜미",
-            "s": "KBC광주방송",
-            "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQN2wzcGtPRmVwMXVwWnZmRk1TVVpRODQ5Y3Y4N1B1Ym1UbjFFYWVtOThXR0NHRjJpMUc2cHhNa3V0aUFfSTlsdG5tOWVaeU5uR09FVkFENmlTeVFuQjhUTg?oc=5"
+            "t": "Tract, X-energy Advancing Small Modular Reactor Deployments at Data Center Campuses in the Western United States",
+            "s": "Akron Beacon Journal",
+            "u": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQOTJHT3lYQ2gzbVRUcTVpSDNUN0pXaC1falRCcXh2SHEwalRITC00eTljNTNXX0JQX2FEenMxeGgwcHFsa0dlMFIyaTVETks5MUVYOGp4UHA4VkRoN1Zuejk5c1V5LUx2alB2eUhOSHRHNGQzTlFMQnNjSC1taXBXRmlWVTZ1akZIT0xTV2dVQU1wV2NZQUhQbkpscDlwQ1RGTlFGb0hSR1k4OFpXNGtsV0VvMEFBWm91WlEyMVoxMTRKM05OczhjR0JEcVNGSE80d3JsNVlSdlJXX3U4dG9Wd0xLcWo4Vk1YWEl4OGxuUlRBcnNmSFRhcmNvV1hnQQ?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "삼기 휴머노이드 로봇 부품 수주",
-        "easy": "알루미늄 다이캐스팅 전문기업 삼기가 글로벌 로봇 전문기업으로부터 휴머노이드 로봇용 상체 프레임을 추가로 수주했습니다. 기존 규모보다 6배 늘어난 물량인데요, 실제 양산 공급에 한 걸음 더 다가섰다는 평가를 받고 있습니다.",
-        "score": 0.45,
+        "title": "기업 주도 양자컴퓨터 개발",
+        "easy": "정부가 기업 주도의 국산 양자컴퓨터 개발을 위해 3년간 990억 원을 투입합니다. 2029년까지 상용화를 목표로 기술 입증에 나선 것인데요. 반도체 제조 기술과 양자 기술을 접목해 산업 경쟁력을 높이겠다는 구상입니다.",
+        "score": 0.5,
         "macro": [],
-        "n": 2,
+        "n": 3,
         "arts": [
           {
-            "t": "삼기, 휴머노이드 로봇 상체 프레임 6배 규모 추가 수주",
-            "s": "매일경제",
-            "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5sZEVNT09PZVdGOFZ0a0Q1VVNnSWhaTHlYNWRHcXY5ay0tOVdlMlVmdzZJdTZhT0lBcFNXYWU2bkRfeEozc3BXcThuU3pwREczcmc?oc=5"
+            "t": "990억 투입해 '기업 주도' 국산 양자컴 만든다…2029년 상용화 목표",
+            "s": "뉴시스",
+            "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFMDVSbkNHSXR6RDBfNFFjZmMzRHlLWGVpTDVmMHhPbU9Zc21iUE9DOTIxYXRmZkZZYUV1dm43VGVwV0FnQXcyNm8zX0ZCWmwxY1FLUnJYZy1wNzRsaTlFN9IBeEFVX3lxTE1pMDNscWVDQ09uMWlxMkFrczVpb2VmLUJKWHRuNHpTMVJteG1Id3JBREJZbHMwYnRzSGNmblctbDlNc0NQV2E4T3Exd1dSNzhnZHFPYjhTRjMzQTBPczFRTU5xdDdwYlZoZHY4REpWcE9fQ2lybjZHRQ?oc=5"
           },
           {
-            "t": "에코프로, 내년 사업화할 '5대 중점기술' 확정…비배터리 영역 확장",
-            "s": "데이터뉴스",
-            "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpTEJZSEx0SlNPeXp2aHRoTkFDcm9XY09jOE8welhtWTJEbzAtb19EUXBJQ3Nydkt2cjZRTnFkcDZvUTUyS1dCdmh3U0R6QkJvYlljaHRONktfSmloZmNz?oc=5"
+            "t": "기업 주도형 양자컴퓨터 개발에 3년간 990억원 투입",
+            "s": "지디넷코리아",
+            "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81WFRCSkFoM1VCYk1zWEpoU0ZXelQ1M0FvOUV2N1R1Y2JNSWNObm43UkRZeFJCV01mODVlZ1A0MHZoUGZmZHQ0NENwMnRVd1d5dmVjOEJB?oc=5"
+          },
+          {
+            "t": "양자 산업 시대 성큼···\"韓, 반도체 제조 기술과 접목 필요\"",
+            "s": "이데일리",
+            "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMktSdlZ4ZXRLT0p6MU80Z1FDcHNXZG9maVJNY2JtbXBDU1dVdWlSVzBZNnZ5OUgzR29TSVZVWUhsUGZaQUwycTh0Q2pvUFBvTVlWMFJVYkFaSFBMMmswb04tNkdjeE05ckpCbVVjS1ZTeFh5R1hNZDBBVXI5aE53QQ?oc=5"
           }
         ]
       },
       {
         "seat": "거시",
-        "title": "한국은행 지방 이전 반발",
-        "easy": "정부의 한국은행 본점 지방 이전 검토 움직임에 신현송 총재와 노동조합에 이어 부서장들까지 전면 반발하고 나섰습니다. 중앙은행의 독립성과 지역균형발전이 충돌하는 양상인데요, 한은 노조는 파업 찬반 총투표까지 추진하며 거세게 반대하고 있습니다.",
-        "score": 0.3,
+        "title": "한국은행 본부 지방 이전 반발",
+        "easy": "정부가 한국은행 본부를 지방으로 이전하는 방안을 검토하자 한은 노조가 강력히 반발하고 나섰습니다. 이창용 전 총재까지 나서서 유감을 표명했을 정도인데요. 노조는 파업 찬반 투표까지 추진하며 정부의 일방적인 결정에 맞서겠다는 입장입니다.",
+        "score": 0.25,
         "macro": [
           "한국은행"
         ],
-        "n": 7,
+        "n": 5,
         "arts": [
           {
-            "t": "한은 부서장들도 지방 이전 반발…\"논의 즉각 중단해야\"",
-            "s": "연합뉴스 마켓+",
-            "u": "https://www.yna.co.kr/view/AKR20261217068900002"
+            "t": "격랑의 한국은행…지방 이전에 맞서 노사 한목소리",
+            "s": "조세금융신문",
+            "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBCQ2xpVGdwekFSVVROMlF1d2txU2xzaVA3RWVPTDRUUDl0a1lOTmMzQmlrbDd5dHdNVEtmQ1hteHF2Wkl0MTA4cXpCN0dQaHp5c0d2czBmM29kbEFSUnJnbWdB?oc=5"
+          },
+          {
+            "t": "한은寺의 대반란...총재 이어 부서장까지 나섰다 \"선 넘었다 생각 안해\"",
+            "s": "한국경제 경제",
+            "u": "https://www.hankyung.com/article/202612175931i"
           },
           {
             "t": "[속보] ‘지방 이전 반대’ 한은 노조 “파업 찬반 총투표 추진”",
             "s": "매일경제 경제",
             "u": "https://www.mk.co.kr/news/economy/12236404"
-          },
-          {
-            "t": "한국은행 지방 이전 논란 격화…부서장도 반발",
-            "s": "인베스팅 주식",
-            "u": "https://kr.investing.com/news/stock-market-news/article-2212590"
           }
         ]
       },
       {
         "seat": "거시",
-        "title": "美 달러화 가치 20개월 만에 최고치…연준 금리 인상 전망 반영",
-        "easy": "",
-        "score": 0.1,
+        "title": "필리핀 중앙은행 기준금리 인상",
+        "easy": "필리핀 중앙은행이 기준금리를 5.75%로 인상했습니다. 5회 연속 금리를 올린 것인데요. 물가 안정과 통화 가치 방어를 위한 조치로 보입니다.",
+        "score": 0.15,
         "macro": [
-          "금리",
-          "연준"
+          "기준금리"
         ],
-        "n": 1,
+        "n": 2,
         "arts": [
           {
-            "t": "美 달러화 가치 20개월 만에 최고치…연준 금리 인상 전망 반영",
-            "s": "더구루",
-            "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBETkdjU1pGcEh1WXBUSUdFZFZaOUdFc0tKMDlJQ1ZNTlRKZ3JHWWtNTG03NGpKWHlScGhuQl9kRWFtMXNhdlZoWUgtNEhnN3JPd0gxdmtaQjdVSnB0MEE?oc=5"
+            "t": "필리핀 중앙은행, 기준금리 5.75%로 인상…5회 연속",
+            "s": "인베스팅 경제",
+            "u": "https://kr.investing.com/news/economic-indicators/article-93CH-2212734"
+          },
+          {
+            "t": "필리핀 중앙은행, 기준금리 5.75%로 인상…5회 연속",
+            "s": "Investing.com 한국어",
+            "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5NZ1p0TlBfdjczanlRZVBNVnp1eVpyWEhxMS00M2E5YXQxSHBXNE1MOVZfVVhkMW1rcVB4bmh6WG1xV21CQnZqNnRJQkN4ZmtvTUI2Z09DOWRNalZVX2dZU1B0UVo2TW4tZ3p4UHNvWDJqZUNaNEROSVpn?oc=5"
           }
         ]
       }
     ],
-    "source": "v2_secretary/결과/갱신/2026-12-17_1206.json"
+    "source": "v2_secretary/결과/갱신/2026-12-17_1606.json"
   },
   "flows": {
     "day": "2026-12-17",
@@ -1938,14 +1998,16 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-17",
-      "start": "2026-12-17 12:11:44",
+      "start": "2026-12-17 16:06:20",
       "by": "github",
       "where": "GitHub",
-      "mode": "indicators",
-      "end": "2026-12-17 12:12:02",
-      "secs": 18,
+      "mode": "refresh",
+      "flows_retry_exit": 0,
       "indicators_refresh_exit": 0,
-      "calls": 0,
+      "end": "2026-12-17 16:09:08",
+      "secs": 168,
+      "exit": 0,
+      "calls": 3,
       "result": "ok"
     },
     "last_auto_run_source": "v2_secretary/data/auto/runs.jsonl",
@@ -31642,12 +31704,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 5번 · 장부 새 줄 18개 · 새벽: 지표 21/21 받음 · 새 줄 7개 · 12.5초",
+        "line_out": "내보냄: 오늘 받기 6번 · 장부 새 줄 22개 · 새벽: 지표 21/21 받음 · 새 줄 7개 · 12.5초",
         "metrics": {
-          "in": 5,
-          "out": 18,
+          "in": 6,
+          "out": 22,
           "calls": 0,
-          "secs": 83.3,
+          "secs": 105.9,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -32122,9 +32184,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 817초 · AI 83콜 · partial · 그 뒤 낮 갱신·지표만 4번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 817초 · AI 83콜 · partial · 그 뒤 낮 갱신·지표만 5번",
         "metrics": {
-          "in": 5,
+          "in": 6,
           "out": 1,
           "calls": 83,
           "secs": 817.0,
