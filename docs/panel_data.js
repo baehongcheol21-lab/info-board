@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-18",
-  "generated_at": "2026-12-18 16:08:39",
-  "made_iso": "2026-12-18T16:08:39+09:00",
+  "generated_at": "2026-12-18 21:10:55",
+  "made_iso": "2026-12-18T21:10:55+09:00",
   "freshness": {
     "lines": [
       "실패 단계 1개",
@@ -14,24 +14,25 @@ window.PANEL_DATA = {
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
   "refresh": {
-    "tag": "1606",
-    "made_iso": "2026-12-18T16:06:31+09:00",
-    "new": 481,
-    "news_new": 342,
+    "tag": "2109",
+    "made_iso": "2026-12-18T21:09:06+09:00",
+    "new": 562,
+    "news_new": 380,
     "calls": 2,
     "error": "",
     "times": [
       "1207",
-      "1606"
+      "1606",
+      "2109"
     ],
     "picks": [
       {
         "seat": "뉴스",
-        "title": "삼성전자 미국 반도체 투자 확대",
-        "easy": "삼성전자가 미국 내 반도체 생산 시설에 최대 180조 원을 투자하기로 했습니다. 텍사스주에 공장 3곳을 추가로 건설해 첨단 패키징과 2나노 공정 등 AI 반도체 공급망을 강화하려는 움직임인데요. 트럼프 당선인의 관세 압박과 빅테크 기업들의 수주 경쟁에 대응하기 위한 전략으로 보입니다.",
+        "title": "삼성전자 미국 반도체 투자",
+        "easy": "삼성전자가 미국에 최대 180조 원 규모의 투자를 진행합니다. 트럼프의 관세 압박에 대응해 반도체 패권을 다지겠다는 건데요, 2나노와 첨단 패키징을 중심으로 빅테크 수주전을 본격화한다는 말이에요. 이로 인해 공급망이 강화될 것으로 보입니다.",
         "score": 0.6,
         "macro": [],
-        "n": 7,
+        "n": 5,
         "arts": [
           {
             "t": "삼성전자, 미국에 최대 180조원 쏟는다…TSMC와 반도체 패권 정면승부",
@@ -39,173 +40,170 @@ window.PANEL_DATA = {
             "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9UM0xXQU4walBPSnl1QUEwYmRQbE9qRFcwZEo0RlctSEFCX3o2aVRRZXEtb0RBaDI4UWJrbndEU2gydVd1V3A3REUxQjJRSmotN1A3Zi1IWS1NYldZYjh4SFQyV1czeHZrTGt6Z2RR?oc=5"
           },
           {
+            "t": "삼성전자, 美 반도체 투자 최대 180조 원으로 확대…‘2나노·첨단 패키징’ 승부수",
+            "s": "뉴스21 통신",
+            "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xd1JpYlEyUkFtVnZKM0c3WThMZmt6M05FekJMcm9uRTVYdEZMS3dORXpGZ0hPd21UY2Z2aHdIdVdpQXJKekNXVnRpR3R1aUJkVEsxX1Bn?oc=5"
+          },
+          {
             "t": "삼성전자, 미국 반도체 투자 180조로 확대...빅테크 수주전 본격화",
             "s": "한국금융신문",
             "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5UcktSZjJaenluZzF2NWlDbTdZcFRtcWtfSnM0R05FSlh6REZHMUF5TjZkbjcyVkJycnpjaFlITUV0Sm5jUGVTSWhsRHhIc0ZqaFBGQnVraFI2NFl4di1oRTZvdXc3RHhLeWVfeEd1SU5jbDJYcDIxNTZWQWg?oc=5"
-          },
-          {
-            "t": "삼성전자, 미국 반도체에 130조원 추가 투자…텍사스에 공장 3곳 더 짓는다",
-            "s": "한국미디어일보",
-            "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1neE5YR2lzcGNvQm55RGJDRTl0T2M1NEtxbEc4UXJGYWdfdmg2RkFiUEU0cTB4ZGthNWlrNnJDTWlxbFI4ZXBQMFRrdVJUNE1YV0ZqUXdPZlpWY25GQzQyMk5KQmN0YmVkZFhZNUdmMlNaS3BneG5rdnlvdDQ?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "용인 반도체 클러스터 상생 협약",
-        "easy": "SK하이닉스가 용인 반도체 클러스터 조성 과정에서 발생한 방류수 문제를 해결하기 위해 정부 및 안성시와 상생 협약을 맺었습니다. 환경 보호를 위한 방류수 관리 방안을 마련하고 지역사회와 협력하기로 한 것인데요. 추미애 의원의 중재로 갈등이 일단락되었습니다.",
+        "title": "일본 기준금리 1.5% 인상",
+        "easy": "일본은행이 금융정책결정회의를 열고 기준금리를 1.5%로 올렸습니다. 37년 만에 연 3회 인상을 단행하며 미국과 유럽에 이어 긴축을 가속화하는 셈인데요, 엔화 상승폭이 축소되고 달러가 안정세를 보인다는 겁니다. 금리가 오르면서 글로벌 긴축 기조가 뚜렷해졌다고 볼 수 있습니다.",
+        "score": 0.6,
+        "macro": [
+          "기준금리"
+        ],
+        "n": 5,
+        "arts": [
+          {
+            "t": "美·日·유로존, 9월 이어 또 금리 동반 인상…日 연 1.5%",
+            "s": "조선일보",
+            "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQW9xTV8xaXQtZU52SGRYbFdPcTNkTE83cTBaUG1hVmVXNVdlZFJ4U1RqYmtxMnBZc2tqRXhGYmVxWS1Na0VKNzRjYTFHa29IQ0d4VkEtNXdESXFwQW9hTk1nYUpwamZqUzZkX01tNTBmMjNwYVdDa2tWbWd5ZFl5WTc1T1hnZGtCbDMwX2lR?oc=5"
+          },
+          {
+            "t": "일본은행, 기준금리 1.5%로 다시 올렸다…37년만에 年3회 인상(종합2보)",
+            "s": "연합뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yaWNUZ19fQ1BvYWc0UWlnV0tXTXJfOHJHUjU1Z19sR3dVeXlidHNUM2thcnlBdlB3T1hpcHpFcEszbXpqdDZiN3dMblRCbWctck5tWGt1ZTZsMWvSAWBBVV95cUxQbURSWTBIcDU5Z1RGSGVqTV9UaHp6S3BqX2JDSXYteHRnOVk4cXdSazAyVDlnR3YzbTJNYVdxWnZFTHdpRmdoWG9WakZxejQ4TnM0NXF2V0lHbGdudGtGZmc?oc=5"
+          },
+          {
+            "t": "[중국 특징주] 中 연구진, 270K 이상에서 초전도 현상 관측…기술 돌파구 마련",
+            "s": "뉴스핌",
+            "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBhOFRITlFTTEwxTUFWaTI1VFVycXNnVW83RDk0cWlvQ0JIdFNiSVhzWVpTc21WeWdYZU1NZ0RQWnRnQ09yZG5lXzUyTGxnbjdJZWNhTXVPaldYNmhD?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "용인 반도체 클러스터 방류수 협약",
+        "easy": "기후에너지환경부와 경기도, SK하이닉스 등이 용인 반도체 클러스터 산업단지 방류수 관리 협약을 체결했습니다. 방류수 배출기준을 55개 항목으로 강화하고 방류량을 10% 줄이기로 했는데요, 지역 환경에 미치는 영향을 최소화하기 위한 겁니다. 환경 보호와 상생을 동시에 잡겠다는 의도로 보입니다.",
         "score": 0.6,
         "macro": [],
         "n": 5,
         "arts": [
-          {
-            "t": "용인 오픈 앞둔 SK하이닉스, 정부·지자체 등과 상생협력…\"환경보호 이행\"",
-            "s": "연합인포맥스",
-            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1KVE15dEw0WC1mZlhIcE9zLTgzLXhONTEwNjhBVm9YMXJRNHhneTYwUFYxRXc1RVpzcDBJbmRWSXl2VWJ0aTQzRFZIU0pCaDRmaG1HWkk3dkZBcUNvTm8tVUxQTUVkNEpmX1hGNW9GZ18?oc=5"
-          },
           {
             "t": "정부·지자체·기업, 용인 반도체 클러스터 방류수 관리 위해 ‘맞손’",
             "s": "전기신문",
             "u": "https://www.electimes.com/news/articleView.html?idxno=376255"
           },
           {
-            "t": "SK하이닉스, 정부 · 안성시 등과 용인 반도체 클러스터 상생협력 강화 협약 체결",
-            "s": "SK hynix",
-            "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1fcWUtbGNYcnZRUV9OVHNwbC1zLXpxZ1FxdDhfSEpEWHQ5Q3pGajhSNHM1X21mNlVjeUxMVjZ0RjFpUXRDRk5tS2ttcVlqU2pmQ0tvdF9hMXZ1UWVuY1haV00xWjYxRWN6eW5EWkFqV2ZhWmxHdmdv?oc=5"
+            "t": "경기도·SK하이닉스, 용인 방류수 '55개 항목' 배출기준 더 강화",
+            "s": "전자신문",
+            "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBsczBwUDc0QUE2SG12aVdoQlJEc2U4WldFNkFDNFlhRWdfbHltR3NaQURiR0hZQ0dUSjRPaVhaUXJTYXdEeFAtNjNvd2lBUQ?oc=5"
+          },
+          {
+            "t": "SK하이닉스, 용인 반도체 클러스터 방류량 10% 줄인다",
+            "s": "뉴스핌",
+            "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Ka1RfNmI3UXg0aWd2cWkxWjBkTmw5NDNyMkU3TmdLU1UzMnhiN1k5eFU3RFY2VTA3MlBWeWlPTkFSSmxyakFnQWhOaGR2MXcwVzdJSndjcDBxZ181?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "LS일렉트릭 미국 특허 확보",
-        "easy": "LS일렉트릭이 AI 데이터센터 전력망의 핵심 기기인 반도체 변압기(SST) 관련 미국 특허를 다수 확보했습니다. 이를 통해 북미 직류(DC) 배전 시장을 선점하겠다는 전략인데요. AI 데이터센터의 전력 수요가 급증하는 상황에서 기술 경쟁력을 강화하고 있습니다.",
+        "title": "삼성전기 엔비디아 루빈 기판 샘플 투입",
+        "easy": "삼성전기가 세종사업장에서 엔비디아의 차세대 '루빈 GPU'용 패키지 기판 샘플 투입식을 개최했습니다. 내년 하반기 양산을 목표로 하고 있는데요, 엔비디아가 직접 삼성전기 신공장을 찾았다는 점에서 의미가 크다는 말이에요. 빅테크 공급망에 본격적으로 이름을 올리게 됐습니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 5,
+        "arts": [
+          {
+            "t": "'엔비디아가 찾은' 삼성전기, 세종사업장서 '루빈'용 패키지 기판 샘플 투입 개시",
+            "s": "전자신문",
+            "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4yM1JadVFKWnU4SUtxdzVXZ3BZdDBYeGlOZUNYZlh1bjlQYWxNa1FfVGxQSTRWNHJPa0d4dFptNjgyUU1uSV9XYU9TQXdZUQ?oc=5"
+          },
+          {
+            "t": "엔비디아, 삼성전기 세종 신공장 찾아 기판 샘플 투입식",
+            "s": "연합뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zOXo3RmZKMllweVZIZ2NZZVFyTVBWYWs0RzIxNGZJbTl1SmJrM3ZSQ1Fqdm4zdHpPN2VLeUVBQnBWS0Ziald5NkV5MlFDTFk3X01qcHpJVWtMMVHSAWBBVV95cUxOTTJSclRoZUlXTzVQRzk2MWM5YzQwcS1ZbTc5SGpFTmNZVmZudWw3Sm8yRDlyRGJLdmNQNkxPaHgxRjd6YXBoQnFtQzZLS212OVFPeGhjd1AtSFZvelV3VGI?oc=5"
+          },
+          {
+            "t": "삼성전기, 엔비디아 '루빈 GPU'용 FC-BGA 샘플 투입",
+            "s": "지디넷코리아",
+            "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wOV9NRENZNUVuMGhCUEZsR1hEcEZnWmFtWmNlaVdWNHhmell3UG1CRndzZUNJZFZLLWRNRk1MZ01iUjlhazdjd1prQ1pzazNZZFo4WTRn?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "마이크론 실적 호조와 HBM 완판",
+        "easy": "미국 마이크론테크놀로지가 분기 매출 636억 달러로 사상 최대를 기록했습니다. 내년 HBM이 벌써 완판되었으며 D램 공급 부족이 이어질 거라는 전망인데요, 다만 호실적에도 불구하고 주가가 하락하면서 국내 증시에도 찬물을 끼얹었다는 말이에요. 메모리 반도체 초호황이 예고된 한편 투심은 위축된 셈입니다.",
         "score": 0.55,
         "macro": [],
         "n": 4,
         "arts": [
           {
-            "t": "LS일렉트릭, SST 미국 특허로 DC 시장 적극 공략",
-            "s": "전기신문",
-            "u": "https://www.electimes.com/news/articleView.html?idxno=376250"
+            "t": "메모리 3사, 내년 HBM 벌써 '완판'⋯반도체 초호황 예고",
+            "s": "아이뉴스24",
+            "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE02Y05NcU1LcmZxdHJfb0pta1JDTHp1aHI1dkRLRkZJeG1wQTliWmEtSnNNRTFNWk1jenFOeS1jRE1IYV84emdIT21pbw?oc=5"
           },
           {
-            "t": "LS일렉트릭, 美 SST 특허 6건 확보… AI 데이터센터 직류 전력시장 선점 나선다",
-            "s": "에너지데일리",
-            "u": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLZEJoRVE0Y0lZcjR0a2N2UUxQVllPaXJkamo1MVNHVE92X3VPSDFZekVhYm1MaEJXRnE3T3FvdkpxODB6Vjl0NnlaUmRqdUN6czNLRlhIb0xIMWdsMWN1MmxzTGttaHh3Nzd4WEhDVmFGQQ?oc=5"
+            "t": "마이크론 매출 366% 급증, 내년 HBM 완판",
+            "s": "세이프머니",
+            "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfRDY4X2k5X21FX2hJOWJOUkR5Y1FEenBiekc5X0IyVUNDTXNWUGd3OWhPYzZPRTlWcklRMHZLcXFmZm1iVUdCRmlqS1JrZlJjVWI3TGhHd1V6V1Q5aWRRdHJjbkgxaW0wOGJVbE1B?oc=5"
           },
           {
-            "t": "LS일렉트릭, 반도체 변압기 美 특허 확보…AI 데이터센터 공략",
-            "s": "지디넷코리아",
-            "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XX3ZYNHlFTnhCSE8wZ0p5MGR6Nzh2UXdNNTBWUFFQUkdIUWNJXzd4WWI1NTZnaHctVkM2TGtrem1XRk9YRVAxUkpaSWR6SmFBWllOelF3?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "인천 계양구 가로수 관리 협약",
-        "easy": "인천 계양구가 한국전력공사 인천본부와 가로수 수형 조절을 위한 업무협약을 체결했습니다. 한전은 향후 5년간 6억 원을 지원하여 가로수가 전력 설비에 영향을 주지 않도록 관리할 예정인데요. 안전한 전력 공급과 도시 미관 개선을 동시에 도모하려는 목적입니다.",
-        "score": 0.5,
-        "macro": [],
-        "n": 3,
-        "arts": [
-          {
-            "t": "계양구, 한국전력공사 인천본부와 가로수 수형 조절 업무협약 체결",
-            "s": "일간투데이",
-            "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Fd1phemVBSElKSl8tWlpwUnNMbUJpXzNJV3N2VEJRUlFwemUydlBjdDMyaENVVUtHay03RFJFdk9TZm82SVUyUkRSVTFTcm1vRE5xU0p0T2MtamlxRWVRVThCdXNnUlVZNFRB?oc=5"
-          },
-          {
-            "t": "인천 계양구·한국전력공사, 가로수 수형 조절 협약…5년간 6억 원 지원",
-            "s": "www.onulnews.com",
-            "u": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1VaW51aFFuVWZhYVpKNFkzc0Z5NlRFVjFpdmR6Sy1DSHVTS2dqbGs0T1BNSlZ1TklCeWNJWEgzbDF0THhi?oc=5"
-          },
-          {
-            "t": "인천 계양구, 한전과 가로수 관리 협력…5년간 6억원 확보",
-            "s": "매일일보",
-            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBYMXRRYXFJUW0tV25PLXN3am9rMWk1eFhIUmZlMVpqLVExOWlMbWFza25Ld1hEY3NzalBud1NKM1F3c2NnVWtqRzJVVDhNSjlOdUE5UXRfWWROTVBzT2RtSllJTV8?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "한전 AI 시범인증 획득",
-        "easy": "한국전력이 공공기관 최초로 '고영향 AI 사업자 책무' 시범인증을 획득했습니다. 발전설비의 AI 위험관리 체계를 검증받은 것인데요. 에너지 AI의 안전성과 신뢰성을 확보하여 기술 변화에 선제적으로 대응하겠다는 의지입니다.",
-        "score": 0.5,
-        "macro": [],
-        "n": 3,
-        "arts": [
-          {
-            "t": "한전, 고영향AI 시범인증 획득… 에너지AI 안전·신뢰성 확보 선도",
-            "s": "에너지데일리",
-            "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE03bXJPQ1RUellFYTctd1dDWUliUEJNdmoycGV2YzZEN3VLNzB1QlNheDEtRWo5Rm4tal9EMTQxZEdibGoyM054UXdpdEc0Z1A3VFZBM1V4dlpfeElfX2w5NG94QnFvYnNRZE11MzdxQXVsQQ?oc=5"
-          },
-          {
-            "t": "한전, 발전설비 AI 위험관리 체계 검증…공공기관 첫 시범인증",
-            "s": "전자신문",
-            "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1DYllId3hyc3FIMVdGQXd1cjJqc2x2MU53MGtPR1B4Zk1GdEhJREhqTmtwQ3ZlQnV6RzR3OWE3N0JXNnpmOE5ENFpBM3lydw?oc=5"
-          },
-          {
-            "t": "한전, '고영향AI 사업자 책무' 시범인증 획득…공공기관 최초",
-            "s": "KB Think",
-            "u": "https://news.google.com/rss/articles/CBMickFVX3lxTFBobVdOUlo3cmNpQXJ4WFc2LVBsMGUwOU5RWWlGQmlna1JMTFRUaVFFNFhIR1hsZnJOMmdqb19rN1NLYWJ5bDAzRXd2REZoVFRBYm03bm5mTmRQc24tRFZnbUdDajdQZ2YwdTBCc2U4bkljQQ?oc=5"
+            "t": "마이크론, 분기 매출 636억달러 사상 최대… 내년 HBM 완판·美 패키징 공장 신설",
+            "s": "디지털데일리",
+            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xdDBXdENTUFlVTmVZd3RBSWd5bmxOM2x1Z2xRVlFVczFlSjY3MVBZUUpET1kxSUVCRjV1bVloYU9EbXZVQjZDcjRTMGdPMkhNNldyOTRDMVgyX3ZnbnpQdF9Bakw?oc=5"
           }
         ]
       },
       {
         "seat": "거시",
         "title": "한국은행 본점 지방 이전 반발",
-        "easy": "한국은행 본점을 지방으로 옮기겠다는 계획에 대해 한은 내부의 반발이 거셉니다. 총재부터 팀·부장급 간부, 노조까지 나서서 강력하게 반대하고 있는데요. 공공기관이 아닌 한은의 특수성을 고려하지 않은 처사이며, 향후 금리 결정 등 통화 정책의 독립성까지 흔들릴 수 있다는 우려 때문입니다.",
-        "score": 0.3,
+        "easy": "정부의 한국은행 본점 지방 이전 움직임에 신현송 총재와 노동조합을 비롯해 팀장과 일반 직원들까지 반발하고 나섰습니다. 심장을 떼어내는 일이라며 29년 만에 장외집회를 열었는데요, 정부가 금리 결정마저 마음대로 할 수 있다는 우려가 커졌다는 겁니다. 다만 정부 측은 결정된 것이 없으며 파업 거론은 과하다고 밝혔습니다.",
+        "score": 0.2,
         "macro": [
           "한국은행"
         ],
-        "n": 7,
+        "n": 5,
         "arts": [
           {
-            "t": "재경차관, 한은 반발에 제동…\"발표 전 파업 거론 과해\"",
-            "s": "인베스팅 주식",
-            "u": "https://kr.investing.com/news/stock-market-news/article-2214090"
+            "t": "[영상] 한은 지방 이전 반발 확산…직원 절반 이상 거리로 나왔다",
+            "s": "연합뉴스 경제",
+            "u": "https://www.yna.co.kr/view/AKR20261218138500704"
           },
           {
-            "t": "\"금리도 마음대로 움직일 건가\"…한은 지방 이전에 커지는 반발",
-            "s": "한국경제 경제",
-            "u": "https://www.hankyung.com/article/202612188206i"
+            "t": "한은 직원 절반 이상 거리로 나왔다…29년 만의 장외집회",
+            "s": "연합뉴스 경제",
+            "u": "https://www.yna.co.kr/view/AKR20261218138600002"
           },
           {
-            "t": "한은 이어 공제회도 지방이전 강력반발…“공공기관 아닌데 왜”",
-            "s": "매일경제 증권",
-            "u": "https://www.mk.co.kr/news/stock/12237724"
+            "t": "\"한은 독립성, 서울있으면 지켜지고 세종 있다고 무너지는 것 아냐\"(종합)",
+            "s": "연합뉴스 경제",
+            "u": "https://www.yna.co.kr/view/AKR20261218150751063"
           }
         ]
       },
       {
         "seat": "거시",
-        "title": "글로벌 중앙은행 금리 인상",
-        "easy": "미국에 이어 유로존과 일본 중앙은행이 기준금리를 잇달아 인상하며 글로벌 재긴축 시대가 도래했습니다. 특히 일본은행은 37년 만에 가장 빠른 속도로 금리를 1.5%까지 올렸는데요. 이는 전 세계적인 긴축 기조가 가속화되고 있음을 보여줍니다.",
-        "score": 0.3,
+        "title": "은행권 예적금 금리 인상",
+        "easy": "NH농협은행과 우리은행 등 시중은행들이 예적금 금리를 줄줄이 인상했습니다. NH농협이 0.15%p, 우리은행이 0.10%p 올렸는데요, 연말 자금 확보 경쟁이 치열해졌기 때문이라는 말이에요. 예금금리가 오르면서 가계의 저축 심리에 변화가 생길 것으로 보입니다.",
+        "score": 0.15,
         "macro": [
           "금리"
         ],
-        "n": 6,
+        "n": 2,
         "arts": [
           {
-            "t": "글로벌 재긴축…미국 이어 유로존·일본도 금리인상",
-            "s": "연합뉴스 경제",
-            "u": "https://www.yna.co.kr/view/AKR20261218120400009"
+            "t": "농협은행 예금금리 0.15%p 인상…은행권 연말 줄인상",
+            "s": "자본시장뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDSXA3ZWJKMWZucmxNN0laQWgtT005Wjc2QVpZX2pPeElsdXM1YjRFQU40XzV6azdyRlhJS2M4Tl9Zdi0xU2VrNnJkbWVpWXRMVUs4a0xzTXFzQVFmSEh2MWVGZWNhUzYt?oc=5"
           },
           {
-            "t": "글로벌 재긴축…미국 이어 유로존·일본도 금리인상",
-            "s": "매일경제 마켓",
-            "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1iVmJ2MExhajJuajV0OGxxVkhFaTFSNC1kd0pqdDVaUGZmZTJNaTRvczlEaUZUMFVNUDlJRkgtMUdPRnNtbzI0ZXJaMXEyMjE3S0E?oc=5"
-          },
-          {
-            "t": "일본은행, 기준금리 1.5%로 인상…37년만에 가장 빠른 속도",
-            "s": "연합뉴스",
-            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfSjhObzluODJpTkNBRzVpdjhFcmJ3Xzl0aVRJOG51dVdyT3ZoZmMydTdmSy1QT1poa2pIMDlvLXJJWGYtTzk1eHYtNzhUcjNnNm1UNko1NkZRcEnSAWBBVV95cUxPZk5zX3JkRldMR1lveGtacU5nXzFYSWFNREtvWHUwWTRTWGk1eVVMVXVXNG1ZZzNoejdpOVY4RVc4bFhROW9raHNsNllKbDZXVDdVbmUzR1hRRGxaOXE2Nkc?oc=5"
+            "t": "은행권 예·적금 금리 줄인상⋯NH농협 0.15%p↑·우리 0.10%p↑",
+            "s": "글로벌경제신문",
+            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5IU2ZUemxhRXFUaFJrWGdCSEV3WGNuVEhDY2VxMVJTaThROUhyTDNsVlNvNVJlM0ExN1RkVTRiSjhMX3lOWGlJWTYyRWJzU3ZtMEZBRmlPLWNJS2tJZnFFOGk0R2dEWGJ2N2tJb9IBcEFVX3lxTE4tTHZGejY5eVZVV1hQVVpQbFAtV3VmdVFTalhWdXI1eVZ6Zkg5M2FUdTNEbUdRZ250QWtoenJfYklsV2czM1BPM0drT1RyRlo5LVlPX1pIcnZXak5pWjFuQnRjdFFpb2hCTDI5Ykl5VF8?oc=5"
           }
         ]
       }
     ],
-    "source": "v2_secretary/결과/갱신/2026-12-18_1606.json"
+    "source": "v2_secretary/결과/갱신/2026-12-18_2109.json"
   },
   "flows": {
     "day": "2026-12-18",
@@ -2100,16 +2098,16 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-18",
-      "start": "2026-12-18 16:06:30",
+      "start": "2026-12-18 21:09:06",
       "by": "github",
       "where": "GitHub",
       "mode": "refresh",
       "flows_retry_exit": 0,
       "indicators_refresh_exit": 0,
-      "end": "2026-12-18 16:08:39",
-      "secs": 128,
+      "end": "2026-12-18 21:10:55",
+      "secs": 109,
       "exit": 0,
-      "calls": 4,
+      "calls": 2,
       "result": "ok"
     },
     "last_auto_run_source": "v2_secretary/data/auto/runs.jsonl",
@@ -27059,12 +27057,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 6번 · 장부 새 줄 20개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 19.7초",
+        "line_out": "내보냄: 오늘 받기 7번 · 장부 새 줄 21개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 19.7초",
         "metrics": {
-          "in": 6,
-          "out": 20,
+          "in": 7,
+          "out": 21,
           "calls": 0,
-          "secs": 157.1,
+          "secs": 173.6,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -27539,9 +27537,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1172초 · AI 69콜 · partial · 그 뒤 낮 갱신·지표만 5번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1172초 · AI 69콜 · partial · 그 뒤 낮 갱신·지표만 6번",
         "metrics": {
-          "in": 6,
+          "in": 7,
           "out": 1,
           "calls": 69,
           "secs": 1172.0,
