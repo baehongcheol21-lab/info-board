@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-19",
-  "generated_at": "2026-12-19 16:08:30",
-  "made_iso": "2026-12-19T16:08:30+09:00",
+  "generated_at": "2026-12-19 21:11:01",
+  "made_iso": "2026-12-19T21:11:01+09:00",
   "freshness": {
     "lines": [
       "실패 단계 1개",
@@ -14,21 +14,72 @@ window.PANEL_DATA = {
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
   "refresh": {
-    "tag": "1606",
-    "made_iso": "2026-12-19T16:06:30+09:00",
-    "new": 196,
-    "news_new": 187,
+    "tag": "2109",
+    "made_iso": "2026-12-19T21:09:10+09:00",
+    "new": 257,
+    "news_new": 222,
     "calls": 2,
     "error": "",
     "times": [
       "1206",
-      "1606"
+      "1606",
+      "2109"
     ],
     "picks": [
       {
         "seat": "뉴스",
-        "title": "화웨이 AI 칩 출하량 확대와 HBM 부족",
-        "easy": "중국 화웨이가 내년 AI 칩 출하량을 올해의 두 배인 200만 개로 늘리려 하지만, 고대역폭메모리(HBM) 부족으로 어려움을 겪고 있습니다. 이에 따라 화웨이는 고객사에 협력을 요청하는 등 공급망 확보에 안간힘을 쓰고 있습니다.",
+        "title": "엔비디아 책임론 둘러싼 미 정부 내 갈등",
+        "easy": "엔비디아 관련 스캔들이 터지자 러트닉이 무역팀 탓을 했고, 이에 베선트가 격분하며 재무부와 상무부 간의 네 탓 공방으로 번졌습니다. 트럼프 대통령은 젠슨 황과 대리인을 통해 소통하고 있다고 밝혔지만, 의원들에게 옳은 일을 하라고 주문하며 엔비디아와 거리를 두는 모습입니다.",
+        "score": 0.8,
+        "macro": [],
+        "n": 6,
+        "arts": [
+          {
+            "t": "베선트, 러트닉 '엔비디아 책임 전가'에 격분...재무·상무 '네 탓 공방'",
+            "s": "YTN",
+            "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5DQjNzVDkxcVVpZjBvRFo3bDAtSHd0Z3BPVG5SQXNUOWtmOUJaWmplYkxLc25CVF92MFQxMWhqOExVcW5ZaUVWX19VZThCX1A2a2RWbTNYcThUMy1PZFE?oc=5"
+          },
+          {
+            "t": "\"베선트, 러트닉 '엔비디아 책임전가'에 격분…급히 마러라고행\"",
+            "s": "연합뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wVFhRU1J2YVgtWktZb0lJZ05YZm1WcWdqUVMxLXNtbHJZQ056WkN1d05tczFzbkp5S3VCZEVDME5DMEw2N2dNbFlaOUNMQVpCdEtPcVcyOEgyUEnSAWBBVV95cUxOQjBBYU9SYW9UWFluX18xUEFOSHU1M2lfd1F4VkxQQWwxYWtzRE5LaDNTTWNwRjk2VHY5cGRjVkJvc01EQW9IeWxveHk2Zk1lRlk3ZW1TZkk5Wk5UQng0Y0M?oc=5"
+          },
+          {
+            "t": "CNN “베센트, ‘엔비디아 책임 전가’에 격분…급히 마러라고행”",
+            "s": "KBS 뉴스",
+            "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16b3I3RlduZDltNHRKTUM3UUQ3dkRycDVTMlRpYjhIU0Y4ZDdsNDgyWVUyc1pXbnlJOHdTd0dGWWtBcnctTDFzRGlQUk1wQmJJVXlvUjk5M3M0T0lJZm9fRUNhLV9GN2lSclBkbENn?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "전력수급기본계획 공론화 결과 논란",
+        "easy": "정부의 전력수급기본계획을 위한 원전 공론화 결과가 나왔지만, 원전 비율을 줄여도 되고 늘려도 된다는 식의 모호한 결론이라 비판이 쏟아지고 있습니다. 시민 숙의 토론이 비공개로 진행되는 등 과정이 부실했다는 지적도 나오는데요. 정부는 내년 초 정부안을 확정할 예정입니다.",
+        "score": 0.7,
+        "macro": [],
+        "n": 7,
+        "arts": [
+          {
+            "t": "[정책브리핑] 기후장관 “내년 1월 초·중순 12차 전기본 정부안 확정”",
+            "s": "ESG경제",
+            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82ZVBCXzZoWFQ5bDlUWkMyd0hxS042cEhoT1A2ZWZGTEhrdWNlbEduTzNxNWNLV1VRWGw5WWI2V04wV1FJQ0JadDZsbF9JY2d5ZnJFYlFoRHNmQ3puMVczZU9RSmcySzRpaEZLVw?oc=5"
+          },
+          {
+            "t": "[해설] 원전 공론화 결과 향방 ‘주목’",
+            "s": "투데이에너지",
+            "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9MN0VUeVc1M0plVjM3RVdJUWhRUDhrUUNJTXlOQ3B1dmxNb3BpNmlqWFRLLXJIU1o5cUdCdFRxLVVEcllUT1k5QTdVNHByZU5IZVNkQ281eDFLaGlseDZnOS1nUUpDT3JzOENKVDZR?oc=5"
+          },
+          {
+            "t": "전력수급기본계획을 위한 원전 공론화 결과",
+            "s": "한국전력신문",
+            "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JVk9EMkJ1bGxIek9qV2RhYVBER19mT3k2ZGtGU3dXNEJMRHluR0FxR1o3RXkzUzJQNVBScUtmU09jM1pUN3IwdlJuT2hFeU4tNGhTRDhDMTZjY21Nb0lzN3R4RWlPSkRZa1E?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "화웨이 AI칩 출하량 확대와 HBM 부족",
+        "easy": "화웨이가 내년 AI 칩 출하량을 올해의 두 배인 200만 개 이상으로 늘리려 하지만, 고대역폭메모리(HBM) 부족으로 어려움을 겪고 있습니다. 엔비디아의 빈자리를 노리고 있지만 메모리 수급이 발목을 잡는 형국입니다.",
         "score": 0.7,
         "macro": [],
         "n": 3,
@@ -52,6 +103,31 @@ window.PANEL_DATA = {
       },
       {
         "seat": "뉴스",
+        "title": "지역별 전기요금 차등제 도입 갈등",
+        "easy": "지역별 전기요금 차등제 도입을 두고 국회입법조사처는 도매와 소매 순서를 바꿔야 한다고 지적했습니다. 한전 노조는 재원 대책이 없다며 이사회를 점거하는 등 강하게 반발했는데요. 결국 이사회에서 부결되는 등 도입 과정에서 진통을 겪고 있습니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 3,
+        "arts": [
+          {
+            "t": "지역별 전기요금 차등제, 국회입법조사처 “도입 순서 바꿔야”",
+            "s": "환경포커스",
+            "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4wLWtMYXBCcExJU0FCWmhabk9pWU00Y0xLalN3OGg3Q29QQmJ3bVZaRkdaeHdBTlhLcVpZY0lfWlhGeEc1UUt2QVQ0ZWp2OExENW5naDgzQVIzNExvT0R0TWE3dw?oc=5"
+          },
+          {
+            "t": "[에너지이슈] 전력연맹-전력노조 \"재원 대책 없는 차등요금제 안돼\"...한전 제21차 이사회 점거농성, 이사회는 결국 부결",
+            "s": "산경e뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0yU0FuLU9zS2tCbEtpUDNlcC1Oc0JoZ21lcWh5MGN2YVF0RXVMOUhEYmF1SkdMdXRhVUJFbXZqbkZNSzNjWG10SG1yTG5hQ1hfNENqbkxsOGNPZkpRcUVaS0hPTWN6Wnc?oc=5"
+          },
+          {
+            "t": "“도매·소매 순서 꼬인 지역별 전기요금제…설계 재검토해야”",
+            "s": "에너지경제신문",
+            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtM2xfUDVQRnA1ZjlTMFo2MGIxdW10UHF3Qng5Y3gxeDZiMkMyalJQdEtlOThhaE5qSGVwNEk2Z1BjR3pHdWJlQUE3LW5kbnAxOEZ0OF9wUXRRMVk?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
         "title": "Nvidia 이사회 “젠슨 황 복귀 불가피”…후임 부재 우려, NYT 보도",
         "easy": "",
         "score": 0.6,
@@ -66,71 +142,24 @@ window.PANEL_DATA = {
         ]
       },
       {
-        "seat": "뉴스",
-        "title": "트럼프, 젠슨황 손절 수순?...\"엔비디아 중요하지만 의원들 옳은 일 해야\"",
-        "easy": "",
-        "score": 0.6,
-        "macro": [],
-        "n": 1,
-        "arts": [
-          {
-            "t": "트럼프, 젠슨황 손절 수순?...\"엔비디아 중요하지만 의원들 옳은 일 해야\"",
-            "s": "JTBC",
-            "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6YVJvUW5YZWZrU2RjbE54ZXE4eGg5X2F3YlVoZ1JNX1g2LXZzM0gzOVVMS3BTZl94WU1UQzg0RGl6eXF3VXdScU82Yjl2Zm9tNmc?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "[머니플로우] 서학개미, 이달도 美증시 3조 순매수…1위 '속슬→엔비디아'",
-        "easy": "",
-        "score": 0.6,
-        "macro": [
-          "증시"
-        ],
-        "n": 1,
-        "arts": [
-          {
-            "t": "[머니플로우] 서학개미, 이달도 美증시 3조 순매수…1위 '속슬→엔비디아'",
-            "s": "연합뉴스 마켓+",
-            "u": "https://www.yna.co.kr/view/AKR20261218137400008"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "삼성전기, 엔비디아 초청해 루빈 GPU용 FC-BGA 샘플 투입식 개최",
-        "easy": "",
-        "score": 0.6,
-        "macro": [],
-        "n": 1,
-        "arts": [
-          {
-            "t": "삼성전기, 엔비디아 초청해 루빈 GPU용 FC-BGA 샘플 투입식 개최",
-            "s": "디일렉",
-            "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1QY1VmeVVTUTY0SVJKeTBuekVPV29FbFZWMldHbFNNN2IzWE0tVkd5LWpiRzdrbFJqa0xnWlRPV1A0bFp0MEEyTkctRkFZaFpXbmM1N0Y1czRsOXJQbmp1SlkwYnIyQQ?oc=5"
-          }
-        ]
-      },
-      {
         "seat": "거시",
         "title": "한국은행 본점 지방 이전 논란",
-        "easy": "한국은행 임직원들이 본점 지방 이전에 반발하자 이재명 대통령이 균형 발전을 위해 불가피하다며 협조를 당부했습니다. 국제결제은행(BIS)은 중앙은행의 독립성이 정치적 간섭으로부터 보호되어야 한다는 입장을 밝혔습니다.",
+        "easy": "한국은행 임직원들이 본점 지방 이전에 반발하자 이재명 대통령이 균형 발전을 위해 불가피하다며 협조를 당부했습니다. 이에 대해 국제결제은행은 중앙은행의 독립성이 정치적 간섭으로부터 보호되어야 한다는 입장을 밝혔는데요. 한은 노조는 공개 토론을 요구하며 맞서고 있는 상황입니다.",
         "score": 0.25,
         "macro": [
           "한국은행"
         ],
-        "n": 6,
+        "n": 7,
         "arts": [
           {
-            "t": "한은 총파업 카드에 李대통령 \"지방 이전 예외 없다\"",
-            "s": "인베스팅 주식",
-            "u": "https://kr.investing.com/news/stock-market-news/article-2215022"
+            "t": "BIS, 한은 이전 논란에 \"중앙은행 독립성이 통화정책 보호\"",
+            "s": "연합뉴스 경제",
+            "u": "https://www.yna.co.kr/view/AKR20261219044600002"
           },
           {
-            "t": "금융안정보고서 내는 한은…시선은 '지방 이전 명단'에[한은 미리보기]",
-            "s": "이데일리",
-            "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYV9PeWl4SW5WcEFjQ05UNFllTGxVTGp4YjBoMERGTkdWd29kY0ZJNFFZdWVvZXlRempMYnZwdDl6VDZfZFFDdnNQbVUtRzJkTXZmVE9jc0tnNU0zZjRUTmpRX1JPWEVrdU94OV9lUUtzYVVGQmJTU0JMVVQ2RGNiXw?oc=5"
+            "t": "李대통령,한은에 \"지방이전 협조해야…정책독립, 예외근거 아냐\"",
+            "s": "연합뉴스 경제",
+            "u": "https://www.yna.co.kr/view/AKR20261219005200001"
           },
           {
             "t": "‘한국은행 지방 이전 논란’에 입장 밝힌 BIS…“정치적 간섭 없어야”",
@@ -141,33 +170,24 @@ window.PANEL_DATA = {
       },
       {
         "seat": "거시",
-        "title": "트럼프의 대미 무역흑자 및 관세 압박",
-        "easy": "도널드 트럼프 미국 대통령이 한국과의 무역 관계가 불공정하다며 무역 적자를 거론하고 추가 대미 투자를 압박하고 있습니다. 이에 따라 우리 기업들은 관세 인상과 통상 압박이라는 이중고를 겪을 수 있다는 우려가 나옵니다.",
-        "score": 0.25,
+        "title": "금리 노선 다른 쿡 연준 이사 정조준…트럼프 \"해임하고 싶다\"",
+        "easy": "",
+        "score": 0.1,
         "macro": [
-          "관세"
+          "금리",
+          "연준"
         ],
-        "n": 5,
+        "n": 1,
         "arts": [
           {
-            "t": "'관세→무역수지'로 옮겨간 통상협상…기업 부담 가중된 경제외교 딜레마",
-            "s": "KB Think",
-            "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1MNThPaHhOZTZ2WlFqdmM1VnI3SjhwOURhOTk3N09vTXJ6WTl2aDNoenZ6WVFkYk43WlN4TVhRLVJBN2R5QVR2TkJ5RENDdWFOejVYUV9mcHpJcmQ4dkY2aE40M20tRmx2eEJtNUpIR0VfQQ?oc=5"
-          },
-          {
-            "t": "트럼프가 콕집은 대미 무역흑자…관세·대미투자에 영향 미치나",
-            "s": "매일경제 마켓",
-            "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFByYnE5MTFJSGFFWHhzM3FoSE5tZE5tZFo1UHlEa1hwc3RGbVhRNS10MmxPRFR4MkN1ZGVQT2lqdkhFQi1HZkR4X0tBY0IwNmU0dnc?oc=5"
-          },
-          {
-            "t": "트럼프, 대미 무역흑자 정조준…관세 인상·투자 압박 커지나",
-            "s": "위키리크스한국",
-            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBIN3hNT3owQVlwckdqaVZibGxXVG5kc2J5aGN4VW1yajl2cDU4MVZ0LXJaVjZjNTFyX0l1V1VnUmcxbERBbUl3bTkxVXBGMl84eFhFaVZNUnp3OHFxc3pQYThZVHp6TDJqZGlKSlZxQ2g?oc=5"
+            "t": "금리 노선 다른 쿡 연준 이사 정조준…트럼프 \"해임하고 싶다\"",
+            "s": "조세일보",
+            "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5DNExEN21HdVF0SUtCQUF0dXJNdk92ZFE1R0llSXRlNU82TnotMDFHbU1sV1A0UFpKYXJIeTI2eFZNNlpET0JjN3pDZ0hiOEhoN3Jfcy1SVGdoblFRX1N4ZWNuNnh6dFRGdktHWkVVVQ?oc=5"
           }
         ]
       }
     ],
-    "source": "v2_secretary/결과/갱신/2026-12-19_1606.json"
+    "source": "v2_secretary/결과/갱신/2026-12-19_2109.json"
   },
   "flows": {
     "day": "2026-12-19",
@@ -1974,14 +1994,14 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-19",
-      "start": "2026-12-19 16:06:30",
+      "start": "2026-12-19 21:09:10",
       "by": "github",
       "where": "GitHub",
       "mode": "refresh",
       "flows_retry_exit": 0,
       "indicators_refresh_exit": 0,
-      "end": "2026-12-19 16:08:30",
-      "secs": 120,
+      "end": "2026-12-19 21:11:00",
+      "secs": 111,
       "exit": 0,
       "calls": 3,
       "result": "ok"
@@ -27654,12 +27674,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 6번 · 장부 새 줄 16개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 15.1초",
+        "line_out": "내보냄: 오늘 받기 7번 · 장부 새 줄 16개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 15.1초",
         "metrics": {
-          "in": 6,
+          "in": 7,
           "out": 16,
           "calls": 0,
-          "secs": 114.2,
+          "secs": 130.8,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -28134,9 +28154,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1213초 · AI 99콜 · partial · 그 뒤 낮 갱신·지표만 5번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1213초 · AI 99콜 · partial · 그 뒤 낮 갱신·지표만 6번",
         "metrics": {
-          "in": 6,
+          "in": 7,
           "out": 1,
           "calls": 99,
           "secs": 1213.0,
