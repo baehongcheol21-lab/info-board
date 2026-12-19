@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-19",
-  "generated_at": "2026-12-19 11:00:27",
-  "made_iso": "2026-12-19T11:00:27+09:00",
+  "generated_at": "2026-12-19 12:09:44",
+  "made_iso": "2026-12-19T12:09:44+09:00",
   "freshness": {
     "lines": [
       "실패 단계 1개",
@@ -13,7 +13,161 @@ window.PANEL_DATA = {
     "pc_locked": "",
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
-  "refresh": {},
+  "refresh": {
+    "tag": "1206",
+    "made_iso": "2026-12-19T12:06:57+09:00",
+    "new": 156,
+    "news_new": 149,
+    "calls": 2,
+    "error": "",
+    "times": [
+      "1206"
+    ],
+    "picks": [
+      {
+        "seat": "뉴스",
+        "title": "화웨이 AI칩 출하량 확대 추진",
+        "easy": "중국 화웨이가 내년 인공지능 칩 출하 목표를 올해의 두 배인 200만개 이상으로 잡았습니다. 고대역폭메모리 부족이 발목을 잡고 있다는 분석인데요, 엔비디아의 빈자리를 노리며 고객사에 손을 벌리고 있는 모습입니다.",
+        "score": 0.7,
+        "macro": [],
+        "n": 3,
+        "arts": [
+          {
+            "t": "화웨이, AI칩 출하량 두 배 확대 추진…HBM 부족에 발목",
+            "s": "서울경제TV",
+            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1nWmhfSFZiTHBrWTE1RzhQNGxBT25uTFJiR29jb2RZZ3k4SWNNbDdqYl9TWFVPSkRncG9xczNlQ0pvU3JIaGRZd2MxSFF5dDI2SktadmJsLXNwT19DQWxxX0lTdFE?oc=5"
+          },
+          {
+            "t": "엔비디아 빈자리 노리는 화웨이…HBM 부족에 고객사에 손 벌렸다",
+            "s": "www.edaily.co.kr",
+            "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMFpzanltb3hUd0JuamJrdWtpZzd3OUozOEdYUTBNVkhZUnpUZmtMVkhSR3FqNXRaWDAyRXV6VUI4clpabVBoUWlPRkZ4V2k4QTA3LUlha1l1X0h4YmZmR1VId19SZHBzUjhNR1FOSXE5LW9aaDZnWVh0SjdVM3IzQQ?oc=5"
+          },
+          {
+            "t": "\"中화웨이 AI칩 내년 200만개 노린다…HBM이 발목\"",
+            "s": "연합뉴스 마켓+",
+            "u": "https://www.yna.co.kr/view/AKR20261219031200009"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "트럼프, 젠슨황 손절 수순?...\"엔비디아 중요하지만 의원들 옳은 일 해야\"",
+        "easy": "",
+        "score": 0.6,
+        "macro": [],
+        "n": 1,
+        "arts": [
+          {
+            "t": "트럼프, 젠슨황 손절 수순?...\"엔비디아 중요하지만 의원들 옳은 일 해야\"",
+            "s": "JTBC",
+            "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6YVJvUW5YZWZrU2RjbE54ZXE4eGg5X2F3YlVoZ1JNX1g2LXZzM0gzOVVMS3BTZl94WU1UQzg0RGl6eXF3VXdScU82Yjl2Zm9tNmc?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "이창섭, 주식 고수였네…\"젠슨 황 사임때 엔비디아 매일 사\"",
+        "easy": "",
+        "score": 0.6,
+        "macro": [],
+        "n": 1,
+        "arts": [
+          {
+            "t": "이창섭, 주식 고수였네…\"젠슨 황 사임때 엔비디아 매일 사\"",
+            "s": "머니투데이",
+            "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95UDJ1ZmxkMmhjTWRNdTNEdV9kOHA1LS10QUhwMzNqS29ZSDhFZmlXN1Q0VDVmTHI5Zk1pdUFuZXVLYnQ1aVF3d0NlcWxyLUZaTVZqN1VtWnJEdGRJQ3VGd1R4ZkFuRzB6ck1hZkJzeGpSc2fSAXhBVV95cUxNdlZXc3JZZC1kd29qNzRETGVvMlZXaXV1SWd5N3FOVFB6NU1vZHphVjI3bHJRTnpOUTF0V1JVUEZDek4xZ29tWmhxcGk5U3JQVWxkSXl3bGlTZGFkZjZ2NFkxMXBwV3VZNGVSOWtTS1N3cWxuTVJXX28?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "12월 산타 오셨다…나스닥 4%·엔비디아 12% 급등[뉴욕마감]",
+        "easy": "",
+        "score": 0.6,
+        "macro": [
+          "나스닥"
+        ],
+        "n": 1,
+        "arts": [
+          {
+            "t": "12월 산타 오셨다…나스닥 4%·엔비디아 12% 급등[뉴욕마감]",
+            "s": "머니투데이",
+            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Ca2RubHdxUmNiN2hUTWxwTFNuYzNFWmpwQjY1MTNuQlVtSlVodHNTZXpuMk9MblV4YVBuV3doVHhCMTc3aGRwd2J1TFRnMEh2YVQ5QklDSXlYYUQ0U2cybkUwM2lIaVh30gFuQVVfeXFMTmpwM3F1RmVzekVIa013bXBMcUdGcnc5ZkJSMzZNaEgtZkd3aEQyanY1NTJNaWN1SGdHaDFWVS1hSlpjSTFFQ2szbzU1NGdaZmFBS0FaOVliRFI5SGdVY0U0aUxNa3JKSmh0UHZWVFE?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "“동남아 막히자 한국 경유까지”…엔비디아칩 밀반입 경로 개척하는 中기업들",
+        "easy": "",
+        "score": 0.6,
+        "macro": [],
+        "n": 1,
+        "arts": [
+          {
+            "t": "“동남아 막히자 한국 경유까지”…엔비디아칩 밀반입 경로 개척하는 中기업들",
+            "s": "문화일보",
+            "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBvRXo0bDRCRUR4WTNHUnlMZzZwRlZSZHZXWmNZb2RHRk9OQXAxQTFLSlhVNEhoZ1dKbDZDNnlzMlg3WTB4Uk5zcmZIYXh0T3A3?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "거시",
+        "title": "일본은행 기준금리 인상",
+        "easy": "일본은행이 기준금리를 1.5%로 인상했습니다. 31년 만에 최고 수준을 기록했는데요, 앞으로도 정책금리를 올리겠다는 입장을 밝혔습니다.",
+        "score": 0.2,
+        "macro": [
+          "기준금리"
+        ],
+        "n": 3,
+        "arts": [
+          {
+            "t": "일본은행, 기준금리 1.25%→1.5% 인상… \"앞으로도 정책금리 올리겠다\" - https://www.newscenterkorea.com/",
+            "s": "구글뉴스",
+            "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE5lb1I1RTlWZWV6a0g3d2tmQlhERXViV29UUFZKLVBxQXYyeHZBYk9xTWp2bjU3dnRMazBkc0c3ekhpRkYtdGVHaTROODFoNV8taHFpSWFITzJ5bW1oTWNFaE83aXZ4b01jOERPRDFvMGNyUQ?oc=5"
+          },
+          {
+            "t": "일본은행, 기준금리 1.5%로 인상…31년 만에 최고 수준",
+            "s": "한겨레",
+            "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOczR0UXd1T1Uwa2ttRVFobzJLVVh0V2d3cXNxT0cyMEFCWlZ6alVyNUQwTUJIU3hkY1M1Sk9SVFMtcHZ2dnk4WnY5RTlhQVRXb0FSbUd0d2hYc1Z2Ui01NFdEUjVKbXQ0SENiT1RRMFcwR0RKREFTODZYUEtuajVwZnV3?oc=5"
+          },
+          {
+            "t": "일본은행, 기준금리 1.5%로 인상…엔화 약세는 지속",
+            "s": "한국공공정책신문",
+            "u": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBqeDdQX1pMMGtUVmpvd1ZESHBMUnBfVzJILWtVTF9ORzhtcnY2bmZHRlVFa1hQMXdCc2ZKYUhhLWR6T0k?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "거시",
+        "title": "트럼프 연준 압박 및 쿡 이사 해임 요구",
+        "easy": "도널드 트럼프 미국 대통령이 연이틀 연준을 압박하며 금리를 세계에서 가장 낮은 수준으로 내려야 한다고 주장했습니다. 금리 노선이 다른 쿡 연준 이사를 무능하다고 지적하며 해임하고 싶다고 밝혔습니다.",
+        "score": 0.2,
+        "macro": [
+          "연준"
+        ],
+        "n": 3,
+        "arts": [
+          {
+            "t": "금리 노선 다른 쿡 연준 이사 정조준…트럼프 \"해임하고 싶다\"",
+            "s": "조세일보",
+            "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5DNExEN21HdVF0SUtCQUF0dXJNdk92ZFE1R0llSXRlNU82TnotMDFHbU1sV1A0UFpKYXJIeTI2eFZNNlpET0JjN3pDZ0hiOEhoN3Jfcy1SVGdoblFRX1N4ZWNuNnh6dFRGdktHWkVVVQ?oc=5"
+          },
+          {
+            "t": "트럼프, 연이틀 연준 압박…\"美 금리 세계서 가장 낮은 수준 돼야\"",
+            "s": "연합인포맥스",
+            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE95Z2RWM2x0b2JfRWcxclBldzFXaHBjTXRKWkFWUGR0Mm5YZmFiajBHZVNqclhoVkxMcXFoUTEyNWJrVnkzRTFzbGxudXJob2ZFYWF3RVZ2d3ZKMWZ6bU0wYjkxUTQzbGJBYVpBeHZFYy0?oc=5"
+          },
+          {
+            "t": "트럼프, 쿡 연준 이사 해임 사유 묻자 \"무능해…금리 내려야\"",
+            "s": "뉴스1",
+            "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5PMGMwZHhrQVZ5ZUtZeWVZaWc1NDVMUDhGM1RJMGcxRWsxM2h5VXZ4U1BOekQ1SzVIMFpSdzRGRHV2TG9kbnRpRUxfUmh6S2ZaRmswalZpaEQ?oc=5"
+          }
+        ]
+      }
+    ],
+    "source": "v2_secretary/결과/갱신/2026-12-19_1206.json"
+  },
   "flows": {
     "day": "2026-12-19",
     "same_day": true,
@@ -1816,14 +1970,16 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-19",
-      "start": "2026-12-19 11:00:05",
+      "start": "2026-12-19 12:06:56",
       "by": "github",
       "where": "GitHub",
-      "mode": "indicators",
-      "end": "2026-12-19 11:00:26",
-      "secs": 21,
+      "mode": "refresh",
+      "flows_retry_exit": 0,
       "indicators_refresh_exit": 0,
-      "calls": 0,
+      "end": "2026-12-19 12:09:44",
+      "secs": 168,
+      "exit": 0,
+      "calls": 2,
       "result": "ok"
     },
     "last_auto_run_source": "v2_secretary/data/auto/runs.jsonl",
@@ -24332,12 +24488,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 4번 · 장부 새 줄 11개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 15.1초",
+        "line_out": "내보냄: 오늘 받기 5번 · 장부 새 줄 11개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 15.1초",
         "metrics": {
-          "in": 4,
+          "in": 5,
           "out": 11,
           "calls": 0,
-          "secs": 68.1,
+          "secs": 89.9,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -24812,9 +24968,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1213초 · AI 99콜 · partial · 그 뒤 낮 갱신·지표만 3번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1213초 · AI 99콜 · partial · 그 뒤 낮 갱신·지표만 4번",
         "metrics": {
-          "in": 4,
+          "in": 5,
           "out": 1,
           "calls": 99,
           "secs": 1213.0,
