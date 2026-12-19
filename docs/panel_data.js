@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-19",
-  "generated_at": "2026-12-19 15:39:28",
-  "made_iso": "2026-12-19T15:39:28+09:00",
+  "generated_at": "2026-12-19 16:08:30",
+  "made_iso": "2026-12-19T16:08:30+09:00",
   "freshness": {
     "lines": [
       "실패 단계 1개",
@@ -14,20 +14,21 @@ window.PANEL_DATA = {
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
   "refresh": {
-    "tag": "1206",
-    "made_iso": "2026-12-19T12:06:57+09:00",
-    "new": 156,
-    "news_new": 149,
+    "tag": "1606",
+    "made_iso": "2026-12-19T16:06:30+09:00",
+    "new": 196,
+    "news_new": 187,
     "calls": 2,
     "error": "",
     "times": [
-      "1206"
+      "1206",
+      "1606"
     ],
     "picks": [
       {
         "seat": "뉴스",
-        "title": "화웨이 AI칩 출하량 확대 추진",
-        "easy": "중국 화웨이가 내년 인공지능 칩 출하 목표를 올해의 두 배인 200만개 이상으로 잡았습니다. 고대역폭메모리 부족이 발목을 잡고 있다는 분석인데요, 엔비디아의 빈자리를 노리며 고객사에 손을 벌리고 있는 모습입니다.",
+        "title": "화웨이 AI 칩 출하량 확대와 HBM 부족",
+        "easy": "중국 화웨이가 내년 AI 칩 출하량을 올해의 두 배인 200만 개로 늘리려 하지만, 고대역폭메모리(HBM) 부족으로 어려움을 겪고 있습니다. 이에 따라 화웨이는 고객사에 협력을 요청하는 등 공급망 확보에 안간힘을 쓰고 있습니다.",
         "score": 0.7,
         "macro": [],
         "n": 3,
@@ -39,13 +40,28 @@ window.PANEL_DATA = {
           },
           {
             "t": "엔비디아 빈자리 노리는 화웨이…HBM 부족에 고객사에 손 벌렸다",
-            "s": "www.edaily.co.kr",
-            "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMFpzanltb3hUd0JuamJrdWtpZzd3OUozOEdYUTBNVkhZUnpUZmtMVkhSR3FqNXRaWDAyRXV6VUI4clpabVBoUWlPRkZ4V2k4QTA3LUlha1l1X0h4YmZmR1VId19SZHBzUjhNR1FOSXE5LW9aaDZnWVh0SjdVM3IzQQ?oc=5"
+            "s": "이데일리",
+            "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQc2dYdkFKOTcwNVRWdUNkcXJKaDl2V28wdEowTUJNOWc2VFdLdVZ3bzVvWlMxS1BYX0hSY19HeTRxZG5JaVFLY2Z4QXhJX2dHS1pzTS1TLVlQTTdJRlRWbk1LNEZlLWwwM2VDTkJCeFFmQ21vUlVTektkUlROZ1pFQw?oc=5"
           },
           {
             "t": "\"中화웨이 AI칩 내년 200만개 노린다…HBM이 발목\"",
             "s": "연합뉴스 마켓+",
             "u": "https://www.yna.co.kr/view/AKR20261219031200009"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "Nvidia 이사회 “젠슨 황 복귀 불가피”…후임 부재 우려, NYT 보도",
+        "easy": "",
+        "score": 0.6,
+        "macro": [],
+        "n": 1,
+        "arts": [
+          {
+            "t": "Nvidia 이사회 “젠슨 황 복귀 불가피”…후임 부재 우려, NYT 보도",
+            "s": "Investing.com 한국어",
+            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB1RnBLR3FQS1BRWUNIOUpfYWVxekZTUlR4LXZ4SVVCNmQ3MzNfa1RfSnFsZThUZlNtOVdLV3VqTXdWN0xWNGotc190TElTXzdKUnJjNHhvSjAxRFNvazZNQmZ4dkdEY0ZXbF84OUk3QnA?oc=5"
           }
         ]
       },
@@ -66,107 +82,92 @@ window.PANEL_DATA = {
       },
       {
         "seat": "뉴스",
-        "title": "이창섭, 주식 고수였네…\"젠슨 황 사임때 엔비디아 매일 사\"",
+        "title": "[머니플로우] 서학개미, 이달도 美증시 3조 순매수…1위 '속슬→엔비디아'",
+        "easy": "",
+        "score": 0.6,
+        "macro": [
+          "증시"
+        ],
+        "n": 1,
+        "arts": [
+          {
+            "t": "[머니플로우] 서학개미, 이달도 美증시 3조 순매수…1위 '속슬→엔비디아'",
+            "s": "연합뉴스 마켓+",
+            "u": "https://www.yna.co.kr/view/AKR20261218137400008"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "삼성전기, 엔비디아 초청해 루빈 GPU용 FC-BGA 샘플 투입식 개최",
         "easy": "",
         "score": 0.6,
         "macro": [],
         "n": 1,
         "arts": [
           {
-            "t": "이창섭, 주식 고수였네…\"젠슨 황 사임때 엔비디아 매일 사\"",
-            "s": "머니투데이",
-            "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95UDJ1ZmxkMmhjTWRNdTNEdV9kOHA1LS10QUhwMzNqS29ZSDhFZmlXN1Q0VDVmTHI5Zk1pdUFuZXVLYnQ1aVF3d0NlcWxyLUZaTVZqN1VtWnJEdGRJQ3VGd1R4ZkFuRzB6ck1hZkJzeGpSc2fSAXhBVV95cUxNdlZXc3JZZC1kd29qNzRETGVvMlZXaXV1SWd5N3FOVFB6NU1vZHphVjI3bHJRTnpOUTF0V1JVUEZDek4xZ29tWmhxcGk5U3JQVWxkSXl3bGlTZGFkZjZ2NFkxMXBwV3VZNGVSOWtTS1N3cWxuTVJXX28?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "12월 산타 오셨다…나스닥 4%·엔비디아 12% 급등[뉴욕마감]",
-        "easy": "",
-        "score": 0.6,
-        "macro": [
-          "나스닥"
-        ],
-        "n": 1,
-        "arts": [
-          {
-            "t": "12월 산타 오셨다…나스닥 4%·엔비디아 12% 급등[뉴욕마감]",
-            "s": "머니투데이",
-            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Ca2RubHdxUmNiN2hUTWxwTFNuYzNFWmpwQjY1MTNuQlVtSlVodHNTZXpuMk9MblV4YVBuV3doVHhCMTc3aGRwd2J1TFRnMEh2YVQ5QklDSXlYYUQ0U2cybkUwM2lIaVh30gFuQVVfeXFMTmpwM3F1RmVzekVIa013bXBMcUdGcnc5ZkJSMzZNaEgtZkd3aEQyanY1NTJNaWN1SGdHaDFWVS1hSlpjSTFFQ2szbzU1NGdaZmFBS0FaOVliRFI5SGdVY0U0aUxNa3JKSmh0UHZWVFE?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "“동남아 막히자 한국 경유까지”…엔비디아칩 밀반입 경로 개척하는 中기업들",
-        "easy": "",
-        "score": 0.6,
-        "macro": [],
-        "n": 1,
-        "arts": [
-          {
-            "t": "“동남아 막히자 한국 경유까지”…엔비디아칩 밀반입 경로 개척하는 中기업들",
-            "s": "문화일보",
-            "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBvRXo0bDRCRUR4WTNHUnlMZzZwRlZSZHZXWmNZb2RHRk9OQXAxQTFLSlhVNEhoZ1dKbDZDNnlzMlg3WTB4Uk5zcmZIYXh0T3A3?oc=5"
+            "t": "삼성전기, 엔비디아 초청해 루빈 GPU용 FC-BGA 샘플 투입식 개최",
+            "s": "디일렉",
+            "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1QY1VmeVVTUTY0SVJKeTBuekVPV29FbFZWMldHbFNNN2IzWE0tVkd5LWpiRzdrbFJqa0xnWlRPV1A0bFp0MEEyTkctRkFZaFpXbmM1N0Y1czRsOXJQbmp1SlkwYnIyQQ?oc=5"
           }
         ]
       },
       {
         "seat": "거시",
-        "title": "일본은행 기준금리 인상",
-        "easy": "일본은행이 기준금리를 1.5%로 인상했습니다. 31년 만에 최고 수준을 기록했는데요, 앞으로도 정책금리를 올리겠다는 입장을 밝혔습니다.",
-        "score": 0.2,
+        "title": "한국은행 본점 지방 이전 논란",
+        "easy": "한국은행 임직원들이 본점 지방 이전에 반발하자 이재명 대통령이 균형 발전을 위해 불가피하다며 협조를 당부했습니다. 국제결제은행(BIS)은 중앙은행의 독립성이 정치적 간섭으로부터 보호되어야 한다는 입장을 밝혔습니다.",
+        "score": 0.25,
         "macro": [
-          "기준금리"
+          "한국은행"
         ],
-        "n": 3,
+        "n": 6,
         "arts": [
           {
-            "t": "일본은행, 기준금리 1.25%→1.5% 인상… \"앞으로도 정책금리 올리겠다\" - https://www.newscenterkorea.com/",
-            "s": "구글뉴스",
-            "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE5lb1I1RTlWZWV6a0g3d2tmQlhERXViV29UUFZKLVBxQXYyeHZBYk9xTWp2bjU3dnRMazBkc0c3ekhpRkYtdGVHaTROODFoNV8taHFpSWFITzJ5bW1oTWNFaE83aXZ4b01jOERPRDFvMGNyUQ?oc=5"
+            "t": "한은 총파업 카드에 李대통령 \"지방 이전 예외 없다\"",
+            "s": "인베스팅 주식",
+            "u": "https://kr.investing.com/news/stock-market-news/article-2215022"
           },
           {
-            "t": "일본은행, 기준금리 1.5%로 인상…31년 만에 최고 수준",
-            "s": "한겨레",
-            "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOczR0UXd1T1Uwa2ttRVFobzJLVVh0V2d3cXNxT0cyMEFCWlZ6alVyNUQwTUJIU3hkY1M1Sk9SVFMtcHZ2dnk4WnY5RTlhQVRXb0FSbUd0d2hYc1Z2Ui01NFdEUjVKbXQ0SENiT1RRMFcwR0RKREFTODZYUEtuajVwZnV3?oc=5"
+            "t": "금융안정보고서 내는 한은…시선은 '지방 이전 명단'에[한은 미리보기]",
+            "s": "이데일리",
+            "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYV9PeWl4SW5WcEFjQ05UNFllTGxVTGp4YjBoMERGTkdWd29kY0ZJNFFZdWVvZXlRempMYnZwdDl6VDZfZFFDdnNQbVUtRzJkTXZmVE9jc0tnNU0zZjRUTmpRX1JPWEVrdU94OV9lUUtzYVVGQmJTU0JMVVQ2RGNiXw?oc=5"
           },
           {
-            "t": "일본은행, 기준금리 1.5%로 인상…엔화 약세는 지속",
-            "s": "한국공공정책신문",
-            "u": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBqeDdQX1pMMGtUVmpvd1ZESHBMUnBfVzJILWtVTF9ORzhtcnY2bmZHRlVFa1hQMXdCc2ZKYUhhLWR6T0k?oc=5"
+            "t": "‘한국은행 지방 이전 논란’에 입장 밝힌 BIS…“정치적 간섭 없어야”",
+            "s": "매일경제 경제",
+            "u": "https://www.mk.co.kr/news/politics/12238380"
           }
         ]
       },
       {
         "seat": "거시",
-        "title": "트럼프 연준 압박 및 쿡 이사 해임 요구",
-        "easy": "도널드 트럼프 미국 대통령이 연이틀 연준을 압박하며 금리를 세계에서 가장 낮은 수준으로 내려야 한다고 주장했습니다. 금리 노선이 다른 쿡 연준 이사를 무능하다고 지적하며 해임하고 싶다고 밝혔습니다.",
-        "score": 0.2,
+        "title": "트럼프의 대미 무역흑자 및 관세 압박",
+        "easy": "도널드 트럼프 미국 대통령이 한국과의 무역 관계가 불공정하다며 무역 적자를 거론하고 추가 대미 투자를 압박하고 있습니다. 이에 따라 우리 기업들은 관세 인상과 통상 압박이라는 이중고를 겪을 수 있다는 우려가 나옵니다.",
+        "score": 0.25,
         "macro": [
-          "연준"
+          "관세"
         ],
-        "n": 3,
+        "n": 5,
         "arts": [
           {
-            "t": "금리 노선 다른 쿡 연준 이사 정조준…트럼프 \"해임하고 싶다\"",
-            "s": "조세일보",
-            "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5DNExEN21HdVF0SUtCQUF0dXJNdk92ZFE1R0llSXRlNU82TnotMDFHbU1sV1A0UFpKYXJIeTI2eFZNNlpET0JjN3pDZ0hiOEhoN3Jfcy1SVGdoblFRX1N4ZWNuNnh6dFRGdktHWkVVVQ?oc=5"
+            "t": "'관세→무역수지'로 옮겨간 통상협상…기업 부담 가중된 경제외교 딜레마",
+            "s": "KB Think",
+            "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1MNThPaHhOZTZ2WlFqdmM1VnI3SjhwOURhOTk3N09vTXJ6WTl2aDNoenZ6WVFkYk43WlN4TVhRLVJBN2R5QVR2TkJ5RENDdWFOejVYUV9mcHpJcmQ4dkY2aE40M20tRmx2eEJtNUpIR0VfQQ?oc=5"
           },
           {
-            "t": "트럼프, 연이틀 연준 압박…\"美 금리 세계서 가장 낮은 수준 돼야\"",
-            "s": "연합인포맥스",
-            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE95Z2RWM2x0b2JfRWcxclBldzFXaHBjTXRKWkFWUGR0Mm5YZmFiajBHZVNqclhoVkxMcXFoUTEyNWJrVnkzRTFzbGxudXJob2ZFYWF3RVZ2d3ZKMWZ6bU0wYjkxUTQzbGJBYVpBeHZFYy0?oc=5"
+            "t": "트럼프가 콕집은 대미 무역흑자…관세·대미투자에 영향 미치나",
+            "s": "매일경제 마켓",
+            "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFByYnE5MTFJSGFFWHhzM3FoSE5tZE5tZFo1UHlEa1hwc3RGbVhRNS10MmxPRFR4MkN1ZGVQT2lqdkhFQi1HZkR4X0tBY0IwNmU0dnc?oc=5"
           },
           {
-            "t": "트럼프, 쿡 연준 이사 해임 사유 묻자 \"무능해…금리 내려야\"",
-            "s": "뉴스1",
-            "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5PMGMwZHhrQVZ5ZUtZeWVZaWc1NDVMUDhGM1RJMGcxRWsxM2h5VXZ4U1BOekQ1SzVIMFpSdzRGRHV2TG9kbnRpRUxfUmh6S2ZaRmswalZpaEQ?oc=5"
+            "t": "트럼프, 대미 무역흑자 정조준…관세 인상·투자 압박 커지나",
+            "s": "위키리크스한국",
+            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBIN3hNT3owQVlwckdqaVZibGxXVG5kc2J5aGN4VW1yajl2cDU4MVZ0LXJaVjZjNTFyX0l1V1VnUmcxbERBbUl3bTkxVXBGMl84eFhFaVZNUnp3OHFxc3pQYThZVHp6TDJqZGlKSlZxQ2g?oc=5"
           }
         ]
       }
     ],
-    "source": "v2_secretary/결과/갱신/2026-12-19_1206.json"
+    "source": "v2_secretary/결과/갱신/2026-12-19_1606.json"
   },
   "flows": {
     "day": "2026-12-19",
@@ -1973,16 +1974,16 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-19",
-      "start": "2026-12-19 12:06:56",
+      "start": "2026-12-19 16:06:30",
       "by": "github",
       "where": "GitHub",
       "mode": "refresh",
       "flows_retry_exit": 0,
       "indicators_refresh_exit": 0,
-      "end": "2026-12-19 12:09:44",
-      "secs": 168,
+      "end": "2026-12-19 16:08:30",
+      "secs": 120,
       "exit": 0,
-      "calls": 2,
+      "calls": 3,
       "result": "ok"
     },
     "last_auto_run_source": "v2_secretary/data/auto/runs.jsonl",
@@ -27653,12 +27654,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 5번 · 장부 새 줄 11개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 15.1초",
+        "line_out": "내보냄: 오늘 받기 6번 · 장부 새 줄 16개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 15.1초",
         "metrics": {
-          "in": 5,
-          "out": 11,
+          "in": 6,
+          "out": 16,
           "calls": 0,
-          "secs": 89.9,
+          "secs": 114.2,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -28133,9 +28134,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1213초 · AI 99콜 · partial · 그 뒤 낮 갱신·지표만 4번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1213초 · AI 99콜 · partial · 그 뒤 낮 갱신·지표만 5번",
         "metrics": {
-          "in": 5,
+          "in": 6,
           "out": 1,
           "calls": 99,
           "secs": 1213.0,
