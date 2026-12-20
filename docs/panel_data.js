@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-20",
-  "generated_at": "2026-12-20 15:34:51",
-  "made_iso": "2026-12-20T15:34:51+09:00",
+  "generated_at": "2026-12-20 16:08:08",
+  "made_iso": "2026-12-20T16:08:08+09:00",
   "freshness": {
     "lines": [
       "모델 감시: 새 모델 이름 gemini-4-caching-pricing-changes, gemini-nano-banana-3, gemini-omni-flash-deprecated-models, gemini-transcribe-1, gemini-transcribe-live-1 · 단종·전환 말 든 줄 29개 (2026-12-14 확인 — 결과지 아래쪽)"
@@ -12,173 +12,183 @@ window.PANEL_DATA = {
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
   "refresh": {
-    "tag": "1207",
-    "made_iso": "2026-12-20T12:07:02+09:00",
-    "new": 189,
-    "news_new": 183,
+    "tag": "1606",
+    "made_iso": "2026-12-20T16:06:24+09:00",
+    "new": 221,
+    "news_new": 217,
     "calls": 2,
     "error": "",
     "times": [
-      "1207"
+      "1207",
+      "1606"
     ],
     "picks": [
       {
         "seat": "뉴스",
-        "title": "한국전력 전기요금 연료비 조정단가 논의",
-        "easy": "한국전력의 부채가 210조 원에 달하는 가운데, 4년 넘게 5원에 묶여 있던 전기요금 연료비 조정단가를 10원으로 현실화하는 방안이 논의되고 있습니다. 이와 함께 지역별 차등요금제 도입이나 산업용 전기요금 인하에서 제주만 제외되는 등의 변화도 함께 거론되는 중입니다.",
-        "score": 0.7,
+        "title": "엔비디아 젠슨 황 복귀 논란",
+        "easy": "엔비디아 이사회가 젠슨 황을 CEO로 복귀시킨 결정을 두고 의회 서한에서 어쩔 수 없는 선택이었다고 해명해 봤더니, 바이든 정부 시절부터 이어진 반도체 규제를 막기 위한 로비 활동과 맞물려 미 상무장관과 재정·정보 수장들의 개입 의혹으로 이어지는 겁니다. 뭔 소리냐면 정부 규제를 방어하려는 과정에서 정치권과의 접촉이 문제가 됐다는 말이에요. 장점은 기업 입장에서 강력한 리더십으로 규제에 대응할 수 있다는 건데, 단점은 정경유착 논란이 커질 수 있거든요. 쉽게 말하면 젠슨 황의 복귀 배경을 두고 미국 정치권이 기록 보존을 요청하며 조사에 나선 셈이에요.",
+        "score": 0.6,
+        "macro": [],
+        "n": 11,
+        "arts": [
+          {
+            "t": "'투자여왕'도 '젠슨황 저격수'도…美 의원들 엔비디아 주식보유",
+            "s": "머니투데이",
+            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnc2JRTmtzU1M5MzBFeTdtcFRaXzFOcklSTE5NVEY5ZTNIbVQwaXlZQ05ObE9iZ1pyTmZJLXVZM2NtV2VYTXdlWVpUcTVuMzJ2TTZSazFZTUZtSWNJZlU1bVJJb3VZUnFM0gFuQVVfeXFMT01pVXo4TVRxaTR0d0libHVFcU92VW5oY2RMZUpWXzhpc0tVUDMwcEF6YmJDbFV5R1Qya3ZTeGxtd2hQcTVKTEswdUNyNDJXdWhmNVBBWXVuX0liQmVSSkVVWktmd2JsMnBOTFltNXc?oc=5"
+          },
+          {
+            "t": "\"엔비디아 좋아하냐\"…젠슨 황, 美 장관에게 전화 건 이유",
+            "s": "한국경제",
+            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WcndMeU0xbGEzeF9NVXNtQm1kSDJqRjVTVXJFd1RKYmdSME5LbjdXQlZIeWFXeVpQYmlDTWhJVG5hSV9xTFhBWDIyenJOSGFtNVQ0QnlUb19vdw?oc=5"
+          },
+          {
+            "t": "엔비디아 이사회 \"젠슨 황 복귀는 어쩔 수 없는 선택\"",
+            "s": "JTBC",
+            "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90QUNYcVRwUmUxRFFydFVUbjVJd1BUQmpGeWlneWdTMC1LcmY1MWI3V2hxOFhvWGxvaXFrbUV4bWhVVkhkaGJMOWRQSW1HQWNCNTFwNA?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "전기요금 연료비 조정단가 논의",
+        "easy": "4년 넘게 묶여 있던 전기요금 연료비 조정단가를 두고 5원에서 10원으로 올리는 방안을 논의해 봤더니, 연료비 연동제의 상하한을 넓히는 논의로 이어지는 겁니다. 뭔 소리냐면 그동안 고정되어 있던 단가를 현실화해서 요금 체계를 손보겠다는 말이에요. 장점은 한전의 재정 부담을 덜 수 있다는 건데, 단점은 국민들의 전기요금 부담이 커질 수 있거든요. 쉽게 말하면 연료비 조정단가가 5원에서 10원으로 오를 가능성을 두고 따져보는 셈이에요.",
+        "score": 0.6,
         "macro": [],
         "n": 6,
         "arts": [
+          {
+            "t": "전기요금 5년만에 인상되나…연료비 ‘+10원’ 현실화 논의",
+            "s": "헤럴드경제",
+            "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYWXBLY0FmVVI5WktINVZTYTZHTFRJOUxmZ2xNWnpneGowN0ZHWklheXZhNGpTbUVLWm1Wa3lWWmhWZDZnRFp5ck02d2Q3YV9OQ1puZ2dR?oc=5"
+          },
           {
             "t": "'5→10원' 전기요금 연료비 조정단가 개선 논의",
             "s": "중소기업신문",
             "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWajUyUnFOZENzdkFtTlYwVDRqT3BYN21lQklHYlNnOTdiSlQ1c0JkSjQ0a3VNSHFwRzJyNDYwek1mQnV6bzdnc2NXZWktVm1xV2o4TG1sVnZyS1FpcnRnOFRjazdEOTlheXdLdg?oc=5"
           },
           {
-            "t": "4년 넘게 5원에 갇힌 전기요금 연료비 연동제…상하한 확대되나",
-            "s": "아주경제",
-            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kbXNiNzY3RnMwbjBoYkZaNE1tUDAtY3ZXcFpMRkI5RE1RYWlvdDBMeGRWQ2tTQWx1YzlJQ20zQThBTGJ5MXRLNEc2c3RnaXY4ODhaUGFkaVc5d9IBWEFVX3lxTE55aHpkM0hQelRSSndPcVFrVHl6M0RrYm51T1d3ajRQYjhwQ2FrOTNUdWZQcjRaVDBnb3R6aWE4QmVXQmRac0RkSkc2VUVxeV94OGx2bjFKNHk?oc=5"
-          },
-          {
-            "t": "산업용 전기요금 인하 제주만 '제외'…정부, 지역별 차등요금제 도입",
-            "s": "뉴스1",
-            "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE80OFNQZWJPOC0xWlNHRnhoejNqWDIzb3E2TlF0WHczcHF4OVpUY2s0N1lycV8tVUwxRG1xa3BzM3lESWNoVzI4QjA1ZFQxbWxy?oc=5"
+            "t": "4년째 '5원' 전기요금 연료비 조정단가 현실화 논의",
+            "s": "연합뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTcXRId0RTYk16NVJ6anFpSG9xWGNsbHpMVzBsYmh4U1hZZF84R0ZwdUVrdjd2Mi1TbDUtSEhpUUh0Q1UtbjBmUEFEM3BFUTdfTkdxYjdWX2drUTFBdGxvdNIBYEFVX3lxTFBTcXRId0RTYk16NVJ6anFpSG9xWGNsbHpMVzBsYmh4U1hZZF84R0ZwdUVrdjd2Mi1TbDUtSEhpUUh0Q1UtbjBmUEFEM3BFUTdfTkdxYjdWX2drUTFBdGxvdA?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "엔비디아 젠슨 황 CEO 복귀 논란",
-        "easy": "엔비디아 이사회가 젠슨 황을 CEO로 복귀시킨 결정이 어쩔 수 없었다고 의회에 서한을 보냈습니다. 이 과정에서 복귀 직전 미국 행정부 인사들과 접촉했다는 사실이 드러나면서 재무·정보 수장까지 개입한 것 아니냐는 의혹이 제기된 상황입니다.",
-        "score": 0.6,
-        "macro": [],
-        "n": 10,
+        "title": "한국은행 지방 이전 반발",
+        "easy": "한국은행의 지방 이전을 두고 심장을 몸에서 분리하는 것과 같다는 반발 목소리가 나와 봤더니, 특권의식 표출이 아니냐는 지적과 함께 금리 결정 독립성 보장 여부로 이어지는 겁니다. 뭔 소리냐면 통화 정책의 중심 기관이 자리를 옮기는 과정에서 업무 효율성과 상징성을 두고 갈등이 빚어지고 있다는 말이에요. 장점은 지역 균형 발전에 기여할 수 있다는 건데, 단점은 정책의 전문성과 신속성이 떨어질 수 있거든요. 쉽게 말하면 지방 이전을 반대하는 이유와 이를 비판하는 시각이 엇갈리고 있다는 셈이에요.",
+        "score": 0.55,
+        "macro": [
+          "한국은행"
+        ],
+        "n": 4,
         "arts": [
           {
-            "t": "엔비디아 이사회, 의회 서한서 “젠슨황 복귀 어쩔 수 없었다”",
-            "s": "채널A",
-            "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FZkxxQkZiRmxmSE5CSlV5UXVWajBTNkVkTFFvT3lXZk96RENSanhwaTEyczB6ajFLaGozUDA1dHptc1pjampkUFN6Y1ZONFhLVXRYLTJpM0dLMzQ3SkHSAWNBVV95cUxPZktWelR3b011SnEwZmxIMGZGNkctNENvSDU1OWE3aDJBVzV6SkNPNXh2dTZhQnlZYlhzaVhOcFNTUmRMcFB4TnNiRTV1NmJRQXU3VEZ4WkVvR0hlYlhTVnIxWnc?oc=5"
+            "t": "금리 결정 독립성 보장에도…한은이 지방이전 반대 이유",
+            "s": "메트로신문",
+            "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxYnA4bHNWeWROdXhZOUpBVUp2NWl3dk1lNGp1cWwxcEE3dEh2X3V1WlFOV3dXRXhwb1ZOdGtjSTYwMkxFWUljZmVvZlVsQWwxOS1zdlE0dUNXc21FNjZzNQ?oc=5"
           },
           {
-            "t": "엔비디아 이사회 “젠슨 황 복귀 어쩔 수 없었어”…美 행정부와 접촉 첫 인정",
-            "s": "KBS 뉴스",
-            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmclFVQ0IwZkd1YXVmdldBT2VhYWFCeDNYUTVTV2tHS1ZjNDlMc2dKdFZFbVU2YXBkVVdTOFdXWl9CWGJacnNBY2F6M2FOaEZESzBYbk1HeUt4V28?oc=5"
+            "t": "\"심장을 몸에서 분리하는 것\"…한국은행, 지방 이전 반대하는 이유",
+            "s": "위키트리",
+            "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9iR1I0ZnE5VkZESGl0WXRCZ2MwVGhGNjg1V0ctQnVTbUtSdEc3YmFuY0NYTmd1TllIWm9fOHlIR25tOXZOSFNFNmFubzN4ME4wXzAzQzFR?oc=5"
           },
           {
-            "t": "\"엔비디아 이사회, 젠슨 황 사임 직후 트럼프 행정부와 접촉\"",
-            "s": "지디넷코리아",
-            "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9oa2twdF9qaFBSYVFZUlRmZXhJc1FsYnFPZWREa013dHBpQXF4VTItOGZKZ0ZaQlpMRmlNb2c4c19RRjJDcGloc0poRS0wWkF5dDFZTFNR?oc=5"
+            "t": "긴축 지속해도 2028년에야 물가 2% … 한은, 반도체發 인플레 경고",
+            "s": "뉴데일리 경제",
+            "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE93bEJ2ZWp1WlhXakotTjJITUZPZFo2b0ZWT1pWSGVpU3FNdnQxUmYxbFFKWUlqS1phY2w5NmJGZlBHZDlLeG9MU2g5QmQ4TGZudGt5eVpPU1hyZzdaN1JOclZfemNBUHZvTVhWOTgxaDRQU3RPTXRWU0w2a9IBgAFBVV95cUxNWmhfaWZ1QWVDbU5hLUlKalIxU0JkcDFiTTdZdGl2VFlPbVFoeE9mX2NZdjIzWmhzWlNZQnNKcjBpcGt2UFNxSUZhS1JBa1oxRGFHOVVtMG56ZmI1UFhPRjhKTWN5VmZOYXE3Z0VWUnhfaU9YNkFDUXZzZ3kwczJMXw?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "삼성·SK 미국 반도체 투자",
-        "easy": "트럼프 행정부의 무역적자 압박에 대응하기 위해 삼성전자가 1,330억 달러, SK하이닉스가 440억 달러 규모의 대미 투자를 결정했습니다. 이는 한미 간 무역 불균형을 해소하기 위한 카드로 활용될 것으로 보입니다.",
+        "title": "우리은행 해남 태양광 금융주선",
+        "easy": "우리은행이 5819억원 규모의 해남 태양광 발전사업 금융주선을 완료해 봤더니, SK하이닉스의 RE100 달성을 지원하는 전력 공급 기반으로 이어지는 겁니다. 뭔 소리냐면 재생에너지로 만든 전기를 안정적으로 쓸 수 있게 자금을 대준다는 말이에요. 장점은 기업의 친환경 경영에 도움이 된다는 건데, 단점이나 부작용보다는 대규모 자금이 투입되는 만큼 철저한 관리가 필요하다는 겁니다. 쉽게 말하면 태양광 발전사업에 5819억원이 투입되는 모습이에요.",
         "score": 0.5,
         "macro": [],
         "n": 3,
         "arts": [
           {
-            "t": "트럼프 무역적자 압박에 꺼낸 韓대응카드…삼성 1330억弗·SK 440억弗",
-            "s": "서울경제",
-            "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1YYU91Z0tkZmlkb3ZPQU0xN1FpQ2VxT0VnSFRkUGVLby0xNnlaQjJwYjllUDdyQTZOV0t6UzRWS0x2ZVFST3l2djNrZ2RocDV5OHfSAVNBVV95cUxOS1E1VFR6Q1UzYl9Zam5tNkxCX1BNbWN2bENmSHAyM3U2WnYzUEpWd1FJdFZRSkJxWEZGdjI1THQzVjVvTlRlQnpKd0EzaFFVQ04yOA?oc=5"
+            "t": "SK하이닉스 쓸 전력 만든다...우리은행, ‘해남 태양광’ 5819억 금융주선",
+            "s": "에너지경제신문",
+            "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBET2xBNkRIXzNJbE5NaGFpQ3drcFZ1cWI0ZDdrY0lMVXlpNmtkbmRfLTU2dDZkWjlqb1UxTWRkaFpGemhRUDAtNkRtSmtNU2FabENTNUxXUDJzN1AtbVJWMUR2RQ?oc=5"
           },
           {
-            "t": "삼성·SK 240조 대미 반도체 투자…한미 무역 불균형 해소 카드로",
-            "s": "www.ebn.co.kr",
-            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPQ1JmQW1mR0xLVTNPd3JlNENtTnY2U0NESFZ4ejNrN0tuMDd4UEN1SXlkQ0R5anNGVGFTR1Z3SEg5bWc2aVoxX3JuZ1JzMUdDZ0lUWGVlcEMyOEVKQWI2MG1ELWx5U1Jq?oc=5"
-          },
-          {
-            "t": "삼성 1천330억弗·SK 440억弗…트럼프 무역적자 압박에 꺼낸 한국의 카드",
-            "s": "KB Think",
-            "u": "https://news.google.com/rss/articles/CBMickFVX3lxTFBOSU5Pd2tMTVB4N29uX0ZhV2tGdTJlZUJDNWd4TEwtV0NJNlVfQkJ5ZWdpbmZGdFd0RmdONDNMMDRwdUxBR0VGX1QySDc1bFhYcXVrbnJ5Y1diNjFmMVBIdWFlNlk2VGJjU2ctbWk2cmN0UQ?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "우리은행 해남 태양광 발전사업 금융주선",
-        "easy": "우리은행이 SK하이닉스에 전력을 공급할 국내 최대 규모의 육상 태양광 발전단지 사업에 5,819억 원 규모의 금융주선을 완료했습니다. 이는 국민성장펀드의 첫 태양광 사업이기도 합니다.",
-        "score": 0.5,
-        "macro": [],
-        "n": 3,
-        "arts": [
-          {
-            "t": "SK하이닉스에 전기 공급할 국내 최대 육상 태양광 발전단지, 우리은행이 5819억 원 금융주선",
-            "s": "허프포스트코리아",
-            "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB2VHhySWduUVBTNEdXWFFuMDlOLUJHSWtvcmNwQ0wzc2VDRnRyNDc2bzVQamFfX1hTOHBaQk4teFp5dThVcmtBaDgzUjVROUNTMmFtS1FlVQ?oc=5"
+            "t": "우리銀, 해남 태양광에 5819억원 금융주선...SK하이닉스 RE100 지원",
+            "s": "파이낸셜뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQeGFOQTQ1WkVJRWNaSXU1bl9sWlVaRThncmdlSGZMQzRSVVY1RzJ0T1g2TWM0Q3NiVDE0SUVKdHhBTjR5b3NIbDZyY2FZNUdfMU1meDhHb3Y3dw?oc=5"
           },
           {
             "t": "우리은행, 국민성장펀드 첫 태양광 사업에 5천800억원 금융주선",
             "s": "연합뉴스 마켓+",
             "u": "https://www.yna.co.kr/view/AKR20261218174000002"
-          },
-          {
-            "t": "SK하이닉스 쓸 전력 만든다...우리은행, ‘해남 태양광’ 5819억 금융주선",
-            "s": "에너지경제신문",
-            "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBET2xBNkRIXzNJbE5NaGFpQ3drcFZ1cWI0ZDdrY0lMVXlpNmtkbmRfLTU2dDZkWjlqb1UxTWRkaFpGemhRUDAtNkRtSmtNU2FabENTNUxXUDJzN1AtbVJWMUR2RQ?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "[공기업 Pick] 한전KDN·한국전력·한국수자원공사, ‘소비자 권익증진상·고영향AI 인증·겨울철 안전 점검’",
-        "easy": "",
+        "title": "마이크론 미국 첫 HBM 공장",
+        "easy": "마이크론이 미국 내 첫 HBM 패키징 공장을 건설하기로 해 봤더니, 국내 장비업계에는 새로운 수출 기회와 지원 거점을 검토하는 계기로 이어지는 겁니다. 뭔 소리냐면 미국에서 반도체 생산을 늘리면서 한국 소부장 기업들에게도 영향이 미친다는 말이에요. 장점은 새로운 판로가 열릴 수 있다는 건데, 단점은 글로벌 경쟁이 더욱 치열해질 수 있거든요. 쉽게 말하면 마이크론의 투자로 국내 장비업계가 수혜를 입을 것이라는 전망이 나왔다는 겁니다.",
         "score": 0.5,
         "macro": [],
+        "n": 3,
+        "arts": [
+          {
+            "t": "마이크론, 미국내 첫 HBM 패키징공장…한국 장비업계에 새 기회",
+            "s": "연합뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Dc2s3eEpqQmtlN3dhMldNNmtxdXE1T0Rud3ZfUjFMQUMwektuYXVyMVNPOFA0SEVla2lOendJZzFXNXFhWm56YkdhWVJBNEE4dVU1MUxrRTRCWGM3VG1KdtIBYEFVX3lxTE5Dc2s3eEpqQmtlN3dhMldNNmtxdXE1T0Rud3ZfUjFMQUMwektuYXVyMVNPOFA0SEVla2lOendJZzFXNXFhWm56YkdhWVJBNEE4dVU1MUxrRTRCWGM3VG1Kdg?oc=5"
+          },
+          {
+            "t": "마이크론, 美 첫 HBM 패키징 공장 건설… 국내 장비업계 수혜 기대",
+            "s": "Chosunbiz",
+            "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPclpHX3BiTUNWSjNNRFBiOWk4ckFxYkZCZWROT2tsTUgzaGlkaWc2NGFVamFkVTJ6ZUl2eV9RTXlHTmx4bGlPSmM3bkhOZk1MMG5oNmN0Q3NuSUxtc3FqMnRLZ0lSa1djRjNGM2Y4N0o1UnlDUENyaGR6MEUtUHU0Q1pB0gGWAUFVX3lxTFBTT0d5ZnZ6YjdhcTZ0TExoWlJJLUNwcmhxblhNaUMzMWVONnlNai1FNkxmUTBoWTFZNjdQMW1zcWRCQVpKS25CRDVfY21TWVo1clNBR3hTNkRRNVpFaTZ0cGUySzhmdEhDbGVvekR3Vnd4Rks1SGJ6NnU1a2dSM3FfSlB6VTV"
+          },
+          {
+            "t": "미국으로 넓어지는 HBM 패키징…한미반도체 지원 거점 검토",
+            "s": "재경일보",
+            "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5EWkJKRjR6MklFWUhDM2wwNm42MDBRRDRPSkhiRHBqTjF1aWNrRGx2dkNDRnRNUlFUMlRoMURXN1pPTkVBNDhtQTczRQ?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "거시",
+        "title": "외환 전망｜1340원대 환율, 美 연속 금리인상 시험대",
+        "easy": "",
+        "score": 0.2,
+        "macro": [
+          "금리",
+          "환율"
+        ],
         "n": 1,
         "arts": [
           {
-            "t": "[공기업 Pick] 한전KDN·한국전력·한국수자원공사, ‘소비자 권익증진상·고영향AI 인증·겨울철 안전 점검’",
-            "s": "라이센스뉴스",
-            "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2Ylg2aFFFLVlIeHQ0aVBKS3A3MEhUZm5IV3dudjZsSXV6eUg4RnJRbDJyMEttOWd4MmtISEtncnVZLVVDTW84T2xFdFgzVGxIRFRyemg5eVRPTUpCcTVKM2kzZnE1U1dJWVA0?oc=5"
+            "t": "외환 전망｜1340원대 환율, 美 연속 금리인상 시험대",
+            "s": "OBC 뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMY0FpSVJNbDFTVWx6cEpuS2ppLVBvanFUQUZHNTlidFM2Vjk4ZkJHaXp5cWwyMlhuMVlZZ051OWtyUDYzSDlGSjl4TXU0bkRKSVdEVVR4S2lqYXVNbkFRbmRJX1B1MVBsZmc?oc=5"
           }
         ]
       },
       {
         "seat": "거시",
-        "title": "기타법인 코스피 순매수 90조 돌파",
-        "easy": "올해 코스피 시장에서 기타법인의 순매수 금액이 90조 원을 넘어설 것으로 전망됩니다. 특히 삼성전자의 자사주 매입 움직임이 시장의 주목을 받고 있습니다.",
-        "score": 0.15,
-        "macro": [
-          "코스피"
-        ],
-        "n": 2,
-        "arts": [
-          {
-            "t": "기타법인 올해 순매수 90조 웃돌듯…삼전 자사주 추가 매입 주목",
-            "s": "연합뉴스",
-            "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBSNWt5VE5Ja2tHMldEY05RS010clVKNnlqMkFPSTN2Ti1Xamd5eFQtYk5ESlk4b252bDFBeHJoT1dQVGJDVmVTSkItb1JjTkd1RWM1UGM4UlVFZEEwanhpUdIBYEFVX3lxTFBSNWt5VE5Ja2tHMldEY05RS010clVKNnlqMkFPSTN2Ti1Xamd5eFQtYk5ESlk4b252bDFBeHJoT1dQVGJDVmVTSkItb1JjTkd1RWM1UGM4UlVFZEEwanhpUQ?oc=5"
-          },
-          {
-            "t": "기타법인 올해 순매수 90조 웃돌듯…삼전 자사주 추가 매입 주목",
-            "s": "연합뉴스 마켓+",
-            "u": "https://www.yna.co.kr/view/AKR20261219022300008"
-          }
-        ]
-      },
-      {
-        "seat": "거시",
-        "title": "[마켓인사이트] 美증시 사흘째 상승…코스피, 산타랠리 가능할까",
+        "title": "도널드 트럼프, 연준 금리인상 후 2.3조 달러 증시 충격 탓",
         "easy": "",
         "score": 0.1,
         "macro": [
-          "증시",
-          "코스피"
+          "금리",
+          "연준",
+          "증시"
         ],
         "n": 1,
         "arts": [
           {
-            "t": "[마켓인사이트] 美증시 사흘째 상승…코스피, 산타랠리 가능할까",
-            "s": "연합뉴스 마켓+",
-            "u": "https://www.yna.co.kr/view/AKR20261219000700008"
+            "t": "도널드 트럼프, 연준 금리인상 후 2.3조 달러 증시 충격 탓",
+            "s": "BeInCrypto",
+            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IeEYyVlNQYXZOZTJ6Z1dJWE9BRmtRMGg2U1FwS0FlcFhwQ2k0eE0taFRROGNrdkhCMkV1TjV3M0MzYVh4TkQwRGNCbXVxd0lEUzlNWmxGZnJaTE9jZG5GS20teTFkMFFLSXJaZQ?oc=5"
           }
         ]
       }
     ],
-    "source": "v2_secretary/결과/갱신/2026-12-20_1207.json"
+    "source": "v2_secretary/결과/갱신/2026-12-20_1606.json"
   },
   "flows": {
     "day": "2026-12-20",
@@ -2044,16 +2054,16 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-20",
-      "start": "2026-12-20 12:07:02",
+      "start": "2026-12-20 16:06:24",
       "by": "github",
       "where": "GitHub",
       "mode": "refresh",
       "flows_retry_exit": 0,
       "indicators_refresh_exit": 0,
-      "end": "2026-12-20 12:08:58",
-      "secs": 116,
+      "end": "2026-12-20 16:08:08",
+      "secs": 104,
       "exit": 0,
-      "calls": 3,
+      "calls": 2,
       "result": "ok"
     },
     "last_auto_run_source": "v2_secretary/data/auto/runs.jsonl",
@@ -18685,12 +18695,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 5번 · 장부 새 줄 5개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 12.6초",
+        "line_out": "내보냄: 오늘 받기 6번 · 장부 새 줄 5개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 12.6초",
         "metrics": {
-          "in": 5,
+          "in": 6,
           "out": 5,
           "calls": 0,
-          "secs": 150.1,
+          "secs": 163.1,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -19165,9 +19175,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 649초 · AI 24콜 · ok · 그 뒤 낮 갱신·지표만 4번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 649초 · AI 24콜 · ok · 그 뒤 낮 갱신·지표만 5번",
         "metrics": {
-          "in": 5,
+          "in": 6,
           "out": 1,
           "calls": 24,
           "secs": 649.0,
