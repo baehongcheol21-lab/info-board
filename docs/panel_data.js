@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-21",
-  "generated_at": "2026-12-21 12:08:59",
-  "made_iso": "2026-12-21T12:08:59+09:00",
+  "generated_at": "2026-12-21 15:34:55",
+  "made_iso": "2026-12-21T15:34:55+09:00",
   "freshness": {
     "lines": [
       "모델 감시: ⚠ 우리 모델(gemini-3.1-flash-lite, gemini-3.5-flash-lite) 줄 17개 바뀜/있음 · 새 모델 이름 gemini-4-deprecated-models, gemini-decision-2, gemini-helium, gemini-live-1, gemini-live-duplex-1 · 단종·전환 말 든 줄 676개 (2026-12-21 확인 — 결과지 아래쪽)"
@@ -1806,6 +1806,9 @@ window.PANEL_DATA = {
   },
   "cherry": {
     "day": "2026-12-21",
+    "made": "2026-12-21T15:34:54",
+    "calls": 0,
+    "stop": "",
     "rows": [],
     "source": "v2_secretary/결과/체리피킹/2026-12-21.json"
   },
