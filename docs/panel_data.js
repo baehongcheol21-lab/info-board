@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-21",
-  "generated_at": "2026-12-21 15:34:55",
-  "made_iso": "2026-12-21T15:34:55+09:00",
+  "generated_at": "2026-12-21 16:08:27",
+  "made_iso": "2026-12-21T16:08:27+09:00",
   "freshness": {
     "lines": [
       "모델 감시: ⚠ 우리 모델(gemini-3.1-flash-lite, gemini-3.5-flash-lite) 줄 17개 바뀜/있음 · 새 모델 이름 gemini-4-deprecated-models, gemini-decision-2, gemini-helium, gemini-live-1, gemini-live-duplex-1 · 단종·전환 말 든 줄 676개 (2026-12-21 확인 — 결과지 아래쪽)"
@@ -12,53 +12,79 @@ window.PANEL_DATA = {
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
   "refresh": {
-    "tag": "1207",
-    "made_iso": "2026-12-21T12:07:08+09:00",
-    "new": 350,
-    "news_new": 294,
+    "tag": "1606",
+    "made_iso": "2026-12-21T16:06:33+09:00",
+    "new": 486,
+    "news_new": 354,
     "calls": 2,
     "error": "",
     "times": [
-      "1207"
+      "1207",
+      "1606"
     ],
     "picks": [
       {
         "seat": "뉴스",
         "title": "내년 1분기 전기요금 동결",
-        "easy": "한국전력이 내년 1분기 전기요금을 현재 수준으로 동결했습니다. 연료비 조정단가가 19분기째 5원으로 유지된 건데요, 부채 209조원에 달하는 한전의 재정 압박 속에서도 원가 상승 반영이 또 불발됐다는 말이에요.",
+        "easy": "한국전력이 내년 1분기 전기요금을 현재 수준으로 동결했습니다. 국제 에너지 가격이 올랐지만 연료비 조정단가가 19분기째 5원 그대로 유지되는 셈이에요. 쉽게 말하면 한전의 재무 부담은 계속 이어진다는 말입니다.",
         "score": 0.7,
         "macro": [],
-        "n": 10,
+        "n": 9,
         "arts": [
-          {
-            "t": "'부채 209조' 한전, 내년 1분기 전기요금 동결",
-            "s": "세이프타임즈",
-            "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4wTE1Ha3d6SnFjbVRnRkdwTFdhTlVGU1o2Qnc0RnBuZTdhVTJKY2MxRGFVVTF3cV9haUlNeE0weXJmcVlyZ2dRdGpXNXNjSTR3Rk1wZVoyQ2FWTW8xdm5ja3R3LUdQUlhuamtHcUUyUdIBc0FVX3lxTE1DWERkc3JDRzNTcEZnYkpmM19DeG5iSG1OcWlDeVhIRWdnUmZJZHR2U1BHWnBSakhPU0xnMDNTdmlaUzlESmc3WWMzeS1kTVdrTHppRGM3RXhYZEZJdTV4UkgzQi10VGJDYmluVzkyT3RVNzA?oc=5"
-          },
-          {
-            "t": "한국전력 연료비조정단가 19분기 연속 동결, 유가 상승에도 전기요금 고정",
-            "s": "비즈니스포스트",
-            "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5DaFhHQm1lcDFVU01sNFNsVjkxVVpnVjdKYUwxOGg2WXBuLTFsaEhLRVJSaDZiLU1lWGtaWDFTdkJGS0tXTFdfNUF2LUlQVnB5bXFuYzRuVjhTZnBuWWhhWW1zQS1lQ09falljLVgtWTZNbm8?oc=5"
-          },
           {
             "t": "내년 1분기 전기요금 동결…연료비 조정단가 19분기째 '+5원'",
             "s": "전기신문",
-            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zRlVnR3V1Q20zVmFUQkIxU2VhaDgwSzNMcWt5S0JiRmhPNkRQWjQ0NEZ5Y19iNkhaNHVxSXc3YnozOHFReFdoSk1uSXdCTU1SSHlRWXN3cUFaTHY1VlI5VExnVkYtNDYzbDk5T9IBcEFVX3lxTE9Ha3hZSDVXUWdBRVdLSzg2bXdtWmJVX2NDaENXM05adlliQ0V1R3lPcjBFcS1yM3dpb0RXczhmRmxPS2Z5WUFKUFhVUVZOelZpRmkwLW1Iems2Vlp6eFdxRHNqSkp6Z0UtM0NXRGlWTkc?oc=5"
+            "u": "https://www.electimes.com/news/articleView.html?idxno=376321"
+          },
+          {
+            "t": "[이슈] 한전, 연료비 올랐는데도 내년 1분기 전기요금 ‘동결’…조정단가 19분기째 '+5원'",
+            "s": "팍스경제TV",
+            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5SOGotZU5OeEs5b3JGWmxFRWJBSWxHYUo4N0gxek9UQnFMQTJBLUY4MzVqQl9Ud1A5aC1OeVpOSmFMdjZrWTVacWpmanlPSW1YRHBvNkMwWUNwX2ROa010RGxQbWltVE0?oc=5"
+          },
+          {
+            "t": "한전, 전기요금 연료비단가 19분기 연속 동결…재무 부담 여전",
+            "s": "에너지경제신문",
+            "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE96ak9oTHpqQWlsM2dRMzZsYVQ5M1lOSElrUF9fWW9qMFJFRmthWXJESDRkQnhPQ2NjS0RsNHBaZlo3dlhVZnBYbG1udWRSNGJyZ2RhbGNyRFhUUGNtc1ZzQ1puVQ?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "미 상원 대중 반도체 통제법 가결",
-        "easy": "미국 상원이 중국에 대한 반도체 장비 수출통제를 강화하는 법안을 만장일치로 통과시켰습니다. HBM용 TC본더까지 명시된 역대 최강의 대중 반도체 통제법이라는 건데요, 국내 업계도 촉각을 곤두세우고 있다는 말이에요.",
-        "score": 0.55,
+        "title": "삼성전자 내년 HBM 출하량 1위 전망",
+        "easy": "삼성전자가 내년 HBM 출하량에서 SK하이닉스를 제치고 세계 1위 자리를 탈환할 것이라는 전망이 나왔습니다. 점유율 40%를 기록하며 판도를 뒤집는다는 건데요. 쉽게 말하면 삼성전자가 HBM 시장 왕좌를 차지한다는 겁니다.",
+        "score": 0.6,
         "macro": [],
-        "n": 4,
+        "n": 6,
         "arts": [
           {
-            "t": "美상원, 中반도체 장비 수출통제 강화…HBM용 TC본더까지 명시",
-            "s": "디일렉",
-            "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9UdHhmT1FpVzdpTHJzRXh4MG5maVE1WnVsMGxXWlJoZDNNclJPMGY3eUhsT0Nnak5vX3JZMzhvYmZVai1uT1E2ZFFHcnI3VWtJa2h0NkI4MzNsYmFoemxSUnBtX3hZUQ?oc=5"
+            "t": "삼성전자, 내년 HBM 출하량 1위 등극 전망",
+            "s": "데이터넷",
+            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pY1JJSnFudHhsZm1aT1pELVFscVA3WFIyMXlkRnF2a3QwMG1FbVdBQkVQRUVRYk9kdVNJbWxIWHZLbUZFeW5TYlBqNDF1cHNJSmF3VGh2V05NdXdJUzFLSVRqeU5ubUdaZDh1QQ?oc=5"
+          },
+          {
+            "t": "삼성전자, 내년 HBM 시장 판도 바꾼다…출하량 세계 1위 전망",
+            "s": "산경투데이",
+            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xSHlFYlBiQjVXSlRQVUhXOFY0VmRYdFdKQ3BzQWJYWHBJZC1FYUpOV0I5N2VuMDcxVDR4NmxqcTNPSEdSbjlRYmUzX2hIa1dsREFmMDdSVlQ3YkZSZVJkcEg2Qy1zTDgtWWNULUdEY1nSAXRBVV95cUxOUUVaMVFRSWp3YWNjenRFUE0yTzNyX0ZJanIzZ2hVaUJ0YUU3OUR6bVBwbThXclNpQkFrWHhPODI5Q0JzdFVsZGlvSDdnakh5VWVjek5WSG9vOVVNQzlIR0QtcEpIeFhfaHZWYnNjTlFzVkx1dg?oc=5"
+          },
+          {
+            "t": "삼성전자, 2027년 HBM 출하량 1위 전망…SK하이닉스 추월",
+            "s": "더테크",
+            "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9WRWF5OEU3WUs3amNmRVJxU1E5TXc1WlZZSkxQRzFQQ2Rsc3BfMkU5YTVORkE5NlRhQVlHRkxtRk5zc0RMd0RvbFpscnM0YVZPNTNVWDNQOFdjS3ZNUkxiX3N0UQ?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "미 상원 대중 AI칩 수출통제법 통과",
+        "easy": "미국 상원이 중국을 겨냥한 첨단 AI 반도체 수출통제법을 통과시켰습니다. 엔비디아의 신뢰성에 의문을 품고 중국의 접근을 막으려는 건데요. 쉽게 말하면 국내 반도체 업계가 촉각을 곤두세우고 있는 상황입니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 5,
+        "arts": [
+          {
+            "t": "미 상원, 중 겨냥 첨단 AI반도체 수출통제법 통과…“엔비디아 신뢰 못해”",
+            "s": "한겨레",
+            "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQWl6OF9ocWllMWZBZXJuLVFjU0xQWndWa0ZrY1d3aWFkTzM0N29pU0pPNUNqdW5oSkJ6TzJaVjc3QUpTbGFZM20tdU4zY2R5cjg5NUhQaDRIbWFUNVZ5Z0FUbU43UWZPUGpSdkFhQmRkRXRQY0V0WDd4c3RwVzN6eWpB?oc=5"
           },
           {
             "t": "美 상원, ‘中 첨단 칩 수출통제법’ 만장일치 통과⋯하원도 21일 처리 유력",
@@ -66,59 +92,41 @@ window.PANEL_DATA = {
             "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVRWo5NmpvTVA2aTdpakFaRG5vLXJjTFQwZGg3VW54cDk0TlBlU2ZXdWZkbUJZMlFxek0zWjQ1LVM1dlVGZ2l3MHpQVEIzQjNDQ3VzNA?oc=5"
           },
           {
-            "t": "역대 최강 대중 반도체 통제법 美 상원 통과…국내 업계 '촉각'",
-            "s": "전남일보|진일보",
-            "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA2VmtHYk02M0JZM0ZQV2h6VzA1S2RnVDNKUlFiSmZFZlZSd3pWVFBFSzNMcWUxaTZSRk5NWU13SFNTQUtXWDdoSWg3aElQYXJtQzBNMlQya1ZsUWQwcHBjMVF3WG1CSElIbUllcUhjaw?oc=5"
+            "t": "美상원, 中 반도체 수출통제법 만장일치 가결",
+            "s": "IT조선",
+            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10ZmVKQU5pdUU2ZnNybGppQk5lQ3R0Y1E2U1ZfZ2VYX2ZYXzZ3NGQ2WmZqMF9SaHNlMTNnT1YwT0s3RXM5V052MFZ6cnNXZUJiWF9tdGZ2UzEyRVZvRlVvVlplTTgxaEhOV0pSb1UwTljSAXRBVV95cUxPbFhGa25wZ1g0eVNvQ0dSVlBETzJmSjRNY191cmpIbFhibnZFNG5rMUVBbTJseV94MHpJR3dnTGxQSmQ4VlNsNk1udVRkVlF3ZTkweUsxNjB5Z1pKSFhmN0hLSlFlekdJYVl2d2Fyc0l4TFZ5MA?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "엠플러스 ESS 배터리 라인 수주",
-        "easy": "엠플러스가 미국 에너지 기업과 100억원 규모의 에너지저장장치 배터리 생산라인 개조 계약을 체결했습니다. 미국 시장에서 ESS 관련 라인 개조 수주를 따내며 실적을 쌓고 있다는 말이에요.",
+        "title": "한전원자력연료, 8년 연속 공정채용 우수기관 인증",
+        "easy": "",
         "score": 0.5,
         "macro": [],
-        "n": 3,
+        "n": 1,
         "arts": [
           {
-            "t": "엠플러스, 100억원 규모 美 ESS 배터리 라인 개조 수주",
-            "s": "디지털데일리",
-            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBIcVd0WTZjbUtfV09lY0NPdmhMdmpQRkJGcTMzanpraW4yTGRjNXBhcjJzRkJRVTRRV25tNWhLS05kR3FZN2MtdS12bUs0eFlvUDVfTXpJcVJjcHVPMUoyZ0NTOVg?oc=5"
-          },
-          {
-            "t": "엠플러스, ESS 배터리 라인 개조 수주…100억 규모",
-            "s": "지디넷코리아",
-            "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkTEg1VEs5R0IwQUh0UnJ5Qk5KSU9zZTVGSTdqQ0tuUnp6TXl3emJFSTVlMFMzbEZxRTM0djc0M3RRSEhXTUcxZFFDUlk1ZzF2TkhHQkNn?oc=5"
-          },
-          {
-            "t": "엠플러스, 미국 에너지 기업과 100억 규모 ESS 생산라인 개조 계약 체결",
-            "s": "머니투데이",
-            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95RVJBSWdHeTN1bFNwQ3F0MVB5TWdEY2NxZlhrdEhHdUFEQXZVT19lTmh4ODBZRXItczJBQkp4aFhybGwyVlg2Y0tJSGM2dTgtb3haOVFJZGRMV2RUclItZDA5MG13VzFO0gFuQVVfeXFMT3dGT1pkU2pYczdxY1FTb0tZbkdRTllzVGJ6QWFLdktNVVFQc1ppZXJPVlZjc1RfTDVMVXpvSHVnUVJsWnk1VENqYldOLTZ3OE8xSlV2Z3M5cUVvVG1rb3VGY0pYOHRrMXNfaVlEbXc?oc=5"
+            "t": "한전원자력연료, 8년 연속 공정채용 우수기관 인증",
+            "s": "전기신문",
+            "u": "https://www.electimes.com/news/articleView.html?idxno=376347"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "철강주 약세와 LNG 불확실성",
-        "easy": "국내 증시에서 철강주가 약세를 보이고 있습니다. 미국 알래스카 액화천연가스 프로젝트의 불확실성에 중국의 철강 가격 하락까지 겹쳤기 때문인데요, 이로 인해 관련 종목들이 타격을 입고 있다는 겁니다.",
+        "title": "원/달러 환율, 반도체 수출 훈풍에 3거래일째 하락…1,332.4원",
+        "easy": "",
         "score": 0.5,
-        "macro": [],
-        "n": 3,
+        "macro": [
+          "환율"
+        ],
+        "n": 1,
         "arts": [
           {
-            "t": "[특징주] 철강주 약세…알래스카 LNG 불확실성에 中 가격 하락 겹쳐",
-            "s": "연합뉴스",
-            "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QOWhDSnNZS245cXo4STg0MFVHczB6cVk5X3duVjVjSUJiWHZQbTBzU3cyaTRvc2tSaFhXZlJSRG82NlU3WlpsX0ZQU2FmVWlvZzhmalNIY2cwOWxBYUdNQdIBYEFVX3lxTE9QOWhDSnNZS245cXo4STg0MFVHczB6cVk5X3duVjVjSUJiWHZQbTBzU3cyaTRvc2tSaFhXZlJSRG82NlU3WlpsX0ZQU2FmVWlvZzhmalNIY2cwOWxBYUdNQQ?oc=5"
-          },
-          {
-            "t": "[특징주] 넥스틸, 알래스카 LNG 불확실성·中 가격 하락 영향 -7%대 ↓",
-            "s": "전국매일신문",
-            "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9uX0dvVzRjRUtHelUxY0YyY3BUVEFDd3dQeUVNQVF6MkFBNjh6bDNEcFhCajBMbTRCeUFZRzRLYjRiVjFqX05KUXhKZmZhX2lpR0VOaW0zLTdVc1hsV3V2elhsMUdhOHltZ2JNaFJR?oc=5"
-          },
-          {
-            "t": "[특징주] 철강주 약세…알래스카 LNG 불확실성에 中 가격 하락 겹쳐",
-            "s": "연합뉴스 마켓+",
-            "u": "https://www.yna.co.kr/view/AKR20261221040700008"
+            "t": "원/달러 환율, 반도체 수출 훈풍에 3거래일째 하락…1,332.4원",
+            "s": "연합뉴스 경제",
+            "u": "https://www.yna.co.kr/view/AKR20261221130000002"
           }
         ]
       },
@@ -143,7 +151,7 @@ window.PANEL_DATA = {
       },
       {
         "seat": "거시",
-        "title": "BCA \"연준, 1~2차례 인상 뒤 정책 전환…장기 금리 하락\"",
+        "title": "엘-에리언 \"연준 인사들, 1월 금리 인상 기대 강화…정책 딜레마 심화\"",
         "easy": "",
         "score": 0.1,
         "macro": [
@@ -153,14 +161,14 @@ window.PANEL_DATA = {
         "n": 1,
         "arts": [
           {
-            "t": "BCA \"연준, 1~2차례 인상 뒤 정책 전환…장기 금리 하락\"",
-            "s": "연합인포맥스",
-            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xeEdTeDRhTTl0MEhJMTlkQ25mSV91MjFCYVVRdTV6UkhwNHY1dy02SVUwWUpidWdwRGJnT3BrbEZXckwxaFN6cmNsU2JUWG9UdlZqck5nX1dBR2MtNTA5eF9CVHliNWxkdlJrdnpKMmU?oc=5"
+            "t": "엘-에리언 \"연준 인사들, 1월 금리 인상 기대 강화…정책 딜레마 심화\"",
+            "s": "KB Think",
+            "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE83dXpMS01NTDdEQ1NvOUVzMzhNY2R2emxlUnRMOWpTdUgzc2k0d0czc2Z0RG8tRWRwZzZmRWwzbXlFRDhhbjlSUTI5R19WZEw2ZUJGLUtSQklhd1N4QWZLczdfYU5TVWN4RGhURVJfLTBkUQ?oc=5"
           }
         ]
       }
     ],
-    "source": "v2_secretary/결과/갱신/2026-12-21_1207.json"
+    "source": "v2_secretary/결과/갱신/2026-12-21_1606.json"
   },
   "flows": {
     "day": "2026-12-21",
@@ -1974,14 +1982,14 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-21",
-      "start": "2026-12-21 12:07:08",
+      "start": "2026-12-21 16:06:33",
       "by": "github",
       "where": "GitHub",
       "mode": "refresh",
       "flows_retry_exit": 0,
       "indicators_refresh_exit": 0,
-      "end": "2026-12-21 12:08:58",
-      "secs": 111,
+      "end": "2026-12-21 16:08:27",
+      "secs": 114,
       "exit": 0,
       "calls": 2,
       "result": "ok"
@@ -19372,12 +19380,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 5번 · 장부 새 줄 5개 · 새벽: 지표 20/21 받음 · 새 줄 4개 · 못 받음: renewable_share · 20.4초",
+        "line_out": "내보냄: 오늘 받기 6번 · 장부 새 줄 9개 · 새벽: 지표 20/21 받음 · 새 줄 4개 · 못 받음: renewable_share · 20.4초",
         "metrics": {
-          "in": 5,
-          "out": 5,
+          "in": 6,
+          "out": 9,
           "calls": 0,
-          "secs": 89.2,
+          "secs": 109.9,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -19852,9 +19860,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 591초 · AI 20콜 · ok · 그 뒤 낮 갱신·지표만 4번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 591초 · AI 20콜 · ok · 그 뒤 낮 갱신·지표만 5번",
         "metrics": {
-          "in": 5,
+          "in": 6,
           "out": 1,
           "calls": 20,
           "secs": 591.0,
