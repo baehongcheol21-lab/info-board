@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-22",
-  "generated_at": "2026-12-22 10:21:33",
-  "made_iso": "2026-12-22T10:21:33+09:00",
+  "generated_at": "2026-12-22 11:39:56",
+  "made_iso": "2026-12-22T11:39:56+09:00",
   "freshness": {
     "lines": [
       "실패 단계 1개",
@@ -1931,12 +1931,12 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-22",
-      "start": "2026-12-22 10:21:20",
+      "start": "2026-12-22 11:39:31",
       "by": "github",
       "where": "GitHub",
       "mode": "indicators",
-      "end": "2026-12-22 10:21:33",
-      "secs": 13,
+      "end": "2026-12-22 11:39:56",
+      "secs": 25,
       "indicators_refresh_exit": 0,
       "calls": 0,
       "result": "ok"
@@ -23550,12 +23550,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 2번 · 장부 새 줄 10개 · 새벽: 지표 20/21 받음 · 새 줄 4개 · 못 받음: renewable_share · 21.0초",
+        "line_out": "내보냄: 오늘 받기 3번 · 장부 새 줄 12개 · 새벽: 지표 20/21 받음 · 새 줄 4개 · 못 받음: renewable_share · 21.0초",
         "metrics": {
-          "in": 2,
-          "out": 10,
+          "in": 3,
+          "out": 12,
           "calls": 0,
-          "secs": 32.5,
+          "secs": 55.7,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -24030,9 +24030,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1250초 · AI 80콜 · partial · 그 뒤 낮 갱신·지표만 1번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1250초 · AI 80콜 · partial · 그 뒤 낮 갱신·지표만 2번",
         "metrics": {
-          "in": 2,
+          "in": 3,
           "out": 1,
           "calls": 80,
           "secs": 1250.0,
