@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-22",
-  "generated_at": "2026-12-22 16:08:51",
-  "made_iso": "2026-12-22T16:08:51+09:00",
+  "generated_at": "2026-12-22 21:11:52",
+  "made_iso": "2026-12-22T21:11:52+09:00",
   "freshness": {
     "lines": [
       "실패 단계 1개",
@@ -14,139 +14,140 @@ window.PANEL_DATA = {
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
   "refresh": {
-    "tag": "1606",
-    "made_iso": "2026-12-22T16:06:38+09:00",
-    "new": 431,
-    "news_new": 347,
+    "tag": "2109",
+    "made_iso": "2026-12-22T21:09:06+09:00",
+    "new": 527,
+    "news_new": 362,
     "calls": 2,
     "error": "",
     "times": [
       "1207",
-      "1606"
+      "1606",
+      "2109"
     ],
     "picks": [
       {
         "seat": "뉴스",
+        "title": "미국 대중 반도체 수출통제",
+        "easy": "미국 의회가 대중국 반도체 수출통제를 강화하는 법안을 통과시켰습니다. 엔비디아의 대중 수출과 관련해 타격이 우려되면서 국내 증시에서 삼성전자와 SK하이닉스가 급락했는데요, 쉽게 말하면 미중 무역 갈등이 다시 불거지면서 국내 반도체 업계가 찬바람을 맞고 있다는 겁니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 10,
+        "arts": [
+          {
+            "t": "'엔비디아 스캔들' 이후...미 의회, AI 반도체 수출 규제 법안 통과",
+            "s": "BBC",
+            "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RVDhGWmRxYV9nYWxJbVJaTG5WeHpYaVBlbEJtTTFQU1cwZmF2RWloX1pvVW5iMUhzZHZLbmRFYUp0d3JzbUxaOWRyX0RNUUtTN0dNeGRadFktdVg2YUHSAWNBVV95cUxPQ0tnTm5EemRFUjVsMTZpWVNXUk81WXM2R3pNVGtqQkEyQ0J1ZlFaaE5fRm1aMnpQeXczdzlXTktscVVYS1JDQ2xQZzl6RExRSTFGZVBSS1JoTDRJcnh0ZHJoY2c?oc=5"
+          },
+          {
+            "t": "코스피 2.2% 하락 마감…美 반도체 수출통제 우려에 SK하이닉스 5.2%↓",
+            "s": "전자신문",
+            "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5jOE1RMUFCRDUta1k3Q1o1LTFKdjRLQ2dkRGVkOHhwamYta2xhcHhWS3UxdVhGYlpqYnpjWjFpOUFlN294SzhnN2VFVjUtUQ?oc=5"
+          },
+          {
+            "t": "美 AI칩 수출통제 강화…엔비디아·미중 무역휴전에 어떤 영향?",
+            "s": "이데일리",
+            "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZEJWRjZsd01VRXRhSzdQYTcwUWNSQkhONUpRV2UtTHFLNGprbE56WGlzQU15YVB4eFVsSHRBaDRuaEcwQjFUUko2UjVsVkFPc2lXU1N2Z1VLN0YzbG1tWl9XSURMY2pZTksyM2hLLW82SHRQYUZ5TDJlbzRaalVKRA?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
         "title": "산업용 전기요금 지역별 차등",
-        "easy": "내년 4월부터 산업용 전기요금이 지역에 따라 다르게 매겨진다고 합니다. 수도권에서 멀수록 요금이 내려가서 남부권은 킬로와트시당 최대 16.4원에서 17.4원까지 낮아진다는 건데요. 쉽게 말하면 전기를 많이 쓰는 지역과 먼 지역 사이의 부담을 다르게 맞추겠다는 겁니다.",
-        "score": 0.6,
-        "macro": [],
-        "n": 9,
-        "arts": [
-          {
-            "t": "내년 4월 산업용 전기요금 지역별 차등…남부권 kWh당 최대 16.4원↓",
-            "s": "연합뉴스",
-            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FTGNKSmR5NVdhSEJKZWJ4aktPUVV0ZWcwakFVUHRBc0o5THBDQmFiaHh6LTFsYUFPLXIxczlVcEthYzV2cS1ydzBmcS1iZ2hJMDdkRE5HWFBHMjTSAWBBVV95cUxNMnhxdHlrRm9FQWUzUFNxU2p4WDl5eGNyNEQwems5QTR3UzlyVDFTQ0ZLdU5Zc3dPZENvdE9yUlJlbTZDem1rWWUyNWZkV0I3NEd6dklEY0xpLTVTdlFGS24?oc=5"
-          },
-          {
-            "t": "수도권에서 멀수록 산업용 전기요금 줄어든다…최대 kWh당 17.4원",
-            "s": "연합인포맥스",
-            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1peTBPVkZveUc1VzVDekZpc1V6eUxVRWVGYzN2NTNxZmVYQ1plV3FUQmpNV1ZfTVBhWnl3eXFwTmZrTTRtTHAyTS11WUE0YTFaR3VQSEpFaUhhRjhUdllHaDZqTVdva19qQmw2NnNPNVc?oc=5"
-          },
-          {
-            "t": "내년 4월 산업용 전기요금 지역별 차등‥남부권 킬로와트시당 최대 16.4원↓",
-            "s": "MBC 뉴스",
-            "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80Q0FHNC1Gal9VNmtXd29qU3E0TnpKYzZnRlRYSUxEU2w2bUU0NmlyZ1ZHQS0yNnNDS0RnNUY0YWl5bTlhVDBWbXA1ZlVYdExTNE9hYkZFTndXOENQcWFTbjRtLVlmc3lrdmlXaEs1WUdwOHdTdUHSAXZBVV95cUxOc1hlamlLdGdZUTNSeXNVeFFmX0xRbVl6T003cDM4MG9rdlNIVWpMbFN2UnV5NG11QjRBV0J5WHdLd1NJMEVXME1JMWVITUlxZWlWSzZfNkliMzA2NzEzbE9RVmUzOS1VckU5cV9yX2JLaUZleHZB?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "아마존 SMR 및 원전 전력 계약",
-        "easy": "아마존이 원전 전력을 20년 동안 통째로 사들이는 계약을 맺고 소형모듈원자로(SMR) 12기 건설도 검토하고 있습니다. 전력 수요가 크게 늘어나면서 안정적인 에너지를 확보하려는 움직임인데요. 뭔 소리냐면, 데이터센터를 돌리는 데 필요한 전기를 원자력에서 직접 끌어오겠다는 말입니다.",
-        "score": 0.6,
-        "macro": [],
-        "n": 9,
-        "arts": [
-          {
-            "t": "아마존, 美 SMR 12기 추가 추진…두산에너빌리티, 또 한 번의 기회",
-            "s": "녹색경제신문",
-            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LY0pLSlJ2dmRtQmNkY053M3dUdGNLSE5IeFBtOEdDWVowN29PSDBhYnphNlhHMHBjdk1RZWoxS2lWY2Ryelp5Y2FVY2dvaU8ybk40bUdnaTN5V0Nzb0liWmZlM3JUWTl2?oc=5"
-          },
-          {
-            "t": "아마존, 원전 전력 20년 통째 계약…SMR도 검토",
-            "s": "연합뉴스",
-            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RdTd0cVZocndhTHZ1X1c4MVRXT29qUG5TalY2MGhRWWI4b2lzNFRNQWpZY1lyTlZ6ZlhYZnViLXdBR1ZQNzRJSmxhaGdaZDluTEtlR2tlM0ZwRknSAWBBVV95cUxQQnRmOUVhRVU0QjNDTTlvbm9VWjAzWGVFdDdxTEp4UVdJbnIybERxTXd0cGc0MTItXzBnalV3ZF83emowQ0tHekwxRVk1MnpEVENrSWh2U08wX1FpOTZNaUc?oc=5"
-          },
-          {
-            "t": "아마존, 원전 전력 20년간 통째로 확보…SMR 12기 건설도 검토",
-            "s": "키즈맘",
-            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5WbDNFUEJWNUlHRU9mWDV5TTR5OWhWQUFrcDFhb3ZXU2FYZ2NLV0s5TFg4d2xZMlY5M3lhbjlTZGRZUDlncUNtZ2xBUmpkVHdZZzZzdHFtcXpvb1pFVmhLdW9FaHZtcmVk?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "미국 대중 반도체 수출통제 강화",
-        "easy": "미국 의회가 대중국 반도체 수출통제를 강화하는 법안을 통과시키면서 삼성전자와 SK하이닉스 같은 국내 기업들도 주가가 내리는 등 영향을 받았습니다. 수출 빗장이 더 꽉 조여진 건데요. 장점은 미국 주도 공급망에서 움직이는 기업들이 부각될 수도 있다는 점이고, 단점은 중국 쪽 매출에 제동이 걸릴 수 있다는 겁니다.",
+        "easy": "정부가 내년 4월부터 수도권에서 멀수록 산업용 전기요금이 낮아지는 지역별 차등제를 시행합니다. 남부권에서는 킬로와트시당 최대 17.4원까지 내리게 되는데요, 지방 투자를 유도하기 위한 조치라는 말이에요.",
         "score": 0.6,
         "macro": [],
         "n": 8,
         "arts": [
           {
-            "t": "美 대중 반도체 수출규제 강화에…삼전닉스 나란히 약세",
-            "s": "한국경제 증권",
-            "u": "https://www.hankyung.com/article/2026122246096"
+            "t": "내년 4월부터 “수도권서 멀수록 산업용 전기요금 낮아진다”",
+            "s": "인사이트N파워",
+            "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXWHlLVkQwdXJhYk5lRGtKdUNtZllWWFNvNlcydVpPVHdZeng0bEFLbzEzWTc3T3BxaGRVM25mWEFDU053MnkyMW5xeUtqMExfb0JCSmtRdFZKTG85VDNvTlVPbGFyZw?oc=5"
           },
           {
-            "t": "美반도체 수출통제법 악재? 삼전닉스 3∼5%대 급락 마감(종합)",
-            "s": "연합뉴스 경제",
-            "u": "https://www.yna.co.kr/view/AKR20261222044551008"
+            "t": "[초점] 내년 4월부터 산업용 전기요금 '지역별 차등화'… 최대 17.4원 인하",
+            "s": "에너지데일리",
+            "u": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLSlNONU9NS1FFTXUyMGVaOWFWODlkR0pQZVV1ZDNDOGo3MjhrUXBSX0VqT1dsS2Q3dXppQjFzY2xNam9IamNkR280RHdkUEF3WDROMHR6S0dSX3oxWUdjREdvRDFncm5rSjVYNDctSnl3dw?oc=5"
           },
           {
-            "t": "[특징주] 유니온, 美 대중 반도체 수출통제 강화에 희토류주 강세...10%대 급등",
-            "s": "와이드경제",
-            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DMGp5bXF4ZlVKUjR0Rlp6d0kzU2hQakNKeWF1VzFCZVNpQXpwVDdFV1JOck12eEJNVUNZZ3phcGZtRy00SFlDM2dXMjdqTUJKTkhKd1JKOU9WamRQSktzWF81RVFJQTVhR09vWA?oc=5"
+            "t": "산업용 전기요금 지역별 차등…지방 투자 유도",
+            "s": "연합뉴스TV",
+            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wdWNtd3pPQUN2MmVOY09aNTVieF9wTnpLVEJsdmxBajN3U19NcTdzelA1aWlxU0ZHRm9jX0ZCNkN2ZjNObmMxcDV1Wk5tN1pNaU9ybFEyU1JOTmgteFRCQXcyWFpldUU?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "SK온-현대글로비스 물류 협력",
-        "easy": "SK온이 현대글로비스와 손을 잡고 북미 지역에서 ESS와 전기차 배터리 물류 사업을 함께 하기로 했습니다. ESS 운송부터 사용 후 배터리를 다시 거두어들이는 과정까지 힘을 합친다는 건데요. 쉽게 말하면 북미 시장에서 배터리 사업을 키우기 위한 든든한 물류 동맹을 맺은 셈이에요.",
+        "title": "아마존 원전 전력 계약",
+        "easy": "아마존이 원전 전력을 20년간 통째로 구매하는 계약을 맺고 차세대 소형모듈원자로(SMR) 12기 건설도 검토하기로 했습니다. 전력 수요 급증에 대응하기 위한 건데요, 국내 관련 기업들의 수혜 기대감도 커지고 있다는 전망이 나왔습니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 8,
+        "arts": [
+          {
+            "t": "아마존, 원전 전력 20년 통째 계약…SMR도 검토",
+            "s": "연합뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCdGY5RWFFVTRCM0NNOW9ub1VaMDNYZUV0N3FMSnhRV0lucjJsRHFNd3RwZzQxMi1fMGdqVXdkXzd6ajBDS0d6TDFFWTUyekRUQ2tJaHZTTzBfUWk5Nk1pR9IBYEFVX3lxTFBCdGY5RWFFVTRCM0NNOW9ub1VaMDNYZUV0N3FMSnhRV0lucjJsRHFNd3RwZzQxMi1fMGdqVXdkXzd6ajBDS0d6TDFFWTUyekRUQ2tJaHZTTzBfUWk5Nk1pRw?oc=5"
+          },
+          {
+            "t": "X-Energy, Vistra stocks rise as Amazon backs proposed nuclear project",
+            "s": "TradingView",
+            "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeGd2NmRYNzJ1M2Ryb1JoNVc2ODV1aEFJd0dmY05OUnU1aW83QjJTVW1CSG0tQWtiWTNEWDJMZDVaa21xX3I3dkd3cmVPRmJ2djZRcTI4ZFdEN0RZeHh4RUVXNUVYNFZ1SmFzSm83Nml5SHZTRUFZZ2ZJUld6SExlbWRiV29NdHdsSjN0a0lCbVhVSmhsSU1zeGJ5T1hyYmJYNjdrS1RzclljRjNKYmZPdzNWNlV4T1IwN19xa2stcDlqOWs?oc=5"
+          },
+          {
+            "t": "X-energy, Amazon, Vistra Announce 1 GW Advanced SMR Project in Pennsylvania - X-energy",
+            "s": "구글뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUDFrU2VrMk5aaHk1YjM3eUVsaVdMLTBZaURoV3FMQXVyMXB1b0FPblRmc0c0Q2RNSVN0VVRlWk8yRjgtNEtxUzNkTWdXS1lnTm1sSDdCNFkxOWM5ZXBlNl9XdmtNNUVsUVRDa1UtNlowdnl2MmlXTkR0a0FPdHY0TzB5ZEttNkcyenBSazV5THBObm5GeV82VWFuR3AzeEJWSEE?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "ESS 보안 및 전력망 점검",
+        "easy": "기후에너지환경부가 에너지저장장치(ESS)의 생산 단계부터 국가 전력망까지 전 과정의 보안 관리 현황을 점검했습니다. 해킹 등 사이버 위협에 대응하기 위한 조치인데요, 쉽게 말하면 전력망 안전을 위해 보안 체계를 대폭 강화한다는 겁니다.",
         "score": 0.6,
         "macro": [],
         "n": 6,
         "arts": [
           {
-            "t": "SK온, 美 ESS 사업 날개 단다…현대글로비스와 물류 협력 맞손",
-            "s": "CEO스코어데일리",
-            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zXzJ0QWlKbU5XMVh5RkxkRlhacGQ5M3l4bFBCOE5ucTREUlJvcG1mYTE5a29EdXJmZ1ZlNkdaMHNId0pndThPZ2xxekVteEstR0ZpUGVXWFhNSXZKSFB5VFJ5dlpQUjA?oc=5"
-          },
-          {
-            "t": "SK온-현대글로비스, 북미 ESS·전기차 배터리 물류 사업 ‘맞손’",
-            "s": "테크월드",
-            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZRWR0MGN3dXl0T0xPc1gwODA1QmZmRGFTblJKMXFySm5kWjFpY3Q1LWFpVlEwaF9NOXpNNHdGTXhsRUVyWlRRNHgzNjBBUG1LSnpXb0p0OWNNRTRScEs1Yi1udW9TclBH?oc=5"
-          },
-          {
-            "t": "SK온·현대글로비스, 북미 배터리 ‘물류 동맹’…ESS 운송부터 사용 후 배터리 회수까지",
-            "s": "경향신문",
-            "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01cnJHWFZSVGFVRFpDajhtd3RXT0V6dDZ6R3B2OHJQdzlac3A5MzhjNUJvS2taM3F1bXJYZFJ1WnBkUXM2aGNJQnB5TjVvZGI4VkFaN01CbUF0b2czb3h30gFfQVVfeXFMTTVyckdYVlJUYVVEWkNqOG13dFdPRXp0NnpHcHY4clB3OVpzcDkzOGM1Qm9La1ozcXVtclhkUnVacGRRczZoY0lCcHlONW9kYjhWQVo3TUJtQXRvZzNveHc?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "기후부 ESS 전력망 보안 점검",
-        "easy": "기후에너지환경부가 에너지저장장치의 생산 단계부터 국가 전력망까지 이어지는 전체 보안 관리 현황을 점검하고 나섰습니다. 전력망이 해킹이나 사고에 노출될 위험을 줄이려는 건데요. 뭔 소리냐면, ESS 보안이 곧 국가 전력망 안전으로 이어진다는 겁니다.",
-        "score": 0.55,
-        "macro": [],
-        "n": 5,
-        "arts": [
-          {
             "t": "기후부, ESS 생산부터 전력망까지 보안 체계 전반 점검",
             "s": "전기신문",
-            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9PYk1OZ3RBYnBvaE16c0JzWDl0c2MxRm02N25ibzRzMlV6OWdsVnN1OGVxa1Mta2pDQ0FicFhjOEJCc25CUWVGVWsyVGZWMDdiZmh0NlpPaC1MeEI5LTNhT29hOVJIUExVZml3R9IBcEFVX3lxTE0xS3VHRnBBbVhTaUw3RU1DLUxhVHg4WGFBQUk3cm50N18yQ0lzWHNyTkZpd2hYeWNka1hfQ2Q2TENnWWQ3MnRGUDREM3l3Rjc4U0duOVNtdjBQXzk2T0xfNU01UTJtbVhqb3BZZ29CaTI?oc=5"
+            "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5FYlhIWTZlTUprN0dSRFU3ZEp5Z0RTUGFwZTdWU2lkb3k3Nzh0VGt6dWpnZGtWZmlxbXNFMnpGZ1VLdXFqa2ZDazJGc3VOZjVnYmo1cTZiY3VWZXpCYlFZTENPYUtNSFhKVE4w0gFwQVVfeXFMTTFLdUdGcEFtWFNpTDdFTUMtTGFUeDhYYUFBSTdybnQ3XzJDSXNYc3JORml3aFh5Y2RrWF9DZDZMQ2dZZDcydEZQNEQzeXdGNzhTR245U212MFBfOTZPTF81TTVRMm1tWGpvcFlnb0JpMg?oc=5"
+          },
+          {
+            "t": "\"ESS 보안이 곧 전력망 안전\"…기후부, 민관 보안 점검회의",
+            "s": "뉴시스",
+            "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZTDZoWkxSWWIxRk44ODNIbGhDN0NnRml3X1BuTWt4RHlGLTVaU0d3YjNTV1FCeEFuQ0duUFZ1LVl0TUhfTjgzeGR6S3pWZ2o0Q3NRSjNONVFPa2QxVDRyZ9IBeEFVX3lxTFBja09DOE0wZ3B6VDh1dUoxVG9DUWZrbGhNeTdrUm42SXpHdUczRTdhNG9HVmFTOU1CVEU4N1UxamFRX3Y5YnJCZ0tUb2VKMFQ3Wjcwa3c1NHlxTzB3ZmFyWkl4WnFJVFpXbnBaci1lT0ZudXBIY29QSA?oc=5"
           },
           {
             "t": "기후부, ESS 생산부터 전력망까지 보안 체계 전반 점검",
             "s": "전기신문",
             "u": "https://www.electimes.com/news/articleView.html?idxno=376375"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "삼성전자 하반기 성과급",
+        "easy": "삼성전자가 하반기 성과급을 확정해 발표했습니다. 반도체 사업부는 최대 100%를 받는 반면, 모바일은 25%, 생활가전은 12.5%로 사업부별 희비가 엇갈렸다는 소식입니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 6,
+        "arts": [
+          {
+            "t": "삼성전자 하반기 성과급, 반도체 최대 100%…모바일은 25%",
+            "s": "KBS 뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWLW83WFcwRXRrSE13ZzF4TTUweExwMlZ4LWMxMmo3RExIS1RrcUdaWUZJdmxSTm5XMkJwN25Fb24zTlkxSWlKWUxiUWM2T0E1MENvRWRtaW5kblE?oc=5"
           },
           {
-            "t": "ESS 보안 강화 위해 민관 협력체계 점검",
-            "s": "환경일보",
-            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE11YlZMbXMyVnF4QXBBcHFfZUVhc29Cd1d3YjJoTklJQ1NIWkJnRTQwM0RNV3pVejlmb2Y2NnJLUFlIZUJoNU1ZSFVCbGc0QmFTMzM1UmxYaWJhaXFUcS0zb2ZNQzZMV2ZH?oc=5"
+            "t": "삼성전자 하반기 성과급 희비...반도체 100%·모바일 25% 확정",
+            "s": "뉴스핌",
+            "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE94Sl95UHRCNUM1dE5kZHlIR3Z3MFRDVHpXazVDR1VuQTMwNmZlSTNFcUlrTjVpUm9mZENQR3BtNTZYX29Fd1p3c0thb0s0ZC14QW00YlhIZlZYMVJ2?oc=5"
+          },
+          {
+            "t": "삼성전자 하반기 성과급, 반도체 최대 100%…스마트폰 25%·생활가전 12.5%",
+            "s": "KBC광주방송",
+            "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yNlhDdHhIc1UzRE1iRml6WUl5bXh2V0V3S3Azc1B0dGZ3bmlPeHBnZDYyMGRrOWJ2ZUtxRkpyaVRpdXI0Q2xid2pZbDkzb0JfZTk0TjNvekFBZFdhdmkwRg?oc=5"
           }
         ]
       },
@@ -172,25 +173,25 @@ window.PANEL_DATA = {
       },
       {
         "seat": "거시",
-        "title": "AI가 살린 美경제…한은, 연준은 내년 초 금리 두 번 올린다",
+        "title": "美 국채 10년물 금리 이틀째 5% 상회…PCE 물가 발표 촉각",
         "easy": "",
         "score": 0.1,
         "macro": [
+          "국채",
           "금리",
-          "연준",
-          "한은"
+          "물가"
         ],
         "n": 1,
         "arts": [
           {
-            "t": "AI가 살린 美경제…한은, 연준은 내년 초 금리 두 번 올린다",
-            "s": "마켓인",
-            "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFLUpfMklfZjJfLWZaQ1E1ZmFNaE9Rbjl4Z28tRnY0VDI3bEE0c0wyaHVfVy0tOG5ZcTdDNW9mQUpNQ2V4dms3aTh6dkhWNW1YaDVXV1BlWkJ5ZjRJYTB2UTZkSFRja2M3elBnOHNnV2tMTVE?oc=5"
+            "t": "美 국채 10년물 금리 이틀째 5% 상회…PCE 물가 발표 촉각",
+            "s": "뉴스핌",
+            "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmM2ZGOS0yYTdOYkJ3SlJPX3ZjZkxXSDFIV1JWMVR1RWtIZTQwVXRPUDgzWVRCbEF0X0s1bXU3N2ZyWlluaFdrMl9KNWhVU1BZdmdXX2NYWE9VTmdP?oc=5"
           }
         ]
       }
     ],
-    "source": "v2_secretary/결과/갱신/2026-12-22_1606.json"
+    "source": "v2_secretary/결과/갱신/2026-12-22_2109.json"
   },
   "flows": {
     "day": "2026-12-22",
@@ -2112,14 +2113,14 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-22",
-      "start": "2026-12-22 16:06:38",
+      "start": "2026-12-22 21:09:05",
       "by": "github",
       "where": "GitHub",
       "mode": "refresh",
       "flows_retry_exit": 0,
       "indicators_refresh_exit": 0,
-      "end": "2026-12-22 16:08:51",
-      "secs": 133,
+      "end": "2026-12-22 21:11:52",
+      "secs": 167,
       "exit": 0,
       "calls": 2,
       "result": "ok"
@@ -24588,12 +24589,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 6번 · 장부 새 줄 20개 · 새벽: 지표 20/21 받음 · 새 줄 4개 · 못 받음: renewable_share · 21.0초",
+        "line_out": "내보냄: 오늘 받기 7번 · 장부 새 줄 21개 · 새벽: 지표 20/21 받음 · 새 줄 4개 · 못 받음: renewable_share · 21.0초",
         "metrics": {
-          "in": 6,
-          "out": 20,
+          "in": 7,
+          "out": 21,
           "calls": 0,
-          "secs": 160.0,
+          "secs": 174.9,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -25068,9 +25069,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1250초 · AI 80콜 · partial · 그 뒤 낮 갱신·지표만 5번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1250초 · AI 80콜 · partial · 그 뒤 낮 갱신·지표만 6번",
         "metrics": {
-          "in": 6,
+          "in": 7,
           "out": 1,
           "calls": 80,
           "secs": 1250.0,
