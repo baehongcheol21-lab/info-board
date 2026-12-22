@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-22",
-  "generated_at": "2026-12-22 12:08:58",
-  "made_iso": "2026-12-22T12:08:58+09:00",
+  "generated_at": "2026-12-22 12:52:30",
+  "made_iso": "2026-12-22T12:52:30+09:00",
   "freshness": {
     "lines": [
       "실패 단계 1개",
@@ -2107,16 +2107,14 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-22",
-      "start": "2026-12-22 12:07:05",
+      "start": "2026-12-22 12:51:11",
       "by": "github",
       "where": "GitHub",
-      "mode": "refresh",
-      "flows_retry_exit": 0,
+      "mode": "indicators",
+      "end": "2026-12-22 12:52:29",
+      "secs": 78,
       "indicators_refresh_exit": 0,
-      "end": "2026-12-22 12:08:58",
-      "secs": 112,
-      "exit": 0,
-      "calls": 3,
+      "calls": 0,
       "result": "ok"
     },
     "last_auto_run_source": "v2_secretary/data/auto/runs.jsonl",
@@ -23728,12 +23726,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 4번 · 장부 새 줄 16개 · 새벽: 지표 20/21 받음 · 새 줄 4개 · 못 받음: renewable_share · 21.0초",
+        "line_out": "내보냄: 오늘 받기 5번 · 장부 새 줄 16개 · 새벽: 지표 20/21 받음 · 새 줄 4개 · 못 받음: renewable_share · 21.0초",
         "metrics": {
-          "in": 4,
+          "in": 5,
           "out": 16,
           "calls": 0,
-          "secs": 64.0,
+          "secs": 141.0,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -24208,9 +24206,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1250초 · AI 80콜 · partial · 그 뒤 낮 갱신·지표만 3번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1250초 · AI 80콜 · partial · 그 뒤 낮 갱신·지표만 4번",
         "metrics": {
-          "in": 4,
+          "in": 5,
           "out": 1,
           "calls": 80,
           "secs": 1250.0,
