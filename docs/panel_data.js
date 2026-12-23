@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-23",
-  "generated_at": "2026-12-23 12:08:46",
-  "made_iso": "2026-12-23T12:08:46+09:00",
+  "generated_at": "2026-12-23 12:17:14",
+  "made_iso": "2026-12-23T12:17:14+09:00",
   "freshness": {
     "lines": [
       "모델 감시: ⚠ 우리 모델(gemini-3.1-flash-lite, gemini-3.5-flash-lite) 줄 17개 바뀜/있음 · 새 모델 이름 gemini-4-deprecated-models, gemini-decision-2, gemini-helium, gemini-live-1, gemini-live-duplex-1 · 단종·전환 말 든 줄 676개 (2026-12-21 확인 — 결과지 아래쪽)"
@@ -2088,16 +2088,14 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-23",
-      "start": "2026-12-23 12:07:05",
+      "start": "2026-12-23 12:16:57",
       "by": "github",
       "where": "GitHub",
-      "mode": "refresh",
-      "flows_retry_exit": 0,
+      "mode": "indicators",
+      "end": "2026-12-23 12:17:14",
+      "secs": 17,
       "indicators_refresh_exit": 0,
-      "end": "2026-12-23 12:08:46",
-      "secs": 100,
-      "exit": 0,
-      "calls": 2,
+      "calls": 0,
       "result": "ok"
     },
     "last_auto_run_source": "v2_secretary/data/auto/runs.jsonl",
@@ -26407,12 +26405,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 4번 · 장부 새 줄 15개 · 새벽: 지표 20/21 받음 · 새 줄 4개 · 못 받음: renewable_share · 29.1초",
+        "line_out": "내보냄: 오늘 받기 5번 · 장부 새 줄 15개 · 새벽: 지표 20/21 받음 · 새 줄 4개 · 못 받음: renewable_share · 29.1초",
         "metrics": {
-          "in": 4,
+          "in": 5,
           "out": 15,
           "calls": 0,
-          "secs": 89.0,
+          "secs": 104.9,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -26887,9 +26885,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1918초 · AI 85콜 · ok · 그 뒤 낮 갱신·지표만 3번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1918초 · AI 85콜 · ok · 그 뒤 낮 갱신·지표만 4번",
         "metrics": {
-          "in": 4,
+          "in": 5,
           "out": 1,
           "calls": 85,
           "secs": 1918.0,
