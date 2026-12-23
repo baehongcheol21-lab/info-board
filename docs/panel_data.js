@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-23",
-  "generated_at": "2026-12-23 15:40:50",
-  "made_iso": "2026-12-23T15:40:50+09:00",
+  "generated_at": "2026-12-23 16:08:30",
+  "made_iso": "2026-12-23T16:08:30+09:00",
   "freshness": {
     "lines": [
       "모델 감시: ⚠ 우리 모델(gemini-3.1-flash-lite, gemini-3.5-flash-lite) 줄 17개 바뀜/있음 · 새 모델 이름 gemini-4-deprecated-models, gemini-decision-2, gemini-helium, gemini-live-1, gemini-live-duplex-1 · 단종·전환 말 든 줄 676개 (2026-12-21 확인 — 결과지 아래쪽)"
@@ -12,190 +12,198 @@ window.PANEL_DATA = {
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
   "refresh": {
-    "tag": "1207",
-    "made_iso": "2026-12-23T12:07:06+09:00",
-    "new": 367,
-    "news_new": 305,
+    "tag": "1606",
+    "made_iso": "2026-12-23T16:06:24+09:00",
+    "new": 458,
+    "news_new": 314,
     "calls": 2,
     "error": "",
     "times": [
-      "1207"
+      "1207",
+      "1606"
     ],
     "picks": [
       {
         "seat": "뉴스",
-        "title": "충남 산업용 전기요금 인하",
-        "easy": "충남 지역 기업들이 내년 4월부터 산업용 전기요금을 킬로와트시당 최대 13.5원 내릴 수 있게 됐다는 소식입니다. 기업들은 연 최대 4648억 원에 달하는 비용을 아끼게 되는데요. 쉽게 말하면 지방 기업의 전기 부담을 덜어주는 조치라는 말이에요.",
+        "title": "미·중 반도체 갈등과 희토류",
+        "easy": "미국의 대중국 반도체 수출통제 강화에 중국이 반발하면서 희토류 관련주가 급등했는데요. 보복 조치로 희토류 수출 제한 카드가 거론되면서 공급망 불안감이 커지고 있습니다. 글로벌 시장에 미칠 파장이 주목돼요.",
         "score": 0.6,
         "macro": [],
-        "n": 8,
+        "n": 10,
         "arts": [
           {
-            "t": "충남 산업용 전기요금 내년 4월부터 인하…시·군별 차등",
-            "s": "굿모닝충청",
-            "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE5abXNFYzE4Rkc5LVcxSm5FTHdQTUJKTlZ4RlFSVXR4ejQxS3pnQlBWMWU1dlVubFJKTHFlSUVuYklGNXpra3FrWFpfeTNoOS1PZlZxWGpFdERWY1d5NjMwd2NSWGVuaV9iVk1IZGFfNGllQQ?oc=5"
+            "t": "美 반도체 수출통제 강화에 중국 강력 반발...희토류 보복·기술 자립 카드 주목",
+            "s": "M이코노미뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tREJqZzNoZTg2Q2NpSnpwWU94UFpWdlpDT0FnTjIxXzFQcHk5MmFCT2Y0dno4aGp5R0RHczR1WUF4azVqdGhkVkhBZGl4VjVfamIzYU54YU5HQ2ZGalFoYW1OaURPYjg?oc=5"
           },
-          {
-            "t": "충남 산업용 전기요금 내년 4월부터 인하…kWh당 최대 13.5원",
-            "s": "연합뉴스",
-            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYWEFCT1BwYmR5NHJtdVFfWG12V3ctSFM0VVRJTXhiYXhLWDlzUHNldUFLcjFFdWxTbGlmS0JzTUphQnNpU3FJUDNaRDJnWV9GSFB4ZHZERFdZVmPSAWBBVV95cUxQSUlKdzlYQWlVamN4UnlkSkxsZ255Z2FxQmpKdWJMTTNTWkJMbUs5VWhWMEFGUGNhRzVHUXNPWVJoa3kyT19Hb2FEeG01ZjNPNVZjMThMUHdOVC0zS3Y3a3Q?oc=5"
-          },
-          {
-            "t": "충남 기업들, 내년 4월부터 전기요금 연 최대 4648억 원 아낀다",
-            "s": "프레시안",
-            "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ob0JZQUk0RS1CSGZreTgzel9XMFdNUERqcy16R3Q1ZXdfMzM3Wkt4MWNseDhtelRFT2VWTWRqVEJwZVZtbng1MnRnMF8xVFVvbFdPYWZ2MzJybk5RNFB6QWUwOUFQTkN5MVln?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "미국 대중 반도체 규제와 희토류주 강세",
-        "easy": "미국이 대중국 반도체 수출 통제를 강화하면서 중국이 보복성으로 희토류 광물 수출을 제한할 수 있다는 우려가 나왔습니다. 이 때문에 유니온머티리얼과 삼화전자 같은 희토류 관련 주식이 급등했는데요. 쉽게 말하면 미중 갈등 때문에 원자재 관련 테마가 뜨거워졌다는 겁니다.",
-        "score": 0.6,
-        "macro": [],
-        "n": 8,
-        "arts": [
           {
             "t": "美 대중 반도체 수출통제 강화에 희토류주 급등…유니온머티리얼 上",
-            "s": "한국경제 증권",
-            "u": "https://www.hankyung.com/article/2026122370296"
+            "s": "한국경제",
+            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1renV0U2lhbzIwbHBtT1hNQlhUSXBvU0tvQ2kxdFM3UjRWUEJjU0c2ME5UeHJ0ZGR2Z0R5UWRYX1h1a3FBV2NVbkxBNlpndlR4a3hldC1OTUZlQQ?oc=5"
           },
           {
-            "t": "[특징주] 삼화전자, 美 대중 반도체 수출통제 강화 속 희토류주 동반 급등에 19%대 강세",
-            "s": "와이드경제",
-            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtRVBvY0ZWd1J5U1JwLWtnOU96Y0xYMzJYU0hoTmhscU9MTG5YU1ZUdHNtZ3NncE93bEZzLVdmOERBd2dMencweDZpUnNzWlgzY1JHREstaWttRTBObTdIYktkUXlMS0hMRnNKNw?oc=5"
-          },
-          {
-            "t": "美 대중 반도체 수출통제 강화에 희토류 강세…유니온머티리얼 상한가",
-            "s": "머니투데이",
-            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wOWstc09LbVNEemp2X3p3Umc5SUwtRXRScW94MV9tMTBaMUJpeTZVU2E1ZTc0RlhXN1RvQ2R3WV91VzBIUVVIQ1lRUVc5b2IzWVBFVEd4V3NfWGpDUGNXZmkxRUNiQnQy0gFuQVVfeXFMTy1rU1dPdTVHb2h4SkRDOE5VMlY0SHVxemkzdzFfWDlFV0RRNWFQU2ZzRzBNb3FUYzZadlVKU2hva2xjSXRkTG5SdWxENDNXVktvQ2JBZXBGU0g0QjdYYVdHamlkU083c1haQTBBX2c?oc=5"
+            "t": "中, 희토류 반격 카드 나올까…美반도체 수출통제법에 반발",
+            "s": "SBS Biz",
+            "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1PcUl4akR4SktwWGdLM1FZMm4wWlRKRTlnYUNQMEVxQkFUUzQ5aDduLXZUYm1IZFl0Z01BT09sOXJYNnRZbWIweTktWmhyaURNZGF0WjdCR1DSAVhBVV95cUxNT3FJeGpEeEpLcFhnSzNRWTJuMFpUSkU5Z2FDUDBFcUJBVFM0OWg3bi12VGJtSGRZdGdNQU9PbDlyWDZ0WW1iMHk5LVpocmlETWRhdFo3QkdQ?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "에이치비엠 한계 극복 공동설계 제언",
-        "easy": "최종현학술원이 인공지능 메모리 호황에 안주하지 말고 고객사와 공동설계를 통해 메모리 파운드리 같은 장기 경쟁력을 갖춰야 한다고 제언했습니다. 현재의 성과를 넘어 새로운 사업 모델을 찾아야 한다는 것인데요. 쉽게 말하면 다음 단계를 위한 체질 개선이 필요하다는 말이에요.",
+        "title": "SKT-싱텔 6G 기술 협력",
+        "easy": "SK텔레콤과 싱텔이 6G 기술 협력을 2029년까지 연장하기로 했는데요. AI가 스스로 운영하는 차세대 통신망 백서를 발간하고 공동 연구에 나선다는 말이에요. 통신망 성능을 강화하는 데 주력할 것으로 보입니다.",
         "score": 0.6,
         "macro": [],
-        "n": 7,
+        "n": 9,
         "arts": [
           {
-            "t": "최종현학술원 \"HBM 호황 넘어 장기 경쟁력 갖춰야\"",
-            "s": "뉴스투데이",
-            "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuWW9DWmI0VlBxTFR5UmJLUVo5WkRyTXF3dmFRdEFoZzNwUVhyZEpXSEE1UTlTN09MU2RaaWk4WTliUDBEZ1pIWUpLR1BDblpIbWZmRWRZYzBsWjVwV1E?oc=5"
+            "t": "SK텔레콤·싱텔, 6G 백서 내고 2029년까지 공동 연구",
+            "s": "서울타임즈뉴스",
+            "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95ZjllVGQ5YWdQd1h4M0pkcUswTVZzaVFOTXpxR25hN0hBZkdvajhkNC1GX0VQcXZCYnJKcUZHa0VicjJqT3lCZFpqc0g1UGEyVE9teldHTzBHX1I2SHVhOXozMEZYQzhuTHhj?oc=5"
           },
           {
-            "t": "최종현학술원, ‘수성자의 전략’ 발간...HBM 한계 넘을 고객 공동설계 제언",
-            "s": "코리아리포트",
-            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyaUEyQ3B4RWduRDVIQWk3ckZCRUliT3R5XzJPdHBFVzYzWVZkU0dqaVpEQS1PZ0xoM1dQVS1kSmFSOTc4eFhYazQ2WEQ1NWFPVWN3V1lZa1BkZFZCc2pFQ01vUzNqdGROZlVQZWJXelY?oc=5"
+            "t": "SKT·싱텔, 6G 기술 협력 3년 연장…AI 자율망 공동 실증",
+            "s": "뉴시스",
+            "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YZWdrc1BOeVpRX3lZY1Q4R0c2TzJjRi0wNTFRVGdmeEtzVDcyVjVhYTFWQ3NIQ3Rnb3Y2LVNFZVM1WU8xcTJKb0l1MTNLblZuUGFMWndnRmFPdkhmVk82YzhBWjh6SUwxdTRCT2xnV1BNQkFzXzV3YtIBeEFVX3lxTE1YZWdrc1BOeVpRX3lZY1Q4R0c2TzJjRi0wNTFRVGdmeEtzVDcyVjVhYTFWQ3NIQ3Rnb3Y2LVNFZVM1WU8xcTJKb0l1MTNLblZuUGFMWndnRmFPdkhmVk82YzhBWjh6SUwxdTRCT2xnV1BNQkFzXzV3Yg?oc=5"
           },
           {
-            "t": "\"HBM 호황의 덫을 넘어라\"…한국 메모리 반도체, 공동설계·메모리 파운드리로 승부해야",
-            "s": "인공지능신문",
-            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE04WlZYRGx1QzdQa2F0S2VHMmJnamQ2cENBT0QteUExT0xIN0t2NUVuR0tqVlVrUHZhRUMzUEw3VDFxWURhOFE0ckZaTEJFaE5nd2Vvc2d3N045WXBPRHRjcXFkLUtlbHc?oc=5"
+            "t": "\"AI통신망 6G는 업링크 성능 강화가 경쟁력\" SKT, 싱텔과 6G 백서 발간",
+            "s": "파이낸셜뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LNTFTRXVnbHo0RXpoSXJ3ZDUtcWZxSDh0OWtCZzF0NXpfcHVxb2JRT1RKX3JHYUh3dFZJd212b0JzYWk4a0tZZ1k4QUhNUnJjZU43ZTJKbEFpUQ?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "미국 최대 전력망 PJM 전력 부족",
-        "easy": "미국 최대 전력망 운영기관인 피제이엠 인터커넥션의 전력 공급 확보 경매가 목표에 미달했습니다. 인공지능 데이터센터가 늘어나면서 전력난 우려가 커지고 있는데요. 쉽게 말하면 늘어나는 수요를 전력망이 따라가지 못하고 있다는 겁니다.",
+        "title": "엔비디아 신용등급 강등 및 규제",
+        "easy": "국제 신용평가사 S&P가 엔비디아의 장기 신용등급을 AA에서 AA-로 내렸는데요. 미국의 대중국 반도체 수출통제 강화와 맞물려 악재가 겹친 모습입니다. 이에 따라 대응책 마련에 고심하고 있다는 소식이에요.",
         "score": 0.6,
         "macro": [],
-        "n": 6,
+        "n": 9,
         "arts": [
           {
-            "t": "Biggest US Grid PJM’s Power Auction Falls Short of Target",
-            "s": "Bloomberg.com",
-            "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTGdCSjl0NHk1RTlCQWZXWUZ5Z29JUm5BeDVrZ3FtS1hJZURKeWNsLUM1UHVzZWJZZ2ppRmZFQWVZbEdYUnRVdHpiQWkydHVwMExsVkdoTmV2cHlJeExoU1phRkpRdUNDcmxCVGE1aHFzMUx3a1FqcjMyNnlaSWNVNTRlaGtQVHA4TW5jeV9ObG56Z3MxOG1FRkVOOU9pU29HR2l4eUdjenhMZGFD?oc=5"
+            "t": "엔비디아, '대만향 통제 품목 선적' 자체 조사…국내 HBM·AI 서버 공급망 불똥 튀나",
+            "s": "전자신문",
+            "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAzZ3g3SWd2Q05pQVFQblNveGlIMlFjX0daS2VDZ2tSTWQ1QXBwOE9XcTY1aEtJWUhVOW5fRlRhcnVkWE5lTjRZSXFvR21NZw?oc=5"
           },
           {
-            "t": "美 최대 전력망, 원전 16기분 부족…AI발 비상",
-            "s": "연합뉴스 마켓+",
-            "u": "https://www.yna.co.kr/view/AKR20261223043500009"
+            "t": "신용등급 하락한 엔비디아 ... 젠슨황의 복안은 ‘이것’",
+            "s": "매일경제 증권",
+            "u": "https://www.mk.co.kr/news/business/12240910"
           },
           {
-            "t": "Maryland joined the 12 other states and the District of Columbia that are served by PJM Interconnection in the petition calling on the Federal Energy Regulatory Commission to impose reforms on the regional power grid operator to give states a greater say. Read More at https://radiofreehubcity.com/20",
-            "s": "구글뉴스",
-            "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdjJ6ZGwxVnFSZDVyTXl0OFNPLVJwdDlDZGtHempoVmpuQUVwcDMySDVKb2dnekxhSl9KU1dfZHZLcURQakJVTFcxTklBQWgweVktS1p5ZzVsVW5ZcXpINGIyLVlGU0xkRjBRS2pHaS1EdjN1SnJJZXFLdC10OUpZLVBWQkRjSU1qR0o4Qkt1Vmh1RXJtUTVFT00xYk42UFl5ZmFRZVV6ZHlMVDQteHBUS2RWY0V1ZldPREw3RFVsRm9PanRYOU1yTVN4Q2FfTlJZMkVoTW03QmdSWk0zeThReg?oc=5"
+            "t": "잘나가던 엔비디아, 신용등급까지 강등…젠슨 황, 비상경영팀 꾸렸다",
+            "s": "이데일리",
+            "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVmhud01vZWtwU0VRX2h1RzdRem01TkpNMWlheDBMY3BUSjZ3SzI3ZlVNemJOeDJQc3B6YWdsM09mRHRPNGZQZjRKUDd5a0o4bGZ5bldlX2p3WXN1ajFJSk5sQjJWUUJONktyZTV2MkExVG1wcWFLaV85WjNCT0Jtdw?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "SK하이닉스 실리콘밸리 AI 테스트베드",
-        "easy": "에스케이하이닉스가 미국 실리콘밸리에 4950만달러를 투자해 시험용 인공지능 칩 데이터센터를 짓기로 했습니다. 인공지능 메모리를 검증하는 시설을 마련하는 건데요. 쉽게 말하면 인공지능 반도체 경쟁력을 키우기 위한 연구 거점을 미국에 세우는 셈이에요.",
+        "title": "산업용 전기요금 지역 차등화",
+        "easy": "정부가 내년 4월부터 산업용 전기요금을 지역별로 차등화하기로 했는데요. 지자체와 상공계는 환영의 뜻을 밝혔지만, 한전이나 발전사업자에게 부담을 전가해서는 안 된다는 지적도 나오고 있습니다. 요금 개편을 둘러싼 논란이 이어지는 중이에요.",
         "score": 0.6,
         "macro": [],
-        "n": 5,
+        "n": 9,
         "arts": [
           {
-            "t": "SK하이닉스, 美 실리콘밸리에 시험용 AI 칩 데이터센터 짓는다",
-            "s": "아시아투데이",
-            "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uMmpadnJ1ck5QYXZSQU1RTUVLSE1heGMyRUFCaUswZzdJdFFFRnRDM2VtaldReFhWM2cwVDZoTkFURUxtYkUxMXlPMmRqYUwxNzZfek5FYlpnamJ6MFVjaFhsS3FISUJnZjZveUZR?oc=5"
+            "t": "\"수십년 발전소 피해 인천시민 우롱, 산업용 전기요금안 수정하라\"",
+            "s": "인천투데이",
+            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90M3hFYWpkd09PRmVmZXBfLWdfcFctVmwxVG10R3M0SVdFdjBDUnJVbG4wdWl3RW5pMXhZbFJTelFsTTlWbzRKMTBuSFpzVXV1M2pkRFREelEtLUdKZnRvX3U3aTNHMVI1SzRZakw2aG0?oc=5"
           },
           {
-            "t": "'4950만달러 투자' SK하이닉스, AI 데이터센터 테스트베드 짓는다",
-            "s": "이코노미스트",
-            "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE11WE1nWmwtT3RvaEprMXpzLWdSa2lZWFd6TF8zYUp5Zjg3TzBIMF9qdk5RR2F3MlpyZUk3WTkxc2JRR1QwaU13RlZwdkZUVkVPT3dZZHIzY3VMc0RPc0dkTFZn?oc=5"
+            "t": "여수시, 전기요금 지역차등제 환영…산단 경쟁력 회복 기대",
+            "s": "서울경제TV",
+            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBSb0VmSU1ycFRQajFpUFVPNG50eGxheWpsNUpUZmptdU5JS1Q3VjlDNGgyUXZtTDZVNE8xb2RueHFUQ3hPdFA0c0VNa2tOU2lFUXo0dGxQY1d5LXZrVXJVc0c5alQ?oc=5"
           },
           {
-            "t": "SK하이닉스, 실리콘밸리에 ‘AI 테스트베드’ 짓는다",
-            "s": "에너지경제신문",
-            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GSkIyUzRzQUFJbi1LdDA0NGtEQmxaOHBneVBEMlc1YjVfcVBZcm81a2tteDh1STdDa0J2Q29mVmkxQXp1eF9jS08yWnE2dnRpOFBGWm16NVEyaWc?oc=5"
+            "t": "서왕진 “산업용 전기요금 인하, 한전·지역 발전사업자에 떠넘겨선 안 돼”",
+            "s": "전기신문",
+            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LLW9yX2tGSjNIdHBOb3JaS0N6UkpYWjVPZGdYcEdIRDNVVlRiQ09DMXFBUDFzek1fNTM3QmhhU1k5YzA4QTF5c0FLTUZlbVplZTdTWE5Zd1NSdC1sX1pMb1ZFYzRXZFpaLVctUNIBcEFVX3lxTE5rbVo3LTdVQkNCZmpUWXRyWlRCSlpBSGNoLVZ3Q3Exdzg4WVQtaUJXRXR2MkgtM0hmS0FiQ0hUXzhDUVpDdFNqMllTRWlXRnBsYzRCSnM1YjdmWF9fTkZYMFFTMDQ1cC01ZHJhMzVzTFQ?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "메모리 파운드리와 공동설계",
+        "easy": "고대역폭메모리 호황을 넘어 한국 반도체가 나아갈 새 사업모델로 공동설계와 메모리 파운드리가 제안되었는데요. 고객사와의 긴밀한 협력을 통해 새로운 경쟁력을 갖춰야 한다는 지적입니다. 단순 양산을 넘어 설계 역량을 키워야 한다는 목소리가 높아요.",
+        "score": 0.6,
+        "macro": [],
+        "n": 8,
+        "arts": [
+          {
+            "t": "\"HBM 다음은 메모리 파운드리\"⋯韓 반도체 새 사업모델 제언",
+            "s": "아이뉴스24",
+            "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5wNEF1RnBaSzBua0dtVjlVWHUtYjY3ZTJ4alU3NjMxdU1CMks4QkNfLURub0JUbjJyVDVlTDlMUWhaY2V5MXNPQ3lBYw?oc=5"
+          },
+          {
+            "t": "최종현학술원 \"HBM 다음 승부는 공동 설계 … 메모리 파운드리 키워야\"",
+            "s": "뉴데일리 경제",
+            "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1vNGp5bGxNYVBPeWwyNk10S3Y4VG9WdUM2UGpLRUlyRURBa3FTWEpORnNxUVJYM1U5N2E2ampPN1htVlN6VTQ4eFBiVTZRY2pHS0s1THd6RmtoaUtSY0RtbDRtWDZERkZtR0ZjeFA4SGZ1NDdJUkktWk9Cb9IBgAFBVV95cUxPZmZCLVBUWDVjSHNCMG94WTREOVlqMXgxRGNUMjRUeGZ0Y3phc3g5R3RWNEdZNmhZRzhiTmdMZjZCMzdxanc5Q29waHEwS3dNSVZkYWU4UXRqY3pIeUhFcHduSmUzQzllVWRrdmpSeE02OFlhVE9TLWFxdDUwLVg1ZA?oc=5"
+          },
+          {
+            "t": "\"HBM 강국 넘어 '메모리 파운드리'로..AI 반도체 고객과 공동설계해야\"",
+            "s": "파이낸셜뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FUTNHajdtcXhtZVdBbFdQNW1YYTNRc3pFdXUtSzhXa0FEeEtNN05MbWV6OHRBQUdjTGFKY3dRMVFmMEFQdEozTzJtdDF0ZWw1ZW1mRHV1ck9Ydw?oc=5"
           }
         ]
       },
       {
         "seat": "거시",
-        "title": "기준금리 인상과 서울 아파트값 하락",
-        "easy": "한국은행이 기준금리를 0.75퍼센트포인트 올릴 경우 2년 뒤 서울 아파트 실거래가격이 11.3퍼센트 내리는 효과가 있다는 분석을 내놓았습니다. 가계 부담을 높이는 반면 집값을 낮추는 두 가지 면이 있는데요. 쉽게 말하면 금리를 올리면 주택 시장이 크게 위축된다는 말이에요.",
+        "title": "기준금리와 서울 아파트값",
+        "easy": "한국은행이 기준금을 올릴 경우 부동산 시장에 미치는 영향에 대한 분석이 나왔는데요. 기준금리를 0.75%포인트 인상하면 2년 뒤 서울 아파트 가격이 11% 이상 하락할 수 있다는 분석입니다. 금리 인상이 집값 하향 안정화로 이어질 수 있다는 거네요.",
         "score": 0.3,
         "macro": [
           "기준금리"
         ],
-        "n": 6,
+        "n": 7,
         "arts": [
           {
-            "t": "[한은 금안보고서] 기준금리 0.75%p 인상 시 2년 후 서울 아파트값 11.3% 하락",
-            "s": "신아일보",
-            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OcXpwT09YeXNTT3E2T291VHN4Qk9Zc1pRQTJreV9vdl9OLTYwRDgwR0dscl92Rk52cVFWOTFSVWZZR3ZMTlZrQWdYRExQWFdBRWtGbUFzNTE4NjBPX2owam1oMVNYWk5FTDQ5YWt6TzI?oc=5"
+            "t": "한은 \"기준금리 0.75%포인트 올리면 2년 후 서울 아파트 가격 11%↓\"",
+            "s": "조선일보",
+            "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLXB2Q1YtZlkyQ1Nsckl4R0c5YlNxbE5NRWJ6SkRuMDJ2aVVWelZEOVlnTktuLWVrclRWMVkzWjR0NnI5VHhPYjhGS3p3OS1aMEpLaU41ckJXRlk5ZF9kcmhuN0xYbWY4NldWV3oyV1B3dXh0dk50UWZ5OUlOU0hiUUx3eGtQaTZsWHJBRUp3?oc=5"
           },
           {
-            "t": "\"금리 0.75%P 인상 시 서울 아파트값 2년 뒤 11.3% 하락\"",
-            "s": "연합뉴스TV",
-            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Nei12TDFxNGNwM0pHTGljUGxnWXk0Y3RpM0o0U2JYWFEyZlZCVDdIM2RfQi1OTGN6cUxMZ01xeUlIUFpCZzlWSGNfanM5NXByLUpMSGdVUFZOWndTaDNjemNEcndvZ1E?oc=5"
+            "t": "한은 \"금리 0.75%p 올리면 2년 뒤 서울 아파트값 11.3% 하락 효과\"",
+            "s": "뉴스투데이",
+            "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBFS2pYdHJybk52YkpobDBRajJham1TaGM5X3UtNEhfQTVpT011Vm1PNWl0V2c4UGhGZXYtbW5xbnUzdnNmVU4wN0RxbVZqcF9HQkxlSnlqVnV6d19hdmc?oc=5"
           },
           {
-            "t": "한은 “기준금리 0.75% 포인트 오르면 1년 뒤 서울 아파트값 10.2% 하락 효과”",
-            "s": "국민일보",
-            "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1USW9DZ2N5c19tYWt4R1Y1UThlX3dfUWtWWGlIS2ZyTXAzS2Q1MVIzM3NDcE9tcWtrV3d6UDJScm9wLWFVT0RxZkJ5TzVtOHJIZHJ4NUJzenA?oc=5"
+            "t": "한은 \"기준금리 0.75%p 인상 시 2년 뒤 서울 아파트값 11.3% 하락\"",
+            "s": "청년일보",
+            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB6MDR3QU5FZ2d2SFlIQ3Y2OTJzNTZvWTlCSFVhM1JmcUd6MWx6V3ZuZ2hORDM5LUdkTkNYWGRYbnVXVHRNQjhzcHBSRmRfUS1YemZEUmdPWjNNTXVQNHJFM0lrZE1MTG8?oc=5"
           }
         ]
       },
       {
         "seat": "거시",
-        "title": "[채권/외환] 유가 급등·증시 약세에 국채 금리 혼조…달러는 PCE 앞두고 소폭 하락",
-        "easy": "",
-        "score": 0.1,
+        "title": "한국은행 지방 이전 논의",
+        "easy": "한국은행 본점의 세종 이전 가능성이 제기되면서 전직 금통위원들이 반대 목소리를 냈는데요. 정책 효율성을 위해 한은은 금융과 경제의 중심지에 있어야 한다는 입장입니다. 법 개정 과정에서 진통이 예상돼요.",
+        "score": 0.2,
         "macro": [
-          "국채",
-          "금리",
-          "유가",
-          "증시"
+          "한국은행"
         ],
-        "n": 1,
+        "n": 3,
         "arts": [
           {
-            "t": "[채권/외환] 유가 급등·증시 약세에 국채 금리 혼조…달러는 PCE 앞두고 소폭 하락",
-            "s": "뉴스핌",
-            "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1TVXRuTzlRb2NPRmNzOFlRZkh5Nk9hZXlXSTk1ME9BOFBGVU54WjFRSmJkbHM2NnByNko1YmlKb0duTGtWS1Q3bm1aa2EzOXR0SjEtQWx3Z3Fjd09H?oc=5"
+            "t": "“다음 이견은 기준금리일 수도”…주요 외신도 주목한 한은 지방 이전",
+            "s": "에너지경제신문",
+            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DaThwZzJqSFZtWUV3OGRZeG1nbzc2Ni1hOTVNakhxTE5KdWFoc0lmZHZUX3NGM241TnR3YVo4alViRkF6U3ZKZXR6LXF1VTh1VDZ1YUFKSkU4elU?oc=5"
+          },
+          {
+            "t": "전직 금통위원 70명 \"한은, 금융·경제 중심지에 있어야\"",
+            "s": "연합뉴스 경제",
+            "u": "https://www.yna.co.kr/view/AKR20261223117800002"
+          },
+          {
+            "t": "한은, 정부 세종 이전 발표에 \"법 개정 과정서 입장 설명\"",
+            "s": "한국경제 경제",
+            "u": "https://www.hankyung.com/article/2026122374647"
           }
         ]
       }
     ],
-    "source": "v2_secretary/결과/갱신/2026-12-23_1207.json"
+    "source": "v2_secretary/결과/갱신/2026-12-23_1606.json"
   },
   "flows": {
     "day": "2026-12-23",
@@ -2091,14 +2099,16 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-23",
-      "start": "2026-12-23 12:16:57",
+      "start": "2026-12-23 16:06:24",
       "by": "github",
       "where": "GitHub",
-      "mode": "indicators",
-      "end": "2026-12-23 12:17:14",
-      "secs": 17,
+      "mode": "refresh",
+      "flows_retry_exit": 0,
       "indicators_refresh_exit": 0,
-      "calls": 0,
+      "end": "2026-12-23 16:08:30",
+      "secs": 126,
+      "exit": 0,
+      "calls": 2,
       "result": "ok"
     },
     "last_auto_run_source": "v2_secretary/data/auto/runs.jsonl",
@@ -29268,12 +29278,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 5번 · 장부 새 줄 15개 · 새벽: 지표 20/21 받음 · 새 줄 4개 · 못 받음: renewable_share · 29.1초",
+        "line_out": "내보냄: 오늘 받기 6번 · 장부 새 줄 19개 · 새벽: 지표 20/21 받음 · 새 줄 4개 · 못 받음: renewable_share · 29.1초",
         "metrics": {
-          "in": 5,
-          "out": 15,
+          "in": 6,
+          "out": 19,
           "calls": 0,
-          "secs": 104.9,
+          "secs": 126.5,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -29748,9 +29758,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1918초 · AI 85콜 · ok · 그 뒤 낮 갱신·지표만 4번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1918초 · AI 85콜 · ok · 그 뒤 낮 갱신·지표만 5번",
         "metrics": {
-          "in": 5,
+          "in": 6,
           "out": 1,
           "calls": 85,
           "secs": 1918.0,
