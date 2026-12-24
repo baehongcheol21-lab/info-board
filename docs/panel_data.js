@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-24",
-  "generated_at": "2026-12-24 10:23:01",
-  "made_iso": "2026-12-24T10:23:01+09:00",
+  "generated_at": "2026-12-24 12:09:01",
+  "made_iso": "2026-12-24T12:09:01+09:00",
   "freshness": {
     "lines": [
       "모델 감시: ⚠ 우리 모델(gemini-3.1-flash-lite, gemini-3.5-flash-lite) 줄 17개 바뀜/있음 · 새 모델 이름 gemini-4-deprecated-models, gemini-decision-2, gemini-helium, gemini-live-1, gemini-live-duplex-1 · 단종·전환 말 든 줄 676개 (2026-12-21 확인 — 결과지 아래쪽)"
@@ -11,7 +11,176 @@ window.PANEL_DATA = {
     "pc_locked": "",
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
-  "refresh": {},
+  "refresh": {
+    "tag": "1207",
+    "made_iso": "2026-12-24T12:07:00+09:00",
+    "new": 338,
+    "news_new": 275,
+    "calls": 2,
+    "error": "",
+    "times": [
+      "1207"
+    ],
+    "picks": [
+      {
+        "seat": "뉴스",
+        "title": "미중 무역 휴전 연장",
+        "easy": "미국과 중국이 관세 전쟁을 6개월 더 미루기로 합의했는데요, 일단 충돌은 피했지만 반도체와 희토류 같은 핵심 분야에서는 여전히 긴장감이 감돌고 있다는 셈이에요.",
+        "score": 0.55,
+        "macro": [],
+        "n": 4,
+        "arts": [
+          {
+            "t": "미·중, 관세전쟁 6개월 더 미뤘다⋯반도체·희토류는 여전히 뇌관",
+            "s": "포커스온경제",
+            "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41aXQ4bjVGaEJZZ3NTeFpaeUMzUzY0Z283WkZrLU9hbkNKQzNnYlpXS2lUU1VORVpMSG9tN29kanFpMFVxMHZrajdWT2F5YUppQzM1S1dVOGtfNkhBQ0FB?oc=5"
+          },
+          {
+            "t": "美·中, 무역 휴전 6개월 연장…관세 총성 멈췄지만 ‘반도체 전쟁’ 계속",
+            "s": "조세일보",
+            "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1EZ3ZLR2dtTDFqdUhGNzBWOWFHaG1jNFBfSDg4d0FFWGJoZm9MV3hFdmZnZVZSLWNqYUw2dEN6WnVDSGxkb1c4WG5hbnJIcG9FY3ZxdlBfN1gzQnRIMHJz?oc=5"
+          },
+          {
+            "t": "미중, 관세 충돌 6개월 미뤘다…반도체 수출통제법이 변수",
+            "s": "마켓잉크",
+            "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1tcmpseFFPVjlmdVR0dVR3dDRBb28wUVJBSVdMUjU0U3hRaFlZMEhwcEtMQ1hVNFE5MlZTcnY0MVBHOU9WN2VpTTg2WFRPMGdGVGpsbWktdzNUaFJzX3pIRDlCRFdvZVpLeko3aDd3TQ?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "산업용 전기요금 지역별 차등 인하",
+        "easy": "내년 4월부터 수도권에서 멀수록 산업용 전기요금이 낮아지는 지역별 차등제가 시행되는데요, 충남과 남부권 등에서는 최대 16.4원에서 17.4원까지 인하 혜택을 볼 수 있다는 말이에요.",
+        "score": 0.55,
+        "macro": [],
+        "n": 4,
+        "arts": [
+          {
+            "t": "수도권에서 멀수록 산업용 전기요금 낮아진다",
+            "s": "기계설비신문",
+            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94SzFqMkZhU1U1MmxibGlzdlFFOE1wZHprQ0JnN1oteDljSGptRW9mMlFvdkFEcHFvMDBpbkhGUWZSUnFtOVBoblROVUJVSFRPWEdXRWRSOXFSQXNCQlQ0alpndF8wcmZNQ3BkVg?oc=5"
+          },
+          {
+            "t": "산업용 전기요금 내년 4월부터 지역별 차등…남부권 최대 16.4원 인하",
+            "s": "산업종합저널",
+            "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE80Q3MtbFJWb1BuanFSMTFlQm9PSDVobjVscWd6U2VsOXA3TFc3d0lLamVmQnYwbmVTbGlmdnROTmk5djJNSGdPR212RzdFVEd3bFIw?oc=5"
+          },
+          {
+            "t": "충남 산업용 전기요금 내년 4월부터 인하…kWh당 최대 13.5원",
+            "s": "대전MBC",
+            "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XZmRSZ0lTWkt6VktLQUNNUWhOX25wNlFOZGNRdlVYdGlLRUJZcjBxaHl1SXRjNE92UHlqUmMwX2cyUWc5bEJxSXRNY1hFMDg?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "중국 희토류 수출통제 검토",
+        "easy": "미국이 반도체 규제를 강화하자 중국이 이에 대한 보복으로 희토류 수출 통제를 확대하는 방안을 검토하고 나섰는데요, 외국산 반도체 장비까지 거론되면서 첨단산업 공급망에 다시 빨간불이 켜졌다는 말이에요.",
+        "score": 0.5,
+        "macro": [],
+        "n": 3,
+        "arts": [
+          {
+            "t": "中, 희토류 수출통제 확대 검토…외국산 반도체 장비까지 거론",
+            "s": "머니앤로",
+            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16UkJ3NXRWcTV3N0Rib0pUNWRUbmVMcTFsb1ZjU08xN1Z4RENtNFd1UkI5T3ZuWk1SU1RLbXNDZHQ0bUdsbkhfc0RQUkp5ekxicVpEWVI3eDMxUkR6ZmZWb0VPM3Y5cnQ2ai1RcQ?oc=5"
+          },
+          {
+            "t": "中, 美 반도체 규제 강화에 희토류 수출통제 확대 '보복' 검토…전면 금수도 거론",
+            "s": "뉴시안",
+            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5nSFlfS183d2IyalBLcVA4aDZsSmJ0bF9DMy00dnA0cTFIZ2dHLVJpX0NFWWxBNWRvTVhmUU5hdGx3cW95WVo5WXBsek1RZEZBOS1zVkRnbEYxR1pnWU5Db25abnR1WFdrQlRyVA?oc=5"
+          },
+          {
+            "t": "로이터 \"中, 美 반도체 규제 강화에 '희토류 수출통제' 보복 검토\"",
+            "s": "글로벌경제신문",
+            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5UTUdzM0VWdy1sT1RtMlpsUWhLV0R4Z19xYy16Z0d0MWR3dzNuLXhmcGduQTgxYmZrd2hzV2JXTUNZMUNjbHVPdWRqNTdHN293Z2ZST0xFTV9VNW5RLTZXTi1ON05yd2VYc08xT9IBcEFVX3lxTFB3RS1zY3RSZlhvWGFHQ2tQN0hTTnVUNFNrYmNDWlBuN3U4X0NtTnNLTmR6eGhVbnNnUXBwczhfNG85bEpqTTJobFhscVZEWU85dk5LNDZXWWNrUnBvS1QyZkgtUUtSZ1Y4OHlHSFdFbzY?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "스페이스X 엔비디아 칩 구매",
+        "easy": "스페이스X가 내년에 엔비디아 칩을 구매할 예정인데요, 그 규모가 334조원이라는 말이에요. 그렇게 큰 투자가 진행되면 관련 기술 발전에도 큰 변화가 생길 수밖에 없다는 겁니다.",
+        "score": 0.45,
+        "macro": [],
+        "n": 2,
+        "arts": [
+          {
+            "t": "NYT “스페이스X, 내년 엔비디아 칩 334조원치 구매”",
+            "s": "전자신문",
+            "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDUGNUcXdtMjI1X19pYU9oY2l4azViWjB2R0NLYlZ4Y3UwbVNKQUJ3UWlEcGRTMll0bUdybXZDbkhjbEFJMk00YnBGMmd5QQ?oc=5"
+          },
+          {
+            "t": "스페이스X, 엔비디아 칩 334조원 구매 전망",
+            "s": "경북매일",
+            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aaTFUMVpuZlVoOVQ1Q3UxRnJkQTlTbkw4RUtfVGE2aVBZWTFzNV9hdzI0UW5Ka1BDT3pLdHlDVVBYZzRta09ydkFnMTZYcDVwNF8yZHdva0hrZw?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "SK하이닉스 13.4조 펀드 출자",
+        "easy": "SK하이닉스가 HBM으로 벌어들인 돈을 AI 분야에 다시 투자하기로 했는데요, 13조4000억원 규모의 펀드 출자를 결정했다는 겁니다. 그렇게 확보된 자금이 AI와 반도체 생태계에 어떤 변화를 가져올지 주목받고 있어요.",
+        "score": 0.45,
+        "macro": [],
+        "n": 2,
+        "arts": [
+          {
+            "t": "SK하이닉스, HBM으로 번 돈 AI에 재투자…13.4조 펀드 출자",
+            "s": "한겨레",
+            "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yRlRfR2dmYUhnUFRObzJDQmZlWnNibkwwcXhGTVJJS29rUlBEajdpSkRWbWY0U25MWXFWUHFGWTRoVUxPRllNOTBqbGhmMmlrRFNqbmZXOVQzWnpjRkpJRElnbFVqc1VGdUE?oc=5"
+          },
+          {
+            "t": "SK하이닉스, 내년 AI·반도체 펀드에 13조4000억원 출자 결정",
+            "s": "한국경제 경제",
+            "u": "https://www.hankyung.com/article/2026122494857"
+          }
+        ]
+      },
+      {
+        "seat": "거시",
+        "title": "기준금리와 서울 아파트값 하락",
+        "easy": "한국은행이 기준금리를 0.75%p 인상할 경우 2년 뒤 서울 아파트값이 11.3% 하락할 수 있다는 분석을 내놓았는데요, 금리 인상이 부동산 시장에 직접적인 하방 압력으로 작용한다는 겁니다.",
+        "score": 0.15,
+        "macro": [
+          "기준금리"
+        ],
+        "n": 2,
+        "arts": [
+          {
+            "t": "한은 “올해 금리인상으로 2년뒤 서울 집값 11.3% 하락 효과”",
+            "s": "동아일보",
+            "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4waHlCWFBoWU9Yd1VwSUp4aS15ZUQ0SDFNWWpfaG1VMFlPTXlCT3A0WlRxa3dpaFYwNWw2Zi00aGdnellLTHB0c2ZmR3FVRGhWV0NxRF8wWDhYNllxUlk5bm9sVlVfajNXYWNWSUl1bk9kcnhsdmfSAWZBVV95cUxPTnRwZE55SUU0XzRzN1RxV0ZWeWZSMWF0N05tc3Z6cEMwUUNSLVhHb0hQR3N6d1dTZlpUTFJ5Q3Fud0VZNkZmNkJuMmlnUEZfZWxVc01BMExZYWxvdUlqZTQwbnpDb1E?oc=5"
+          },
+          {
+            "t": "한은, ‘기준금리 0.75%p 인상하면 서울 아파트값 2년 후 11.3% 하락’",
+            "s": "엠투데이",
+            "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02dEVST3lDamwzYm5PeFBIbHNkREdYVTZTQXgyY0NXeWZ3N04xSHZNd3NCckZPUWVXZ3Nld0RsTm1zV3FYYklrRXNGZ3RreXBKTGNVRVpaT3BsZVNwaHJkU01Kb3BRSnpiWmszeHkzQQ?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "거시",
+        "title": "“내년 증시 큰 변동성 예상… 연준 2, 3차례 금리인상은 사실상 예고”",
+        "easy": "",
+        "score": 0.1,
+        "macro": [
+          "금리",
+          "연준",
+          "증시"
+        ],
+        "n": 1,
+        "arts": [
+          {
+            "t": "“내년 증시 큰 변동성 예상… 연준 2, 3차례 금리인상은 사실상 예고”",
+            "s": "주간동아",
+            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BZ3lNZ1JhRFdfa0ktOUw4b1BjbHJNX05BVEx6VURCdDl1THdGWE1OSWxIVTFjYVlGazVuSWlFTmo0SUlhTVRWeGM0TG9DaGxiSEVmTmhvbDRwb0ZOR3dwM2VjZmhpWm1x?oc=5"
+          }
+        ]
+      }
+    ],
+    "source": "v2_secretary/결과/갱신/2026-12-24_1207.json"
+  },
   "flows": {
     "day": "2026-12-24",
     "same_day": true,
@@ -1793,14 +1962,16 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-24",
-      "start": "2026-12-24 10:22:45",
+      "start": "2026-12-24 12:07:00",
       "by": "github",
       "where": "GitHub",
-      "mode": "indicators",
-      "end": "2026-12-24 10:23:00",
-      "secs": 16,
+      "mode": "refresh",
+      "flows_retry_exit": 0,
       "indicators_refresh_exit": 0,
-      "calls": 0,
+      "end": "2026-12-24 12:09:01",
+      "secs": 121,
+      "exit": 0,
+      "calls": 2,
       "result": "ok"
     },
     "last_auto_run_source": "v2_secretary/data/auto/runs.jsonl",
@@ -23935,12 +24106,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 3번 · 장부 새 줄 16개 · 새벽: 지표 20/21 받음 · 새 줄 4개 · 못 받음: renewable_share · 22.3초",
+        "line_out": "내보냄: 오늘 받기 4번 · 장부 새 줄 17개 · 새벽: 지표 20/21 받음 · 새 줄 4개 · 못 받음: renewable_share · 22.3초",
         "metrics": {
-          "in": 3,
-          "out": 16,
+          "in": 4,
+          "out": 17,
           "calls": 0,
-          "secs": 52.5,
+          "secs": 83.5,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -24415,9 +24586,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1343초 · AI 83콜 · ok · 그 뒤 낮 갱신·지표만 4번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1343초 · AI 83콜 · ok · 그 뒤 낮 갱신·지표만 5번",
         "metrics": {
-          "in": 5,
+          "in": 6,
           "out": 1,
           "calls": 83,
           "secs": 1343.0,
