@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-25",
-  "generated_at": "2026-12-25 12:00:25",
-  "made_iso": "2026-12-25T12:00:25+09:00",
+  "generated_at": "2026-12-25 12:08:54",
+  "made_iso": "2026-12-25T12:08:54+09:00",
   "freshness": {
     "lines": [
       "모델 감시: ⚠ 우리 모델(gemini-3.1-flash-lite, gemini-3.5-flash-lite) 줄 17개 바뀜/있음 · 새 모델 이름 gemini-4-deprecated-models, gemini-decision-2, gemini-helium, gemini-live-1, gemini-live-duplex-1 · 단종·전환 말 든 줄 676개 (2026-12-21 확인 — 결과지 아래쪽)"
@@ -11,7 +11,152 @@ window.PANEL_DATA = {
     "pc_locked": "",
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
-  "refresh": {},
+  "refresh": {
+    "tag": "1206",
+    "made_iso": "2026-12-25T12:06:58+09:00",
+    "new": 184,
+    "news_new": 170,
+    "calls": 2,
+    "error": "",
+    "times": [
+      "1206"
+    ],
+    "picks": [
+      {
+        "seat": "뉴스",
+        "title": "유럽 천연가스 가격 이달 25% 급락…4개월 만에 최저",
+        "easy": "",
+        "score": 0.6,
+        "macro": [],
+        "n": 1,
+        "arts": [
+          {
+            "t": "유럽 천연가스 가격 이달 25% 급락…4개월 만에 최저",
+            "s": "한국경제",
+            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE84UVlmczJEN1BYV3ItR1J6cnlLM2p4dlRwcTcxQVVvbXFUZDdQeWdPMm5nVmRSb2FQR0ZfMjBMLW9IVHUtZUVkUWdSbEtzTXpna1Fua2pIM1c5QQ?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "미중 무역 휴전 연장",
+        "easy": "미국과 중국이 무역 휴전을 6개월 더 연장했습니다. 반도체 규제와 희토류 봉쇄로 이어지던 전면전이 붕괴될 가능성도 있다는 전망이 나왔다는 겁니다.",
+        "score": 0.45,
+        "macro": [],
+        "n": 2,
+        "arts": [
+          {
+            "t": "미중, 무역휴전 6개월 연장…'반도체-희토류' 전면전시 붕괴 가능성도",
+            "s": "뉴시스",
+            "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IOS1OZEJCbU44SmpEQzZaSDR1YkF4SF9uNlQ1M1FoZmpRVGpEZGwxYnMyc3pzYXZMQ0hVOHNKQ2N2c0pGLV9hNUo4Z0U2ZS1yeXhnb1pfVmJwQmU2bjAtVtIBeEFVX3lxTE1odFVHUUpJcUloSmo1R1FaX1RQOVBWZnR4TjJwb2R3em5hdE5IMGk2Wlc5NU1wVUZqZlZ3VzN2V05WLUdDaXlkNHdCZnFYX2R1U2Nud2UwN3IwWDBDaFNLeEJiVnZZNEg0TklfN3FMcnZJM1JxNUVwSA?oc=5"
+          },
+          {
+            "t": "\"6개월 더\" 美·中 5번째 무역 휴전",
+            "s": "조선일보",
+            "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZGZEVGdnUkF1OVVCVGZidWlLMnhacUhXNGtLNGhqU2NSUXJvdzRWb3hodFVBSlBIdlI5TzlnVEEyNlNWUk5LSGtvWHdtM0dmMTQyRlQyQ0psSjIwcHhBai15b0xzSHVKRVh3V2dqaUJZMHFjRTRvOFUzOG5Nak5pRnFreEdqc0NxUEFDcmZzcDNqY0h3TWg0Nk5BNklFdw?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "엔비디아 대중 수출통제법",
+        "easy": "도널드 트럼프 미국 대통령이 대중국 반도체 수출통제법에 거부권을 행사하지 않고 서명하겠다고 밝혔습니다. 이에 중국은 단호히 대응하겠다고 나섰다는 말이에요.",
+        "score": 0.45,
+        "macro": [],
+        "n": 2,
+        "arts": [
+          {
+            "t": "트럼프, \"대중 반도체 수출통제법 서명할 것\"…中 “단호히 대응”",
+            "s": "SPN 서울평양뉴스",
+            "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1mNmUwTklYU0k4WmlQOTRoTndxWFdEWkluZ1lScnNqYzUtSmY1bDJnVndWRjVnTjVzSVlnaTc0alBDbHhtaFkwNW1OMUJramR3Uk9ucUNRTlFQbk4tUEpDWlF4dlAxR0RRX01v?oc=5"
+          },
+          {
+            "t": "트럼프, 대중 반도체 수출통제법 “거부권 행사 않고 서명할 것”",
+            "s": "전자신문",
+            "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4tOVJKQUlmWlAxeTE0aGNyNVFJcXNYQXNUN2d5TW5oVnFnQnZEcTFsUEZjRlc1U3NNUktqQUg4RnJRZTg4RTE5X1dVNDJJQQ?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "K배터리 ESS·LFP 전환",
+        "easy": "삼성SDI, SK온, LG엔솔 등 국내 배터리 3사가 ESS로 버티고 LFP로 바꾸는 총력전에 나섰습니다. 북미 ESS 영토 확보를 위해 외주생산을 병행하며 시장을 파고들고 있다는 말이에요.",
+        "score": 0.45,
+        "macro": [],
+        "n": 2,
+        "arts": [
+          {
+            "t": "K배터리, ESS로 버티고 LFP로 바꾼다…삼성SDI·SK온·LG엔솔 총력전",
+            "s": "파이낸셜포스트",
+            "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pYlVxS3VuUGozbEc1OVdlWjhCQVdxMEZlZ1NnOVZEVVMtd2hPZU5rdTBKalRGUU1OQVZDZVN6NFJ0U0FmTk5iajNJcFkyMGJXX3c4N0kxVXhkS19YU0tQS3NxMUNEY0dVUy1UVWFoeXc5Um50?oc=5"
+          },
+          {
+            "t": "K배터리, ESS로 버티고 LFP로 바꾼다…삼성SDI·SK온·LG엔솔 총력전",
+            "s": "인베스팅 주식",
+            "u": "https://kr.investing.com/news/stock-market-news/article-2219003"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "미국 대중국 변압기 수입 금지",
+        "easy": "미국이 중국과 러시아산 변압기 수입 금지를 추진하고 나섰습니다. 이로 인해 한국 전력기기 업체들이 반사이익을 볼 수 있을지 주목된다는 겁니다.",
+        "score": 0.45,
+        "macro": [],
+        "n": 2,
+        "arts": [
+          {
+            "t": "美, 中·러 변압기 수입 금지 추진…韓전력기기 반사이익 볼까",
+            "s": "www.edaily.co.kr",
+            "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95WFYwYVE5eFlJRzh3dm56RUtNN2pGbFUxSXBIaGFRUVVWcTQwQ01HaUhaQkdXcGFDMEs3bWRHU19ZNWdGdnMyenR4YWNfVHdfeWlaenVFektZV0lWSWdxLXkwWm02UkRHTVp3?oc=5"
+          },
+          {
+            "t": "미국은 장비 막고 중국은 희토류 조이나…삼전닉스 시험대",
+            "s": "파이낸셜포스트",
+            "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE12VjgyaS1WT2c1U1hYUnJVcXFXWTZuNDJfWF93THZuV2kzWWxqb01vTUdsT3VTbU9wUVdMTHlheEpOZ0RaQlZULS1wMndjd0JtTFlRZWx5b1Zsem5HZWNiVnk0TGNFRk00cWlPNXFZektRbTdp?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "거시",
+        "title": "월가 “미 연준 내년 1월 금리 인상” 예상…한은에도 압박요인 될 듯",
+        "easy": "",
+        "score": 0.1,
+        "macro": [
+          "금리",
+          "연준",
+          "한은"
+        ],
+        "n": 1,
+        "arts": [
+          {
+            "t": "월가 “미 연준 내년 1월 금리 인상” 예상…한은에도 압박요인 될 듯",
+            "s": "한겨레",
+            "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE11NjB0NEdobHBYSVBHNDl0MjJyUlNzSE9WbXBLS0tqSm5wNzh5MlV1RXJUNTMxbWdxU3VBTUZ2cWRLSWlER2hFT29tdldHTkFZc1djOHdTTXhnOVZtUVpWa3B2VGJoMkJOMmJ5bjhHakZsQQ?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "거시",
+        "title": "내년 美증시 전망 엇갈려…AI 투자·금리 향방이 변수",
+        "easy": "",
+        "score": 0.1,
+        "macro": [
+          "금리",
+          "증시"
+        ],
+        "n": 1,
+        "arts": [
+          {
+            "t": "내년 美증시 전망 엇갈려…AI 투자·금리 향방이 변수",
+            "s": "서울경제TV",
+            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4a1hoWmJrT0xKTTA5WGhQWnlYM3hqNEdybkdpZUd4aXpWa2xnVWJPU2VRclZ0UVlXRGRnWXo0aHFjcXV3R0dJQWpKa05hMkptbUFVd0RROHo0eEhxLVA2T0ttTTE?oc=5"
+          }
+        ]
+      }
+    ],
+    "source": "v2_secretary/결과/갱신/2026-12-25_1206.json"
+  },
   "flows": {
     "day": "2026-12-25",
     "same_day": true,
@@ -1891,14 +2036,16 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-25",
-      "start": "2026-12-25 12:00:09",
+      "start": "2026-12-25 12:06:57",
       "by": "github",
       "where": "GitHub",
-      "mode": "indicators",
-      "end": "2026-12-25 12:00:25",
-      "secs": 16,
+      "mode": "refresh",
+      "flows_retry_exit": 0,
       "indicators_refresh_exit": 0,
-      "calls": 0,
+      "end": "2026-12-25 12:08:54",
+      "secs": 117,
+      "exit": 0,
+      "calls": 3,
       "result": "ok"
     },
     "last_auto_run_source": "v2_secretary/data/auto/runs.jsonl",
@@ -21987,12 +22134,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 4번 · 장부 새 줄 16개 · 새벽: 지표 21/21 받음 · 새 줄 13개 · 19.7초",
+        "line_out": "내보냄: 오늘 받기 5번 · 장부 새 줄 16개 · 새벽: 지표 21/21 받음 · 새 줄 13개 · 19.7초",
         "metrics": {
-          "in": 4,
+          "in": 5,
           "out": 16,
           "calls": 0,
-          "secs": 84.8,
+          "secs": 108.6,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -22467,9 +22614,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 711초 · AI 68콜 · ok · 그 뒤 낮 갱신·지표만 3번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 711초 · AI 68콜 · ok · 그 뒤 낮 갱신·지표만 4번",
         "metrics": {
-          "in": 4,
+          "in": 5,
           "out": 1,
           "calls": 68,
           "secs": 711.0,
