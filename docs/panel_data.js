@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-25",
-  "generated_at": "2026-12-25 16:08:14",
-  "made_iso": "2026-12-25T16:08:14+09:00",
+  "generated_at": "2026-12-25 21:11:12",
+  "made_iso": "2026-12-25T21:11:12+09:00",
   "freshness": {
     "lines": [
       "모델 감시: ⚠ 우리 모델(gemini-3.1-flash-lite, gemini-3.5-flash-lite) 줄 17개 바뀜/있음 · 새 모델 이름 gemini-4-deprecated-models, gemini-decision-2, gemini-helium, gemini-live-1, gemini-live-duplex-1 · 단종·전환 말 든 줄 676개 (2026-12-21 확인 — 결과지 아래쪽)"
@@ -12,89 +12,40 @@ window.PANEL_DATA = {
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
   "refresh": {
-    "tag": "1606",
-    "made_iso": "2026-12-25T16:06:31+09:00",
-    "new": 302,
-    "news_new": 221,
+    "tag": "2109",
+    "made_iso": "2026-12-25T21:09:07+09:00",
+    "new": 352,
+    "news_new": 264,
     "calls": 2,
     "error": "",
     "times": [
       "1206",
-      "1606"
+      "1606",
+      "2109"
     ],
     "picks": [
       {
         "seat": "뉴스",
-        "title": "엔비디아의 대규모 투자와 행보",
-        "easy": "인공지능 반도체 기업 엔비디아가 올해 93조 원 규모의 투자를 단행했습니다. 다만 내년에는 투자 속도를 조절할 것이라는 전망이 나오는데요. 최근에는 고객사에 1년 외상 거래를 제안하는 등 이례적인 행보를 보이기도 했습니다.",
-        "score": 0.6,
-        "macro": [],
-        "n": 9,
-        "arts": [
-          {
-            "t": "돈 퍼줘도 못 사던 GPU, 이젠 1년 외상까지? … 엔비디아가 삼전닉스에 던진 ‘경고’",
-            "s": "매일경제",
-            "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0wNkFjMXFhY0djV2JkaHBUQkg4WWVSM0M2NFZlakV5QXVidnRfaXhxX0VKdHpSTm85MjhVTjBxbTlybFRjckRHaFY2ekE3alg3d2lCbg?oc=5"
-          },
-          {
-            "t": "엔비디아 올해 93조원 투자…내년에는 줄어드나",
-            "s": "연합뉴스",
-            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93emdjX21FOEtxOTFaejVwMjV6eGhJaGV3eWZrbWRGczRrbWJHbHRFZ2Qtb3lmVFBOS0NDaTVzYkZrVUZsNENDVnNQOEFENjBHVzFMZkppYWhuVlnSAWBBVV95cUxOZkhaODVQRzRzSXJKTUxWeEdBb3lHYTQtMnJwdHhQWWpidi03akQ2bFBxUk80VkN4RVRid21ZNk5xUUlybTNyTlBrTHNUTmxkMjFFLVZBQmVZWW9kVGI5ano?oc=5"
-          },
-          {
-            "t": "'엔비디아 VIP' 스페이스X에 파격 혜택...\"내년엔 칩 335조원 산다\"",
-            "s": "머니투데이",
-            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zRXQ3NnpJX0I1V0UzN1RkVE1UQTZGdW1UbmxxbDNfWlp3eF9NUGFFUTJWUDk4aUVfWk5fTkFiLThyU0UyUmxRMldtSWlER2paMnlvTkpBbU43UUs0OTBfcnZidGdOcnJi0gFuQVVfeXFMUE5CM212eFZuUjRsNy02eVVwZERSSHlTZXduRzJabkphVlIwQUJFbldkbWhIYzR0bkJCN1JPY044RUpBU1dramtqVldwV1VoWWJFQTdyZ3ZtZzNNOUdLS3k0MHFlTl9Id0tabnVqZlE?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "미국 대중 반도체 수출통제법",
-        "easy": "트럼프 미국 대통령이 대중 반도체 수출통제법에 서명할 예정입니다. 이에 중국은 희토류 수출 봉쇄 등 단호한 대응을 검토하고 있는데요. 이로 인해 반도체 업계의 불확실성이 커진 상황입니다.",
-        "score": 0.6,
-        "macro": [],
-        "n": 7,
-        "arts": [
-          {
-            "t": "미국 반도체 수출 규제에 보복 우려…중국 희토류주 급등",
-            "s": "인베스팅 주식",
-            "u": "https://kr.investing.com/news/stock-market-news/article-2219025"
-          },
-          {
-            "t": "트럼프 “관세 확전 없다”…中은 반도체 규제에 희토류 봉쇄 검토",
-            "s": "OBC 뉴스",
-            "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pZFpXNmdkeEVQUkRaZ196Qm9oNThsVGlPMjM0RTMtQ2RCS3dhV1NGdG1KSVJPMmhkQWRZelJBYzRqOHdRMFdVTWkzWXUyRmN6U1B4NENRWkZ2SkVWWDlFOE9TeURjN1dGU0E?oc=5"
-          },
-          {
-            "t": "트럼프, AI 반도체 수출통제법 서명 예정… 중국은 희토류 보복 검토",
-            "s": "CEO Economy",
-            "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTE9nNlN6WlduS1dkSUtKR1N0VW81TXBTNkRob1JwdDFqVUI5amFobjVYQmlNMXZFQVY1a1dJdzRSWThvWDNoSHloRW5WbHNNVEhJQWY4ZzZOVXJFeEZhQWZVSjFkVE9oSzRsemJVTGFJb1RJQy05V0JuUE5SVUFUZFdUdGZjeWkwQWFuVFpUVmtmamhmZGo1QWdUa195LV91eFNxdlp2by0?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "한전 전기요금 인상 및 부채 문제",
-        "easy": "한국전력의 부채가 210조 원에 육박하면서 정부가 4년 만에 주택용 전기요금 인상을 검토하고 있습니다. 다만 자영업자가 사용하는 일반용 전기요금은 인상 대상에서 제외될 것으로 보입니다.",
+        "title": "미 대중 반도체 수출통제 현대화법",
+        "easy": "미국 의회에서 만장일치로 통과된 수출통제 현대화법에 대해 트럼프 대통령이 거부권을 행사하지 않고 서명할 예정이라는 소식이 전해졌습니다. 이게 뭔 소리냐면 중국을 겨냥한 반도체 규제가 더 강력해진다는 말이에요. 그 장점은 미국의 기술 패권을 지키는 거지만, 단점은 중국의 희토류 보복 우려로 국내 반도체주가 주춤하는 등 무역전쟁 불화가 재점화될 수도 있다는 겁니다.",
         "score": 0.6,
         "macro": [],
         "n": 5,
         "arts": [
           {
-            "t": "한전 빚 210조 육박…정부, 4년 만에 주택용 전기료 인상 시동",
-            "s": "매일경제",
-            "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE02RV93c3NSc00xR1NaMERKQjhxanVlcmVVZFczbzdQakViMHJQeVFDMlM3TkFBQzhicDFrRXJpd0lRcnN4VmhPMmR2Vk8zSDlhTW1ZNA?oc=5"
+            "t": "트럼프, AI 반도체 수출통제법 서명 예정… 중국은 희토류 보복 검토",
+            "s": "CEO Economy",
+            "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTE9nNlN6WlduS1dkSUtKR1N0VW81TXBTNkRob1JwdDFqVUI5amFobjVYQmlNMXZFQVY1a1dJdzRSWThvWDNoSHloRW5WbHNNVEhJQWY4ZzZOVXJFeEZhQWZVSjFkVE9oSzRsemJVTGFJb1RJQy05V0JuUE5SVUFUZFdUdGZjeWkwQWFuVFpUVmtmamhmZGo1QWdUa195LV91eFNxdlp2by0?oc=5"
           },
           {
-            "t": "‘209조 부채’에 짓눌린 한전…전기요금 동결에 ‘전전긍긍’",
-            "s": "문화일보",
-            "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE03TEV3bXpVVG5HVzlaQ3RZbDB0Q2JaNkdVS3pMM2dzS2FWTG10T3VIWjNqWkVjSmRqUDhFczBDa1ZHdlBaSmNMaWF5djVmS2do?oc=5"
+            "t": "트럼프, 대중 반도체 수출통제법 “거부권 행사 않고 서명할 것”",
+            "s": "전자신문",
+            "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4tOVJKQUlmWlAxeTE0aGNyNVFJcXNYQXNUN2d5TW5oVnFnQnZEcTFsUEZjRlc1U3NNUktqQUg4RnJRZTg4RTE5X1dVNDJJQQ?oc=5"
           },
           {
-            "t": "[이주의 키워드] 전기요금 동결",
-            "s": "시사저널",
-            "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBYMGJuTFlqVmVYVy04UzdiVHl2MmZ1dE91Y04tQVhEcVBHMXBEbzlkbDl0cWlzWkJUMGxQNHhUT0hITDl6TFRZcVU4dWRGRWNJOUxsY0xiZlVDQzFGN1dwVFp2OXo1THlRMzZWNE84b9IBc0FVX3lxTE5jSFRvTkN5SkQ3WW91Z3ByTGgxZ1dIbFdhQllCcm1XM3dWeVc5R2l0U0o5MlJUX0ZPeGE2N3ZOSXZYSlZWWGl1Y0NwZ2dkSjZhVE9PSVVaNEw5eWVPSHJQMVRxUkt5akRVTDdzQ0lZcFNsZDg?oc=5"
+            "t": "트럼프 '수출통제현대화법' 서명 예고…미중 반도체·희토류 정면 충돌",
+            "s": "시사프리즘",
+            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0MzljeF9EaUFCV0xkc0hhUk1VY3VWUjNZM0xpa0EyX0c3MTBnWDhCYVpRNjd3WU45OXhCbWZLU3ZlNjVub2w2T3I5RlNnTG8wc2xNQTRwWlM0MV8xekkxS0xOVFFBcWJf?oc=5"
           }
         ]
       },
@@ -115,48 +66,51 @@ window.PANEL_DATA = {
       },
       {
         "seat": "뉴스",
-        "title": "SK하이닉스 AI 생태계 투자",
-        "easy": "SK하이닉스가 AI와 반도체 펀드에 13.4조 원을 출자하며 생태계 확장에 나섰습니다. 반도체 호황으로 번 돈을 다시 AI 분야에 베팅하는 셈인데요. 외신들도 이러한 대규모 투자 행보에 주목하고 있습니다.",
+        "title": "엔비디아 1년 외상 공급 경고",
+        "easy": "인공지능 반도체의 제왕 엔비디아가 선금을 쥐여줘도 구하기 힘들었던 GPU를 삼성전자와 SK하이닉스 등에 1년 외상으로 던지는 기묘한 행보를 보이고 있습니다. 이게 뭔 소리냐면 공급 부족 시대가 지나고 시장에 변화가 생겼다는 말이에요. 쉽게 말하면 빅테크의 투자 흐름이 달라지면서 반도체 업계에 경고음을 울린 셈이에요.",
         "score": 0.45,
         "macro": [],
         "n": 2,
         "arts": [
           {
-            "t": "SK하이닉스, AI·반도체 펀드에 13.4조원 출자… HBM 넘어 AI 생태계 투자 확대",
-            "s": "테크데일리",
-            "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1DMi1pNXR6TTdZb2dlczBobndlck5tQmNIaUMybzBtV0FPVHUzb0FTNHhuUGRUNTRwb2dtdC1veU5KZkxmS3ppTnpyVUl4eGhFXzhMZ3FsaXFGMnBtWW9leVpRLTlFOW9vRlFoNGNn0gFyQVVfeXFMUDZzSU40WXZ1UDFRNGxLWGFidkw0TkZzeWcyRnR0NGJ3aEJQN2dxWTlrckZuenVleXk1V0JZNE5FTFRYWEp0X3pneXJUQXdvbnlTbmYxMXpDdHczYjlhczI2UnFyS2U1SzBLemF3NUVTVWVB?oc=5"
+            "t": "돈 퍼줘도 못 사던 GPU, 이젠 1년 외상까지? … 엔비디아가 삼전닉스에 던진 ‘경고’",
+            "s": "매일경제",
+            "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0wNkFjMXFhY0djV2JkaHBUQkg4WWVSM0M2NFZlakV5QXVidnRfaXhxX0VKdHpSTm85MjhVTjBxbTlybFRjckRHaFY2ekE3alg3d2lCbg?oc=5"
           },
           {
-            "t": "반도체로 번 돈 다시 AI에 베팅 … 외신도 SK하이닉스 '13조원 투자' 주목",
-            "s": "뉴데일리 경제",
-            "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Zd3NMcWRlTUVrQXo5M2FOcjgzQlpZTUEyNlFuVTgxMlQzVHJvS01fNTkwRDNhYzJwaWdVRGM4T0NvQm5vMkpnLTJVcHViUEl3UWtPNFJNU1JwRVBYcDRiSnotQ3Y1Y2piekVEakNyVHpLakVnRm5ndTdlQdIBgAFBVV95cUxPNFVac0NiTXpidlVBQUxhNGxSWDQ3eXhZVTFmckVTa0pVV2dZclI5LTZQOW5haHdOY0lTcGdaVnY5clpNTWJUcTJwVWNnN2lmRUJENHVIZVJqSVdMcEEzUVczNUNpeWt1UzlfSUpzOTRsa3hOV2ZDcVJuUU82QUFoMA?oc=5"
+            "t": "돈 퍼줘도 못 사던 GPU, 이젠 1년 외상까지? … 엔비디아가 삼전닉스에 던진 ‘경고’",
+            "s": "매일경제 경제",
+            "u": "https://www.mk.co.kr/news/economy/12242401"
           }
         ]
       },
       {
-        "seat": "거시",
-        "title": "내년 미국 증시 전망",
-        "easy": "월가에서 내년 미국 증시 전망이 극과 극으로 갈리고 있습니다. AI 투자 수익성과 금리 향방이 최대 변수로 꼽히는데, 금융위기 이후 가장 큰 격차를 보이고 있습니다.",
-        "score": 0.25,
-        "macro": [
-          "증시"
-        ],
-        "n": 4,
+        "seat": "뉴스",
+        "title": "'엔비디아 VIP' 스페이스X에 파격 혜택...\"내년엔 칩 335조원 산다\"",
+        "easy": "",
+        "score": 0.4,
+        "macro": [],
+        "n": 1,
         "arts": [
           {
-            "t": "내년 美증시 전망 엇갈려…AI 투자·금리 향방이 변수",
-            "s": "서울경제TV",
-            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4a1hoWmJrT0xKTTA5WGhQWnlYM3hqNEdybkdpZUd4aXpWa2xnVWJPU2VRclZ0UVlXRGRnWXo0aHFjcXV3R0dJQWpKa05hMkptbUFVd0RROHo0eEhxLVA2T0ttTTE?oc=5"
-          },
+            "t": "'엔비디아 VIP' 스페이스X에 파격 혜택...\"내년엔 칩 335조원 산다\"",
+            "s": "머니투데이",
+            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zRXQ3NnpJX0I1V0UzN1RkVE1UQTZGdW1UbmxxbDNfWlp3eF9NUGFFUTJWUDk4aUVfWk5fTkFiLThyU0UyUmxRMldtSWlER2paMnlvTkpBbU43UUs0OTBfcnZidGdOcnJi0gFuQVVfeXFMUE5CM212eFZuUjRsNy02eVVwZERSSHlTZXduRzJabkphVlIwQUJFbldkbWhIYzR0bkJCN1JPY044RUpBU1dramtqVldwV1VoWWJFQTdyZ3ZtZzNNOUdLS3k0MHFlTl9Id0tabnVqZlE?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "엔비디아 신용등급 강등 후폭풍…노텔 뒤 밟나",
+        "easy": "",
+        "score": 0.4,
+        "macro": [],
+        "n": 1,
+        "arts": [
           {
-            "t": "내년 美증시 전망 '극과 극'…격차 금융위기 이후 두번째",
-            "s": "연합뉴스",
-            "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZT1F5amJ3U29XZVItb2swWmw4VEVENWdCd2RLTVIwRmd4RWJLUDA5UUIwTm5taF81cVprMm5WZmFIR2FLc2V1d01NbUtwT2ZXQ0pCYWVJVk5RQjN6X3gzbtIBYEFVX3lxTE1ZT1F5amJ3U29XZVItb2swWmw4VEVENWdCd2RLTVIwRmd4RWJLUDA5UUIwTm5taF81cVprMm5WZmFIR2FLc2V1d01NbUtwT2ZXQ0pCYWVJVk5RQjN6X3gzbg?oc=5"
-          },
-          {
-            "t": "월가, 내년 美 증시 전망 극과 극...AI 투자·금리 향방이 최대 변수",
-            "s": "M이코노미뉴스",
-            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9GV0NaZGVFZVkweGt2RFV0YmUwQ3RKeDhmUVlIOENNbnNNNWcyWGNOSzVsVzN0d3hyUTZXd0Yzb0ZXTEZ6U1FVOGkzaWFRZW5nQy1IY0FVLUtEenM3VE83Zk9VblBGeDQ?oc=5"
+            "t": "엔비디아 신용등급 강등 후폭풍…노텔 뒤 밟나",
+            "s": "포춘코리아",
+            "u": "https://news.google.com/rss/articles/CBMickFVX3lxTFA2eUZvdmEtTHBrQmppeXhsMGJzTDVkZHNHRkI2dlJmejNiWTJadTZFM1FISVF5V1FuVW5BX2NLQTNoR082Y0NXSFdWc3J1ci14dDhiRGc1WFNfUm1JX0R2Rzh3VzZERG9PMVJuLUNodTZEUdIBdkFVX3lxTE8xR0NjZkpPeENnWGw1OGlQNFR1QVY3ek80SmxhbnhubVZxdnpJTHpfYW0tZFp0TkMtMHZPcG1DSmNKSWdIVkFmXzdiN0tmVkJ4TGtOenJQbzlpczFPSTZTcDZfMkdLd3JHQnpaNjIwekd4RWFlVXc?oc=5"
           }
         ]
       },
@@ -179,9 +133,28 @@ window.PANEL_DATA = {
             "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xSjlER3g1NlptRXVyRzlVR1B6ejQ0QmxIRG0xUFJyVUZhdHJZcGNYalhtM0kxV2swQXR4ZjFBN1d2YURRMDVRZFZmQk1pWXV4NkxTdFRmdmNqRURFLXpJdQ?oc=5"
           }
         ]
+      },
+      {
+        "seat": "거시",
+        "title": "[금리·물가 예측] 근원 PCE 3년 최고…연준 3연속 인상 57%, 하루 7%p↑",
+        "easy": "",
+        "score": 0.1,
+        "macro": [
+          "금리",
+          "물가",
+          "연준"
+        ],
+        "n": 1,
+        "arts": [
+          {
+            "t": "[금리·물가 예측] 근원 PCE 3년 최고…연준 3연속 인상 57%, 하루 7%p↑",
+            "s": "코인리더스",
+            "u": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5rWUdRZ1BMdDVhZDZsZWNPS0dJc3lzaEc3bUhUekVjaTFNbnRtSk9FMUZjNGIwdHdNRVZ0bEJkejlPRVFDUDFqdWxn?oc=5"
+          }
+        ]
       }
     ],
-    "source": "v2_secretary/결과/갱신/2026-12-25_1606.json"
+    "source": "v2_secretary/결과/갱신/2026-12-25_2109.json"
   },
   "flows": {
     "day": "2026-12-25",
@@ -2065,16 +2038,16 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-25",
-      "start": "2026-12-25 16:06:31",
+      "start": "2026-12-25 21:09:07",
       "by": "github",
       "where": "GitHub",
       "mode": "refresh",
       "flows_retry_exit": 0,
       "indicators_refresh_exit": 0,
-      "end": "2026-12-25 16:08:14",
-      "secs": 103,
+      "end": "2026-12-25 21:11:11",
+      "secs": 125,
       "exit": 0,
-      "calls": 3,
+      "calls": 2,
       "result": "ok"
     },
     "last_auto_run_source": "v2_secretary/data/auto/runs.jsonl",
@@ -26100,12 +26073,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 6번 · 장부 새 줄 16개 · 새벽: 지표 21/21 받음 · 새 줄 13개 · 19.7초",
+        "line_out": "내보냄: 오늘 받기 7번 · 장부 새 줄 16개 · 새벽: 지표 21/21 받음 · 새 줄 13개 · 19.7초",
         "metrics": {
-          "in": 6,
+          "in": 7,
           "out": 16,
           "calls": 0,
-          "secs": 123.7,
+          "secs": 147.7,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -26580,9 +26553,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 711초 · AI 68콜 · ok · 그 뒤 낮 갱신·지표만 5번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 711초 · AI 68콜 · ok · 그 뒤 낮 갱신·지표만 6번",
         "metrics": {
-          "in": 6,
+          "in": 7,
           "out": 1,
           "calls": 68,
           "secs": 711.0,
