@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-26",
-  "generated_at": "2026-12-26 15:43:09",
-  "made_iso": "2026-12-26T15:43:09+09:00",
+  "generated_at": "2026-12-26 16:08:20",
+  "made_iso": "2026-12-26T16:08:20+09:00",
   "freshness": {
     "lines": [
       "모델 감시: ⚠ 우리 모델(gemini-3.1-flash-lite, gemini-3.5-flash-lite) 줄 17개 바뀜/있음 · 새 모델 이름 gemini-4-deprecated-models, gemini-decision-2, gemini-helium, gemini-live-1, gemini-live-duplex-1 · 단종·전환 말 든 줄 676개 (2026-12-21 확인 — 결과지 아래쪽)"
@@ -12,41 +12,17 @@ window.PANEL_DATA = {
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
   "refresh": {
-    "tag": "1207",
-    "made_iso": "2026-12-26T12:07:00+09:00",
-    "new": 132,
-    "news_new": 130,
+    "tag": "1606",
+    "made_iso": "2026-12-26T16:06:32+09:00",
+    "new": 174,
+    "news_new": 170,
     "calls": 2,
     "error": "",
     "times": [
-      "1207"
+      "1207",
+      "1606"
     ],
     "picks": [
-      {
-        "seat": "뉴스",
-        "title": "미·중 무역 휴전 6개월 연장",
-        "easy": "미국과 중국이 반도체와 희토류를 둘러싼 갈등 속에서도 무역 휴전을 6개월 더 연장하기로 합의했습니다. 다만 양국 간의 반도체 수출 통제와 희토류 보복 조치 등 패권 전쟁은 여전히 살얼음판을 걷는 상황이라는 평가가 나옵니다.",
-        "score": 0.6,
-        "macro": [],
-        "n": 5,
-        "arts": [
-          {
-            "t": "美中, 무역 휴전 6개월 연장… 반도체·희토류 갈등은 '아슬아슬'",
-            "s": "한국일보",
-            "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBEZHZ3NzczRjNxbzdmUHR5cnpFc2t2S2hyT3p6Z25kdk9hNGxmdEdicEhyMjBrbUZpRHZ3S2F0bFEtTXlHQzF3VHJjODNhaUwzd0pGRzRlM19WdHJ4RDhCVDZPdHdRblZZXzd1T0dB0gFzQVVfeXFMTnd5RllCZjAtZlB1RGZIZDU3STRGWExYNW9WRlJYWWpod0h4eEFRLURiU0pCRkJVbzJJOXhweUEyQ241NmM4TjFmMVJKYVZGcjRkSFN5QXJCVVRMZUJmY3p4a3paZnYtS2lVNFVaeEYtNG96cw?oc=5"
-          },
-          {
-            "t": "미국, 중국과 무역 휴전 6개월 연장 합의…반도체주 상승",
-            "s": "매일신문",
-            "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9PN3pqR2x2VkhtaHJkYlltTGJyQk9nWXd0b2VvU0hfbTIwMExLU1V1N1BzNVRXaTk4U1M1QVRHeGJBckNFNXBuU0ZqRmFONjVWeFFaTmVxcmE2THd3azJPMEpn?oc=5"
-          },
-          {
-            "t": "미중, 반도체 갈등에도 무역휴전 6개월 연장 합의",
-            "s": "블로터",
-            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE12QTVzdldIUFA1VjBKeWVhY3JYVmtRZ0djTEFMUXZVLWlRMTZucEhwOUx5UkxFR1FydjdTbktDVHZOak1yOHdNZlVoU01MRFE4NTI1T3MxM3k2bm9UR0dRbms5N2lRZVdx0gFsQVVfeXFMTzJNODhmWWNEOWFEa29MQmN5aXRHcUJMWlU2S1FBeFM2RUdVR1V6VmtFTHc1TW5IZTYxaVBmdUxidFhfODJGeUU1ei1hMXZkdFFrTVlDb0RJdG5FZEhCb2Y5MVdZZDFNRmkwazM3?oc=5"
-          }
-        ]
-      },
       {
         "seat": "뉴스",
         "title": "[2026 키워드-원전] 본계약 문턱 못 넘은 '르네상스', LNG·복합화력이 수주 보완",
@@ -64,12 +40,42 @@ window.PANEL_DATA = {
       },
       {
         "seat": "뉴스",
-        "title": "산업용 전기요금 지역별 차등 적용",
-        "easy": "산업용 전기요금을 지역별로 다르게 적용하는 제도가 시행됩니다. 서울은 그대로 유지하되 남부권은 16.4원, 충남은 최대 13.5원까지 인하하는 등 지역별로 요금 격차가 발생하게 됩니다.",
-        "score": 0.45,
+        "title": "미중 무역 휴전 연장과 반도체 갈등",
+        "easy": "트럼프와 시진핑이 미·중 무역 휴전을 6개월 연장하기로 합의했는데요, 관세전쟁은 멈췄지만 곧바로 반도체 수출통제법에 서명하면서 반도체 전쟁은 계속 이어지고 있다는 말이에요. 이 때문에 삼성전자와 SK하이닉스 같은 국내 기업들의 주가 불확실성이 여전하다는 겁니다.",
+        "score": 0.55,
         "macro": [],
-        "n": 2,
+        "n": 4,
         "arts": [
+          {
+            "t": "관세전쟁 멈췄지만 반도체 전쟁 계속…'삼전닉스' 주가 불확실성 여전",
+            "s": "뉴스1",
+            "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YY1gzeUI3b001Sk1XQkFlaFhRSERnVlF1UENRVFU4QnBmbmVuZGZKVXFOTzBYWmM1Rng5Q0ZtbjN6cHJMRDJHRnlzeGlLZmJydGlNajFKQVMzYl9aYjZr?oc=5"
+          },
+          {
+            "t": "트럼프·시진핑, 미·중 무역 휴전 6개월 연장",
+            "s": "포춘코리아",
+            "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zZE5DenRuSEZNVHpsX3ktRGRzekY1TlNweV9leXEydl9neVVPb2xwMDBsbjhKNVJPMVBhRnd0Zjk3MEc2ZFJQck9lX0NiVkZWNnFlaFNQTzNGUjRTRkgwekEzU0ZSSVN2OW9nRlhEOXotRmdNZ2fSAXZBVV95cUxPc2ROQ3p0bkhGTVR6bF95LURkc3pGNU5TcHlfZXlxMnZfZ3lVT29scDAwbG44SjVSTzFQYUZ3dGY5NzBHNmRSUHJPZV9DYlZGVjZxZWhTUE8zRlI0U0ZIMHpBM1NGUklTdjlvZ0ZYRDl6LUZnTWdn?oc=5"
+          },
+          {
+            "t": "[김대호 진단] 휴전 하룻만에...트럼프 반도체 수출통제법 서명",
+            "s": "글로벌이코노믹",
+            "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNak9VYV9GZzFHZ3VXR0JUT0VRdEpPbDRVaFhIeldTT3JuS2Z2Y0I0WDlwM2dvR2dSNFVwMVhabV9nRkNQX3Q2WUVYakNMT2F2SnJUWDZnX2hxYWh5bzBtemZsM0JSQUh6WmlheGFDb2pkSmdqSzNlc3JBTjY0ZlowamFxREg?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "산업용 전기요금 지역별 차등",
+        "easy": "산업용 전기요금의 지역별 차등 제도가 시행되면서 공청회 때보다 인하폭이 줄었는데요, 서울은 그대로 두고 남부권은 16.4원 낮추는 등 11개 지역별로 다르게 적용된다는 말이에요. 지방의 부담을 덜어주겠다는 취지인데, 수도권은 거의 그대로 유지된다는 겁니다.",
+        "score": 0.5,
+        "macro": [],
+        "n": 3,
+        "arts": [
+          {
+            "t": "산업용 전기요금 지역별 차등, 공청회 때보다 인하폭 줄었다…수도권은 거의 그대로",
+            "s": "데일리환경",
+            "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5qUHFCc2JPVWNsUWtfcmttZnhaMVRtRFJOZWdQRUZFTFJxaHZWRVRUbTI3bzM0X0JtV2tOVkRTU3RTMU9xMFVLeUdzUTJDOUwyMUJ1VE1EVDhlRl9LVHoxbGg0VQ?oc=5"
+          },
           {
             "t": "서울은 그대로, 남부권은 16.4원 낮춘다… 산업용 전기요금 11개 지역 차등",
             "s": "이뉴스코리아",
@@ -84,81 +90,64 @@ window.PANEL_DATA = {
       },
       {
         "seat": "뉴스",
-        "title": "트럼프 '칩 통제법' 서명에 삼성전자 배당락까지[다음주 주요변수 미리보기]",
-        "easy": "",
-        "score": 0.4,
+        "title": "미국발 반도체 규제와 K반도체 영향",
+        "easy": "미국이 중국을 겨냥해 칩 통제법에 서명하면서 한국 반도체 산업까지 함께 겨누는 모양새가 됐는데요, 이로 인해 삼성전자 배당락 시기와 맞물려 K반도체에 어떤 변수로 작용할지 시장의 관심이 쏠리고 있다는 말이에요. 중국을 막으려다 한국까지 타격을 입을 수 있다는 우려가 나온다는 겁니다.",
+        "score": 0.45,
         "macro": [],
-        "n": 1,
+        "n": 2,
         "arts": [
           {
             "t": "트럼프 '칩 통제법' 서명에 삼성전자 배당락까지[다음주 주요변수 미리보기]",
-            "s": "한국경제 증권",
-            "u": "https://www.hankyung.com/article/202612252526i"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "\"현대차·2차전지, 미워도 다시 한 번?\"…고수들은 '○○○' 풀베팅 [액티브 ETF로 보는 최신 트렌드]",
-        "easy": "",
-        "score": 0.4,
-        "macro": [],
-        "n": 1,
-        "arts": [
+            "s": "한국경제",
+            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wQk1aRERQMjBiV2dDYVdMN0ZNdTFPRVFNTE02VzE1dVpIc2Y2bC1CVldMaXg5RG0yYWEwSkNrOTZjVlZtOThfVTJtOHNLWWZYSDM3Q19IQ3NOdw?oc=5"
+          },
           {
-            "t": "\"현대차·2차전지, 미워도 다시 한 번?\"…고수들은 '○○○' 풀베팅 [액티브 ETF로 보는 최신 트렌드]",
-            "s": "한국경제 증권",
-            "u": "https://www.hankyung.com/article/202612241290i"
+            "t": "중국 막으려다 한국까지 겨눴다...K-반도체 덮친 '미국발 변수' [자막뉴스]",
+            "s": "YTN",
+            "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1waXdZNm45U0ZHbGF1MjZoOGpxbE1NZEdQNnVacFVuM1BTMDZyNzM4WDVFTTlmZmJKcWMzWDdZSDdvT0d1bXdwR2s1azJENHpRdWlzUHBaNEFtVXk5MXc?oc=5"
           }
         ]
       },
       {
         "seat": "거시",
-        "title": "연준 금리 인상 기조와 경제 전망",
-        "easy": "미국 연준이 성장세가 꺾여도 금리 인상을 멈추지 않으면서 한국은행의 셈법도 복잡해졌습니다. 내년 물가와 금리, AI 관련 불확실성이 경제의 주요 변수로 작용할 것이라는 전망이 나옵니다.",
-        "score": 0.15,
+        "title": "美 증시, 연말 앞두고 연준 의사록 주목…2027년 금리경로 가늠",
+        "easy": "",
+        "score": 0.1,
         "macro": [
           "금리",
-          "연준"
+          "연준",
+          "증시"
         ],
-        "n": 2,
+        "n": 1,
         "arts": [
           {
-            "t": "성장 꺾여도 금리 올린다…1월 인상 굳히는 연준, 셈법 복잡해진 한은",
-            "s": "마켓인",
-            "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9pZXJtSjhadGg0bk9PN1pCdm84MjJhZy1JN2pLV2VEcHduYmtWOU9udUZJSGYydTFZWko1OHVxaHdDS1FIUmoxdGtLVFQxZzIyT0tINXFrMUV6ak9PTGZpNlp3ZHc2eFM0d2ctaVl3U3EycW8?oc=5"
-          },
+            "t": "美 증시, 연말 앞두고 연준 의사록 주목…2027년 금리경로 가늠",
+            "s": "블로터",
+            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3NFVPQ3FBYTE1a1NPN3BOYkNhd0wtNWFPNktEd1VlTl9FMzMyYmU2QXFkeDNKRE5qMk1Bcl9LQ3BnVHRYS2JuQ1RQVFJGODNselNhQ3czSUZNRjdwbUl5bkxrdmVoRlZ10gFsQVVfeXFMTWUzUXUtblRFdl9tVnFuVWNmWmJNWWc4MVNnUmFza0UyUElpZTYtTk5oYWlxcDJnZmFQTTktX3VFaUZJVGs0T3Y4cTNUVHhrOWV1NW91Z2VDWm9GdFcyM0xRcldQYlJ1VWgteXBT?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "거시",
+        "title": "성장 꺾여도 금리 올린다…1월 인상 굳히는 연준, 셈법 복잡해진 한은",
+        "easy": "",
+        "score": 0.1,
+        "macro": [
+          "금리",
+          "연준",
+          "한은"
+        ],
+        "n": 1,
+        "arts": [
           {
             "t": "성장 꺾여도 금리 올린다…1월 인상 굳히는 연준, 셈법 복잡해진 한은",
             "s": "이데일리",
             "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMmtvY1UxbVdnNmFpSHJIUUw0eGFGTlhxU0tzT20xa0NwUHlob184OE81UDVpbFBVNnNEcjB2NHp4dy10YWlxbU5tNFFaazAxdmk0bjNTcFlTTUtGOHE2aUxBMHM5ald6S0pFN19hR1ZwaTJqLTNFcFZlMkZWaW1wNw?oc=5"
           }
         ]
-      },
-      {
-        "seat": "거시",
-        "title": "코스피 외국인 보유 비중 최저치",
-        "easy": "이달 들어 외국인이 국내 주식을 연일 내다 팔면서 코스피 시장 내 외국인 보유 비중이 8개월 만에 가장 낮은 수준으로 떨어졌습니다. 증권가에서는 반도체 투자 수익성 등을 변수로 꼽으며 내년 증시 전망을 조정하고 있습니다.",
-        "score": 0.15,
-        "macro": [
-          "코스피"
-        ],
-        "n": 2,
-        "arts": [
-          {
-            "t": "코스피 외국인 비중 8개월만에 최저…새해 다시 돌아올까",
-            "s": "연합뉴스 마켓+",
-            "u": "https://www.yna.co.kr/view/AKR20261225019100008"
-          },
-          {
-            "t": "“새해에는 제발 돌아와라”…코스피 외국인 비중 8개월 만에 최저",
-            "s": "매일경제 증권",
-            "u": "https://www.mk.co.kr/news/stock/12243136"
-          }
-        ]
       }
     ],
-    "source": "v2_secretary/결과/갱신/2026-12-26_1207.json"
+    "source": "v2_secretary/결과/갱신/2026-12-26_1606.json"
   },
   "flows": {
     "day": "2026-12-26",
@@ -2034,14 +2023,14 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-26",
-      "start": "2026-12-26 12:06:59",
+      "start": "2026-12-26 16:06:31",
       "by": "github",
       "where": "GitHub",
       "mode": "refresh",
       "flows_retry_exit": 0,
       "indicators_refresh_exit": 0,
-      "end": "2026-12-26 12:08:52",
-      "secs": 113,
+      "end": "2026-12-26 16:08:19",
+      "secs": 108,
       "exit": 0,
       "calls": 3,
       "result": "ok"
@@ -23876,12 +23865,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 5번 · 장부 새 줄 5개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 16.7초",
+        "line_out": "내보냄: 오늘 받기 6번 · 장부 새 줄 5개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 16.7초",
         "metrics": {
-          "in": 5,
+          "in": 6,
           "out": 5,
           "calls": 0,
-          "secs": 86.3,
+          "secs": 105.0,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -24356,9 +24345,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 581초 · AI 20콜 · ok · 그 뒤 낮 갱신·지표만 4번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 581초 · AI 20콜 · ok · 그 뒤 낮 갱신·지표만 5번",
         "metrics": {
-          "in": 5,
+          "in": 6,
           "out": 1,
           "calls": 20,
           "secs": 581.0,
