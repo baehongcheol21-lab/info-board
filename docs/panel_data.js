@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-27",
-  "generated_at": "2026-12-27 11:28:54",
-  "made_iso": "2026-12-27T11:28:54+09:00",
+  "generated_at": "2026-12-27 12:08:32",
+  "made_iso": "2026-12-27T12:08:32+09:00",
   "freshness": {
     "lines": [
       "모델 감시: ⚠ 우리 모델(gemini-3.1-flash-lite, gemini-3.5-flash-lite) 줄 17개 바뀜/있음 · 새 모델 이름 gemini-4-deprecated-models, gemini-decision-2, gemini-helium, gemini-live-1, gemini-live-duplex-1 · 단종·전환 말 든 줄 676개 (2026-12-21 확인 — 결과지 아래쪽)"
@@ -11,7 +11,184 @@ window.PANEL_DATA = {
     "pc_locked": "",
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
-  "refresh": {},
+  "refresh": {
+    "tag": "1207",
+    "made_iso": "2026-12-27T12:07:01+09:00",
+    "new": 170,
+    "news_new": 166,
+    "calls": 2,
+    "error": "",
+    "times": [
+      "1207"
+    ],
+    "picks": [
+      {
+        "seat": "뉴스",
+        "title": "EU 러시아산 LNG 금지",
+        "easy": "유럽연합이 새해부터 러시아산 액화천연가스를 전면 금지하기로 했는데요, 이에 따라 러시아산 LNG를 실은 운반선들이 막바지 입항을 서두르는 모습입니다. 뭔 소리냐면, 내년부터는 러시아산 에너지를 공식적으로 들여올 수 없게 되니까 그전에 물량을 확보하려는 움직임이라는 말이에요. 우리나라의 경우 이미 200만 톤 도입 길을 확보했다고 합니다.",
+        "score": 0.75,
+        "macro": [],
+        "n": 4,
+        "arts": [
+          {
+            "t": "EU 러시아 LNG 금지 1월 1일 시행…한국은 200만톤 도입 길 확보",
+            "s": "톱스타뉴스",
+            "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1nTU9peXV0RTVLeWNfTERRcjhENXR4UUtNcHYxd1RtMDZ5Nl9LYmVZNEZmOWd6RE1oSFNBcmMzaGQ5YXRmcjVseFJHcFNyMnFrOUR2M3BSclFKamxoYWM4TXNNNUxYWjk3Y19CUlFQamxBdw?oc=5"
+          },
+          {
+            "t": "EU, 새해부터 러시아산 LNG 전면 금지…야말 막판 2척 유럽행",
+            "s": "시사프리즘",
+            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qVFMta0hMM2tfZzFJcnFybkRaUXNZaXhSZTFhUDVpbDNTaWJMMUl4VENIQ21CbVFOTFE1NTc5WTM5Yjcxc3BTRVBUZnZhYmtLWUlfU291Uk11Y0xuWFp3ME5ud1NabmR3?oc=5"
+          },
+          {
+            "t": "EU 러시아산 LNG 금지 임박…운반선 막판 입항 서둘러",
+            "s": "AMEET MEDIA",
+            "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBuZjJpY2JoLXpxcVlvLWQwRG9ocVZDMjl4Y0xpT21lTWhVRUdrb194SWZRVGlGOEJWWjh3LV9OR3pqSFlsbUtLb2J2WGtCa0g0X0UycHVKTjBOekdRdVgtTkkyUnI0ZUVwd2pEY081bzhNN3E4TW53?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "SK하이닉스 HBM4E 양산",
+        "easy": "SK하이닉스가 7세대 HBM4E 8단 제품 개발을 완료하고 업계 최초로 조기 양산에 돌입했습니다. 처리 속도가 최고 수준에 이르렀고 전력 효율도 20% 좋아졌다는 설명인데요, 삼성전자의 맹추격 속에서 차세대 AI 메모리 시장 주도권을 먼저 잡기 위한 승부수라는 말이에요. 다만 내년에는 엔비디아의 HBM 점유율이 50% 아래로 떨어질 수 있다는 관측도 나와서 경쟁이 더 치열해질 것으로 보입니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 10,
+        "arts": [
+          {
+            "t": "SK하이닉스, 업계 최초 'HBM4E' 8단 조기 양산 돌입",
+            "s": "전자신문",
+            "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBNU0xQV2MySVlNaHZMQ1VndWV5QS1MVmNnUTl5Y01JS2lmUGc0aVdtcDlVZmxtcEZCdE9Za1RQMXFlQ0pDaFhFam8tUjlKUQ?oc=5"
+          },
+          {
+            "t": "SK하이닉스, 7세대 HBM4E 양산 개시...차세대 AI 메모리 경쟁 격화",
+            "s": "조선일보",
+            "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcVRlNXBYMUZsVkRoSWZfNnAyRmJaQ0xZMjgxX3dqRmpkZ2JrWFE1N1JGcnZjRC1Kamd5TXhDNTBnNW1zS2Y0RlZ2eWtaYlNyNWtvSlpXcTJmWmk0Mk9VdzZJNWRfZWF0OUc0LTNHRk9JQzZFZnc4Wm5CMk83ZlVFbWJvbw?oc=5"
+          },
+          {
+            "t": "SK하이닉스, HBM4E 8단 개발완료…조기 양산 돌입 [반도체레이다]",
+            "s": "디지털데일리",
+            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE55Ym12RGJfS2VmYUJGME1QX0FyTU5zWEMzQmtSaUdQcjZmdTBKTUVlRHNHZi1lRnFHSXdrck9rZzdCU2dlanBCZnBQbENYTmpsVXE5dmNOd25udnBTR0UxTmdvOU0?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "트럼프 반도체 수출통제법 서명",
+        "easy": "도널드 트럼프 미국 대통령이 반도체 수출통제법안에 서명할 예정인데요, 이 때문에 새해 벽두부터 미중 무역전쟁이 다시 터질 수 있다는 관측이 나옵니다. 뭔 소리냐면, 미국의 대중국 반도체 압박이 더 거세지면서 국내 산업계의 글로벌 공급망에도 큰 변수가 될 수 있다는 말이에요. 중국이 이에 맞서 희토류 전면 금지 같은 보복 카드를 꺼내 들 수도 있다는 전망이 제기됩니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 5,
+        "arts": [
+          {
+            "t": "트럼프 '칩 수출 통제법' 서명 임박 … 새해 벽두 '미중 무역전쟁' 또 터지나",
+            "s": "뉴데일리 경제",
+            "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80T0IzLXppb01kMGttTEhLamJwMWRvVlc2cl96TmNIbnA0Z1ZSTUV4VThjVkl1LVhqcmswWXBORVBlOHA2QnVxckJYbENNX0NFTXBZQ0xTSEIyRXE4bktWQ2FaR3pLV29aa25VamNBWmYybHk2YldSUGpTSdIBgAFBVV95cUxPX19vbXhDN25PLU0teUkxUVFRclhKd3BjMHFlUVVpdDZSY3VLSHJTYnZSRkUzVmhXZFlxVE1VQlBzQnMyb0tNa0lVM0MzdklSdjNTcXhReWFQQ2JvUDQ2b0FucXpEakRFdkRaSmdnWjBEbENyRE96NTJwczR0TVYtVw?oc=5"
+          },
+          {
+            "t": "트럼프 \"반도체 수출통제법안에 서명할 것\"…미중 갈등 재점화",
+            "s": "JTBC",
+            "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE43VFFMb2NmazZNQ05ETElCNTg4T3UwSDVJWU83MTJpdkZGR2pTek9qcjNzSDVIR3hxVXJNUTAwUGxwNkFRbEFBaFJyeVVITDVMcXc?oc=5"
+          },
+          {
+            "t": "‘AI 칩 봉쇄법’에 흔들리는 무역 휴전… 中, ‘희토류 전면 금지’ 카드 빼드나",
+            "s": "글로벌이코노믹",
+            "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcXN1UlF1LUJ2SUx0U1hYbzJ2dWVvdVhRY3U2YTAtLXVDbExjdHNYakRFbjluNE56eWdUQml1dGtISG10cE5haGJ2azlkcG9kQkxEYUN1YzNJZDJPXzFXMmdqNk44cExnVUZxTFRMVnQ4UEtVdVg4N1U5TTB3VnVQZQ?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "엔비디아 HBM 점유율 변화",
+        "easy": "내년에 엔비디아의 HBM 점유율이 과반 아래인 43% 수준까지 떨어질 것이라는 전망이 나왔습니다. 뭔 소리냐면, 그동안 독주하던 엔비디아의 비중이 줄어드는 대신 AMD나 ASIC 같은 다른 비중이 높아지면서 메모리 시장 판도가 완전히 바뀐다는 말이에요. 이에 맞춰 삼성전자와 SK하이닉스 등 국내 기업들의 차세대 주도권 경쟁도 한층 더 격화될 셈입니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 5,
+        "arts": [
+          {
+            "t": "내년 HBM '엔비디아 과반' 깨진다…삼성, 주도권 잡기 승부수",
+            "s": "연합뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FRHJOckR4Ty14bTRXb29BcHVNNkR4cUlPQ0ZieGF5TmFSbzhzbWRqb3F2dGlsS1lJVDBURlR3b0JEb2J6cHlXYnFyOEpGZEw1ME1IYUhWMTJ6V2_SAWBBVV95cUxPY3RUbzdxQnlJWU42VG1FVEpSTUJwMmhpa0JJbFZuTkJZbjVGTzlTWlNqQ1V2YkluWUtJanpESTdjWjZEaUFkQXg2cmF1OGVyRTFibjdYZmVnSDVJanRGaHM?oc=5"
+          },
+          {
+            "t": "“엔비디아 HBM 점유율, 내년 50% 밑돌아…AMD·ASIC 비중 높아져”",
+            "s": "중앙일보",
+            "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zNGNsRkFiaG82NFFCSGs4Y0RFcmQySlY3Z0dydkJ6VFNkMnU5UnJyNlN4bjd1dTdRc05XMk1YMEFSclI0bF9IWUQ2R0ZtWWR4ZWthNmJ3?oc=5"
+          },
+          {
+            "t": "내년 HBM '엔비디아 과반' 깨져…삼전닉스 7세대 경쟁 본격화(종합)",
+            "s": "매일경제 마켓",
+            "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE03YzVqRU5BS2RtM0RhcXNYamkwcDBKX0RuY2VJS2NWQm83ZmtGNFRSN3ZXbk0zeVVQaTJSa0tZVVFVVUZ6UVRFY2VObzNHbk9Xc1E?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "HD현대·한화오션에 도전장…日, 5조원 투입해 LNG선 부활",
+        "easy": "",
+        "score": 0.6,
+        "macro": [],
+        "n": 1,
+        "arts": [
+          {
+            "t": "HD현대·한화오션에 도전장…日, 5조원 투입해 LNG선 부활",
+            "s": "한국경제",
+            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yOVYtdTRYU3ZtMzA2RktfRWpPMGJHTG1Zd1ktMzZITGhNblhhUWtZMTYxbjc1Smp2bk91ZGhxTFZIUlhPVEt4U3V1UWJTN0twcDJ5c3N5RGc4dw?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "거시",
+        "title": "한은 내년 통화정책 방향",
+        "easy": "한국은행이 내년 통화정책 보고서를 발표하고 물가 안정에 방점을 두겠다고 밝혔습니다. 물가가 상당 기간 2% 목표 수준을 웃돌 것으로 예상되는 가운데, 금리 인상이나 긴축 기조를 완전히 내려놓지 않고 물가와 성장 흐름, 금융안정을 종합적으로 고려해 기준금리를 결정하겠다는 말이에요.",
+        "score": 0.3,
+        "macro": [
+          "한은"
+        ],
+        "n": 5,
+        "arts": [
+          {
+            "t": "한은 “물가 상당 기간 2% 웃돌 것”…내년 금리 방향 열어둬",
+            "s": "메트로신문",
+            "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uQWFHSzhQeXAyTEgwbV9reUFiMGtvWEtGa29PQWozaWVsdVM4eXZJb25tMGduRGF6WUs2cnNNWlM4UnZEdTBJRjBYb0FpUHlPM19tdVdvb3ZaZ2ZDVW5vRA?oc=5"
+          },
+          {
+            "t": "한은 긴축 기조 완화 신호?…내년 통화정책 보고서에 ‘인상’ 빠졌다",
+            "s": "조선일보",
+            "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOM2lZUDl5alZfYU5lVHQ3aVM5T0tOZE5xdmpQRHlTRExyRkZPZUhGRllMaEF3Tkp5WG5LLU1laDhJejNTU2dCUWp4dWJrQk5sVVlyaUkxNERqcVF6Tk02enlHRDE2eWdSQ2JXSEtJLUN2Q0tmbklIbEpmbDFNR2NLQmR3UEh6LU5ub1hENUpn?oc=5"
+          },
+          {
+            "t": "한은 \"내년 통화정책, 물가안정에 방점\"",
+            "s": "서울파이낸스",
+            "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11Vko3WUJINVMyNzVSVXhxVGwwWFZJS2pUWUxuaTFxVS16V2lxNVUzdlkwMWEtQVFtaUUxeVVaTmlneUZ5NGNsYkdTNHN2WXdzZy1FeW03Njc3ckFUMGM2bnRzVTlUYnNUU2c?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "거시",
+        "title": "자영업자 대출과 금리 영향",
+        "easy": "자영업자 대출 잔액이 1100조원에 육박한 가운데 이 중 60% 가까이가 다중채무자의 빚인 것으로 나타났습니다. 기준금리가 0.25%포인트만 올라도 전체 이자 부담이 1조9000억원이나 늘어나게 되는데요, 저소득 자영업자의 연체율이 10년 만에 최고를 기록한 상황에서 금리가 오르면 타격이 더 클 수 있다는 말이에요.",
+        "score": 0.15,
+        "macro": [
+          "금리"
+        ],
+        "n": 2,
+        "arts": [
+          {
+            "t": "\"금리 0.25%P 오르면 이자 1.9조 늘어\"…저소득 자영업자 연체율 10년 만에 최고",
+            "s": "한국경제 경제",
+            "u": "https://www.hankyung.com/article/2026122737297"
+          },
+          {
+            "t": "자영업자 빚 1천100조 육박…금리 0.25%p 오르면 이자 1.9조↑",
+            "s": "연합뉴스 마켓+",
+            "u": "https://www.yna.co.kr/view/AKR20261226047400002"
+          }
+        ]
+      }
+    ],
+    "source": "v2_secretary/결과/갱신/2026-12-27_1207.json"
+  },
   "flows": {
     "day": "2026-12-27",
     "same_day": true,
@@ -2053,14 +2230,16 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-27",
-      "start": "2026-12-27 11:28:39",
+      "start": "2026-12-27 12:07:01",
       "by": "github",
       "where": "GitHub",
-      "mode": "indicators",
-      "end": "2026-12-27 11:28:53",
-      "secs": 14,
+      "mode": "refresh",
+      "flows_retry_exit": 0,
       "indicators_refresh_exit": 0,
-      "calls": 0,
+      "end": "2026-12-27 12:08:32",
+      "secs": 91,
+      "exit": 0,
+      "calls": 2,
       "result": "ok"
     },
     "last_auto_run_source": "v2_secretary/data/auto/runs.jsonl",
@@ -7527,12 +7706,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 4번 · 장부 새 줄 5개 · 새벽: 지표 20/21 받음 · 새 줄 4개 · 못 받음: renewable_share · 24.6초",
+        "line_out": "내보냄: 오늘 받기 5번 · 장부 새 줄 5개 · 새벽: 지표 20/21 받음 · 새 줄 4개 · 못 받음: renewable_share · 24.6초",
         "metrics": {
-          "in": 4,
+          "in": 5,
           "out": 5,
           "calls": 0,
-          "secs": 69.5,
+          "secs": 83.6,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -8007,9 +8186,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1182초 · AI 28콜 · ok · 그 뒤 낮 갱신·지표만 3번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1182초 · AI 28콜 · ok · 그 뒤 낮 갱신·지표만 4번",
         "metrics": {
-          "in": 4,
+          "in": 5,
           "out": 1,
           "calls": 28,
           "secs": 1182.0,
