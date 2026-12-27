@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-27",
-  "generated_at": "2026-12-27 07:45:42",
-  "made_iso": "2026-12-27T07:45:42+09:00",
+  "generated_at": "2026-12-27 09:38:03",
+  "made_iso": "2026-12-27T09:38:03+09:00",
   "freshness": {
     "lines": [
       "모델 감시: ⚠ 우리 모델(gemini-3.1-flash-lite, gemini-3.5-flash-lite) 줄 17개 바뀜/있음 · 새 모델 이름 gemini-4-deprecated-models, gemini-decision-2, gemini-helium, gemini-live-1, gemini-live-duplex-1 · 단종·전환 말 든 줄 676개 (2026-12-21 확인 — 결과지 아래쪽)"
@@ -2053,12 +2053,12 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-27",
-      "start": "2026-12-27 07:45:25",
+      "start": "2026-12-27 09:37:44",
       "by": "github",
       "where": "GitHub",
       "mode": "indicators",
-      "end": "2026-12-27 07:45:41",
-      "secs": 17,
+      "end": "2026-12-27 09:38:02",
+      "secs": 19,
       "indicators_refresh_exit": 0,
       "calls": 0,
       "result": "ok"
@@ -7527,12 +7527,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 2번 · 장부 새 줄 5개 · 새벽: 지표 20/21 받음 · 새 줄 4개 · 못 받음: renewable_share · 24.6초",
+        "line_out": "내보냄: 오늘 받기 3번 · 장부 새 줄 5개 · 새벽: 지표 20/21 받음 · 새 줄 4개 · 못 받음: renewable_share · 24.6초",
         "metrics": {
-          "in": 2,
+          "in": 3,
           "out": 5,
           "calls": 0,
-          "secs": 40.2,
+          "secs": 57.0,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -8007,9 +8007,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1182초 · AI 28콜 · ok · 그 뒤 낮 갱신·지표만 1번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1182초 · AI 28콜 · ok · 그 뒤 낮 갱신·지표만 2번",
         "metrics": {
-          "in": 2,
+          "in": 3,
           "out": 1,
           "calls": 28,
           "secs": 1182.0,
