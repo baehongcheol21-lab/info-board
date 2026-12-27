@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-27",
-  "generated_at": "2026-12-27 16:10:50",
-  "made_iso": "2026-12-27T16:10:50+09:00",
+  "generated_at": "2026-12-27 21:10:57",
+  "made_iso": "2026-12-27T21:10:57+09:00",
   "freshness": {
     "lines": [
       "모델 감시: ⚠ 우리 모델(gemini-3.1-flash-lite, gemini-3.5-flash-lite) 줄 17개 바뀜/있음 · 새 모델 이름 gemini-4-deprecated-models, gemini-decision-2, gemini-helium, gemini-live-1, gemini-live-duplex-1 · 단종·전환 말 든 줄 676개 (2026-12-21 확인 — 결과지 아래쪽)"
@@ -12,114 +12,115 @@ window.PANEL_DATA = {
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
   "refresh": {
-    "tag": "1606",
-    "made_iso": "2026-12-27T16:06:35+09:00",
-    "new": 196,
-    "news_new": 191,
+    "tag": "2109",
+    "made_iso": "2026-12-27T21:09:07+09:00",
+    "new": 292,
+    "news_new": 283,
     "calls": 2,
     "error": "",
     "times": [
       "1207",
-      "1606"
+      "1606",
+      "2109"
     ],
     "picks": [
       {
         "seat": "뉴스",
-        "title": "EU 러시아산 LNG 전면 금지",
-        "easy": "유럽연합이 내달 1일부터 러시아산 LNG를 전면 금지하기로 했습니다. 이에 따라 운반선들이 막차 경쟁을 벌였고 한국도 200만 톤 도입 길을 확보했다고 하는데요, 공급망 변화 속에서 국내 기업들이 어떤 영향을 받을지 주목됩니다.",
-        "score": 0.75,
+        "title": "러시아산 LNG 금지",
+        "easy": "유럽연합이 새해 1일부터 러시아산 LNG를 전면 금지하기로 했습니다. 이에 따라 운반선들이 막차 타기 경쟁을 벌이기도 했는데요, 한국은 그전에 200만 톤의 도입 길을 확보했다고 합니다.",
+        "score": 0.7,
         "macro": [],
-        "n": 4,
+        "n": 3,
         "arts": [
           {
-            "t": "호르무즈 LNG길 다시 열린다…운송량 전쟁 전 절반까지 회복",
-            "s": "이데일리",
-            "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMUhYQno0d2xPZGRQc0VCTnR1VmVlVDd2aEtvOGJNN3FCbUV0NTF5RmJFb0xBZXdFRkJrLWFya1FIQWx0WHZYVFNHOGllcUhXZmVXUU5WUV9CSkdYNHI4elc2ck56YWpUSVJLdV9CTHBuckFLa3prOHpYNkZEWmtOYg?oc=5"
+            "t": "EU, 새해부터 러시아산 LNG 전면 금지…야말 막판 2척 유럽행",
+            "s": "시사프리즘",
+            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qVFMta0hMM2tfZzFJcnFybkRaUXNZaXhSZTFhUDVpbDNTaWJMMUl4VENIQ21CbVFOTFE1NTc5WTM5Yjcxc3BTRVBUZnZhYmtLWUlfU291Uk11Y0xuWFp3ME5ud1NabmR3?oc=5"
+          },
+          {
+            "t": "EU 러시아 LNG 금지 1월 1일 시행…한국은 200만톤 도입 길 확보",
+            "s": "톱스타뉴스",
+            "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1nTU9peXV0RTVLeWNfTERRcjhENXR4UUtNcHYxd1RtMDZ5Nl9LYmVZNEZmOWd6RE1oSFNBcmMzaGQ5YXRmcjVseFJHcFNyMnFrOUR2M3BSclFKamxoYWM4TXNNNUxYWjk3Y19CUlFQamxBdw?oc=5"
           },
           {
             "t": "EU, 내달 1일부터 러시아산 LNG 전면 금지…운반선들 막차 경쟁",
             "s": "공감신문",
             "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03MnIybzVTMzFTaXotOFBHT0pLemxDbjNOS2YwcVRXVFBnTWVWdVVmeWdScHlXLUwtSW5VMFFhbzRTWjA4dWt1WnQyRkpqSFI4VmFMMlBzYXRiazZTV1pQNXpQUnZpOTQ5?oc=5"
-          },
-          {
-            "t": "EU, 새해부터 러시아산 LNG 전면 금지…야말 막판 2척 유럽행",
-            "s": "시사프리즘",
-            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qVFMta0hMM2tfZzFJcnFybkRaUXNZaXhSZTFhUDVpbDNTaWJMMUl4VENIQ21CbVFOTFE1NTc5WTM5Yjcxc3BTRVBUZnZhYmtLWUlfU291Uk11Y0xuWFp3ME5ud1NabmR3?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
         "title": "SK하이닉스 HBM4E 양산",
-        "easy": "SK하이닉스가 7세대 HBM4E 8단을 업계 최초로 개발하고 조기 양산에 들어갔습니다. 삼성전자를 추격하는 상황에서 성능 우위를 강조하며 선두 굳히기에 나섰다는 분석인데요, 쉽게 말하면 차세대 메모리 경쟁에서 하이닉스가 먼저 앞서 나가는 모양새입니다.",
+        "easy": "SK하이닉스가 7세대 AI 메모리인 HBM4E를 조기 양산하기 시작했습니다. 삼성과의 경쟁에서 우위를 점하기 위한 행보인데요, 핀당 16Gbps 이상의 성능을 구현했다고 합니다. 쉽게 말하면 차세대 AI 메모리 시장을 선점하기 위한 속도전인 셈입니다.",
         "score": 0.6,
         "macro": [],
-        "n": 10,
+        "n": 11,
         "arts": [
           {
-            "t": "HBM 1위 탈환 기회 맞은 삼성…이재용, 신년 사장단 소집",
-            "s": "뉴스토마토",
-            "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9RdjJjRUY3aDZfN19yNFFxUHRGOEt0SnVOWlJuS2dUUXZVVjZ3cExXV1ItYTM0NEtvdmFSMVA1OEVZbmRQdk9jaHl1SkJKcFRObktQY19VQTFMX1Bzb0xOeg?oc=5"
+            "t": "SK하이닉스, 차세대 HBM4E 칩 양산 시작",
+            "s": "인베스팅 주식",
+            "u": "https://kr.investing.com/news/stock-market-news/article-2219170"
           },
           {
-            "t": "SK하이닉스, 7세대 HBM4E 개발 완료…세계 최초 8단 양산 개시(종합)",
-            "s": "연합뉴스",
-            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ldW9pajUxcGdkSnVZVmdZWWFzYXlqS0Rsamh6WDlrcU9uLUY0a09FZkM5OWFZeXpNZHY0Uko5RFV4dFNXckRIaUp0U0JYb0VqaGtfUzRGNjFDLU3SAWBBVV95cUxNOTdKaFo0ZXp1VU8wZktzZUlDNWc1em5VVEN2UkxqRTdJeTVDVWFBT3VxQkZ5aEdwZUhKdFlLclNIckxyNVgyM1lzbE5NZWNjTTlqdy0tSlJ4RktSSlIybHU?oc=5"
+            "t": "'HBM 속도전' 하이닉스, 삼성과 격차 벌린다",
+            "s": "한국경제",
+            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56a25UOHRPbFRvWWFIb21RS0t1eTJGc0xlczdneklnVkJGVmYwd1R1SEZsaTRGaTdYME5EQlMxb2NDazBXSDdabkw3YjllY2Y4ejlfLXpYaHlzQQ?oc=5"
           },
           {
-            "t": "SK하이닉스 ‘HBM4E 8단’ 업계 첫 양산 시작…차세대 메모리 경쟁 고조",
-            "s": "경향신문",
-            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53b3o4Zlp0cDU1MU1xenl2Qk1oVTBLbWtqWGd3X3hKalBGVktlSW5rRzVVUU9POFYzbkFsd25QS3hkUjJUcm5ZdTU0X0pmaWRVendycVRXNjRwd9IBX0FVX3lxTE9hRUVqUDNuZ18tUHhOc1RiQXBTWEVHTXpOTGlJUENyNWpyY2ZZSkZaXzRkd21JVjB0cHR1VDdra3V1amIwN2NybzJjcVRyUFYwVVZsTmtNd1NTV1BHNjFZ?oc=5"
+            "t": "SK하이닉스, 7세대 HBM4E 양산 개시...차세대 AI 메모리 경쟁 격화",
+            "s": "조선일보",
+            "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcVRlNXBYMUZsVkRoSWZfNnAyRmJaQ0xZMjgxX3dqRmpkZ2JrWFE1N1JGcnZjRC1Kamd5TXhDNTBnNW1zS2Y0RlZ2eWtaYlNyNWtvSlpXcTJmWmk0Mk9VdzZJNWRfZWF0OUc0LTNHRk9JQzZFZnc4Wm5CMk83ZlVFbWJvbw?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "내년 HBM 엔비디아 비중 하락",
-        "easy": "내년 엔비디아의 HBM 수요 비중이 50% 아래로 떨어질 것으로 보입니다. AMD와 ASIC 비중이 높아지면서 삼성전자와 SK하이닉스의 주도권 경쟁이 더욱 치열해졌다는 말인데요, 장점은 고객층이 넓어진다는 것이지만 경쟁이 더 격화될 수도 있다는 겁니다.",
+        "title": "삼성전자 협력사 해킹",
+        "easy": "삼성전자의 반도체 협력사가 해킹 공격을 받으면서 DS부문 임직원 등의 개인정보가 유출됐습니다. 1625건에 달하는 개인정보가 털렸고, 개인정보위원회가 조사에 착수했는데요. 보안이 뚫리면서 협력사를 통한 연쇄 피해가 발생했다는 말이에요.",
         "score": 0.6,
         "macro": [],
-        "n": 7,
+        "n": 8,
         "arts": [
           {
-            "t": "엔비디아 HBM 수요 비중 50% 아래로…삼성·SK 주도권 경쟁 가열",
-            "s": "산경투데이",
-            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE82VHV0eEtlaV9HZ3hrSmJybDFvSXU3N1JNTWFQOXEwYXJaVFdGWjByTjBubENKWnMwbnU3NVRmM2hJbWxIOVZDZ1VoWWtPbmVPcDU3V1MwVm1PRFhfMVUtcFZ3SFJGa1V1Si0xYzRrbWzSAXRBVV95cUxPNGFKemRzSV9GRThzMml1dTFSTk5ETWNYM1dHcGZhdF92NGY0TF9XRDJzSnpqY3ZKc1J1dEV4Sno2X0U0dGloS2FhVDhWZFZBVVpOaFJ0Rk5ZNkdIWXd5cko1N3l4a2hvcWFVbWg2WFZFUHI4YQ?oc=5"
+            "t": "삼성전자 반도체 협력사 해킹…개인정보 천6백여 건 유출",
+            "s": "KBS 뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1IXzJoOWZoRzF5SlNsLVBVZW1HMDczSlJwNFdGanVreGpZNDFOM2VZbzNsTERmYl9Bd0dYZVdsWE5faTFBc3oxcVBjdkJuWDJIbGhEUlNtU0VOd3c?oc=5"
           },
           {
-            "t": "“내년 엔비디아 HBM 점유율, 50% 아래로”… 삼성전자·SK하이닉스 주도권 경쟁 격화",
-            "s": "Chosunbiz",
-            "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdUhWRG1FNkktWmg3bXVjV21kc2ZFdDNKNXF1cFRGalhiQjhucm9lRnMxWFYzUHA0RTdRamgwVGJ5YlpRNElPcFUwUXJOSlNJTHR0MVRiS1NiVFNkQjBiTGtIWm84YU5ockwwZHZXczM4VXJYZUZKejdYRG5kQWlmQkRn0gGWAUFVX3lxTFB0RkJkWm9PdEh2QVY2b2FqVnVaOUZfbnRRSWt3TnJDRm1Zb1B5NTU2dHRaQnJZVkJ4aVRjNkE3NUJ2SzBMSEY3eUJ1MWpOVVQzZmstRDVOcTVPTUI4NEJkcnFTU1IxTzBFNzNaQ1Q0NGdkTUU5NEJIbE8tc3pkVHFBT1Q2OUl"
+            "t": "삼성전자 개인정보 1600건 유출...반도체 협력사 해킹 여파",
+            "s": "디일렉",
+            "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNaUM3eE1XTnFSQm1ZOGZCNnpubFBBaF81dE5JMk1fd0pyODNlajB3XzliQmw3eF84SUZfYnpaNWVJbFJvZF8tV21fZm5pYkFlb3k3LXpWNmh5LXNQSEtPZ1ZPTUFOZw?oc=5"
           },
           {
-            "t": "HBM 큰손 엔비디아 몫 내년 43%…삼성전자 고객 넓힌다",
-            "s": "자본시장뉴스",
-            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1DeGxqbG5xZ3dmN3JsWVpYUEU3RnlPSnJ1dWpmNnQ3S24wckNpUnhMS2oyOEtENlRXQ29sUzJzSDNGLU5GTFl2SlFmXzRqMmt2TVZFampzRGY5U0JwcDg1YklVNFdUZjQy?oc=5"
+            "t": "삼성전자 반도체 부문 개인정보 유출···개인정보위 조사 착수",
+            "s": "뉴스웨이",
+            "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1fYld4MXl6Z3dPZ0xuandfV3EwNkdqT09EZ1FhaUtNZGlwSDRzR01PM2F1cUxkS2hKbW1iZm1IbFBwVFk3dndSemhwMklkYkFQQlZHX0dFc2w1aHJyWXJIUFZvMUVuZXNCWFE?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "미중 반도체 수출통제 갈등",
-        "easy": "트럼프 대통령 당선인의 칩 수출 통제법 서명 예고와 함께 중국이 희토류 전면 금지를 검토하고 나섰습니다. 미중 무역 휴전에도 불구하고 기술 전쟁이 계속되면서 국내 산업계의 공급망에 변수가 되고 있다는 말이에요.",
+        "title": "엔비디아 HBM 점유율 변화",
+        "easy": "엔비디아의 HBM 수요 비중이 50% 아래로 떨어질 것이라는 전망이 나왔습니다. 기존 71%에 달하던 비중이 43% 수준으로 낮아질 것으로 보이는데요, AMD와 ASIC 등으로 고객이 다변화되면서 반도체 시장 판도가 바뀔 거라는 분석입니다.",
         "score": 0.6,
         "macro": [],
         "n": 6,
         "arts": [
           {
-            "t": "중국 희토류 ‘전면 금지’ 검토…반도체법 보복 카드",
-            "s": "코인리더스",
-            "u": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5mT2MydTN5TFY4TUJlbmJxN1FpQUs4ZXgwT1FOS1FkOFF0MS11YjBoZm9ZelBySHVUWm52bFlORklpVWNMa29PV0F3?oc=5"
+            "t": "엔비디아 HBM 비중 71→43%…반도체 시장 판 바뀐다",
+            "s": "전남일보|진일보",
+            "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1EVlNjYTdyMW94b0w3RlgzdHhmSVNIZjFjdkdUcEtXSnJKamFnZUNkV25wS0R0WWZZdlB3V0JMWXVjeksxRWFBZm5XOUdnVFZxWmhtYXRsdG1Jb1NtWWRKRkVaQ3Q4dkc4OXhmT2FSTQ?oc=5"
           },
           {
-            "t": "트럼프, 中 반도체 수출통제법 서명 예고..국내 산업계 공급망 변수로",
-            "s": "한국정경신문",
-            "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5rTGlsUHVXTTZQV1YxVk1HNVcySnhTdVZnV0RlN2NDUWtGNFpBV19QaUxEcG9Edk56dV9SbDJPbE1SZnBPSVNsUFNuRDdOckVmYVE?oc=5"
+            "t": "HBM 큰손 엔비디아 몫 내년 43%…삼성전자 고객 넓힌다",
+            "s": "자본시장뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1DeGxqbG5xZ3dmN3JsWVpYUEU3RnlPSnJ1dWpmNnQ3S24wckNpUnhMS2oyOEtENlRXQ29sUzJzSDNGLU5GTFl2SlFmXzRqMmt2TVZFampzRGY5U0JwcDg1YklVNFdUZjQy?oc=5"
           },
           {
-            "t": "[이번주 증시] 마지막 주 3거래일…미중 반도체 갈등·배당락 '주목'",
-            "s": "뉴시안",
-            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Gald0QkJBMlZLNDJ5REt5Y3BqcDhYRjZvMDJBanNIS1d0eklxN2UxSVZoT2pERmpfbmc2R2pzZERfX21DSnhfR3pPejdRblZfdTFiZkEtNmhOMC1Sb2JVMjBZMmlZa01tQ3QxMw?oc=5"
+            "t": "엔비디아 HBM 수요 비중 50% 아래로…삼성·SK 주도권 경쟁 가열",
+            "s": "산경투데이",
+            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE82VHV0eEtlaV9HZ3hrSmJybDFvSXU3N1JNTWFQOXEwYXJaVFdGWjByTjBubENKWnMwbnU3NVRmM2hJbWxIOVZDZ1VoWWtPbmVPcDU3V1MwVm1PRFhfMVUtcFZ3SFJGa1V1Si0xYzRrbWzSAXRBVV95cUxPNGFKemRzSV9GRThzMml1dTFSTk5ETWNYM1dHcGZhdF92NGY0TF9XRDJzSnpqY3ZKc1J1dEV4Sno2X0U0dGloS2FhVDhWZFZBVVpOaFJ0Rk5ZNkdIWXd5cko1N3l4a2hvcWFVbWg2WFZFUHI4YQ?oc=5"
           }
         ]
       },
@@ -140,35 +141,35 @@ window.PANEL_DATA = {
       },
       {
         "seat": "거시",
-        "title": "한은 내년 기준금리 방향",
-        "easy": "한국은행이 내년 통화정책 보고서에서 긴축 기조를 완화하는 신호로 '인상' 문구를 뺐습니다. 물가와 성장 흐름을 종합적으로 고려해 기준금을 결정하겠다는 방침인데요, 쉽게 말하면 금리 인상 압박이 한결 유연해진 셈입니다.",
+        "title": "한국은행 기준금리 방향",
+        "easy": "한국은행이 내년에도 물가와 성장 흐름을 고려해 기준금리를 운용하겠다고 밝혔습니다. 물가가 상당 기간 2%를 웃돌 것으로 예상되면서 추가 인상 가능성도 열어둔 건데요, 금융 안정을 최우선으로 삼겠다는 원칙론을 강조한 셈입니다.",
         "score": 0.3,
         "macro": [
           "기준금리",
-          "한은"
+          "한국은행"
         ],
-        "n": 7,
+        "n": 6,
         "arts": [
           {
-            "t": "한은 긴축 기조 완화 신호?…내년 통화정책 보고서에 ‘인상’ 빠졌다",
-            "s": "조선일보",
-            "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOM2lZUDl5alZfYU5lVHQ3aVM5T0tOZE5xdmpQRHlTRExyRkZPZUhGRllMaEF3Tkp5WG5LLU1laDhJejNTU2dCUWp4dWJrQk5sVVlyaUkxNERqcVF6Tk02enlHRDE2eWdSQ2JXSEtJLUN2Q0tmbklIbEpmbDFNR2NLQmR3UEh6LU5ub1hENUpn?oc=5"
-          },
-          {
-            "t": "내년 금리 '추가 인상' 명시 안 한 한은… 물가는 상당 기간 2% 웃돌 듯",
-            "s": "한국일보",
-            "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBZYkkxRHRVY3ZkZDM5ZTdYNnJEYUhMZUYwQnB5T3EtUy00eTRiM0pvSmVsTXBodS1Fc1ZWT091Vllkc0J4dlNTX0RjcURwUXlMeV9laWt4cHhVWkpGSjFCWXo5dnMzNXpvMm1VR3Nn0gFzQVVfeXFMTmZhYlBlellJZGgxLWlXVVJlS3NRaGpvNjNEUExXemZNNldNbE1jLTdiQndib1JVRU13VTNaUjJKZk4xN1B5a3Qzb2tRUTFDM2RYeHhQZnhyOU9CdVNoZ2c3NHU4enVIOHNXZ1ViM0RLTlY4WQ?oc=5"
-          },
-          {
             "t": "한은 \"내년 물가·성장·금융안정 종합 고려해 기준금리 결정\"",
-            "s": "연합뉴스 경제",
-            "u": "https://www.yna.co.kr/view/AKR20261226048700002"
+            "s": "연합뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81V1d3UDNMdGhHdWVSWGFybDNPanlZenlSNVB0dS1kUkxScG01NXZDUVhYYk81WTVtMGx0ZENGazdSdEg0Zm14M2toYTZiZVQyMVpTM25BUTJLb0nSAWBBVV95cUxQRkVnSUgwdWxXTElsM3BOeUpqc3ozSGsxRF92TUh4OHlTandIeUMwOEFVcU1mY25VTXc2VVJMWlBjeTJSYzNwWEhRVGxURmpHRENZT3BOYklQT1hEX3BGdzg?oc=5"
+          },
+          {
+            "t": "한국은행 내년 금리, 물가에 맞춘다…올해 세 차례 인상",
+            "s": "자본시장뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XRjEwcDdaMWpLVXdmeFRYSEFHcUhYeHpFcTNQbDVXM2tqMEgyUjhRWXA1X2xaTy1VdlJPeFBTbXk5aTh6OV9rMkwxQ0FPNEhyMjloaW0wMXh1ZnowX0xQZGFvWmxNNGVX?oc=5"
+          },
+          {
+            "t": "한국은행, 내년 기준금리 인상 가능성 시사…금리 관련 소통 강화도",
+            "s": "매일일보",
+            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yV28takV0czFWMmxUenZYb1gxM1NCem0ycU9hWUxIdUJ2RHFhNTRiYlFIQldOVUhhamVFcXVReEI2Y2VUU3V3elpJN0hZcGNkWTBkdF92clRlYWpsMTVzR3BvblA?oc=5"
           }
         ]
       },
       {
         "seat": "거시",
-        "title": "한은 \"내년 물가·성장·금융안정 종합 고려해 기준금리 결정\"",
+        "title": "한은, 내년 기준금리 물가·성장·금융안정 종합 고려",
         "easy": "",
         "score": 0.1,
         "macro": [
@@ -179,14 +180,14 @@ window.PANEL_DATA = {
         "n": 1,
         "arts": [
           {
-            "t": "한은 \"내년 물가·성장·금융안정 종합 고려해 기준금리 결정\"",
-            "s": "연합뉴스",
-            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81V1d3UDNMdGhHdWVSWGFybDNPanlZenlSNVB0dS1kUkxScG01NXZDUVhYYk81WTVtMGx0ZENGazdSdEg0Zm14M2toYTZiZVQyMVpTM25BUTJLb0nSAWBBVV95cUxQRkVnSUgwdWxXTElsM3BOeUpqc3ozSGsxRF92TUh4OHlTandIeUMwOEFVcU1mY25VTXc2VVJMWlBjeTJSYzNwWEhRVGxURmpHRENZT3BOYklQT1hEX3BGdzg?oc=5"
+            "t": "한은, 내년 기준금리 물가·성장·금융안정 종합 고려",
+            "s": "전자신문",
+            "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBBT2xTTVZpQzZMMG9PQXpOZl83RlpRN3diUlZSaGR4RzVOdE1WUzFWU2R2REptS0d1Sm1DdUViSmJRLWxId05SYnF2RTItQQ?oc=5"
           }
         ]
       }
     ],
-    "source": "v2_secretary/결과/갱신/2026-12-27_1606.json"
+    "source": "v2_secretary/결과/갱신/2026-12-27_2109.json"
   },
   "flows": {
     "day": "2026-12-27",
@@ -2232,16 +2233,16 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-27",
-      "start": "2026-12-27 16:06:35",
+      "start": "2026-12-27 21:09:06",
       "by": "github",
       "where": "GitHub",
       "mode": "refresh",
       "flows_retry_exit": 0,
       "indicators_refresh_exit": 0,
-      "end": "2026-12-27 16:10:50",
-      "secs": 255,
+      "end": "2026-12-27 21:10:57",
+      "secs": 111,
       "exit": 0,
-      "calls": 2,
+      "calls": 3,
       "result": "ok"
     },
     "last_auto_run_source": "v2_secretary/data/auto/runs.jsonl",
@@ -7708,12 +7709,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 6번 · 장부 새 줄 5개 · 새벽: 지표 20/21 받음 · 새 줄 4개 · 못 받음: renewable_share · 24.6초",
+        "line_out": "내보냄: 오늘 받기 7번 · 장부 새 줄 5개 · 새벽: 지표 20/21 받음 · 새 줄 4개 · 못 받음: renewable_share · 24.6초",
         "metrics": {
-          "in": 6,
+          "in": 7,
           "out": 5,
           "calls": 0,
-          "secs": 160.1,
+          "secs": 175.0,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -8188,9 +8189,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1182초 · AI 28콜 · ok · 그 뒤 낮 갱신·지표만 5번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1182초 · AI 28콜 · ok · 그 뒤 낮 갱신·지표만 6번",
         "metrics": {
-          "in": 6,
+          "in": 7,
           "out": 1,
           "calls": 28,
           "secs": 1182.0,
