@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-28",
-  "generated_at": "2026-12-28 12:09:04",
-  "made_iso": "2026-12-28T12:09:04+09:00",
+  "generated_at": "2026-12-28 15:34:52",
+  "made_iso": "2026-12-28T15:34:52+09:00",
   "freshness": {
     "lines": [
       "모델 감시: 새 모델 이름 gemini-api-cli · 단종·전환 말 든 줄 1개 (2026-12-28 확인 — 결과지 아래쪽)"
@@ -2101,6 +2101,9 @@ window.PANEL_DATA = {
   },
   "cherry": {
     "day": "2026-12-28",
+    "made": "2026-12-28T15:34:52",
+    "calls": 0,
+    "stop": "",
     "rows": [],
     "source": "v2_secretary/결과/체리피킹/2026-12-28.json"
   },
