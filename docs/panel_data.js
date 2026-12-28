@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-28",
-  "generated_at": "2026-12-28 11:47:28",
-  "made_iso": "2026-12-28T11:47:28+09:00",
+  "generated_at": "2026-12-28 12:09:04",
+  "made_iso": "2026-12-28T12:09:04+09:00",
   "freshness": {
     "lines": [
       "모델 감시: 새 모델 이름 gemini-api-cli · 단종·전환 말 든 줄 1개 (2026-12-28 확인 — 결과지 아래쪽)"
@@ -11,7 +11,201 @@ window.PANEL_DATA = {
     "pc_locked": "",
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
-  "refresh": {},
+  "refresh": {
+    "tag": "1207",
+    "made_iso": "2026-12-28T12:07:01+09:00",
+    "new": 321,
+    "news_new": 266,
+    "calls": 2,
+    "error": "",
+    "times": [
+      "1207"
+    ],
+    "picks": [
+      {
+        "seat": "뉴스",
+        "title": "트럼프 대중 반도체 통제법",
+        "easy": "트럼프 미국 대통령이 대중국 반도체 수출통제법에 직접 서명하지 않겠다고 밝혔는데요. 뭔 소리냐면 거부권을 행사하지 않고 서명 없이 자동 발효되도록 허용하겠다는 말이에요. 미중 관계와 글로벌 공급망에 심각한 파장이 예상됩니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 9,
+        "arts": [
+          {
+            "t": "트럼프 “대중 반도체 수출통제법 서명 안 할 것…미·중 관계·미국 농민에 심각한 피해”",
+            "s": "채널A",
+            "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBub2xZamJ1SXR4YVRNU2owazBZTkV1TVl6LWdBUnF2Y2FseXJ6SzMxeVE1clBiZkFzUUFLZlJrcl96eEliT3NUeTN4dmRBbjMwYWoxZjFSUkZGQUVtNGfSAWNBVV95cUxPV01ZemRPWXR4SjJPQmkxeldfMjNfVDZoNW41bm5OT2xGUXlydEMtbVd6MkpCWkRJZVhaZkUtZkVzMVNkWlRIMEo5eWFLM0VQR05OdE84SERYMmJBZzRlWHdGNVE?oc=5"
+          },
+          {
+            "t": "트럼프, 반도체 수출통제법 서명 거부…거부권 없이 자동 발효 선택",
+            "s": "주간시사매거진",
+            "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1pZEdGa0xHQlZxWTlNeEJSTE04Q3d4VG1MNmtSUURoMmdVMGdLc1NEU3RRTGRQeEFqbjFxTG1SZkJhcUcwLXBIYmp0UHVoREFsWWUzVHJYN29rQ0NyUDFKQXVncHR4VllHSWFYWjl3?oc=5"
+          },
+          {
+            "t": "트럼프, 대중 반도체법 서명거부…러·우 공방 재개",
+            "s": "연합뉴스TV",
+            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9GOGhhV00tXzBfa1hWWmtWd21pODZvdVBXOGlVbXpwOE45RzhOYVBRNVZwMkJLN0lwY0gtZlBSeDRUTE9yWHZ1SnlSRUlGREVZa0VWbDd6WFUyWG1ZQjJyNGxoYmlodUk?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "미중 반도체 갈등 속 희토류주 급등",
+        "easy": "미국과 중국의 반도체 패권 경쟁과 수출 통제가 강화될 것이라는 우려가 커지면서 희토류 관련주가 급등했는데요. 유니온머티리얼이 상한가를 기록하는 등 관련 종목들이 들썩였다는 말이에요. 공급망 불확실성이 커지고 있습니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 7,
+        "arts": [
+          {
+            "t": "[특징주] 美 반도체 수출통제법 발효 수순, 中반격?…희토류 관련주 강세",
+            "s": "연합뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yOE84NWxxckFjWmxoVE5iR3pXOVd0clFqMVRHeWFmWC1aVV9ySVZ3VTFzOWdYSUhpWXkwS1RpcW1VZkF1bVF0Z0c3SS1vQXVsdzZMUVNXYkZ0XzDSAWBBVV95cUxOX2pTTlFzeWxWNjBSbk1sYk9RemdYRUhHQlZDTkEybmM4R2loemw2MDlRT3FYSnJxRE5zTXdEOGxnX1lEVkNOY0ttdUJhVFhBOHk2dkNnS214V1dVdllqdno?oc=5"
+          },
+          {
+            "t": "[특징주] 美 반도체 수출통제 강화에 희토류주 급등…유니온머티리얼 상한가ㆍLS에코에너지 16%",
+            "s": "이투데이",
+            "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NTUJBTTN6N2lvbW9QN0dNMXd5dUg0UUtfYkRuQ2h4TEpvNk9uZHlxX09BUjlNY2xoeWh4RnNFYTVWcWJ4bThIbTVrUXBMRnBFNG4xaA?oc=5"
+          },
+          {
+            "t": "대외뉴스에 주가 널뛰기 희토류株…실적 적자에 주의해야",
+            "s": "매일경제 증권",
+            "u": "https://www.mk.co.kr/news/stock/12244012"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "SK하이닉스 HBM4E 양산",
+        "easy": "SK하이닉스가 HBM4E를 세계 최초로 조기 양산하기 시작했는데요. 후공정 대응을 빠르게 가져가며 삼성전자의 추격을 저지하고 주도권을 잡겠다는 말이에요. 메모리 반도체 시장의 경쟁이 더욱 치열해지고 있습니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 6,
+        "arts": [
+          {
+            "t": "SK하이닉스, HBM4E 양산 시작…美 수출통제법 1월 1일 발효 (12/28)",
+            "s": "네이버 프리미엄콘텐츠",
+            "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTzRHbXk0RE9HRV9pYVVBeFhnZmhLR2RWeUJjZzFwRmVZd1huVEtzRU5hR1J0SmtPVHh2SDloXzJZaHFyMk1uRnM5QjdoMVpqckRHMDFuTERkeDAxT3ZWR01RSDNPS0IyODhDblVRTWpkMUFGMm9rMzgwRHVQUVlCVzU3MzBERkU?oc=5"
+          },
+          {
+            "t": "SK하이닉스, HBM4E 세계 최초 양산…삼성 추격에 맞불",
+            "s": "비즈워치",
+            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEYThwTTBTdDh4a1JtUDhYLWxoekNrbjdCakUzTjZ3M0JnazF4RndTWTFjY0twTUU3UEJ5VjJxMGxaaVBpc2ZXbkV5RjFrNEhJUVZJaTJUQmUxYXYxVm5WWlZIVjVXNloyV3djLQ?oc=5"
+          },
+          {
+            "t": "SK하이닉스, HBM4E 조기 양산 배경은…삼성보다 빠른 후공정 대응",
+            "s": "뉴스핌",
+            "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9sOHVOOThyblRReEtKWG1PQVd5RWN5RnNPYU55LW1ROWtDWTRKckw5R3Bhazczd1I4TDVJekZpd3N6XzV5ci1KZ1JJV09IVUdiV282Szl4MmlnOXZy?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "두산로보틱스 CES 성과",
+        "easy": "두산로보틱스가 CES에서 엔비디아의 지능과 피지컬 AI를 접목한 에이전틱 샌딩 등 스스로 일하는 로봇 솔루션을 공개했는데요. 로봇 기술이 한 단계 더 진화했다는 말이에요. 다양한 협업 성과가 눈길을 끕니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 5,
+        "arts": [
+          {
+            "t": "두산로보틱스, '엔비디아 지능' 입었다…CES서 협업 성과 공개",
+            "s": "녹색경제신문",
+            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5NUVBzblI4eDhZYm1xQ1ZOZFI0R0VLTUYzSTc3U1dDY2R4OU1iVDlWQnRlUWUxNHpqYTdDRExCYW5ESTlIeGpzLWRCa2kxT05yclpMRXljQTE2N21tdmg3NnBqSDJIY3h5?oc=5"
+          },
+          {
+            "t": "두산로보틱스, CES서 엔비디아 피지컬AI 접목 ‘에이전틱 샌딩’ 공개",
+            "s": "서울경제",
+            "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9YOUpVODFYaUh0cXlxb0F1Sy1JblBjQzZTdUZFMnpKWlJJbkc1LURhcVZucjBnbnJpNUlZdndPbFoxc2F6aTNlb2hFcWRpaTNxQWfSAVNBVV95cUxQa1V5N3BMa21XeTIxOFA4ZmxpNEcwZEkwVWUxMHBHWGhHYmVRZ1NDMGpOTnVfVlIzSmFoOHZUM3c1WGNEUWppNHg0MWJYMy1zZXNBRQ?oc=5"
+          },
+          {
+            "t": "두산로보틱스, 엔비디아 손잡고 ‘스스로 일하는 로봇’ 공개",
+            "s": "한스경제",
+            "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5TSkNDVFc2WUxaZkNJMjFESUR0R0RnS3M2VGsxZmRiUS1pWjByNTg0MlJ4NXE0V2NSZGJVN19IaVp0WkNwNHVvUGlYd1JDQ20xSllRNmF5TjVzVUV4cjVvY2c1VDM4OUhVdTQ40gFvQVVfeXFMTnBhNkpuY1R2eGNTdkVNMVdWampDUkZSbDh4Xy1heXFUSXRSMUl4bnJ1WDZTeDdiNGd0U3dYd0kwaW5wWVl3VnVCbG1sSTAtZG82VzB2QVV0RmdQVC1QY2NMSUhmZmRnd3hDYzAta0lR?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "HBM 특허·패권 경쟁",
+        "easy": "삼성전자, SK하이닉스, 마이크론 등 주요 기업들이 HBM 기술 사용료를 내게 되면서 반도체 특허를 둘러싼 공방이 치열해지고 인기가 높아지고 있는데요. 메모리 반도체 시장의 주도권을 잡기 위한 경쟁이 뜨겁다는 말이에요.",
+        "score": 0.6,
+        "macro": [],
+        "n": 5,
+        "arts": [
+          {
+            "t": "\"삼성·SK·마이크론 모두 HBM 기술 사용료 낸다…반도체 특허 앞으로 적극 매입할 것\"",
+            "s": "한국경제",
+            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLSzh5SkJEcEV4UEhVVGl5NW9CVk9xdWQ3MW9oMDY5UnExN1p5cktESzVsZ3VNd21aVUoyYzRBa2tNeVR2T1hXc3M3SW5TbGY1MzFBSlJ4SWh1UQ?oc=5"
+          },
+          {
+            "t": "삼성·SK하이닉스 영업익 1000조 시대…불붙는 HBM 패권 경쟁",
+            "s": "블로터",
+            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE05MndSRUFYVmVyUWp5MDZNMG5OUVBpRkJxZHBBdzR6aWRWcnZrZzh1XzZCb3h1TVo2SXBfVlh6YWpMc0VzN0U1enBHQU5VMG82cXVHUTc1YVIzZ3FtZW00Y1BFTVpjNEZS0gFsQVVfeXFMT1Y3bkFYaHlzTE9fb0psN1UydlhFUXFVV242LTVSWHFzS1dEVzhPN3pINWM1dnl4WlhRVFJUaFpaQXU3SWhXeU14ZXZydlBLaExhU3ZLclZzS0MtZm52SHVCYW5fUGJlUkFyeHBu?oc=5"
+          },
+          {
+            "t": "HBM 시장 다변화…삼성·SK 주도권 경쟁 가열",
+            "s": "내외뉴스통신",
+            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40dEFTQjMtemY2cWJIOHFtc3FjaVNBOGNBWmRkbmdGdE9ncEg4STgtdC1sX2RYU0RYQWNTWW8zMEJOZllUVWpYZHgwNzJ4TXFIWUs0LXEtaEVwb3dxTTdCWmthb0J4bktjM0kzWNIBcEFVX3lxTFBJV3hQa1V5c0NGV1ExUHF3RHZEWmtNbk9WQVdMeDl1WkRxOG5WMWNYaDlOcGdGb2NUYzlNOGFfN1JxUGtiTlNscGpRTUZpdWFSaTBMMm9YaUlUYVlxcUlDNFNkbEdTUmNBQVdNaVBaUVA?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "거시",
+        "title": "트럼프 연준 비판 및 금리 인하",
+        "easy": "트럼프 미국 대통령이 연방준비제도를 미국 최대의 적이라고 비판하며 세계 최저금리가 되어야 한다고 주장했는데요. 금리 정책을 두고 마찰을 빚고 있다는 말이에요. 향후 통화 정책 방향에 관심이 쏠립니다.",
+        "score": 0.2,
+        "macro": [
+          "금리",
+          "연준"
+        ],
+        "n": 3,
+        "arts": [
+          {
+            "t": "트럼프 ″美 최대 적은 中·러시아 아닌 연준…세계 최저금리 돼야″",
+            "s": "파이낸셜뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jUFh5M05uYjA0RzczV2xjV2cxMEhTb09SRzk2bDBhSFhYNV9iTEJpV2U1LTNnVGZPdUpSNzlFRTRmN0VQNWlPTVZtTWt5RXhiSkxhd3NvSV9HUQ?oc=5"
+          },
+          {
+            "t": "트럼프 \"美 최대 적은 中·러시아 아닌 연준…세계 최저금리 돼야\"",
+            "s": "뉴스1",
+            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE96MWVJS0dFT0ZHLWo1T3c2S3pwQVFIMEstSFNkUjQ2UVRmTWE2RUNxY3JXU2V1TWw0Z2xaSDNFeXVpSUZUQnpnRkNBZ2NvSEtscHRkaVZLdE1Jb1NpM1Z1NHRPeUV5MDg?oc=5"
+          },
+          {
+            "t": "트럼프 \"연준은 美 최대의 적…금리, 세계에서 가장 낮아야\"(상보)",
+            "s": "연합인포맥스",
+            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56Q2tsZTV2Z2Z3QnlpWjVpWXRtOWl4ZTZmN0dfMkNVeHBuSGhUejhTYXRRcG1pZnNPc3MwaW51NEQyell0M0FOQ3c1ejF3Y1FOZ3VCaHZmMHhuZkl6NGp2OXBzYzVRMjZjSThHVGZfUHI?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "거시",
+        "title": "한은 기준금리 및 경제 전망",
+        "easy": "한국은행이 내년 기준금리를 결정할 때 물가 목표치 상회 지속과 성장 흐름뿐만 아니라 집값과 가계부채 등 금융안정을 종합적으로 고려하겠다고 밝혔는데요. 대내외 여건에 따라 인상 시기와 속도가 결정된다는 말이에요. 신중한 통화 정책 운용이 예상됩니다.",
+        "score": 0.2,
+        "macro": [
+          "기준금리",
+          "한은"
+        ],
+        "n": 3,
+        "arts": [
+          {
+            "t": "한은, 내년 물가 목표치 상회 지속…기준금리, ′집값·가계부채′ 등 종합 고려",
+            "s": "데일리매거진",
+            "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1YY2xvZGNLSndhWkt6OEVoX1NKSnEtNXJyN1p4R0N6T1JReEVZMDdMV01wYzZmQlBVdkhBa3d4Wmk1ak0tZEFhMDFyamluRnNzakM1dS1pcWs3V3AxOURUdER1MkZLZFR2UFRsOXU5eG0zdURQYXp1OFV2RQ?oc=5"
+          },
+          {
+            "t": "한은 \"내년 기준금리, 물가 및 성장흐름·금융안정 종합 고려해 결정\"",
+            "s": "아시아경제",
+            "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkekt3MG9GdGpxbUo5SHBOeEhZa09GXzltS3RSeVJ6d0hSb1h0eXQ5ODFCeThXTDRRYk81OGFSeEFCWmpfWHRIR0xDMFd2MEpraEdRemlKWHNKTzRDTlZDXw?oc=5"
+          },
+          {
+            "t": "한은 \"대내외 여건 따라 기준금리 인상 시기·속도 결정\"",
+            "s": "매일경제 마켓",
+            "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qWUpUdE1BT0wwRGs2YnZFcFI2d1JnZjZGZzRoZ01SNXdJSUhBb2dxYnNNYVd2Mml0aHdfc3VLOG13cWxwRnB2TW5STXJKQ2NnUGc?oc=5"
+          }
+        ]
+      }
+    ],
+    "source": "v2_secretary/결과/갱신/2026-12-28_1207.json"
+  },
   "flows": {
     "day": "2026-12-28",
     "same_day": true,
@@ -2054,14 +2248,16 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-28",
-      "start": "2026-12-28 11:47:01",
+      "start": "2026-12-28 12:07:00",
       "by": "github",
       "where": "GitHub",
-      "mode": "indicators",
-      "end": "2026-12-28 11:47:28",
-      "secs": 27,
+      "mode": "refresh",
+      "flows_retry_exit": 0,
       "indicators_refresh_exit": 0,
-      "calls": 0,
+      "end": "2026-12-28 12:09:04",
+      "secs": 123,
+      "exit": 0,
+      "calls": 2,
       "result": "ok"
     },
     "last_auto_run_source": "v2_secretary/data/auto/runs.jsonl",
@@ -8829,12 +9025,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 4번 · 장부 새 줄 5개 · 새벽: 지표 20/21 받음 · 새 줄 4개 · 못 받음: renewable_share · 20.6초",
+        "line_out": "내보냄: 오늘 받기 5번 · 장부 새 줄 5개 · 새벽: 지표 20/21 받음 · 새 줄 4개 · 못 받음: renewable_share · 20.6초",
         "metrics": {
-          "in": 4,
+          "in": 5,
           "out": 5,
           "calls": 0,
-          "secs": 85.8,
+          "secs": 106.8,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -9309,9 +9505,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 724초 · AI 24콜 · ok · 그 뒤 낮 갱신·지표만 3번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 724초 · AI 24콜 · ok · 그 뒤 낮 갱신·지표만 4번",
         "metrics": {
-          "in": 4,
+          "in": 5,
           "out": 1,
           "calls": 24,
           "secs": 724.0,
