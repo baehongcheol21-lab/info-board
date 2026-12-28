@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-28",
-  "generated_at": "2026-12-28 16:08:09",
-  "made_iso": "2026-12-28T16:08:09+09:00",
+  "generated_at": "2026-12-28 21:11:19",
+  "made_iso": "2026-12-28T21:11:19+09:00",
   "freshness": {
     "lines": [
       "모델 감시: 새 모델 이름 gemini-api-cli · 단종·전환 말 든 줄 1개 (2026-12-28 확인 — 결과지 아래쪽)"
@@ -12,17 +12,83 @@ window.PANEL_DATA = {
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
   "refresh": {
-    "tag": "1606",
-    "made_iso": "2026-12-28T16:06:27+09:00",
-    "new": 410,
-    "news_new": 334,
+    "tag": "2109",
+    "made_iso": "2026-12-28T21:09:10+09:00",
+    "new": 458,
+    "news_new": 370,
     "calls": 2,
     "error": "",
     "times": [
       "1207",
-      "1606"
+      "1606",
+      "2109"
     ],
     "picks": [
+      {
+        "seat": "뉴스",
+        "title": "미국 반도체 수출통제법 발효",
+        "easy": "미국의 대중국 반도체 수출통제 강화법이 서명 없이 자동 발효되는 수순을 밟게 되었습니다. 도널드 트럼프 미국 대통령이 서명을 거부하면서 미중 관계에 심각한 피해가 우려된다고 밝혔는데요, 이로 인해 국내 증시에서 삼성전자와 SK하이닉스 등 반도체 주가가 급락하고 희토류 관련주가 급등하는 등 시장이 크게 흔들렸다는 겁니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 10,
+        "arts": [
+          {
+            "t": "美 반도체 수출통제법 발효 수순, 中반격?…희토류 관련주 강세(종합)",
+            "s": "연합뉴스 마켓+",
+            "u": "https://www.yna.co.kr/view/AKR20261228036251008"
+          },
+          {
+            "t": "트럼프, 반도체 수출통제법 서명 거부…거부권 없이 자동 발효 선택",
+            "s": "주간시사매거진",
+            "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1pZEdGa0xHQlZxWTlNeEJSTE04Q3d4VG1MNmtSUURoMmdVMGdLc1NEU3RRTGRQeEFqbjFxTG1SZkJhcUcwLXBIYmp0UHVoREFsWWUzVHJYN29rQ0NyUDFKQXVncHR4VllHSWFYWjl3?oc=5"
+          },
+          {
+            "t": "트럼프 \"반도체 수출통제 법안 서명 않고 발효…미중 관계 심각한 피해\"",
+            "s": "뉴스핌",
+            "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5wbzVtYmJGZUprRmwyU01Jc2s0eHJXdktCNG54ci1PRUxKLTFXOEozRmdwQVhkWGdMV25PTGpRU1BsTkdjUkswMmZKSlo0WjhrRTNUNVA5TnZuS0pH?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "전북테크노파크 배터리 소재 인력 양성",
+        "easy": "전북테크노파크가 배터리 소재 전문인력을 양성하기 위한 4차 교육생 모집에 나섰습니다. 실습 80% 비율로 구성되어 전액 지원되는 교육과정을 통해 현장 맞춤형 인재를 키워낸다는 말이에요.",
+        "score": 0.6,
+        "macro": [],
+        "n": 5,
+        "arts": [
+          {
+            "t": "전북TP, 배터리 소재 전문인력 4차 교육생 모집…실습 80%·전액 지원",
+            "s": "프레시안",
+            "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtZjJ1VktmaGlmcWkwNXB6YTJnTDN2WnphakpxTTJkV25JRGZzTkRWRDdnLXJoNTdsMFhJeUVVTGVReDdZV1BMTUo4X2ZoRDQ3cVpqM1FmT2FQSVlFbnJiQlA4b0VjdWZUR0Ew?oc=5"
+          },
+          {
+            "t": "전북테크노파크, 배터리 소재 전문인력 교육과정(4차) 교육생 모집",
+            "s": "전자신문",
+            "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE45dUJTc2tVVTFiZFdmWk5HdS12XzZLUXdfZm9ZTGdTVE15cVM4OFVYQy1ORUhTOUZyOFVjWjJfcmQwM3liNks5d3ItZGk0UQ?oc=5"
+          },
+          {
+            "t": "전북TP, 배터리 소재 전문인력 교육생 모집",
+            "s": "전북도민일보",
+            "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3SkwtWVJOUDdVOXdCaVBFZGZUdGFOQWNLaFZHYmVBd0VVd0FQcWFyd2hzYjlySk5JSmVKQWZjbEpPN0tuRFlIMG40S1ZYUm1Fb3dKaWxxUVRGZkVmRkVNTGNUV1N6QlFEdkJJ?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "[2026 결산-천연가스·도시가스] 공급망 위기·산업 재편…가스산업 격변",
+        "easy": "",
+        "score": 0.6,
+        "macro": [],
+        "n": 1,
+        "arts": [
+          {
+            "t": "[2026 결산-천연가스·도시가스] 공급망 위기·산업 재편…가스산업 격변",
+            "s": "에너지신문",
+            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBwU2I3YW93RzFoWm5SdUJtaW9kZTBCZDVHdmV3RWttcm5lR2VKYTczM09tQmJ2VjFVVlpTME05R2V0bmdMcnBROE9aX3M1N1YzdVNUbUdXQ0tqOElXZmx3cFN0cDBoa2RMZk5KSXRIZEU?oc=5"
+          }
+        ]
+      },
       {
         "seat": "뉴스",
         "title": "EU 천연가스 고갈 우려 '한풀 꺾여'…이달 LNG 수입 역대 최대 전망",
@@ -54,118 +120,62 @@ window.PANEL_DATA = {
         ]
       },
       {
-        "seat": "뉴스",
-        "title": "日, 7년 만에 LNG선 재도전..韓·中 아성에 5조원 승부수",
-        "easy": "",
-        "score": 0.6,
-        "macro": [],
-        "n": 1,
+        "seat": "거시",
+        "title": "트럼프 연준 금리 인하 압박",
+        "easy": "도널드 트럼프 미국 대통령이 연방준비제도를 향해 중국과 러시아보다 더 위험한 적이라고 강하게 비판하며 금리 인하를 거듭 압박했습니다. 세계 최저금리가 되어야 한다고 주장하며 통화정책을 두고 연준과의 갈등을 키우고 있다는 말이에요.",
+        "score": 0.3,
+        "macro": [
+          "금리",
+          "연준"
+        ],
+        "n": 5,
         "arts": [
           {
-            "t": "日, 7년 만에 LNG선 재도전..韓·中 아성에 5조원 승부수",
-            "s": "파이낸셜뉴스",
-            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wcEZhSDZibEJIQUdlM2o2dFJOOURLLWgzNlVFNmpmTDN3UVdOMzlfNXJnU0I2UVpOeVN0VjZnX1ItZWxkTjgzZ3pNRTdNTEFPeDJRR0ExVjZDUQ?oc=5"
+            "t": "“중국·러시아보다 더 위험하다”…트럼프, 금리 인하 또 압박",
+            "s": "에너지경제신문",
+            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04SEh6VXhjenpDamFDSzNqdlhkcmdUN1ZZWEhCU3Y2U3B5Q1k5ekRWa2Y4dW1UNXozTHA1UFdQWlI5NEUwMzVtcUFtaVFxRTJ4NXBDUWVydjk0QWM?oc=5"
+          },
+          {
+            "t": "트럼프 \"中·러시아보다 위험한 적은 연준\"…금리 인하 또 압박",
+            "s": "뉴스핌",
+            "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpendrU2ZzcHpRWXlQaTJZNDA3dGRFWmV0UXlkM2NXMkRrZ2hDdnlib1RyWUh1Y2JkZUY0R3l4S3QxMGRiTlZKMTc1Vm9NY3YwTzg1RFJNMW5IcG5W?oc=5"
+          },
+          {
+            "t": "트럼프 \"美 최대 적은 中·러시아 아닌 연준…세계 최저금리 돼야\"",
+            "s": "시애틀N",
+            "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9fM2FMZUVIX0ZrSGpQTWN1RVpNYk9YLXBkVVRHSTYzV2NOa09aNTM5MGc1UTFGMXJsMXRUOHdjeHNTWUpRY3N3YjNUNA?oc=5"
           }
         ]
       },
       {
-        "seat": "뉴스",
-        "title": "미국 대중 반도체 통제",
-        "easy": "도널드 트럼프 미국 대통령이 대중국 반도체 수출통제 강화법에 서명을 거부했습니다. 하지만 법안은 거부권 없이 자동 발효될 수순을 밟고 있는데요, 뭔 소리냐면 대통령이 직접 서명하지는 않지만 법 시행 자체는 허용된다는 말이에요. 이 때문에 미중 관계가 심각한 훼손을 입을 거라는 우려가 나오고 있습니다.",
-        "score": 0.55,
-        "macro": [],
-        "n": 4,
-        "arts": [
-          {
-            "t": "트럼프, 반도체 수출통제법 서명 거부…거부권 없이 자동 발효 선택",
-            "s": "주간시사매거진",
-            "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1pZEdGa0xHQlZxWTlNeEJSTE04Q3d4VG1MNmtSUURoMmdVMGdLc1NEU3RRTGRQeEFqbjFxTG1SZkJhcUcwLXBIYmp0UHVoREFsWWUzVHJYN29rQ0NyUDFKQXVncHR4VllHSWFYWjl3?oc=5"
-          },
-          {
-            "t": "트럼프, 대중 반도체 통제법 서명 거부… 법 시행은 허용",
-            "s": "IT조선",
-            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1mOG16OHZkUEdKV1V1LVNhOGJIVXBjVVd1b3lERE05QldzZ2wwakFsY0tDNHJqY2lRc2Nqal9rRkVGd1k1LUpJcGtkWE5uZTlPczYtSmRuLXFtVmQ5M2ZSSTFjVERNQmJFT1hGd05zTW7SAXRBVV95cUxOV3c4LXFpd29OT3BQLXpiTWJfQUx1Vkdhc1A5Znd4MkJtdE52RTNKTmQzcC00bURzcGJUYmpLT2g2VDMtcGdMRXA5WEZxM0FHRnFhSFFVQlBiVVZIYS1HU2Z0SnZoS0c2X2FyN2g4aDhjOEwyOQ?oc=5"
-          },
-          {
-            "t": "트럼프, 대중 반도체 수출통제법 '서명 없는 발효' 선택… 책임 의회로 돌리나",
-            "s": "서울뉴스통신",
-            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpVzNjZzNwV0dtM3pEaElMSkN0NkdWZ3U3YmlJNDN5OFh5NWJ6Sk9VM0g3V1gxMEo0dGxuTEcyRlRBQXRneV9UT0dQeVNFSUNkSzdCOG9iMjhIOVZndTc1NDdmNEZ5b1ZlMEhOUg?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "SK하이닉스 HBM4E 양산",
-        "easy": "SK하이닉스가 반도체 업계 최초로 HBM4E 8단 양산을 시작했습니다. 삼성 등과의 HBM 패권 경쟁에서 우위를 점하려는 조치인데요, 뭔 소리냐면 차세대 메모리 시장을 선점하기 위한 승부수를 띄웠다는 말이에요. 그래서 빠른 후공정 대응으로 주목을 받고 있습니다.",
-        "score": 0.5,
-        "macro": [],
+        "seat": "거시",
+        "title": "한국은행·예보 등 노조 지방 이전 반대",
+        "easy": "정부가 제2차 공공기관 지방 이전을 추진하는 가운데 한국은행과 예금보험공사 등 6개 기관 노동조합이 공동 대응에 나섰습니다. 회원들의 돈으로 운영되어 공공기관이 아니라는 입장을 밝히며 오는 31일 지방 이전 반대 공동집회를 열기로 했다는 말이에요.",
+        "score": 0.2,
+        "macro": [
+          "한국은행"
+        ],
         "n": 3,
         "arts": [
           {
-            "t": "SK하이닉스 ‘HBM4E 8단’ 양산 시작…반도체 업계 최초",
-            "s": "JTBC",
-            "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzTDc0SERRc1d5YUxIV2VXWC1jbXljN1NSdkRKdkVuX0lydnREejVSbDZwWFZzWDFJY3ljUWlxNnl0NXJIaThfTW5ueE1MbFp2X2c?oc=5"
+            "t": "한은·예보 등 6개 기관 노조, 지방 이전 추진에 공동 대응(종합3보)",
+            "s": "연합뉴스 경제",
+            "u": "https://www.yna.co.kr/view/AKR20261228044653002"
           },
           {
-            "t": "SK하이닉스 HBM4E 세계 최초 양산…중국 관영매체도 한국 반도체 기술 주목",
-            "s": "전남일보|진일보",
-            "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBmSzZMZHZCLTNYLS11M25ia2RTMnY1djZRck03RWlvZVJPWVlJclVJX3hhdnNpWkw4R01VLVJXLXM5YlZra3NDUlV6M2N3MzlScTk2UklUNjlsZU5rYlY5c0lnXzFWb2FEbDRiYVVnRQ?oc=5"
+            "t": "한은·예보 등 6개 기관 노조, 31일 지방 이전 반대 공동집회(종합2보)",
+            "s": "연합뉴스 마켓+",
+            "u": "https://www.yna.co.kr/view/AKR20261228044652002"
           },
           {
-            "t": "SK하이닉스, HBM4E 세계 최초 양산…삼성 추격에 맞불",
-            "s": "비즈워치",
-            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEYThwTTBTdDh4a1JtUDhYLWxoekNrbjdCakUzTjZ3M0JnazF4RndTWTFjY0twTUU3UEJ5VjJxMGxaaVBpc2ZXbkV5RjFrNEhJUVZJaTJUQmUxYXYxVm5WWlZIVjVXNloyV3djLQ?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "거시",
-        "title": "트럼프 연준 비난",
-        "easy": "도널드 트럼프 미국 대통령이 연준을 향해 미국의 가장 위험한 적이라고 맹비난했습니다. 금리를 세계에서 가장 낮추라며 거듭 인하를 압박했는데요, 뭔 소리냐면 중국이나 러시아보다 통화 정책을 이끄는 연준의 태도가 더 위험하다고 봤다는 거예요. 금리 인하를 둘러싼 갈등이 계속 이어지고 있습니다.",
-        "score": 0.25,
-        "macro": [
-          "연준"
-        ],
-        "n": 4,
-        "arts": [
-          {
-            "t": "트럼프, \"中·러 아닌 연준이 美 최대의 적\" 맹비난",
-            "s": "한국경제",
-            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQSFBzQUM2aGltb0RJemprLWlkemwzcmFTT1ZnZjlBSXdPRFh6MzJHYWpZWEhMbkhpRGJlSDhPMjVUakVmUWRSZXdNMGdRY2lNbHlRUE5Ed0hmUQ?oc=5"
-          },
-          {
-            "t": "트럼프 “연준은 美 최대의 적”…금리 인상 18일 만에 또 인하 압박",
-            "s": "이데일리",
-            "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQamJEN0RiZWhvM3REakQtdGxrMlFTY0ZkOWFaVlQ2ZnBOY3psNVBkcFQyN1VsMVJUY2lkNmVZNFFBaEpxM3dRX09TNktIamZ4Ykw0SERvYUVNZHlDSVRPSUpvRjNKTjA3V3hQczg1dFVya2ZDWGFFa3RXTFh6U3FCbA?oc=5"
-          },
-          {
-            "t": "트럼프 \"연준은 美 최대의 적…금리, 세계에서 가장 낮아야\"(상보)",
-            "s": "연합인포맥스",
-            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56Q2tsZTV2Z2Z3QnlpWjVpWXRtOWl4ZTZmN0dfMkNVeHBuSGhUejhTYXRRcG1pZnNPc3MwaW51NEQyell0M0FOQ3c1ejF3Y1FOZ3VCaHZmMHhuZkl6NGp2OXBzYzVRMjZjSThHVGZfUHI?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "거시",
-        "title": "기준금리 올리는 한은, 은행엔 중기대출 금리 인하 유도 … 고심 깊어지는 은행권",
-        "easy": "",
-        "score": 0.1,
-        "macro": [
-          "금리",
-          "기준금리",
-          "한은"
-        ],
-        "n": 1,
-        "arts": [
-          {
-            "t": "기준금리 올리는 한은, 은행엔 중기대출 금리 인하 유도 … 고심 깊어지는 은행권",
-            "s": "뉴데일리 경제",
-            "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9HY1dMZGlGbkxmNGtwYkJTcnMtQmVPRTE2Yks1VlZnWjNZOTR0TjFUcTZJbGhKUkcxRHF4NDJCdE53NG1NN3ZfZ2pobjVfQWRtaEpudTFvUFh6cm96NThwQ2MwU3lTem1Hb29IbzRSMkY2RGhGQ2cteTRYMNIBgAFBVV95cUxNNTN6X2ZGaVVlVldWcF8zd0p2SS1TbDhJOEZUYlJPTDVvY2tLN0dWX0QtWGl6V29EZzZ4R2dWQ08wamtnb0hCbEdNMXVtLVJHWGotWVotOGZsMC10V2k0dkhaSkJKbk41cFltWjVQMFAwaWN3NjNwVUlvVjhXTVlvcw?oc=5"
+            "t": "한은·예보 등 6개 기관, 지방이전 반대 공동 대응 나선다",
+            "s": "매일경제 경제",
+            "u": "https://www.mk.co.kr/news/economy/12244036"
           }
         ]
       }
     ],
-    "source": "v2_secretary/결과/갱신/2026-12-28_1606.json"
+    "source": "v2_secretary/결과/갱신/2026-12-28_2109.json"
   },
   "flows": {
     "day": "2026-12-28",
@@ -2212,14 +2222,14 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-28",
-      "start": "2026-12-28 16:06:27",
+      "start": "2026-12-28 21:09:10",
       "by": "github",
       "where": "GitHub",
       "mode": "refresh",
       "flows_retry_exit": 0,
       "indicators_refresh_exit": 0,
-      "end": "2026-12-28 16:08:08",
-      "secs": 102,
+      "end": "2026-12-28 21:11:19",
+      "secs": 129,
       "exit": 0,
       "calls": 2,
       "result": "ok"
@@ -8989,12 +8999,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 6번 · 장부 새 줄 9개 · 새벽: 지표 20/21 받음 · 새 줄 4개 · 못 받음: renewable_share · 20.6초",
+        "line_out": "내보냄: 오늘 받기 7번 · 장부 새 줄 10개 · 새벽: 지표 20/21 받음 · 새 줄 4개 · 못 받음: renewable_share · 20.6초",
         "metrics": {
-          "in": 6,
-          "out": 9,
+          "in": 7,
+          "out": 10,
           "calls": 0,
-          "secs": 128.8,
+          "secs": 145.9,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -9469,9 +9479,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 724초 · AI 24콜 · ok · 그 뒤 낮 갱신·지표만 5번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 724초 · AI 24콜 · ok · 그 뒤 낮 갱신·지표만 6번",
         "metrics": {
-          "in": 6,
+          "in": 7,
           "out": 1,
           "calls": 24,
           "secs": 724.0,
