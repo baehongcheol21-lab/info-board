@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-29",
-  "generated_at": "2026-12-29 04:51:02",
-  "made_iso": "2026-12-29T04:51:02+09:00",
+  "generated_at": "2026-12-29 04:54:23",
+  "made_iso": "2026-12-29T04:54:23+09:00",
   "freshness": {
     "lines": [
       "모델 감시: 새 모델 이름 gemini-api-cli · 단종·전환 말 든 줄 1개 (2026-12-28 확인 — 결과지 아래쪽)"
@@ -2110,12 +2110,12 @@ window.PANEL_DATA = {
     },
     "last_auto_run_source": "v2_secretary/data/auto/runs.jsonl",
     "papers": {
-      "day": "2026-12-27",
-      "day_label": "12월 27일(2일 전)",
-      "made": "2026-12-27T04:34:50",
-      "calls": 1,
-      "same_day": false,
-      "source": "v2_secretary/결과/논문/2026-12-27_논문.json"
+      "day": "2026-12-29",
+      "day_label": "12월 29일(오늘)",
+      "made": "2026-12-29T04:54:23",
+      "calls": 19,
+      "same_day": true,
+      "source": "v2_secretary/결과/논문/2026-12-29_논문.json"
     }
   },
   "chapters": {
@@ -10996,109 +10996,1079 @@ window.PANEL_DATA = {
       "title": "챕터 5 · 논문",
       "addr": "처리-4",
       "kind": "papers",
-      "day": "2026-12-27",
-      "day_label": "12월 27일(2일 전)",
-      "day_rel": "2일 전",
-      "day_note": "12월 27일(2일 전) 논문이에요. 오늘 논문은 논문 풀이(새벽 바퀴 바로 뒤, 백업 12:07)가 끝나면 이 자리로 바뀌어요.",
-      "made": "2026-12-27T04:34:50",
+      "day": "2026-12-29",
+      "day_label": "12월 29일(오늘)",
+      "day_rel": "오늘",
+      "day_note": "12월 29일(오늘) 논문 — 논문 풀이가 끝난 결과예요.",
+      "made": "2026-12-29T04:54:23",
       "picks_max": 10,
-      "status": "돎 — 2026-12-27 논문 풀이 1편 / 새 논문 1편",
+      "status": "돎 — 2026-12-29 논문 풀이 18편 / 새 논문 18편",
       "headline": {
-        "text": "12월 27일(2일 전) 새 논문 1편 · 풀이한 1편 중 제어·로봇 쪽이 1편으로 가장 많아요. (arXiv는 오늘 새 목록이 없었어요)",
-        "text_orig": "오늘 새 논문 1편 · 풀이한 1편 중 제어·로봇 쪽이 1편으로 가장 많아요. (arXiv는 오늘 새 목록이 없었어요)",
+        "text": "오늘 새 논문 18편 · 풀이한 18편 중 AI 모델·학습법 쪽이 9편으로 가장 많아요. (arXiv는 오늘 새 목록이 없었어요)",
+        "text_orig": "",
         "n_new": {
-          "val": 1,
-          "source": "v2_secretary/결과/논문/2026-12-27_논문.json"
+          "val": 18,
+          "source": "v2_secretary/결과/논문/2026-12-29_논문.json"
         },
         "n_done": {
-          "val": 1,
-          "source": "v2_secretary/결과/논문/2026-12-27_논문.json"
+          "val": 18,
+          "source": "v2_secretary/결과/논문/2026-12-29_논문.json"
         },
         "n_done_new": {
-          "val": 1,
-          "source": "v2_secretary/결과/논문/2026-12-27_논문.json"
+          "val": 18,
+          "source": "v2_secretary/결과/논문/2026-12-29_논문.json"
         },
         "n_done_backlog": {
           "val": 0,
-          "source": "v2_secretary/결과/논문/2026-12-27_논문.json"
+          "source": "v2_secretary/결과/논문/2026-12-29_논문.json"
         },
         "n_waiting": {
           "val": 0,
-          "source": "v2_secretary/결과/논문/2026-12-27_논문.json"
+          "source": "v2_secretary/결과/논문/2026-12-29_논문.json"
         },
         "n_failed": {
           "val": 0,
-          "source": "v2_secretary/결과/논문/2026-12-27_논문.json"
+          "source": "v2_secretary/결과/논문/2026-12-29_논문.json"
         },
-        "top_tag": "제어·로봇",
+        "top_tag": "AI 모델·학습법",
         "top_tag_n": {
-          "val": 1,
-          "source": "v2_secretary/결과/논문/2026-12-27_논문.json"
+          "val": 9,
+          "source": "v2_secretary/결과/논문/2026-12-29_논문.json"
         }
       },
       "flow": {
-        "text": "풀이한 1편 중 제어·로봇 1편 순으로 많아요.",
-        "by": "틀",
+        "text": "오늘 풀이한 논문들 중에서는 AI 모델과 학습법, 그리고 AI 에이전트와 도구를 다룬 내용이 가장 눈에 띄는데요. 공간 추론과 삼차원 복원을 함께 다루거나 작업 전환을 돕는 연구들이 많았거든요. 특히 눈에 띄게 다른 주제로는 로봇 제어를 위해 영상과 깊이를 함께 예측하는 모션 월드 모델 같은 제어·로봇 연구도 함께 올라왔다는 겁니다.",
+        "by": "ai",
         "flags": []
       },
       "map": [
+        {
+          "tag": "AI 모델·학습법",
+          "n": 9,
+          "n_done": 9,
+          "one_lines": [
+            "공간 추론과 3D 복원을 통합한 MLLM인 Uspace를 개발했어요.",
+            "암묵적 스텝 감쇠를 해결하는 각도 스케줄 뮤온(ASM)을 제안했어요.",
+            "대형 언어 모델 에이전트의 올바른 도구 사용을 돕는 SteerGen을 개발했다."
+          ]
+        },
+        {
+          "tag": "AI 에이전트·도구",
+          "n": 6,
+          "n_done": 6,
+          "one_lines": [
+            "음성 지시를 이해하고 작업을 멈춤 없이 전환하는 로봇 에이전트를 개발했어요.",
+            "로봇의 전략 기억과 인식 도구를 함께 진화시키는 Obs2Act를 제안했어요.",
+            "비디오 제작 자동화를 위한 풀스택 에이전트 하네스를 개발했어요."
+          ]
+        },
+        {
+          "tag": "영상·음성·멀티모달",
+          "n": 2,
+          "n_done": 2,
+          "one_lines": [
+            "미분 가능한 잠재 연결로 멀티모달 모델을 효율적으로 결합했어요.",
+            "영상 생성 모델에 3D 정보를 결합해 손과 물체의 상호작용을 4D로 예측했어요."
+          ]
+        },
         {
           "tag": "제어·로봇",
           "n": 1,
           "n_done": 1,
           "one_lines": [
-            "접촉 제어 실패를 막는 PhysBarrier-WM 구조를 개발했어요."
+            "로봇 제어를 위해 영상과 움직임, 깊이를 함께 예측하는 모션 월드 모델을 만들었어요."
           ]
         }
       ],
-      "picks": [],
+      "picks": [
+        {
+          "canon_id": "2612.41456",
+          "badge": "실무 인기",
+          "why": "허깅페이스 추천 83"
+        },
+        {
+          "canon_id": "2612.41448",
+          "badge": "의외",
+          "why": "오늘 풀이 중 드문 주제 '제어·로봇'(1편) — 키워드·추천수와 상관없이 고름"
+        },
+        {
+          "canon_id": "2612.34357",
+          "badge": "실무 인기",
+          "why": "허깅페이스 추천 52"
+        },
+        {
+          "canon_id": "2612.27098",
+          "badge": "의외",
+          "why": "오늘 풀이 중 드문 주제 '영상·음성·멀티모달'(2편) — 키워드·추천수와 상관없이 고름"
+        }
+      ],
       "cards": [
         {
-          "canon_id": "2612.41052",
-          "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+          "canon_id": "2612.41456",
+          "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
           "field": "허깅페이스",
           "sources": [
             "허깅페이스"
           ],
           "links": {
-            "hf": "https://huggingface.co/papers/2612.41052",
-            "arxiv": "https://arxiv.org/abs/2612.41052"
+            "hf": "https://huggingface.co/papers/2612.41456",
+            "arxiv": "https://arxiv.org/abs/2612.41456"
           },
           "published": "2026-12-24",
-          "first_seen": "2026-12-27",
+          "first_seen": "2026-12-29",
           "backlog": false,
-          "hf_upvotes": 0,
-          "score": 1.0,
-          "score_why": "오늘 +1",
+          "hf_upvotes": 83,
+          "score": 9.3,
+          "score_why": "추천 83 → +8.3 · 오늘 +1",
           "state": "풀이 끝",
           "keywords": [],
           "ai": {
-            "easy1_title": "접촉이 많은 로봇 제어에서 왜 실패가 생겼나",
-            "easy1_desc": "연구진이 접촉이 많은 조작 작업에서 GPU 병렬 제어기가 겪는 3가지 얽힌 실패 모드를 살펴봤는데요. 계획 장치는 결정론적 4비트 양자화 계단을 악용해 보상을 환각해 내고, 이차 계획법(QP) 필터는 나눗셈과 워프 발산 때문에 멈춰 서게 된다는 겁니다. 게다가 고정 모델 장벽 방패는 접촉 렌치가 바뀔 때 잠겨 버린다는 말이에요. 쉽게 말하면, 양자화 편향과 나눗셈 병목, 모델 고정 때문에 제어기가 제대로 작동하지 못했다는 셈이에요.",
-            "easy1_evidence": "GPU-parallel controllers for contact-rich manipulation face three coupled failure modes.",
-            "easy2_title": "PhysBarrier-WM을 도입해서 무엇이 달라졌나",
-            "easy2_desc": "그래서 연구진은 3계층 제어 및 안전 방패 아키텍처인 PhysBarrier-WM을 선보였는데요. 상태 없는 뺄셈 대칭 디더링으로 가변 난수 생성기 상태 없이 4비트 편향을 없애고, 나눗셈이 없는 주-KKT 폴리토프 이산 제어 장벽 필터를 적용했다는 겁니다. 그 결과 3D ManiSkill3 테스트에서 82.3%의 OOD 안전 성공률을 기록하는 등 여러 환경에서 성능이 크게 개선됐다는 장점이 있는데요. 대신 양방향 강성 벽 DOB 채터가 드러난다는 점도 함께 나타났다는 겁니다.",
-            "easy2_evidence": "We present PhysBarrier-WM, a three-layer control and safety-shield architecture.",
-            "topic": "연구진은 접촉이 많은 로봇 조작에서 발생하는 실패 모드를 해결하기 위해 PhysBarrier-WM 제어 및 안전 방패 아키텍처를 개발해 성능을 검증했어요.",
-            "topic_evidence": "We present PhysBarrier-WM, a three-layer control and safety-shield architecture.",
+            "easy1_title": "기하학을 따로 쓰던 두 기술을 하나로 묶어 봤습니다",
+            "easy1_desc": "비디오 영상에서 공간을 파악하려면 깊이와 카메라 위치 같은 기하학적 정보가 필요한데요, 기존 3D 복원 모델은 기하학만 다루고 멀티모달 대형 언어 모델(MLLM)은 기하학 정보를 거의 못 다루거나 따로 모듈을 썼다는 거예요. 그래서 연구진은 스트리밍 공간 추론과 3D 복원을 하나로 묶은 기본형 MLLM인 Uspace를 선보였습니다. 쉽게 말하면, 따로 놀던 두 기능을 하나의 모델 안에서 동시에 처리하게 만든 셈이라는 말이에요.",
+            "easy1_evidence": "Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module.",
+            "easy2_title": "입력 단계부터 시간을 연결해 한 모델로 공간을 읽어 냅니다",
+            "easy2_desc": "방법은 비디오가 들어올 때 예측 헤드로 밀집 깊이와 카메라 위치를 바로 뽑아내고, 같은 상태를 활용해 질문에 답하며 반응 시점까지 정하도록 만들었는데요, 비디오 인코더에 이른 시간 모델링을 더해 프레임들을 과거와 엮어 주는 StreamLink를 도입했다는 거예요. 기하학 지도 학습 덕분에 공간 추론 능력까지 좋아졌다는 장점이 있는데, 대신 온라인 기하학이 프레임 간 대응에 크게 기댄다는 점도 함께 따라온다는 겁니다. 쉽게 말하면, 외부 모듈 없이 언어 모델 자체가 실시간 3D 복원 도구 역할을 하게 만든 셈이에요.",
+            "easy2_evidence": "We present Uspace, a native MLLM that unifies streaming spatial reasoning and 3D reconstruction.",
+            "topic": "비디오 스트림에서 공간 추론과 3D 복원을 동시에 해내는 단일 멀티모달 대형 모델 Uspace의 개발과 성능 평가에 대한 연구예요.",
+            "topic_evidence": "We present Uspace, a native MLLM that unifies streaming spatial reasoning and 3D reconstruction.",
             "points": [
               {
-                "subtitle": "4비트 편향 제거와 나눗셈 없는 필터",
-                "desc": "상태 없는 뺄셈 대칭 디더링을 통해 가변 난수 생성기 상태 없이 4비트 편향을 제거했는데요. 나눗셈이 없는 주-KKT 폴리토프 이산 제어 장벽 필터(DCBF)는 40만 개의 HiGHS 감사 폴리토프 전반에서 나눗셈과 64비트 부동소수점 거짓 음성이 전혀 없이 하나의 트리톤 커널에서 실행된다는 겁니다. 뭔 소리냐면, 연산 속도를 대폭 높이면서도 계산 오류를 철저히 막았다는 말이에요.",
-                "evidence": "A division-free Primal-KKT polytope discrete control barrier filter (DCBF) runs in one Triton kernel with zero divisions and zero FP64 false negatives across 400,000 HiGHS-audited polytopes."
+                "subtitle": "Uspace 구조와 StreamLink 도입",
+                "desc": "한 번의 인과적 통과 과정에서 프레임별 깊이와 카메라 위치를 직접 해독하고 질문에 답하도록 만들었는데요, 표준 비전 트랜스포머와 달리 각 프레임을 과거 프레임과 연결하는 StreamLink를 더해 시간 모델링을 수행한다는 거예요. 뭔 소리냐면, 언어 모델로 들어가기 전 단계부터 프레임 사이의 관계를 이어 준다는 말이에요.",
+                "evidence": "In a single causal pass over the incoming video, prediction heads decode per-frame dense depth and camera pose directly from the MLLM's hidden states, while the model draws on the same states to answer questions and decide when to respond as frames arrive."
               },
               {
-                "subtitle": "세계 모델과 적응형 제어",
-                "desc": "인과 관계를 만족하는 순응형 세계 모델은 1단계 객체-제어 야코비안을 정확히 0으로 유지하면서 접촉 잔차에 적응하도록 설계되었는데요. 3D ManiSkill3 테스트에서 PhysBarrier-WM은 82.3%의 OOD 안전 성공률과 0.39%의 침투율을 기록했다는 겁니다. 10개 시드 감사에서는 OOD 펙 삽입에서 76.6%의 보어 진입과 67.3%의 안전 성공률을 확인했다고 해요.",
-                "evidence": "A causal compliant world model adapts contact residuals while keeping the one-step object-control Jacobian identically zero (B_obj = 0)."
+                "subtitle": "기하학 학습과 공간 추론의 상호 작용",
+                "desc": "기하학 데이터와 공간 지시 데이터를 섞어 훈련했더니, 기하학적 감독 학습이 오히려 공간 추론 능력까지 끌어올렸다는 것을 확인했다고 하는데요, 연구진은 이 과정에서 외부 기하학 모듈이 아예 필요 없어졌다고 밝혔습니다. 쉽게 말하면, 모델 하나로 3D 복원과 공간 답변을 다 해낸다는 겁니다.",
+                "evidence": "We train Uspace on a mixture of geometric and spatial instruction data, and find that geometric supervision in turn improves spatial reasoning."
               },
               {
-                "subtitle": "성능 향상과 외부 방어",
-                "desc": "150개의 GPUDrive_mini 장면 전반에서 반응형 실패를 3.0배 줄여 32.00%에서 10.67%로 낮추고 0.4781밀리초의 p99를 기록했는데요. 재학습 없이 동결된 확산 및 흐름 매칭 정책을 보호하며 1킬로헤르츠 무조코와 파이드레이크 루프는 속도 예측을 통해 0.000밀리초 오버슈트를 유지한다는 겁니다. 쉽게 말하면, 기존 정책을 그대로 유지하면서도 안전성과 제어 정밀도를 동시에 끌어올렸다는 셈이에요.",
-                "evidence": "Across 150 GPUDrive_mini scenes, it cuts reactive failures 3.0x (32.00% to 10.67%, 0.4781 ms p99)."
+                "subtitle": "실험을 통한 성능 확인",
+                "desc": "Uspace-4B 모델은 Co3Dv2 포즈에서 스트리밍 복원 모델인 CUT3R과 맞먹고 KITTI 비디오 깊이에서는 앞섰으며, VSI-Bench에서 74.2점을 기록해 비교 군 중 가장 뛰어난 점수를 보였다는 거예요. 게다가 Stream3D-Bench에서 96.1%의 답변 타이밍 정확도를 얻었고 단일 GPU에서 프레임당 약 33ms로 처리했다고 합니다.",
+                "evidence": "Uspace-4B matches the streaming reconstruction model CUT3R in Co3Dv2 pose and surpasses it in KITTI video depth, while the same weights reach 74.2 on VSI-Bench, the best among the compared spatial MLLMs."
               }
             ],
-            "one_line": "접촉 제어 실패를 막는 PhysBarrier-WM 구조를 개발했어요.",
+            "one_line": "공간 추론과 3D 복원을 통합한 MLLM인 Uspace를 개발했어요.",
+            "topic_tag": "AI 모델·학습법",
+            "limit": "",
+            "limit_evidence": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Yiran Guan, Cheng Wang, Yuhan Liu, Pei Fu, Zhenbo Luo, Jian Luan, Dingkang Liang, Xiang Bai",
+          "categories": [],
+          "comments": 2,
+          "pdf": "https://arxiv.org/pdf/2612.41456"
+        },
+        {
+          "canon_id": "2612.34357",
+          "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+          "field": "허깅페이스",
+          "sources": [
+            "허깅페이스"
+          ],
+          "links": {
+            "hf": "https://huggingface.co/papers/2612.34357",
+            "arxiv": "https://arxiv.org/abs/2612.34357"
+          },
+          "published": "2026-12-21",
+          "first_seen": "2026-12-29",
+          "backlog": false,
+          "hf_upvotes": 52,
+          "score": 6.2,
+          "score_why": "추천 52 → +5.2 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "가만히 뒀더니 업데이트가 점점 작아지더라",
+            "easy1_desc": "뮤온(Muon)이라는 방식으로 학습을 할 때 업데이트 크기가 일정한데도 가중치의 크기가 계속 커진다는 걸 발견했는데요. 가중치가 커지다 보니까 상대적으로 업데이트가 가중치를 움직이는 비율이 점점 줄어들게 된다는 거예요. 이걸 연구진은 '암묵적 스텝 감쇠'라고 부르는데, 학습률 스케줄이 아니라 가중치가 자라면서 알아서 줄어드는 셈이에요. 쉽게 말하면, 가만히 놔둬도 알아서 업데이트 효과가 쪼그라드는 문제가 있었다는 말입니다.",
+            "easy1_evidence": "However, we observe that weight norms keep growing during training while update norms remain nearly constant, so each update moves the weights by a shrinking fraction even at a constant learning rate.",
+            "easy2_title": "정해진 비율대로 움직이게 바꿨더니 성능이 좋아졌어요",
+            "easy2_desc": "그래서 연구진은 뮤온의 방향은 그대로 두고, 업데이트의 길이를 현재 가중치 크기의 정해진 비율로 직접 맞추는 각도 스케줄 뮤온(ASM)을 제어 방식으로 제안했는데요. 이렇게 하면 모든 가중치 행렬이 똑같은 각도 스케줄을 따르게 된다는 겁니다. 장점은 다른 복잡한 계산 없이 크기 계산만 더하면 바로 쓸 수 있다는 건데, 대신 가중치 크기에 맞춰 비율을 정확히 관리해야 한다는 점도 같이 따라온다는 거예요.",
+            "easy2_evidence": "Based on this insight, we propose Angle-Scheduled Muon (ASM), which replaces implicit step decay with an explicit schedule.",
+            "topic": "가중치 크기 성장에 따라 업데이트가 줄어드는 문제를 해결하기 위해 각도 스케줄을 도입한 각도 스케줄 뮤온(ASM)을 제안하고 그 성능을 확인한 내용이에요.",
+            "topic_evidence": "Based on this insight, we propose Angle-Scheduled Muon (ASM), which replaces implicit step decay with an explicit schedule.",
+            "points": [
+              {
+                "subtitle": "암묵적 스텝 감쇠 관찰",
+                "desc": "뮤온으로 학습할 때 업데이트 크기는 일정한데 가중치가 계속 커지면서 각도 스텝이 줄어드는 현상을 찾아냈는데요. 뭔 소리냐면, 학습률을 그대로 둬도 가중치 성장에 따라 업데이트가 밀어내는 비율이 알아서 작아진다는 말이에요.",
+                "evidence": "We refer to this as implicit step decay: the angular step, i.e., the update norm relative to the weight norm, decays at a rate dictated by weight growth rather than by the learning-rate schedule."
+              },
+              {
+                "subtitle": "각도 스케줄 뮤온(ASM) 제안",
+                "desc": "그래서 뮤온의 직교화된 업데이트 방향은 유지하면서 각 업데이트의 길이를 현재 가중치 크기의 정해진 비율로 설정하는 방식을 만들었는데요. 모든 가중치 행렬이 같은 각도 스케줄을 따르도록 바꿨다는 겁니다.",
+                "evidence": "ASM keeps Muon's orthogonalized update direction and sets each update's length to a prescribed fraction of the current weight norm, so that every weight matrix follows the same angular-step schedule."
+              },
+              {
+                "subtitle": "적용 방식과 실험 결과",
+                "desc": "이 방식은 추가적인 직교화나 기울기 계산 없이 크기 계산만 더하는 교체형 수정이라 부담이 적은데요. 언어 모델링과 이미지 분류 실험을 해 보았더니, 적은 추가 비용으로도 뮤온이나 최근 변형들보다 일관되게 좋아진다고 연구진은 밝혔습니다.",
+                "evidence": "Crucially, ASM is a drop-in modification of Muon that adds only norm computations, requiring no additional orthogonalization or gradient evaluations."
+              }
+            ],
+            "one_line": "암묵적 스텝 감쇠를 해결하는 각도 스케줄 뮤온(ASM)을 제안했어요.",
+            "topic_tag": "AI 모델·학습법",
+            "limit": "",
+            "limit_evidence": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Chengxiang Huang, Haopeng Zhang, Rui Dai, Kaikui Liu, Xiangxiang Chu, Piotr Koniusz",
+          "categories": [],
+          "comments": 1,
+          "pdf": "https://arxiv.org/pdf/2612.34357"
+        },
+        {
+          "canon_id": "2612.37610",
+          "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+          "field": "허깅페이스",
+          "sources": [
+            "허깅페이스"
+          ],
+          "links": {
+            "hf": "https://huggingface.co/papers/2612.37610",
+            "arxiv": "https://arxiv.org/abs/2612.37610"
+          },
+          "published": "2026-12-23",
+          "first_seen": "2026-12-29",
+          "backlog": false,
+          "hf_upvotes": 30,
+          "score": 4.0,
+          "score_why": "추천 30 → +3 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "로봇이 말귀를 못 알아듣고 일을 멈추는 게 문제였어요",
+            "easy1_desc": "기존의 시각-언어-행동 모델은 사용자가 중간에 말을 바꿔도 이를 제대로 알아듣지 못하고, 처음부터 다시 시작해야 하는 한계가 있었거든요. 로봇이 이전 행동을 기억하지 못하거나 물리적인 제약을 고려하지 못하는 경우가 많았다는 말이에요. 쉽게 말하면, 사용자가 도중에 지시를 수정해도 로봇이 유연하게 대처하지 못하고 멈춰 서는 상황이 잦았다는 겁니다.",
+            "easy1_evidence": "Existing vision-language-action (VLA) task-switching methods typically lack spoken interaction, while audio-conditioned robotic systems remain limited in accounting for interaction history and physical constraints.",
+            "easy2_title": "말을 알아듣고 상황을 기억해서 일을 이어가게 만들었어요",
+            "easy2_desc": "연구진은 사용자의 음성 지시를 이해하고 이전 상태를 기억해 일을 멈추지 않고 이어가는 SHINE이라는 시스템을 개발했는데요, 이 시스템은 상황을 기억하는 메모리를 활용해 로봇이 계획을 세우고 수정하도록 돕는 역할을 해요. 그 결과, 기존 모델보다 지시 성공률은 63.83% 높였고 음성 상호작용 성공률도 41.19% 개선했다고 밝혔거든요. 쉽게 말하면, 로봇이 사람의 말을 듣고 상황에 맞춰 스스로 행동을 바꾸는 능력이 훨씬 좋아졌다는 겁니다.",
+            "easy2_evidence": "With a fine-tuned π_{0.5} executor, SHINE improves Instr. SR on LIBERO-Goal-Switch by 63.83% (absolute) over the original π_{0.5}.",
+            "topic": "사용자의 음성 지시를 실시간으로 반영하여 로봇이 작업을 중단 없이 전환할 수 있도록 돕는 새로운 벤치마크와 에이전트 시스템을 제안했어요.",
+            "topic_evidence": "We introduce Talk2Switch, a benchmark comprising LIBERO-Goal-Switch for non-reset task switching and Audio-Switch for spoken interaction.",
+            "points": [
+              {
+                "subtitle": "Talk2Switch 벤치마크 도입",
+                "desc": "로봇이 환경을 초기화하지 않고 작업을 전환하는 LIBERO-Goal-Switch와 음성 지시를 처리하는 Audio-Switch를 포함한 새로운 평가 기준을 만들었어요. 이를 통해 로봇이 지시를 얼마나 잘 수행하는지 측정하는 지표인 Instr. SR과 상호작용 성공률인 Inter. SR을 정의했거든요.",
+                "evidence": "We define Instruction Success Rate (Instr. SR), measuring whether the revised goal is achieved and all specified execution constraints are satisfied, and Interaction Success Rate (Inter. SR), measuring correct task-management actions or answers to spoken requests."
+              },
+              {
+                "subtitle": "SHINE 에이전트 시스템 개발",
+                "desc": "SHINE은 상황을 기억하는 메모리를 공유하면서 계획 수립과 검증을 수행하는 에이전트들을 결합한 형태인데요, 이 에이전트들이 역할별 프롬프트를 사용해 시각-언어-행동 실행기를 안내하는 방식이에요. 뭔 소리냐면, 로봇이 이전 상황을 잊지 않고 사용자의 수정된 지시를 끝까지 수행하도록 돕는다는 말이에요.",
+                "evidence": "We propose SHINE (Scene-memory Harness for Interaction and Non-reset Execution), an interactive agent harness whose wording, planning, verification, and recovery agents use role-specific prompts and shared time-indexed scene memory to guide a VLA executor."
+              },
+              {
+                "subtitle": "재귀적 자기 개선 파이프라인",
+                "desc": "실패한 경험에서 피드백을 받아 시연 데이터를 모으고, 이를 통해 실행기를 학습시키는 재귀적 자기 개선 파이프라인을 구축했어요. 이 과정을 거쳐 실행기를 미세 조정했더니, 기존 모델 대비 작업 성공률이 크게 향상되는 결과를 보였다고 주장했어요.",
+                "evidence": "We further develop a recursive self-improvement (RSI) pipeline that refines demonstration collection through failure feedback, providing data to adapt the VLA executor to non-reset task switching."
+              }
+            ],
+            "one_line": "음성 지시를 이해하고 작업을 멈춤 없이 전환하는 로봇 에이전트를 개발했어요.",
+            "topic_tag": "AI 에이전트·도구",
+            "limit": "",
+            "limit_evidence": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 에이전트·도구",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Geyi Fan, Yuji Wang, Yi Su, Tong Zhang, Shilin Ma, Mu Lin, Peilang Zou, Yansong Tang",
+          "categories": [],
+          "comments": 2,
+          "pdf": "https://arxiv.org/pdf/2612.37610"
+        },
+        {
+          "canon_id": "2612.39241",
+          "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
+          "field": "허깅페이스",
+          "sources": [
+            "허깅페이스"
+          ],
+          "links": {
+            "hf": "https://huggingface.co/papers/2612.39241",
+            "arxiv": "https://arxiv.org/abs/2612.39241"
+          },
+          "published": "2026-12-23",
+          "first_seen": "2026-12-29",
+          "backlog": false,
+          "hf_upvotes": 15,
+          "score": 2.5,
+          "score_why": "추천 15 → +1.5 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "에이전트가 도구를 쓸 때 실수를 해도 다음 길이 안 보였다",
+            "easy1_desc": "대형 언어 모델 에이전트들이 도구를 여러 번 부르며 일을 해내는데요, 기존 안전장치는 거절만 할 뿐 어떻게 고쳐야 할지 알려주질 않았거든요. 그러다 보니 모델이 왜 틀렸는지 모른 채 똑같은 실수를 반복하거나 일을 포기해 버리는 일이 생겼다는 말이에요. 뭔 소리냐면, 지적만 당하고 다음에 뭘 해야 할지 길을 못 찾았다는 셈이에요.",
+            "easy1_evidence": "Existing guardrails can miss the future consequences of proposed actions, and many offer little guidance after a rejection.",
+            "easy2_title": "실수를 지적하는 대신 어떻게 나아가야 할지 길을 보여줬다",
+            "easy2_desc": "그래서 연구진은 실수를 피하도록 돕는 올바른 피드백 시스템인 SteerGen을 만들어 냈는데요, 행동의 순서나 데이터 관계를 정해 주는 새로운 언어(WO-TDL)를 써서 대안이나 필요한 절차를 미리 계산해 준다는 거예요. 그 결과 가장 센 기존 기준 모델보다 작업 완료 정확도가 최대 18.4%포인트까지 좋아졌다는 장점이 있는데요, 대신 사전에 복잡한 검증을 미리 계산해 두어야 한다는 점도 같이 따라온다는 겁니다.",
+            "easy2_evidence": "SteerGen improves task-completion accuracy over the strongest baseline by up to 18.4 percentage points.",
+            "topic": "대형 언어 모델(LLM) 에이전트가 도구를 쓸 때 정책을 어기지 않도록 미리 검사하고 고칠 길을 알려주는 방식인 SteerGen을 개발하고 평가한 내용이에요.",
+            "topic_evidence": "We aim to steer the model away from these failures through corrective feedback.",
+            "points": [
+              {
+                "subtitle": "정책 표현 언어 설계",
+                "desc": "연구진은 행동의 순서와 데이터 값 사이의 관계를 규칙으로 나타내기 위해 쓰기 한 번 시간 데이터 논리(WO-TDL)라는 선언적 정책 언어를 만들었는데요, 거래 과정에서 인증된 사용자 신원 같은 중요 사실이 일정하게 유지된다는 점에 착안한 거랍니다. 뭔 소리냐면, 규칙을 명확하게 적어 두고 검사할 수 있는 틀을 짰다는 말이에요.",
+                "evidence": "To this end, we design a declarative policy language, write-once temporal data logic (WO-TDL), for expressing rules about the order of actions and relationships between their data values."
+              },
+              {
+                "subtitle": "실행 가능한 피드백 생성",
+                "desc": "행동이 거절당하면 알고리즘이 대안 인수나 짧은 선행 행동 순서, 그리고 언제 원하는 행동이 불가능한지에 대한 설명 같은 구체적인 피드백을 만들어 주거든요. 여기에 적대적인 도구 응답까지 넓혀서 환경이 어떤 응답을 골라도 에이전트가 끝까지 규칙을 지킬 수 있는지 보장하는지 판단한다는 겁니다.",
+                "evidence": "When an action is rejected, our algorithms generate actionable feedback, including alternative arguments, short sequences of prerequisite actions, and explanations of when a desired action is impossible."
+              },
+              {
+                "subtitle": "성능 평가",
+                "desc": "이 기술들을 SteerGen이라는 이름으로 구현한 뒤 최신 GPT 모델과 공개 가중치 모델을 써서 벤치마크(τ^2-bench, MANTRA)로 평가해 봤는데요, 그 결과 가장 강력한 기존 기준 모델보다 작업 완료 정확도가 최대 18.4%포인트까지 나아졌다고 연구진은 밝혔습니다.",
+                "evidence": "We implement these techniques in SteerGen and evaluate it on τ^2-bench and MANTRA using frontier GPT models and an open-weight model."
+              }
+            ],
+            "one_line": "대형 언어 모델 에이전트의 올바른 도구 사용을 돕는 SteerGen을 개발했다.",
+            "topic_tag": "AI 모델·학습법",
+            "limit": "",
+            "limit_evidence": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Debangshu Banerjee, Hrishi Sunder, Changming Xu, Gagandeep Singh",
+          "categories": [],
+          "comments": 2,
+          "pdf": "https://arxiv.org/pdf/2612.39241"
+        },
+        {
+          "canon_id": "2612.27098",
+          "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
+          "field": "허깅페이스",
+          "sources": [
+            "허깅페이스"
+          ],
+          "links": {
+            "hf": "https://huggingface.co/papers/2612.27098",
+            "arxiv": "https://arxiv.org/abs/2612.27098"
+          },
+          "published": "2026-12-21",
+          "first_seen": "2026-12-29",
+          "backlog": false,
+          "hf_upvotes": 12,
+          "score": 2.2,
+          "score_why": "추천 12 → +1.2 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "기존 방식은 추론 능력을 떨어뜨리거나 말투 신호를 날려 버렸는데요",
+            "easy1_desc": "연구진은 모달리티를 연결하는 방식이 대형 언어 모델(LLM)이 연속적인 감각 스트림을 이해하고 행동하는 데 중요하다고 봤는데요. 그런데 기존의 방식들은 무식하게 정렬해 모델의 추론 능력을 깎아먹거나 텍스트로 묶어 비언어적 신호들을 다 날려 버리는 문제가 있었거든요. 쉽게 말하면, 두 마리 토끼를 다 잡으려다 이도 저도 아니게 된 셈이라는 말이에요.",
+            "easy1_evidence": "Yet prevailing designs either force the LLM to swallow raw tokens via brute-force alignment that degrades reasoning, or chain frozen models through discrete text harnesses that strip paralinguistic cues, sever gradients, and enforce turn-by-turn waiting.",
+            "easy2_title": "미분 가능한 잠재 연결 방식을 도입해 실시간 음성 이해와 합성을 이뤄냈습니다",
+            "easy2_desc": "그래서 연구진은 스카이다이브 듀오(Skydive Duo)라는 미분 가능한 잠재 연결 프레임워크를 도입해 이 문제를 풀어 봤는데요. 그 결과 27B 및 313B Mixture-of-Experts (MoE) 백본에서 1% 미만의 파라미터만 업데이트하면서도 텍스트 경로 표류 없이 4.30배 빠른 실시간 통합 음성 이해와 합성을 해냈다는 겁니다. 파라미터가 크게 줄어드는 장점이 있는데, 대신 모델의 구조적 연결을 세밀하게 맞춰야 한다는 점도 같이 따라온다는 겁니다.",
+            "easy2_evidence": "Across frozen 27B and 313B Mixture-of-Experts (MoE) backbones, it updates under 1% of parameters with zero text-path drift for 4.30x real-time unified speech understanding and synthesis, while full-duplex weight symmetry cuts trainable parameters by 44.7% and delivers 160 ms first-audible responses.",
+            "topic": "대형 언어 모델의 추론 능력을 잃지 않으면서 음성과 비디오 등 여러 모달리티를 매끄럽게 연결하는 스카이다이브 듀오(Skydive Duo) 프레임워크를 제안한 연구예요.",
+            "topic_evidence": "Observing that frozen linear layers backpropagate exact input-activation gradients while concurrent listening and speaking share one linguistic-acoustic prior across separate causal histories, we introduce Skydive Duo, a differentiable latent bridging framework.",
+            "points": [
+              {
+                "subtitle": "스카이다이브 듀오(Skydive Duo)의 구조",
+                "desc": "연구진은 얼려둔 대형 언어 모델(LLM)과 가벼운 음성 타워를 층별 저랭크 가산 투영으로 결합했는데요. 뭔 소리냐면, 네 개의 상태 격리 락스텝 스트림을 통해 하나의 고정된 대형 언어 모델과 음성 타워를 재사용한다는 말이에요.",
+                "evidence": "Skydive Duo couples a frozen LLM with a lightweight speech tower via layer-wise low-rank additive projections, and reuses that single frozen LLM and shared speech tower across four state-isolated lockstep streams trained on natural two-track dialogues with non-destructive silence gating."
+              },
+              {
+                "subtitle": "성능과 파라미터 효율",
+                "desc": "전이중 가중치 대칭성을 통해 학습 가능한 파라미터를 44.7% 줄였고 160밀리초(ms) 만에 첫 번째 응답 음성을 내놓았는데요. 쉽게 말하면, 학습 효율은 확 높이면서도 응답 속도는 훨씬 빨라졌다는 겁니다.",
+                "evidence": "while full-duplex weight symmetry cuts trainable parameters by 44.7% and delivers 160 ms first-audible responses."
+              },
+              {
+                "subtitle": "다양한 모달리티 확장",
+                "desc": "텍스트 스트림을 끈 상태에서도 보지 못한 음성 질문에 답하고 130B 크기의 모놀리스 치메라-130B(Chimera-130B)를 뛰어넘는 성능을 보여줬는데요. 여기에 완2.1(Wan2.1) 비디오 확산 모델까지 결합해 리베로(LIBERO) 에러를 15.0% 줄였다는 겁니다.",
+                "evidence": "Even with listening-stream text emission shut off, where text relays fail, latent bridging answers unseen spoken queries, composes frozen speech experts to surpass the 130B monolith Chimera-130B, and couples frozen Wan2.1 video diffusion with a 100% frozen pi0.5 policy (15.0% lower LIBERO error), showing that foundation models need not swallow every modality when differentiable latent bridging can grow specialist organs around drift-free anchors."
+              }
+            ],
+            "one_line": "미분 가능한 잠재 연결로 멀티모달 모델을 효율적으로 결합했어요.",
+            "topic_tag": "영상·음성·멀티모달",
+            "limit": "",
+            "limit_evidence": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "영상·음성·멀티모달",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Qize Yu, Ziteng Cui, Yue Chen, Hongming Chen, Haojun Zhang, Duyu Chen, Jiarui Lu, Wenxuan Song, Yan Qin, Minghua He, Zetian Song, Yuran Wang, Jade Yang, Bowen Ping, Zeyu Zhu, Xianming Liu, Haoang Li, Xiaofan Li, Ping Luo, Zijian Wang, Yi Zou, Shuchang Zhou",
+          "categories": [],
+          "comments": 1,
+          "pdf": "https://arxiv.org/pdf/2612.27098"
+        },
+        {
+          "canon_id": "2612.40783",
+          "title": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
+          "field": "허깅페이스",
+          "sources": [
+            "허깅페이스"
+          ],
+          "links": {
+            "hf": "https://huggingface.co/papers/2612.40783",
+            "arxiv": "https://arxiv.org/abs/2612.40783"
+          },
+          "published": "2026-12-24",
+          "first_seen": "2026-12-29",
+          "backlog": false,
+          "hf_upvotes": 10,
+          "score": 2.0,
+          "score_why": "추천 10 → +1 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "기존 방식은 말로만 요약해 입체 정보나 감각을 놓쳤거든요",
+            "easy1_desc": "로봇이 경험을 다시 쓸 때 예전에는 주로 과정을 말로만 정리해 두곤 했는데요, 그러다 보니 시각이나 촉각 같은 다양한 감각을 다루지 못한다는 한계가 있었습니다. 특히 오래 걸리는 작업에서는 사진 기록이 너무 많아져서 계획을 잘못 세운 건지 감각이 모자란 건지 알기 어렵다는 거예요. 쉽게 말하면, 정보가 엉키면서 진짜 실패한 원인을 찾기 힘들었다는 셈이에요.",
+            "easy1_evidence": "However, existing agentic methods mostly summarize past trajectories as text while keeping sensing and control primitives fixed, leaving agents unable to compute 3D geometry or contact criteria across vision, tactile, and force feedback.",
+            "easy2_title": "글 기억과 도구를 함께 진화시켜 성공률을 높였는데요",
+            "easy2_desc": "그래서 연구진은 기억을 전략용 텍스트와 감각용 검증 도구로 나누어 함께 발전시키는 방식인 Obs2Act를 내놓았는데요, 매번 블랙보드라는 공용 공간에 기록을 남겨 토큰을 줄이고 작업이 끝나면 도구를 고친다는 계획이에요. 세 번의 진화를 거쳤더니 기존 방식보다 성공률이 40 퍼센트포인트 오르고 토큰은 44.3 퍼센트 줄어드는 장점이 있는 반면, 기억과 도구를 따로 관리해야 한다는 복잡함이 같이 따라온다는 겁니다. 쉽게 말하면, 로봇이 스스로 도구를 다듬어 가며 더 정확하고 빠르게 움직이게 되었다는 말이에요.",
+            "easy2_evidence": "Here we present Obs2Act, a co-evolution framework that separates execution experience by function into a text memory for task strategies and validated, self-checking executable tools for perception.",
+            "topic": "체화된 로봇이 전략 메모리와 실행 가능한 인식 도구를 함께 발전시켜 조작 기술을 쌓고 일반화하는 프레임워크인 Obs2Act를 제안한 내용이에요.",
+            "topic_evidence": "Here we present Obs2Act, a co-evolution framework that separates execution experience by function into a text memory for task strategies and validated, self-checking executable tools for perception.",
+            "points": [
+              {
+                "subtitle": "블랙보드를 통한 기록 전달",
+                "desc": "실행 과정에서 목표와 관측 결과 등을 공용 블랙보드에 기록해 긴 이미지 기록 대신 간결한 상태 단서를 전달하도록 했거든요. 뭔 소리냐면, 불필요한 맥락 정보를 줄여서 실패 원인을 더 정확히 찾게 만든다는 말이에요.",
+                "evidence": "During execution, a shared Blackboard records the goal, key observations, decision, actions, and verification outcome of each subtask, forwarding compact state cues instead of multi-image histories."
+              },
+              {
+                "subtitle": "사후 검토를 통한 진화",
+                "desc": "각 에피소드가 끝난 뒤에 기록을 되짚어 보며 계획의 부족한 점은 텍스트 교훈으로 남기고 인식 도구는 고치거나 다듬도록 설계했어요. 쉽게 말하면, 로봇이 스스로 무엇이 문제였는지 돌아보고 도구를 업그레이드한다는 셈이에요.",
+                "evidence": "After each episode, a retrospective review traces across these records to distill planning shortfalls into text lessons and guide a tool maker to consolidate or repair perception tools."
+              },
+              {
+                "subtitle": "성능 향상과 일반화 검증",
+                "desc": "실제 로봇 작업에서 세 번 진화했더니 성공률이 40 퍼센트포인트 올랐고, 카메라 위치가 바뀌거나 새로운 시촉각 작업에 바로 적용해도 강건함을 유지했다고 해요. 뭔 소리냐면, 파라미터를 따로 고치지 않아도 로봇이 새로운 환경에 잘 적응한다는 겁니다.",
+                "evidence": "Across three real-robot tasks, three co-evolution rounds improve overall success by 40 percentage points and reduce amortized tokens per successful trial by 44.3% over a text-memory baseline."
+              }
+            ],
+            "one_line": "로봇의 전략 기억과 인식 도구를 함께 진화시키는 Obs2Act를 제안했어요.",
+            "topic_tag": "AI 에이전트·도구",
+            "limit": "",
+            "limit_evidence": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 에이전트·도구",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Weiyao Zhang, Guojin Zhong, Yue Han, Qirong Wen, Yunbo Tao, Shikun Yang, Conghan Yue, Xingsong Ye, Zhineng Chen",
+          "categories": [],
+          "comments": 2,
+          "pdf": "https://arxiv.org/pdf/2612.40783"
+        },
+        {
+          "canon_id": "2612.37545",
+          "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+          "field": "허깅페이스",
+          "sources": [
+            "허깅페이스"
+          ],
+          "links": {
+            "hf": "https://huggingface.co/papers/2612.37545",
+            "arxiv": "https://arxiv.org/abs/2612.37545"
+          },
+          "published": "2026-12-22",
+          "first_seen": "2026-12-29",
+          "backlog": false,
+          "hf_upvotes": 9,
+          "score": 1.9,
+          "score_why": "추천 9 → +0.9 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "작은 모델로도 수학과 과학을 잘 풀고 싶었어요",
+            "easy1_desc": "기존의 언어 모델들은 복잡한 수학이나 과학 문제를 풀기 위해 엄청난 양의 계산 자원을 써야 했는데요, 연구진은 이를 해결하려고 10억 개의 매개변수만 가진 Basil 1B라는 모델을 새로 만들었습니다. 이 모델은 처음부터 추론 능력을 갖추도록 설계되었는데, 기존 모델들과 비교했을 때 훨씬 적은 자원만 쓰고도 비슷한 수준의 성능을 내는 게 특징이에요. 쉽게 말하면, 덩치는 작지만 똑똑하게 공부하는 방법을 찾은 셈입니다.",
+            "easy1_evidence": "We present Basil 1B, a one-billion-parameter block diffusion language model trained from scratch to reason about mathematics, code and science.",
+            "easy2_title": "효율적인 학습법으로 성능은 높이고 속도는 올렸어요",
+            "easy2_desc": "연구진은 모델 내부의 중간 층을 반복해서 사용하고, 노이즈를 제거하는 과정에서 스스로 상태를 조절하는 방식을 도입했습니다. 학습 후에는 강화 학습으로 전문가 모델을 셋 만들어서 합쳤는데, 이때 모델이 망가지지 않도록 업데이트 값을 다시 조정하는 기술을 썼거든요. 그 결과, 훨씬 큰 모델들과 맞먹는 성능을 내면서도 초당 900개 이상의 토큰을 생성할 만큼 속도까지 빨라졌다는 겁니다.",
+            "easy2_evidence": "On four reasoning benchmarks, Basil matches diffusion models of 1.7B to 8B parameters trained with 55 to 185 times more compute, and outperforms autoregressive models of its size.",
+            "topic": "Basil 1B 모델의 구조와 효율적인 학습 및 추론 방식을 설명하고 그 성능을 입증했어요.",
+            "topic_evidence": "We describe the full recipe: the training mixtures, what each stage cost, and the role of each component.",
+            "points": [
+              {
+                "subtitle": "효율적인 모델 구조 설계",
+                "desc": "32개 토큰 단위로 블록 확산 방식을 적용하고, 모델의 중간 층을 루프 형태로 돌리는 구조를 택했습니다. 여기에 노이즈 제거 과정에서 이전 단계의 정보를 활용하는 자기 조건화 기술을 더해 학습 효율을 높였어요.",
+                "evidence": "Basil uses uniform-state diffusion inside blocks of 32 tokens, a diffusion transformer whose middle layers are looped, and self-conditioning between denoising passes."
+              },
+              {
+                "subtitle": "강화 학습과 전문가 모델 병합",
+                "desc": "지도 학습을 마친 뒤 강화 학습을 추가로 진행했고, 세 개의 도메인 전문가 모델을 만들어 하나로 합쳤습니다. 이때 모델이 불안정해지지 않도록 업데이트 값을 재조정하는 방식을 사용했다고 연구진은 밝혔어요.",
+                "evidence": "After supervised fine-tuning, we post-train it with reinforcement learning, train three domain experts and merge them, rescaling each merged update so that the sum does not break the model."
+              },
+              {
+                "subtitle": "추론 속도와 성능 최적화",
+                "desc": "자기 추측 디코더와 전용 추론 엔진을 써서 한 번의 연산으로 여러 토큰을 동시에 생성할 수 있게 만들었습니다. 덕분에 H200 GPU 하나로 초당 최대 1,400개 이상의 토큰을 생성하는 성능을 보였다는 겁니다.",
+                "evidence": "Self-speculative decoders and a dedicated inference engine let it commit several tokens per forward pass: it generates about 900 tokens per second on one H200 at its best accuracy, and more than 1,400 in FP8."
+              }
+            ],
+            "one_line": "추론 능력을 갖춘 효율적인 확산 언어 모델을 개발했어요.",
+            "topic_tag": "AI 모델·학습법",
+            "limit": "",
+            "limit_evidence": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Andrea Miele, Riccardo Tripodi, Robin Faro, Kimon Protopapas, Aurelien Lucchi, Ilija Bogunovic",
+          "categories": [],
+          "comments": 3,
+          "pdf": "https://arxiv.org/pdf/2612.37545"
+        },
+        {
+          "canon_id": "2612.37753",
+          "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
+          "field": "허깅페이스",
+          "sources": [
+            "허깅페이스"
+          ],
+          "links": {
+            "hf": "https://huggingface.co/papers/2612.37753",
+            "arxiv": "https://arxiv.org/abs/2612.37753"
+          },
+          "published": "2026-12-22",
+          "first_seen": "2026-12-29",
+          "backlog": false,
+          "hf_upvotes": 6,
+          "score": 1.6,
+          "score_why": "추천 6 → +0.6 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "멋진 영상이 나와도 한 번에 쓸 수 없던 이유",
+            "easy1_desc": "요즘 인공지능 영상 모델이 광고나 단편영화에 쓸 만한 장면을 곧잘 만들어내는데요, 문제는 프롬프트 하나만으로는 고객이 바로 OK 할 만한 완성도 높은 영상을 얻기가 드물다는 거예요. 상업 영상은 기획안에 꼭 맞아야 하고, 장면마다 제작 기법이 일정해야 하며, 납품 후에도 수정이 가능해야 하거든요. 쉽게 말하면, 그럴듯한 화면을 뽑는 것과 실제로 돈을 받고 쓸 수 있는 영화를 만드는 것은 완전히 다른 얘기라는 셈이에요.",
+            "easy1_evidence": "A single prompt still rarely yields a film that a client would accept.",
+            "easy2_title": "기획안부터 편집까지 알아서 해주는 도구를 만들었는데요",
+            "easy2_desc": "그래서 연구진은 유니바 플랜-액트(UniVA Plan-Act) 에이전트가 광고나 영화 제작에 바로 쓰일 수 있도록 돕는 오픈소스 풀스택 하네스인 유니바-스킬(UniVA-Skill)을 선보였는데요, 99개의 기술과 7개의 파이프라인을 33개의 미디어 도구와 엮어 제작 지식을 담았다고 해요. 기획안의 내용을 검토 가능한 스토리보드로 바꿔주고 사람이 승인한 계획 버전과 일치할 때만 미디어가 실행되도록 만들었다는 겁니다. 체계적으로 검토할 수 있는 장점이 있는데, 대신 시스템이 지정한 계획을 벗어나는 즉시 12.75초 부근의 추격 장면처럼 세밀한 컷에서 오류가 드러날 수도 있다는 점도 같이 보여준다는 겁니다.",
+            "easy2_evidence": "We present UniVA-Skill, an open-source full-stack harness that equips the UniVA Plan-Act agent for this kind of production.",
+            "topic": "상업용 비디오 제작 자동화를 위해 기획안 검토부터 승인 기반 실행까지 지원하는 풀스택 에이전트 하네스 유니바-스킬(UniVA-Skill)을 개발했다는 내용이에요.",
+            "topic_evidence": "We present UniVA-Skill, an open-source full-stack harness that equips the UniVA Plan-Act agent for this kind of production.",
+            "points": [
+              {
+                "subtitle": "유니바-스킬(UniVA-Skill) 구성",
+                "desc": "연구진은 제작 지식을 99개의 기술과 7개의 파이프라인으로 묶고 33개의 미디어 도구 위에 올려 유니바 플랜-액트(UniVA Plan-Act) 에이전트를 지원하는 오픈소스 풀스택 하네스를 만들었는데요, 코딩 에이전트와 재개 가능한 서비스 그리고 웹 타임라인 편집기까지 하나의 프로토콜로 서비스한다고 해요. 뭔 소리냐면, 기획부터 편집까지 여러 도구를 유기적으로 엮어주는 판을 깔았다는 말이에요.",
+                "evidence": "The harness packages production knowledge as 99 Skills and seven Pipelines over 33 media tools."
+              },
+              {
+                "subtitle": "기획과 실행을 묶는 두 가지 메커니즘",
+                "desc": "이 시스템은 크리에이터의 결정을 기획안에서 영화까지 이어주는 두 가지 메커니즘을 쓰는데요, 기획을 검토용 스토리보드와 고정된 프롬프트 계약으로 바꾸는 스킬 투 워크플로우 플래닝(Skill-to-Workflow Planning)과 사람이 승인한 계획 버전과 맞을 때만 실행되도록 하는 어프로벌 바운드 에그제큐션(Approval-Bound Execution)이에요. 쉽게 말하면, 사전에 약속된 틀 안에서만 인공지능이 움직이게 고삐를 쥐어준다는 겁니다.",
+                "evidence": "Skill-to-Workflow Planning turns the brief into a storyboard for review, an execution contract with frozen prompts, and checks for the output."
+              },
+              {
+                "subtitle": "실제 예시를 통한 성능 비교",
+                "desc": "두 건의 시댄스(Seedance) 2.5 예시에서 계획된 영화는 기획 기준 16개 중 16개를 충족한 반면, 단순 직접 생성은 11개만 맞췄다고 하는데요, 계획된 영화에서만 컷을 넘나드는 추격전과 바에 들어가는 카메라 움직임이 제대로 구현됐다고 해요. 다만 12.75초 부근의 추격 영화에서는 연속으로 지정된 카메라 움직임 안에서 컷이 끊기는 한계도 같이 찾아냈다는 겁니다.",
+                "evidence": "In two paired Seedance 2.5 examples, the planned films meet 16 of 16 brief criteria and direct generations meet 11 of 16."
+              }
+            ],
+            "one_line": "비디오 제작 자동화를 위한 풀스택 에이전트 하네스를 개발했어요.",
+            "topic_tag": "AI 에이전트·도구",
+            "limit": "12.75초 지점의 추격 영화에서 계획과 요청이 모두 연속으로 지정했음에도 카메라 움직임 안에서 컷이 끊기는 한계가 나타났다고 해요.",
+            "limit_evidence": "At 12.75 s, the chase film cuts within a camera move that the plan and the request both specify as continuous."
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 에이전트·도구",
+            "limit_ok": true,
+            "show_limit": true
+          },
+          "authors": "Minghui Guo, Linghao Liu, Meng Luo, Bobo Li, Hao Fei",
+          "categories": [],
+          "comments": 1,
+          "pdf": "https://arxiv.org/pdf/2612.37753"
+        },
+        {
+          "canon_id": "2612.27322",
+          "title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages",
+          "field": "허깅페이스",
+          "sources": [
+            "허깅페이스"
+          ],
+          "links": {
+            "hf": "https://huggingface.co/papers/2612.27322",
+            "arxiv": "https://arxiv.org/abs/2612.27322"
+          },
+          "published": "2026-12-16",
+          "first_seen": "2026-12-29",
+          "backlog": false,
+          "hf_upvotes": 5,
+          "score": 1.5,
+          "score_why": "추천 5 → +0.5 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "거대 언어 모델의 학습 과정이 너무 베일에 싸여 있었거든요",
+            "easy1_desc": "최근에 오픈 소스로 공개되는 모델들이 늘어나고는 있지만, 여전히 영어 중심의 데이터로만 만들어지는 경우가 많다는 게 문제예요. 여러 언어를 골고루 잘 다루는 학습 전략을 연구하기엔 한계가 있다는 말이죠. 뭔 소리냐면, 특정 언어에만 치우친 학습 방식으로는 다양한 언어 환경을 제대로 이해하기 어렵다는 겁니다.",
+            "easy1_evidence": "While recent open-source efforts improve reproducibility, they remain largely English-centric, limiting the study of training strategies that treat multiple languages as equally central.",
+            "easy2_title": "두 개의 중심 언어를 활용해 다국어 모델을 직접 만들어 봤습니다",
+            "easy2_desc": "연구진은 영어와 이탈리아어를 중심 언어로 삼아 총 20B(200억) 파라미터를 가진 다국어 모델인 MinervaE를 개발했는데요, 토큰당 3B(30억) 파라미터만 활성화되는 전문가 혼합(MoE) 방식을 택했어요. 이탈리아어의 언어적 특성을 잘 살린 토크나이저를 적용하고, 데이터 품질을 단계적으로 높이는 3단계 사전 학습 전략을 썼거든요. 그 결과 이탈리아어 관련 벤치마크에서 뛰어난 성능을 보였다고 연구진은 주장했습니다.",
+            "easy2_evidence": "To address this, we introduce MinervaE, an open-source multilingual Mixture-of-Experts (MoE) language model with 20B total parameters, of which 3B are active per token.",
+            "topic": "영어와 이탈리아어를 중심 언어로 활용한 다국어 전문가 혼합(MoE) 언어 모델인 MinervaE의 개발과 학습 전략에 관한 연구예요.",
+            "topic_evidence": "MinervaE offers an open, reproducible case study of large-scale multilingual training with dual pivot languages.",
+            "points": [
+              {
+                "subtitle": "이중 중심 언어 전략",
+                "desc": "영어와 이탈리아어를 핵심 언어로 설정해 24개 유럽 언어를 아우르는 약 8.3T(8조 3천억) 토큰으로 모델을 사전 학습시켰어요. 단순히 영어만 강조하는 게 아니라 두 언어를 중심축으로 삼아 다국어 학습의 균형을 맞추려 한 겁니다.",
+                "evidence": "MinervaE is pretrained on approximately 8.3T tokens spanning 24 European languages, with English and Italian serving as pivot languages."
+              },
+              {
+                "subtitle": "효율적인 모델 구조와 토크나이저",
+                "desc": "이탈리아어의 형태론적 특징과 토큰화 효율을 극대화한 이중 중심 토크나이저를 적용했는데요, 전체 20B 파라미터 중 3B만 활성화하는 전문가 혼합(MoE) 구조를 통해 연산 효율을 높인 셈이에요.",
+                "evidence": "MinervaE features a bi-pivot tokenizer optimized for Italian morphology and tokenization efficiency, and a three-stage pretraining strategy that progressively improves data quality."
+              },
+              {
+                "subtitle": "학습 데이터 및 결과 공개",
+                "desc": "연구진은 모델뿐만 아니라 학습 데이터와 중간 체크포인트, 상세한 문서까지 모두 공개했는데요, 이를 통해 대규모 다국어 학습 과정을 투명하게 재현할 수 있는 사례를 제공하고자 했다는 겁니다.",
+                "evidence": "We release the training data, intermediate checkpoints, and comprehensive documentation."
+              }
+            ],
+            "one_line": "영어와 이탈리아어를 중심 언어로 활용한 다국어 MoE 모델을 개발하고 공개했어요.",
+            "topic_tag": "AI 모델·학습법",
+            "limit": "",
+            "limit_evidence": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Luca Moroni, Raffaele Pisano, Bruno Francesco Nocera, Luca Gioffré, Marina Iuliana Aur, Elena Marafatto, Alberte Fernández-Castro, Francesco Ortame, Roberto Navigli",
+          "categories": [],
+          "comments": 1,
+          "pdf": "https://arxiv.org/pdf/2612.27322"
+        },
+        {
+          "canon_id": "2612.35525",
+          "title": "TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models",
+          "field": "허깅페이스",
+          "sources": [
+            "허깅페이스"
+          ],
+          "links": {
+            "hf": "https://huggingface.co/papers/2612.35525",
+            "arxiv": "https://arxiv.org/abs/2612.35525"
+          },
+          "published": "2026-12-21",
+          "first_seen": "2026-12-29",
+          "backlog": false,
+          "hf_upvotes": 4,
+          "score": 1.4,
+          "score_why": "추천 4 → +0.4 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "양자화된 인과적 세계 모델에서 왜 영상이 망가졌나",
+            "easy1_desc": "인과적 세계 모델(Causal world models)에 가중치-활성화 양자화(Weight-activation quantization)를 그대로 적용했더니, 시간이 지날수록 영상이 심하게 망가지는 현상이 나타났는데요. 연구진이 이 원인을 추적해 봤더니, 키/밸류(K/V) 캐시에 저장된 정보가 여러 번 참조되면서 작은 오차가 계속 쌓이기 때문이라는 겁니다. 기존 방식들은 모든 채널을 똑같이 다루면서 이런 구조적 문제를 놓쳤다는 말이에요. 쉽게 말하면, 긴 시간 동안 영상을 만들 때 작은 오차가 눈덩이처럼 불어난 셈이라는 겁니다.",
+            "easy1_evidence": "While weight-activation quantization effectively alleviates both costs in bi-directional video diffusion models, directly applying it to causal world models causes severe visual degradation over long-horizon rollouts.",
+            "easy2_title": "오차가 커지는 채널을 집중적으로 보정해 문제를 해결했습니다",
+            "easy2_desc": "그래서 연구진은 인과적 어텐션 민감도(Causal attention sensitivity)를 바탕으로 오차가 큰 방향에 자원을 몰아주는 TRACER라는 보정 방식을 제안했는데요. 미래 영상 조각들이 각 캐시 채널에 얼마나 민감하게 반응하는지 따져서 한정된 저랭크(Low-rank) 예산을 효율적으로 배분한다는 계획이에요. W4A8 조건에서 BF16 대비 지연 시간은 최대 30.7% 줄고 최대 메모리는 59.0% 줄어든다는 장점이 있는데, 대신 두 번의 회상 과정을 거쳐야 한다는 점도 같이 따라온다는 겁니다.",
+            "easy2_evidence": "To address this, we propose TRACER (Temporal Response-Aware Calibration for Error Reduction), a post-quantization K/V calibration method guided by causal attention sensitivity.",
+            "topic": "인과적 세계 모델의 양자화 과정에서 발생하는 시간적 오차를 줄이기 위해 어텐션 민감도를 활용한 TRACER 보정 방법을 제안한 연구예요.",
+            "topic_evidence": "To address this, we propose TRACER (Temporal Response-Aware Calibration for Error Reduction), a post-quantization K/V calibration method guided by causal attention sensitivity.",
+            "points": [
+              {
+                "subtitle": "시간적 오차의 원인 분석",
+                "desc": "연구진은 키/밸류 캐시를 거듭 참조하고 오차가 계속 앞으로 전달되면서 영상이 망가진다는 사실을 밝혔는데요. 뭔 소리냐면, 기존 방식들은 조각마다 일어나는 전파 구조를 무시하고 모든 채널을 똑같이 복원했기 때문이라는 말이에요.",
+                "evidence": "We trace this temporal drift to causal context propagation: key/value (K/V) projections commit each video chunk into the KV cache once, which is then repeatedly queried by subsequent chunks across multiple denoising steps while continuous latent rollouts progressively compound errors forward."
+              },
+              {
+                "subtitle": "TRACER 보정 방법 제안",
+                "desc": "그래서 미래 영상 조각들이 캐시 채널의 변화에 얼마나 반응하는지 측정하고, 그 민감도에 따라 저랭크 보정 예산을 나누는 TRACER를 만들었는데요. 두 번의 회상 과정을 통해 전체 정밀도 목표에 맞춰 보정 가지를 닫힌 형식(Closed form)으로 조율한다는 겁니다.",
+                "evidence": "Specifically, TRACER quantifies how strongly future chunks' attention outputs respond to perturbations in each cached channel, leveraging this sensitivity to allocate a finite low-rank budget toward the most impactful error directions."
+              },
+              {
+                "subtitle": "성능 평가 결과",
+                "desc": "네 개의 세계 모델과 네 개의 양자화기를 써서 실험해 봤더니, TRACER가 시각적 품질과 타당성을 꾸준히 높여주는 것으로 나타났는데요. W4A8 환경에서 BF16과 비교했을 때 끝단 간 지연 시간은 최대 30.7%, 최고 메모리는 59.0% 줄었다는 걸 보여준 셈이에요.",
+                "evidence": "Experiments across four world models and four quantizers show that TRACER consistently improves visual quality and visual plausibility."
+              }
+            ],
+            "one_line": "인과적 세계 모델의 양자화 오차를 줄이는 TRACER 방법을 제안했어요.",
+            "topic_tag": "AI 모델·학습법",
+            "limit": "",
+            "limit_evidence": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Yufeng Yuan, Shuaiting Li, Jiahao Wang, Jingye Chen, Qiuyu Wang, Hao Ouyang, Yujun Shen, Haibin Shen, Yao Yao",
+          "categories": [],
+          "comments": 1,
+          "pdf": "https://arxiv.org/pdf/2612.35525"
+        },
+        {
+          "canon_id": "2612.41448",
+          "title": "Motion World Models for Robot Control",
+          "field": "허깅페이스",
+          "sources": [
+            "허깅페이스"
+          ],
+          "links": {
+            "hf": "https://huggingface.co/papers/2612.41448",
+            "arxiv": "https://arxiv.org/abs/2612.41448"
+          },
+          "published": "2026-12-24",
+          "first_seen": "2026-12-29",
+          "backlog": false,
+          "hf_upvotes": 3,
+          "score": 1.3,
+          "score_why": "추천 3 → +0.3 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "로봇이 앞으로 일어날 일과 움직임을 몰라서 헤맸다",
+            "easy1_desc": "연구진은 로봇 제어를 할 때 기존에는 카메라 영상만 보고 판단하느라 앞날의 변화나 움직임을 제대로 읽기 어려웠다고 지적했는데요, 그래서 RGB 영상 하나만 가지고 앞으로의 영상뿐만 아니라 픽셀의 움직임과 깊이까지 함께 예측하는 방식을 써 봤다는 거예요. 뭔 소리냐면, 로봇이 눈앞의 상황만 보는 게 아니라 앞으로 주변이 어떻게 바뀔지 미리 그려 보고 움직인다는 말입니다.",
+            "easy1_evidence": "We introduce Motion World Models (MWMs), a framework for language-conditioned robot control that jointly predicts future RGB frames, dense pixel motion, and relative depth with RGB-only visual conditioning.",
+            "easy2_title": "앞으로 일어날 일을 미리 예측해서 로봇을 움직이게 했다",
+            "easy2_desc": "그래서 연구진은 비디오 확산 모델을 고쳐서 만든 모션 드리머로 미래의 시각적 변화를 먼저 예측하게 하고, 트랜스포머 액션 엑스퍼트로 그 특징을 로봇 행동으로 바로 바꿨는데요, 이렇게 했더니 기존에 영상만 쓰던 방식보다 로봇의 작업 성공률이 더 높아졌다는 겁니다. 장점은 적은 데이터와 가벼운 미세 조정만으로도 성능을 끌어올릴 수 있다는 건데, 대신 예측 모델과 행동 모델이 함께 훈련되어야 한다는 복잡함도 같이 따라온다는 거예요.",
+            "easy2_evidence": "Across multiple robot learning benchmarks, MWMs achieve higher task success rates than strong baselines, including RGB-only world models.",
+            "topic": "로봇 제어를 위해 RGB 영상 조건만으로 미래의 영상, 픽셀 움직임, 상대 깊이를 함께 예측하는 모션 월드 모델(MWMs)을 개발한 것에 대한 연구예요.",
+            "topic_evidence": "We introduce Motion World Models (MWMs), a framework for language-conditioned robot control that jointly predicts future RGB frames, dense pixel motion, and relative depth with RGB-only visual conditioning.",
+            "points": [
+              {
+                "subtitle": "모션 드리머 구조",
+                "desc": "연구진은 사전 학습된 이미지-텍스트-비디오 확산 모델을 모션 드리머로 고쳐서 현재의 RGB 관측값과 언어 지시를 바탕으로 비디오를 예측하게 했는데요, 뷰 타일링 방식을 써서 카메라 시점과 세 가지 모달리티를 프레임마다 하나로 합쳤다는 거예요. 뭔 소리냐면, 여러 시점의 정보와 움직임 예측을 한 번에 엮어 낸다는 말입니다.",
+                "evidence": "Given the current RGB observation and a language instruction, the Motion Dreamer predicts a video using view tiling to combine camera views and all three modalities in each frame."
+              },
+              {
+                "subtitle": "액션 엑스퍼트 도입",
+                "desc": "그다음에 트랜스포머 액션 엑스퍼트를 써서 모션 드리머의 내부 특징을 로봇 행동 덩어리로 한 번에 매핑하도록 만들었는데요, 공동 훈련 설계를 적용했기 때문에 사전 학습된 모델을 효과적으로 활용해 적은 데이터로도 미세 조정을 할 수 있었다는 겁니다.",
+                "evidence": "Then a transformer Action Expert maps the Motion Dreamer's internal features to robot action chunks in one forward pass."
+              },
+              {
+                "subtitle": "성능 평가",
+                "desc": "여러 로봇 학습 벤치마크에서 테스트해 봤더니, MWMs가 기존의 강력한 기준 모델이나 영상만 쓰는 월드 모델보다 더 높은 작업 성공률을 기록했다고 해요. 쉽게 말하면, 움직임과 깊이를 함께 예측하는 게 RGB 영상만 쓰는 것보다 로봇 제어에 훨씬 유리하다는 걸 보여 준 셈입니다.",
+                "evidence": "Across multiple robot learning benchmarks, MWMs achieve higher task success rates than strong baselines, including RGB-only world models."
+              }
+            ],
+            "one_line": "로봇 제어를 위해 영상과 움직임, 깊이를 함께 예측하는 모션 월드 모델을 만들었어요.",
             "topic_tag": "제어·로봇",
             "limit": "",
             "limit_evidence": ""
@@ -11133,19 +12103,661 @@ window.PANEL_DATA = {
             "evidence_ok": "6/6",
             "evidence_all": true,
             "evidence_by_symbols": 0,
-            "bad_numbers": [
-              "40"
-            ],
+            "bad_numbers": [],
             "format": [],
             "flags": [],
             "tag": "제어·로봇",
             "limit_ok": null,
             "show_limit": false
           },
-          "authors": "Lngel Kyo",
+          "authors": "Xiang Li, Yichi Zhang, Kanchana Ranasinghe, Ryan Burgert, Michael S. Ryoo",
+          "categories": [],
+          "comments": 1,
+          "pdf": "https://arxiv.org/pdf/2612.41448"
+        },
+        {
+          "canon_id": "2612.32646",
+          "title": "Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences",
+          "field": "허깅페이스",
+          "sources": [
+            "허깅페이스"
+          ],
+          "links": {
+            "hf": "https://huggingface.co/papers/2612.32646",
+            "arxiv": "https://arxiv.org/abs/2612.32646"
+          },
+          "published": "2026-12-19",
+          "first_seen": "2026-12-29",
+          "backlog": false,
+          "hf_upvotes": 3,
+          "score": 1.3,
+          "score_why": "추천 3 → +0.3 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "스마트 안경이 내 일상을 다 기억해 줄 수 있을까",
+            "easy1_desc": "스마트 안경에 들어간 멀티모달 거대언어모델(MLLM)은 우리가 잊어버린 일상의 세세한 부분까지 기억해 주는 비서 역할을 할 수 있는데요. 그런데 매일 반복되는 일상은 비슷비슷한 루틴이 많아서, 비서가 그중에서 정확히 어떤 날의 일을 떠올려야 하는지 구분하기가 쉽지 않다는 문제가 있어요. 쉽게 말하면, 어제와 오늘이 비슷할 때 비서가 헷갈리지 않고 특정 사건을 찾아낼 수 있느냐가 관건이라는 겁니다.",
+            "easy1_evidence": "An assistant must distinguish these similar experiences and recall the right one when needed.",
+            "easy2_title": "비슷한 일상 속에서 정확한 기억을 찾아내는 법을 연구했어",
+            "easy2_desc": "연구진은 이런 문제를 해결하려고 기존 기록을 조합해 여러 날의 일상을 시뮬레이션하는 에고샌드박스(EgoSandbox)라는 틀을 만들었는데요. 이걸로 28일간의 일상 기록이 담긴 에고데이즈(EgoDays)라는 벤치마크를 구축해서 비서가 얼마나 정확히 기억하는지 시험해 봤어요. 실험 결과, 최고의 기억 방식도 정확도가 43.4%에 그쳤는데, 관련 증거를 직접 줬을 때의 77.7%와 비교하면 여전히 갈 길이 멀다는 걸 확인한 셈이에요.",
+            "easy2_evidence": "Experiments show that the best memory method reaches only 43.4% accuracy, versus 77.7% with the evidence frames given.",
+            "topic": "일상적인 시점의 영상 기록에서 반복되는 루틴을 구분하고 특정 사건을 기억하는 인공지능 비서의 성능을 평가했어요.",
+            "topic_evidence": "To answer it, we present EgoSandbox, a scalable framework that composes multi-day egocentric histories from existing recordings according to configurable schedules and automatically generates grounded question-answer pairs.",
+            "points": [
+              {
+                "subtitle": "에고샌드박스 프레임워크",
+                "desc": "연구진은 기존에 녹화된 영상 기록을 활용해서 여러 날에 걸친 일상 데이터를 자동으로 구성하는 에고샌드박스를 개발했는데요. 이 틀을 쓰면 설정된 일정에 따라 자동으로 질문과 답변 쌍을 만들어 낼 수 있다는 장점이 있어요.",
+                "evidence": "To answer it, we present EgoSandbox, a scalable framework that composes multi-day egocentric histories from existing recordings according to configurable schedules and automatically generates grounded question-answer pairs."
+              },
+              {
+                "subtitle": "에고데이즈 벤치마크 구축",
+                "desc": "이 프레임워크를 바탕으로 5가지 프로필을 28일씩 기록한 에고데이즈라는 벤치마크를 만들었는데요. 여기에는 총 1,000개의 질문이 포함되어 있어서 인공지능이 일상의 세부 사항을 얼마나 잘 기억하는지 측정할 수 있어요.",
+                "evidence": "With it, we build EgoDays, a benchmark that follows five profiles for 28 days each and contains 1,000 questions."
+              },
+              {
+                "subtitle": "기억 방식의 한계 분석",
+                "desc": "실험을 해 봤더니 인공지능이 비슷한 날들 사이에서 정확한 하루를 찾아내는 데 어려움을 겪는다는 사실이 드러났는데요. 관련 증거가 남아 있는 상황에서도 기억 방식이 제대로 작동하지 않는 경우가 많다는 게 연구진의 분석이에요.",
+                "evidence": "Further analysis reveals that memory methods struggle to identify the right day among many similar ones, even when relevant evidence is retained."
+              }
+            ],
+            "one_line": "일상 기록에서 반복되는 루틴을 구분하고 기억하는 비서의 성능을 평가했어요.",
+            "topic_tag": "AI 에이전트·도구",
+            "limit": "기존 벤치마크는 루틴이 고정되어 있고 기록을 확장하는 데 비용이 많이 든다는 한계가 있어요.",
+            "limit_evidence": "Existing benchmarks rely on recorded histories, whose routines are fixed and which are costly to extend, leaving a key question open: can memory methods recognize daily routines and detect deviations as similar days accumulate?"
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 에이전트·도구",
+            "limit_ok": true,
+            "show_limit": true
+          },
+          "authors": "Juhyun Park, Hyunjun Jang, Seungwon Lim, Sunghwan Kim, Junhee Cho, Dongwook Choi, Minseok Kang, Dongha Lee, Jinyoung Yeo",
+          "categories": [],
+          "comments": 1,
+          "pdf": "https://arxiv.org/pdf/2612.32646"
+        },
+        {
+          "canon_id": "2612.40750",
+          "title": "UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs",
+          "field": "허깅페이스",
+          "sources": [
+            "허깅페이스"
+          ],
+          "links": {
+            "hf": "https://huggingface.co/papers/2612.40750",
+            "arxiv": "https://arxiv.org/abs/2612.40750"
+          },
+          "published": "2026-12-24",
+          "first_seen": "2026-12-29",
+          "backlog": false,
+          "hf_upvotes": 2,
+          "score": 1.2,
+          "score_why": "추천 2 → +0.2 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "서로 다른 비디오 인코더가 따로 놀아서 묶어 쓸 수 없었던 문제",
+            "easy1_desc": "시각 생성 모델들은 서로 맞지 않는 VAE(변분 자동 부호화기)를 쓰다 보니 복원기나 편집기 같은 도구들이 각자 따로 놀았는데요. 연구진은 13개의 2D 및 3D VAE 사이를 픽셀 없이 연결해 주는 허브인 UniLatent를 만들어 봤어요. 새로운 토크나이저(부호화 장치)를 분석 위상 코어와 대칭 접합 등을 통해 하나의 표준 공간으로 끌어들이는 방식인데요. 결국 서로 다른 모델을 하나로 묶지 못해 겪던 호환성 문제를 해결해 보겠다는 거랍니다.",
+            "easy1_evidence": "Visual generative models rely on incompatible VAEs, trapping decoders, super-resolvers, editors, and diffusion transformers in single-tokenizer silos.",
+            "easy2_title": "표준 공간으로 묶어 내어 속도와 성능을 동시에 높였다는 것",
+            "easy2_desc": "그래서 연구진은 각 코덱의 저랭크 적응(LoRA)을 하나의 동결된 백본에 접어 넣어서 저장 공간을 3.14배 줄이고 작은 복사본도 거의 절반 수준으로 낮췄는데요. 두 홉 라우팅 방식을 써서 보이지 않던 비디오에서도 전체 예산의 쌍방향 다리와 맞먹는 성능을 내고 편집 성능은 7.59 dB 좋아졌다고 해요. 처리 속도가 NPU(신경망 처리 장치)와 A800의 모든 3D 경로에서 최대 4.12배 빨라진다는 장점이 있는데, 대신 여러 이질적인 모델을 하나로 맞추는 복잡한 파이프라인을 거쳐야 한다는 점도 함께 따라온다는 겁니다.",
+            "easy2_evidence": "Folding per-codec LoRA into one frozen backbone cuts backbone storage 3.14times (and nearly halves small standalone copies at compact rank) at zero merged overhead.",
+            "topic": "서로 다른 이미지 및 비디오 VAE 모델들을 픽셀 변환 없이 표준 공간에서 연결하여 호환성과 성능을 높이는 UniLatent 시스템에 대한 내용이에요.",
+            "topic_evidence": "We present UniLatent, a canonical-space O(N) latent hub enabling pixel-free interoperability across 13 2D and 3D VAEs without non-anchor pairs.",
+            "points": [
+              {
+                "subtitle": "표준 공간 허브 도입",
+                "desc": "연구진은 13개의 2D 및 3D VAE(변분 자동 부호화기)를 픽셀 변환 없이 연결하는 표준 공간의 O(N) 잠재 허브인 UniLatent를 제안했어요. 뭔 소리냐면, 서로 호환되지 않던 다양한 생성 모델의 부호화 장치들을 하나의 공통 공간에서 함께 쓰도록 묶었다는 말이에요.",
+                "evidence": "We present UniLatent, a canonical-space O(N) latent hub enabling pixel-free interoperability across 13 2D and 3D VAEs without non-anchor pairs."
+              },
+              {
+                "subtitle": "분석 위상 코어와 저장 공간 절감",
+                "desc": "분석 위상 코어와 대칭 접합 등을 통해 새로운 토크나이저들을 하나의 표준 공간으로 끌어들였는데요. 각 코덱의 저랭크 적응(LoRA)을 동결된 백본에 결합하여 백본 저장 공간을 3.14배 줄였다고 해요. 쉽게 말하면, 저장 공간은 훨씬 아끼면서도 병합된 추가 부하는 전혀 없게 만들었다는 셈이에요.",
+                "evidence": "Folding per-codec LoRA into one frozen backbone cuts backbone storage 3.14times (and nearly halves small standalone copies at compact rank) at zero merged overhead."
+              },
+              {
+                "subtitle": "성능 및 속도 개선",
+                "desc": "두 홉 라우팅을 적용해 보지 않은 비디오에서도 기존 방식과 맞먹는 성능을 내고 편집 성능은 7.59 dB 좋아졌다는 거예요. 처리 속도도 NPU와 A800의 3D 경로에서 최대 4.12배까지 빨라진다고 연구진은 밝혔어요.",
+                "evidence": "Two-hop routing matches full-budget pairwise bridges on unseen video and leads editing by +7.59 dB."
+              }
+            ],
+            "one_line": "다양한 이미지와 비디오 VAE를 픽셀 없이 연결하는 표준 공간 허브를 개발했어요.",
+            "topic_tag": "AI 모델·학습법",
+            "limit": "",
+            "limit_evidence": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Zihao He, Songhua Liu",
+          "categories": [],
+          "comments": 1,
+          "pdf": "https://arxiv.org/pdf/2612.40750"
+        },
+        {
+          "canon_id": "2612.40707",
+          "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
+          "field": "허깅페이스",
+          "sources": [
+            "허깅페이스"
+          ],
+          "links": {
+            "hf": "https://huggingface.co/papers/2612.40707",
+            "arxiv": "https://arxiv.org/abs/2612.40707"
+          },
+          "published": "2026-12-24",
+          "first_seen": "2026-12-29",
+          "backlog": false,
+          "hf_upvotes": 2,
+          "score": 1.2,
+          "score_why": "추천 2 → +0.2 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "에이전트 시험 문제를 일일이 손으로 만드느라 너무 힘들었어요",
+            "easy1_desc": "인공지능(AI) 에이전트를 평가하려면 실제 환경에서 어떻게 행동하는지 시험해야 하는데, 이걸 사람이 직접 만들고 확인하려면 돈과 시간이 엄청나게 든다고 해요. 기존에는 질문과 답을 고정해 두거나 에이전트가 처음부터 끝까지 다 짜게 만들었는데, 이러면 믿을 만한 시험이 안 된다는 문제가 있었거든요. 쉽게 말하면, 제대로 된 시험 문제를 자동으로 만들기 어려웠던 셈이에요.",
+            "easy1_evidence": "Evaluating AI agents requires testing how they act in real environments, which are costly to build and verify by hand.",
+            "easy2_title": "사람 말 한마디로 검증된 에이전트 시험을 척척 만들어내는 벤치세이지를 개발했어요",
+            "easy2_desc": "그래서 연구진은 평범한 말로 요청하면 검증된 에이전트 시험(벤치마크)을 알아서 뚝딱 만들어 주는 자율 파이프라인인 벤치세이지(BenchSage)를 도입했는데요, 1,167개의 기존 시험 논문과 저장소를 15개 분야에 걸쳐 269개의 재사용 가능한 기술로 요약했다고 해요. 역할이 다른 4개 부서 같은 파이프라인이 계획을 검토하고 직접 실행까지 해 보면서 완성된 작업을 확인한다는 거예요. 시험을 쉽게 만들 수 있는 장점이 있는데, 대신 에이전트가 어디서 실수하는지 낱낱이 찾아내는 과정에서 꼼꼼한 검증이 꼭 필요하다는 점도 같이 따라온다는 겁니다.",
+            "easy2_evidence": "We introduce BenchSage, an autonomous pipeline that turns a plain-language request into a verified agent benchmark.",
+            "topic": "사람의 요청을 받아 신뢰할 수 있는 인공지능 에이전트 평가용 시험 문제를 자동으로 만들어 주는 벤치세이지 시스템에 대한 연구예요.",
+            "topic_evidence": "We introduce BenchSage, an autonomous pipeline that turns a plain-language request into a verified agent benchmark.",
+            "points": [
+              {
+                "subtitle": "기존 시험의 한계",
+                "desc": "기존의 자동 방식들은 대부분 모델들이 81%를 넘게 맞추는 너무 쉬운 문제만 만들어 내서 순위를 믿기가 거의 어려워진다고 해요. 뭔 소리냐면, 시험 문제가 너무 시시해서 AI의 진짜 실력을 제대로 가려내지 못한다는 말이에요.",
+                "evidence": "Baseline methods produce easy tasks where most models score above 81% and ranking reliability drops near zero."
+              },
+              {
+                "subtitle": "벤치세이지의 성능",
+                "desc": "반면에 벤치세이지는 시험의 변별력과 신뢰도, 그리고 대형 언어 모델(LLM)이 평가한 타당성에서 모두 가장 높은 성적을 거두었다고 해요. 쉽게 말하면, AI를 테스트하기에 훨씬 까다롭고 쓸모 있는 시험 문제를 만들어 냈다는 겁니다.",
+                "evidence": "BenchSage instead achieves the highest task discrimination, split-half reliability, and LLM-judged validity."
+              },
+              {
+                "subtitle": "에이전트 실패 원인 분석",
+                "desc": "코딩 분야에서는 에이전트들이 기존 테스트만 통과하면 바로 멈춰 버려서 예외 상황이나 기존 기능을 망가뜨리곤 하는데요, 과학 탐구 분야에서는 데이터 정리를 건너뛰거나 엉뚱한 결론을 내놓고도 조용히 실패하는 모습을 보였다고 해요. 이런 식으로 에이전트들이 어디서 무너지는지 정확하게 찾아낼 수 있다는 겁니다.",
+                "evidence": "On Coding, agents often stop as soon as existing tests pass, so their changes fail on edge cases or break existing functionality."
+              }
+            ],
+            "one_line": "말 한마디로 에이전트 시험을 만드는 벤치세이지를 개발했어요",
+            "topic_tag": "AI 에이전트·도구",
+            "limit": "",
+            "limit_evidence": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 에이전트·도구",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Yixuan Tang, Yi Yang",
+          "categories": [],
+          "comments": 1,
+          "pdf": "https://arxiv.org/pdf/2612.40707"
+        },
+        {
+          "canon_id": "2612.40471",
+          "title": "HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction",
+          "field": "허깅페이스",
+          "sources": [
+            "허깅페이스"
+          ],
+          "links": {
+            "hf": "https://huggingface.co/papers/2612.40471",
+            "arxiv": "https://arxiv.org/abs/2612.40471"
+          },
+          "published": "2026-12-24",
+          "first_seen": "2026-12-29",
+          "backlog": false,
+          "hf_upvotes": 2,
+          "score": 1.2,
+          "score_why": "추천 2 → +0.2 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "손과 물체가 얽히는 복잡한 움직임을 예측하기가 너무 어려웠거든요",
+            "easy1_desc": "손과 물체가 상호작용하는 4D(공간 3차원과 시간 1차원) 움직임을 예측하는 건 원래 까다로운 일인데요, 그 이유는 손이 물체를 가리는 현상인 폐색이 심하고 학습에 필요한 데이터 자체가 부족하기 때문이에요. 기존의 영상 생성 모델은 풍부한 정보를 담고 있지만, 2D 영상 정보와 3D 공간 정보를 연결하는 데 한계가 있어서 이걸 바로 가져다 쓰기가 어려웠다는 말이에요. 쉽게 말하면, 영상 속의 움직임과 실제 물체의 입체적인 위치를 동시에 파악하는 게 기술적으로 막혀 있었다는 겁니다.",
+            "easy1_evidence": "Forecasting hand-object interaction (HOI) in 4D is challenging because severe occlusion and limited HOI annotations make it difficult to learn broad interaction priors from task-specific datasets alone.",
+            "easy2_title": "영상과 3D 정보를 한꺼번에 다루는 모델로 해결했어요",
+            "easy2_desc": "연구진은 HOI-World라는 모델을 만들어 영상 생성 모델에 포인트 클라우드(점 구름) 가지를 덧붙였는데요, 영상과 기하학적 구조를 하나의 잠재 공간에서 동시에 노이즈를 제거하며 학습하도록 설계했어요. 이렇게 하면 영상 속의 RGB 정보와 4D 포인트 클라우드로 표현된 물체의 위치 정보를 서로 딱 맞게 예측할 수 있게 되거든요. 결과적으로 물체가 어떻게 움직이는지, 손의 모양은 어떤지 더 정확하게 뽑아낼 수 있게 됐는데, 이전 모델들보다 물체와 손이 겹치는 오류가 줄고 접촉이 훨씬 자연스러워졌다고 연구진은 주장했어요.",
+            "easy2_evidence": "We present HOI-World, which bridges this gap by extending a pretrained latent video diffusion model with a point-cloud latent branch and denoising video and geometry together in a unified latent space.",
+            "topic": "손과 물체의 상호작용을 4D로 예측하기 위해 영상 생성 모델과 3D 기하학 정보를 통합하는 새로운 방식을 제안했어요.",
+            "topic_evidence": "We present HOI-World, which bridges this gap by extending a pretrained latent video diffusion model with a point-cloud latent branch and denoising video and geometry together in a unified latent space.",
+            "points": [
+              {
+                "subtitle": "4D 포인트 클라우드 표현",
+                "desc": "기하학적 구조를 정규화된 4D 포인트 클라우드로 나타내서 각 점이 현재 위치와 첫 프레임에서의 위치, 그리고 손인지 물체인지에 대한 정보를 모두 가지도록 했어요. 이렇게 하면 시간 흐름에 따른 대응 관계를 모델이 스스로 파악할 수 있게 된다는 말이에요.",
+                "evidence": "We represent geometry as canonicalized 4D point clouds in which every point carries its current position, its position in the first frame, and a hand/object identity marker, enabling joint prediction of future RGB videos and aligned geometric states with built-in temporal correspondence."
+              },
+              {
+                "subtitle": "구조적 매개변수 복원",
+                "desc": "모델이 예측한 정보를 바탕으로 가벼운 후처리 과정을 거쳐서 물체의 움직임이나 손의 형태를 나타내는 MANO 매개변수 같은 구체적인 수치들을 뽑아내요. 단순히 영상을 만드는 데 그치지 않고 실제 물리적인 파라미터를 얻어낸다는 점이 특징이에요.",
+                "evidence": "A lightweight post-processing stage further recovers structured interaction parameters, including rigid object motion and MANO hand parameters."
+              },
+              {
+                "subtitle": "성능 검증 및 다양성",
+                "desc": "실험을 해 봤더니 이전의 움직임 생성 모델보다 손과 물체가 닿는 부분이 훨씬 자연스럽고 서로 뚫고 지나가는 오류가 줄어들었다고 해요. 같은 시작 화면을 주더라도 입력하는 문구에 따라 영상과 3D 결과가 다양하게 바뀐다는 장점도 확인했어요.",
+                "evidence": "Extensive experiments show that HOI-World improves contact consistency and reduces interpenetration over prior HOI motion generators."
+              }
+            ],
+            "one_line": "영상 생성 모델에 3D 정보를 결합해 손과 물체의 상호작용을 4D로 예측했어요.",
+            "topic_tag": "영상·음성·멀티모달",
+            "limit": "",
+            "limit_evidence": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "영상·음성·멀티모달",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Shaocong Dong, Lihe Ding, Feiyu Yao, Chenxiao Yang, Li Yi, Dan Xu",
+          "categories": [],
+          "comments": 1,
+          "pdf": "https://arxiv.org/pdf/2612.40471"
+        },
+        {
+          "canon_id": "2612.40423",
+          "title": "Where Ribs Meet Walls: Junction Evidence for CAD Agents on Partially Scanned Thin-Walled Parts",
+          "field": "허깅페이스",
+          "sources": [
+            "허깅페이스"
+          ],
+          "links": {
+            "hf": "https://huggingface.co/papers/2612.40423",
+            "arxiv": "https://arxiv.org/abs/2612.40423"
+          },
+          "published": "2026-12-24",
+          "first_seen": "2026-12-29",
+          "backlog": false,
+          "hf_upvotes": 2,
+          "score": 1.2,
+          "score_why": "추천 2 → +0.2 · 오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "전체 모양은 맞추는데 이음새만 틀리더라",
+            "easy1_desc": "코딩 에이전트가 3D 스캔을 바탕으로 수정 가능한 캐드(CAD) 프로그램을 짜 주는데요, 벽이나 갈비뼈 구조가 만나는 이음새 부근에서는 모서리가 뾰족하게 남거나 구조물이 끊기는 실수를 자주 한다는 거예요. 기존 평가 방식으로는 이런 실수가 전체적인 지표에 잘 안 드러나서 에이전트 스스로도 문제를 눈치채기 어렵다는 말이에요. 쉽게 말하면, 겉모습은 번지르르한데 정작 중요한 이음새는 다 놓치고 있는 셈이라는 겁니다.",
+            "easy1_evidence": "Coding agents can now write editable CAD programs for 3D scans, yet on thin-walled parts they get the overall shape right and the junctions wrong: where walls, ribs and bosses meet, fillets are left sharp, ribs stop short of their wall, and gussets go missing.",
+            "easy2_title": "이음새마다 쪼개서 검토하게 만들었더니 실수가 줄었습니다",
+            "easy2_desc": "그래서 연구진은 에이전트가 후보 모델의 이음새를 하나씩 직접 검토하도록 만드는 JunctionAgent를 개발했는데요, 이 도구는 이음새를 잘라서 스캔과 비교한 뒤 판정을 내려 준다는 거예요. 테스트 결과 이 도구를 썼을 때 이음새 오류가 65% 줄었고, 오류가 아예 없는 모델 비율도 75%에서 86%로 높아졌다고 합니다. 대신 에이전트가 혼자 검토할 때보다 시간을 아껴 준다는 장점이 있는데, 구체적인 부품 종류나 새로운 데이터에서도 이 효과가 똑같이 이어진다는 점에서 의미가 크다는 겁니다.",
+            "easy2_evidence": "JunctionAgent makes the agent review its model junction by junction and gives it junction evidence for the review: a training-free tool that cuts every junction of the candidate across its seam, compares it with the scan, and returns one verdict per junction, stating where the scan cannot decide.",
+            "topic": "3D 스캔 기반 캐드 제작에서 얇은 벽 부품의 이음새 오류를 줄이기 위해 이음새 중심의 검토 도구를 도입하고 그 효과를 평가한 연구예요.",
+            "topic_evidence": "JunctionAgent makes the agent review its model junction by junction and gives it junction evidence for the review: a training-free tool that cuts every junction of the candidate across its seam, compares it with the scan, and returns one verdict per junction, stating where the scan cannot decide.",
+            "points": [
+              {
+                "subtitle": "기존 에이전트의 한계",
+                "desc": "코딩 에이전트가 전체적인 3D 형태는 잘 잡아내지만 벽과 갈비뼈가 만나는 이음새 부분에서는 모서리가 각지거나 구조물이 빠지는 오류를 반복한다는 거예요. 뭔 소리냐면, 기존 지표인 IoU나 챔퍼 거리(Chamfer distance)로는 이런 미세한 이음새 문제를 제대로 잡아낼 수 없다는 말이에요.",
+                "evidence": "Such errors barely change IoU or Chamfer distance, so neither the agent nor standard benchmarks see them."
+              },
+              {
+                "subtitle": "정크션에이전트의 작동 방식",
+                "desc": "연구진이 제안한 JunctionAgent는 후보 모델의 각 이음새를 잘라내어 스캔 데이터와 비교하고 판정을 내려 주는 훈련 없는 도구라는 거예요. 쉽게 말하면, 에이전트가 어디를 고쳐야 할지 모르는 상태에서 벗어나 구체적인 피드백을 받을 수 있게 돕는다는 겁니다.",
+                "evidence": "JunctionAgent makes the agent review its model junction by junction and gives it junction evidence for the review: a training-free tool that cuts every junction of the candidate across its seam, compares it with the scan, and returns one verdict per junction, stating where the scan cannot decide."
+              },
+              {
+                "subtitle": "성능 평가 결과",
+                "desc": "112개의 테스트 부품에서 짝을 지어 시험해 봤더니, 기존 프론티어 코딩 에이전트에 비해 이음새 오류가 615개에서 217개로 65% 줄었다고 해요. 오류가 아예 없는 모델의 비율도 75%에서 86%로 높아졌는데, 기존 복원 방식들은 1% 수준에 머무는 것과 비교하면 확실한 차이가 난다는 겁니다.",
+                "evidence": "In paired tests fixed in advance, JunctionAgent makes 65% fewer junction errors than a frontier coding agent on 112 test parts (615 to 217) and raises the share of models with no junction error from 75% to 86%, at similar run time; existing reconstruction methods reach about 1%."
+              }
+            ],
+            "one_line": "이음새 중심의 검토 도구로 캐드 에이전트의 오류를 줄였어요.",
+            "topic_tag": "AI 에이전트·도구",
+            "limit": "",
+            "limit_evidence": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 에이전트·도구",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Shaocong Dong, Xiangjun Gao, Lihe Ding, Ping Yin, Dan Xu",
           "categories": [],
           "comments": 2,
-          "pdf": "https://arxiv.org/pdf/2612.41052"
+          "pdf": "https://arxiv.org/pdf/2612.40423"
+        },
+        {
+          "canon_id": "2612.40950",
+          "title": "SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos",
+          "field": "허깅페이스",
+          "sources": [
+            "허깅페이스"
+          ],
+          "links": {
+            "hf": "https://huggingface.co/papers/2612.40950",
+            "arxiv": "https://arxiv.org/abs/2612.40950"
+          },
+          "published": "2026-12-24",
+          "first_seen": "2026-12-29",
+          "backlog": false,
+          "hf_upvotes": 0,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "실제 영상으로 인공지능을 가르치고 싶은데 데이터가 너무 지저분했어요",
+            "easy1_desc": "연구진은 가상 데이터로 잘 훈련된 인공지능을 실제 세상의 영상에도 써먹고 싶었는데요, 문제는 시각 기초 모델에서 얻은 의사 라벨이 너무 시끄럽고 중구난방이라 제대로 쓰기가 어렵다는 점이에요. 쉽게 말하면, 참고할 자료는 많은데 쓸모없는 잡음이 너무 많아서 오히려 인공지능이 엉뚱하게 배울 위험이 컸다는 겁니다.",
+            "easy1_evidence": "Visual foundation models can provide rich and diverse pseudo-labels from real-world videos to complement training data; however, these labels are inherently noisy, redundant, and unevenly distributed across geometry and motion supervision.",
+            "easy2_title": "필요한 정보만 골라 담는 강화학습 틀을 만들었더니 오차가 줄었어요",
+            "easy2_desc": "그래서 연구진은 진짜 영상에서 알짜배기 지식만 쏙쏙 골라 담는 강화학습 틀인 SIFT-4D를 만들었는데요, 방법은 움직임을 바탕으로 데이터를 거르고 가벼운 정책 네트워크로 학습 비율을 실시간으로 조절하는 방식이에요. 이렇게 했더니 실생활 영상에서 세계 좌표 추적 오차가 스테레오 포디 영상에서는 47.6%, 월드트랙에서는 12.1% 줄어들었다는 결과를 얻었거든요. 대신 복잡한 동적 장면에 대한 카메라 자세 추정이나 정적 장면의 삼차원 복원에서는 기존 최고 수준과 비슷한 성능을 내는 데 그쳤다는 점도 같이 보여줍니다.",
+            "easy2_evidence": "Compared to state-of-the-art methods, our approach reduces the end-point error (EPE) in world-coordinate tracking by 47.6% on real-world Stereo4D videos and 12.1% on WorldTrack, while also achieving competitive performance in camera pose estimation for dynamic scenes and 3D reconstruction of static scenes.",
+            "topic": "실제 영상 데이터의 잡음을 걸러내고 선택적으로 지식을 옮겨서 사차원 복원과 추적 성능을 높이는 강화학습 방법론에 대한 이야기예요.",
+            "topic_evidence": "We introduce SIFT-4D, a reinforcement learning framework for selective knowledge transfer from real-world videos.",
+            "points": [
+              {
+                "subtitle": "지저분한 실제 데이터",
+                "desc": "시각 기초 모델이 주는 실제 영상의 데이터는 기하학과 움직임 전반에 걸쳐 잡음이 많고 중복된다는 문제점이 있었는데요, 뭔 소리냐면 그냥 가져다 쓰면 인공지능이 편향되거나 능력이 떨어질 수밖에 없다는 말이에요.",
+                "evidence": "Visual foundation models can provide rich and diverse pseudo-labels from real-world videos to complement training data; however, these labels are inherently noisy, redundant, and unevenly distributed across geometry and motion supervision."
+              },
+              {
+                "subtitle": "SIFT-4D 틀 도입",
+                "desc": "연구진은 이를 해결하려고 SIFT-4D라는 강화학습 틀을 도입했는데요, 움직임을 알아채는 필터링 기술과 가벼운 정책을 써서 실제 영상 데이터가 학습에 기여하는 비율을 동적으로 조절하는 방식이에요.",
+                "evidence": "SIFT-4D combines motion-aware filtering and supervision with a lightweight policy that dynamically adjusts the contribution of real-world data during training."
+              },
+              {
+                "subtitle": "오차 감소 결과",
+                "desc": "검증 기반 보상을 바탕으로 모델 성능과 데이터 활용을 연결했더니, 실제 세상의 Stereo4D 영상과 WorldTrack에서 세계 좌표 추적 오차가 각각 47.6%와 12.1%만큼 뚜렷하게 줄었다는 주장이에요.",
+                "evidence": "Compared to state-of-the-art methods, our approach reduces the end-point error (EPE) in world-coordinate tracking by 47.6% on real-world Stereo4D videos and 12.1% on WorldTrack, while also achieving competitive performance in camera pose estimation for dynamic scenes and 3D reconstruction of static scenes."
+              }
+            ],
+            "one_line": "실제 영상 지식을 골라 담는 강화학습으로 추적 오차를 줄였어요",
+            "topic_tag": "AI 모델·학습법",
+            "limit": "실제 영상 데이터를 쓸 때 불균형한 학습이나 능력 저하를 막아야 하는 문제가 여전히 까다로운 과제로 남아 있어요.",
+            "limit_evidence": "Thus, effectively transferring this real-world knowledge without causing imbalanced learning or capability degradation remains a critical challenge."
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": true,
+            "show_limit": true
+          },
+          "authors": "Xunzhi Zheng, Dan Xu",
+          "categories": [],
+          "comments": 1,
+          "pdf": "https://arxiv.org/pdf/2612.40950"
+        },
+        {
+          "canon_id": "2612.38166",
+          "title": "AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills",
+          "field": "허깅페이스",
+          "sources": [
+            "허깅페이스"
+          ],
+          "links": {
+            "hf": "https://huggingface.co/papers/2612.38166",
+            "arxiv": "https://arxiv.org/abs/2612.38166"
+          },
+          "published": "2026-12-23",
+          "first_seen": "2026-12-29",
+          "backlog": false,
+          "hf_upvotes": 0,
+          "score": 1.0,
+          "score_why": "오늘 +1",
+          "state": "풀이 끝",
+          "keywords": [],
+          "ai": {
+            "easy1_title": "새로운 기술을 더할 때마다 듣기를 멈추는 문제가 있었습니다",
+            "easy1_desc": "음성을 바로 판정하는 제이이브(JEV) 모델에 어댑터를 써서 새로운 기술을 얹어 보려고 했는데요. 데이터를 다시 넣지 않고 그냥 학습시키면 모델이 아예 듣기를 멈춰 버린다는 게 문제였다는 거예요. 무슨 소리냐면, 새 기능을 배우는 동안 기존의 듣기 능력을 까먹어 버린다는 말입니다.",
+            "easy1_evidence": "Training a JEV model, however, remains a challenge: when new skills are added with adapters and no replay, the model stops listening.",
+            "easy2_title": "강조점에 따라 답이 달라지는 재생 데이터를 골라 썼더니 해결됐습니다",
+            "easy2_desc": "그래서 연구진은 뮤즈 스파크 오픈(Muse Spark Open)을 바탕으로 음성에 충실한 에프-제이이브(AF-JEV) 모델을 만들고, 프로소디-컨트라스트 리플레이(PCR)라는 방법으로 학습을 시켰는데요. 일반적인 데이터를 그냥 다시 넣는 대신, 강조(stress)에 따라 답이 달라지는 재생 데이터를 골라서 넣었다는 겁니다. 그 결과 다른 기술에는 손해가 전혀 없으면서도 같은 텍스트의 강조 쌍 성능이 5.2포인트나 좋아졌다는 장점이 있는데, 대신 어떤 데이터를 다시 넣느냐가 모델의 성능을 좌우한다는 점을 보여 준 셈이에요.",
+            "easy2_evidence": "We propose AF-JEV (Audio-Faithful JEV), a JEV model built on the open-weight Muse Spark Open and trained with Prosody-Contrast Replay (PCR); it performs selection, binary judgement, and scoring through three primitives: Choice, Noul, and Score.",
+            "topic": "새로운 기술을 배울 때 음성 듣기 능력을 유지하는 제이이브 모델 학습법인 에프-제이이브와 프로소디-컨트라스트 리플레이(PCR) 방식을 제안한 논문이에요.",
+            "topic_evidence": "We propose AF-JEV (Audio-Faithful JEV), a JEV model built on the open-weight Muse Spark Open and trained with Prosody-Contrast Replay (PCR); it performs selection, binary judgement, and scoring through three primitives: Choice, Noul, and Score.",
+            "points": [
+              {
+                "subtitle": "세 가지 기본 원시 기능",
+                "desc": "선택, 이진 판정, 점수 매기기를 수행하는 초이스(Choice), 노을(Noul), 스코어(Score)라는 세 가지 기본 요소(primitives)를 사용한다는 겁니다. 뭔 소리냐면, 음성을 듣고 바로 결정을 내리는 과정을 이 세 가지 방식으로 처리한다는 말이에요.",
+                "evidence": "it performs selection, binary judgement, and scoring through three primitives: Choice, Noul, and Score."
+              },
+              {
+                "subtitle": "프로소디-컨트라스트 리플레이 방식",
+                "desc": "그냥 일반적인 데이터를 다시 넣는 게 아니라, 강조(stress)에 따라 답이 달라지는 스트레스 항목을 재생 데이터의 일부로 바꿨는데요. 같은 연산 예산 안에서 모델이 계속 귀를 기울이게 만드는 데이터를 골라서 넣었다는 겁니다.",
+                "evidence": "Rather than replaying more generic data, PCR selects replay data that makes the model listen: within the same compute budget, it replaces part of the replay with stress items whose answer depends on the emphasis."
+              },
+              {
+                "subtitle": "성능과 범용성 검증 결과",
+                "desc": "53개 작업으로 넓혀서 실험해 봤더니, 직접 비교할 수 있는 모든 벤치마크 구성에서 오디오제브(AudioJev), 큐웬-오디오-제브(Qwen-Audio-Jev), 옵티오-오디오-제브(Optio-Audio-Jev)와 같거나 더 뛰어난 성능을 보였다는 거예요. 게다가 큐웬2-오디오(Qwen2-Audio) 실험에서도 이 방식이 특정 모델에만 국한되지 않는다는 점이 확인되었다고 합니다.",
+                "evidence": "Extended to 53 tasks, it matches or outperforms AudioJev, Qwen-Audio-Jev, and Optio-Audio-Jev on all directly comparable benchmark configurations."
+              }
+            ],
+            "one_line": "음성 제이이브 모델의 듣기 유지 학습법인 AF-JEV와 PCR을 제안했어요.",
+            "topic_tag": "AI 모델·학습법",
+            "limit": "",
+            "limit_evidence": ""
+          },
+          "check": {
+            "evidence": [
+              [
+                "easy1",
+                true
+              ],
+              [
+                "easy2",
+                true
+              ],
+              [
+                "topic",
+                true
+              ],
+              [
+                "point1",
+                true
+              ],
+              [
+                "point2",
+                true
+              ],
+              [
+                "point3",
+                true
+              ]
+            ],
+            "evidence_ok": "6/6",
+            "evidence_all": true,
+            "evidence_by_symbols": 0,
+            "bad_numbers": [],
+            "format": [],
+            "flags": [],
+            "tag": "AI 모델·학습법",
+            "limit_ok": null,
+            "show_limit": false
+          },
+          "authors": "Yang Liu, Yifeng Fan, Li Wan, Yiteng Huang, Florian Pinel, Yong Xu, Jinxi Guo, Surya Appini, Ankur Bansal, Yangyang Shi, Saurabh Adya, Ming Sun, Florian Metze, Ahmed Aly",
+          "categories": [],
+          "comments": 1,
+          "pdf": "https://arxiv.org/pdf/2612.38166"
         }
       ],
       "backlog": {
@@ -11171,7 +12783,7 @@ window.PANEL_DATA = {
           "name": "허깅페이스 오늘의 논문",
           "field": "허깅페이스",
           "got": 50,
-          "new_cards": 1
+          "new_cards": 18
         },
         {
           "name": "arXiv 핵융합(검색)",
@@ -11194,41 +12806,41 @@ window.PANEL_DATA = {
       ],
       "calls": {
         "summary": {
-          "val": 1,
-          "source": "v2_secretary/결과/논문/2026-12-27_논문.json"
+          "val": 18,
+          "source": "v2_secretary/결과/논문/2026-12-29_논문.json"
         },
         "flow": {
-          "val": 0,
-          "source": "v2_secretary/결과/논문/2026-12-27_논문.json"
+          "val": 1,
+          "source": "v2_secretary/결과/논문/2026-12-29_논문.json"
         },
         "failed": {
           "val": 0,
-          "source": "v2_secretary/결과/논문/2026-12-27_논문.json"
+          "source": "v2_secretary/결과/논문/2026-12-29_논문.json"
         },
         "http429": {
           "val": 0,
-          "source": "v2_secretary/결과/논문/2026-12-27_논문.json"
+          "source": "v2_secretary/결과/논문/2026-12-29_논문.json"
         }
       },
       "cap": {
         "val": 150,
-        "source": "v2_secretary/결과/논문/2026-12-27_논문.json"
+        "source": "v2_secretary/결과/논문/2026-12-29_논문.json"
       },
       "secs": {
-        "val": 6,
-        "source": "v2_secretary/결과/논문/2026-12-27_논문.json"
+        "val": 143,
+        "source": "v2_secretary/결과/논문/2026-12-29_논문.json"
       },
       "no_ai": false,
       "notes": [
         "arXiv cs.AI 오늘 0편",
         "arXiv eess.SY 오늘 0편",
-        "1차 출처 몫: eess.SY 0/67 · cs.AI 0/52 · 허깅페이스 1/45 · 다학제검색 0/150"
+        "1차 출처 몫: eess.SY 0/67 · cs.AI 0/52 · 허깅페이스 18/45 · 다학제검색 0/150"
       ],
-      "source": "v2_secretary/결과/논문/2026-12-27_논문.json",
+      "source": "v2_secretary/결과/논문/2026-12-29_논문.json",
       "abstracts": {
         "file": "panel_abstracts.js",
-        "n": 1,
-        "source": "v2_secretary/결과/논문/초록/2026-12-27.json"
+        "n": 18,
+        "source": "v2_secretary/결과/논문/초록/2026-12-29.json"
       }
     }
   },
@@ -11470,15 +13082,15 @@ window.PANEL_DATA = {
         "status_kind": "separate",
         "editable": "—",
         "source": "구간_주소표.md",
-        "line_in": "받음: [12월 27일(2일 전) 논문 — 이 화면 기준일(2026-12-29)보다 앞선 날, 오늘 논문은 논문 풀이 뒤] 새벽 바퀴 5-1(0콜)이 모으기 원본(arXiv·허깅페이스)으로 만든 새 논문 카드 1편",
+        "line_in": "받음: [12월 29일(오늘) 논문] 새벽 바퀴 5-1(0콜)이 모으기 원본(arXiv·허깅페이스)으로 만든 새 논문 카드 18편",
         "line_rule": "규칙: papers.py — 새벽 카드(0콜) → 새벽 바퀴가 끝나면 바로 v2-papers(백업 12:07·14:07)가 점수 순으로 편당 AI 1콜 풀이 + 근거 문장 원문 대조 (gate_rules/논문_설정·주제·키워드.txt)",
-        "line_out": "내보냄: 풀이 1편(새 카드 1 + 밀린 카드 0) · 새 카드 중 대기 0편 · AI 1콜(그날 합계) · 논문 파일 마지막으로 쓴 시각 2026-12-27 04:34 (v2_secretary/결과/논문/2026-12-27_논문.json)",
+        "line_out": "내보냄: 풀이 18편(새 카드 18 + 밀린 카드 0) · 새 카드 중 대기 0편 · AI 19콜(그날 합계) · 논문 파일 마지막으로 쓴 시각 2026-12-29 04:54 (v2_secretary/결과/논문/2026-12-29_논문.json)",
         "metrics": {
-          "in": 1,
-          "out": 1,
-          "calls": 1,
-          "secs": 6.0,
-          "num_source": "v2_secretary/결과/논문/2026-12-27_논문.json"
+          "in": 18,
+          "out": 18,
+          "calls": 19,
+          "secs": 143.0,
+          "num_source": "v2_secretary/결과/논문/2026-12-29_논문.json"
         }
       },
       {
