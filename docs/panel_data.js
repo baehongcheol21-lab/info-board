@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-29",
-  "generated_at": "2026-12-29 15:34:56",
-  "made_iso": "2026-12-29T15:34:56+09:00",
+  "generated_at": "2026-12-29 16:09:19",
+  "made_iso": "2026-12-29T16:09:19+09:00",
   "freshness": {
     "lines": [
       "모델 감시: 새 모델 이름 gemini-api-cli · 단종·전환 말 든 줄 1개 (2026-12-28 확인 — 결과지 아래쪽)"
@@ -12,123 +12,104 @@ window.PANEL_DATA = {
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
   "refresh": {
-    "tag": "1207",
-    "made_iso": "2026-12-29T12:07:07+09:00",
-    "new": 323,
-    "news_new": 273,
+    "tag": "1606",
+    "made_iso": "2026-12-29T16:06:38+09:00",
+    "new": 405,
+    "news_new": 333,
     "calls": 2,
     "error": "",
     "times": [
-      "1207"
+      "1207",
+      "1606"
     ],
     "picks": [
       {
         "seat": "뉴스",
-        "title": "미국 쿠바 공습 파장",
-        "easy": "미국이 쿠바를 공습하면서 뉴욕증시와 국내 금융시장이 출렁였습니다. 쿠바 앞바다가 에너지 수송의 주요 길목인 만큼 해운과 에너지 공급망에 잠재적 불안 요인으로 작용할 수 있다는 전망이 나온다는 말이에요.",
-        "score": 0.75,
-        "macro": [],
-        "n": 5,
-        "arts": [
-          {
-            "t": "쿠바 공습, 한국 해운·에너지 공급망 ‘잠재적 뇌관’…미국산 원유 수송 차질 주목",
-            "s": "해사신문",
-            "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2UjVGY1FncVhUMXFZUlVUSE5TZFhiWkl4aU1hWUx6d1YzbzdKY2FDc0VSY2NhZkowUkhkeWpzNU9kZkhIUXBXNklJQ21ZTlFQSnlxQkg1NnplTjdCdGJ1WmZuVGFKZDdGaVlj?oc=5"
-          },
-          {
-            "t": "美 쿠바 공습에 뉴욕증시 '출렁'…직격탄 맞은 종목은?",
-            "s": "한국경제 증권",
-            "u": "https://www.hankyung.com/article/202612297501i"
-          },
-          {
-            "t": "美 쿠바 공습에 달러 강세…원화값은 1330원대 유지 ‘선방’",
-            "s": "매일경제 경제",
-            "u": "https://www.mk.co.kr/news/economy/12244879"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "포스코인터내셔널 가스전 인수",
-        "easy": "하나증권 등 증권가에서 포스코인터내셔널이 인도네시아 가스전 지분을 인수해 LNG 밸류체인이 강화될 것으로 내다봤습니다. 액화천연가스 사업 경쟁력이 한층 탄탄해질 것이라는 분석이에요.",
-        "score": 0.65,
-        "macro": [],
-        "n": 2,
-        "arts": [
-          {
-            "t": "\"포스코인터내셔널, 인니 가스전 인수로 LNG 사업 강화\"-하나",
-            "s": "한국경제 증권",
-            "u": "https://www.hankyung.com/article/2026122972056"
-          },
-          {
-            "t": "하나증권 “포스코인터, 가스전 지분 인수로 밸류체인 강화”…투자의견 ‘매수’",
-            "s": "매일경제 증권",
-            "u": "https://www.mk.co.kr/news/stock/12244722"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
         "title": "휴머노이드 로봇 안전 가이드",
-        "easy": "정부가 국제표준 제정에 앞서 휴머노이드 로봇 안전 가이드를 마련했습니다. 안전조치를 취하면 펜스 없이도 사람과 로봇이 함께 일할 수 있는 기준을 제시한다는 건데요, 쉽게 말하면 로봇과 사람이 현장에서 안전하게 협업하는 길이 열린다는 겁니다.",
+        "easy": "산업부와 노동부가 국제표준 제정에 앞서 휴머노이드 로봇 안전 가이드를 마련하고 배포했습니다. 뭔 소리냐면, 기준을 충족하면 울타리 없이도 로봇과 함께 근무할 수 있게 된다는 말이에요. 현장 안전기준을 선제적으로 제시했다는 셈이에요.",
         "score": 0.6,
         "macro": [],
         "n": 7,
         "arts": [
           {
-            "t": "산업부·노동부, 국제표준 제정 앞서 「휴머노이드 로봇 안전 가이드」 마련",
+            "t": "산업부·노동부, 국제표준 제정 앞서 '휴머노이드 로봇 안전 가이드' 마련",
             "s": "헬로티",
             "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5fU0VqYWpXcHBGNzlzVldndzJuOUVlb0xoNXlnbTdDTTg0YzRMXzZENVBlejJ2UTFtaVNmV1hVNFJqeWFIVUp4WDFnRDBCNlY2dW5QUjFqZUVDWG54ZWlj?oc=5"
           },
           {
-            "t": "휴머노이드 로봇 안전기준 마련…국제표준 선제 대응",
-            "s": "더테크",
-            "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBPdWFKODllSGpsMG5JTlhhWDdjMEhpRnhHQ2FRQ1RJaV8wWnhCaW5XOThrM3d1YU52VE1sbTd5ZERidDNSUVU5YUFZb1ZFd3dndjE1cXJJYzAwYmk1MUVkMEpVSQ?oc=5"
+            "t": "산업부·노동부, ‘휴머노이드 로봇 안전 가이드’ 배포",
+            "s": "보안뉴스",
+            "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9IcnZKSWVMemFtc2hUckZjdHJTTUZ2M0Q2eXQyZmhSR2Rod0pWeTdpUUZrOTlpWjRudDI5U3czX3ZWM0Z4QWtqWG80SU9ma2hCMUdIdjBHNG9NQWNETnhGeGZrU1UwYlZOVjlZ?oc=5"
           },
           {
-            "t": "정부, 휴머노이드 로봇 ‘안전 지침’ 마련…“국제표준보다 앞서”",
-            "s": "KBS 뉴스",
-            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SNVdKRlB6ME1aNVVBbkcyN0ZidElucFpZZ1Q2SFczMDEtR2hjVlE1azhyQ2dQS1FtSUtTcU03eDliVnBNWGkzSXlGa2RlLTY0Tl8zWlQxREhUSTA?oc=5"
+            "t": "정부, 휴머노이드 로봇의 안전 확보 위한 가이드 마련",
+            "s": "안전저널",
+            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IeTYxZnpacHZBVkt2RGJoQ2NjUWc4MFFkenlySHdvMWRSWXRnckNJWWRsa2YxNE12dkZrc2xUR05vSnVtUGpxV3RYakJvTkdpamMwUnBJR0YyLUk5UUFfRmx6OWExeGc?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "미국 대중국 반도체 규제와 희토류",
-        "easy": "미국의 대중국 반도체 수출통제 강화법 발효를 앞두고 중국의 보복 관측이 나오면서 희토류 관련 주가가 급등했습니다. 미국이 AI칩 공급을 조이자 자석 등 핵심 소재 공급망을 쥔 관련주가 주목받는 셈이에요.",
+        "title": "희토류 공급망 수혜주",
+        "easy": "광산이 있어도 자석은 못 만드는 희토류 공급망의 구조 속에서 관련주들이 주목받고 있습니다. 미국의 대중국 반도체 수출 통제 강화에 맞춰 중국이 보복 카드로 희토류를 꺼내들 수 있다는 전망 때문이라는 말이에요.",
         "score": 0.6,
         "macro": [],
-        "n": 5,
+        "n": 7,
         "arts": [
           {
-            "t": "미 반도체 수출통제 강화에 희토류주 급등 [애프터마켓 리뷰]",
-            "s": "SBS Biz",
-            "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0zNVFYZVRMMDlhOEtGNXp0M18yNjRQNEtWSGNHblJrcVlqZEY0blI0Vk4yZDVfMU9lU1FFdzM1YTZGMXd3bTl2bUJ0bUpETWo1Wndr0gFYQVVfeXFMUGVNZ1h0R2ZXaERJLTBHSndiNC1fSGw0aDYtd1BLZ0ppWjVyQ0ZUSkcwZzJ4NVE5YVdfZC1kLUZkMXZLZGh5Z01VcWJfcnh6VjJ6NmVyZWF1Zw?oc=5"
+            "t": "광산 있어도 자석은 못 만든다…희토류 공급망의 숨은 수혜주 [오기자의 미주ㅊㅊ+]",
+            "s": "한국경제 경제",
+            "u": "https://www.hankyung.com/article/202612297793i"
           },
           {
-            "t": "[특징주] 美 반도체 수출통제에…장 초반 희토류주 강세",
-            "s": "Chosunbiz",
-            "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYXFFVkh4aGtONWdCTTh6bHdWUGlHN200bG1rT2pvMl9Gek51RlhPaHB4c3kwSm10U0lTZ1pELVJXYTJZbVBKQzRBdENLdEVoTS0zSjVGQ1VaeWwxSU5zUHNVRG9XbHkxLUI5Zkdtd082YmotR1RURloyRlhuelVKWVBvZjl4cEpy0gGcAUFVX3lxTE1IZU1xcnBZdkNEalhRQTZEeTc1MjVLaG9aZ3JaVUFPNDdFNmwxS3hnRmtnaTJ6emJVenRvMGZpX2ZRV2s3NXRzazRIYUhSZFFkU2xqX3l1LVlzM2d2TzA5bFhMOXpwNkdWWVNWZWl2UWJNYlBFaEkzaXJVY3hubFl"
+            "t": "美 칩 수출통제법 발효 수순...\"중국의 반격 카드\" 희토류株 강세",
+            "s": "머니투데이",
+            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wb1MzbXJEdnRpM2h2NFhIOUtJVWdSY2ZEYkVlbTFXWWZoeU1VM1lqSm9NSENqYjlQNmdNVnl2Y01IY1MzWlRsMDB1UkptNTJhdG9jc2ZCcEw0bDNfUVlnX2dycDVudXc40gFuQVVfeXFMT1hEMTJmblE5SWJmS2ZrbFFRWXhYZ3JOWXdwSFU4ZTZrZXdFU3dYR3ZzZ1haV1ZDNXFpaElmTTg1NUhOR2FiNjEtSTItZGFka2dzUzA4U1ByOHFnZGM1RGhTaC03UllqeGNRdzZoU3c?oc=5"
           },
           {
-            "t": "美 반도체 수출통제에 中 희토류 맞불 전망…관련주 줄강세",
-            "s": "매일경제",
-            "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1keFU5Q3U4V051QVhKM1oyR2NDUUxiWUNGeTVyRG1hQjBITjR3T3hYT2dnM2pTclREcGt1aWF3eHdsakxsMnE1QXo2NGcxNE5iNGc?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "HBM 용량 경쟁 전망",
-        "easy": "삼성전자와 SK하이닉스가 HBM 경쟁의 무게중심을 속도에서 용량으로 옮기고 있습니다. 주문형 반도체 수요가 4년 새 35배 폭증할 것이라는 전망이 나오면서 새로운 승부처로 떠오른다는 겁니다.",
-        "score": 0.6,
-        "macro": [],
-        "n": 5,
-        "arts": [
-          {
-            "t": "\"HBM 수요 35배\" 대박 전망…삼전닉스, 내년 승부처는?",
+            "t": "미국이 간과한 중국의 무기…희토류가 전부 아니었다",
             "s": "한국경제",
-            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RX21lbFoyQVlUZXRGVzVINFAxM3V2ODY4T1dYX0VpM1Q0TG9UYmF3emozRElQeE01U0sxQnJLUEZ6NTlTM2R3dVlIeFNrTFNxQTlNdm5IOFMtZw?oc=5"
+            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QS3h2Um9jWmtDYmNVNXd0aGY5bFBFVDJNWWxhTG9ULXZKWkllaGdRR3BOVTVIbXQzUnlfZ2ZjRS1tWkVXV0l6cTdVcDZCUzg1SjdNX3d5c253Zw?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "고려아연 복합동박 개발",
+        "easy": "고려아연이 차세대 배터리 소재인 복합동박을 개발해 산업용 드론과 로봇에 적용하는 실증에 나섰습니다. 제련기업에서 미래 모빌리티 소재기업으로 전환하는 시험대에 올랐다는 평가를 받고 있습니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 7,
+        "arts": [
+          {
+            "t": "고려아연, 차세대 배터리 소재 '복합동박' 개발…산업용 드론에 적용",
+            "s": "전자신문",
+            "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5SallmdG5KQkpjbnFEbDJwZkZvZ0ROYVRhM1J1ekpNUlhsN0NId3hkMXdkNFM0eGhyeU1OVW12THJ0cjI0RUNEYzNhM1F4QQ?oc=5"
+          },
+          {
+            "t": "고려아연, 차세대 배터리 소재 개발…산업 드론 활용",
+            "s": "코리아리포트",
+            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE13N016UXRTRGlrTTRDZGVFdWo4VUNRamRZUTRaQUg5STEtdkY5Z1FEcWFrQ013TFpJLWRoYy1Pd1NBMzdTZTJWMGZwQkpsLUFMYmFEVmM5bDc0UDlaZ0I3YXJVWXVyQXVCRlM3ZGVjek4?oc=5"
+          },
+          {
+            "t": "고려아연, 복합동박 개발…드론·로봇 배터리 소재로 확장",
+            "s": "더트래커",
+            "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9kWllzU0pSamxWYnh5NWJSb2JBQkY2UFZfdmVVVkZnSm9hQ0N4U1F2cU9kQXl0VndpR29fQ0tlWjFjVjZMOVVMZHVONzVGR3pyLTJBZFVmYUo?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "HBM 수요 폭증과 용량 경쟁",
+        "easy": "주문형반도체와 HBM 수요가 2028년까지 35배 폭증할 것으로 전망되면서 경쟁의 무게중심이 용량으로 이동하고 있습니다. 삼성전자와 SK하이닉스의 다음 승부처가 될 것이라는 분석입니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 6,
+        "arts": [
+          {
+            "t": "[단독]SK하이닉스, 청주 HBM 후공정 또 확장…HBM4E 대응 채비",
+            "s": "블로터",
+            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MU2M1UEJjZVF3aHN5bHF4YXp6M0tNblNXX1ZodWdPM2pyeHVkbUJ6a1pjbVc2bkstTlByRDVnQlA1Sm1XbzNubE1BbWtwa0p2QUkxaWtzMGcwYV9MelMyaXVGRGJ5ZHU00gFsQVVfeXFMT1d1TFRTZEk5MzhiWUktQy0tRVNNdEctQVc2ejdkX19HQWJNZkNXUW9td19RS2xHQVVVWnFEOWROTFpjd2daOW1tLXRGOWdhLWQ2d0hBWlR5LXN2RUVqRlU1d0p0TTNBZXI5VkpT?oc=5"
           },
           {
             "t": "\"주문형반도체 HBM 수요 2028년까지 35배 폭증...경쟁 무게중심 용량으로 이동\"",
@@ -136,59 +117,93 @@ window.PANEL_DATA = {
             "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YUEFYODRjNmpUM09EVkdZekdqUmVHRzNuUjh3UUFLMnp2ZVVfYnZ0VVRYVnY4UnRmeVdSY2QzWlZZcnFoS2lZcktDNGJwcFVpbnAycm1tX0VISVpqcHVEZkMwOUVKS2ZEWkl0Yw?oc=5"
           },
           {
-            "t": "삼성·SK HBM, 다음 승부처는 '용량'…ASIC 수요 35배",
-            "s": "Counterpoint Research",
-            "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9TNUxOaE9EN2F0UUcyWC1kR2pFdlJPekN2NjM4MlJqOHAxUzZ1bktQZ25CamU3NkctMjQwQnpjczhUU3BEYVhkal80RXN2ODVJMWJyQUNWN19GNENSV1dOMlRTTkhfM3F1dXBoZEpNR19NYUpoWjNUdlNRN0VSZw?oc=5"
+            "t": "\"삼성·SK하이닉스 HBM, ASIC향 수요 폭증…용량이 경쟁 핵심 될 것\"",
+            "s": "디지털데일리",
+            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5iMWp4a0tnaFE3aDRaamQ4WE1UaTduWXZzek85SWZNWk9ULXN0SzRwakwyUERHMWpXTVJURm5SMzRpVF9KZElXOVAwSGlkTHItVXdHWjBubFdXTTdWR1R1OWVnRk8?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "한국전력감리공단 이웃돕기 후원",
+        "easy": "한국전력감리공단이 연말을 맞아 안산시 등에 이웃돕기 후원금 300만원을 기탁했습니다. 지역사회 나눔을 실천하기 위한 행보였다는 겁니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 5,
+        "arts": [
+          {
+            "t": "한국전력감리공단, 안산시에 이웃돕기 후원금 300만원 기탁",
+            "s": "매일일보",
+            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kRllDWS1LbVAtczlRdXhaQmpvRkJ3NW1fOGpNeC1TLWNLcXNNSF9tN2x2dHBFZjFrSFpkYWM0RXJiXzdBSWdnT0tWV3d1b0I3Wk5WZzVEaW1BMTJaS1FkLVk2cG8?oc=5"
+          },
+          {
+            "t": "켑코이에스, ‘러브펀드’로 지역아동센터에 기부금·생필품 전달",
+            "s": "전기신문",
+            "u": "https://www.electimes.com/news/articleView.html?idxno=376729"
+          },
+          {
+            "t": "한국전력감리공단 후원금 300만원 전달",
+            "s": "안산뉴스",
+            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92YmplT3Jva3FfNjNFR1NVXzBuTWVKNDJXZzVjS25ZMUpiS3BMYkNkQllVaXM0VTVtbExSbW90eUFKOEJlY0kxaHJYSjMzdkRhY2dzRDNqNkNOY3RaMGJ6U0V3R3N5ekpuWmtOYg?oc=5"
           }
         ]
       },
       {
         "seat": "거시",
         "title": "트럼프 연준 맹비난",
-        "easy": "트럼프가 연방준비제도를 중국이나 러시아보다 더 위험한 적이라며 강하게 비난했습니다. 금리 인하를 재차 압박하는 발언을 내놓으면서 통화정책에 대한 경계감을 키우고 있다는 말이에요.",
+        "easy": "도널드 트럼프 미국 대통령이 연방준비제도를 중국이나 러시아보다 더 크고 위험한 적이라고 맹비난했습니다. 금리 인하를 거듭 압박하는 발언을 내놓았다는 보도가 이어졌습니다.",
         "score": 0.3,
         "macro": [
           "연준"
         ],
-        "n": 5,
+        "n": 6,
         "arts": [
           {
-            "t": "트럼프, 연준에 \"중·러보다 위험한 적\" 맹비난...금리 인하 재차 압박",
-            "s": "YTN",
-            "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XSEJXa2xHcW5UU1puQ0JaVVFUdzBSVWdjTGdhZk5hUmZCcDFvYTI4Vjc2RUp2OHJ4WmNxdFJYN2xWd21wRW1GVG9ZclR4WTdtZXB3WXZ2alNJMmVhaWc?oc=5"
-          },
-          {
-            "t": "트럼프 “연준은 중·러보다 위험한 적” 맹비난…1월 금리 인상 경계감",
-            "s": "서울STV뉴스",
-            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBfT1ZFTVBpYUEzV1F5a2g0YXFFNVA2Z1NVb3dkbnU0bmY4VHhGVXo4NUctOHNJVFhlWnFkYnNUY1VjOXFLWDY1VUI1WWNhcWJnNXV2QWFzQU1ZRGp4UDNlZEM0aW41LUE?oc=5"
+            "t": "트럼프 \"美 최대의 적은 중국·러시아 아닌 연준\"…금리 인하 압박",
+            "s": "뉴시스",
+            "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Sb3NKd2Rsc2lpTjFPUDdGUWc4eUpOdExveUVjUnZFNjlqOGx5el9qZFBmSk9UTW5FRzBoNk1qNnVTR1lMMUhXRlZpTUFTLXFwYXFPTVBwSVFoM2Qwb2tSdEJJYV9uQWhZdE13aVNiZk1UV3Q0bVloadIBeEFVX3lxTE1Sb3NKd2Rsc2lpTjFPUDdGUWc4eUpOdExveUVjUnZFNjlqOGx5el9qZFBmSk9UTW5FRzBoNk1qNnVTR1lMMUhXRlZpTUFTLXFwYXFPTVBwSVFoM2Qwb2tSdEJJYV9uQWhZdE13aVNiZk1UV3Q0bVloaQ?oc=5"
           },
           {
             "t": "트럼프 \"中·러 아닌 연준이 가장 크고 위험한 적\"",
             "s": "연합뉴스",
             "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3a0tiMldGdlFEck8xam9uVl9ucFFac0dzNEZLaEdMLXNtVW1TeXZ6bUdVM2hHUEw0VDF3X3h4WGlrXzNLVkJDRVQ1WmRCZ2Uya2xBTkNEUm5kc0nSAWBBVV95cUxNRHpiY0NMY0RIMUtfSkh1UTI2eHFVX3AtSWVGMWV5NVp4Y18xal9MVEdrUnM3QW9KMHNmV3hnbHYtelhXV3VpRWFtLXgxTUFSQzF6QzkxeGVsQTM3eW1mc3E?oc=5"
+          },
+          {
+            "t": "트럼프 \"미국 최대 적은 중국·러시아 아닌 연준\"",
+            "s": "이데일리",
+            "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcnVkMkhNczFmR2U5WldzaHdvbHpiRzZzbGYyckExdUpkX0FhWjNyQ2g2WjgtekRONDIybzRNWENNczlRcEM5Ym5BY1NWeVo4UHJoeFBodkh4aUxCRDVKbnZuUk1nVFo3QjZSQmZ2TzVMRTc0N2ZjemZYdmdXWnNuOA?oc=5"
           }
         ]
       },
       {
         "seat": "거시",
-        "title": "美증시 내년 AI불확실성·금리인상·실적둔화 직면",
-        "easy": "",
-        "score": 0.1,
+        "title": "소득세 과표 물가연동제 추진",
+        "easy": "정부가 물가를 반영해 소득세 과세표준 구간을 조정하는 소득세 물가연동제를 추진합니다. 월급쟁이들의 세 부담을 낮추고 유리지갑을 보호하겠다는 취지라는 겁니다.",
+        "score": 0.2,
         "macro": [
-          "금리",
-          "증시"
+          "물가"
         ],
-        "n": 1,
+        "n": 4,
         "arts": [
           {
-            "t": "美증시 내년 AI불확실성·금리인상·실적둔화 직면",
-            "s": "연합뉴스 마켓+",
-            "u": "https://www.yna.co.kr/view/AKR20261229059100009"
+            "t": "월급쟁이 세 부담 낮춘다…소득세 과표 물가연동제 추진",
+            "s": "연합뉴스 경제",
+            "u": "https://www.yna.co.kr/view/AKR20261229120000002"
+          },
+          {
+            "t": "한국, 생활비 부담 완화 위해 소득세 과세표준 구간 조정 추진",
+            "s": "인베스팅 주식",
+            "u": "https://kr.investing.com/news/stock-market-news/article-93CH-2220076"
+          },
+          {
+            "t": "소득세 과표구간 조정 추진…靑 \"월급쟁이 유리지갑 보호\"(종합)",
+            "s": "연합뉴스 경제",
+            "u": "https://www.yna.co.kr/view/AKR20261229098551001"
           }
         ]
       }
     ],
-    "source": "v2_secretary/결과/갱신/2026-12-29_1207.json"
+    "source": "v2_secretary/결과/갱신/2026-12-29_1606.json"
   },
   "flows": {
     "day": "2026-12-29",
@@ -2277,14 +2292,16 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-29",
-      "start": "2026-12-29 13:37:39",
+      "start": "2026-12-29 16:06:38",
       "by": "github",
       "where": "GitHub",
-      "mode": "indicators",
-      "end": "2026-12-29 13:38:03",
-      "secs": 24,
+      "mode": "refresh",
+      "flows_retry_exit": 0,
       "indicators_refresh_exit": 0,
-      "calls": 0,
+      "end": "2026-12-29 16:09:18",
+      "secs": 160,
+      "exit": 0,
+      "calls": 2,
       "result": "ok"
     },
     "last_auto_run_source": "v2_secretary/data/auto/runs.jsonl",
@@ -13163,12 +13180,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 5번 · 장부 새 줄 16개 · 새벽: 지표 20/21 받음 · 새 줄 4개 · 못 받음: renewable_share · 21.4초",
+        "line_out": "내보냄: 오늘 받기 6번 · 장부 새 줄 20개 · 새벽: 지표 20/21 받음 · 새 줄 4개 · 못 받음: renewable_share · 21.4초",
         "metrics": {
-          "in": 5,
-          "out": 16,
+          "in": 6,
+          "out": 20,
           "calls": 0,
-          "secs": 107.7,
+          "secs": 123.6,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -13643,9 +13660,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 2237초 · AI 103콜 · ok · 그 뒤 낮 갱신·지표만 4번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 2237초 · AI 103콜 · ok · 그 뒤 낮 갱신·지표만 5번",
         "metrics": {
-          "in": 5,
+          "in": 6,
           "out": 1,
           "calls": 103,
           "secs": 2237.0,
