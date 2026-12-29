@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-29",
-  "generated_at": "2026-12-29 11:21:36",
-  "made_iso": "2026-12-29T11:21:36+09:00",
+  "generated_at": "2026-12-29 12:08:41",
+  "made_iso": "2026-12-29T12:08:41+09:00",
   "freshness": {
     "lines": [
       "모델 감시: 새 모델 이름 gemini-api-cli · 단종·전환 말 든 줄 1개 (2026-12-28 확인 — 결과지 아래쪽)"
@@ -11,7 +11,185 @@ window.PANEL_DATA = {
     "pc_locked": "",
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
-  "refresh": {},
+  "refresh": {
+    "tag": "1207",
+    "made_iso": "2026-12-29T12:07:07+09:00",
+    "new": 323,
+    "news_new": 273,
+    "calls": 2,
+    "error": "",
+    "times": [
+      "1207"
+    ],
+    "picks": [
+      {
+        "seat": "뉴스",
+        "title": "미국 쿠바 공습 파장",
+        "easy": "미국이 쿠바를 공습하면서 뉴욕증시와 국내 금융시장이 출렁였습니다. 쿠바 앞바다가 에너지 수송의 주요 길목인 만큼 해운과 에너지 공급망에 잠재적 불안 요인으로 작용할 수 있다는 전망이 나온다는 말이에요.",
+        "score": 0.75,
+        "macro": [],
+        "n": 5,
+        "arts": [
+          {
+            "t": "쿠바 공습, 한국 해운·에너지 공급망 ‘잠재적 뇌관’…미국산 원유 수송 차질 주목",
+            "s": "해사신문",
+            "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2UjVGY1FncVhUMXFZUlVUSE5TZFhiWkl4aU1hWUx6d1YzbzdKY2FDc0VSY2NhZkowUkhkeWpzNU9kZkhIUXBXNklJQ21ZTlFQSnlxQkg1NnplTjdCdGJ1WmZuVGFKZDdGaVlj?oc=5"
+          },
+          {
+            "t": "美 쿠바 공습에 뉴욕증시 '출렁'…직격탄 맞은 종목은?",
+            "s": "한국경제 증권",
+            "u": "https://www.hankyung.com/article/202612297501i"
+          },
+          {
+            "t": "美 쿠바 공습에 달러 강세…원화값은 1330원대 유지 ‘선방’",
+            "s": "매일경제 경제",
+            "u": "https://www.mk.co.kr/news/economy/12244879"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "포스코인터내셔널 가스전 인수",
+        "easy": "하나증권 등 증권가에서 포스코인터내셔널이 인도네시아 가스전 지분을 인수해 LNG 밸류체인이 강화될 것으로 내다봤습니다. 액화천연가스 사업 경쟁력이 한층 탄탄해질 것이라는 분석이에요.",
+        "score": 0.65,
+        "macro": [],
+        "n": 2,
+        "arts": [
+          {
+            "t": "\"포스코인터내셔널, 인니 가스전 인수로 LNG 사업 강화\"-하나",
+            "s": "한국경제 증권",
+            "u": "https://www.hankyung.com/article/2026122972056"
+          },
+          {
+            "t": "하나증권 “포스코인터, 가스전 지분 인수로 밸류체인 강화”…투자의견 ‘매수’",
+            "s": "매일경제 증권",
+            "u": "https://www.mk.co.kr/news/stock/12244722"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "휴머노이드 로봇 안전 가이드",
+        "easy": "정부가 국제표준 제정에 앞서 휴머노이드 로봇 안전 가이드를 마련했습니다. 안전조치를 취하면 펜스 없이도 사람과 로봇이 함께 일할 수 있는 기준을 제시한다는 건데요, 쉽게 말하면 로봇과 사람이 현장에서 안전하게 협업하는 길이 열린다는 겁니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 7,
+        "arts": [
+          {
+            "t": "산업부·노동부, 국제표준 제정 앞서 「휴머노이드 로봇 안전 가이드」 마련",
+            "s": "헬로티",
+            "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5fU0VqYWpXcHBGNzlzVldndzJuOUVlb0xoNXlnbTdDTTg0YzRMXzZENVBlejJ2UTFtaVNmV1hVNFJqeWFIVUp4WDFnRDBCNlY2dW5QUjFqZUVDWG54ZWlj?oc=5"
+          },
+          {
+            "t": "휴머노이드 로봇 안전기준 마련…국제표준 선제 대응",
+            "s": "더테크",
+            "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBPdWFKODllSGpsMG5JTlhhWDdjMEhpRnhHQ2FRQ1RJaV8wWnhCaW5XOThrM3d1YU52VE1sbTd5ZERidDNSUVU5YUFZb1ZFd3dndjE1cXJJYzAwYmk1MUVkMEpVSQ?oc=5"
+          },
+          {
+            "t": "정부, 휴머노이드 로봇 ‘안전 지침’ 마련…“국제표준보다 앞서”",
+            "s": "KBS 뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SNVdKRlB6ME1aNVVBbkcyN0ZidElucFpZZ1Q2SFczMDEtR2hjVlE1azhyQ2dQS1FtSUtTcU03eDliVnBNWGkzSXlGa2RlLTY0Tl8zWlQxREhUSTA?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "미국 대중국 반도체 규제와 희토류",
+        "easy": "미국의 대중국 반도체 수출통제 강화법 발효를 앞두고 중국의 보복 관측이 나오면서 희토류 관련 주가가 급등했습니다. 미국이 AI칩 공급을 조이자 자석 등 핵심 소재 공급망을 쥔 관련주가 주목받는 셈이에요.",
+        "score": 0.6,
+        "macro": [],
+        "n": 5,
+        "arts": [
+          {
+            "t": "미 반도체 수출통제 강화에 희토류주 급등 [애프터마켓 리뷰]",
+            "s": "SBS Biz",
+            "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0zNVFYZVRMMDlhOEtGNXp0M18yNjRQNEtWSGNHblJrcVlqZEY0blI0Vk4yZDVfMU9lU1FFdzM1YTZGMXd3bTl2bUJ0bUpETWo1Wndr0gFYQVVfeXFMUGVNZ1h0R2ZXaERJLTBHSndiNC1fSGw0aDYtd1BLZ0ppWjVyQ0ZUSkcwZzJ4NVE5YVdfZC1kLUZkMXZLZGh5Z01VcWJfcnh6VjJ6NmVyZWF1Zw?oc=5"
+          },
+          {
+            "t": "[특징주] 美 반도체 수출통제에…장 초반 희토류주 강세",
+            "s": "Chosunbiz",
+            "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYXFFVkh4aGtONWdCTTh6bHdWUGlHN200bG1rT2pvMl9Gek51RlhPaHB4c3kwSm10U0lTZ1pELVJXYTJZbVBKQzRBdENLdEVoTS0zSjVGQ1VaeWwxSU5zUHNVRG9XbHkxLUI5Zkdtd082YmotR1RURloyRlhuelVKWVBvZjl4cEpy0gGcAUFVX3lxTE1IZU1xcnBZdkNEalhRQTZEeTc1MjVLaG9aZ3JaVUFPNDdFNmwxS3hnRmtnaTJ6emJVenRvMGZpX2ZRV2s3NXRzazRIYUhSZFFkU2xqX3l1LVlzM2d2TzA5bFhMOXpwNkdWWVNWZWl2UWJNYlBFaEkzaXJVY3hubFl"
+          },
+          {
+            "t": "美 반도체 수출통제에 中 희토류 맞불 전망…관련주 줄강세",
+            "s": "매일경제",
+            "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1keFU5Q3U4V051QVhKM1oyR2NDUUxiWUNGeTVyRG1hQjBITjR3T3hYT2dnM2pTclREcGt1aWF3eHdsakxsMnE1QXo2NGcxNE5iNGc?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "HBM 용량 경쟁 전망",
+        "easy": "삼성전자와 SK하이닉스가 HBM 경쟁의 무게중심을 속도에서 용량으로 옮기고 있습니다. 주문형 반도체 수요가 4년 새 35배 폭증할 것이라는 전망이 나오면서 새로운 승부처로 떠오른다는 겁니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 5,
+        "arts": [
+          {
+            "t": "\"HBM 수요 35배\" 대박 전망…삼전닉스, 내년 승부처는?",
+            "s": "한국경제",
+            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RX21lbFoyQVlUZXRGVzVINFAxM3V2ODY4T1dYX0VpM1Q0TG9UYmF3emozRElQeE01U0sxQnJLUEZ6NTlTM2R3dVlIeFNrTFNxQTlNdm5IOFMtZw?oc=5"
+          },
+          {
+            "t": "\"주문형반도체 HBM 수요 2028년까지 35배 폭증...경쟁 무게중심 용량으로 이동\"",
+            "s": "생생비즈플러스",
+            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YUEFYODRjNmpUM09EVkdZekdqUmVHRzNuUjh3UUFLMnp2ZVVfYnZ0VVRYVnY4UnRmeVdSY2QzWlZZcnFoS2lZcktDNGJwcFVpbnAycm1tX0VISVpqcHVEZkMwOUVKS2ZEWkl0Yw?oc=5"
+          },
+          {
+            "t": "삼성·SK HBM, 다음 승부처는 '용량'…ASIC 수요 35배",
+            "s": "Counterpoint Research",
+            "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9TNUxOaE9EN2F0UUcyWC1kR2pFdlJPekN2NjM4MlJqOHAxUzZ1bktQZ25CamU3NkctMjQwQnpjczhUU3BEYVhkal80RXN2ODVJMWJyQUNWN19GNENSV1dOMlRTTkhfM3F1dXBoZEpNR19NYUpoWjNUdlNRN0VSZw?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "거시",
+        "title": "트럼프 연준 맹비난",
+        "easy": "트럼프가 연방준비제도를 중국이나 러시아보다 더 위험한 적이라며 강하게 비난했습니다. 금리 인하를 재차 압박하는 발언을 내놓으면서 통화정책에 대한 경계감을 키우고 있다는 말이에요.",
+        "score": 0.3,
+        "macro": [
+          "연준"
+        ],
+        "n": 5,
+        "arts": [
+          {
+            "t": "트럼프, 연준에 \"중·러보다 위험한 적\" 맹비난...금리 인하 재차 압박",
+            "s": "YTN",
+            "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XSEJXa2xHcW5UU1puQ0JaVVFUdzBSVWdjTGdhZk5hUmZCcDFvYTI4Vjc2RUp2OHJ4WmNxdFJYN2xWd21wRW1GVG9ZclR4WTdtZXB3WXZ2alNJMmVhaWc?oc=5"
+          },
+          {
+            "t": "트럼프 “연준은 중·러보다 위험한 적” 맹비난…1월 금리 인상 경계감",
+            "s": "서울STV뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBfT1ZFTVBpYUEzV1F5a2g0YXFFNVA2Z1NVb3dkbnU0bmY4VHhGVXo4NUctOHNJVFhlWnFkYnNUY1VjOXFLWDY1VUI1WWNhcWJnNXV2QWFzQU1ZRGp4UDNlZEM0aW41LUE?oc=5"
+          },
+          {
+            "t": "트럼프 \"中·러 아닌 연준이 가장 크고 위험한 적\"",
+            "s": "연합뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3a0tiMldGdlFEck8xam9uVl9ucFFac0dzNEZLaEdMLXNtVW1TeXZ6bUdVM2hHUEw0VDF3X3h4WGlrXzNLVkJDRVQ1WmRCZ2Uya2xBTkNEUm5kc0nSAWBBVV95cUxNRHpiY0NMY0RIMUtfSkh1UTI2eHFVX3AtSWVGMWV5NVp4Y18xal9MVEdrUnM3QW9KMHNmV3hnbHYtelhXV3VpRWFtLXgxTUFSQzF6QzkxeGVsQTM3eW1mc3E?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "거시",
+        "title": "美증시 내년 AI불확실성·금리인상·실적둔화 직면",
+        "easy": "",
+        "score": 0.1,
+        "macro": [
+          "금리",
+          "증시"
+        ],
+        "n": 1,
+        "arts": [
+          {
+            "t": "美증시 내년 AI불확실성·금리인상·실적둔화 직면",
+            "s": "연합뉴스 마켓+",
+            "u": "https://www.yna.co.kr/view/AKR20261229059100009"
+          }
+        ]
+      }
+    ],
+    "source": "v2_secretary/결과/갱신/2026-12-29_1207.json"
+  },
   "flows": {
     "day": "2026-12-29",
     "same_day": true,
@@ -2096,14 +2274,16 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-29",
-      "start": "2026-12-29 11:21:09",
+      "start": "2026-12-29 12:07:06",
       "by": "github",
       "where": "GitHub",
-      "mode": "indicators",
-      "end": "2026-12-29 11:21:36",
-      "secs": 26,
+      "mode": "refresh",
+      "flows_retry_exit": 0,
       "indicators_refresh_exit": 0,
-      "calls": 0,
+      "end": "2026-12-29 12:08:41",
+      "secs": 95,
+      "exit": 0,
+      "calls": 2,
       "result": "ok"
     },
     "last_auto_run_source": "v2_secretary/data/auto/runs.jsonl",
@@ -12982,12 +13162,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 2번 · 장부 새 줄 13개 · 새벽: 지표 20/21 받음 · 새 줄 4개 · 못 받음: renewable_share · 21.4초",
+        "line_out": "내보냄: 오늘 받기 3번 · 장부 새 줄 16개 · 새벽: 지표 20/21 받음 · 새 줄 4개 · 못 받음: renewable_share · 21.4초",
         "metrics": {
-          "in": 2,
-          "out": 13,
+          "in": 3,
+          "out": 16,
           "calls": 0,
-          "secs": 46.0,
+          "secs": 64.7,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -13462,9 +13642,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 2237초 · AI 103콜 · ok · 그 뒤 낮 갱신·지표만 1번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 2237초 · AI 103콜 · ok · 그 뒤 낮 갱신·지표만 2번",
         "metrics": {
-          "in": 2,
+          "in": 3,
           "out": 1,
           "calls": 103,
           "secs": 2237.0,
