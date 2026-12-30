@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-30",
-  "generated_at": "2026-12-30 21:11:11",
-  "made_iso": "2026-12-30T21:11:11+09:00",
+  "generated_at": "2026-12-30 23:38:54",
+  "made_iso": "2026-12-30T23:38:54+09:00",
   "freshness": {
     "lines": [
       "모델 감시: 새 모델 이름 gemini-api-cli · 단종·전환 말 든 줄 1개 (2026-12-28 확인 — 결과지 아래쪽)"
