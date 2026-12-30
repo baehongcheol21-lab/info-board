@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-30",
-  "generated_at": "2026-12-30 16:09:08",
-  "made_iso": "2026-12-30T16:09:08+09:00",
+  "generated_at": "2026-12-30 21:11:11",
+  "made_iso": "2026-12-30T21:11:11+09:00",
   "freshness": {
     "lines": [
       "모델 감시: 새 모델 이름 gemini-api-cli · 단종·전환 말 든 줄 1개 (2026-12-28 확인 — 결과지 아래쪽)"
@@ -12,49 +12,125 @@ window.PANEL_DATA = {
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
   "refresh": {
-    "tag": "1606",
-    "made_iso": "2026-12-30T16:06:31+09:00",
-    "new": 462,
-    "news_new": 298,
+    "tag": "2109",
+    "made_iso": "2026-12-30T21:09:10+09:00",
+    "new": 530,
+    "news_new": 351,
     "calls": 2,
     "error": "",
     "times": [
       "1207",
-      "1606"
+      "1606",
+      "2109"
     ],
     "picks": [
       {
         "seat": "뉴스",
-        "title": "동부건설 SK하이닉스 수주",
-        "easy": "동부건설이 SK하이닉스 용인 공사에서 3213억원 규모의 계약을 체결했습니다. 올해 반도체 관련 수주가 1조원을 돌파했다는 소식인데요, 뭔 소리냐면 반도체 클러스터 투자 확대에 힘입어 건설사의 관련 공사 수주가 늘어났다는 말이에요. 쉽게 말하면 동부건설이 올해 반도체 공사로만 1조원이 넘는 실적을 올렸다는 겁니다.",
+        "title": "SK하이닉스 ASML 노광장비 도입",
+        "easy": "SK하이닉스가 ASML로부터 9조3000억원 규모의 DUV 노광장비 구매 계약을 체결했습니다. 메모리 반도체 생산 대응을 위해 올해만 21조원을 발주했다는 건데요. 그게 뭔 소리냐면 첨단 장비를 대거 확보해 생산 능력을 키우겠다는 겁니다. 장점은 공급망 대응력이 높아진다는 점이지만, 대규모 자금이 한꺼번에 투입된다는 부담도 엿보입니다.",
         "score": 0.6,
         "macro": [],
-        "n": 5,
+        "n": 9,
         "arts": [
           {
-            "t": "동부건설, SK하이닉스 용인서 3213억 원 수주…올해 반도체 수주 1조 돌파",
-            "s": "문화일보",
-            "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9GTzk0NUotb1c1MzQtaDF4XzY3UG5kZ21Gcnk0TGR6MndVQ05ETVM2OWNyN0ZObWZjZVpabzVNMnJHQ1NtejNtNE1ZNm42TTV3?oc=5"
+            "t": "SK하이닉스, ASML서 9.3조원 규모 노광장비 구매",
+            "s": "아이뉴스24",
+            "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1nNGtMaDlCclgxT1JtM1RqX2llaEZkS3l2Z3p5ZUluNVFWT3lrbUd3MU5JNE5raF9lQWl2V0VjMnRDWWhUMkdja2RBNA?oc=5"
           },
           {
-            "t": "동부건설, SK하이닉스 용인 공사 3213억원 수주",
-            "s": "뉴스토마토",
-            "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1EbDlMTU45SnR4eE5sby00WWRTUkM3UkJtZ25Ma21HbnFuZlNVQ2NlbE4zY3N3a1pUYVpPSW1vUnd6OFo5Zm1WOGJLdElqWGE5MkxDV3ZKTjhldzRDSk90QQ?oc=5"
+            "t": "SK하이닉스, ASML과 9.3조 규모 DUV 노광장비 구매 계약",
+            "s": "연합뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ma3RpMXRxNzA4Vm4wMU9SWDR1dFpISkFVRi1rdU5DYUFzSEF6WVZXSzBHNm11WVBNZEJXWHlzV0J5YUVPNVNuYTUzam1uVGhEb2RVXzFuUEd1LXPSAWBBVV95cUxOQzhlR3pJMFF3enQ5NzViYjNjd1lGNEpkS1VlWmpTMldjOGdaWjZ3N29LRTNpUnN0UExBZjIyb2sxMVlFclpTSHNhZnZsMHpPX0NOdlJ5bHNlYTBmaGpsY3c?oc=5"
           },
           {
-            "t": "동부건설, SK하이닉스 용인서 3213억원 수주…올해 반도체 공사 1조 돌파",
-            "s": "디지털데일리",
-            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NdGQtOExpaXV4ZUhmaHh0SjBDLURKREdXbl9SU1RWS0JfUWktcnZtcU90ZE1YbDFUZHhmem1EUGZ6TUFuSGtvQ1dJZEMwM2hZWnVHWjhrVmJkcnV6VDFBcjVoRFA?oc=5"
+            "t": "SK하이닉스, 노광장비에 9조 추가 베팅…올해만 21조 발주",
+            "s": "Daum",
+            "u": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB6dnltMTRRUF83bnpVZjFhNHRjN2pMYkRDd29GanBqVWtKSWYwZG1DbGRvQk5YMEZSOTZQUU1EQ2ZzS2laN2c?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "한전 ISO 37301 인증",
-        "easy": "한국전력이 글로벌 표준 준법경영시스템인 'ISO 37301' 인증을 신규 획득했습니다. 글로벌 수준의 윤리와 준법경영 체계를 입증했다는 건데요, 다른 한편으로는 4조원대 공사 발주를 앞두고 신뢰성을 평가받는 시험대가 될 것으로 보입니다. 쉽게 말하면 한전이 준법경영 인증을 받으며 윤리 경영의 기틀을 다졌다는 겁니다.",
+        "title": "삼성SDI 북미 합작법인 지분 전량 인수",
+        "easy": "삼성SDI가 약 1조원을 들여 글로벌 완성차 업체 스텔란티스와 미국에 세운 배터리 합작법인 스타플러스에너지 지분을 전량 인수했습니다. 독자 운영을 통해 북미 전기차와 에너지저장장치 시장 공략에 속도를 낸다는 건데요. 과감한 투자를 통해 주도권을 잡으려는 반면, 막대한 자금 유출이라는 부담도 함께 안게 됐습니다.",
         "score": 0.6,
         "macro": [],
         "n": 5,
+        "arts": [
+          {
+            "t": "삼성SDI 최주선, 스텔란티스 합작법인 지분 전량 인수…북미 ESS 승부수",
+            "s": "신아일보",
+            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCS2tmMURHS25iS1ozZVRuQnRGSlllOF9VdTczaV9ZZGVfcE4tcWFRaXRTMU5XYUtJWnQxTHdHVF8tcUExb2VpNW9DYWVXQTQtaGRwWlFjTGJ3bDZXQVBiUUhqQkxiTHJtam5SNVFZeW8?oc=5"
+          },
+          {
+            "t": "삼성SDI, 1조원 들여 미국 스텔란티스 합작사 지분 전량인수(종합)",
+            "s": "연합뉴스 경제",
+            "u": "https://www.yna.co.kr/view/AKR20261230148651008"
+          },
+          {
+            "t": "삼성SDI \"미국 계열사에 1조821억원 출자\"",
+            "s": "연합뉴스 마켓+",
+            "u": "https://www.yna.co.kr/view/AKR20261230148600008"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "춘천 호텔 전기요금 체납 단전",
+        "easy": "춘천의 한 건물에 있는 호텔이 전기요금 1억7600만원을 장기간 체납해 결국 단전 조치가 이루어졌습니다. 한 건물에 세 호텔이 입주해 있는 갈등 속에서 벌어진 일인데요. 연말 투숙객들의 불편이 이어졌다는 말이에요. 요금을 내지 못해 전기가 끊기면서 당장 머무는 이들이 큰 고통을 겪었습니다.",
+        "score": 0.5,
+        "macro": [],
+        "n": 3,
+        "arts": [
+          {
+            "t": "전기요금 장기 체납 춘천 잭슨나인호텔 결국 단전…연말 투숙객 불편 잇따라",
+            "s": "강원도민일보",
+            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1RVFVpaFU0ZG9zbWRGWGdoSGhIUmd5ZFFGWUVnT0JWLTBhRHAxZzMyZHBaTi1aeTVzWHUzVHNENmpNYmVzVW9UVGJtOTdLS1pxLVBFRGN2eTZfTFgyRzEwVkUtNV9aSEx6?oc=5"
+          },
+          {
+            "t": "'한 건물 세 호텔' 갈등에 전기요금 1억7천 체납…결국 단전",
+            "s": "연합뉴스",
+            "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTczRkcVJSOFNwUW15NWI1a1FNNmg5TFhjMDBFM19FM3F2dEFlNjFfUE51eEhmei0xRUd3SHktclVFNGxNTng3MWMtNUlMRkFpWlo1bFFhTHFSdlBqNV9aTElJNURpRXRSR0VibDVjWnhDczhqT2c?oc=5"
+          },
+          {
+            "t": "전기요금 1억 7600만원 체납…춘천 한 호텔 결국 단전",
+            "s": "뉴스1",
+            "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9lQVJLQ0k1eWJoRG9ab09LakRJNHdUYzh3SGRJdDNPLU51VHQtSEV4NmxLQjNZamFjXzVaMmJlZENrWVgzeEFjODhNdVpZdFNQX1gxSQ?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "한미반도체 임직원 자사주 지급",
+        "easy": "한미반도체가 TC본더 성장의 성과를 나누기 위해 임직원들에게 총 733억원 규모의 자사주를 지급한다고 공시했습니다. 회사의 성장에 기여한 직원들에게 보상을 안겨준다는 건데요. 임직원 사기를 높이고 결속을 다지는 긍정적 측면이 있는 반면, 대규모 자사주 처분에 따른 영향도 함께 고려됩니다.",
+        "score": 0.5,
+        "macro": [],
+        "n": 3,
+        "arts": [
+          {
+            "t": "한미반도체, TC본더 성장 성과 나눈다…임직원에 자사주 733억 지급",
+            "s": "Daum",
+            "u": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1IVzFvdWE0emhJamc3VVlSa0pJZWtUNU5FVUxlVEo3VDRfRDRtbTgyWHhRVU5ZajE4MlIzSmxEaEgtV1ByeWc?oc=5"
+          },
+          {
+            "t": "한미반도체, 임직원에 733억원 규모 자사주 지급",
+            "s": "전남일보|진일보",
+            "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rNzNPbGRicGtpZkktU3JMUUNGNkwtcXptSnYxRWttN19ndlYzS2dnWV9IVU9CUmVReWtpb1JVbloxbHEybVYzQXltZ0ZISTZHQzlYcVFnV1dWc1pMZmhvakVDMDB4QlBWamVvOGg1QQ?oc=5"
+          },
+          {
+            "t": "한미반도체, 임직원에 733억원 규모 자사주 지급",
+            "s": "연합뉴스 마켓+",
+            "u": "https://www.yna.co.kr/view/AKR20261230146800003"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "한국전력 ISO 37301 준법경영 인증",
+        "easy": "한국전력이 글로벌 표준 준법경영시스템인 ISO 37301 인증을 신규 획득했습니다. 투명한 윤리경영과 준법 시스템을 대외적으로 입증했다는 건데요. 앞으로 4조원대 공사 발주를 앞둔 상황에서 신뢰도를 높이는 기반이 될 것으로 보입니다.",
+        "score": 0.5,
+        "macro": [],
+        "n": 3,
         "arts": [
           {
             "t": "한국전력, '글로벌 준법경영 입증'... ISO 37301 인증 신규 획득",
@@ -67,121 +143,61 @@ window.PANEL_DATA = {
             "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBSREw2dk5EYXF0NV9mbUdHelJQWFBPVVJlVENHM2VwLXpyTUV2OGdIQkVJeTlVd3F5WWhib2lwa0NuT3JnOVVwWFNMbU9nRV9Rc3pyb09KNTNtRGdKR1ZPMXR2Q1g?oc=5"
           },
           {
-            "t": "한국전력, 글로벌 표준 준법경영시스템 'ISO 37301'인증 획득",
-            "s": "머니투데이",
-            "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9vbEJWSmZZeGE2LUVjMm5ONnVRekpaVFZDU093OExCSUR5ZE1EdHB0b1RrUkpEVjEyM2E0VDdaZmp0UGdPTzAtNnV5OFhVT3I0SVZwMU5ZQXM3ckRtTU4tNURjY1lxUjItZGfSAW9BVV95cUxPd1VXa0FjZG5hXzI5UjJINHBXT09Ia1RmMXNXRU9PYXpFVzY3VlNpeVJPbmhiVF9wLXBuT2ZzajVjNmpIdHlvUlhCeUxCSW9VaC0wT3hlV0R5aWN0MVhuSmc5cVo1eFVBQVl0RE4tNDQ?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "삼성전자·SK하이닉스 목표가 하향",
-        "easy": "신한투자증권이 삼성전자와 SK하이닉스의 목표주가를 각각 32만원과 190만원으로 대폭 낮춰 잡았습니다. 중국 클라우드 업체의 재고 조정과 고정 메모리 출하량이 예상치를 밑돌 것이라는 분석 때문인데요, 뭔 소리냐면 메모리 반도체 호황 속에서도 일부 수요 부진 요인이 반영됐다는 말이에요. 쉽게 말하면 증권가가 두 기업의 목표주가를 29%에서 37%까지 낮췄다는 겁니다.",
-        "score": 0.55,
-        "macro": [],
-        "n": 4,
-        "arts": [
-          {
-            "t": "신한증권, 삼성전자 32만원·SK하이닉스 190만원으로 목표가 하향",
-            "s": "전남일보|진일보",
-            "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuVVctYnY4ajEtVHloR3E5Q0E4a1QxNDRBeG9FZGxzZ1gtcjR4TDkyN2lqUmxMUTI3Q0JFTmxtbERPQUliMHE1eDRZM0RINFZ3b2tQT3BscVVYdkJnZHk4UU9IVFB1dExycnhmSExOWQ?oc=5"
-          },
-          {
-            "t": "세계 점유율 높인다…인도 전기장비 업계, FTA 발판 삼아 5조 원대 투자 나서",
-            "s": "뉴스핌",
-            "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0yWFpUMXBMMS1xcG5odlc5M0hYWmR1bjMycENvRkVBMDNpTWRfSl8tTWNfdWtUaExaOWluOFliSDdoTGlsX294UkNpeDNxZk9BRTd6Y1Q5NTJFZUNH?oc=5"
-          },
-          {
-            "t": "삼성전자 목표주가 45만 원서 32만 원으로…신한투자증권, 28.89% 하향",
-            "s": "제민일보",
-            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMc1FfVFhDRkF1NjdUZFZFamtMaUpJVk8xbzl5NFZ2Z0ZrRGtNOHRUVWZlNHdvV0Y0WWNoZUZPSkdNS2RjaFZMejAtbzRJeWd3b3YxWGZWYWpFRTJ6RUZoc1NsZWlSZTg?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "휴머노이드 로봇 안전 가이드",
-        "easy": "정부가 국제 표준보다 앞서 '휴머노이드 로봇 안전 가이드'를 마련했습니다. 로봇 산업의 급성장에 맞춰 안전 기준을 선제적으로 세우겠다는 건데요, 뭔 소리냐면 상용화가 다가온 휴머노이드 로봇의 안전성을 확보해 사고를 예방하겠다는 말이에요. 쉽게 말하면 정부가 국내 로봇 생태계에 발맞춘 독자적인 안전 기준을 세웠다는 겁니다.",
-        "score": 0.45,
-        "macro": [],
-        "n": 2,
-        "arts": [
-          {
-            "t": "정부, '휴머노이드 로봇 안전 가이드' 마련…국제표준보다 앞서",
-            "s": "대한민국 정책브리핑",
-            "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DZmU3MEhpUEplUmhWNV9HNm8xOUk3WkVLc0RGZ0J6b0ZiZmdyTU5nc0FETEhTNVBFNFB4TmV6a1UwMlRtSElVVmF5TTkzT1hOMFpFbk1EVFBrSjIzQWxlMzRkc1NjVjhmVFRrRw?oc=5"
-          },
-          {
-            "t": "정부, '휴머노이드 로봇 안전가이드' 마련, 국제 표준보다 앞서",
-            "s": "문화체육관광부 한국문화원",
-            "u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOeUJERlBkM0tIMXpaX18tS2k5ZHJ5bWVhOWw0ekV1Z3VlXzBLcGZqdmVlZ2g3dXExd3NVTUoxdThYM2g2ZWV6WUR3MGM5UGp3T1pCc1RZMmxVcmNIcS1FTkVyWXhyY2lIYUx3RjZCQjVOVU9Wblcyb0pKa2EtdXcyZE50OHlQa1pEaVg0U3dwQVdXS05zRXNFYUVYY3VSMXJzX05zdEtxaE92ZE9sU2dBc2dlVW82eGM4WFJGMlZOVlVmMFJrVEVVN25Hd29HX3lqcms4UjU4UGphQXYxS3B5S3RGTmpjZWtid2hQRWF6aE9RejAwQkE?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "中 희토류 수출 제한 가능성에 대체 소재주 강세…매수자금 부족하다면",
-        "easy": "",
-        "score": 0.4,
-        "macro": [],
-        "n": 1,
-        "arts": [
-          {
-            "t": "中 희토류 수출 제한 가능성에 대체 소재주 강세…매수자금 부족하다면",
-            "s": "아시아경제",
-            "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1od1dFSm04TXQ5RWhOVVNFMVg2M1NvU2ZBSWtScXI2c3dMVkVpbFVQa3VMYV92LTNSbW1nbnBFQk9uZkJFblVMTnByS0NtM1J6dFdIZXdIOEtMSzNWOGZuYw?oc=5"
+            "t": "한전, 글로벌 표준 준법경영시스템 ‘ISO 37301’인증 획득",
+            "s": "에너지타임뉴스",
+            "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9BdmR1U0h4WkdBU05aVXcxSmRFWk9SWTFYM3RpcGtGR3hUZnRzRURnMy1oUXpZMEVMem9UTHlPNGlLdzA3UHBWVmxyQ0RfYnZ6cl9nM0lOYU1IYWUtU1hCakM3bFdKQWszMlR6M0RYVFhzeFnSAXZBVV95cUxNeUFlTy0xUG02c2VlRkpQQm0xTHN2S2lXYmxyc0Q3QlVBN0NKVXdrQWd5VlY1M2txUExQVmFwSTlSUWJ5S3p0elU2WnMxV3NMeHpNd2pJSEFZOUdZNklrZmp0RkNpbWdLNm9ScmlseWJtLVBlcG1B?oc=5"
           }
         ]
       },
       {
         "seat": "거시",
-        "title": "미 연준 금리 인상 전망",
-        "easy": "미국 연방준비제도의 내년 1분기 기준금리 인상 확률이 높게 점쳐지고 있습니다. 선물시장에서 1분기 두 차례 인상 전망이 커졌다는 건데요, 뭔 소리냐면 인플레이션 압박과 경제 지표에 따라 연준의 추가 긴축 가능성이 지속되고 있다는 말이에요. 쉽게 말하면 연준이 내년 초에 금리를 더 올릴 수 있다는 전망이 우세해졌다는 겁니다.",
-        "score": 0.25,
+        "title": "미국 연준 금리 인상 전망과 달러 강세",
+        "easy": "미국 연준의 금리 인상 전망이 이어지면서 달러화가 강세를 보이고 파운드화는 52주 최저 수준으로 떨어졌습니다. 인플레이션 충격 속에서 유로존 국채금리도 한 달 만의 최고치에 근접했는데요. 뭔 소리냐면 긴축 기조가 이어질 것이라는 우려가 시장을 짓누르고 있다는 말이에요.",
+        "score": 0.2,
         "macro": [
           "금리",
           "연준"
         ],
-        "n": 4,
+        "n": 5,
         "arts": [
           {
-            "t": "미국 연준, 1월 금리 인상 확률 85%..1분기 두 차례 인상 전망",
-            "s": "브레이크뉴스",
-            "u": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1QU1MxNDNCMVYxak1vWU00cEc4cTdwZDJ5Z2VtWnVjWWlScU04UlRhQVp2T1QwNDZHeDB6U291dEYtUQ?oc=5"
+            "t": "마크 잔디 \"연준의 금리 인상 가속은 실책…경기 침체 위험 높여\"",
+            "s": "연합인포맥스",
+            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EaHhMaFFaQXVZUXAyYXVma2YzSWpfYkhZVTVnT2Q5ZC1YNy12bnhKT0ktR21kY1lneFFkXzFIVjlWWnc1RThfbGNvcXdkdnc0eTFPX2tZT2g0WDZ4YWliSGhQNjRDcm5SYUNpSloxdWPSAXRBVV95cUxPcURCTVRFQURVNzR6aUdUOWpmNERjXy1tQ1BFVEJqS1dXWFYzZFNwNVgzM3lkOTg5elM4RkpNSTU1WmRFZ0Uwc3NuQzBOMWp5M200MmZpYTBDeWktOTNFY3FqTFRzQ2p6bm9lQk1aRXdLU3dOTQ?oc=5"
           },
           {
-            "t": "美 기준금리 더 오르나…내년 1분기 두 차례 인상 전망",
-            "s": "뉴시스",
-            "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBoakFIYUdmOGFPYmFwUXBJTWM1bnRsLXk3eTJqUldZM3I4RUhDT0dkZEZKVlJOem81NWdOX0ptZ2xuNHd5NnB2YWZlZjJqa2Y3aDgzTmMwVHRiMEJURG5SSFpDMTVBZXg5cllfZEtwZnJLZnNfWVB5VtIBeEFVX3lxTFBoakFIYUdmOGFPYmFwUXBJTWM1bnRsLXk3eTJqUldZM3I4RUhDT0dkZEZKVlJOem81NWdOX0ptZ2xuNHd5NnB2YWZlZjJqa2Y3aDgzTmMwVHRiMEJURG5SSFpDMTVBZXg5cllfZEtwZnJLZnNfWVB5Vg?oc=5"
+            "t": "오늘의 파운드화: 연준 금리 인상 전망에 달러 강세…파운드 52주 최저",
+            "s": "Investing.com 한국어",
+            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WSUxFN3ZqZUlHVnhmcXFCMHQxQUlUMllUd3lvODFBTkk5UnY3UU5BdVpvTm1zckRlRE5LaFU5SGdyQVNDODZ2ZFNHZm50dTVEcVAybVJIYkpLdlFpMnk0Q0ZMNFNNV3c?oc=5"
           },
+          {
+            "t": "오늘의 파운드화: 연준 금리 인상 전망에 달러 강세…파운드 52주 최저",
+            "s": "인베스팅 외환",
+            "u": "https://kr.investing.com/news/forex-news/article-2220890"
+          }
+        ]
+      },
+      {
+        "seat": "거시",
+        "title": "\"美 연준, 유가 하락에 내년 금리 한 차례 인상 후 동결 전망\"",
+        "easy": "",
+        "score": 0.1,
+        "macro": [
+          "금리",
+          "연준",
+          "유가"
+        ],
+        "n": 1,
+        "arts": [
           {
             "t": "\"美 연준, 유가 하락에 내년 금리 한 차례 인상 후 동결 전망\"",
             "s": "뉴스투데이",
             "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QM1Z0b203TkZVYjZRTjVXSWRVaWI0YldReEx6NGR3d3JWdlozdi1makVBQ2dHdEFYcndBUXN5RWZidXI1RlVIQklzY2tTcDVYTHBOQnhmLV9IMV9jQlE?oc=5"
           }
         ]
-      },
-      {
-        "seat": "거시",
-        "title": "마크 잔디 \"연준의 금리 인상 가속은 실책…경기 침체 위험 높여\"",
-        "easy": "",
-        "score": 0.1,
-        "macro": [
-          "금리",
-          "연준",
-          "침체"
-        ],
-        "n": 1,
-        "arts": [
-          {
-            "t": "마크 잔디 \"연준의 금리 인상 가속은 실책…경기 침체 위험 높여\"",
-            "s": "연합인포맥스",
-            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EaHhMaFFaQXVZUXAyYXVma2YzSWpfYkhZVTVnT2Q5ZC1YNy12bnhKT0ktR21kY1lneFFkXzFIVjlWWnc1RThfbGNvcXdkdnc0eTFPX2tZT2g0WDZ4YWliSGhQNjRDcm5SYUNpSloxdWPSAXRBVV95cUxPcURCTVRFQURVNzR6aUdUOWpmNERjXy1tQ1BFVEJqS1dXWFYzZFNwNVgzM3lkOTg5elM4RkpNSTU1WmRFZ0Uwc3NuQzBOMWp5M200MmZpYTBDeWktOTNFY3FqTFRzQ2p6bm9lQk1aRXdLU3dOTQ?oc=5"
-          }
-        ]
       }
     ],
-    "source": "v2_secretary/결과/갱신/2026-12-30_1606.json"
+    "source": "v2_secretary/결과/갱신/2026-12-30_2109.json"
   },
   "flows": {
     "day": "2026-12-30",
@@ -2271,16 +2287,16 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-30",
-      "start": "2026-12-30 16:06:31",
+      "start": "2026-12-30 21:09:09",
       "by": "github",
       "where": "GitHub",
       "mode": "refresh",
       "flows_retry_exit": 0,
       "indicators_refresh_exit": 0,
-      "end": "2026-12-30 16:09:07",
-      "secs": 157,
+      "end": "2026-12-30 21:11:10",
+      "secs": 121,
       "exit": 0,
-      "calls": 3,
+      "calls": 2,
       "result": "ok"
     },
     "last_auto_run_source": "v2_secretary/data/auto/runs.jsonl",
@@ -27975,12 +27991,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 6번 · 장부 새 줄 20개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 23.8초",
+        "line_out": "내보냄: 오늘 받기 7번 · 장부 새 줄 21개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 23.8초",
         "metrics": {
-          "in": 6,
-          "out": 20,
+          "in": 7,
+          "out": 21,
           "calls": 0,
-          "secs": 143.9,
+          "secs": 158.5,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -28455,9 +28471,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1450초 · AI 69콜 · ok · 그 뒤 낮 갱신·지표만 5번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1450초 · AI 69콜 · ok · 그 뒤 낮 갱신·지표만 6번",
         "metrics": {
-          "in": 6,
+          "in": 7,
           "out": 1,
           "calls": 69,
           "secs": 1450.0,
