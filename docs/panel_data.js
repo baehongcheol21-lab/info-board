@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-30",
-  "generated_at": "2026-12-30 15:44:39",
-  "made_iso": "2026-12-30T15:44:39+09:00",
+  "generated_at": "2026-12-30 16:09:08",
+  "made_iso": "2026-12-30T16:09:08+09:00",
   "freshness": {
     "lines": [
       "모델 감시: 새 모델 이름 gemini-api-cli · 단종·전환 말 든 줄 1개 (2026-12-28 확인 — 결과지 아래쪽)"
@@ -12,123 +12,99 @@ window.PANEL_DATA = {
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
   "refresh": {
-    "tag": "1207",
-    "made_iso": "2026-12-30T12:07:05+09:00",
-    "new": 347,
-    "news_new": 250,
+    "tag": "1606",
+    "made_iso": "2026-12-30T16:06:31+09:00",
+    "new": 462,
+    "news_new": 298,
     "calls": 2,
     "error": "",
     "times": [
-      "1207"
+      "1207",
+      "1606"
     ],
     "picks": [
       {
         "seat": "뉴스",
-        "title": "삼성전자·SK하이닉스 주가 하락",
-        "easy": "미국 반도체주가 약세를 보이면서 국내 증시 마지막 거래일인 30일 삼성전자와 SK하이닉스 주가가 동반 하락했습니다. 증권가에서는 데이터센터 증설 차질과 메모리 출하량 전망 하향 등을 이유로 두 기업의 목표주가를 줄줄이 낮췄습니다.",
-        "score": 0.6,
-        "macro": [],
-        "n": 12,
-        "arts": [
-          {
-            "t": "SK하이닉스, 폐장일 111만 7,000원으로 밀려…장중 3.46% 하락",
-            "s": "제민일보",
-            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Jd2M0M1JoQkR4aktGNGtkdjJaZFVvb3BSUXJUdGdfTXZQRVE0WFV2VnpsbExGSHFKc1p6YVJfNjFTdEdLdDdZZDdwMXJzTFI4andQT2gyT0xtWkE3Q1RNV2gxU2o1T3M?oc=5"
-          },
-          {
-            "t": "신한證 “SK하이닉스, 목표가 300만→190만원…中 데이터센터 증설 차질에 출하량 전망 하향”",
-            "s": "Chosunbiz",
-            "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVDd4YmY5MF9oX3ZFdEJDbEtrc1NsdlJtazI1aTBPb055cnFzdGk1d2piZkZnZHU2UjdTdFdka193Z0hGcGhpY0o3eWF3WEJMMkVaVU1uNW10SUI3T2taVzZZek82b1llLWY1eTYtX1dxMWJpa25sYVRxWWZqblpvaThUVW5RWS1v0gGcAUFVX3lxTE1sUC0weExOSTQwUTRlZ0dNU0JfNW1DaUxoeF9KZGw0dFZvcG5BQW9mWVNrbWwxR2pseXpCM0kxZEpKdDNXb3ZuYXBvdGpBQUp1bmltSU4ydUdNTm5YTUlES0hvc0Eyc0h5REZGbE1sRkxiRHpnc1FwamdfNm5JM1N"
-          },
-          {
-            "t": "삼성전자·SK하이닉스, 현물가 하락 우려 선반영…“내년 주주환원 확대 주목”-신한",
-            "s": "인포스탁데일리",
-            "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1jLVJtQ2h3dlVCYjRRTXd0UXZfdV9WOEg2RXFHZkpSNTVCblc1NjNTdWlWQm1BNmo4ZFZXTkNwaWhTSzNfODl4Qm9pcXJ1eENEMDhHcVFLcW9rX1hqYTgxRUEzZFZ0ejRqamlCLTROVnZWTkdOdHc?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "엔비디아 독점 체제 변화 조짐",
-        "easy": "AI 반도체 시장을 독점하던 엔비디아의 입지가 흔들리고 있습니다. 구글과 AMD가 자체 칩 생산량을 늘리며 추격에 나섰고, 빅테크 기업들이 공급망 다변화를 꾀하면서 엔비디아의 독주 체제에 균열이 생기고 있다는 분석입니다.",
-        "score": 0.6,
-        "macro": [],
-        "n": 9,
-        "arts": [
-          {
-            "t": "\"엔비디아 'AI 독점' 균열 조짐…CEO 리스크·공급망 다변화탓\"",
-            "s": "연합뉴스",
-            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjRHFrMHFnZ2JDb1RXVG5ScVhnSDhLM29WSGRNbk9GQkNkdTZMbFpXSkFibEpHZ1NtNm9jaGRPaEZtam0wUG1Sc3pDR3k5U0FrUnEzWHVCc3NsMVnSAWBBVV95cUxNYklYSUlBanlVV0lET054UHJSWDNFWFRFcm9pbV9EVFpTMTZLZmdlMTJSaWw5em5WVU1pcEl2d3ZuNk9tMWx1SE1ocWdRWERHNldLWDZTZlMzWGlxSExEekI?oc=5"
-          },
-          {
-            "t": "흔들리는 ‘엔비디아 천하’…구글, 내년 AI 반도체 생산량 따라잡는다",
-            "s": "한국경제",
-            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVVmdOTnhaci1YZHhOTTdoRDk2ZWNsNmE0NkhSX2R3YkVQTE9ZRVpsYlp6UzFkbGE5YW5JR21LV20zY1loSENMUDNYdVB6WC1Wd2xocDN6d3Nvdw?oc=5"
-          },
-          {
-            "t": "‘엔비디아 천하’에 균열…“내년 구글 AI 반도체 생산량 엔비디아 맞먹어”",
-            "s": "조선일보",
-            "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNR1Jja3RtWTZvYUtxZ2dxNks4YV9hVjNVVHFDb0MzNzNjQlctdHI3b29NR1NmMU1hRmhMNnNCLXZPWXVMdzFSVWdwOGFydDl0VG9fTFRIZ2hnbjlMZTVwdUVzdmtRRWM3dFZSUlk4cGtDQ1NpclkxMUpPX1BPRVFSTTNOYw?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "중국의 대미 보복 카드 분석",
-        "easy": "중국이 미국에 대한 반격 카드로 희토류 대신 의약품 원료와 변압기 등을 활용할 수 있다는 분석이 나왔습니다. 전문가들은 중국이 희토류보다 더 강력한 보복 수단을 다수 보유하고 있다고 보고 있습니다.",
-        "score": 0.6,
-        "macro": [],
-        "n": 8,
-        "arts": [
-          {
-            "t": "\"약품 원료·변압기도 반격 카드\"…中 전문가 분석",
-            "s": "노컷뉴스",
-            "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0xXzdtSGxpNDdpVTdVUkVTaUZ6UHBEZE9BUWxSSmxfd25OS09kbkY1NU1EN0JEbXh3MlI4aHhDaXNZLTlIX25LVDhMd2gzbVlZdEh1eA?oc=5"
-          },
-          {
-            "t": "中의 對美 반격 '히든카드'는 약품 원료·변압기",
-            "s": "파이낸셜뉴스",
-            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jYUJmeHVwbk53WFRMdWhlbVhwVW1sZnlDRmd6UFM3cF8wdkJHcWk0RWNmYkhMVkQ0angtbEgtMml5Z0dwanF4Yzc4a0I2ZXpvUWlmZzJORGF5Zw?oc=5"
-          },
-          {
-            "t": "희토류 위력 약화?...중 \"의약품 원료·변압기가 더 강력한 보복 카드\"",
-            "s": "YTN",
-            "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SS3VSWVlibkkyQjBuSFNxUkZrTWdKSk1yczlIZnRzSFdOQVU2aDkyTG9hdXAtcGI1bWlsajlUSzAzOXZhTmY1dEtNOVdLeS1ERUdYTnZIU0ZkNXAtdmJzZ2UzWGg3OFVhVXpHWndzWlU1VW04d2c?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "한전 초등생 에너지 절약 교육 확대",
-        "easy": "한국전력이 초등학생을 대상으로 하는 에너지 절약 교육을 내년부터 전국으로 확대합니다. 학교에서 시작된 절전 문화를 가정까지 확산시켜 전기료를 줄이는 효과를 기대하고 있습니다.",
+        "title": "동부건설 SK하이닉스 수주",
+        "easy": "동부건설이 SK하이닉스 용인 공사에서 3213억원 규모의 계약을 체결했습니다. 올해 반도체 관련 수주가 1조원을 돌파했다는 소식인데요, 뭔 소리냐면 반도체 클러스터 투자 확대에 힘입어 건설사의 관련 공사 수주가 늘어났다는 말이에요. 쉽게 말하면 동부건설이 올해 반도체 공사로만 1조원이 넘는 실적을 올렸다는 겁니다.",
         "score": 0.6,
         "macro": [],
         "n": 5,
         "arts": [
           {
-            "t": "한전, 미래세대 에너지절약 교육 확대… 학교에서 가정까지 절전문화 확산 추진",
-            "s": "에너지데일리",
-            "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE03ZVJWN1RzUDhvc2loSVFRSkF4RFFIM3Vnb3lYeGJETFE1cmtfM05ZRnNGblp4cFA3dU5pd3NMek9pMVFJSjFkeG42bG5xd20yb0dfeTZTeGZfTDIya0w3eTlwM0Z1MkhSYjJIbHhDWG1HUQ?oc=5"
+            "t": "동부건설, SK하이닉스 용인서 3213억 원 수주…올해 반도체 수주 1조 돌파",
+            "s": "문화일보",
+            "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9GTzk0NUotb1c1MzQtaDF4XzY3UG5kZ21Gcnk0TGR6MndVQ05ETVM2OWNyN0ZObWZjZVpabzVNMnJHQ1NtejNtNE1ZNm42TTV3?oc=5"
           },
           {
-            "t": "한전, 초등생 절전교육 전국 확대…전기료도 줄인다",
-            "s": "에너지안전신문",
-            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KZE1WUXE5NjkwM1RIckpNNkFTVnpTYk95VUZKYW9VOUNTMHlELWVheHV4Qjd0aXo3REdoMEZ0alhXajVNRHFlNjdXcGVkNkRUaDJ0X2wybmFxdEM0V0lfX1FiZHc?oc=5"
+            "t": "동부건설, SK하이닉스 용인 공사 3213억원 수주",
+            "s": "뉴스토마토",
+            "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1EbDlMTU45SnR4eE5sby00WWRTUkM3UkJtZ25Ma21HbnFuZlNVQ2NlbE4zY3N3a1pUYVpPSW1vUnd6OFo5Zm1WOGJLdElqWGE5MkxDV3ZKTjhldzRDSk90QQ?oc=5"
           },
           {
-            "t": "한전, 초등학생 대상 에너지 절약 교육 내년부터 전국으로 확대",
-            "s": "매일일보",
-            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9jUGN4VlF5ZUd6WXRvNUtUZ0VvNVJmWkJ0V2FNd0c2MjBiZHBHamlhYzhZX2EwWGRxb292LUxzNVViNzdTT21JUm9fWUljOEpETkttdXF0QXJSR2ltdmhXZ0JPUXY?oc=5"
+            "t": "동부건설, SK하이닉스 용인서 3213억원 수주…올해 반도체 공사 1조 돌파",
+            "s": "디지털데일리",
+            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NdGQtOExpaXV4ZUhmaHh0SjBDLURKREdXbl9SU1RWS0JfUWktcnZtcU90ZE1YbDFUZHhmem1EUGZ6TUFuSGtvQ1dJZEMwM2hZWnVHWjhrVmJkcnV6VDFBcjVoRFA?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "휴머노이드 로봇 안전 가이드 마련",
-        "easy": "정부가 산업 현장에 도입되는 휴머노이드 로봇을 위해 국제 표준보다 앞선 안전 가이드를 마련했습니다. 로봇과 사람이 함께 일하는 시대가 다가옴에 따라 안전한 작업 환경을 조성하려는 취지입니다.",
+        "title": "한전 ISO 37301 인증",
+        "easy": "한국전력이 글로벌 표준 준법경영시스템인 'ISO 37301' 인증을 신규 획득했습니다. 글로벌 수준의 윤리와 준법경영 체계를 입증했다는 건데요, 다른 한편으로는 4조원대 공사 발주를 앞두고 신뢰성을 평가받는 시험대가 될 것으로 보입니다. 쉽게 말하면 한전이 준법경영 인증을 받으며 윤리 경영의 기틀을 다졌다는 겁니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 5,
+        "arts": [
+          {
+            "t": "한국전력, '글로벌 준법경영 입증'... ISO 37301 인증 신규 획득",
+            "s": "뉴스워커",
+            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80aWo0SGlEUV9CTVJ4WWc0Wkdpc3hWekIydVpaZFp5akkza3lMek1tOHFELTFPdXhWX3dHeE9zMm80SGJ0TGpRVXhpU3Fsc3NSQ054XzNfTUdobF9ZVDdlUS1KUjRkTFdGeF81TXNtcFPSAXRBVV95cUxOdkxkT2JYUDlmOEN0b3NFSTVTempmUm1fY0h0Y3FLMTNiTWlkRjREYUlfQ3VuZnNMVWpsdFBtWmhLQ0p0cVJWTXgyX0NDblhUZE5DZ21uRnMxSllVSm1vb2ZnTW5GeGRRWFJJNzhnT2ZVTXFPRQ?oc=5"
+          },
+          {
+            "t": "한전, ISO 37301 획득…4조원대 공사 발주도 시험대",
+            "s": "에너지안전신문",
+            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBSREw2dk5EYXF0NV9mbUdHelJQWFBPVVJlVENHM2VwLXpyTUV2OGdIQkVJeTlVd3F5WWhib2lwa0NuT3JnOVVwWFNMbU9nRV9Rc3pyb09KNTNtRGdKR1ZPMXR2Q1g?oc=5"
+          },
+          {
+            "t": "한국전력, 글로벌 표준 준법경영시스템 'ISO 37301'인증 획득",
+            "s": "머니투데이",
+            "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9vbEJWSmZZeGE2LUVjMm5ONnVRekpaVFZDU093OExCSUR5ZE1EdHB0b1RrUkpEVjEyM2E0VDdaZmp0UGdPTzAtNnV5OFhVT3I0SVZwMU5ZQXM3ckRtTU4tNURjY1lxUjItZGfSAW9BVV95cUxPd1VXa0FjZG5hXzI5UjJINHBXT09Ia1RmMXNXRU9PYXpFVzY3VlNpeVJPbmhiVF9wLXBuT2ZzajVjNmpIdHlvUlhCeUxCSW9VaC0wT3hlV0R5aWN0MVhuSmc5cVo1eFVBQVl0RE4tNDQ?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "삼성전자·SK하이닉스 목표가 하향",
+        "easy": "신한투자증권이 삼성전자와 SK하이닉스의 목표주가를 각각 32만원과 190만원으로 대폭 낮춰 잡았습니다. 중국 클라우드 업체의 재고 조정과 고정 메모리 출하량이 예상치를 밑돌 것이라는 분석 때문인데요, 뭔 소리냐면 메모리 반도체 호황 속에서도 일부 수요 부진 요인이 반영됐다는 말이에요. 쉽게 말하면 증권가가 두 기업의 목표주가를 29%에서 37%까지 낮췄다는 겁니다.",
         "score": 0.55,
         "macro": [],
         "n": 4,
+        "arts": [
+          {
+            "t": "신한증권, 삼성전자 32만원·SK하이닉스 190만원으로 목표가 하향",
+            "s": "전남일보|진일보",
+            "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuVVctYnY4ajEtVHloR3E5Q0E4a1QxNDRBeG9FZGxzZ1gtcjR4TDkyN2lqUmxMUTI3Q0JFTmxtbERPQUliMHE1eDRZM0RINFZ3b2tQT3BscVVYdkJnZHk4UU9IVFB1dExycnhmSExOWQ?oc=5"
+          },
+          {
+            "t": "세계 점유율 높인다…인도 전기장비 업계, FTA 발판 삼아 5조 원대 투자 나서",
+            "s": "뉴스핌",
+            "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0yWFpUMXBMMS1xcG5odlc5M0hYWmR1bjMycENvRkVBMDNpTWRfSl8tTWNfdWtUaExaOWluOFliSDdoTGlsX294UkNpeDNxZk9BRTd6Y1Q5NTJFZUNH?oc=5"
+          },
+          {
+            "t": "삼성전자 목표주가 45만 원서 32만 원으로…신한투자증권, 28.89% 하향",
+            "s": "제민일보",
+            "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMc1FfVFhDRkF1NjdUZFZFamtMaUpJVk8xbzl5NFZ2Z0ZrRGtNOHRUVWZlNHdvV0Y0WWNoZUZPSkdNS2RjaFZMejAtbzRJeWd3b3YxWGZWYWpFRTJ6RUZoc1NsZWlSZTg?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "휴머노이드 로봇 안전 가이드",
+        "easy": "정부가 국제 표준보다 앞서 '휴머노이드 로봇 안전 가이드'를 마련했습니다. 로봇 산업의 급성장에 맞춰 안전 기준을 선제적으로 세우겠다는 건데요, 뭔 소리냐면 상용화가 다가온 휴머노이드 로봇의 안전성을 확보해 사고를 예방하겠다는 말이에요. 쉽게 말하면 정부가 국내 로봇 생태계에 발맞춘 독자적인 안전 기준을 세웠다는 겁니다.",
+        "score": 0.45,
+        "macro": [],
+        "n": 2,
         "arts": [
           {
             "t": "정부, '휴머노이드 로봇 안전 가이드' 마련…국제표준보다 앞서",
@@ -136,14 +112,52 @@ window.PANEL_DATA = {
             "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DZmU3MEhpUEplUmhWNV9HNm8xOUk3WkVLc0RGZ0J6b0ZiZmdyTU5nc0FETEhTNVBFNFB4TmV6a1UwMlRtSElVVmF5TTkzT1hOMFpFbk1EVFBrSjIzQWxlMzRkc1NjVjhmVFRrRw?oc=5"
           },
           {
-            "t": "로봇과 나란히 일하는 시대‥첫 안전지침 마련",
-            "s": "MBC 뉴스",
-            "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE50T0E0MG5oYmg0c1czX2x4eTJqT1EtVkkxVG52QTJhbnVBMUxxWGxhaldaUlJzTVRNVC1VNF9oU3NrM3MzU1pQQmM1Y0xtWEl5SHhkSWxGTFlfNTRHR0dYd0tkdG1PeVU5M3VxbDFmRnhfbzN2NWg0a0hwY9IBe0FVX3lxTE9FS2hkTDNVeGlGek5KWUhJdFdsQy1LTXhsZ0xoTnh5QWdZRk04OTZBUC1FM2d3bmN4R0tOckVFUGZGdmNWZWlFb1NENE5xb3RkU3ZZOU1ERUhTSEtiUmhJdUdvVk5SejN2UkxmMWxXcFZWZzA4RkNOWnJfNA?oc=5"
+            "t": "정부, '휴머노이드 로봇 안전가이드' 마련, 국제 표준보다 앞서",
+            "s": "문화체육관광부 한국문화원",
+            "u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOeUJERlBkM0tIMXpaX18tS2k5ZHJ5bWVhOWw0ekV1Z3VlXzBLcGZqdmVlZ2g3dXExd3NVTUoxdThYM2g2ZWV6WUR3MGM5UGp3T1pCc1RZMmxVcmNIcS1FTkVyWXhyY2lIYUx3RjZCQjVOVU9Wblcyb0pKa2EtdXcyZE50OHlQa1pEaVg0U3dwQVdXS05zRXNFYUVYY3VSMXJzX05zdEtxaE92ZE9sU2dBc2dlVW82eGM4WFJGMlZOVlVmMFJrVEVVN25Hd29HX3lqcms4UjU4UGphQXYxS3B5S3RGTmpjZWtid2hQRWF6aE9RejAwQkE?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "中 희토류 수출 제한 가능성에 대체 소재주 강세…매수자금 부족하다면",
+        "easy": "",
+        "score": 0.4,
+        "macro": [],
+        "n": 1,
+        "arts": [
+          {
+            "t": "中 희토류 수출 제한 가능성에 대체 소재주 강세…매수자금 부족하다면",
+            "s": "아시아경제",
+            "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1od1dFSm04TXQ5RWhOVVNFMVg2M1NvU2ZBSWtScXI2c3dMVkVpbFVQa3VMYV92LTNSbW1nbnBFQk9uZkJFblVMTnByS0NtM1J6dFdIZXdIOEtMSzNWOGZuYw?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "거시",
+        "title": "미 연준 금리 인상 전망",
+        "easy": "미국 연방준비제도의 내년 1분기 기준금리 인상 확률이 높게 점쳐지고 있습니다. 선물시장에서 1분기 두 차례 인상 전망이 커졌다는 건데요, 뭔 소리냐면 인플레이션 압박과 경제 지표에 따라 연준의 추가 긴축 가능성이 지속되고 있다는 말이에요. 쉽게 말하면 연준이 내년 초에 금리를 더 올릴 수 있다는 전망이 우세해졌다는 겁니다.",
+        "score": 0.25,
+        "macro": [
+          "금리",
+          "연준"
+        ],
+        "n": 4,
+        "arts": [
+          {
+            "t": "미국 연준, 1월 금리 인상 확률 85%..1분기 두 차례 인상 전망",
+            "s": "브레이크뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1QU1MxNDNCMVYxak1vWU00cEc4cTdwZDJ5Z2VtWnVjWWlScU04UlRhQVp2T1QwNDZHeDB6U291dEYtUQ?oc=5"
           },
           {
-            "t": "국제 안전표준 없는 ‘휴머노이드 로봇’…정부, ‘안전가이드’ 선제적 마련",
-            "s": "부산일보",
-            "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1tSXNVOXJtUEk1R0JvOHJqQng2eW5DNmc3RTZsYllSaVRmWjhIN1dpZzJWSVRiOWU0aG42VmlyTVNWdEdpVXdUc1huckZGM1RDSUlGcnpfOEpORGphVmtHN3JGR19aYTRHMF80bTczRVkwWkpKRmIySE8wYl8?oc=5"
+            "t": "美 기준금리 더 오르나…내년 1분기 두 차례 인상 전망",
+            "s": "뉴시스",
+            "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBoakFIYUdmOGFPYmFwUXBJTWM1bnRsLXk3eTJqUldZM3I4RUhDT0dkZEZKVlJOem81NWdOX0ptZ2xuNHd5NnB2YWZlZjJqa2Y3aDgzTmMwVHRiMEJURG5SSFpDMTVBZXg5cllfZEtwZnJLZnNfWVB5VtIBeEFVX3lxTFBoakFIYUdmOGFPYmFwUXBJTWM1bnRsLXk3eTJqUldZM3I4RUhDT0dkZEZKVlJOem81NWdOX0ptZ2xuNHd5NnB2YWZlZjJqa2Y3aDgzTmMwVHRiMEJURG5SSFpDMTVBZXg5cllfZEtwZnJLZnNfWVB5Vg?oc=5"
+          },
+          {
+            "t": "\"美 연준, 유가 하락에 내년 금리 한 차례 인상 후 동결 전망\"",
+            "s": "뉴스투데이",
+            "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QM1Z0b203TkZVYjZRTjVXSWRVaWI0YldReEx6NGR3d3JWdlozdi1makVBQ2dHdEFYcndBUXN5RWZidXI1RlVIQklzY2tTcDVYTHBOQnhmLV9IMV9jQlE?oc=5"
           }
         ]
       },
@@ -165,28 +179,9 @@ window.PANEL_DATA = {
             "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EaHhMaFFaQXVZUXAyYXVma2YzSWpfYkhZVTVnT2Q5ZC1YNy12bnhKT0ktR21kY1lneFFkXzFIVjlWWnc1RThfbGNvcXdkdnc0eTFPX2tZT2g0WDZ4YWliSGhQNjRDcm5SYUNpSloxdWPSAXRBVV95cUxPcURCTVRFQURVNzR6aUdUOWpmNERjXy1tQ1BFVEJqS1dXWFYzZFNwNVgzM3lkOTg5elM4RkpNSTU1WmRFZ0Uwc3NuQzBOMWp5M200MmZpYTBDeWktOTNFY3FqTFRzQ2p6bm9lQk1aRXdLU3dOTQ?oc=5"
           }
         ]
-      },
-      {
-        "seat": "거시",
-        "title": "\"美 연준, 유가 하락에 내년 금리 한 차례 인상 후 동결 전망\"",
-        "easy": "",
-        "score": 0.1,
-        "macro": [
-          "금리",
-          "연준",
-          "유가"
-        ],
-        "n": 1,
-        "arts": [
-          {
-            "t": "\"美 연준, 유가 하락에 내년 금리 한 차례 인상 후 동결 전망\"",
-            "s": "뉴스투데이",
-            "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QM1Z0b203TkZVYjZRTjVXSWRVaWI0YldReEx6NGR3d3JWdlozdi1makVBQ2dHdEFYcndBUXN5RWZidXI1RlVIQklzY2tTcDVYTHBOQnhmLV9IMV9jQlE?oc=5"
-          }
-        ]
       }
     ],
-    "source": "v2_secretary/결과/갱신/2026-12-30_1207.json"
+    "source": "v2_secretary/결과/갱신/2026-12-30_1606.json"
   },
   "flows": {
     "day": "2026-12-30",
@@ -2276,14 +2271,16 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-30",
-      "start": "2026-12-30 12:27:50",
+      "start": "2026-12-30 16:06:31",
       "by": "github",
       "where": "GitHub",
-      "mode": "indicators",
-      "end": "2026-12-30 12:28:11",
-      "secs": 21,
+      "mode": "refresh",
+      "flows_retry_exit": 0,
       "indicators_refresh_exit": 0,
-      "calls": 0,
+      "end": "2026-12-30 16:09:07",
+      "secs": 157,
+      "exit": 0,
+      "calls": 3,
       "result": "ok"
     },
     "last_auto_run_source": "v2_secretary/data/auto/runs.jsonl",
@@ -27978,12 +27975,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 5번 · 장부 새 줄 16개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 23.8초",
+        "line_out": "내보냄: 오늘 받기 6번 · 장부 새 줄 20개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 23.8초",
         "metrics": {
-          "in": 5,
-          "out": 16,
+          "in": 6,
+          "out": 20,
           "calls": 0,
-          "secs": 121.1,
+          "secs": 143.9,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -28458,9 +28455,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1450초 · AI 69콜 · ok · 그 뒤 낮 갱신·지표만 4번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1450초 · AI 69콜 · ok · 그 뒤 낮 갱신·지표만 5번",
         "metrics": {
-          "in": 5,
+          "in": 6,
           "out": 1,
           "calls": 69,
           "secs": 1450.0,
