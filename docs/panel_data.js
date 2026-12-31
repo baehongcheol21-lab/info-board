@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-31",
-  "generated_at": "2026-12-31 16:09:01",
-  "made_iso": "2026-12-31T16:09:01+09:00",
+  "generated_at": "2026-12-31 21:11:37",
+  "made_iso": "2026-12-31T21:11:37+09:00",
   "freshness": {
     "lines": [
       "모델 감시: 새 모델 이름 gemini-api-cli · 단종·전환 말 든 줄 1개 (2026-12-28 확인 — 결과지 아래쪽)"
@@ -12,79 +12,80 @@ window.PANEL_DATA = {
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
   "refresh": {
-    "tag": "1606",
-    "made_iso": "2026-12-31T16:06:37+09:00",
-    "new": 447,
-    "news_new": 333,
+    "tag": "2109",
+    "made_iso": "2026-12-31T21:09:10+09:00",
+    "new": 492,
+    "news_new": 344,
     "calls": 2,
     "error": "",
     "times": [
       "1207",
-      "1606"
+      "1606",
+      "2109"
     ],
     "picks": [
       {
         "seat": "뉴스",
-        "title": "고흥 BESS 상업운전 돌입",
-        "easy": "BS한양과 남부발전이 전남 고흥군에 96MW급 배터리 에너지저장시스템을 준공하고 상업운전에 들어갔습니다. 재생에너지 전력을 대규모로 저장해 두었다가 필요할 때 공급하는 시스템인데요, 뭔 소리냐면 전력 수급의 안정성을 높이고 석탄발전을 대체하는 기후테크 육성에 속도를 낸다는 말이에요. 장점은 전력망 효율화지만, 초기 인프라 구축 비용 부담도 존재합니다.",
-        "score": 0.6,
-        "macro": [],
-        "n": 6,
-        "arts": [
-          {
-            "t": "남부발전, 고흥 ESS 상업운전 돌입…석탄발전 대체·기후테크 육성 속도",
-            "s": "에너지경제신문",
-            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1T3UydXRySkNSYVhid0VDc1JJNFpqVTF4dWtrRnVaRkxLT0Z3T3BMeWhkcm1DZGp2a281MU5KYVZZTFZTMXpsay1ocjl5NGhCWldfdGhEdUljWlU?oc=5"
-          },
-          {
-            "t": "BS한양, 고흥 96MW급 BESS 상업운전 돌입…에너지 사업 다각화",
-            "s": "월요신문",
-            "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jUkQ1eXhzZFZtTHdKWWEzZHl0Y1cwNEdiNWgtV3BOa2xyNzFINlE2bkEtTjRhaTRWZTF4eWVuclRhZmd0S2VONUFTSnZWd092WFREb0xXRWZtc3NLNXVXcFRBcDNuZTNscEE?oc=5"
-          },
-          {
-            "t": "BS한양, 고흥 96MW급 배터리 에너지저장시스템 상업운전 시작",
-            "s": "비욘드포스트",
-            "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB6N1VvbEtRd2ZrUG9ZNm9CRXpackVSSjFoNUR2b2Z0eDlVZ21FY3hTS21iVU1VNkZJWkxBU0pMMFo1VTVoRUZ3ZUNDa2FXbTZ1UW5BUTJXeVFnekZIVW5mV29Jc1R5TW51Tmt4bzc5aEx0OGQwOWJBaDdjbmM?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "한전 지식재산 투자 선도기관",
-        "easy": "한국전력공사가 공기업 중 유일하게 '지식재산 투자 선도기관'으로 선정되었습니다. 그동안 지속적인 연구개발을 통해 우수한 특허를 다수 확보한 공로를 인정받은 건데요, 뭔 소리냐면 전력기술 경쟁력이 높아지면서 특허 등록이 3년 새 2.5배 늘어나는 성과로 이어졌다는 말이에요. 전력기술 수출에도 탄력이 붙을 것으로 보입니다.",
+        "title": "삼성전자·SK하이닉스 중국 공장 장비 반입 허가 지연",
+        "easy": "삼성전자와 SK하이닉스가 중국 공장에 미국산 장비를 들여오는 데 필요한 연간 허가를 연내에 갱신하기 어렵게 됐습니다. 승인이 미뤄지면서 공급망에 차질이 생길 수 있다는 우려가 나온다는 말이에요.",
         "score": 0.6,
         "macro": [],
         "n": 5,
         "arts": [
           {
-            "t": "한국전력공사, 공기업 유일 ‘지식재산 투자 선도기관’ 선정",
-            "s": "글로벌뉴스통신GNA",
-            "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5pRGMzUXdDQ2JLaW54VU5zaTlkWm5UZXVTWVg4VFNiS01nSy1wQ2J3NkpyRjc5TjZ0bk55eE1wandPX3YxSWV2X1FUNndHQkxJTkVZdlBpTk9aeFoyd1lZUHJ5NERJWW56VUtDVGxobnNVeUpT?oc=5"
+            "t": "삼성·SK하이닉스 中공장 장비 반입 허가 오늘 만료…美 승인 지연에 공급망 차질 우려",
+            "s": "중앙일보",
+            "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BVFdnc29lZ1dRSVlXWVYwa0c1bjJOU3o5TWZ6S1lpWkZqNXk2Rko5SDZpaUpKOUVmMlEyQzBKSjVHb0dkcnlsU0pxUjQxT3dqQmxIZnJR?oc=5"
           },
           {
-            "t": "한전, 특허 등록 3년 새 2.5배…전력기술 수출로",
-            "s": "에너지안전신문",
-            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5aXN5WEtqTmdzcUVwRnRQa1RJX24yemtfd0ZGRklSUTZyOGNpcUk1UnQ3WDlISlNCMmdqUGw2LURud3RxeUFRaFNGZVpmNG9rcnVMUmx3Y2s5eVpZU3lyX3VtTlE?oc=5"
+            "t": "삼성전자·SK하이닉스 中 공장 장비 반입 美 승인, 해 넘길 듯",
+            "s": "Chosunbiz",
+            "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObEljWGJ2U2hDeDY3NHZCZXF6d2NtUXAxUUJxc1VBYXhVRHVYNzhQM21tUXlwR2pKcGM2TlVFV2NLVUlmcUpOTWFGRzlXckkwaWM4bzZOck1pOWdRSndBMkE1MFFEX0FVT2ZPYVV5SlFYUWVodXVMV1NGYXU2R2NiZnlB0gGWAUFVX3lxTE5LSnNBWUNpOFlMQjRtWWF2WkJnUDRpZEl3YzRRVjliR1Vya2JBYjdfbVVfYXU5UjVCcElGVHpxWWFfb0hoVnhjNUxGRktpRC1hVy1kcFlfTEdfWW9LYWtGRHJIaGZoUnRKdVViNS1FVU5lWWZFTTJRY1RRMnY5VDAwTFVLSHV"
           },
           {
-            "t": "한국전력, 공기업 유일 '지식재산 투자 선도기관' 선정",
-            "s": "로이슈",
-            "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4ybExRRDUwLUgwSEtrdUJoUFg0UGtQckRwZmxCRFc2RFNvVE9nZ2JNVjhkUGg4VWtLOGV5QUZmTTBvUmpieWVicVZvazUxVUx1NUpNbm81blA4OS1sSUZ3eEUxZjE1V1diclZiLUVYbDVmZTlOQXJuR0Fn?oc=5"
+            "t": "삼성전자·하이닉스 中 공장 속탄다... 美 반입 허가 승인 안 나와",
+            "s": "조선일보",
+            "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUlB4OGNUQVhIWTJrSHhNeDdBOTBFY3UzNXlFc2NLZXhZMUVrUnpZUUFVMWNXdHpuU1YyXzBvczhLVU5tVDZtTjl4aVZZU2xHb1R5bjlhcG1hREJheEcta0xmRmswUlVsSHhJbHF3U3BxWmFGMGd2Q29ORVZLNzZhS0pWSQ?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "중국 반도체 규제 보복",
-        "easy": "미국의 새로운 반도체 수출통제법이 시행되면서, 중국이 단계적인 보복 조치에 나설 것이라는 전망이 나왔습니다. 희토류뿐만 아니라 의약품 원료나 변압기 같은 카드가 더 강력한 보복 수단으로 거론되고 있는데요, 뭔 소리냐면 글로벌 공급망의 긴장감이 한층 높아졌다는 말이에요. 데이터센터 공급망에도 영향이 미칠 수 있다는 분석입니다.",
+        "title": "고흥 96MW급 BESS 상업운전 돌입",
+        "easy": "남부발전과 BS한양 등이 전남 고흥군에 96MW 규모의 대형 배터리 에너지저장장치(BESS)를 준공하고 상업운전에 돌입했습니다. 재생에너지 전력을 효율적으로 저장해 에너지 사업 다각화에 속도를 낸다는 말이에요.",
         "score": 0.6,
         "macro": [],
         "n": 5,
         "arts": [
           {
-            "t": "중, 美 반도체 수출통제에 단계적 보복…“희토류 유일 카드 아냐”",
-            "s": "서울신문",
-            "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9DdnROZ2ZzN1FxS0lRcmtYQ3ZKSGRLUUx0Z2hPSzkxUjJqN05mLVJmaXhvdG02U2FIZFNGc0ZoMkQzb3dBYjFwYjJpaDhsa2QzdXVyTHpBendTVFd3WFdoeVFLRjlSWk1MalNIemhyeU5fTnFyUURj?oc=5"
+            "t": "남부발전, 발전社 첫 육지 BESS 준공…96MW 규모",
+            "s": "전기신문",
+            "u": "https://www.electimes.com/news/articleView.html?idxno=376862"
+          },
+          {
+            "t": "BS한양, 고흥 96MW급 ESS 상업운전 돌입…에너지저장 사업 확대",
+            "s": "이지경제",
+            "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rWG80c3FVV3h2OXNzamJld1BFS3lhVnA5NTNEQTdxY1dLcWo3Y3VsdVgwM3p5OEMxYzBXN3NSSFloYnJ6WE85TkpqNTl4cTJpWTNhaVNSTGtoYUNqZmp0aU00TlVYenJjaldoOWdR?oc=5"
+          },
+          {
+            "t": "전남 재생에너지 전력 저장할 ‘대형 배터리’ 가동…고흥 96MW급 BESS 상업운전",
+            "s": "전남일보|진일보",
+            "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1JWld3dndOTER6RVVGSHFLSDh3UEtqbFJmR2tKUGJ6amlSbFNCUHJsTGdPRUk5RlZsdkFRYTdpRzdvd0ZXRnhTZDhmakpfQ1R0WWM1LWR0Ri15WnduWERid212T3cwWUphdU1yUFhUWQ?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "중국, 미국의 반도체 통제에 보복 시사",
+        "easy": "미국의 반도체 통제법 발효에 맞춰 중국이 단계적 보복에 나설 것이라는 전망이 나왔습니다. 희토류 수출 제한 등이 우선 거론되면서 글로벌 공급망의 불확실성이 커지고 있다는 겁니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 5,
+        "arts": [
+          {
+            "t": "美 AI칩 수출통제법 새해 첫날 법제화…中 희토류 보복 우려",
+            "s": "뉴시스",
+            "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qb2gyWExqSk9iQWw3WGJzU2V6cDZPbzFwY2tyZDZqUTdQSFF5MWpkTW01RzNETm96ZmNhc0s2T25Md1ZIZ2hsd1hjdlBlZVUzaXpMU3ItRG9zMnJqcXJMbtIBeEFVX3lxTFBYTzFRdHU5WHpXZFVldHhZSEVuTnZ1cHFaY1k0YktUaU5mMUpNTlBFYTZVNWJrbjcxOV9xN0lhSnpYejNMeTVZbk5yR0wzTjA3WWZwVHViYWxndUhiUTdGMjhCdFdsbWtfMFBqV1JXWmFhUnE4MEJZTA?oc=5"
           },
           {
             "t": "美 반도체 수출통제법 새해 첫날 발효..\"中 희토류 전면 금수 가능성은 낮아\"",
@@ -100,93 +101,104 @@ window.PANEL_DATA = {
       },
       {
         "seat": "뉴스",
-        "title": "엔비디아 삼성전기 기판 투자",
-        "easy": "엔비디아가 삼성전기 기판 설비에 9조원을 투자하기로 했습니다. 이게 어떤 의미냐면, 반도체 생산에 꼭 필요한 핵심 부품 공급망을 강화하려는 움직임이라는 말이에요. 결과적으로 국내 부품 업계에는 큰 호재로 작용할 전망입니다. 쉽게 말하면 엔비디아의 대규모 자금이 국내 기판 생태계로 흘러 들어간 셈입니다.",
-        "score": 0.45,
+        "title": "2027년 전기산업 수출 사상 최대 전망",
+        "easy": "한국 전기산업이 인공지능 데이터센터 확산과 글로벌 전력망 투자에 힘입어 사상 최대 수출 기록 경신에 도전합니다. 전기산업진흥회는 내년 수출이 215억 달러를 넘어설 것으로 전망했다는 거예요.",
+        "score": 0.55,
         "macro": [],
-        "n": 3,
+        "n": 5,
         "arts": [
           {
-            "t": "[단독] 엔비디아, 삼성전기 기판 설비에 9조 투자",
-            "s": "한국경제",
-            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xWklmTEdIUDlNV09Xejc1eVh1eEFySTU4RG4xWmlNR2MtZlhUb1V6N3pJQmx6aXozM2ZUSndKWmlITVoxTmdKbmNQSV9RZ19TUUNzaWV3aGpjZw?oc=5"
+            "t": "2027년 전기산업 수출 사상 최대인 215억달러 돌파 전망",
+            "s": "전기신문",
+            "u": "https://www.electimes.com/news/articleView.html?idxno=376875"
           },
           {
-            "t": "[단독] '샘플링' 관행 깼다…삼성전기 X레이로 AI 부품 전수검사",
-            "s": "한국경제 경제",
-            "u": "https://www.hankyung.com/article/202612313591i"
+            "t": "전기산업 수출, 내년 사상 첫 200억달러 돌파 전망",
+            "s": "수소신문",
+            "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QYTJmVS0xOFM2bDBMVzFnOTF3NUktOUpzQXN5TlZGM0lVVDZEbFU4R1hKWUJwUGxoMGV4eURNZzhkbDRmV0VtQ2pPaGRJcUktRE9yNTQ4X3NWYnh4dXg5N2tFQWdveW1VWVBKX1FoZjfSAXRBVV95cUxPeVlWSmJWdEtOeHc4aHY5ck1VSlZ2Q25vS2o5SURTZm5lYTJEMk45WG9HUWlLLWNoYXhTZ0NmZTIyZmhHVlFxV1RrcUkwejJLVjZGRlVUYlFJWkFvWHYxMmpkMGZFd25ZclNmRDZFdGVFMHFWRA?oc=5"
           },
           {
-            "t": "[단독] 엔비디아, 삼성전기 기판 설비에 9조 투자",
-            "s": "한국경제 경제",
-            "u": "https://www.hankyung.com/article/202612313542i"
+            "t": "국내 전기산업, 2027년 수출 215억 달러 전망… 사상 최대 경신 기대",
+            "s": "에너지데일리",
+            "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE5lei15N0ZqQVFjVkJ0VEphQmZUd0QwLUxYSXN2Wmlzb0Fqem9hRFRERGg2MUtDcFJVWlNQaDlaYWFkN2FjZWpOb1FrZ2lVZFhEalUyaERIV01MQU5XMjlhQ09GanBjcUZiUThaWEFHZGtYdw?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "저가 앞세운 中에 엔저 탄 日까지 가세…韓 LNG선 '샌드위치 위기' 올까",
-        "easy": "",
-        "score": 0.4,
+        "title": "한국전력, 지식재산 투자 선도기관 선정",
+        "easy": "한국전력이 공기업 중 유일하게 '지식재산 투자 선도기관'으로 선정되었습니다. 특허 등록 건수가 늘어난 데 힘입어 전력기술 수익화에 속도를 낸다는 셈이에요.",
+        "score": 0.5,
         "macro": [],
-        "n": 1,
+        "n": 3,
         "arts": [
           {
-            "t": "저가 앞세운 中에 엔저 탄 日까지 가세…韓 LNG선 '샌드위치 위기' 올까",
-            "s": "뉴시스",
-            "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE13b05HS0Zxc21DSkIyRngwS1FSdWhNN2NIOUMtYzRrWDJMcHNZWkZOMnNfcVp5ek9iVkE4cWFQanFDVTJZQW8zT0VlY0VLWnYzT3RIUE1OOXRZa3BZR25uZNIBeEFVX3lxTFB0WjJCckgzajZFZzdlcXk2ejA3elVsRnVlTm50czBTdTFEMXdFVGtYbFpiR2gyWHhNWUxrVHR4dVZOSVlQby0wQ1V5Mno3STRWRDBScTRWRWxiNVlGZWM4MWpYVkNIY2pHVVd4ZFpaZzdkV3lYamlsUw?oc=5"
+            "t": "한국전력, 공기업 유일 '지식재산 투자 선도기관' 선정...전력기술 수익화 속도",
+            "s": "뉴스투데이",
+            "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE82Mi1EX3lEenNFbzV4bnF1QVhhZU82bkw2UTJ0b18wWmM0ZGVqTW1aZW15Y01FcHVMZEVNY0ZGdGF2bURiWFFsbS1UV0htQklKalVhQnB3dWtrcmVCTUE?oc=5"
+          },
+          {
+            "t": "한국전력공사, 공기업 유일 ‘지식재산 투자 선도기관’ 선정",
+            "s": "글로벌뉴스통신GNA",
+            "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5pRGMzUXdDQ2JLaW54VU5zaTlkWm5UZXVTWVg4VFNiS01nSy1wQ2J3NkpyRjc5TjZ0bk55eE1wandPX3YxSWV2X1FUNndHQkxJTkVZdlBpTk9aeFoyd1lZUHJ5NERJWW56VUtDVGxobnNVeUpT?oc=5"
+          },
+          {
+            "t": "한전, 특허 등록 3년 새 2.5배…전력기술 수출로",
+            "s": "에너지안전신문",
+            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5aXN5WEtqTmdzcUVwRnRQa1RJX24yemtfd0ZGRklSUTZyOGNpcUk1UnQ3WDlISlNCMmdqUGw2LURud3RxeUFRaFNGZVpmNG9rcnVMUmx3Y2s5eVpZU3lyX3VtTlE?oc=5"
           }
         ]
       },
       {
         "seat": "거시",
-        "title": "연준 금리 인상 시사",
-        "easy": "미국 연방준비제도가 내년에도 추가적인 금리 인상 가능성을 내비쳤습니다. 인플레이션 위험이 여전히 크다는 이유에서인데요, 뭔 소리냐면 상황에 따라서는 '빅스텝'까지 밟을 수 있다는 경고가 나왔다는 말이에요. 시장에서는 긴축 우려가 커지면서 증시에 부담으로 작용하고 있습니다.",
+        "title": "미 연준 추가 금리 인상 시사",
+        "easy": "미국 연방준비제도가 물가를 잡지 못해 새해에도 기준금을 인상할 가능성을 시사했습니다. 물가 안정이 여의치 않을 경우 '빅스텝'을 밟을 수도 있다는 언급까지 나왔다는 거예요.",
         "score": 0.3,
         "macro": [
           "금리",
           "연준"
         ],
-        "n": 7,
+        "n": 5,
         "arts": [
+          {
+            "t": "물가 못 잡은 연준…새해 벽두부터 금리 인상 예고(종합)",
+            "s": "이데일리",
+            "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcFJDd2dLUVJFRlc2eTlhNW1lOEQtdmhyQUtEd29kYzlsQmZSblJGMmloVDBJOXRRYXVBNGVMazRxY3lXaWRLM2ZWaGFYblBYY0RRRm1saDR2aHpyX2pMRm5TNmpWT3JXVXdnVERNZmRRWTVpRFdnVlVBbktKX1c3QQ?oc=5"
+          },
           {
             "t": "연준, AI·물가 고려 새해에도 미국 기준금리 인상 시사...'빅스텝' 언급도 나와",
             "s": "YTN",
             "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1sVnhnQ2lPdjRGeHo5d1ZERU5HSGtOTFdSZHZDc2M1bERkUE9LZGZWWlpwQjNQSTRTa1NLWS1qSjVrbTk0RmIxY1BSOTVrWFg5akRhWFRvUU5aTm5TU05FdDJZTm9EQy1FZUNoN01IbVB4UmNuQ2c?oc=5"
           },
           {
-            "t": "연준 “내년에도 금리 인상…물가 안 잡히면 ‘빅스텝’ 가능”",
-            "s": "KBS 뉴스",
-            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TTzZ2VFpkZnQ2Y1AwaFlrTUJjamZmS0V5ZFBoUklIb1RaNmxHRFRPTnJjdTAzLWt3bkFPY29iTkRpTFVHQTVkS25MQlE0SWt6cGFSR05hcE11STA?oc=5"
-          },
-          {
-            "t": "美연준, 내달에 또 금리 올릴 듯…위원 대다수 “인플레 위험 커”",
-            "s": "동아일보",
-            "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxVmF1TUhHWGE5VmtNN3d6MlktRFN2bFloMkszZnc4SW05X2xNS3praWxkR29LT0JjMVpNT1RNTHZDRWNhX0FPanNUZy1URUZoWUdFd3dSeUJjYXdCZHBGNTBIbHd6bTFOdWtxRm1ZeEhBQzjSAWZBVV95cUxNak12MTh0SkJCeFNUaHhBM3ZydDc3RThHTHRGaWJQZVV0SDZuNlFxUktkNHc1dElOOUxIQmI2TXFvRkZKeTBobXpWN2NvMjRDSUdYbXVNTDlSRU54OUZfOThhNG1SYWc?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "거시",
-        "title": "AI 열풍에 물가 잡기 어려워진 美연준… 내년 금리 인상 가속화 가능성",
-        "easy": "",
-        "score": 0.1,
-        "macro": [
-          "금리",
-          "물가",
-          "연준"
-        ],
-        "n": 1,
-        "arts": [
-          {
             "t": "AI 열풍에 물가 잡기 어려워진 美연준… 내년 금리 인상 가속화 가능성",
             "s": "한국일보",
             "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBpUFo2ZlRtTDhZZW92d21PQWVwU1kyWnhFUEtXdFBkM2V3VDJKbERXWUpJNi1tRjFuV0NUU0dOb2JKWGYyclUtWDRmQUJrUllLZzJSUU5YZ3lhbjdRYzRfbmg1d2NfRFFBcDRZcjZn0gFzQVVfeXFMTlBUc2ZzLVExVlZEWTVJaHJYazFmS1NiSDhKTkVpTW1DRjN1RWU1M203YzRtQTg2TW1YU2NKekRWVVZmbzRib2NuNEJreWZ5NlBRMjctQjhncHhmcWJrbmVYVUpWYVJTZ0Z4R3JuU0VBbHByZw?oc=5"
           }
         ]
+      },
+      {
+        "seat": "거시",
+        "title": "연준 “내년에도 금리 인상…물가 안 잡히면 ‘빅스텝’ 가능”",
+        "easy": "",
+        "score": 0.1,
+        "macro": [
+          "금리",
+          "물가",
+          "빅스텝",
+          "연준"
+        ],
+        "n": 1,
+        "arts": [
+          {
+            "t": "연준 “내년에도 금리 인상…물가 안 잡히면 ‘빅스텝’ 가능”",
+            "s": "KBS 뉴스",
+            "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE54VmhuU0R6azViaXZzbmZKTEM4YjMyX3VpbFFoLXExYmFmUE5QOUNfSW4tN1pIQnl2TVcwSEx4a0NDY05CZEFwVzZ2aEduTG1tSHlrRHgyNXJNYXBJMUhtMWZHLVlMWHRVX2tR?oc=5"
+          }
+        ]
       }
     ],
-    "source": "v2_secretary/결과/갱신/2026-12-31_1606.json"
+    "source": "v2_secretary/결과/갱신/2026-12-31_2109.json"
   },
   "flows": {
     "day": "2026-12-31",
@@ -2186,14 +2198,14 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-31",
-      "start": "2026-12-31 16:06:36",
+      "start": "2026-12-31 21:09:10",
       "by": "github",
       "where": "GitHub",
       "mode": "refresh",
       "flows_retry_exit": 0,
       "indicators_refresh_exit": 0,
-      "end": "2026-12-31 16:09:01",
-      "secs": 144,
+      "end": "2026-12-31 21:11:36",
+      "secs": 146,
       "exit": 0,
       "calls": 2,
       "result": "ok"
@@ -24712,12 +24724,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 6번 · 장부 새 줄 16개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 12.0초",
+        "line_out": "내보냄: 오늘 받기 7번 · 장부 새 줄 17개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 12.0초",
         "metrics": {
-          "in": 6,
-          "out": 16,
+          "in": 7,
+          "out": 17,
           "calls": 0,
-          "secs": 158.0,
+          "secs": 178.5,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -25192,9 +25204,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1516초 · AI 86콜 · ok · 그 뒤 낮 갱신·지표만 5번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1516초 · AI 86콜 · ok · 그 뒤 낮 갱신·지표만 6번",
         "metrics": {
-          "in": 6,
+          "in": 7,
           "out": 1,
           "calls": 86,
           "secs": 1516.0,
