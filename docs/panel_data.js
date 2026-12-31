@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-31",
-  "generated_at": "2026-12-31 15:36:47",
-  "made_iso": "2026-12-31T15:36:47+09:00",
+  "generated_at": "2026-12-31 16:09:01",
+  "made_iso": "2026-12-31T16:09:01+09:00",
   "freshness": {
     "lines": [
       "모델 감시: 새 모델 이름 gemini-api-cli · 단종·전환 말 든 줄 1개 (2026-12-28 확인 — 결과지 아래쪽)"
@@ -12,180 +12,181 @@ window.PANEL_DATA = {
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
   "refresh": {
-    "tag": "1207",
-    "made_iso": "2026-12-31T12:07:10+09:00",
-    "new": 311,
-    "news_new": 270,
+    "tag": "1606",
+    "made_iso": "2026-12-31T16:06:37+09:00",
+    "new": 447,
+    "news_new": 333,
     "calls": 2,
     "error": "",
     "times": [
-      "1207"
+      "1207",
+      "1606"
     ],
     "picks": [
       {
         "seat": "뉴스",
-        "title": "미국 대중국 반도체 통제",
-        "easy": "블룸버그를 비롯한 외신들이 중국이 미국의 대중국 반도체 수출통제법에 맞서 전면전 대신 단계적 보복에 나설 것으로 보인다고 전했습니다. 새해 첫날 해당 법이 발효되는 가운데, 일각에서는 희토류 수출 제한 등이 거론되고 있다는 말이에요. 뭔 소리냐면, 미중 반도체 갈등이 새해 초 코스피와 반도체 주가의 첫 시험대가 될 수도 있다는 겁니다.",
-        "score": 0.6,
-        "macro": [],
-        "n": 8,
-        "arts": [
-          {
-            "t": "블룸버그 \"中, 美 반도체통제법에 단계적 보복\"",
-            "s": "연합뉴스 마켓+",
-            "u": "https://www.yna.co.kr/view/AKR20261231024900009"
-          },
-          {
-            "t": "외신 \"중국 미국 반도체 규제에 단계적 보복 나설 듯, 희토류 수출제한 거론\"",
-            "s": "비즈니스포스트",
-            "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9yZXhhcnNnSzgyYk1NdWtYZ1Y4WksyUXUzaXFpY0NGWEQ2OU4xRDVuUF9GRjJUT0txdEh6SGRzeFhnYkJqcHJXdmFRb0s4VmZrczM3b3M2SEtXWW5na1phVkZaQ1U1a0QzMjBhWGcxQVVSN1k?oc=5"
-          },
-          {
-            "t": "블룸버그 \"中, 美 반도체통제법에 단계적 보복\"",
-            "s": "연합뉴스",
-            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmX0l1NC1Ca0VWa1pKR0QwRm92VlRpVXRuWFExWGlQQkxxZnV2NFhqMkl0T0lWSGRJcjc4ci1NZi1QcnYtWlZEWjdoUm9zTWNzMElVQkY2QWNCMGvSAWBBVV95cUxOVV9vclc2N1BONEhTZnV0U3Q5WFBFSUZpXy1lX29JMEdZTEJ6b2tCUERYek5aVmd0SEhwR2h6V3R0Y2VOQjVoeTN6VzFsR190a2RZbHpfUjBZdzBtYWhZTUE?oc=5"
-          }
-        ]
-      },
-      {
-        "seat": "뉴스",
-        "title": "고흥 96MW ESS 상업운전",
-        "easy": "BS한양 등이 전남광주 고흥군에 조성한 96MW급 배터리에너지저장시스템이 상업운전에 돌입했습니다. ESS 중앙계약시장의 첫발을 내딛는 것으로, 에너지 사업 경쟁력을 강화하고 있다는 말이에요.",
+        "title": "고흥 BESS 상업운전 돌입",
+        "easy": "BS한양과 남부발전이 전남 고흥군에 96MW급 배터리 에너지저장시스템을 준공하고 상업운전에 들어갔습니다. 재생에너지 전력을 대규모로 저장해 두었다가 필요할 때 공급하는 시스템인데요, 뭔 소리냐면 전력 수급의 안정성을 높이고 석탄발전을 대체하는 기후테크 육성에 속도를 낸다는 말이에요. 장점은 전력망 효율화지만, 초기 인프라 구축 비용 부담도 존재합니다.",
         "score": 0.6,
         "macro": [],
         "n": 6,
         "arts": [
           {
-            "t": "BS한양, 고흥 96MW급 ESS 상업운전 돌입…에너지저장 사업 확대",
-            "s": "이지경제",
-            "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rWG80c3FVV3h2OXNzamJld1BFS3lhVnA5NTNEQTdxY1dLcWo3Y3VsdVgwM3p5OEMxYzBXN3NSSFloYnJ6WE85TkpqNTl4cTJpWTNhaVNSTGtoYUNqZmp0aU00TlVYenJjaldoOWdR?oc=5"
+            "t": "남부발전, 고흥 ESS 상업운전 돌입…석탄발전 대체·기후테크 육성 속도",
+            "s": "에너지경제신문",
+            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1T3UydXRySkNSYVhid0VDc1JJNFpqVTF4dWtrRnVaRkxLT0Z3T3BMeWhkcm1DZGp2a281MU5KYVZZTFZTMXpsay1ocjl5NGhCWldfdGhEdUljWlU?oc=5"
           },
           {
-            "t": "BS한양, 고흥 96MW급 배터리에너지저장시스템 상업운전 개시",
-            "s": "국토일보",
-            "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0ybnN1aVQ2UWtFbjNBd3FoQ2tTcE1ielFPOUtqVkJ6N1JsT2F1Q0t5NXIwOW1zTTRpZ01MX0lFd2FVbklnNEtKNDFDN09ZVGdWc1BVYlNKX2wxWDhaNXluUnhycw?oc=5"
+            "t": "BS한양, 고흥 96MW급 BESS 상업운전 돌입…에너지 사업 다각화",
+            "s": "월요신문",
+            "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jUkQ1eXhzZFZtTHdKWWEzZHl0Y1cwNEdiNWgtV3BOa2xyNzFINlE2bkEtTjRhaTRWZTF4eWVuclRhZmd0S2VONUFTSnZWd092WFREb0xXRWZtc3NLNXVXcFRBcDNuZTNscEE?oc=5"
           },
           {
-            "t": "BS한양, 96MW 고흥 BESS 상업운전 돌입...ESS 중앙계약시장 첫 발",
-            "s": "전기신문",
-            "u": "https://www.electimes.com/news/articleView.html?idxno=376856"
+            "t": "BS한양, 고흥 96MW급 배터리 에너지저장시스템 상업운전 시작",
+            "s": "비욘드포스트",
+            "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB6N1VvbEtRd2ZrUG9ZNm9CRXpackVSSjFoNUR2b2Z0eDlVZ21FY3hTS21iVU1VNkZJWkxBU0pMMFo1VTVoRUZ3ZUNDa2FXbTZ1UW5BUTJXeVFnekZIVW5mV29Jc1R5TW51Tmt4bzc5aEx0OGQwOWJBaDdjbmM?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "SK하이닉스 AI 인재 육성",
-        "easy": "SK하이닉스가 지역 청소년을 위한 AI 교육 지원에 나섰습니다. 5개 거점에서 8785명이 참여하는 '행복AI스터디랩' 등을 운영하며 AI 교육 격차를 좁히고 있다는 건데요, 행안장관상을 받는 등의 성과도 있었다는 말이에요.",
-        "score": 0.55,
+        "title": "한전 지식재산 투자 선도기관",
+        "easy": "한국전력공사가 공기업 중 유일하게 '지식재산 투자 선도기관'으로 선정되었습니다. 그동안 지속적인 연구개발을 통해 우수한 특허를 다수 확보한 공로를 인정받은 건데요, 뭔 소리냐면 전력기술 경쟁력이 높아지면서 특허 등록이 3년 새 2.5배 늘어나는 성과로 이어졌다는 말이에요. 전력기술 수출에도 탄력이 붙을 것으로 보입니다.",
+        "score": 0.6,
         "macro": [],
-        "n": 4,
+        "n": 5,
         "arts": [
           {
-            "t": "SK하이닉스, 지역 AI 인재 육성 앞장…교육 혜택 8785명",
-            "s": "한스경제",
-            "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1VNkJBV0o2dUFZUzVXVFN5YmhKeEgzVVVfRURGclVIbFd2YUI1aVdjWi1LYWpiVzc5RWI3eHlYRHhPR3JLMEgyNTJMcTZkaTc4WGUyRTQyYlhDZlFuMThnUHljUGNrUlZXQTlV?oc=5"
+            "t": "한국전력공사, 공기업 유일 ‘지식재산 투자 선도기관’ 선정",
+            "s": "글로벌뉴스통신GNA",
+            "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5pRGMzUXdDQ2JLaW54VU5zaTlkWm5UZXVTWVg4VFNiS01nSy1wQ2J3NkpyRjc5TjZ0bk55eE1wandPX3YxSWV2X1FUNndHQkxJTkVZdlBpTk9aeFoyd1lZUHJ5NERJWW56VUtDVGxobnNVeUpT?oc=5"
           },
           {
-            "t": "SK하이닉스, AI 교육 격차 좁힌다…'행복AI스터디랩' 행안장관상",
-            "s": "글로벌이코노믹",
-            "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRW9GSGRjQlppUGNrYzVrMXNZTFhycWlyaUVCNURleGd2aU9mbWNKT1dkeG5lZFNFZTAzc0RwLXZ2bmNaNGtuMmhlRzBBNFJsNC1aUllzZ2NhZjFXZ0lIRWh3LWNRZVBTd1dhck9jU3Qxdl9BWXFWOGl2V0xXNzVPcm9raHU?oc=5"
+            "t": "한전, 특허 등록 3년 새 2.5배…전력기술 수출로",
+            "s": "에너지안전신문",
+            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5aXN5WEtqTmdzcUVwRnRQa1RJX24yemtfd0ZGRklSUTZyOGNpcUk1UnQ3WDlISlNCMmdqUGw2LURud3RxeUFRaFNGZVpmNG9rcnVMUmx3Y2s5eVpZU3lyX3VtTlE?oc=5"
           },
           {
-            "t": "SK하이닉스, 지역 청소년 AI 교육 앞장…5개 거점서 8785명 참여",
-            "s": "부산일보",
-            "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByRnNYZFFoUmwyMEhyd1k1VXVJOG8zUXMwRVZvSUVyMDV1VDBOay01LVdYNXh2WE5TY1J1Nm15U2dTa2RhRDFVWVllZV9LZmlDQkQtV0M3WktIQUdISWNXdHpwSEFSUXlDQVpSSjk1cnhHcUZ0?oc=5"
+            "t": "한국전력, 공기업 유일 '지식재산 투자 선도기관' 선정",
+            "s": "로이슈",
+            "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4ybExRRDUwLUgwSEtrdUJoUFg0UGtQckRwZmxCRFc2RFNvVE9nZ2JNVjhkUGg4VWtLOGV5QUZmTTBvUmpieWVicVZvazUxVUx1NUpNbm81blA4OS1sSUZ3eEUxZjE1V1diclZiLUVYbDVmZTlOQXJuR0Fn?oc=5"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "SK하이닉스 DUV 장비 계약",
-        "easy": "SK하이닉스가 ASML과 9조 원대 규모의 DUV 노광장비 계약을 체결했습니다. 이를 통해 메모리 증설에 속도를 내고 있다는 건데요, 쉽게 말하면 9조 원대의 장비를 추가로 확보하면서 메모리 생산 기반을 넓히는 셈이에요.",
-        "score": 0.5,
+        "title": "중국 반도체 규제 보복",
+        "easy": "미국의 새로운 반도체 수출통제법이 시행되면서, 중국이 단계적인 보복 조치에 나설 것이라는 전망이 나왔습니다. 희토류뿐만 아니라 의약품 원료나 변압기 같은 카드가 더 강력한 보복 수단으로 거론되고 있는데요, 뭔 소리냐면 글로벌 공급망의 긴장감이 한층 높아졌다는 말이에요. 데이터센터 공급망에도 영향이 미칠 수 있다는 분석입니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 5,
+        "arts": [
+          {
+            "t": "중, 美 반도체 수출통제에 단계적 보복…“희토류 유일 카드 아냐”",
+            "s": "서울신문",
+            "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9DdnROZ2ZzN1FxS0lRcmtYQ3ZKSGRLUUx0Z2hPSzkxUjJqN05mLVJmaXhvdG02U2FIZFNGc0ZoMkQzb3dBYjFwYjJpaDhsa2QzdXVyTHpBendTVFd3WFdoeVFLRjlSWk1MalNIemhyeU5fTnFyUURj?oc=5"
+          },
+          {
+            "t": "美 반도체 수출통제법 새해 첫날 발효..\"中 희토류 전면 금수 가능성은 낮아\"",
+            "s": "알파경제",
+            "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04Umh0QUg4SnktOWJvNU90bHhZOG0yX1UzdmhFTkwyT3Y1cnZWVzVhLTNFTXRjY3ZfQXFDeU1OQTZ2UWc5cC1fSFBkUHFKeDd3UldXaUxpdTVUSnFwV2ZTb2N4MUZpRVJ1N0Z3S1p3?oc=5"
+          },
+          {
+            "t": "미국 반도체 규제에 중국 ‘단계적 보복’ 전망…희토류 수출 제한 우선 거론",
+            "s": "직썰",
+            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAycHM3cGY4VHRhQTMyWE5lOFZaWTBPMEZpM1VDeUFlRGtXTkRaS0N6RmxKQXdZQnZrSm1iSDRNUnh3aWQ0aTV1ckJjVk9kRkNyR1M4d2FzY3ZLbFRrS1RTSUU1dENXOW9k0gFsQVVfeXFMTjdhME9paDAzRExCVHFKeTkwZjZYa2l3NzVoV3VIaHhHVUktNFFubnVzczNpMjhDb3lTdzh1SDMxV2RIc2tDSzMtUFV1VTNMcEdCbG4wSDZ5QVBMbk1yYmJabG1ZNlhLdjgwUlNV?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "엔비디아 삼성전기 기판 투자",
+        "easy": "엔비디아가 삼성전기 기판 설비에 9조원을 투자하기로 했습니다. 이게 어떤 의미냐면, 반도체 생산에 꼭 필요한 핵심 부품 공급망을 강화하려는 움직임이라는 말이에요. 결과적으로 국내 부품 업계에는 큰 호재로 작용할 전망입니다. 쉽게 말하면 엔비디아의 대규모 자금이 국내 기판 생태계로 흘러 들어간 셈입니다.",
+        "score": 0.45,
         "macro": [],
         "n": 3,
         "arts": [
           {
-            "t": "SK하이닉스, ASML과 9조원대 DUV 장비 계약…메모리 증설 속도",
-            "s": "녹색경제신문",
-            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BSWhoTkVNVmJQZHpZNkxRMHdCdmJSWWVWOF9JZDh2OFRFcUhzYlhyQngwaUYtZW10Qnkxd0hnalI5NEkwYWRvSG8tQmt1enlNSnk3MDhlZC01aXlCYmQzcWJPUm1JQzdf?oc=5"
+            "t": "[단독] 엔비디아, 삼성전기 기판 설비에 9조 투자",
+            "s": "한국경제",
+            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xWklmTEdIUDlNV09Xejc1eVh1eEFySTU4RG4xWmlNR2MtZlhUb1V6N3pJQmx6aXozM2ZUSndKWmlITVoxTmdKbmNQSV9RZ19TUUNzaWV3aGpjZw?oc=5"
           },
           {
-            "t": "SK하이닉스, 9조 원대 반도체 노광장비 추가 확보",
-            "s": "서울경제TV",
-            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4WUpuQjV0d1Ribk9lM0dkTDdjQzZBZjJ2Q2JnZXZhZWZLUVJWNHY1UGlXUlYzZFc3Qi1kcl9iRWtESk4tMVZmU0dIbXZuc3FBeW9fMnJGNEtCZGtRTmZSMnZPYjE?oc=5"
+            "t": "[단독] '샘플링' 관행 깼다…삼성전기 X레이로 AI 부품 전수검사",
+            "s": "한국경제 경제",
+            "u": "https://www.hankyung.com/article/202612313591i"
           },
           {
-            "t": "SK하이닉스, ASML서 9.3조원 규모 DUV 노광장비 도입",
-            "s": "디일렉",
-            "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GdF9sbTR3NXRtSGR3Yi1PNUZacE9UbEQtVFROd2NNQTljYU1KdWRyS0dwa1VPNUxfb0pRQlVhaHZCTUVTVzdwa2pWQWdCa3FGZWI5V1Y0dXpTZU9VM3Q0Mnp1SVpFdw?oc=5"
+            "t": "[단독] 엔비디아, 삼성전기 기판 설비에 9조 투자",
+            "s": "한국경제 경제",
+            "u": "https://www.hankyung.com/article/202612313542i"
           }
         ]
       },
       {
         "seat": "뉴스",
-        "title": "전기요금 얼마나 아끼려고…아파트 소화전서 휴대전화 충전 [어떻게 생각하세요]",
+        "title": "저가 앞세운 中에 엔저 탄 日까지 가세…韓 LNG선 '샌드위치 위기' 올까",
         "easy": "",
         "score": 0.4,
         "macro": [],
         "n": 1,
         "arts": [
           {
-            "t": "전기요금 얼마나 아끼려고…아파트 소화전서 휴대전화 충전 [어떻게 생각하세요]",
-            "s": "파이낸셜뉴스",
-            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95dGxXXzlqVVVMa0RXcGdDRWtpR0xtNUVTbXY0OEktUV9xb2VUODZjNGNOUEhScXNDa3dhYkdPLTY5MWpzV1ZXeHBjN2k3SnBXOWFoaU1PakhDQQ?oc=5"
+            "t": "저가 앞세운 中에 엔저 탄 日까지 가세…韓 LNG선 '샌드위치 위기' 올까",
+            "s": "뉴시스",
+            "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE13b05HS0Zxc21DSkIyRngwS1FSdWhNN2NIOUMtYzRrWDJMcHNZWkZOMnNfcVp5ek9iVkE4cWFQanFDVTJZQW8zT0VlY0VLWnYzT3RIUE1OOXRZa3BZR25uZNIBeEFVX3lxTFB0WjJCckgzajZFZzdlcXk2ejA3elVsRnVlTm50czBTdTFEMXdFVGtYbFpiR2gyWHhNWUxrVHR4dVZOSVlQby0wQ1V5Mno3STRWRDBScTRWRWxiNVlGZWM4MWpYVkNIY2pHVVd4ZFpaZzdkV3lYamlsUw?oc=5"
           }
         ]
       },
       {
         "seat": "거시",
-        "title": "연준 금리 인상 전망",
-        "easy": "미 연준이 내년에도 추가적인 금리 인상 필요성을 시사했습니다. 물가가 잡히지 않을 경우 빅스텝 가능성까지 열어두면서 매파적 기조를 보였다는 건데요, 뭔 소리냐면 인플레이션 위험이 커지면서 긴축 우려가 커졌다는 말이에요.",
+        "title": "연준 금리 인상 시사",
+        "easy": "미국 연방준비제도가 내년에도 추가적인 금리 인상 가능성을 내비쳤습니다. 인플레이션 위험이 여전히 크다는 이유에서인데요, 뭔 소리냐면 상황에 따라서는 '빅스텝'까지 밟을 수 있다는 경고가 나왔다는 말이에요. 시장에서는 긴축 우려가 커지면서 증시에 부담으로 작용하고 있습니다.",
         "score": 0.3,
         "macro": [
           "금리",
           "연준"
         ],
-        "n": 8,
+        "n": 7,
         "arts": [
+          {
+            "t": "연준, AI·물가 고려 새해에도 미국 기준금리 인상 시사...'빅스텝' 언급도 나와",
+            "s": "YTN",
+            "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1sVnhnQ2lPdjRGeHo5d1ZERU5HSGtOTFdSZHZDc2M1bERkUE9LZGZWWlpwQjNQSTRTa1NLWS1qSjVrbTk0RmIxY1BSOTVrWFg5akRhWFRvUU5aTm5TU05FdDJZTm9EQy1FZUNoN01IbVB4UmNuQ2c?oc=5"
+          },
           {
             "t": "연준 “내년에도 금리 인상…물가 안 잡히면 ‘빅스텝’ 가능”",
             "s": "KBS 뉴스",
             "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TTzZ2VFpkZnQ2Y1AwaFlrTUJjamZmS0V5ZFBoUklIb1RaNmxHRFRPTnJjdTAzLWt3bkFPY29iTkRpTFVHQTVkS25MQlE0SWt6cGFSR05hcE11STA?oc=5"
           },
           {
-            "t": "美 연준, 추가 금리 인상하나…물가 안 잡히면 '빅스텝' 가능성까지",
-            "s": "KBC광주방송",
-            "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xOWhEMkY5QWxlOGxxdmsxcE55QUZrcFJ5SHlCdl83UlAySFcwcFNWSUJRaEd4SlpaSlR1QXRFY0FNRlM0UE1YMHU3N0FVRzdZd3BBd1BzLVktZHNFek9zVQ?oc=5"
-          },
-          {
-            "t": "매파적 연준 의사록에 미 달러 강세…캐나다달러 소폭 하락",
-            "s": "인베스팅 외환",
-            "u": "https://kr.investing.com/news/forex-news/article-2221243"
+            "t": "美연준, 내달에 또 금리 올릴 듯…위원 대다수 “인플레 위험 커”",
+            "s": "동아일보",
+            "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxVmF1TUhHWGE5VmtNN3d6MlktRFN2bFloMkszZnc4SW05X2xNS3praWxkR29LT0JjMVpNT1RNTHZDRWNhX0FPanNUZy1URUZoWUdFd3dSeUJjYXdCZHBGNTBIbHd6bTFOdWtxRm1ZeEhBQzjSAWZBVV95cUxNak12MTh0SkJCeFNUaHhBM3ZydDc3RThHTHRGaWJQZVV0SDZuNlFxUktkNHc1dElOOUxIQmI2TXFvRkZKeTBobXpWN2NvMjRDSUdYbXVNTDlSRU54OUZfOThhNG1SYWc?oc=5"
           }
         ]
       },
       {
         "seat": "거시",
-        "title": "[김대호 진단] 2027년 금리인상 포고문... 연준 FOMC 의사록",
+        "title": "AI 열풍에 물가 잡기 어려워진 美연준… 내년 금리 인상 가속화 가능성",
         "easy": "",
         "score": 0.1,
         "macro": [
-          "fomc",
           "금리",
+          "물가",
           "연준"
         ],
         "n": 1,
         "arts": [
           {
-            "t": "[김대호 진단] 2027년 금리인상 포고문... 연준 FOMC 의사록",
-            "s": "글로벌이코노믹",
-            "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUUVlYUVTQ2pXY09ETGEyUGxrZjhVX2Z4ejE4QkJEQ0lOUjc1ZVEtV1hlekVMRUh2OWFTa3NuTjJYOTFxNThEdGpUZDY5d25xQnRCdWlDZjdOVms0WUY3RHNnbDktWTljdnRXWS1ZRGZRUlVOclZ0VzJRTmJBVk5IRFUtUko?oc=5"
+            "t": "AI 열풍에 물가 잡기 어려워진 美연준… 내년 금리 인상 가속화 가능성",
+            "s": "한국일보",
+            "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBpUFo2ZlRtTDhZZW92d21PQWVwU1kyWnhFUEtXdFBkM2V3VDJKbERXWUpJNi1tRjFuV0NUU0dOb2JKWGYyclUtWDRmQUJrUllLZzJSUU5YZ3lhbjdRYzRfbmg1d2NfRFFBcDRZcjZn0gFzQVVfeXFMTlBUc2ZzLVExVlZEWTVJaHJYazFmS1NiSDhKTkVpTW1DRjN1RWU1M203YzRtQTg2TW1YU2NKekRWVVZmbzRib2NuNEJreWZ5NlBRMjctQjhncHhmcWJrbmVYVUpWYVJTZ0Z4R3JuU0VBbHByZw?oc=5"
           }
         ]
       }
     ],
-    "source": "v2_secretary/결과/갱신/2026-12-31_1207.json"
+    "source": "v2_secretary/결과/갱신/2026-12-31_1606.json"
   },
   "flows": {
     "day": "2026-12-31",
@@ -2185,14 +2186,16 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-31",
-      "start": "2026-12-31 12:38:56",
+      "start": "2026-12-31 16:06:36",
       "by": "github",
       "where": "GitHub",
-      "mode": "indicators",
-      "end": "2026-12-31 12:39:27",
-      "secs": 31,
+      "mode": "refresh",
+      "flows_retry_exit": 0,
       "indicators_refresh_exit": 0,
-      "calls": 0,
+      "end": "2026-12-31 16:09:01",
+      "secs": 144,
+      "exit": 0,
+      "calls": 2,
       "result": "ok"
     },
     "last_auto_run_source": "v2_secretary/data/auto/runs.jsonl",
@@ -24709,12 +24712,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 5번 · 장부 새 줄 16개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 12.0초",
+        "line_out": "내보냄: 오늘 받기 6번 · 장부 새 줄 16개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 12.0초",
         "metrics": {
-          "in": 5,
+          "in": 6,
           "out": 16,
           "calls": 0,
-          "secs": 138.2,
+          "secs": 158.0,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -25189,9 +25192,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1516초 · AI 86콜 · ok · 그 뒤 낮 갱신·지표만 4번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1516초 · AI 86콜 · ok · 그 뒤 낮 갱신·지표만 5번",
         "metrics": {
-          "in": 5,
+          "in": 6,
           "out": 1,
           "calls": 86,
           "secs": 1516.0,
