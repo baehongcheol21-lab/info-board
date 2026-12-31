@@ -2,8 +2,8 @@
 window.PANEL_DATA = {
   "schema_version": "2.1.0-panel-v1",
   "day": "2026-12-31",
-  "generated_at": "2026-12-31 10:40:42",
-  "made_iso": "2026-12-31T10:40:42+09:00",
+  "generated_at": "2026-12-31 12:09:45",
+  "made_iso": "2026-12-31T12:09:45+09:00",
   "freshness": {
     "lines": [
       "모델 감시: 새 모델 이름 gemini-api-cli · 단종·전환 말 든 줄 1개 (2026-12-28 확인 — 결과지 아래쪽)"
@@ -11,7 +11,182 @@ window.PANEL_DATA = {
     "pc_locked": "",
     "source": "v2_secretary/data/auto/runs.jsonl"
   },
-  "refresh": {},
+  "refresh": {
+    "tag": "1207",
+    "made_iso": "2026-12-31T12:07:10+09:00",
+    "new": 311,
+    "news_new": 270,
+    "calls": 2,
+    "error": "",
+    "times": [
+      "1207"
+    ],
+    "picks": [
+      {
+        "seat": "뉴스",
+        "title": "미국 대중국 반도체 통제",
+        "easy": "블룸버그를 비롯한 외신들이 중국이 미국의 대중국 반도체 수출통제법에 맞서 전면전 대신 단계적 보복에 나설 것으로 보인다고 전했습니다. 새해 첫날 해당 법이 발효되는 가운데, 일각에서는 희토류 수출 제한 등이 거론되고 있다는 말이에요. 뭔 소리냐면, 미중 반도체 갈등이 새해 초 코스피와 반도체 주가의 첫 시험대가 될 수도 있다는 겁니다.",
+        "score": 0.6,
+        "macro": [],
+        "n": 8,
+        "arts": [
+          {
+            "t": "블룸버그 \"中, 美 반도체통제법에 단계적 보복\"",
+            "s": "연합뉴스 마켓+",
+            "u": "https://www.yna.co.kr/view/AKR20261231024900009"
+          },
+          {
+            "t": "외신 \"중국 미국 반도체 규제에 단계적 보복 나설 듯, 희토류 수출제한 거론\"",
+            "s": "비즈니스포스트",
+            "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9yZXhhcnNnSzgyYk1NdWtYZ1Y4WksyUXUzaXFpY0NGWEQ2OU4xRDVuUF9GRjJUT0txdEh6SGRzeFhnYkJqcHJXdmFRb0s4VmZrczM3b3M2SEtXWW5na1phVkZaQ1U1a0QzMjBhWGcxQVVSN1k?oc=5"
+          },
+          {
+            "t": "블룸버그 \"中, 美 반도체통제법에 단계적 보복\"",
+            "s": "연합뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmX0l1NC1Ca0VWa1pKR0QwRm92VlRpVXRuWFExWGlQQkxxZnV2NFhqMkl0T0lWSGRJcjc4ci1NZi1QcnYtWlZEWjdoUm9zTWNzMElVQkY2QWNCMGvSAWBBVV95cUxOVV9vclc2N1BONEhTZnV0U3Q5WFBFSUZpXy1lX29JMEdZTEJ6b2tCUERYek5aVmd0SEhwR2h6V3R0Y2VOQjVoeTN6VzFsR190a2RZbHpfUjBZdzBtYWhZTUE?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "고흥 96MW ESS 상업운전",
+        "easy": "BS한양 등이 전남광주 고흥군에 조성한 96MW급 배터리에너지저장시스템이 상업운전에 돌입했습니다. ESS 중앙계약시장의 첫발을 내딛는 것으로, 에너지 사업 경쟁력을 강화하고 있다는 말이에요.",
+        "score": 0.6,
+        "macro": [],
+        "n": 6,
+        "arts": [
+          {
+            "t": "BS한양, 고흥 96MW급 ESS 상업운전 돌입…에너지저장 사업 확대",
+            "s": "이지경제",
+            "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rWG80c3FVV3h2OXNzamJld1BFS3lhVnA5NTNEQTdxY1dLcWo3Y3VsdVgwM3p5OEMxYzBXN3NSSFloYnJ6WE85TkpqNTl4cTJpWTNhaVNSTGtoYUNqZmp0aU00TlVYenJjaldoOWdR?oc=5"
+          },
+          {
+            "t": "BS한양, 고흥 96MW급 배터리에너지저장시스템 상업운전 개시",
+            "s": "국토일보",
+            "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0ybnN1aVQ2UWtFbjNBd3FoQ2tTcE1ielFPOUtqVkJ6N1JsT2F1Q0t5NXIwOW1zTTRpZ01MX0lFd2FVbklnNEtKNDFDN09ZVGdWc1BVYlNKX2wxWDhaNXluUnhycw?oc=5"
+          },
+          {
+            "t": "BS한양, 96MW 고흥 BESS 상업운전 돌입...ESS 중앙계약시장 첫 발",
+            "s": "전기신문",
+            "u": "https://www.electimes.com/news/articleView.html?idxno=376856"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "SK하이닉스 AI 인재 육성",
+        "easy": "SK하이닉스가 지역 청소년을 위한 AI 교육 지원에 나섰습니다. 5개 거점에서 8785명이 참여하는 '행복AI스터디랩' 등을 운영하며 AI 교육 격차를 좁히고 있다는 건데요, 행안장관상을 받는 등의 성과도 있었다는 말이에요.",
+        "score": 0.55,
+        "macro": [],
+        "n": 4,
+        "arts": [
+          {
+            "t": "SK하이닉스, 지역 AI 인재 육성 앞장…교육 혜택 8785명",
+            "s": "한스경제",
+            "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1VNkJBV0o2dUFZUzVXVFN5YmhKeEgzVVVfRURGclVIbFd2YUI1aVdjWi1LYWpiVzc5RWI3eHlYRHhPR3JLMEgyNTJMcTZkaTc4WGUyRTQyYlhDZlFuMThnUHljUGNrUlZXQTlV?oc=5"
+          },
+          {
+            "t": "SK하이닉스, AI 교육 격차 좁힌다…'행복AI스터디랩' 행안장관상",
+            "s": "글로벌이코노믹",
+            "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRW9GSGRjQlppUGNrYzVrMXNZTFhycWlyaUVCNURleGd2aU9mbWNKT1dkeG5lZFNFZTAzc0RwLXZ2bmNaNGtuMmhlRzBBNFJsNC1aUllzZ2NhZjFXZ0lIRWh3LWNRZVBTd1dhck9jU3Qxdl9BWXFWOGl2V0xXNzVPcm9raHU?oc=5"
+          },
+          {
+            "t": "SK하이닉스, 지역 청소년 AI 교육 앞장…5개 거점서 8785명 참여",
+            "s": "부산일보",
+            "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByRnNYZFFoUmwyMEhyd1k1VXVJOG8zUXMwRVZvSUVyMDV1VDBOay01LVdYNXh2WE5TY1J1Nm15U2dTa2RhRDFVWVllZV9LZmlDQkQtV0M3WktIQUdISWNXdHpwSEFSUXlDQVpSSjk1cnhHcUZ0?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "SK하이닉스 DUV 장비 계약",
+        "easy": "SK하이닉스가 ASML과 9조 원대 규모의 DUV 노광장비 계약을 체결했습니다. 이를 통해 메모리 증설에 속도를 내고 있다는 건데요, 쉽게 말하면 9조 원대의 장비를 추가로 확보하면서 메모리 생산 기반을 넓히는 셈이에요.",
+        "score": 0.5,
+        "macro": [],
+        "n": 3,
+        "arts": [
+          {
+            "t": "SK하이닉스, ASML과 9조원대 DUV 장비 계약…메모리 증설 속도",
+            "s": "녹색경제신문",
+            "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BSWhoTkVNVmJQZHpZNkxRMHdCdmJSWWVWOF9JZDh2OFRFcUhzYlhyQngwaUYtZW10Qnkxd0hnalI5NEkwYWRvSG8tQmt1enlNSnk3MDhlZC01aXlCYmQzcWJPUm1JQzdf?oc=5"
+          },
+          {
+            "t": "SK하이닉스, 9조 원대 반도체 노광장비 추가 확보",
+            "s": "서울경제TV",
+            "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4WUpuQjV0d1Ribk9lM0dkTDdjQzZBZjJ2Q2JnZXZhZWZLUVJWNHY1UGlXUlYzZFc3Qi1kcl9iRWtESk4tMVZmU0dIbXZuc3FBeW9fMnJGNEtCZGtRTmZSMnZPYjE?oc=5"
+          },
+          {
+            "t": "SK하이닉스, ASML서 9.3조원 규모 DUV 노광장비 도입",
+            "s": "디일렉",
+            "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GdF9sbTR3NXRtSGR3Yi1PNUZacE9UbEQtVFROd2NNQTljYU1KdWRyS0dwa1VPNUxfb0pRQlVhaHZCTUVTVzdwa2pWQWdCa3FGZWI5V1Y0dXpTZU9VM3Q0Mnp1SVpFdw?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "뉴스",
+        "title": "전기요금 얼마나 아끼려고…아파트 소화전서 휴대전화 충전 [어떻게 생각하세요]",
+        "easy": "",
+        "score": 0.4,
+        "macro": [],
+        "n": 1,
+        "arts": [
+          {
+            "t": "전기요금 얼마나 아끼려고…아파트 소화전서 휴대전화 충전 [어떻게 생각하세요]",
+            "s": "파이낸셜뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95dGxXXzlqVVVMa0RXcGdDRWtpR0xtNUVTbXY0OEktUV9xb2VUODZjNGNOUEhScXNDa3dhYkdPLTY5MWpzV1ZXeHBjN2k3SnBXOWFoaU1PakhDQQ?oc=5"
+          }
+        ]
+      },
+      {
+        "seat": "거시",
+        "title": "연준 금리 인상 전망",
+        "easy": "미 연준이 내년에도 추가적인 금리 인상 필요성을 시사했습니다. 물가가 잡히지 않을 경우 빅스텝 가능성까지 열어두면서 매파적 기조를 보였다는 건데요, 뭔 소리냐면 인플레이션 위험이 커지면서 긴축 우려가 커졌다는 말이에요.",
+        "score": 0.3,
+        "macro": [
+          "금리",
+          "연준"
+        ],
+        "n": 8,
+        "arts": [
+          {
+            "t": "연준 “내년에도 금리 인상…물가 안 잡히면 ‘빅스텝’ 가능”",
+            "s": "KBS 뉴스",
+            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TTzZ2VFpkZnQ2Y1AwaFlrTUJjamZmS0V5ZFBoUklIb1RaNmxHRFRPTnJjdTAzLWt3bkFPY29iTkRpTFVHQTVkS25MQlE0SWt6cGFSR05hcE11STA?oc=5"
+          },
+          {
+            "t": "美 연준, 추가 금리 인상하나…물가 안 잡히면 '빅스텝' 가능성까지",
+            "s": "KBC광주방송",
+            "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xOWhEMkY5QWxlOGxxdmsxcE55QUZrcFJ5SHlCdl83UlAySFcwcFNWSUJRaEd4SlpaSlR1QXRFY0FNRlM0UE1YMHU3N0FVRzdZd3BBd1BzLVktZHNFek9zVQ?oc=5"
+          },
+          {
+            "t": "매파적 연준 의사록에 미 달러 강세…캐나다달러 소폭 하락",
+            "s": "인베스팅 외환",
+            "u": "https://kr.investing.com/news/forex-news/article-2221243"
+          }
+        ]
+      },
+      {
+        "seat": "거시",
+        "title": "[김대호 진단] 2027년 금리인상 포고문... 연준 FOMC 의사록",
+        "easy": "",
+        "score": 0.1,
+        "macro": [
+          "fomc",
+          "금리",
+          "연준"
+        ],
+        "n": 1,
+        "arts": [
+          {
+            "t": "[김대호 진단] 2027년 금리인상 포고문... 연준 FOMC 의사록",
+            "s": "글로벌이코노믹",
+            "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUUVlYUVTQ2pXY09ETGEyUGxrZjhVX2Z4ejE4QkJEQ0lOUjc1ZVEtV1hlekVMRUh2OWFTa3NuTjJYOTFxNThEdGpUZDY5d25xQnRCdWlDZjdOVms0WUY3RHNnbDktWTljdnRXWS1ZRGZRUlVOclZ0VzJRTmJBVk5IRFUtUko?oc=5"
+          }
+        ]
+      }
+    ],
+    "source": "v2_secretary/결과/갱신/2026-12-31_1207.json"
+  },
   "flows": {
     "day": "2026-12-31",
     "same_day": true,
@@ -2007,14 +2182,16 @@ window.PANEL_DATA = {
     },
     "last_auto_run": {
       "day": "2026-12-31",
-      "start": "2026-12-31 10:40:01",
+      "start": "2026-12-31 12:07:10",
       "by": "github",
       "where": "GitHub",
-      "mode": "indicators",
-      "end": "2026-12-31 10:40:41",
-      "secs": 40,
+      "mode": "refresh",
+      "flows_retry_exit": 0,
       "indicators_refresh_exit": 0,
-      "calls": 0,
+      "end": "2026-12-31 12:09:44",
+      "secs": 154,
+      "exit": 0,
+      "calls": 2,
       "result": "ok"
     },
     "last_auto_run_source": "v2_secretary/data/auto/runs.jsonl",
@@ -23136,12 +23313,12 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 야후(시장 12개) · 공공데이터포털(전력 6개)",
         "line_rule": "규칙: indicators.py (0콜) — 안 끝난 오늘 장은 빼고 마감된 값만 장부에 덧붙임",
-        "line_out": "내보냄: 오늘 받기 3번 · 장부 새 줄 11개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 12.0초",
+        "line_out": "내보냄: 오늘 받기 4번 · 장부 새 줄 16개 · 새벽: 지표 21/21 받음 · 새 줄 5개 · 12.0초",
         "metrics": {
-          "in": 3,
-          "out": 11,
+          "in": 4,
+          "out": 16,
           "calls": 0,
-          "secs": 81.5,
+          "secs": 108.9,
           "num_source": "v2_secretary/data/indicators_runs.jsonl"
         }
       },
@@ -23616,9 +23793,9 @@ window.PANEL_DATA = {
         "source": "구간_주소표.md",
         "line_in": "받음: 깃허브 Actions 예약(새벽 04시 하루 바퀴 · 낮 갱신 12·16시 · 지표만 받기)",
         "line_rule": "규칙: auto_run.py → run_day.py --collect, 실행마다 data/auto/runs.jsonl 한 줄",
-        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1516초 · AI 86콜 · ok · 그 뒤 낮 갱신·지표만 2번",
+        "line_out": "내보냄: 새벽 바퀴 04:13 시작 · 1516초 · AI 86콜 · ok · 그 뒤 낮 갱신·지표만 3번",
         "metrics": {
-          "in": 3,
+          "in": 4,
           "out": 1,
           "calls": 86,
           "secs": 1516.0,
